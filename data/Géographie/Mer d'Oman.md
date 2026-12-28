@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 45
 culture_g_justification: "Grande mer de l'océan Indien, connue surtout par les cartes et les questions de géographie physique."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

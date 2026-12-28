@@ -17,8 +17,10 @@ questions:
   - Quelle plante dont les rosettes de feuilles ressemblent à de petits artichauts, porte un nom issu du latin signifiant "barbe de Jupiter" ?
 culture_g_score: 32
 culture_g_justification: "Plante résistante connue surtout par son surnom de barbe de Jupiter, ce qui fournit peu de questions généralistes."
+revue_claude: 2026-12-28
 ---
-![Image de Joubarbe](https://upload.wikimedia.org/wikipedia/commons/2/24/Sempervivum_montanum_-_close_up.jpg)
+![Image de Joubarbe](https://upload.wikimedia.org/wikipedia/commons/3/36/Joubarbe_D2407.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/24/Sempervivum_montanum_-_close_up.jpg -->
 
 ###### Questions
 

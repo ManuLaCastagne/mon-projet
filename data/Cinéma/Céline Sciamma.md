@@ -26,7 +26,7 @@ metier:
 culture_g_score: 45
 culture_g_justification: "Cinéaste française reconnue par la critique et les festivals, surtout repérée grâce à Portrait de la jeune fille en feu ; nom plus familier des cinéphiles que du grand public."
 creation: cm033
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

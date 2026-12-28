@@ -17,9 +17,10 @@ questions:
  - Quel poisson de la famille des triglidés, devant son nom au grognement qu'il émet, est doté d'organes locomoteurs qui ressemblent à des doigts?
 culture_g_score: 23
 culture_g_justification: "Poisson côtier peu connu du grand public, dont les particularités offrent très peu de questions généralistes."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
-![Image de Rouget grondin](https://upload.wikimedia.org/wikipedia/commons/e/ec/Rouget-Grondin_-_estampe_-_JA_%28monogramme_de_l%27artiste%29_-_btv1b532681105.jpg)
+![Image de Rouget grondin](https://upload.wikimedia.org/wikipedia/commons/0/02/Chelidonichthys_lucerna%2C_Triglidae%2C_Scorpaeniformes_%28Tub_gurnard%29.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ec/Rouget-Grondin_-_estampe_-_JA_%28monogramme_de_l%27artiste%29_-_btv1b532681105.jpg -->
 
 ###### Questions
 

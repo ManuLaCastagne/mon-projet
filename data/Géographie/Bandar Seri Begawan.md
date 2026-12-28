@@ -26,17 +26,16 @@ pays:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d’un petit État asiatique, principalement mobilisée dans les questions de capitales et de monarchies pétrolières."
+revue_claude: 2026-12-28
 ---
 ![Image de Bandar Seri Begawan](https://upload.wikimedia.org/wikipedia/commons/5/59/Sultan_Omar_Ali_Saifuddin_Mosque_02.jpg)
 
 ![[Carte_Bandar Seri Begawan.png]]
 ###### Questions
 
-Quelle ville est devenue la capitale du [[Brunei]] en 1984 lors de l'indépendance du pays ?
+Quelle capitale s'appelait Brunei Town jusqu'en 1970 ?
 
-Dans quelle ville peut-on visiter la [[mosquée Sultan Omar Ali Saifuddien]], un des symboles architecturaux du [[Brunei]] ?
-
-Quelle est la ville sur les rives de la [[rivière Brunei]] qui fait partie de l'une des plus riches économies d'Asie grâce au pétrole et au gaz naturel ?
+Dans quelle ville se trouve la [[mosquée Omar Ali Saifuddien]], symbole du [[Brunei]] ?
 
 ###### Description
 

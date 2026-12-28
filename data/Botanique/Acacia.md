@@ -17,8 +17,10 @@ questions:
   - Quel arbre d'Australie à fleurs jaunes est représenté par des espèces produisant la gomme arabique ?
 culture_g_score: 64
 culture_g_justification: "Arbre connu pour ses fleurs, la gomme arabique et ses confusions avec le mimosa, offrant quelques angles classiques."
+revue_claude: 2026-12-28
 ---
-![Image de Acacia](https://upload.wikimedia.org/wikipedia/commons/9/9e/2020_year._Herbarium._Acacia._img-002.jpg)
+![Image de Acacia](https://upload.wikimedia.org/wikipedia/commons/6/61/Acacia_dealbata.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/9e/2020_year._Herbarium._Acacia._img-002.jpg -->
 
 ###### Questions
 

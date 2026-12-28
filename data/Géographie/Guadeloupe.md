@@ -26,17 +26,14 @@ questions:
  - Quel est ce département français d'outre-mer où l'on peut photographier la cascade des Ecrevisses, dans l'île de Basse-Terre?
 culture_g_score: 72
 culture_g_justification: "Territoire français et caribéen important pour l’esclavage, la volcanologie, l’outre-mer, la géographie et l’histoire coloniale."
+revue_claude: 2026-12-28
 ---
 ![Image de Guadeloupe](https://upload.wikimedia.org/wikipedia/commons/3/31/Satellite_photo_of_Guadeloupe.jpg)
 
 ![[Carte_Guadeloupe.png]]
 ###### Questions
 
-Quel département français a été le premier à abolir l'esclavage en 1848, bien avant certaines portions du territoire métropolitain ?
-
-Quelle région d'outre-mer, composée de plusieurs îles dans les [[Antilles]], a été le théâtre d'une grande éruption volcanique du [[Soufrière]] en 1976 ?
-
-Quel archipel est devenu un asile de paix pour d'anciens résistants pendant la [[Seconde Guerre mondiale]], vivant sur les îles françaises de l'[[Atlantique]] ?
+Quel archipel des Antilles voit l'évacuation de 73 600 personnes lors de l'éruption de [[la Soufrière (Guadeloupe)|la Soufrière]] en 1976 ?
 
 ###### Description
 

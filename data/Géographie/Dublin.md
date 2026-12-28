@@ -29,17 +29,14 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale européenne classique, Dublin est interrogée via l’Irlande, les Vikings, la littérature, la musique, la culture et la géographie."
+revue_claude: 2026-12-28
 ---
 ![Image de Dublin](https://upload.wikimedia.org/wikipedia/commons/4/49/Dublin_Stephen%27s_Green-44_edit.jpg)
 
 ![[Carte_Dublin.png]]
 ###### Questions
 
-Quelle est la première ville au monde à avoir utilisé des [[Numéros de téléphone|numéros de téléphone]] pour indiquer les étages de ses immeubles, innovation adoptée en 1880 ?
-
-Quelle capitale européenne a été désignée capitale européenne de la science en 2012 pour sa contribution exceptionnelle à la recherche scientifique et à l'innovation ?
-
-Quelle ville est franchie par le [[Liffey]], un fleuve qui traverse également le [[Phoenix Park]], l'un des plus grands parcs urbains d'Europe ?
+Quelle capitale est traversée par la [[Liffey]] et possède le [[Phoenix Park]], son plus grand parc ?
 
 ###### Description
 

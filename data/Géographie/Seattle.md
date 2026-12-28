@@ -24,16 +24,17 @@ indice_6 :
   - Seattle Seahawks
 culture_g_score: 76
 culture_g_justification: "Grande ville américaine associée à Boeing, Starbucks, la Space Needle, la musique et la côte Pacifique."
+revue_claude: 2026-12-28
 ---
 ![[Carte_Seattle.png]]
 
 ###### Questions
 
-Dans quelle ville des [[États-Unis]] a été érigée la première [[Starbucks]] en 1971 ?
+Dans quelle ville américaine ouvre en 1971 le premier café [[Starbucks]] ?
 
 Dans quelle ville se trouve le [[Pike Place Market]], un marché public historique ouvert depuis 1907 ?
 
-Quelle ville a accueilli l'[[Exposition Universelle]] de 1962, qui a vu la construction de la [[Space Needle]] ?
+Quelle ville accueille l'[[Exposition universelle de 1962]], pour laquelle est construite la [[Space Needle]] ?
 
 ###### Description
 

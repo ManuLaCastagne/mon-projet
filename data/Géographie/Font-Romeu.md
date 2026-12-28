@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Station pyrénéenne connue surtout pour les sports d’hiver et quelques particularités scientifiques ou sportives assez spécialisées."
+revue_claude: 2026-12-28
 ---
 
 ![Image de Font-Romeu](https://upload.wikimedia.org/wikipedia/commons/2/24/Font-Romeu-Odeillo-Via_%2866%29.JPG)
@@ -36,11 +37,7 @@ culture_g_justification: "Station pyrénéenne connue surtout pour les sports d�
 ![[Carte_Font-Romeu.png]]
 ###### Questions
 
-Dans quelle station de sports d'hiver des [[Pyrénées]] françaises a été installée en 1967 la première installation de production de neige artificielle en [[Europe]] ? <!-- score: 4 -->
-
-Quel village de la région [[Occitanie]], abritant le Centre National d'Entraînement en Altitude (CNEA) pour les athlètes français, est situé à une altitude de [[1 800 mètres]] ?
-
-Où peut-on trouver un site de concentration de [[centrales solaires]] expérimentales, établi dans les années 1940, qui a permis des avancées dans le domaine de l'énergie solaire ?
+Quelle station des Pyrénées-Orientales, perchée vers 1 750 mètres, forme une seule commune avec Odeillo et Via ?
 
 ###### Description
 

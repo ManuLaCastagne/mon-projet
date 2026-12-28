@@ -17,8 +17,10 @@ questions:
   - Quelle est la fibre végétale de l'arbre appelé fromager utilisé pour garnir les coussins ?
 culture_g_score: 44
 culture_g_justification: "Le kapok est une réponse classique mais ponctuelle sur les fibres végétales et le fromager."
+revue_claude: 2026-12-28
 ---
-![Image de Kapok](https://upload.wikimedia.org/wikipedia/commons/1/12/Kapok_seeds.jpg)
+![Image de Kapok](https://upload.wikimedia.org/wikipedia/commons/a/ad/Kapok_fruit_Zanzibar.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/12/Kapok_seeds.jpg -->
 
 ###### Questions
 

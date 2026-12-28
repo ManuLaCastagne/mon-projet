@@ -25,17 +25,14 @@ indice_6:
   - Plantation de canne à sucre
 culture_g_score: 72
 culture_g_justification: "Saint-Domingue permet d’aborder l’histoire coloniale, l’indépendance d’Haïti, la République dominicaine et les Caraïbes, malgré une ambiguïté de désignation."
+revue_claude: 2026-12-28
 ---
 ![Image de Saint-Domingue](https://upload.wikimedia.org/wikipedia/commons/2/29/Moreau_de_Saint-R%C3%A9my.-_Description_topographique%2C_physique%2C_civile%2C_politique_et_historique_de_la_partie_fran%C3%A7aise_de_l%27isle_Saint-Domingue_2%2C_1797.djvu)
 
 ![[Carte_Saint-Domingue.png]]
 ###### Questions
 
-Quel était le nom de l'actuelle [[Haïti]] sous domination coloniale française avant de devenir la première république noire en 1804 ?
-
-À quel lieu fait référence la célèbre expédition de [[Charles X]] en 1838 dans le but de rétablir le contrôle français sur l'île après l'indépendance d'[[Haïti]] ?
-
-Quelle ville partage son nom avec cet ancien nom d'[[Haïti]], étant aujourd'hui la capitale de la [[République dominicaine]] ? <!-- score: 4 -->
+Quel nom porte la colonie française qui devient en 1804 la république d'[[Haïti]] ?
 
 ###### Description
 

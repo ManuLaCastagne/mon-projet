@@ -23,19 +23,16 @@ indice_6:
   - stages
 culture_g_score: 59
 culture_g_justification: "Archipel breton associé à une célèbre école de voile, mais dont les usages en quiz restent principalement géographiques et nautiques."
+revue_claude: 2026-12-28
 ---
 ![Image de Glénans](https://upload.wikimedia.org/wikipedia/commons/3/34/%22Cadillac%22_des_Gl%C3%A9nans.jpg)
 
 ![[Carte_Glénans.png]]
 ###### Questions
 
-Quel groupe de 9 îlots de l'océan Atlantique, abrite depuis 1947 une école de voile ?
+Quel archipel breton de neuf îlots abrite depuis 1947 une célèbre école de voile ?
 
-Quel archipel breton a pour principale île celle de [[Saint-Nicolas]] ?
-
-Quel lieu a été transformé en centre de voile après la [[Seconde Guerre mondiale]], en 1947, et est reconnu comme l'une des plus grandes écoles de voile du monde ?
-
-Dans quel archipel breton a été fondé un célèbre centre nautique et une école de voile, une structure qui attire chaque année des milliers d'apprentis navigateurs ? <!-- score: 5 -->
+Quel archipel breton a pour île principale [[Saint-Nicolas (Glénan)|Saint-Nicolas]] ?
 
 ###### Description
 

@@ -27,16 +27,16 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Pays sud-américain très rentable grâce à Machu Picchu, aux Incas, aux Andes, au lac Titicaca et à la géographie du Pacifique."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 ---
 ![Image de Pérou](https://upload.wikimedia.org/wikipedia/commons/b/bb/Plaza_Rep%C3%BAblica_del_Per%C3%BA_%28Buenos_Aires%29_.jpg)
 
 ![[Carte_Pérou.png]]
 ###### Questions
 
-Quel pays d'Amérique du Sud abrite la [[montagne arc-en-ciel]], aussi connue sous le nom de [[Vinicunca]], qui culmine à plus de 5 000 mètres d'altitude ?
+Quel pays d'Amérique du Sud abrite la « montagne arc-en-ciel », ou [[Vinicunca]], qui culmine à plus de 5 000 mètres ?
 
-Quel pays partage avec la [[Bolivie]] le [[Lac Titicaca]], présenté comme le plus haut lac navigable du monde, à environ 3 812 mètres d'altitude ?
+Quel pays partage avec la [[Bolivie]] le [[lac Titicaca]], situé à environ 3 812 mètres d'altitude ?
 
 En 1911, dans quel pays l'explorateur [[Hiram Bingham]] fit-il connaître au monde la cité inca de [[Machu Picchu]] ?
 

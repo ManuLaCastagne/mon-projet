@@ -29,16 +29,16 @@ pays:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Bologne combine plus ancienne université, patrimoine médiéval, gastronomie et histoire politique, offrant plusieurs entrées fréquentes en quiz."
-revue_claude: 2026-12-02
+revue_claude: 2026-12-28
 ---
 ![Image de Bologne](https://upload.wikimedia.org/wikipedia/commons/6/69/Bologna_Panorama.jpg)
 
 ![[Carte_Bologne.png]]
 ###### Questions
 
-Dans quelle ville italienne trouve-t-on la plus ancienne université du monde, fondée en 1088 ?
+Quelle ville italienne possède la plus ancienne université du monde occidental, fondée en 1088 ?
 
-Quelle ville est surnommée la "Rossa" en référence à la couleur de ses bâtiments et à son histoire politique ?
+Quelle ville italienne est surnommée « la Rossa », pour la couleur de ses toits et son passé politique ?
 
 ###### Description
 

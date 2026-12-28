@@ -20,6 +20,7 @@ indice_6:
   - océan Indien
 culture_g_score: 64
 culture_g_justification: Ancien nom très connu du Sri Lanka, utile en géographie, histoire coloniale et culture du thé, mais moins fréquent aujourd’hui.
+revue_claude: 2026-12-28
 ---
 
 

@@ -27,17 +27,14 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitale d’un grand pays d’Amérique du Sud, Bogota revient dans des questions de géographie, d’altitude, d’histoire et de culture."
+revue_claude: 2026-12-28
 ---
 ![Image de Bogota](https://upload.wikimedia.org/wikipedia/commons/f/fc/Capitalio_National_de_Colombia%2C_Bogot%C3%A1.jpg)
 
 ![[Carte_Bogota.png]]
 ###### Questions
 
-Dans quelle ville a été construite la première ligne de [[Téléphérique urbain]] en [[Amérique latine]] en 1955 ? <!-- score: 5 -->
-
-Quelle est la capitale de [[Colombie]] où la première [[World Summit of Nobel Peace Laureates]] s'est tenue en 2009 ?  
-
-Dans quelle ville a eu lieu la première édition des [[World Games]] en 1992 ?
+Quelle capitale sud-américaine est fondée le 6 août 1538 par [[Gonzalo Jiménez de Quesada]] ?
 
 ###### Description
 

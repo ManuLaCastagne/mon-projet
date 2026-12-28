@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale du Gabon, Libreville est une connaissance africaine classique pouvant être reliée à la colonisation, au littoral et aux ressources du pays."
+revue_claude: 2026-12-28
 ---
 ![Image de Libreville](https://upload.wikimedia.org/wikipedia/commons/5/54/Libreville1.jpg)
 
@@ -37,9 +38,7 @@ culture_g_justification: "Capitale du Gabon, Libreville est une connaissance afr
 
 Quelle est la capitale du [[Gabon]], surplombant l'embouchure du [[fleuve Komo]] et fondée en 1849 par des esclaves libérés ?
 
-Dans quelle ville se trouve la [[Pointe Denis]], qui est une célèbre attraction touristique prisée pour ses plages, et qui est également une porte d'entrée vers le parc national de [[l'Akanda]] ?
-
-Quel est le principal port d'entrée du [[Gabon]], qui a été formellement désigné comme capitale après l'indépendance en 1960 ?
+Quelle capitale africaine doit son nom à un village fondé en 1849 avec des esclaves libérés ?
 
 ###### Description
 

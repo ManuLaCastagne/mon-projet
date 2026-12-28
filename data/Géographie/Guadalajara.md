@@ -25,16 +25,15 @@ questions:
  - En 1986, dans quelle ville mexicaine la France élimine-t-elle le Brésil de la Coupe du monde de football à l'issue des tirs au but?
 culture_g_score: 47
 culture_g_justification: "Grande ville mexicaine identifiable par Jalisco, le mariachi et le patrimoine local, mais moins prioritaire que les principales capitales et métropoles mondiales."
+revue_claude: 2026-12-28
 ---
 ![[Carte_Guadalajara.png]]
 
 ###### Questions
 
-Dans quelle ville mexicaine s'est tenue l'[[Exposition internationale]] de 2022 ?
-
 Quelle métropole est la capitale de l'État de [[Jalisco]] au [[Mexique]] ? <!-- score: 3 -->
 
-Quel est le lieu d'origine de la célèbre danse traditionnelle mexicaine connue sous le nom de [[Jarabe tapatío]] ?
+De quelle ville mexicaine, dont les habitants sont appelés tapatíos, le [[jarabe tapatío]] tire-t-il son nom ?
 
 ###### Description
 

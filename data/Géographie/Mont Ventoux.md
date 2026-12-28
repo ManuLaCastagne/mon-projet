@@ -29,7 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Sommet très connu en France grâce au Tour de France, à la Provence et à son surnom de Géant de Provence."
-revue_claude: 2026-12-07
+revue_claude: 2026-12-28
 ---
 ![Image de Mont Ventoux](https://upload.wikimedia.org/wikipedia/commons/e/ea/Ombre_du_Mont_Ventoux_sur_lui_m%C3%AAme.jpg)
 
@@ -38,7 +38,7 @@ revue_claude: 2026-12-07
 
 Quel sommet est surnommé le "Géant de Provence" et culmine à 1912 mètres d'altitude dans le sud-est de la France ? 
 
-Quel lieu a accueilli une étape mythique du [[Tour de France]] pour la première fois en 1951 ?
+Quel sommet de Provence le [[Tour de France]] gravit-il pour la première fois en 1951 ?
 
 ###### Description
 

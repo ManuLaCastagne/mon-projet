@@ -26,7 +26,7 @@ indice_6:
   - découvreur du bacille de la peste à Hong Kong en 1894
 culture_g_score: 71
 culture_g_justification: "Scientifique franco-suisse célèbre pour le bacille de la peste et l’histoire de la médecine coloniale, avec plusieurs angles mais une fréquence modérée."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 
 ###### Questions
@@ -39,6 +39,6 @@ Quel bactériologiste, héros du roman « [[Peste et Choléra]] » de [[Patrick 
 
 ###### Description
 
-Alexandre Yersin, né le 22 septembre 1863 dans le canton de Vaud (Suisse) et mort le 28 février 1943 à Nha Trang, dans l'actuel Viêt Nam, est un médecin, bactériologiste et explorateur franco-suisse, naturalisé français en 1889. Formé à Lausanne, à Marbourg puis à Paris, il rejoint l'[[Institut Pasteur]] grâce à [[Émile Roux]], avec qui il découvre la toxine diphtérique. En 1890, il devient médecin des [[Messageries maritimes]], découvre l'Indochine et l'explore, puis s'engage dans le corps de santé colonial sur les conseils d'[[Albert Calmette]].
+Alexandre Yersin, né le 22 septembre 1863 dans le canton de Vaud (Suisse) et mort le 28 février 1943 à Nha Trang, dans l'actuel Viêt Nam, est un médecin, bactériologiste et explorateur franco-suisse, naturalisé français en 1889. Formé à [[Lausanne]], à Marbourg puis à Paris, il rejoint l'[[Institut Pasteur]] grâce à [[Émile Roux]], avec qui il découvre la toxine diphtérique. En 1890, il devient médecin des [[Messageries maritimes]], découvre l'Indochine et l'explore, puis s'engage dans le corps de santé colonial sur les conseils d'[[Albert Calmette]].
 
-En 1894, à Hong Kong, il isole le bacille de la peste, aujourd'hui nommé Yersinia pestis, puis met au point un sérum antipesteux et crée en 1895 l'[[Institut Pasteur de Nha Trang]]. Il introduit l'hévéa en 1899, est à l'origine de la ville de [[Đà Lạt]] avec [[Paul Doumer]] et fonde en 1902 l'École de médecine de Hanoï. Surnommé « Ong Nam » au Viêt Nam, où il est vénéré, il est le héros du roman « [[Peste et Choléra]] » de [[Patrick Deville]], prix Femina 2012.
+En 1894, à Hong Kong, il isole le bacille de la peste, aujourd'hui nommé Yersinia pestis, puis met au point un sérum antipesteux et crée en 1895 l'[[Institut Pasteur de Nha Trang]]. Il introduit l'hévéa en 1899, est à l'origine de la ville de [[Đà Lạt]] avec [[Paul Doumer]] et fonde en 1902 l'École de médecine de [[Hanoï]]. Surnommé « Ong Nam » au Viêt Nam, où il est vénéré, il est le héros du roman « [[Peste et Choléra]] » de [[Patrick Deville]], prix Femina 2012.

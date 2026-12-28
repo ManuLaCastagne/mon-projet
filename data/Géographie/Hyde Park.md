@@ -28,17 +28,16 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Parc londonien emblématique, régulièrement interrogé pour son histoire royale, l’Exposition de 1851, ses monuments et sa vie culturelle."
+revue_claude: 2026-12-28
 ---
 ![Image de Hyde Park](https://upload.wikimedia.org/wikipedia/commons/4/4d/London_Hyde_Park_riders-20130715-RM-130028.jpg)
 
 ![[Carte_Hyde Park.png]]
 ###### Questions
 
-Quel parc a accueilli la première Exposition universelle, la [[Great Exhibition]], en 1851 ?
+Dans quel parc londonien le [[Crystal Palace]] de [[Joseph Paxton]] accueille-t-il la [[Great Exhibition]] de 1851 ?
 
-Dans quel parc se trouve la [[Serpentine Gallery]], inaugurée en 1970 ?
-
-Quel parc londonien a été le site du premier [[Grand Concert Proms]] en 1895 ? <!-- score: 5 -->
+Dans quel parc londonien se trouve, près de [[Marble Arch]], le Speakers' Corner, où chacun peut prendre la parole en public depuis 1872 ?
 
 ###### Description
 

@@ -29,13 +29,14 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Volcan équatorien célèbre par sa symétrie et son altitude, mais essentiellement mobilisé dans des questions de géographie spécialisée."
+revue_claude: 2026-12-28
 ---
 ![Image de Cotopaxi](https://upload.wikimedia.org/wikipedia/commons/0/07/Cotopaxi_%2837399959476%29.jpg)
 
 ![[Carte_Cotopaxi.png]]
 ###### Questions
 
-Quelle est la montagne équatorienne souvent mentionnée pour sa parfaite symétrie de cône, culminant à 5 897 mètres ? <!-- score: 5 -->
+Quel volcan d'Équateur, au cône presque parfait, culmine à 5 897 mètres ?
 ###### Description
 
 Le [[Cotopaxi]] est l'un des volcans les plus emblématiques d'[[Équateur]], culminant à 5 897 mètres, ce qui en fait l'un des volcans actifs les plus hauts du monde. 

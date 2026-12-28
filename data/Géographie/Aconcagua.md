@@ -29,12 +29,13 @@ pays:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Sommet majeur des Andes et des Seven Summits, utile en géographie et en alpinisme sans être omniprésent."
+revue_claude: 2026-12-28
 ---
 ![Image de Aconcagua](https://upload.wikimedia.org/wikipedia/commons/c/c0/Aconcagua_Provincial_Park_04.jpg)
 
 ###### Questions
 
-Quel est le plus haut sommet de la cordillère des Andes à 6961 m ?
+Quel est le plus haut sommet de la cordillère des Andes, culminant à 6 961 mètres ?
 ###### Description
 
 [[Aconcagua]] est le plus haut sommet du continent sud-américain, culminant à [[6961 mètres]] dans la [[Cordillère des Andes]], en [[Argentine]]. Sa première ascension réussie a été réalisée le [[14 janvier 1897]] par le Suisse [[Matthias Zurbriggen]], marquant une étape importante dans l’histoire de l’alpinisme. Faisant partie des [[Seven Summits]], il est une destination prisée des alpinistes du monde entier et constitue un défi majeur en raison de ses conditions climatiques extrêmes.

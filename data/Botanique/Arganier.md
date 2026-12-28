@@ -15,8 +15,10 @@ indice_6:
   - Huile précieuse cosmétique et culinaire
 culture_g_score: 60
 culture_g_justification: "L’arbre marocain et son huile fournissent plusieurs angles géographiques, économiques et botaniques classiques."
+revue_claude: 2026-12-28
 ---
-![Image de Arganier](https://upload.wikimedia.org/wikipedia/commons/1/10/Argania_spinosa_MHNT.BOT.2010.12.2.jpg)
+![Image de Arganier](https://upload.wikimedia.org/wikipedia/commons/f/fa/Arganier_%281%29.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/10/Argania_spinosa_MHNT.BOT.2010.12.2.jpg -->
 
 ###### Questions
 

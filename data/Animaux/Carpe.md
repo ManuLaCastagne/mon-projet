@@ -17,9 +17,10 @@ questions:
  - En Pologne, quel poisson d'étang pouvant atteindre 1 m de long, fait partie du menu traditionnel de Noël ?
 culture_g_score: 68
 culture_g_justification: "Poisson important pour la pêche, l’aquaculture et la culture japonaise, avec plusieurs repères facilement réutilisables."
-revue_claude: 2026-12-12
+revue_claude: 2026-12-28
 ---
-![Image de Carpe](https://upload.wikimedia.org/wikipedia/commons/f/fd/Carpe_in_2019.jpg)
+![Image de Carpe](https://upload.wikimedia.org/wikipedia/commons/4/49/Plongeur_d%27argent_Tirage_papier_FMISM_2014_-_Fresh_water_-_Nicolas_Barraqu%C3%A9_-_Aout_2014_-_Chamagnieu-carpe_koi_Cyprinus_carpio-3F1.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/fd/Carpe_in_2019.jpg -->
 
 ###### Questions
 

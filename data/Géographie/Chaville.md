@@ -17,7 +17,7 @@ indice_6:
 culture_g_score: 30
 culture_g_justification: "Commune de la banlieue ouest de Paris, connue localement ; sujet de géographie de niche."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

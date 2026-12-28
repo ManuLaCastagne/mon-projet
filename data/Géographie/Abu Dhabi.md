@@ -21,6 +21,7 @@ indice_6:
   - Corniche célèbre
 culture_g_score: 64
 culture_g_justification: Capitale des Émirats arabes unis fréquemment reliée au Louvre, au pétrole, à l'architecture et à la Formule 1.
+revue_claude: 2026-12-28
 ---
 
 ![Image de Abu Dhabi](https://upload.wikimedia.org/wikipedia/commons/9/91/13-08-06-abu-dhabi-airport-16.jpg)
@@ -28,11 +29,9 @@ culture_g_justification: Capitale des Émirats arabes unis fréquemment reliée 
 ![[Carte_Abu Dhabi.png]]
 ###### Questions
 
-Quel est le lieu de la première ouverture du Louvre hors de France en 2017? <!-- score: 4 -->
+Quelle ville accueille en 2017 le premier musée portant le nom du [[musée du Louvre|Louvre]] hors de France ?
 
-Dans quelle ville est située la tour la plus inclinée du monde achevée en 2010, plus que la tour de [[Pise]] ?
-
-J'ai accueilli en 2006 un site de l'université Paris-Sorbonne et en 2017 une antenne du musée du Louvre.
+Dans quelle ville se dresse la Capital Gate, tour inclinée de 18 degrés par rapport à la verticale ?
 
 ###### Description
 

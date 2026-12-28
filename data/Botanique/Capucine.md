@@ -17,8 +17,10 @@ questions:
   - Plante décorant les jardins et les terrasses, je possède des feuilles rondes… Et mes fleurs d'un jaune orangé  peuvent être dégustées en salade.
 culture_g_score: 47
 culture_g_justification: "Plante de jardin et fleur comestible offrant quelques questions de botanique et de cuisine, sans importance générale majeure."
+revue_claude: 2026-12-28
 ---
-![Image de Capucine](https://upload.wikimedia.org/wikipedia/commons/e/e6/Capucine_%281962%29.jpg)
+![Image de Capucine](https://upload.wikimedia.org/wikipedia/commons/8/87/Tropaeolum_majus_2005_G1.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/e6/Capucine_%281962%29.jpg -->
 
 ###### Questions
 

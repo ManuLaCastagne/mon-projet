@@ -24,16 +24,15 @@ indice_6 :
   - Casamance
 culture_g_score: 72
 culture_g_justification: "Pays africain majeur, utile pour Dakar, l'histoire coloniale, la géographie ouest-africaine, Gorée et le rallye Paris-Dakar."
+revue_claude: 2026-12-28
 ---
 ![[Carte_Sénégal.png]]
 
 ###### Questions
 
-Quelle est la première nation d'Afrique subsaharienne à avoir accueilli le [[Forum social mondial]] en [[2001]] ? 
+Quel pays accueille en 1966, à [[Dakar]], le premier [[Festival mondial des arts nègres]] ?
 
-Quel pays africain a accueilli une des premières éditions du [[Festival mondial des arts nègres]] en [[1966]] ? 
-
-Dans quel pays africain le [[Gorée Institute]], un centre de recherche important sur la paix et la démocratie, est-il situé ?
+Dans quel pays se trouve le Gorée Institute, centre de recherche sur la paix et la démocratie installé sur l'île de [[Gorée]] ?
 
 ###### Description
 

@@ -29,17 +29,14 @@ pays:
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Fleuve important du Sud-Ouest français, mais relativement peu fréquent dans les quiz nationaux."
+revue_claude: 2026-12-28
 ---
 ![Image de Adour](https://upload.wikimedia.org/wikipedia/commons/a/a3/Adour_escuymayres.jpg)
 
 ![[Carte_Adour.png]]
 ###### Questions
 
-Quel est le fleuve qui a subi un détournement lors de la construction du canal d'[[Aire]] en 1857 ?
-
-Quel est le nom du fleuve qui traverse le Parc National des [[Pyrénées]] et se jette dans l'océan [[Atlantique]] après un parcours de 335 km ?
-
-Quel fleuve déborde régulièrement à [[Dax]] et a provoqué des inondations notables en 1952 et 2009 ?
+Quel fleuve arrose [[Dax]] et [[Bayonne]] avant de se jeter dans l'océan Atlantique ?
 
 ###### Description
 

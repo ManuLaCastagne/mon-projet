@@ -29,17 +29,16 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale européenne rentable grâce à la Petite Sirène, au Danemark, à son histoire, à son urbanisme et à ses institutions."
+revue_claude: 2026-12-28
 ---
 ![Image de Copenhague](https://upload.wikimedia.org/wikipedia/commons/1/19/Cityscape_and_skyline_by_the_Copenhagen_Lakes%2C_Denmark_-_%2836018109956%29.jpg)
 
 ![[Carte_Copenhague.png]]
 ###### Questions
 
-Quelle [[capitale]] européenne a été élue la ville la plus verte du monde par [[The Sustainable Cities Index]] en 2021 ?
+Dans quelle ville la statue de la Petite Sirène, œuvre d'Edvard Eriksen inspirée du conte d'[[Hans Christian Andersen]], est-elle installée en 1913 ?
 
-Dans quelle ville européenne peut-on admirer la célèbre statue de la [[petite sirène]], créée en 1913 par Edvard Eriksen ? <!-- score: 6 -->
-
-Quelle ville accueille le plus ancien parc d'attractions du monde, [[Dyrehavsbakken]], ouvert en 1583 ?
+Au nord de quelle capitale se trouve Bakken, l'un des plus vieux parcs d'attractions encore en activité, né d'une source découverte en 1583 ?
 
 ###### Description
 

@@ -27,17 +27,16 @@ pays:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande capitale africaine fréquemment reliée au Kenya, aux safaris, à la géopolitique régionale et à l'attentat de 1998."
+revue_claude: 2026-12-28
 ---
 ![Image de Nairobi](https://upload.wikimedia.org/wikipedia/commons/3/33/Gyps_rueppellii_-Nairobi_National_Park%2C_Kenya-8-4c.jpg)
 
 ![[Carte_Nairobi.png]]
 ###### Questions
 
-Quel est le nom de la capitale du pays qui abrite le plus grand bidonville d'[[Afrique]] appelé [[Kibera]] ?
+Dans quelle capitale se trouve [[Kibera]], l'un des plus grands bidonvilles d'Afrique ?
 
-Dans quelle ville a eu lieu l'attentat perpétré contre l'ambassade des [[États-Unis]] le 7 août 1998 ?
-
-Quelle capitale a été choisie comme environnement principal pour le tournage de la série télévisée [[Netflix]] [[La Casa de Papel]] pour son épisode spécial "Money Heist : The Phenomenon" en 2020 ?
+Dans quelle capitale l'ambassade des [[États-Unis]] est-elle frappée par un attentat le 7 août 1998 ?
 
 ###### Description
 

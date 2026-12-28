@@ -26,17 +26,14 @@ questions:
  - De Chaminadour, dont le nom fait allusion à l'une de ses oeuvres.  Ancienne capitale du comté de la Marche, située au pied du signal de Maupuy, je compte environ 14 000 habitants. Ville de la région Nouvelle-Aquitaine, chef-lieu du département de la...
 culture_g_score: 20
 culture_g_justification: "Préfecture de la Creuse très peu connue, dont les possibilités de questions restent principalement administratives et locales."
+revue_claude: 2026-12-28
 ---
 ![Image de Guéret](https://upload.wikimedia.org/wikipedia/commons/3/36/Gu%C3%A9ret_-_Pr%C3%A9fecture_de_la_Creuse.jpg)
 
 ![[Carte_Guéret.png]]
 ###### Questions
 
-Quelle commune française, située dans le département de la [[Creuse]], a accueilli une étape du [[Tour de France]] pour la première fois en 1964 ?
-
-Dans quelle ville les archives départementales de la [[Creuse]] ont-elles été fondées en 1796 ?
-
-Quel chef-lieu de département a été séparé de l'[[Évêché de Limoges]] lors de la création des départements en 1790 ?
+Quelle ville est la préfecture de la [[Creuse]] ?
 
 ###### Description
 

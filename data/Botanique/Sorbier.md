@@ -17,8 +17,10 @@ questions:
   - Mon bois dur est utilisé en tournerie. Mes grappes de fruits rouges orangés fournissent l'édulcorant appelé sorbitol.
 culture_g_score: 47
 culture_g_justification: "Arbre associé aux baies, aux oiseaux et au sorbitol, mais connaissance surtout botanique et forestière."
+revue_claude: 2026-12-28
 ---
-![Image de Sorbier](https://upload.wikimedia.org/wikipedia/commons/b/b0/Vue_de_Sorbier_%28Allier%29.jpg)
+![Image de Sorbier](https://upload.wikimedia.org/wikipedia/commons/5/59/P1270535_Paris_XX_rue_Sorbier_rwk.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b0/Vue_de_Sorbier_%28Allier%29.jpg -->
 
 ###### Questions
 

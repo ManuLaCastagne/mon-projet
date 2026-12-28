@@ -15,8 +15,10 @@ indice_6:
   - Teinture naturelle bleue
 culture_g_score: 48
 culture_g_justification: "La plante tinctoriale relie botanique, histoire des techniques, textile et couleur, mais demeure une connaissance secondaire."
+revue_claude: 2026-12-28
 ---
-![Image de Pastel](https://upload.wikimedia.org/wikipedia/commons/8/84/Haltern_am_See%2C_Lavesum%2C_K%C3%BCnstlerhof%2C_Pastellkreide_--_2021_--_5719.jpg)
+![Image de Pastel](https://upload.wikimedia.org/wikipedia/commons/a/a5/Isatis_tinctoria_Urzet_barwierski_2022-05-22_05.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/84/Haltern_am_See%2C_Lavesum%2C_K%C3%BCnstlerhof%2C_Pastellkreide_--_2021_--_5719.jpg -->
 
 ###### Questions
 

@@ -22,14 +22,15 @@ indice_6:
   - Région d'Auvergne
 culture_g_score: 23
 culture_g_justification: "Saint-Flour est une ville locale peu connue, avec quelques repères patrimoniaux mais une très faible fréquence dans les quiz généralistes."
+revue_claude: 2026-12-28
 ---
 ![[Carte_Saint-Flour.png]]
 
 ###### Questions
 
-Quelle commune du [[Cantal]], en région [[Auvergne-Rhône-Alpes]], est située sur un plateau volcanique et se compose d'une "ville haute" médiévale et d'une "ville basse" ?
+Quelle ville du [[Cantal]], perchée sur un plateau volcanique, se compose d'une ville haute médiévale et d'une ville basse ?
 
-Quelle ville, traversée par la rivière [[Ander]], se trouve approximativement à 100 km au sud de [[Clermont-Ferrand]] ?
+Quelle ville du [[Cantal]] est traversée par l'[[Ander]] ?
 
 ###### Description
 

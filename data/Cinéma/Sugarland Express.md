@@ -28,7 +28,7 @@ pays:
 culture_g_score: 35
 culture_g_justification: "Premier film de cinéma de Steven Spielberg, connu surtout des cinéphiles et des amateurs de sa filmographie, échec commercial à sa sortie."
 creation: cm033
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

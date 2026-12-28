@@ -27,17 +27,14 @@ pays:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Capitale caribéenne intéressante pour l’histoire coloniale et la CARICOM, mais rarement proposée hors des quiz spécialisés."
+revue_claude: 2026-12-28
 ---
 ![Image de Port-d'Espagne](https://upload.wikimedia.org/wikipedia/commons/3/3e/Indications_des_diff%C3%A9rens_chemins_et_d%C3%A9fil%C3%A9s_des_fronti%C3%A8res_de_France_et_d%27Espagne%2C_relatifs_%C3%A0_la_carte_de_Saint-Jean-Pied-de-Port_-_btv1b55007004w_%285_of_8%29.jpg)
 
 ![[Carte_Port-d'Espagne.png]]
 ###### Questions
 
-Dans quelle ville a eu lieu l'explosion de 1963 causée par des paratonnerres en feu qui a ravagé plusieurs pâtés de maisons ?
-
-Quel est le siège politique de la [[Communauté des Caraïbes]] (CARICOM) depuis l'année 1973 ?
-
-Quelle ville, fondée par [[Diego Columbus]] en 1595, est la capitale de la nation insulaire de [[Trinité-et-Tobago]] ?
+Quelle est la capitale de [[Trinité-et-Tobago]] ?
 
 ###### Description
 

@@ -8,6 +8,7 @@ pays:
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Canal français d’intérêt patrimonial mais rarement mobilisé dans les quiz généralistes en dehors d’une question spécialisée."
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

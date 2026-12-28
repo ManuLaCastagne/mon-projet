@@ -30,16 +30,16 @@ identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Métropole canadienne fréquemment mobilisée pour les Jeux olympiques, le Québec, la francophonie et la géographie nord-américaine."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 ---
 ![Image de Montréal](https://upload.wikimedia.org/wikipedia/commons/5/5d/Bas%C3%ADlica_de_Notre-Dame%2C_Montreal%2C_Canad%C3%A1%2C_2017-08-11%2C_DD_20-22_HDR.jpg)
 
 ![[Carte_Montréal.png]]
 ###### Questions
 
-Quelle ville a été la première du Canada à accueillir les [[Jeux Olympiques]] d'été, en 1976 ?
+Quelle ville est la première du Canada à accueillir les [[Jeux olympiques d'été]], en 1976 ?
 
-Dans quelle ville le [[Métro]] a-t-il été inauguré le 14 octobre 1966, douze ans après celui de Toronto ?
+Dans quelle ville le métro est-il inauguré le 14 octobre 1966, douze ans après celui de [[Toronto]] ?
 
 Quelle ville abrite le [[Mont Royal]], qui lui a inspiré son nom, et dont le parc, aménagé par [[Frederick Law Olmsted]], a été inauguré en 1876 ?
 

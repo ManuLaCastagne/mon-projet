@@ -23,9 +23,10 @@ questions:
   - Quelle plante de bord d'étang, pourvue d'un épi de fleur terminal, est notamment représentée par le phragmite et la massette?
 culture_g_score: 63
 culture_g_justification: "Le roseau ouvre des liens avec les zones humides, les matériaux, l'Égypte ancienne et la Bible, malgré certaines confusions avec le papyrus."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
-![Image de Roseau](https://upload.wikimedia.org/wikipedia/commons/e/ec/Roseau%2C_Minnesota_%28circa_1900%29.jpg)
+![Image de Roseau](https://upload.wikimedia.org/wikipedia/commons/1/1e/D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Heubach_--_2019_--_3260.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ec/Roseau%2C_Minnesota_%28circa_1900%29.jpg -->
 
 ###### Questions
 

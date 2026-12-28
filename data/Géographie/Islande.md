@@ -27,16 +27,16 @@ questions:
  - De quel Etat insulaire d'Europe du Nord proviennent les pulls en laine lopapeysa, au motif circulaire jacquard placé à l'encolure?
 culture_g_score: 80
 culture_g_justification: "Pays nordique très identifiable grâce aux volcans, glaciers, particularités politiques et paysages, avec une présence régulière dans les quiz."
-revue_claude: 2026-12-02
+revue_claude: 2026-12-28
 ---
 ![Image de Islande](https://upload.wikimedia.org/wikipedia/commons/9/99/039_Northern_lights_over_M%C3%BDvatn_%28Iceland%29_Photo_by_Giles_Laurent.jpg)
 
 ![[Carte_Islande.png]]
 ###### Questions
 
-Quel pays nordique a été le premier à élire une femme au poste de président en 1980 ? 
+Quel pays élit en 1980 [[Vigdís Finnbogadóttir]], [[première femme]] au monde élue au suffrage universel direct à la tête d'un État ?
 
-Quelle île de l'Atlantique Nord abrite le [[Parc national du Vatnajökull]], le plus grand glacier d'Europe par volume ? <!-- score: 4 -->
+Quelle île de l'Atlantique Nord abrite le [[Vatnajökull]], le plus grand glacier d'Europe par son volume ?
 
 ###### Description
 

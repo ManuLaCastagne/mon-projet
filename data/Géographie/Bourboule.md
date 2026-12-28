@@ -29,17 +29,14 @@ pays:
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "La Bourboule est une station thermale française de notoriété limitée, principalement interrogée dans des questions locales ou touristiques."
+revue_claude: 2026-12-28
 ---
 ![Image de Bourboule](https://upload.wikimedia.org/wikipedia/commons/6/6f/La_Bourboule_pr%C3%A8s_du_terrain_de_foot.JPG)
 
 ![[Carte_Bourboule.png]]
 ###### Questions
 
-Quelle station thermale française a été reconnue pour ses sources riches en [[bicarbonate]] et [[silice]] dès 1875 ?
-
-Dans quelle ville du [[Massif central]] se trouve le parc d'attractions pour enfants, [[Fenestre Aventures]], inauguré en 2008 ?
-
-Quel village a abrité le premier centre médical pédiatrique de France, fondé en 1886 par le docteur [[Léon Petit]] ?
+Quelle station thermale du [[Puy-de-Dôme]] se trouve dans la haute vallée de la [[Dordogne (rivière)|Dordogne]], en aval du Mont-Dore ?
 
 ###### Description
 

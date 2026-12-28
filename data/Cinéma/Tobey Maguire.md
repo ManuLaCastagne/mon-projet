@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 62
 culture_g_justification: "Premier Spider-Man du cinéma moderne, rôle très connu du grand public, mais carrière moins citée en culture générale au-delà de ce personnage."
 creation: cm033
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

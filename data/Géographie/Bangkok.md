@@ -26,17 +26,18 @@ questions:
  - Quelle capitale asiatique, près de l'embouchure de la Chao Phraya, est parcourue de canaux appelés khlongs où stationnent des marchés ?
 culture_g_score: 84
 culture_g_justification: "Capitale mondiale très fréquente, exploitable en géographie, histoire, culture, religion, tourisme et institutions asiatiques."
+revue_claude: 2026-12-28
 ---
 ![Image de Bangkok](https://upload.wikimedia.org/wikipedia/commons/6/6c/Bangkok_-_Rama_VIII_Bridge_at_sunrise_Jan_2024.jpg)
 
 ![[Carte_Bangkok.png]]
 ###### Questions
 
-Quelle est la ville qui a officiellement eu son nom en [[Thaïlandais]] le plus long du monde selon le [[Guinness Book]] des records ?
+Quelle capitale porte, selon le [[Livre Guinness des records]], le nom de ville le plus long au monde dans sa forme cérémonielle thaïe ?
 
-Quelle capitale a accueilli les Jeux Asiatiques quatre fois, la première fois en 1966 et la plus récente en 1998 ?
+Quelle capitale accueille les [[Jeux asiatiques]] à quatre reprises, en 1966, 1970, 1978 et 1998 ?
 
-Dans quelle ville moderne a été établie un marché flottant datant du règne du roi [[Rama IV]] au [[XIXe siècle]] ?
+Quelle ville devient capitale du Siam le 6 avril 1782, date de l'avènement du premier roi de la dynastie Chakri ?
 
 ###### Description
 

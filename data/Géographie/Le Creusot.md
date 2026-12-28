@@ -22,16 +22,15 @@ indice_6:
   - Musée de l'homme et de l'industrie
 culture_g_score: 52
 culture_g_justification: "Ville emblématique de l’industrialisation française et de la métallurgie, mais dont les questions restent surtout historiques et régionales."
+revue_claude: 2026-12-28
 ---
 ![[Carte_Le Creusot.png]]
 
 ###### Questions
 
-Dans quelle ville de [[Bourgogne-Franche-Comté]] se trouve l'ancienne fonderie créée par les frères [[Schneider]] au XIXe siècle?
+Dans quelle ville de [[Saône-et-Loire]] les frères [[Schneider]] développent-ils au XIXe siècle forges et fonderies ?
 
-Quelle ville française, ayant accueilli [[Jules Verne]] en 1867 pour découvrir ses sites industriels, est située en [[Saône-et-Loire]]?
-
-Quelle ville abrite le [[Château de la Verrerie]], un ancien site industriel converti en musée, représentant l'histoire métallurgique de la région?
+Quelle ville abrite le [[château de la Verrerie]], ancienne cristallerie devenue écomusée ?
 
 ###### Description
 

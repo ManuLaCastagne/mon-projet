@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 85
 culture_g_justification: "Personnage majeur de la saga Star Wars, connu bien au-delà des amateurs de science-fiction."
 creation: cm033
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

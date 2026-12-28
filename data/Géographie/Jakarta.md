@@ -29,17 +29,16 @@ pays:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Capitale d’un grand pays asiatique, régulièrement mobilisée par la géographie, la démographie, l’histoire de l’Indonésie et les risques urbains."
+revue_claude: 2026-12-28
 ---
 ![Image de Jakarta](https://upload.wikimedia.org/wikipedia/commons/2/21/Jakarta_old_football.jpg)
 
 ![[Carte_Jakarta.png]]
 ###### Questions
 
-Quelle est la capitale de l'[[Indonésie]] qui a organisé les [[Jeux Asiatiques]] en 2018 ?
+Quelle capitale accueille en 2018, avec Palembang, les [[Jeux asiatiques]] ?
 
-Dans quelle ville se trouve le [[Monas]], le monument national construit pour commémorer la lutte pour l'indépendance indonésienne qui a été achevé en 1975 ?
-
-Quelle ville a connu des inondations majeures en 2020, touchant plus de 400 000 habitants ?
+Dans quelle ville se dresse le [[Monas]], monument national achevé en 1975 en mémoire de la lutte pour l'indépendance indonésienne ?
 
 ###### Description
 

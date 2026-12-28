@@ -25,6 +25,7 @@ questions:
  - Donnée géographique dont le nom,  emprunté au latin, a été employé en ce sens dès 1845, j'ai notamment été mesurée en France dans les années 60 lors de campagnes de gravimétrie. Indiquée sur certains repères de nivellement répartis à travers le pays, je peux être obtenue avec des GPS et suis re...
 culture_g_score: 68
 culture_g_justification: "Notion géographique fondamentale permettant de résoudre de nombreuses questions sur les reliefs, les villes et les records naturels."
+revue_claude: 2026-12-28
 ---
 ![Image de Altitude](https://upload.wikimedia.org/wikipedia/commons/9/9f/Altitude_marker%2C_Lismore.jpg)
 
@@ -32,10 +33,6 @@ culture_g_justification: "Notion géographique fondamentale permettant de résou
 ###### Questions
 
 Quelle caractéristique géographique exprime la hauteur d'une montagne par rapport au niveau de la mer ?
-
-Quel terme géographique décrit la position verticale de [[Lhasa]], la capitale du [[Tibet]], située à environ 3 656 mètres au-dessus du niveau de la mer ?
-
-Quelle mesure indique la différence de hauteur entre le [[Lac Titicaca]], le plus haut lac navigable du monde, et le niveau de la mer ?
 
 ###### Description
 

@@ -26,17 +26,14 @@ questions:
  - Quelle ville du nord de la France a dû son essor à une charte de 1469 l'autorisant à "faire licitement draps de toute laines"?
 culture_g_score: 60
 culture_g_justification: "Roubaix offre des repères sur l’industrie textile, la métropole lilloise et la culture, mais demeure une ville française de second rang dans les quiz."
+revue_claude: 2026-12-28
 ---
 ![Image de Roubaix](https://upload.wikimedia.org/wikipedia/commons/1/17/Roubaix_-_Paris-Roubaix_juniors_%26_Paris-Roubaix%2C_9_avril_2017%2C_arriv%C3%A9e_%28A51%29.JPG)
 
 ![[Carte_Roubaix.png]]
 ###### Questions
 
-Dans quelle ville française a été lancé en 1999 le groupe [[OVH]], aujourd'hui l'une des plus grandes entreprises de cloud computing en Europe ?
-
-Quelle ville du nord de la France a été désignée "Capitale européenne de la Culture" en 2004 en conjonction avec Lille ?
-
-Dans quelle ville a été créé en 1989 le célèbre [[Parcours du cœur]], un événement pour promouvoir la prévention des maladies cardio-vasculaires ? <!-- score: 4 -->
+Dans quelle ville du Nord est fondé en 1999 l'hébergeur [[OVHcloud|OVH]] ?
 
 ###### Description
 

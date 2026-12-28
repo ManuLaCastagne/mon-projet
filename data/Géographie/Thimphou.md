@@ -26,17 +26,16 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Capitale du Bhoutan souvent utilisée dans les questions de capitales atypiques, d'Himalaya et de particularités urbaines."
+revue_claude: 2026-12-28
 ---
 ![Image de Thimphou](https://upload.wikimedia.org/wikipedia/commons/4/47/Thimphu-12-vom_Buddha_Dordenma-2015-gje.jpg)
 
 ![[Carte_Thimphou.png]]
 ###### Questions
 
-Quelle est la capitale du [[Bhoutan]], pays situé dans la chaîne de l'[[Himalaya]], qui n'avait pas de feu de circulation jusqu'en 1999 ?
+Quelle capitale asiatique règle sa circulation sans aucun feu tricolore ?
 
-Dans quelle capitale asiatique se situe le [[Tashichho Dzong]], un monastère-forteresse utilisé pour les réceptions officielles depuis le [[XIIIe siècle]] ?
-
-Quelle ville a été déclarée capitale du Bhoutan en 1961, remplaçant l'ancienne capitale [[Punakha]] ?
+Dans quelle capitale se dresse le [[Tashichho Dzong]], monastère-forteresse du [[Bhoutan]] ?
 
 ###### Description
 

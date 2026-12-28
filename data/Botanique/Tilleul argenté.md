@@ -15,9 +15,10 @@ indice_6:
   - Utilisé pour ses propriétés apaisantes et médicinales
 culture_g_score: 32
 culture_g_justification: "Variété précise de tilleul, surtout pertinente pour une identification botanique ponctuelle."
-revue_claude: 2026-12-07
+revue_claude: 2026-12-28
 ---
-![Image de Tilleul argenté](https://upload.wikimedia.org/wikipedia/commons/6/6b/Tilia_tomentosa_Lipa_srebrzysta_2021-10-02_02.jpg)
+![Image de Tilleul argenté](https://upload.wikimedia.org/wikipedia/commons/1/1e/%D0%A1%D1%80%D0%B5%D0%B1%D1%80%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0_%D0%BB%D0%B8%D0%BF%D0%B0_2.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/6b/Tilia_tomentosa_Lipa_srebrzysta_2021-10-02_02.jpg -->
 
 ###### Questions
 

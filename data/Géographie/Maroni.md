@@ -26,6 +26,7 @@ questions:
  - Dites-moi quel est ce fleuve  qui forme la frontière entre la Guyane et le Suriname ?
 culture_g_score: 43
 culture_g_justification: "Fleuve frontalier important pour la Guyane, mais sujet surtout régional et peu récurrent."
+revue_claude: 2026-12-28
 ---
 ![Image de Maroni](https://upload.wikimedia.org/wikipedia/commons/6/69/Maroni_Fluss_Sonnenaufgang.jpg)
 
@@ -33,10 +34,6 @@ culture_g_justification: "Fleuve frontalier important pour la Guyane, mais sujet
 ###### Questions
 
 Quelle rivière en [[Guyane française]] forme la frontière naturelle avec le [[Suriname]] depuis l'année 1867 ?
-
-Quel est le nom du cours d'eau qui, en 2020, a été le site d'importants débats sur l'extraction d'or en [[Guyane]] ?
-
-Quelle rivière a été cartographiée pour la première fois en 1720 par [[Jean-Baptiste Labat]] et qui est l'un des principaux axes de transport en [[Guyane française]] ?
 
 ###### Description
 

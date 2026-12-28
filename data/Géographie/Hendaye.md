@@ -26,17 +26,16 @@ questions:
  - Commune du sud-ouest de la France, devenue indépendante d'une autre le 20 mai 1654, j'abrite la Villa Mauresque, construite au 19e siècle pour Jules de Polignac qui jouxte la maison de Pierre Loti. Associée au rocher dit des Deux Jumeaux...
 culture_g_score: 40
 culture_g_justification: "Commune frontalière surtout connue pour l’entrevue Hitler-Franco et son patrimoine basque, avec une fréquence quiz limitée."
+revue_claude: 2026-12-28
 ---
 ![Image de Hendaye](https://upload.wikimedia.org/wikipedia/commons/a/ac/Hendaye%26Irun_depuis_Guadalupe_2012.jpg)
 
 ![[Carte_Hendaye.png]]
 ###### Questions
 
-Dans quelle ville française la conférence historique entre [[Francisco Franco]] et [[Adolf Hitler]] a-t-elle eu lieu en 1940?
+Dans quelle ville française [[Francisco Franco]] et [[Adolf Hitler]] se rencontrent-ils le 23 octobre 1940 ?
 
-Quelle commune des [[Pyrénées-Atlantiques]] abrite la célèbre plage fréquentée par les surfeurs, à la frontière avec l'[[Espagne]]?
-
-Dans quelle ville peut-on admirer des villas typiques du style [[néo-basque]], influencées par l'architecte [[Edmond Durandeau]]?
+Quelle commune des [[Pyrénées-Atlantiques]], à l'embouchure de la [[Bidassoa]], fait face à l'Espagne ?
 
 ###### Description
 

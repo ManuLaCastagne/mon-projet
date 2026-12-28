@@ -27,16 +27,13 @@ pays:
 identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Site archéologique romain intéressant mais nettement éclipsé dans les quiz par Pompéi et Herculanum."
+revue_claude: 2026-12-28
 ---
 ![[Carte_Oplontis.png]]
 
 ###### Questions
 
-Quelle ville antique, située près de [[Pompéi]], a été détruite par l'éruption catastrophique du [[Mont Vésuve]] en l'an 79 après J.-C. ?
-
-Quel site archéologique, découvert au XVIIIe siècle, abrite la somptueuse villa dite de [[Poppée]], associée à l'épouse de l'empereur [[Néron]] ?
-
-Quelle localité, héritant son nom d'une plantation de [[vignes]] prospère, était un lieu de villégiature prestigieux pour les riches Romains juste avant sa destruction au Ier siècle ?
+Quel site archéologique proche de [[Pompéi]] abrite la villa dite de [[Poppée]], épouse de l'empereur [[Néron]] ?
 
 ###### Description
 

@@ -26,17 +26,18 @@ questions:
  - Le 11 novembre 191975, après une longue guerre coloniale contre le Portugal, quel Etat d'Afrique australe, dont la capitale est Luanda, accède à l'indépendance en 75 ?
 culture_g_score: 60
 culture_g_justification: "Pays africain important par la colonisation portugaise, l’indépendance, la guerre civile, le pétrole et sa géographie, sans être un marronnier majeur."
+revue_claude: 2026-12-28
 ---
 ![Image de Angola](https://upload.wikimedia.org/wikipedia/commons/e/ef/Angola_carnaval.jpg)
 
 ![[Carte_Angola.png]]
 ###### Questions
 
-Quelle nation d'Afrique du Sud-Ouest a obtenu son indépendance du [[Portugal]] en 1975 ?
+Quel pays, indépendant du [[Portugal]] le 11 novembre 1975, a pour capitale [[Luanda]] ?
 
-Quel pays abrite le spectaculaire système de cascades connu sous le nom de [[Chutes de Kalandula]], situé sur la rivière [[Lucala]] ? <!-- score: 6 -->
+Dans quel pays se trouvent les chutes de [[Kalandula]], sur la rivière Lucala ?
 
-Quel État possède l'une des plus grandes réserves de pétrole de tout le continent africain, situées principalement dans la province de [[Cabinda]] ?
+À quel pays appartient l'enclave de [[Cabinda]], riche en pétrole ?
 
 ###### Description
 

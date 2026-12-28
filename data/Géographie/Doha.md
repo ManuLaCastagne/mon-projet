@@ -27,17 +27,16 @@ pays:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Capitale du Qatar, Doha est utile pour les questions sur le Golfe, le pétrole, les événements sportifs et l’urbanisme contemporain."
+revue_claude: 2026-12-28
 ---
 ![Image de Doha](https://upload.wikimedia.org/wikipedia/commons/3/3a/Doha_MIA_Park_Skyline_View_12.jpg)
 
 ![[Carte_Doha.png]]
 ###### Questions
 
-Quelle ville a été choisie pour accueillir les [[Jeux Asiatiques]] en 2006 ?
+Quelle ville accueille les [[Jeux asiatiques]] en 2006 ?
 
-Dans quelle capitale peut-on trouver la [[Bibliothèque Nationale du Qatar]], inaugurée en 2018 ?
-
-Quelle ville a accueilli le [[premier club de golf]] du [[Moyen-Orient]], ouvert en 1951 ?
+Dans quelle capitale se trouve la [[Bibliothèque nationale du Qatar]], inaugurée en 2018 ?
 
 ###### Description
 

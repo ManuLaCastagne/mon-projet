@@ -23,16 +23,13 @@ indice_6 :
   - Minnehaha Falls
 culture_g_score: 60
 culture_g_justification: "Grande ville américaine liée à la musique, aux arts et au Minnesota, mais moins incontournable que les principales métropoles des États-Unis."
+revue_claude: 2026-12-28
 ---
 ![[Carte_Minneapolis.png]]
 
 ###### Questions
 
-Dans quelle ville américaine a été créé le célèbre réseau social [[Facebook]] en 2004 avant qu'il ne déménage rapidement en [[Géographie/Californie]] ?
-
-Quelle ville des [[États-Unis]] a été la première à instaurer un système complet et intégré de transport en commun léger sur rail, nommé [[Metro Blue Line]], inauguré en 2004 ?
-
-Dans quelle ville a été signé le traité controversé d'annexion par [[St. Paul]] en 1872, qui visait à créer une unique métropole régionale au [[Minnesota]] mais a finalement échoué ?
+Quelle ville du [[Minnesota]] forme avec sa voisine [[Saint Paul (Minnesota)|Saint Paul]] les « villes jumelles » (Twin Cities) ?
 
 ###### Description
 
