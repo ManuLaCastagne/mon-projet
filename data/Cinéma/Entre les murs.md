@@ -29,8 +29,7 @@ culture_g_score: 80
 culture_g_justification: "Palme d’or française particulièrement rentable grâce à Laurent Cantet, François Bégaudeau, l’école et les récompenses internationales."
 revue_claude: 2026-12-14
 ---
-![Image de Entre les murs](https://upload.wikimedia.org/wikipedia/commons/2/20/Entre_les_murs_%282008_film%29_-_logo.png)
-
+![[Pasted image 20261228171431.png]]
 ###### Questions
 
 Quel film réalisé par [[Laurent Cantet]], coécrit avec [[François Bégaudeau]], a remporté la [[Palme d'or]] au [[Festival de Cannes]] 2008 ?
