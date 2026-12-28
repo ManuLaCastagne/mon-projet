@@ -31,8 +31,7 @@ culture_g_score: 48
 culture_g_justification: "Film marquant de Riad Sattouf et de Vincent Lacoste, utile surtout pour le cinéma français contemporain."
 revue_claude: 2026-12-27
 ---
-![Image de Les Beaux Gosses](https://upload.wikimedia.org/wikipedia/commons/b/b9/Les_beaux_gosses.jpg)
-
+![[Pasted image 20261228172357.png]]
 ###### Questions
 
 Quelle comédie de 2009, sélectionnée à la [[Quinzaine des réalisateurs]] du [[Festival de Cannes 2009|Festival de Cannes]], suit deux collégiens de Rennes ?
@@ -43,6 +42,8 @@ Dans quel film [[Vincent Lacoste]], quinze ans, fait-il ses débuts au cinéma d
 
 ###### Description
 
-Le film [[Les Beaux Gosses]], sorti en 2009, est une comédie adolescente française réalisée par [[Riad Sattouf]], véritable chroniqueur des affres de l'adolescence. Ce long-métrage met en scène [[Vincent Lacoste]] et [[Anthony Sonigo]] dans les rôles respectifs d'Hervé et de Camel, deux collégiens cherchant désespérément à trouver l'amour.
+Le film [[Les Beaux Gosses]], sorti en 2009, est une comédie adolescente française réalisée par [[Riad Sattouf]], véritable chroniqueur des affres de l'adolescence. 
 
-Les personnages secondaires, interprétés notamment par [[Alice Trémolière]] et [[Noémie Lvovsky]], enrichissent l'univers comique et touchant du film. Le succès des "Beaux Gosses" lui a valu le [[César du Meilleur Premier Film]] lors de la 35e cérémonie des César en 2010, marquant une jolie reconnaissance pour le monde du cinéma français.
+Ce long-métrage met en scène [[Vincent Lacoste]] et [[Anthony Sonigo]] dans les rôles respectifs d'Hervé et de Camel, deux collégiens cherchant désespérément à trouver l'amour.
+
+Les personnages secondaires, interprétés notamment par [[Alice Trémolière]] et [[Noémie Lvovsky]], enrichissent l'univers comique et touchant du film. 

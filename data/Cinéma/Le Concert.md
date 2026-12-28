@@ -33,16 +33,17 @@ culture_g_score: 35
 culture_g_justification: "Le concert cinéma relie musique et projection, mais reste un concept culturel assez marginal dans les quiz généralistes."
 revue_claude: 2026-12-27
 ---
-![Image de Le Concert](https://upload.wikimedia.org/wikipedia/commons/f/f0/Photo_-_Festival_de_Cornouaille_2012_-_Graeme_Allwright_en_concert_le_28_juillet_-_003.jpg)
-
+![[Pasted image 20261228172006.png]]
 ###### Questions
 
 Dans quel film de 2009 [[François Berléand]] joue-t-il le directeur du [[Théâtre du Châtelet]] ?
 
 Dans quel film Andreï Filipov, licencié pour avoir refusé de se séparer de ses musiciens juifs, veut-il rejouer [[Piotr Ilitch Tchaïkovski|Tchaïkovski]] trente ans plus tard ?
 
-Dans quel film de [[Radu Mihaileanu]] un ancien chef d'orchestre du Bolchoï, devenu homme de ménage, intercepte-t-il un fax ?
+Dans quel film de [[Radu Mihaileanu]] un ancien chef d'orchestre du Bolchoï, devenu homme de ménage, intercepte-t-il un fax alors que [[Mélanie Laurent]] interprète une soliste de violon ?
 
 ###### Description
 
-Le concept de [[Concert Cinéma]] mélange l'art visuel et la musique live, offrant une expérience immersive où un orchestre interprète la bande-son pendant la projection d'un film. Ce type de spectacle a gagné en popularité dans les années 2010, avec des représentations mémorables telles que celles de [[Star Wars]] et [[Harry Potter]], attirant des fans de tous âges. En 2013, le célèbre film [[Le Seigneur des Anneaux : La Communauté de l'Anneau]] a été projeté au [[Royal Albert Hall]] de [[Londres]], accompagné par l'orchestre du [[London Philharmonic Orchestra]]. Ces événements sont souvent organisés dans des lieux prestigieux, renforçant l'attrait culturel et artistique de chaque performance.
+Sous l'ère [[Brejnev]], Andreï Filipov dirigeait l'Orchestre du [[Bolchoï]] avant d'être destitué pour avoir refusé de se séparer de ses musiciens juifs. 
+
+Trente ans plus tard, devenu homme de ménage au théâtre, il intercepte un fax invitant le Bolchoï au Théâtre du [[Châtelet]] à Paris. 

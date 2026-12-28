@@ -29,8 +29,7 @@ culture_g_score: 68
 culture_g_justification: "Film culte de David Lynch et Palme d'or, exploitable par ses acteurs, son réalisateur et son esthétique, mais plutôt cinéphile."
 revue_claude: 2026-12-15
 ---
-![Image de Sailor et Lula](https://upload.wikimedia.org/wikipedia/commons/3/3f/Wild_At_Heart_%2852820104074%29.jpg)
-
+![[Pasted image 20261228172704.png]]
 ###### Questions
 
 Quel film de [[David Lynch]] avec [[Nicolas Cage]] et [[Laura Dern]] raconte la cavale d'un couple et obtient la [[Palme d'or]] à Cannes ?

@@ -29,8 +29,7 @@ culture_g_score: 60
 culture_g_justification: "Comédie française bien établie, régulièrement mobilisable autour d'Étienne Chatiliez, de Tsilla Chelton et des César."
 revue_claude: 2026-12-27
 ---
-![Image de Tatie Danielle](https://upload.wikimedia.org/wikipedia/commons/b/b1/Tombeau_de_Tsilla_Chelton_%28Tatie_Danielle%29.jpg)
-
+![[Pasted image 20261228172740.png]]
 ###### Questions
 
 Dans quelle comédie dramatique française de 1990 réalisée par [[Étienne Chatiliez]], une vieille dame acariâtre et manipulatrice joue-t-elle des mauvais tours à son entourage ?

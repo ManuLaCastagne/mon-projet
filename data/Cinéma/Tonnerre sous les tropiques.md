@@ -30,8 +30,7 @@ culture_g_score: 64
 culture_g_justification: Comédie populaire liée à Ben Stiller, Robert Downey Jr., Tom Cruise et à la satire d'Hollywood, mais pas incontournable.
 revue_claude: 2026-12-16
 ---
-![Image de Tonnerre sous les tropiques](https://upload.wikimedia.org/wikipedia/commons/6/64/BenStillerTropicThunderPendleton.jpg)
-
+![[Pasted image 20261228171831.png]]
 ###### Questions
 
 Dans quel film de 2008 [[Robert Downey Jr.]] joue-t-il Kirk Lazarus, un acteur australien qui s'immerge dans un rôle de soldat noir américain ?
@@ -42,4 +41,10 @@ Quelle comédie de 2008 sur un tournage dans la jungle a été en partie filmée
 
 ###### Description
 
-[[Tonnerre sous les tropiques]] est un film de comédie satirique réalisé par [[Ben Stiller]] et sorti en 2008. L'histoire suit un groupe d'acteurs, dont [[Tugg Speedman]] interprété par [[Ben Stiller]], qui se retrouvent plongés dans une véritable zone de guerre lors du tournage d'un film au [[Viêt Nam]]. Le casting comprend également des acteurs célèbres comme [[Robert Downey Jr.]], qui joue [[Kirk Lazarus]], un acteur australien utilisant une technique controversée pour incarner un personnage afro-américain, rôle pour lequel il a été nominé aux Oscars en 2009. La bande originale du film inclut des titres de [[The Crystal Method]] et [[The Temptations]], ajoutant à l'ambiance décalée du long-métrage.
+[[Tonnerre sous les tropiques]] est un film de comédie satirique réalisé par [[Ben Stiller]] et sorti en 2008. 
+
+L'histoire suit un groupe d'acteurs, dont [[Tugg Speedman]] interprété par [[Ben Stiller]], qui se retrouvent plongés dans une véritable zone de guerre lors du tournage d'un film au [[Viêt Nam]]. 
+
+Le casting comprend également des acteurs célèbres comme [[Robert Downey Jr.]], qui joue [[Kirk Lazarus]], un acteur australien utilisant une technique controversée pour incarner un personnage afro-américain, rôle pour lequel il a été nominé aux Oscars en 2009. 
+
+La bande originale du film inclut des titres de [[The Crystal Method]] et [[The Temptations]], ajoutant à l'ambiance décalée du long-métrage.
