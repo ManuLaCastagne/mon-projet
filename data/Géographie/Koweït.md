@@ -24,6 +24,7 @@ indice_6 :
   - Guerre du Golfe
 culture_g_score: 68
 culture_g_justification: "État pétrolier du Golfe marqué par l’invasion irakienne et une histoire politique notable, le Koweït est une connaissance géopolitique classique."
+revue_claude: 2026-12-28
 ---
 
 ![Image de Koweït](https://upload.wikimedia.org/wikipedia/commons/4/41/KWT_orthographic.svg)
@@ -31,11 +32,9 @@ culture_g_justification: "État pétrolier du Golfe marqué par l’invasion ira
 ![[Carte_Koweït.png]]
 ###### Questions
 
-Quelle est la capitale du pays où a eu lieu l'incendie tragique de l'hôtel [[Al-Mansour]], qui a causé la mort de 55 personnes en 1979 ? <!-- score: 4 -->
+Quel émirat du golfe Persique accorde en mai 2005 le droit de vote aux femmes ?
 
-Dans quel État de la [[péninsule Arabique]] les premières élections législatives avec droit de vote pour les femmes ont-elles eu lieu en 2005 ?
-
-Quel pays, fondé en 1961 après son indépendance de la [[Grande-Bretagne]], possède environ 10 % des réserves mondiales prouvées de [[Pétrole]] ?
+Quel émirat du golfe Persique, devenu indépendant du Royaume-Uni en 1961, est envahi par l'Irak en 1990 ?
 
 ###### Description
 

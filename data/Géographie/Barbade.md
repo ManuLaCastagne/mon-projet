@@ -24,17 +24,16 @@ questions:
  - Quel Etat de 431 km2, situé dans les petites Antilles, a pour capitale la ville de Bridgetown?
 culture_g_score: 60
 culture_g_justification: "État caribéen identifiable par son indépendance, Bridgetown, le cricket et son passage récent à la république."
+revue_claude: 2026-12-28
 ---
 ![Image de Barbade](https://upload.wikimedia.org/wikipedia/commons/0/03/Bar_in_Bristol.jpg)
 
 ![[Carte_Barbade.png]]
 ###### Questions
 
-Quelle ancienne colonie de la [[Couronne britannique]] a accédé à l'indépendance le 30 novembre 1966 ?
+Quelle île des Caraïbes, colonie britannique, accède à l'indépendance le 30 novembre 1966 ?
 
 Quel pays insulaire des [[Caraïbes]] est devenu une république avec l'abolition de la monarchie le 30 novembre 2021 ?
-
-Quel est le seul pays à avoir accueilli la [[Conférence des Nations Unies sur le commerce et le développement]] (CNUCED) en 1994, symbolisant son développement économique dans la région caribéenne ?
 
 ###### Description
 

@@ -26,6 +26,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Deuxième ville de Lituanie et ancienne capitale provisoire, utile dans quelques questions baltes mais peu incontournable."
+revue_claude: 2026-12-28
 ---
 ![Image de Kaunas](https://upload.wikimedia.org/wikipedia/commons/5/5e/Vytautas_the_Great_Bridge_from_hill%2C_Kaunas%2C_Lithuania_-_Diliff.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Deuxième ville de Lituanie et ancienne capitale provi
 
 Quel nom d'une ville de Lituanie, arrosé par le [[Niémen]], fait songer, lorsqu'il est mal prononcé en français, à une insulte?
 
-Quelle ville de Lituanie possède le plus grand port fluvial des pays baltes ?
+Quelle ville de Lituanie, sur le [[Niémen]], est le plus important port fluvial des pays baltes ?
 
-Quelle ville de [[Lituanie]] a été temporairement la capitale du pays de 1920 à 1940 pendant que [[Vilnius]] était sous contrôle polonais ?
+Quelle ville est la capitale de la Lituanie de 1920 à 1940, quand [[Vilnius]] appartient à la Pologne ?
 
 ###### Description
 

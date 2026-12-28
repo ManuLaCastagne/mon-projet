@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitale du Nigeria régulièrement questionnée dans les thèmes des capitales, de l'Afrique et de la politique contemporaine."
+revue_claude: 2026-12-28
 ---
 ![Image de Abuja](https://upload.wikimedia.org/wikipedia/commons/d/d5/Abuja_city_gate.jpg)
 
@@ -37,9 +38,7 @@ culture_g_justification: "Capitale du Nigeria régulièrement questionnée dans 
 
 Quelle ville a remplacé [[Lagos]] comme capitale fédérale du [[Nigeria]] en 1991 ?
 
-Dans quelle ville africaine se trouve le majestueux bâtiment du [[Nigerian National Mosque]] ?
-
-Quelle capitale africaine a été conçue par le planificateur de villes japonais [[Kenzo Tange]] dans les années 1980 ?
+Dans quelle capitale africaine se trouve la mosquée nationale du [[Nigeria]] ?
 
 ###### Description
 

@@ -24,17 +24,18 @@ indice_6 :
   - Avenue Habib Bourguiba
 culture_g_score: 71
 culture_g_justification: "Tunis est une capitale historique du Maghreb, exploitable en histoire, géographie, civilisation islamique et politique contemporaine."
+revue_claude: 2026-12-28
 ---
 ![Image de Tunis](https://upload.wikimedia.org/wikipedia/commons/2/2c/Super_moon_over_Medina_of_Tunis.jpg)
 
 ![[Carte_Tunis.png]]
 ###### Questions
 
-Quelle ville a accueilli le [[Sommet de la Ligue arabe]] en 1979 marquant le retour de l'[[Organisation de libération de la Palestine]] au sein de la ligue ?
+Quelle ville accueille de 1979 à 1990 le siège de la [[Ligue arabe]], après les [[accords de Camp David]] signés par l'Égypte ?
 
-Quelle capitale d'Afrique du Nord a été la première à accueillir un [[Festival international du Film]] en 1966 qui célébrait les cinémas d'Afrique et du Moyen-Orient ?
+Dans quelle capitale sont créées en 1966 les [[Journées cinématographiques de Carthage]], festival des cinémas arabes et africains ?
 
-Dans quelle ville se trouve l'[[Université Zitouna]], l'une des plus anciennes institutions éducatives au monde, établie en [[737]] ?
+Dans quelle ville se trouve la [[mosquée Zitouna]], dont le lieu de prière est réaffecté par Hassan Ibn Numan en 698 ?
 
 ###### Description
 

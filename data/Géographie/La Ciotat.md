@@ -23,17 +23,18 @@ indice_6:
   - Train de l'Escalette
 culture_g_score: 60
 culture_g_justification: "Connue pour l’Eden Théâtre et les projections des frères Lumière, La Ciotat constitue une bonne connaissance française mais assez spécialisée."
+revue_claude: 2026-12-28
 ---
 ![Image de La Ciotat](https://upload.wikimedia.org/wikipedia/commons/7/7c/La_Ciotat_Plan_1830.png)
 
 ![[Carte_La Ciotat.png]]
 ###### Questions
 
-Dans quelle ville française, en 1895, a été projeté le premier film public des [[frères Lumière]], intitulé « L'Arrivée d'un train en gare » ?
+Dans la gare de quelle ville les [[frères Lumière]] tournent-ils « L'Arrivée d'un train », l'un des premiers films de l'histoire ?
 
-Quelle commune des [[Bouches-du-Rhône]] abrite une des plus anciennes salles de cinéma du monde, l'[[Eden Théâtre]], inaugurée en 1889 lié aux débuts des frères Lumière ?
+Quelle commune des [[Bouches-du-Rhône]] possède l'[[Eden Théâtre]], ouvert en 1889, l'une des plus anciennes salles de cinéma du monde ?
 
-Quelle ville revendique l'invention de la [[pétanque]], attribuée en 1907 à Jules Hugues dit « Lenoir » ?
+Quelle ville revendique l'invention de la [[pétanque]], en 1907 ?
 
 ###### Description
 

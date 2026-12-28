@@ -31,18 +31,18 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Deuxième ville de Suède, pertinente pour le port, l’industrie, la technologie et la culture scandinave, sans être incontournable."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 ---
 ![Image de Goteborg](https://upload.wikimedia.org/wikipedia/commons/f/f1/G%C3%B6teborgs_domkyrka_%28Gothenburg_Cathedral%29%2C_Gothenburg%2C_Sweden_-_20100924.jpg)
 
 ![[Carte_Goteborg.png]]
 ###### Questions
 
-Quelle ville de la côte ouest suédoise, fondée en [[1621]] par [[Gustave II Adolphe]], abrite le plus grand port de Scandinavie ?
+Quelle ville de la côte ouest suédoise, dotée d'une charte en 1621 par [[Gustave II Adolphe]], possède le plus grand port de Scandinavie ?
 
-Quelle ville de [[Suède]] abrite l'[[Université de technologie Chalmers]], une institution scientifique et technologique de renom fondée en 1829 ?
+Quelle ville suédoise abrite l'[[université de technologie Chalmers]], fondée en 1829 ?
 
-Dans quelle ville suédoise a été fondé en [[1927]] le constructeur automobile [[Volvo]] ?
+Dans quelle ville suédoise naît en 1927 le constructeur automobile [[Volvo]] ?
 
 ###### Description
 

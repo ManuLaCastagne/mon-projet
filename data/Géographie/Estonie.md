@@ -26,17 +26,16 @@ questions:
  - Quel pays, constituant le plus septentrional des Etats Baltes, est bordé au nord par le golfe de Finlande ?
 culture_g_score: 63
 culture_g_justification: "Pays balte régulièrement interrogé pour son histoire, Tallinn, sa culture numérique et ses relations avec la Russie."
+revue_claude: 2026-12-28
 ---
 ![Image de Estonie](https://upload.wikimedia.org/wikipedia/commons/7/75/M%C3%A4nnikj%C3%A4rve_raba_tornist.jpg)
 
 ![[Carte_Estonie.png]]
 ###### Questions
 
-Quel pays a été le premier à organiser des élections législatives en ligne en 2005 ?
+Quel pays est en 2005 le premier au monde à instaurer le vote par Internet aux élections ?
 
-Quel pays possède plus de 2,000 îles, avec la plus grande d'entre elles étant [[Saaremaa]] ?
-
-Quel pays a été le premier au monde à déclarer l'accès à [[Internet]] comme un droit humain en 2000 ?
+Quel pays balte compte plus de 2 000 îles, dont la plus grande est [[Saaremaa]] ?
 
 ###### Description
 

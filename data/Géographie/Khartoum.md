@@ -26,15 +26,15 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitale du Soudan connue pour la confluence des deux Nil et quelques épisodes de l’histoire coloniale et contemporaine."
+revue_claude: 2026-12-28
 ---
 ![Image de Khartoum](https://upload.wikimedia.org/wikipedia/commons/b/b2/Sunset_Khartoum.jpg)
 
 ![[Carte_Khartoum.png]]
 ###### Questions
 
-Quelle ville d'Afrique, capitale du Soudan, se trouve au confluent du Nil blanc et du Nil bleu ?
+Quelle capitale africaine se trouve au confluent du [[Nil Blanc]] et du [[Nil Bleu]] ?
 
-Dans quelle capitale d'[[Afrique]] la rébellion de 1976 menée par le [[Front démocratique révolutionnaire du peuple]] a-t-elle eu lieu ? <!-- score: 4 -->
 ###### Description
 
 [[Khartoum]], la capitale du [[Soudan]], est située à la confluence des [[fleuves Nil Blanc]] et [[Nil Bleu]], où elle forme le célèbre [[Nil]]. 

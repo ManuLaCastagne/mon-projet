@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Capitale du Ghana associée à l'indépendance africaine, à Kwame Nkrumah et à la géographie ouest-africaine."
+revue_claude: 2026-12-28
 ---
 
 ![Image de Accra](https://upload.wikimedia.org/wikipedia/commons/7/7b/Central_accra-2.jpg)
@@ -34,11 +35,9 @@ culture_g_justification: "Capitale du Ghana associée à l'indépendance africai
 ![[Carte_Accra.png]]
 ###### Questions
 
-Dans quelle ville, en 1957, a eu lieu la cérémonie d'indépendance du [[Ghana]], marquant la fin de la colonisation britannique ? <!-- score: 8 -->
+Dans quelle ville l'indépendance du [[Ghana]] est-elle proclamée en 1957 ?
 
-Quelle capitale africaine est située exactement à 5,56 degrés de latitude nord et 0,20 degrés de longitude ouest, faisant d'elle une des rares capitales située sur le [[Méridien de Greenwich]] ?
-
-Quel est le nom de la ville où le [[Kwame Nkrumah Mausoleum]], un monument en l'honneur du premier président du [[Ghana]], est situé depuis son inauguration en 1992 ?
+Dans quelle ville se trouve le mausolée de [[Kwame Nkrumah]], premier président du [[Ghana]], inauguré en 1992 ?
 
 ###### Description
 
