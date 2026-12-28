@@ -29,8 +29,7 @@ culture_g_score: 60
 culture_g_justification: "Thriller connu grâce à Hannibal Lecter et Thomas Harris, mais nettement moins incontournable que Le Silence des agneaux."
 revue_claude: 2026-12-16
 ---
-![Image de Dragon rouge (film)](https://upload.wikimedia.org/wikipedia/commons/5/51/Red_Dragon_scuplture_during_River_Lee_flooding%2C_October_2023.jpg)
-
+![[Pasted image 20261228161007.png]]
 ###### Questions
 
 Dans quel film de [[Brett Ratner]] sorti en 2002 retrouve-t-on [[Edward Norton]] dans le rôle d'un enquêteur du [[FBI]] ?

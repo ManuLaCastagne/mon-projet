@@ -32,16 +32,17 @@ culture_g_score: 40
 culture_g_justification: "Comédie dramatique française dotée d’un casting notable et d’un César, mais à la fréquence de quiz limitée."
 revue_claude: 2026-12-16
 ---
-![Image de Embrassez qui vous voudrez](https://upload.wikimedia.org/wikipedia/commons/8/86/Embrassez_qui_vous_voudrez.JPG)
-
+![[Pasted image 20261228161108.png]]
 ###### Questions
 
-Quel film réalisé en 2002 par [[Michel Blanc]] a réuni des acteurs comme [[Charlotte Rampling]], [[Carole Bouquet]] et [[Jacques Dutronc]] dans une comédie dramatique française basée sur un roman de [[Joseph Connolly]] ?
+Quel film réalisé en 2002 par [[Michel Blanc]] a réuni des acteurs comme [[Charlotte Rampling]], [[Carole Bouquet]] et [[Jacques Dutronc]] ?
 
 Quel film de [[Michel Blanc]] a pour suite ''[[Voyez comme on danse (film)|Voyez comme on danse]]'', seize ans plus tard ?
 
-Quel film de 2002 se déroule en grande partie au palace [[Westminster]] du [[Le Touquet-Paris-Plage|Touquet]] ?
+Quel film de 2002 se déroule en grande partie au palace [[Westminster]] du [[Le Touquet-Paris-Plage|Touquet]] dans une comédie dramatique française basée sur un roman de [[Joseph Connolly]] ?
 
 ###### Description
 
-[[Embrassez qui vous voudrez]] est un film français réalisé par [[Michel Blanc]], sorti en 2002. Le long métrage est une adaptation du roman "Vacances anglaises" de la romancière britannique [[Joseph Connolly]], publié en 1994. Le film met en scène un casting remarquable comprenant [[Charlotte Rampling]], [[Jacques Dutronc]], et [[Carole Bouquet]], qui explorent avec humour et émotion les complexités des relations humaines. Avec une musique composée par [[Benoît Lestang]], ce film a obtenu le César du meilleur scénario en 2003, mettant ainsi en valeur le talent narratif de [[Michel Blanc]].
+[[Embrassez qui vous voudrez]] est un film français réalisé par [[Michel Blanc]], sorti en 2002. Le long métrage est une adaptation du roman "Vacances anglaises" de la romancière britannique [[Joseph Connolly]], publié en 1994. 
+
+Le film met en scène un casting remarquable comprenant [[Charlotte Rampling]], [[Jacques Dutronc]], et [[Carole Bouquet]], qui explorent avec humour et émotion les complexités des relations humaines. Avec une musique composée par [[Benoît Lestang]], ce film a obtenu le César du meilleur scénario en 2003, mettant ainsi en valeur le talent narratif de [[Michel Blanc]].
