@@ -30,14 +30,15 @@ metier:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Compositeur central de la variété française, régulièrement associé à France Gall, Starmania, ses tubes et l’histoire de la chanson des années 1970-1980."
+revue_claude: 2026-12-28
 ---
 ![Image de Michel Berger](https://upload.wikimedia.org/wikipedia/commons/3/38/Michel_Berger.jpg)
 
 ###### Questions
 
-Quel auteur-compositeur-interprète français a collaboré avec [[France Gall]] pour créer le célèbre album [[Double Jeu]] en 1992 ?
+Quel chanteur enregistre en duo avec [[France Gall]] l'album « [[Double Jeu]] », sorti en juin 1992 ?
 
-Quel artiste a écrit la chanson [[Le Paradis blanc]], l'une de ses œuvres emblématiques, qui est sortie en 1990 ?
+Quel chanteur écrit, compose et interprète « [[Le Paradis blanc]] », paru en 1990 sur l'album « Ça ne tient pas debout » ?
 
 Qui a composé la musique de la comédie musicale à succès [[Starmania]], dont la première version a été présentée en 1979 ?
 

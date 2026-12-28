@@ -27,13 +27,13 @@ metier:
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: Vivaldi est un compositeur baroque incontournable, très fréquemment associé aux Quatre Saisons, au concerto et à Venise.
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 ---
 ![Image de Antonio Vivaldi](https://upload.wikimedia.org/wikipedia/commons/0/0f/Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga)
 
 ###### Questions
 
-Quel compositeur aussi appelé le "[[prêtre roux]]" enseigna la musique aux orphelines de l'Ospedale della Pietà de [[Venise]] ?
+Quel compositeur est engagé en août 1703 comme maître de violon à l'Ospedale della Pietà de [[Venise]], orphelinat et conservatoire ?
 
 Quel compositeur baroque, ordonné prêtre en 1703, était surnommé « il Prete rosso » en raison de sa chevelure ?
 

@@ -29,16 +29,17 @@ metier:
 identite: a_verifier
 culture_g_score: 91
 culture_g_justification: "Aretha Franklin est une figure fondamentale de la soul et de la musique populaire, exploitable par ses chansons, records, distinctions et engagements."
+revue_claude: 2026-12-28
 ---
 ![Image de Aretha Franklin](https://upload.wikimedia.org/wikipedia/commons/5/51/Aretha_Franklin_-_Marco_Zeno_-_Montreux_01.jpg)
 
 ###### Questions
 
-Quel est le nom de l'artiste devenue la [[première femme]] à être intronisée au [[Rock and Roll Hall of Fame]] en 1987 ?
+Quelle chanteuse devient en 1987 la [[première femme]] intronisée au [[Rock and Roll Hall of Fame]] ?
 
-Qui a interprété l'hymne national américain lors de l'investiture présidentielle de [[Barack Obama]] en 2009 ?
+Quelle chanteuse interprète « [[My Country, 'Tis of Thee]] » lors de l'investiture de [[Barack Obama]], le 20 janvier 2009 ?
 
-Quelle chanteuse a remporté son premier [[Grammy Award]] pour la meilleure performance vocale féminine en 1968 pour "(You Make Me Feel Like) A Natural Woman" ?
+Quelle chanteuse remporte en 1968 ses deux premiers [[Grammy Award|Grammy Awards]] avec sa reprise de « Respect » d'[[Otis Redding]] ?
 
 ###### Description
 

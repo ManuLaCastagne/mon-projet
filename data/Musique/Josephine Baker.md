@@ -24,7 +24,7 @@ questions:
   - Dans les années 20, quelle artiste de music-hall originaire du Missouri apparaissait sur scène avec une ceinture de bananes autour des hanches?
 culture_g_score: 92
 culture_g_justification: Figure mondiale et francophone exceptionnelle, à la fois artiste, résistante, personnalité antiraciste et symbole culturel du XXe siècle.
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 ---
 ![Image de Josephine Baker](https://upload.wikimedia.org/wikipedia/commons/5/59/Jos%C3%A9phine_Baker_par_Jean_Chassaing.jpg)
 
@@ -36,7 +36,7 @@ Dans les années 20, quelle artiste de music-hall originaire du Missouri apparai
 
 Quelle artiste est entrée au [[Panthéon]] le 30 novembre 2021, [[première femme]] noire à y être honorée ?
 
-Qui a acheté le [[château des Milandes]] en [[Dordogne]] pour y réunir ses 12 enfants adoptifs aux quatre coins du monde, sa "tribu Arc-en-ciel" ?
+Quelle artiste élève au [[château des Milandes]], en [[Dordogne]], les douze enfants adoptés qu'elle appelle sa « tribu arc-en-ciel » ?
 ###### Description
 
 [[Joséphine Baker]] était une chanteuse, danseuse et actrice franco-américaine qui a marqué l'histoire de la musique et du spectacle au XXe siècle. 

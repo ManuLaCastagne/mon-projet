@@ -24,14 +24,14 @@ questions:
  - Chanson enregistrée en anglais le 8 juillet 1962 par un artiste de 21 ans,  je suis constituée de 3 strophes de 8 vers. Célèbre plaidoyer folk pour la paix, je pose une série de questions dont la réponse constitue le refrain.
 culture_g_score: 84
 culture_g_justification: "Chanson emblématique de Bob Dylan, liée à la musique folk, aux droits civiques, aux reprises et à la contestation."
+revue_claude: 2026-12-28
 ---
-
 
 ![Image de Blowing in the wind](https://upload.wikimedia.org/wikipedia/commons/5/56/The_flag_of_Spain_blowing_in_the_wind_-_Holmstad.jpg)
 
 ###### Questions
 
-Quel morceau figure sur l'album [[The Freewheelin' Bob Dylan]], sorti en 1963, et est souvent reconnu pour sa structure de questions-réponses philosophiques et rhétoriques sur la paix, la liberté et la condition humaine ? <!-- score: 4 -->
+Quelle chanson pacifiste de [[Bob Dylan]], écrite en avril 1962, paraît en 1963 sur l'album « [[The Freewheelin' Bob Dylan]] » ?
 ###### Description
 
 La chanson "[[Blowing in the Wind]]", écrite par [[Bob Dylan]] et parue en 1963, est devenue rapidement un hymne du mouvement pour les droits civiques aux [[États-Unis]]. 

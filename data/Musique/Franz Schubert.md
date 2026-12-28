@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Compositeur romantique central, particulièrement rentable grâce aux lieder, à la Symphonie inachevée, à La Truite et à sa mort précoce."
+revue_claude: 2026-12-28
 ---
 ![Image de Franz Schubert](https://upload.wikimedia.org/wikipedia/commons/3/3e/Franz_Schubert_-_Octet_-_5._Menuetto.ogg)
 
 ###### Questions
 
-Dans quel compositeur romantique autrichien, mort à seulement 31 ans en 1828, trouve-t-on l'auteur d'une symphonie inachevée restée en deux mouvements seulement ? 
+Quel compositeur autrichien, mort à 31 ans en 1828, laisse en deux mouvements sa symphonie en si mineur, dite « Inachevée » ?
 
-Quel compositeur a écrit plus de 600 [[lieder]], dont "[[La Truite]]" en 1817, et qui a permis de largement développer ce genre musical au cours de sa carrière ?
+Quel compositeur écrit en 1817 le lied « [[La Truite]] », dont il reprend le thème dans un quintette pour piano et cordes ?
 
-Quel musicien s'est illustré à l'époque romantique en composant une messe ([[Messe allemande]]) et dix symphonies, dont sept sont entièrement achevées, avant de décéder subitement à Vienne ?
+Quel compositeur met en musique à dix-huit ans, en 1815, le poème « Le Roi des aulnes » de [[Johann Wolfgang von Goethe|Goethe]] ?
 
 ###### Description
 
