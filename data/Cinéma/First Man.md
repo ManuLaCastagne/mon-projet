@@ -1,4 +1,6 @@
 ---
+aliases:
+  - First man
 tags: 
   - Cinéma
   - États-Unis
@@ -26,7 +28,7 @@ culture_g_score: 60
 culture_g_justification: "Biopic récent reliant cinéma et conquête spatiale, mais généralement moins fréquent que les sujets consacrés directement à Apollo 11 ou Armstrong."
 revue_claude: 2026-12-16
 ---
-![Image de First man](https://upload.wikimedia.org/wikipedia/commons/8/80/Exposure_%28%27De_hurkende_man%27%29_Lelystad._07-03-2022._%28d.j.b%29_01.jpg)
+![Image de First Man](https://upload.wikimedia.org/wikipedia/commons/8/80/Exposure_%28%27De_hurkende_man%27%29_Lelystad._07-03-2022._%28d.j.b%29_01.jpg)
 
 ###### Questions
 
@@ -38,6 +40,6 @@ Quel film de 2018 adapte une biographie de [[Neil Armstrong]] écrite par [[Jame
 
 ###### Description
 
-[[First Man]], réalisé par [[Damien Chazelle]], est un film sorti en 2018 qui retrace la vie de l'astronaute américain [[Neil Armstrong]]. Il met en avant les défis personnels et professionnels qu'Armstrong a rencontrés entre 1961 et 1969, une période cruciale qui a culminé avec les premiers pas de l'homme sur la Lune.
+First Man, réalisé par [[Damien Chazelle]], est un film sorti en 2018 qui retrace la vie de l'astronaute américain [[Neil Armstrong]]. Il met en avant les défis personnels et professionnels qu'Armstrong a rencontrés entre 1961 et 1969, une période cruciale qui a culminé avec les premiers pas de l'homme sur la Lune.
 
 [[Ryan Gosling]] incarne ce personnage emblématique, illustrant la détermination et le courage qui ont défini Armstrong. Ce biopic est basé sur le livre de [[James R. Hansen]], "First Man: The Life of Neil A. Armstrong", publié en 2005.

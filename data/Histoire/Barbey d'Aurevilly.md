@@ -28,7 +28,7 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Quel écrivain publie en [[1874]] le recueil de nouvelles « [[Les Diaboliques (nouvelles)|Les Diaboliques]] », dont les exemplaires sont aussitôt saisis ?
+Quel écrivain publie en [[1874]] le recueil de nouvelles « [[Les Diaboliques (roman)|Les Diaboliques]] », dont les exemplaires sont aussitôt saisis ?
 
 Quel auteur français s'est illustré à travers sa carrière littéraire en adoptant un style vestimentaire souvent excentrique au point d'être surnommé le "dandy des lettres" et avoir marqué son époque par ses critiques littéraires acerbes ?
 

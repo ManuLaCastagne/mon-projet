@@ -17,7 +17,7 @@ questions:
  - Quel félin d'Afrique, d'Asie et du Proche-Orient, capable de courir à plus de 100 km/h ?
 culture_g_score: 77
 culture_g_justification: "Grand félin emblématique, régulièrement interrogé pour sa vitesse, sa biologie, sa conservation et son habitat africain."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 ![Image de Guépard](https://upload.wikimedia.org/wikipedia/commons/2/2c/Cheetah_%28Acinonyx_jubatus%29_cub.jpg)
 
@@ -28,6 +28,8 @@ Quel animal terrestre peut atteindre 112 km/h à la course, mais seulement penda
 Quel félin se distingue par sa capacité à émettre un son de ronronnement à la fois à l'inspiration et à l'expiration, à l'inverse de la majorité des autres grands [[Félins|félins]] ?
 
 Quel félin ne compterait plus qu'environ 7 100 individus à l'état sauvage, selon une estimation de 2019 ?
+
+Quel grand félin tacheté se distingue à coup sûr du [[léopard]] par une ligne noire en forme de larme qui descend du coin interne de l'œil jusqu'à la commissure des lèvres ? <!-- cm043 enrichissement 2026-12-28 -->
 
 ###### Description
 

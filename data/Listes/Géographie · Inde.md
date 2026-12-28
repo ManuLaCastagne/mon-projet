@@ -11,7 +11,7 @@ date: 2026-12-26
 - [[Goa]]
 - [[New Delhi]]
 - [[Pondichéry]]
-- [[Rahjastan]]
+- [[Rajasthan]]
 
 ###### Écartés
 

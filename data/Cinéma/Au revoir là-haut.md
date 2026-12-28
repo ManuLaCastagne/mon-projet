@@ -29,7 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français reconnu et régulièrement mobilisable via Dupontel, le prix Goncourt, l'après-guerre et les gueules cassées."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-28
 ---
 ![[Pasted image 20261227164148.png]]
 
@@ -43,8 +43,12 @@ Dans quel film de 2017 [[Laurent Lafitte]] joue-t-il le lieutenant d'Aulnay-Prad
 
 ###### Description
 
-[[Au revoir là-haut]] est un film réalisé par [[Albert Dupontel]] et sorti en 2017, adapté du roman éponyme de [[Pierre Lemaître]] paru en 2013. 
+Au revoir là-haut est un film coécrit et réalisé par [[Albert Dupontel]] et sorti en 2017, adapté du roman éponyme de [[Pierre Lemaitre]], paru en 2013 et lauréat du [[prix Goncourt]] la même année. 
 
 Situé dans le contexte de l’après [[Première Guerre mondiale]], le film explore l’histoire de deux soldats, [[Albert Maillard]] et [[Édouard Péricourt]], qui tentent de survivre dans un monde en reconstruction.
 
 Le film a remporté cinq César en 2018, dont celui de la meilleure réalisation pour [[Albert Dupontel]]. 
+
+###### Archives description
+
+[[Au revoir là-haut]] est un film réalisé par [[Albert Dupontel]] et sorti en 2017, adapté du roman éponyme de [[Pierre Lemaître]] paru en 2013. <!-- cm034 corrigée 2026-12-28 -->

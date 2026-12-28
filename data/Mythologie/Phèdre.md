@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Dans la pièce tragique de [[Jean Racine]] écrite en 1677, qui est le personnage central en proie à une passion insensée pour son beau-fils [[Hippolyte]] ? <!-- score: 3 -->
+Dans la pièce tragique de [[Jean Racine]] écrite en 1677, qui est le personnage central en proie à une passion insensée pour son beau-fils [[Hippolyte (fils de Thésée)|Hippolyte]] ? <!-- score: 3 -->
 
 Dans la [[mythologie grecque]], qui est la fille de [[Minos]], roi de [[Crète]], et de [[Pasiphaé]], dont le récit d'amour interdit est exploré dans des œuvres littéraires et dramatiques ?
 
@@ -34,8 +34,8 @@ Dans la [[mythologie grecque]], qui est la fille de [[Minos]], roi de [[Crète]]
 
 [[Phèdre]], personnage tragique de la [[mythologie grecque]], est la fille de [[Minos]] et de [[Pasiphaé]], ainsi que l'épouse de [[Thésée]], célèbre roi d'Athènes. 
 
-Elle est principalement connue pour sa passion incestueuse et dévastatrice pour son beau-fils [[Hippolyte]], passion que [[Euripide]] a immortalisée dans sa pièce "Hippolyte porte-couronne" vers 428 avant J.-C., et que [[Racine]] a reprise dans sa tragédie intitulée "Phèdre" en 1677. 
+Elle est principalement connue pour sa passion incestueuse et dévastatrice pour son beau-fils [[Hippolyte (fils de Thésée)|Hippolyte]], passion que [[Euripide]] a immortalisée dans sa pièce "Hippolyte porte-couronne" vers 428 avant J.-C., et que [[Racine]] a reprise dans sa tragédie intitulée "Phèdre" en 1677. 
 
-Un fait étonnant à propos de Phèdre est que selon certaines versions du mythe, elle aurait tenté de séduire plusieurs hommes avant de finalement se tourner vers [[Hippolyte]], ce qui pourrait inspirer des questions sur les thèmes de la fatalité et du désir dans la mythologie. 
+Un fait étonnant à propos de Phèdre est que selon certaines versions du mythe, elle aurait tenté de séduire plusieurs hommes avant de finalement se tourner vers [[Hippolyte (fils de Thésée)|Hippolyte]], ce qui pourrait inspirer des questions sur les thèmes de la fatalité et du désir dans la mythologie. 
 
 Phèdre illustre la complexité des sentiments humains dans la [[mythologie grecque]], symbolisant l'irréversible destin qui accompagne souvent les héros de la Grèce antique.

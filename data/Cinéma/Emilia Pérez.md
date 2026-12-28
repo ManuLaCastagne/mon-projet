@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Emilia Perez
 tags:
   - France
   - film
@@ -20,7 +22,7 @@ culture_g_score: 60
 culture_g_justification: "Film récent fortement exposé par Jacques Audiard, Cannes et les Oscars, mais dont la notoriété et la stabilité culturelle restent en construction."
 revue_claude: 2026-12-16
 ---
-![Image de Emilia Perez](https://upload.wikimedia.org/wikipedia/commons/d/d4/Emilia_P%C3%A9rez_Cannes_2024.jpg)
+![Image de Emilia Pérez](https://upload.wikimedia.org/wikipedia/commons/d/d4/Emilia_P%C3%A9rez_Cannes_2024.jpg)
 
 ###### Questions
 
@@ -32,7 +34,7 @@ Quel film musical de 2024 a été parodié au Mexique sous le titre ''Johanne Sa
 
 ###### Description
 
-[[Emilia Pérez]] est un [[film]] réalisé par [[Jacques Audiard]] en [[2024]]. 
+Emilia Pérez est un [[film]] réalisé par [[Jacques Audiard]] en [[2024]]. 
 
 Produit en [[France]], ce film se distingue par son intrigue captivante et sa réalisation audacieuse. 
 

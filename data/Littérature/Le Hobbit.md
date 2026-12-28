@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Bilbo le Hobbit
 tags:
   - Littérature
   - Terre_du_Milieu
@@ -26,7 +28,7 @@ culture_g_score: 90
 culture_g_justification: Roman fondateur de la fantasy moderne, relié à Tolkien, à la Terre du Milieu, au cinéma, aux dragons et à une culture populaire massive.
 revue_claude: 2026-12-20
 ---
-![Image de Bilbo le Hobbit](https://upload.wikimedia.org/wikipedia/commons/a/a6/TSF_Bilbo_le_Hobbit.jpg)
+![Image de Le Hobbit](https://upload.wikimedia.org/wikipedia/commons/a/a6/TSF_Bilbo_le_Hobbit.jpg)
 
 ###### Questions
 
@@ -35,7 +37,7 @@ Quel ouvrage de [[J.R.R. Tolkien]], paru le 21 septembre 1937, est la première 
 Dans quel livre de Tolkien treize nains partent-ils vers la Montagne Solitaire reprendre le trésor gardé par le dragon [[Smaug]] ?
 ###### Description
 
-[[Bilbo le Hobbit]], écrit par [[J.R.R. Tolkien]], est un roman fantastique publié pour la première fois en 1937. 
+Le Hobbit, écrit par [[J.R.R. Tolkien]], est un roman fantastique publié pour la première fois en 1937. 
 
 L'histoire suit les aventures de [[Bilbo Bessac]], un Hobbit de la [[Comté]], qui se retrouve embarqué dans une quête pour aider un groupe de nains à récupérer leur trésor volé par le dragon [[Smaug]]. 
 

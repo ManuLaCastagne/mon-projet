@@ -117,7 +117,7 @@ date: 2026-12-26
 - [[Tirésias]]
 - [[Titans]]
 - [[Toison d'or]]
-- [[Triton]]
+- [[Triton (mythologie)]]
 - [[Typhon]]
 - [[Ulysse]]
 - [[Zéphyr]]

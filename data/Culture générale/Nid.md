@@ -2,20 +2,32 @@
 tags: 
   - Animaux
 indice_1 : 
-  - Oiseau
+  - "Fourche d'une branche"
+indice_1_archive_cm034:
+  - "Oiseau"
 indice_2 : 
-  - Passer domesticus
+  - "Aire des aigles"
+indice_2_archive_cm034:
+  - "Passer domesticus"
 indice_3 : 
-  - Passeriformes
+  - "Toit d'épines chez la pie"
+indice_3_archive_cm034:
+  - "Passeriformes"
 indice_4 : 
-  - Eurasie
+  - "Brindilles, herbes et mousses"
+indice_4_archive_cm034:
+  - "Eurasie"
 indice_5 : 
-  - Moineau domestique
+  - "Ponte et couvaison"
+indice_5_archive_cm034:
+  - "Moineau domestique"
 indice_6 : 
-  - Symbole de liberté et d'adaptabilité
+  - "Abri construit par les oiseaux pour leur progéniture"
+indice_6_archive_cm034:
+  - "Symbole de liberté et d'adaptabilité"
 questions:
  - Dans la gastronomie chinoise. Habitation animale construite à base de branches tressées, d'herbes et de mousse...
-revue_claude: 2026-12-12
+revue_claude: 2026-12-28
 ---
 
 ![Image de Nid](https://upload.wikimedia.org/wikipedia/commons/d/da/Srettha_Thavisin_20230822.jpg)
