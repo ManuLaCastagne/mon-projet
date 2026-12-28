@@ -33,10 +33,10 @@ revue_claude: 2026-12-12
 Quel boxeur américain, champion du monde des poids lourds de 1919 à 1926, a affronté [[Georges Carpentier]] le 2 juillet 1921 lors du premier combat à plus d'un million de dollars ?
 ###### Description
 
-[[Jack Dempsey]], de son vrai nom [[William Harrison Dempsey]], est né à [[Manassa]], dans le [[Colorado]], en 1895. 
+Jack Dempsey, de son vrai nom [[William Harrison Dempsey]], est né à [[Manassa]], dans le [[Colorado]], en 1895. 
 
 Considéré comme l'un des plus grands boxeurs de tous les temps, il a détenu le titre de champion du monde poids lourds de 1919 à 1926.
 
 Un fait étonnant à son sujet est qu'il a établi un record pour le combat ayant généré le plus de recettes à l'époque, avec son match contre [[Georges Carpentier]] en 1921, qui a rapporté plus d'un million de dollars.
 
-[[Jack Dempsey]] a aussi été surnommé le "Manassa Mauler", une référence directe à sa ville de naissance et à son style agressif sur le ring.
+Jack Dempsey a aussi été surnommé le "Manassa Mauler", une référence directe à sa ville de naissance et à son style agressif sur le ring.

@@ -34,7 +34,7 @@ Quel film musical de 2024 a été parodié au Mexique sous le titre ''Johanne Sa
 
 ###### Description
 
-[[Emilia Pérez]] est un [[film]] réalisé par [[Jacques Audiard]] en [[2024]]. 
+Emilia Pérez est un [[film]] réalisé par [[Jacques Audiard]] en [[2024]]. 
 
 Produit en [[France]], ce film se distingue par son intrigue captivante et sa réalisation audacieuse. 
 

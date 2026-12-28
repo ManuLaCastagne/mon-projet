@@ -35,7 +35,7 @@ revue_claude: 2026-11-24
 
 ###### Questions
 
-Quel acteur incarne Michel Delassalle, l'époux de [[Véra Clouzot]] et l'amant de [[Simone Signoret]] en tant que directeur d'école tyrannique des « [[Les Diaboliques|Diaboliques]] » d'[[Henri-Georges Clouzot]] (1955) ?
+Quel acteur incarne Michel Delassalle, l'époux de [[Véra Clouzot]] et l'amant de [[Simone Signoret]] en tant que directeur d'école tyrannique des « [[Les Diaboliques (film)|Diaboliques]] » d'[[Henri-Georges Clouzot]] (1955) ?
 
 Quel acteur incarne le commandant Dromard, dit « le Monocle », dans « [[Le Monocle noir]] » (1961) ?
 

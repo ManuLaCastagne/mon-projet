@@ -7,9 +7,9 @@ location: 47.659216,9.1750718
 annee: 
 tags:
   - Géographie
-  - Région_Grand_Est
-  - France
-  - Aube
+  - Allemagne  # avant arbitrage A045 (2026-12-28) : Région_Grand_Est
+  - Bade-Wurtemberg  # avant arbitrage A045 (2026-12-28) : France
+  - Lac_de_Constance  # avant arbitrage A045 (2026-12-28) : Aube
 
 indice_1 : 
   - cartographie
@@ -27,7 +27,7 @@ questions:
  - Quelle ville constitue une enclave allemande sur la rive suisse du lac du Meinau appelé "Bodensee" en allemand ?
 culture_g_score: 52
 culture_g_justification: "Ville allemande et lac transfrontalier fournissent quelques repères européens, mais le sujet précis reste relativement secondaire."
-revue_claude: 2026-12-18
+revue_claude: 2026-12-28
 ---
 
 ![Image de Constance](https://upload.wikimedia.org/wikipedia/commons/e/e3/Lindau_Harbor_Lake_Constance_MS_Schwaben_01.jpg)

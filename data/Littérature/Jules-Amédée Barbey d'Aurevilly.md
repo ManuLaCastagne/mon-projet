@@ -39,7 +39,7 @@ Quel écrivain théorise le dandysme, avant [[Charles Baudelaire|Baudelaire]], d
 
 [[Jules-Amedée Barbey d'Aurevilly]] est un écrivain français du XIXe siècle, né en 1808 à [[Saint-Sauveur-le-Vicomte]], une petite commune de [[Normandie]], réputé pour ses écrits empreints de mysticisme et de dandysme. 
 
-Il est particulièrement connu pour son recueil de nouvelles intitulé "[[Les Diaboliques]]", publié en 1874, qui a fait scandale à l'époque pour son exploration des thèmes de l'immoralité et du surnaturel. 
+Il est particulièrement connu pour son recueil de nouvelles intitulé "[[Les Diaboliques (roman)|Les Diaboliques]]", publié en 1874, qui a fait scandale à l'époque pour son exploration des thèmes de l'immoralité et du surnaturel. 
 
 Fait étonnant, [[Barbey d'Aurevilly]] n'a jamais dû racheter sa demeure de [[Saint-Sauveur-le-Vicomte]], car elle fut sauvée par le baron [[Jean de Guerne]] après la publication des "Diaboliques", une action lui permettant de préserver son héritage littéraire. 
 

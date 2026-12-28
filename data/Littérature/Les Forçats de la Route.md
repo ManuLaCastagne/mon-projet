@@ -1,6 +1,6 @@
 ---
 tags: 
-  - Sport
+  - Littérature  # avant arbitrage A047 (2026-12-28) : Sport
   - France
   - Années_1920
   - XXe
@@ -22,7 +22,7 @@ questions:
  - Quelle expression associée à Albert Londres est employée pour souligner la difficulté des cyclistes sur le Tour de France ?
 culture_g_score: 60
 culture_g_justification: "Titre journalistique classique lié à Albert Londres et à l’histoire du Tour de France, avec plusieurs angles culturels convergents."
-revue_claude: 2026-12-12
+revue_claude: 2026-12-28
 ---
 ![Image de Les Forçats de la Route](https://upload.wikimedia.org/wikipedia/commons/3/35/66188-Saint-Pierre-dels-Forcats-Routes-Hydro.png)
 

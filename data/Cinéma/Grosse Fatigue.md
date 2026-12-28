@@ -29,13 +29,13 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie française originale sur le sosie et le milieu du spectacle, mais dont la fréquence reste moyenne."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-28
 ---
 ![Image de Grosse Fatigue](https://upload.wikimedia.org/wikipedia/commons/f/f4/Grosse_Fatigue_-_logo.png)
 
 ###### Questions
 
-Dans quel film réalisé par [[Michel Blanc]] en 1994, le thème du sosie est-il exploré de manière humoristique, notamment avec des apparitions de célébrités piégées dans un scénario loufoque ?
+Dans quel film de 1994 [[Michel Blanc]] joue-t-il à la fois son propre rôle et celui de son sosie, Patrick Olivier ?
 
 Quel film de 1994, coécrit par [[Michel Blanc]], [[Jacques Audiard]] et [[Bertrand Blier]], reçoit le prix du scénario au [[Festival de Cannes 1994|Festival de Cannes]] ?
 
@@ -43,4 +43,12 @@ Dans quel film le scénario est-il né d'une mésaventure de [[Gérard Jugnot]],
 
 ###### Description
 
-Le film [[Grosse Fatigue]], réalisé par [[Michel Blanc]], est sorti en 1994. Cette comédie met en scène [[Michel Blanc]] lui-même, jouant un double rôle aux côtés de [[Carole Bouquet]]. L'histoire tourne autour de [[Michel Blanc]] alors qu'il subit les conséquences humiliantes des actes réalisés par son sosie. Le film a remporté le [[César du Meilleur Scénario Original]] en 1995, soulignant l'ingéniosité de son intrigue.
+Le film Grosse Fatigue, réalisé par [[Michel Blanc]], est sorti en 1994 et coécrit avec [[Jacques Audiard]] et [[Bertrand Blier]]. Cette comédie met en scène [[Michel Blanc]] lui-même, jouant un double rôle aux côtés de [[Carole Bouquet]]. L'histoire tourne autour de [[Michel Blanc]], qui subit les conséquences humiliantes des actes de son sosie, Patrick Olivier ; le scénario est né d'une mésaventure de [[Gérard Jugnot]], victime d'un sosie qui faisait des animations dans des grandes surfaces. Le film remporte le prix du scénario au [[Festival de Cannes 1994]], ainsi que le grand prix de la technique pour les effets spéciaux de [[Pitof]] ; il est seulement nommé au [[César du meilleur scénario original]] lors de la [[20e cérémonie des César]], en 1995.
+
+###### Archives description
+
+Le film [[Grosse Fatigue]], réalisé par [[Michel Blanc]], est sorti en 1994. <!-- cm034 corrigée 2026-12-28 -->
+
+L'histoire tourne autour de [[Michel Blanc]] alors qu'il subit les conséquences humiliantes des actes réalisés par son sosie. <!-- cm034 corrigée 2026-12-28 -->
+
+Le film a remporté le [[César du Meilleur Scénario Original]] en 1995, soulignant l'ingéniosité de son intrigue. <!-- cm034 corrigée 2026-12-28 -->

@@ -39,7 +39,7 @@ Quel est le plus grand État indien, avec 342 239 km² ?
 
 ###### Description
 
-[[Rajasthan]] est un état situé dans le nord-ouest de l'[[Inde]], célèbre pour ses paysages désertiques et ses palais majestueux. 
+Rajasthan est un état situé dans le nord-ouest de l'[[Inde]], célèbre pour ses paysages désertiques et ses palais majestueux. 
 
 Sa capitale, [[Jaipur]], est connue sous le nom de "La Ville Rose" en raison de la couleur distinctive des bâtiments de sa vieille ville et a été fondée en 1727 par le Maharaja Jai Singh II. 
 

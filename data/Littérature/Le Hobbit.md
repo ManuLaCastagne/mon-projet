@@ -37,7 +37,7 @@ Quel ouvrage de [[J.R.R. Tolkien]], paru le 21 septembre 1937, est la première 
 Dans quel livre de Tolkien treize nains partent-ils vers la Montagne Solitaire reprendre le trésor gardé par le dragon [[Smaug]] ?
 ###### Description
 
-[[Le Hobbit]], écrit par [[J.R.R. Tolkien]], est un roman fantastique publié pour la première fois en 1937. 
+Le Hobbit, écrit par [[J.R.R. Tolkien]], est un roman fantastique publié pour la première fois en 1937. 
 
 L'histoire suit les aventures de [[Bilbo Bessac]], un Hobbit de la [[Comté]], qui se retrouve embarqué dans une quête pour aider un groupe de nains à récupérer leur trésor volé par le dragon [[Smaug]]. 
 
