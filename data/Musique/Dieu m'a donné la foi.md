@@ -24,16 +24,17 @@ questions:
  - Figurant l'année suivante sur l'album "No soucy" en même temps que "Le feu qui m'attise", je répète dans mon refrain "J'ai dans le coeur Cette force qui guide mes pas". Tube dans lequel Ophélie Winter...
 culture_g_score: 52
 culture_g_justification: "Tube français marquant des années 1990, mais principalement exploitable comme une question ponctuelle sur Ophélie Winter."
+revue_claude: 2026-12-28
 ---
 ![Image de Dieu m'a donné la foi](https://upload.wikimedia.org/wikipedia/commons/f/f4/Guirlande_po%C3%A9tique_de_Dieu-Donn%C3%A9%2C_Duc_de_Bordeaux_%28IA_guirlandepoetiqu00chaa%29.pdf)
 
 ###### Questions
 
-Quelle chanson, sortie en 1995, a propulsé [[Ophélie Winter]] au rang de star en France grâce à ses paroles accrocheuses et sa fusion d'influences soul et RnB ?
+Quelle chanson d'[[Ophélie Winter]], sortie en 1995, devient numéro un des ventes en France en février 1996 ?
 
-Quel titre phare des années 1990 est devenu un hymne pour de nombreux fans et a su conquérir les charts en France grâce à la performance vocale de [[Ophélie Winter]] ?
+Quel tube d'[[Ophélie Winter]] a d'abord été enregistré en anglais sous le titre « Jack and Aces » ?
 
-Quel morceau, interprété par [[Ophélie Winter]] et publié sur son album "[[No Soucy]]", incarne l'ère musicale des années 1990 avec une touche personnelle et spirituelle ?
+Quel single d'[[Ophélie Winter]], extrait de l'album « [[No Soucy]] », a pour face B une reprise d'« [[Everlasting Love (chanson)|Everlasting Love]] » ?
 
 ###### Description
 

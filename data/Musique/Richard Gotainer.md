@@ -28,16 +28,17 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Chanteur populaire français associé à quelques chansons humoristiques, mais d'importance et de transversalité limitées."
+revue_claude: 2026-12-28
 ---
 ![Image de Richard Gotainer](https://upload.wikimedia.org/wikipedia/commons/1/1c/Richard_gotainer.jpg)
 
 ###### Questions
 
-Quel chanteur loufoque a interprété "Le Youki" en 1982 dans son album "Contes de Traviole" ?
+Quel chanteur loufoque sort en 1984 « [[Le Youki]] », sur l'attachement excessif de certains maîtres à leur chien ?
 
-Quel auteur et chanteur né en 1948, a interprété un de mes tubes sur le plateau de "[[Champs-Élysées (émission)]]" en 1984 en s'adressant à un poisson rouge puis à un aspirateur ?
+Quel chanteur interprète « [[Le Sampa]] », chanson du film « [[Le Maître d'école (film, 1981)|Le Maître d'école]] » vendue à 500 000 exemplaires ?
 
-Quel chanteur a interprété la chanson "[[Le Mambo du décalco]]" en 1984 ?
+Quel chanteur sort en 1982 « [[Le Mambo du décalco]] », premier extrait de l'album « [[Chants zazous]] » ?
 
 ###### Description
 

@@ -25,16 +25,17 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Interprète incontournable de Parlez-moi d'amour et de la chanson française ancienne, mais avec une notoriété plus limitée que les grandes vedettes nationales."
+revue_claude: 2026-12-28
 ---
 ![Image de Lucienne Boyer](https://upload.wikimedia.org/wikipedia/commons/5/52/Lucienne_Boyer_%281945%29.jpg)
 
 ###### Questions
 
-Quel est le nom de la chanteuse française qui a popularisé la chanson [[Parlez-moi d'amour]] en 1930 ?
+Quelle chanteuse, surnommée « la Dame en bleu », crée en 1930 « [[Parlez-moi d'amour]] », écrite par [[Jean Lenoir]] ?
 
-Quelle interprète a remporté le [[Grand Prix du Disque]] de l'[[Académie Charles-Cros]] dès sa création en 1932 ?
+Quelle chanteuse française épouse en 1939 [[Jacques Pills]] et donne naissance à une fille, Jacqueline, future gagnante de l'[[Eurovision]] 1960 avec « Tom Pillibi » ?
 
-Qui a été inscrite comme la première artiste féminine française à enregistrer un disque vendu à plus d'un million d'exemplaires en 1931 ?
+Quelle chanteuse crée en 1942 « [[Que reste-t-il de nos amours ?]] », écrite et composée par [[Charles Trenet]] ?
 
 ###### Description
 
