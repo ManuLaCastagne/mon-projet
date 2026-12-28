@@ -24,16 +24,17 @@ questions:
  - En 2020, quel dessinateur de BD, auteur de la série "Silex and the City", signe le scénario du nouvel album de Lucky Luke...
 culture_g_score: 64
 culture_g_justification: "Rappeur français très populaire et prolifique, surtout utile pour des questions contemporaines sur le rap et les records de ventes."
+revue_claude: 2026-12-28
 ---
 ![Image de Jul](https://upload.wikimedia.org/wikipedia/commons/0/08/JUL_-_Julien_Mari_2018.jpg)
 
 ###### Questions
 
-Dans quelle célèbre compétition automobile à [[Monaco]] en 2020 [[Jul]] a-t-il été honoré par une plaque commémorative, célébrant son succès dans l'industrie musicale ?
+Quel rappeur marseillais reçoit en 2017 la Victoire de la musique du meilleur album de musiques urbaines pour « My World » ?
 
-Quel record [[Jul]] a-t-il atteint en 2018 pour le nombre d'albums publiés en une année par un artiste français ?
+Quel rappeur devient en février 2020 le plus gros vendeur de disques de l'histoire du rap français, avec plus de quatre millions d'albums ?
 
-En quelle année [[Jul]] a-t-il reçu le [[Prix Talents W9]], propulsant sa carrière musicale encore plus haut et marquant sa reconnaissance dans l'industrie ?
+Quel rappeur quitte en 2015 le label Liga One Industry pour fonder son propre label, D'Or et de Platine ?
 
 ###### Description
 

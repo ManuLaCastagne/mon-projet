@@ -25,14 +25,15 @@ questions:
   - En 1989, dans le film "Le Maître de musique" de Gérard Corbiau, quel baryton-basse belge interprète le rôle principal?
 culture_g_score: 44
 culture_g_justification: "Grand baryton belge d’opéra, mais sa notoriété et ses occurrences restent surtout limitées aux amateurs d’art lyrique."
+revue_claude: 2026-12-28
 ---
 ![Image de José Van Dam](https://upload.wikimedia.org/wikipedia/commons/e/e0/Jos%C3%A9_Van_Dam%2C_Les_Contes_d%27Hoffmann-1988.jpg)
 
 ###### Questions
 
-Quel chanteur belge a incarné le rôle-titre dans le film [[La Flûte enchantée]] réalisé par [[Ingmar Bergman]] en 1975 ?
+Quel baryton-basse belge crée en 1983 le rôle-titre de « [[Saint François d'Assise (Messiaen)|Saint François d'Assise]] » d'[[Olivier Messiaen]] à l'[[Opéra de Paris]] ?
 
-Quel artiste a joué le personnage de Scarpia dans [[Tosca]] au [[Festival de Salzbourg]] pour la première fois en 1990 ? <!-- score: 4 -->
+Quel baryton-basse belge, interprète favori d'[[Herbert von Karajan]], a enregistré sous sa direction Figaro dans « [[Les Noces de Figaro]] » ?
 
 En 1989, dans le film "[[Le Maître de musique]]" de [[Gérard Corbiau]], quel baryton-basse belge interprète le rôle principal ?
 ###### Description

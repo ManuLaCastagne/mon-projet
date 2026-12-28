@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Chanteuse connue pour « 7 Seconds » et la pop des années 1990, mais relativement périphérique dans la culture générale musicale."
+revue_claude: 2026-12-28
 ---
 ![Image de Neneh Cherry](https://upload.wikimedia.org/wikipedia/commons/e/e8/Neneh_Cherry.jpg)
 
 ###### Questions
 
-Quelle artiste a collaboré avec [[Youssou N'Dour]] pour la célèbre chanson "[[7 Seconds]]" sortie en 1994 ?
+Quelle chanteuse suédoise a enregistré en 1994 le duo « [[7 Seconds]] » avec [[Youssou N'Dour]] ?
 
-Quel membre de la famille a cofondé le groupe "The Slits" et a vu son album "[[Raw Like Sushi]]" inclus dans le [[Livre Guinness des records]] en 1989 ?
+Quelle chanteuse a publié en 1989 l'album « [[Raw Like Sushi]] », porté par le tube « Buffalo Stance » ?
 
-Quelle chanteuse a remporté un [[BRIT Award]] pour sa carrière musicale après la sortie de son album "[[Man]]" en 1996 ?
+Le titre « Woman » figure en 1996 sur « [[Man]] », album de quelle chanteuse ?
 
 ###### Description
 

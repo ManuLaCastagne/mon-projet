@@ -24,6 +24,7 @@ questions:
  - Dans quelle chanson Michel Polnareff dit-il "une fête dans le château" ?
 culture_g_score: 44
 culture_g_justification: "Chanson reconnue de Polnareff, mais sa connaissance répond surtout à une question musicale ponctuelle."
+revue_claude: 2026-12-28
 ---
 ![Image de Le Bal des Laze](https://upload.wikimedia.org/wikipedia/commons/2/2e/Le_massage_%28electronic_resource%29_-_manuel_th%C3%A9orique_et_pratique_%28IA_b20391572%29.pdf)
 
@@ -31,7 +32,7 @@ culture_g_justification: "Chanson reconnue de Polnareff, mais sa connaissance r�
 
 Quelle chanson de [[Michel Polnareff]], sortie en 1968, évoque une jeune femme emprisonnée dans le château de [[Laze]] ?
 
-Quel titre du répertoire de [[Michel Polnareff]] a provoqué la controverse à sa sortie en 1968 en raison de ses thèmes subversifs et de son style musical novateur ?
+Quelle chanson de [[Michel Polnareff]], sur des paroles de [[Pierre Delanoë]], fait parler un roturier qui attend d'être pendu pour le meurtre d'un rival ?
 
 Dans quelle chanson de [[Michel Polnareff]], parue en 1968, le narrateur raconte l'histoire d'un amour impossible se déroulant dans un château ?
 

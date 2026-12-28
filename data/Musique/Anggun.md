@@ -29,16 +29,17 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Anggun est une chanteuse internationale identifiable par Snow on the Sahara et l’Eurovision, mais d’importance limitée en culture générale."
+revue_claude: 2026-12-28
 ---
 ![Image de Anggun](https://upload.wikimedia.org/wikipedia/commons/7/72/Anggun_Hannover_2010.jpg)
 
 ###### Questions
 
-Quel artiste indonésien a représenté la France au [[Concours Eurovision de la chanson]] en 2012 ?
+Quelle chanteuse d'origine indonésienne a représenté la France au [[Concours Eurovision de la chanson]] 2012 avec « [[Echo (You and I)]] » ?
 
-Quelle chanteuse, devenue célèbre avec le single "[[Snow on the Sahara]]", a lancé cet album en 1997 qui a connu un succès international ?
+Quelle chanteuse a lancé sa carrière internationale en 1997 avec « [[Snow on the Sahara]] », version anglaise de « La Neige au Sahara » ?
 
-Qui a été choisie comme juge dans l'émission de téléréalité de chant [[X Factor Indonesia]] en 2015 ?
+Quelle chanteuse devient en 2013 jurée du télé-crochet [[X Factor Indonesia]] ?
 
 ###### Description
 

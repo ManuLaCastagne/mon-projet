@@ -24,16 +24,13 @@ questions:
  - Sous quel titre Henri Salvador reprend-il "Shame Shame Shame" ?
 culture_g_score: 20
 culture_g_justification: "Titre humoristique très spécifique, principalement exploitable par une question de chanson française ancienne."
+revue_claude: 2026-12-28
 ---
 ![Image de J'aime tes g'noux](https://upload.wikimedia.org/wikipedia/commons/2/2d/Desrousseaux_-_Chansons_et_pasquilles_lilloises%2C_Volume_2%2C_1869.djvu)
 
 ###### Questions
 
-Quel single du groupe [[Les Charlots]] sorti en 1970 a connu un grand succès humoristique en France ?
-
-Quelle chanson parodique célèbre de [[Les Charlots]] raconte les mésaventures d'un personnage embarrassé avec ses pantalons ?
-
-Quel titre humoristique du répertoire des [[Charlots]] traite de manière comique d'une situation gênante avec des genoux ?
+Sous quel titre [[Henri Salvador]] adapte-t-il « [[Shame, Shame, Shame]] » de Shirley & Co, en reprenant phonétiquement son refrain ?
 
 ###### Description
 

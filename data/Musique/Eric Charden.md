@@ -24,16 +24,17 @@ questions:
  - En 1967, à quel chanteur doit-on le titre "Le monde est gris, le monde est bleu"?
 culture_g_score: 44
 culture_g_justification: "Chanteur français surtout retenu pour le duo Stone et Charden et « L'Avventura », références assez occasionnelles."
+revue_claude: 2026-12-28
 ---
 ![Image de Eric Charden](https://upload.wikimedia.org/wikipedia/commons/3/33/Eric_Charden.jpg)
 
 ###### Questions
 
-Quel chanteur français a, en 1972, remporté un [[Grand Prix du Disque]] pour la chanson "[[L'Avventura]]"?
+Quel chanteur crée en 1975 avec [[Guy Bontempelli]] la comédie musicale « [[Mayflower (comédie musicale)|Mayflower]] » ?
 
-Quel artiste, né à [[Hô Chi Minh Ville]] en 1942, a formé un duo célèbre avec [[Stone]] au début des années 1970?
+Quel chanteur, né à [[Haïphong]] en 1942, a formé un duo avec [[Stone (chanteuse)|Stone]] entre 1971 et 1975 ?
 
-Qui a interprété le thème principal de la série télévisée "[[Les Chevaliers du Ciel]]" en 1967?
+Quel chanteur, membre du jury de l'élection de Miss Beatnik au [[Bus Palladium]] en 1966, y rencontre Annie Gautrat ?
 
 ###### Description
 

@@ -24,6 +24,7 @@ questions:
  - Sur quelle chanson des Sud-Africains Master KG et Nomcebo Zikode, sortie en 2019, a-t-on lancé de nombreux défis de danse ?
 culture_g_score: 61
 culture_g_justification: "Succès international emblématique de la période de pandémie, surtout exploitable par son interprète, son origine et son défi viral."
+revue_claude: 2026-12-28
 ---
 ![Image de Jerusalema](https://upload.wikimedia.org/wikipedia/commons/7/7d/Jerusalema_Esperanto-grupo.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Succès international emblématique de la période de 
 
 Quelle chanson de [[Master KG]] sortie en 2019 a connu une popularité mondiale grâce à un défi de danse virale sur les réseaux sociaux ?
 
-Quel titre interprété par la chanteuse [[Nomcebo]] a remporté le prix de la meilleure chanson internationale aux [[NRJ Music Awards]] 2020 ? <!-- score: 3 -->
+Quelle chanson de [[Nomcebo]] Zikode est remixée en 2020 avec le chanteur nigérian [[Burna Boy]] ?
 
-Quelle chanson devint un hymne mondial de l'espoir durant la pandémie de [[COVID-19]] en 2020 ?
+Quelle chanson sud-africaine [[Angélique Kidjo]] interprète-t-elle le 7 décembre 2024 lors de la [[réouverture de Notre-Dame de Paris]] ?
 
 ###### Description
 

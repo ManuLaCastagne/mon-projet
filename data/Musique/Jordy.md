@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 53
 culture_g_justification: "La précocité de son succès et Dur dur d’être bébé offrent une question mémorable, mais le sujet reste largement anecdotique."
+revue_claude: 2026-12-28
 ---
 ![Image de Jordy](https://upload.wikimedia.org/wikipedia/commons/9/92/Jordy_Nelson_Green_Bay_Packers.jpg)
 
 ###### Questions
 
-Quel chanteur français est devenu le plus jeune à atteindre la première place du [[Top 50]] avec son titre en 1992 ? 
+Quel chanteur est inscrit au [[Guinness des records]] comme le plus jeune à être resté numéro un du [[Top 50]], à quatre ans, en 1992 ?
 
-Quel artiste a sorti le single "Dur dur d'être bébé!" qui a connu un succès mondial à l'âge de 4 ans ?
+Quel enfant chanteur, fils de Claude Lemoine, producteur du groupe [[Rockets (groupe)|Rockets]], sort à quatre ans le single « [[Dur dur d'être bébé !]] » ?
 
-Qui est l'enfant prodige qui a enregistré ''Dur dur d'être bébé!" et a été inscrit au [[Guinness des records]] en tant que plus jeune chanteur à succès en 1992 ?
+Quel ancien enfant star remporte en 2005 la deuxième saison de « [[La Ferme Célébrités]] » sur TF1, face à [[Daniel Ducruet]] ?
 
 ###### Description
 

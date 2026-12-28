@@ -25,16 +25,17 @@ metier:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Anne-Sophie Mutter est une grande violoniste classique, mais ses occurrences concernent surtout un public mélomane averti."
+revue_claude: 2026-12-28
 ---
 ![Image de Anne-Sophie Mutter](https://upload.wikimedia.org/wikipedia/commons/0/0b/Anne-Sophie_Mutter_B10-13_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel prodige allemande du violon a commencé sa carrière internationale à l'âge de 13 ans sous la direction du chef d'orchestre [[Herbert von Karajan]] en 1977 ? <!-- score: 5 -->
+Quelle violoniste allemande, remarquée à treize ans par [[Herbert von Karajan]], joue en 1977 au [[Festival de Pâques de Salzbourg]] ?
 
-Quelle violoniste a été désignée pour la première fois comme responsable d'une classe principale de violon à l'Académie de Musique d'Automne de [[Salzbourg]] en 1987 ? <!-- score: 3 -->
+Quelle violoniste allemande épouse en 2002 le pianiste et chef d'orchestre [[André Previn]] ?
 
-En 1978, à l'âge de 14 ans, quelle violoniste allemande se produit pour la 1re fois comme soliste avec l'Orchestre philarmonique de Berlin ?
+En février 1978, à quatorze ans, quelle violoniste allemande joue pour la première fois en soliste avec l'[[Orchestre philharmonique de Berlin]], dans un concerto de Mozart ?
 
 ###### Description
 

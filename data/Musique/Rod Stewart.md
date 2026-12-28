@@ -24,7 +24,7 @@ metier:
 culture_g_score: 64
 culture_g_justification: "Chanteur britannique parmi les plus vendeurs, auteur de tubes comme Sailing et Da Ya Think I'm Sexy? ; repère solide du rock et de la pop."
 creation: cm033
-revue_claude: 2026-12-26
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

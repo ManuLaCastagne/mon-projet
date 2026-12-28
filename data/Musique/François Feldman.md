@@ -29,16 +29,17 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Chanteur populaire des années 1980-1990, principalement retenu pour quelques tubes et collaborations."
+revue_claude: 2026-12-28
 ---
 ![Image de François Feldman](https://upload.wikimedia.org/wikipedia/commons/d/d1/Fran%C3%A7ois_Feldman_2013_4.jpg)
 
 ###### Questions
 
-Quel chanteur français a sorti l'album [[Une Présence]] en 1987, qui a atteint le sommet des ventes en France ?
+Quel chanteur a sorti en 1989 l'album « [[Une Présence]] », devenu disque de diamant ?
 
-Quel artiste a chanté [[Joue pas]] en duo avec [[Joniece Jamison]], atteignant la première place dans les charts français en 1989 ?
+Quel chanteur a classé « [[Joue pas]] », en duo avec [[Joniece Jamison]], à la deuxième place du Top 50 en 1989 ?
 
-Qui a remporté le [[Victoires de la Musique]] pour l'album de l'année avec [[Le Bonheur de donner]] en 1992 ?
+Quel chanteur devient en 1992 le premier à placer trois singles en tête du [[Top 50]], avec « [[Joy (chanson)|Joy]] » ?
 
 ###### Description
 

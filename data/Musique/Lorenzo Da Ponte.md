@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 65
 culture_g_justification: Da Ponte est le librettiste de trois opéras majeurs de Mozart, ce qui le rend très rentable dans les questions croisées sur l'opéra et le XVIIIe siècle.
+revue_claude: 2026-12-28
 ---
 ![Image de Lorenzo Da Ponte](https://upload.wikimedia.org/wikipedia/commons/6/64/Millstatt_Stiftgasse_Plastik_des_Lorenzo_da_Ponte_16082014_557.jpg)
 
@@ -36,7 +37,7 @@ culture_g_justification: Da Ponte est le librettiste de trois opéras majeurs de
 
 Quel librettiste d'origine italienne, né en 1749, a collaboré avec [[Wolfgang Amadeus Mozart]] sur trois de ses opéras célèbres, dont [[Don Giovanni]] ?
 
-Quel écrivain et poète, devenu prêtre avant d'être excommunié, a émigré aux [[États-Unis]] en 1805 pour devenir professeur de littérature et apporta une contribution notable à l'opéra américain ?
+Quel librettiste italien, émigré en Amérique en 1805 pour fuir ses créanciers, devient professeur de littérature italienne au Columbia College de [[New York]] ?
 
 Qui est l'auteur du livret de l'opéra [[Les Noces de Figaro]], créé en 1786, et qui a également travaillé avec [[Antonio Salieri]] ?
 

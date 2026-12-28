@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure marquante du rap français, surtout mobilisée autour de «Première Consultation», du Secteur Ä et de ses engagements politiques."
+revue_claude: 2026-12-28
 ---
 ![Image de Doc Gynéco](https://upload.wikimedia.org/wikipedia/commons/4/40/Doc_Gyn%C3%A9co_en_1996.jpg)
 
 ###### Questions
 
-Quel artiste a collaboré avec [[Bernard Tapie]] pour un duo musical en 1996 ? 
+Quel rappeur enregistre le duo « C'est beau la vie » avec [[Bernard Tapie]] sur l'album « Liaisons dangereuses », en 1998 ?
 
-Qui a sorti son premier album intitulé "[[Première Consultation]]" en 1996, devenant un emblème du [[rap français]] ?
+Quel rappeur publie en avril 1996 son premier album, « [[Première Consultation]] », enregistré à [[Los Angeles]] ?
 
-Quel chanteur a été impliqué dans la campagne électorale de [[Nicolas Sarkozy]] en 2007 ?
+Quel rappeur soutient [[Nicolas Sarkozy]] lors de la présidentielle de 2007, au prix d'une large partie de son public ?
 
 ###### Description
 

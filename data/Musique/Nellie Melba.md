@@ -28,18 +28,19 @@ metier:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Cantatrice australienne surtout rentable pour la Pêche Melba et quelques jalons de l’histoire de l’enregistrement et de l’opéra."
+revue_claude: 2026-12-28
 ---
 ![Image de Nellie Melba](https://upload.wikimedia.org/wikipedia/commons/6/69/Enrico_Caruso_-_Nellie_Melba_-_La_boh%C3%A8me_-_O_soave_fanciulla_%28restored%29.ogg)
 
 ###### Questions
 
-Quelle soprano née en 1861, sous le nom d'[[Helen Porter Mitchell]], a été prima donna à [[Covent Garden]] pendant 40 ans ? <!-- score: 5 -->
+Quelle soprano australienne, née [[Helen Porter Mitchell]] en 1861, tire son nom de scène de la ville de [[Melbourne]] ?
 
-Quel est le nom de la célèbre cantatrice australienne qui a inspiré la création du dessert [[Pêche Melba]] par le chef [[Auguste Escoffier]] ?
+Quelle cantatrice australienne inspire en 1894 à [[Auguste Escoffier]] un dessert de pêche, glace à la vanille et coulis de framboise ?
 
-Quelle soprano d'origine australienne, née en 1861, a été la première musicienne classique à enregistrer sa voix sur disque en 1904 ?
+Quelle soprano australienne fait détruire ses premiers enregistrements phonographiques de 1904 avant d'autoriser les suivants ?
 
-Quelle icône de l'opéra est devenue la [[première femme]] autralienne à être faite dame impériale de l'ordre de [[l'Empire britannique]] en 1918 ?
+Quelle soprano australienne, faite dame de l'[[ordre de l'Empire britannique]], lève 100 000 livres pour les blessés de la [[Première Guerre mondiale]] ?
 
 ###### Description
 

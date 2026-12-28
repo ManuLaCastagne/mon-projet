@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Membre central d’Oasis et auteur de nombreux tubes, mais principalement pertinent dans l’histoire du rock britannique des années 1990."
+revue_claude: 2026-12-28
 ---
 ![Image de Noel Gallagher](https://upload.wikimedia.org/wikipedia/commons/6/6e/Noel_Gallagher_2019.jpg)
 
@@ -37,7 +38,7 @@ Quel musicien a quitté le groupe [[Oasis]] en 2009, menant à sa dissolution ?
 
 Qui a écrit la plupart des hits de son groupe, dont "[[Wonderwall]]" ? <!-- score: 4 -->
 
-Quel est le nom du guitariste principal de [[Oasis]] qui est né en 1967 et a fondé plus tard son propre groupe ?
+Quel guitariste, né en 1967 à [[Manchester]], chante lui-même « [[Don't Look Back in Anger]] » sur l'album « (What's the Story) Morning Glory? » ?
 
 ###### Description
 

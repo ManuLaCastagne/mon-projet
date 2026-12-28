@@ -22,6 +22,7 @@ indice_6 :
   - Artiste franco-algérien
 culture_g_score: 60
 culture_g_justification: "Slimane est une personnalité populaire de la chanson et de la télévision françaises, mais son recul historique et sa transversalité restent encore modestes."
+revue_claude: 2026-12-28
 ---
 ![Image de Slimane](https://upload.wikimedia.org/wikipedia/commons/1/1f/Slimane_Eurovision_Song_Contest_2024_semi_2_%28cropped%29.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Slimane est une personnalité populaire de la chanson 
 
 Quel chanteur a remporté la saison 5 de [[The Voice]] France en 2016 ?
 
-Qui a joué le rôle principal dans la comédie musicale [[Marie-Antoinette et le Chevalier de Maison-Rouge]] en 2016 aux [[Folies Bergère]] ?
+Quel chanteur représente la France à l'[[Eurovision]] 2024 avec « Mon amour » et y termine quatrième ?
 
 Quel artiste a sorti son premier album intitulé "[[À bout de rêves]]" en 2016 ? <!-- score: 4 -->
 

@@ -22,16 +22,17 @@ indice_6 :
   - Matriochka
 culture_g_score: 24
 culture_g_justification: "Chanteur contemporain relativement secondaire, dont les principales occurrences concernent un duo et quelques émissions ou doublages."
+revue_claude: 2026-12-28
 ---
 ![Image de Jérémy Frérot](https://upload.wikimedia.org/wikipedia/commons/6/6b/Festival_de_Bugu%C3%A9l%C3%A8s_2016_-_Fr%C3%A9ro_Delavega_01.jpg)
 
 ###### Questions
 
-En 2021, quel chanteur a participé au doublage du personnage principal dans le film d'animation [[Vivo]] ?
+Quel chanteur sort en 2018 son premier album solo, « [[Matriochka (album)|Matriochka]] », certifié disque d'or ?
 
 Quel ancien membre du duo [[Fréro Delavega]] a sorti l'album "Meilleure vie" en 2021 ?
 
-En 2017, quelle personnalité française a participé à l'émission [[The Island Célébrités]] diffusée sur [[M6]] ? <!-- score: 4 -->
+Quel chanteur épouse la nageuse [[Laure Manaudou]] le 12 mai 2018 ?
 
 ###### Description
 

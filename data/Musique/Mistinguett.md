@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Icône du music-hall français, associée au Moulin-Rouge, au French cancan, à « Mon Homme » et à de nombreuses anecdotes célèbres."
+revue_claude: 2026-12-28
 ---
 ![Image de Mistinguett](https://upload.wikimedia.org/wikipedia/commons/e/e6/Mistinguett_by_Nadar.jpg)
 
 ###### Questions
 
-Quel est le nom de scène de [[Jeanne Florentine Bourgeois]], la célèbre chanteuse de [[music-hall]] née en 1875 ? <!-- score: 6 -->
+Quel est le nom de scène de [[Jeanne Florentine Bourgeois]], chanteuse de [[music-hall]] née en 1875 à [[Enghien-les-Bains]] ?
 
-Quelle artiste a été la première à assurer une assurance sur ses jambes pour 500 000 francs en 1919 ? <!-- score: 6 -->
+Quelle meneuse de revue fait assurer ses jambes pour 500 000 francs en 1919 ?
 
-Quel fut le nom de la chanteuse qui a interprété la chanson "Mon Homme" en 1920 et a popularisé le [[French cancan]] ?
+Quelle vedette du music-hall enregistre en 1920 « Mon homme », chanson d'[[Albert Willemetz]] et Jacques Charles ?
 
 ###### Description
 

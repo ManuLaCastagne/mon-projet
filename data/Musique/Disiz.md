@@ -28,7 +28,7 @@ actualite: 2026
 culture_g_score: 55
 culture_g_justification: "Rappeur français actif depuis 2000, revenu au premier plan avec Melodrama et la Victoire de l'artiste masculin 2026 : utile pour le rap français et l'actualité musicale."
 creation: cm033
-revue_claude: 2026-12-24
+revue_claude: 2026-12-28
 ---
 ![Image de Disiz](https://upload.wikimedia.org/wikipedia/commons/e/e9/DISIZ.jpg)
 

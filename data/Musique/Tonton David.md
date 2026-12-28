@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure connue du reggae français grâce à plusieurs tubes et à des bandes originales, mais d’importance principalement nationale."
+revue_claude: 2026-12-28
 ---
 ![Image de Tonton David](https://upload.wikimedia.org/wikipedia/commons/a/a1/Tonton-david.jpg)
 
@@ -36,9 +37,9 @@ culture_g_justification: "Figure connue du reggae français grâce à plusieurs 
 
 Quel artiste, décédé en 2021, a sorti le tube « Chacun sa route » pour le film « [[Un indien dans la ville]] » ?
 
-Qui a popularisé le [[reggae]] en France avec le morceau « [[Sûr et certain]] » en 1994 ?
+Quel chanteur de reggae voit sa chanson « [[Sûr et certain]] » reprise en 1994 dans les manifestations contre le [[contrat d'insertion professionnelle]] ?
 
-Quel chanteur français de reggae a remporté un [[Victoires de la musique]] pour la chanson de l'année en 1995 avec « [[Sûr et certain]] » ?
+Quel chanteur de reggae interprète avec [[Valérie Lemercier]] « Quand on n'a plus rien à perdre » sur l'album « [[Les Enfoirés chantent Starmania]] » en 1993 ?
 
 ###### Description
 

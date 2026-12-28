@@ -24,6 +24,7 @@ questions:
  - En 1986, quel groupe de pop,  constitué de 4 filles, accède au sommet des hit-parades avec la chanson "Walk like an Egyptian"?
 culture_g_score: 60
 culture_g_justification: "Groupe pop-rock féminin associé à plusieurs tubes des années 1980, mais d'importance historique modérée."
+revue_claude: 2026-12-28
 ---
 ![Image de The Bangles](https://upload.wikimedia.org/wikipedia/commons/f/fa/Bangles_in_green_and_orange.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Groupe pop-rock féminin associé à plusieurs tubes d
 
 Quel groupe américain a connu un immense succès avec la chanson "[[Walk Like an Egyptian]]" en 1986 ?
 
-Quel groupe féminin a interprété le tube "[[Eternal Flame]]", numéro un des ventes dans neuf pays en 1989 ?
+Quel groupe féminin américain se classe numéro un du [[Billboard Hot 100]] en 1989 avec la ballade « [[Eternal Flame]] » ?
 
-Quel groupe est à l'origine de la chanson "[[Manic Monday]]", co-écrite par [[Prince]] et sortie en 1986 ?
+Quel groupe interprète en 1986 « [[Manic Monday]] », écrite par [[Prince]] sous le pseudonyme de Christopher ?
 
 ###### Description
 

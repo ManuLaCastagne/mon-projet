@@ -24,16 +24,17 @@ questions:
  - Dans les années 80, quel trio féminin anglais connaît un succès international avec "Cruel Summer" et "Venus" ?
 culture_g_score: 64
 culture_g_justification: "Groupe féminin britannique très connu pour quelques tubes des années 1980, mais assez spécialisé dans la pop."
+revue_claude: 2026-12-28
 ---
 ![Image de Bananarama](https://upload.wikimedia.org/wikipedia/commons/a/a3/Bananarama_crop.jpg)
 
 ###### Questions
 
-Quel groupe britannique a atteint la popularité internationale en 1986 avec leur single "[[Venus]]" ?
+Quel groupe féminin britannique est numéro un aux États-Unis en 1986 avec sa reprise de « [[Venus]] » ?
 
-Lequel des groupes féminins a obtenu le titre de "Most Charted Female Group" par le [[Guinness World Records]] en 1988 ?
+Quel groupe est inscrit au [[Guinness World Records|Livre Guinness des records]] comme groupe entièrement féminin ayant classé le plus de titres dans les charts ?
 
-Quel groupe féminin a collaboré avec les musiciens de [[Fun Boy Three]] pour la chanson "[[It Ain't What You Do It's the Way That You Do It]]" sortie en 1982 ?
+Quel groupe féminin chante avec [[Fun Boy Three]] « [[It Ain't What You Do It's the Way That You Do It]] », sorti en 1982 ?
 
 ###### Description
 

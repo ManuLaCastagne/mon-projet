@@ -24,6 +24,7 @@ questions:
  - Quelle chanteuse germano-nigériane, révélée en 2006 par une chanson magnifique, "Down on my knees", porte un nom de scène qui signifie joie en dialecte yoruba ?
 culture_g_score: 31
 culture_g_justification: "Ayo bénéficie d’une certaine notoriété européenne, mais reste une chanteuse peu fréquente dans les quiz généralistes."
+revue_claude: 2026-12-28
 ---
 ![Image de Ayo](https://upload.wikimedia.org/wikipedia/commons/9/93/Ayo_game.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Ayo bénéficie d’une certaine notoriété européen
 
 Quelle artiste germano-nigériane, née en 1980, a sorti son premier album "[[Joyful]]" en 2006 contenant le single "[[Down on My Knees]]" ?
 
-Qui a interprété "[[Slow Slow (Run Run)]]", une chanson de l'album "[[Ticket to the World]]" sorti en 2013 ?
+Quelle chanteuse a enregistré « [[Slow Slow (Run Run)]] », extrait de l'album « [[Gravity at Last]] » paru en 2008 ?
 
-Quelle chanteuse a remporté le prix de "Meilleure Artiste Féminine" aux [[EBBA Awards]] en 2008 pour son impact exceptionnel en dehors de son pays ?
+Quelle chanteuse sort en 2013 l'album « [[Ticket to the World]] », où elle chante « Fire » avec [[Youssoupha]] ?
 
 ###### Description
 

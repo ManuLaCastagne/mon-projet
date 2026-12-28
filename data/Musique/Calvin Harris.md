@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Producteur et DJ très connu, régulièrement mobilisé par ses tubes, ses collaborations, ses records et la musique pop contemporaine."
+revue_claude: 2026-12-28
 ---
 ![Image de Calvin Harris](https://upload.wikimedia.org/wikipedia/commons/0/02/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_09.jpg)
 
@@ -36,9 +37,9 @@ culture_g_justification: "Producteur et DJ très connu, régulièrement mobilis�
 
 Quel DJ écossais a battu le record du plus grand nombre de chansons dans le top 10 britannique provenant d'un même album, avec neuf titres issus de son album [[18 Months]] en 2012 ?
 
-Quel artiste a collaboré avec [[Rihanna]] pour la célèbre chanson "We Found Love", qui est devenue un succès mondial en 2011 ?
+Quel DJ écossais a collaboré avec [[Rihanna]] sur « We Found Love », succès planétaire en 2011 ?
 
-Quel célèbre producteur de musique a été le DJ le mieux payé au monde pendant six années consécutives entre 2013 et 2018 selon le magazine [[Forbes]] ?
+Selon le magazine [[Forbes]], quel DJ écossais est le mieux payé de sa profession en 2013, devant [[Tiësto]] et [[David Guetta]] ?
 
 ###### Description
 

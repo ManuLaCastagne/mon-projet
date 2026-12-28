@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Artiste francophone reconnue au Québec et en France, mais dont les références restent relativement limitées hors de la chanson."
+revue_claude: 2026-12-28
 ---
 ![Image de Isabelle Boulay](https://upload.wikimedia.org/wikipedia/commons/6/67/Isabelle_Boulay.jpg)
 
 ###### Questions
 
-Quelle chanteuse québécoise, née en 1972, a remporté le prix de l'[[ADISQ]] pour l'album de l'année à plusieurs reprises, dont en 2000 pour l'album "Mieux qu'ici-bas" ? <!-- score: 4 -->
+Quelle chanteuse québécoise a remporté le Félix de l'album populaire de l'année au gala de l'[[ADISQ]] pour « [[Mieux qu'ici-bas]] » ?
 
-Quel artiste a interprété la chanson "Carmen" dans l'opéra folk-rock "Starmania", ayant participé à la reprise du spectacle dans les années 2000 au [[Théâtre Mogador]] à [[Paris]] ?
+Quelle chanteuse a tenu pendant 350 représentations le rôle de Marie-Jeanne dans la reprise de « [[Starmania]] » ?
 
-Quelle chanteuse a été nommée Chevalier de l'Ordre national du [[Québec]] en 2012 pour sa contribution à la culture et à la musique québécoise ?
+Quelle chanteuse québécoise est nommée chevalière de l'[[Ordre national du Québec]] en 2012 ?
 
 ###### Description
 

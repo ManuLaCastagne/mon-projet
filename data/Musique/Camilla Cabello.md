@@ -24,6 +24,7 @@ questions:
  - En 2019, quelle chanteuse cubano-américaine collabore avec Shawn Mendes pour interpréter "Senorita", avant de former un couple avec lui dans la vie?
 culture_g_score: 73
 culture_g_justification: "Chanteuse pop largement connue grâce à Fifth Harmony, Havana et plusieurs collaborations, avec une fréquence de quiz notable mais une importance historique limitée."
+revue_claude: 2026-12-28
 ---
 ![Image de Camilla Cabello](https://upload.wikimedia.org/wikipedia/commons/2/25/Camila_Cabello_Grammys_2017.png)
 
@@ -33,7 +34,7 @@ Quel est le nom de l'artiste qui a quitté le groupe [[Fifth Harmony]] en 2016 p
 
 Quelle chanteuse a sorti le single à succès "[[Havana]]" en 2017, qui a atteint le sommet des charts dans plusieurs pays ? <!-- score: 8 -->
 
-Qui est l'artiste d'origine cubaine qui a remporté un [[Grammy Award]] du meilleur album pop vocal en 2019 pour son album "[[Camila]]" ?
+Quelle chanteuse pop est née le 3 mars 1997 à [[Cojímar]], près de La Havane ?
 
 ###### Description
 

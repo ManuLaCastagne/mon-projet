@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Connue surtout pour un unique grand succès français, ce qui limite fortement sa fréquence et son rendement d’apprentissage."
+revue_claude: 2026-12-28
 ---
 ![Image de Larusso](https://upload.wikimedia.org/wikipedia/commons/b/b0/Larusso_en_2011.png)
 

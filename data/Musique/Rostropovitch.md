@@ -24,6 +24,7 @@ questions:
  - En 1989, quel violoncelliste russe, ayant enseigné au conservatoire de Moscou, offre un récital au pied du mur de Berlin pour célébrer sa chute?
 culture_g_score: 67
 culture_g_justification: "Grand violoncelliste du XXe siècle, Rostropovitch offre des liens utiles entre musique classique, URSS, dissidence et chute du Mur."
+revue_claude: 2026-12-28
 ---
 ![Image de Rostropovitch](https://upload.wikimedia.org/wikipedia/commons/9/97/Mstislav_Rostropovich_in_Khimki_Reservoir_2016-05-06_Pic_12.JPG)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Grand violoncelliste du XXe siècle, Rostropovitch off
 
 Quel violoncelliste russe a interprété les [[Suites pour violoncelle solo]] de [[Bach]] au [[Mur de Berlin]] en 1989 pour célébrer la chute du Mur ? <!-- score: 6 -->
 
-Quel célèbre musicien a dû quitter l'[[Union soviétique]] en 1974 après avoir soutenu publiquement le dissident [[Alexandre Soljenitsyne]] ?
+Quel violoncelliste quitte l'[[Union soviétique]] en 1974 après avoir soutenu l'écrivain dissident [[Alexandre Soljenitsyne]] ?
 
-Quel chef d'orchestre a été nommé directeur musical de l'[[Orchestre National de France]] en 1977 et l'est resté jusqu'en 1983 ?
+Quel violoncelliste dirige de 1977 à 1994 l'[[Orchestre symphonique national]] de [[Washington (district de Columbia)|Washington]] ?
 
 ###### Description
 

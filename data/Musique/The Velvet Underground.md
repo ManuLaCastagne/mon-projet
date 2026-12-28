@@ -7,6 +7,7 @@ aliases:
 date: 1967
 culture_g_score: 80
 culture_g_justification: "Groupe fondateur du rock alternatif, associé à Andy Warhol, au Velvet Underground et à une influence artistique durable."
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

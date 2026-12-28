@@ -27,16 +27,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Artiste internationale associée à Fast Car, aux chansons engagées et à la scène musicale de la fin des années 1980."
+revue_claude: 2026-12-28
 ---
 ![Image de Tracy Chapman](https://upload.wikimedia.org/wikipedia/commons/5/5e/Tracy_Chapman_3.jpg)
 
 ###### Questions
 
-Quel artiste, née en 1964, a remporté trois [[Grammy Awards]] en 1989 pour son album éponyme et sa chanson "Fast Car"?
+Quelle chanteuse, née en 1964 à [[Cleveland]], remporte trois Grammy Awards en 1989, dont celui de la révélation de l'année ?
 
-Qui a interprété la chanson "Talkin' 'bout a Revolution", laquelle est devenue un hymne pour le mouvement des droits civiques après sa sortie en 1988?
+Quelle chanteuse se fait connaître en juin 1988 en chantant « Talkin' 'bout a Revolution » au concert pour les 70 ans de [[Nelson Mandela]] à [[Wembley]] ?
 
-Quelle chanteuse a vu son titre "Fast Car" revenir dans les charts britanniques en 2011 grâce à une reprise par "[[Michael Collings]]" dans [[Britain's Got Talent]]?
+Quelle chanteuse devient en 2023 la première artiste noire à remporter le prix de la chanson de l'année aux [[Country Music Association Awards]] avec « Fast Car », reprise par [[Luke Combs]] ?
 
 ###### Description
 

@@ -24,6 +24,7 @@ questions:
  - En 2013, quel groupe de rap chante "En direct de la Lune", tiré de l'album...
 culture_g_score: 53
 culture_g_justification: "Collectif majeur du rap français des années 2010, régulièrement associé à L'Apogée et à quelques titres emblématiques."
+revue_claude: 2026-12-28
 ---
 ![Image de Sexion d'assaut](https://upload.wikimedia.org/wikipedia/commons/e/e8/SEXION_D%27ASSAUT-8.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Collectif majeur du rap français des années 2010, r�
 
 Quel groupe de rap français a sorti l'album intitulé [[L'Apogée]] en 2012 ? 
 
-Quel collectif musical parisien a connu un immense succès avec la chanson [[Ma Direction]] ?
+Quel groupe de rap, dont font partie [[Gims]], [[Black M]] et [[Lefa]], publie en 2010 l'album « [[L'École des points vitaux]] » ?
 
-Quel groupe a reçu la récompense du meilleur groupe aux [[Trace Urban Music Awards]] en 2013 ?
+Quel groupe de rap remporte aux [[NRJ Music Awards]] 2013 le prix de la chanson francophone de l'année avec « [[Avant qu'elle parte]] » ?
 
 ###### Description
 

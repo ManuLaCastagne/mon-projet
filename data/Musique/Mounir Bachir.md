@@ -29,17 +29,18 @@ metier:
 identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Virtuose irakien majeur du oud, pertinent pour la culture musicale arabe mais trop spécialisé pour une priorité généraliste."
+revue_claude: 2026-12-28
 ---
 
 ![Image de Mounir Bachir](https://upload.wikimedia.org/wikipedia/commons/2/2e/%D9%85%D9%86%D9%8A%D8%B1_%D8%A8%D8%B4%D9%8A%D8%B1_1958.jpg)
 
 ###### Questions
 
-Quel joueur de oud irakien de renom, né en 1930 à [[Mossoul]], est souvent crédité d'avoir modernisé la musique traditionnelle arabe grâce à ses techniques novatrices ? 
+Quel joueur de oud né en 1930 à [[Mossoul]] a ajouté une corde grave à son instrument au début des années 1950 ?
 
-Qui a été membre de l'Orchestre de la Radio de [[Bagdad]] dès 1950, devenant ensuite une figure centrale de la musique irakienne moderne ? <!-- score: 1 -->
+Quel joueur de oud irakien obtient en 1960 un doctorat de musicologie à l'université de [[Budapest]] ?
 
-Quel virtuose a enregistré l'album "[[Makaam I]]" en 1971, un chef-d'œuvre qui a contribué à populariser le oud en dehors des frontières du [[Moyen-Orient]] ?
+Quel joueur de oud irakien, mort en 1997, s'apprêtait à jouer au [[Théâtre de la Ville]] avec son disciple [[Julien Weiss]] ?
 
 ###### Description
 

@@ -22,7 +22,7 @@ indice_6:
   - pop-rock
 culture_g_score: 80
 culture_g_justification: Sonny & Cher permettent des questions sur la pop des années 1960, la télévision américaine, « I Got You Babe » et la carrière politique de Sonny Bono.
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 ---
 
 ![Image de Sonny & Cher](https://upload.wikimedia.org/wikipedia/commons/8/87/Sonny_%26_Cher_1973.JPG)
