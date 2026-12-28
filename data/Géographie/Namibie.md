@@ -26,17 +26,16 @@ questions:
  - Riche, notamment en diamants et en uranium. Délimité par l'Atlantique à l'ouest, par le Kalahari à l'est, je m'étends du nord au sud entre l'Angola et l'Afrique du Sud.  Abritant le désert du Namib, je suis…
 culture_g_score: 60
 culture_g_justification: "Pays assez classique des quiz, surtout associé au désert du Namib, aux dunes, à la faune et à l'Afrique australe, mais moins central que les grands États mondiaux."
+revue_claude: 2026-12-28
 ---
 ![Image de Namibie](https://upload.wikimedia.org/wikipedia/commons/2/2a/Duna_en_Sossusvlei%2C_Namibia%2C_2018-08-06%2C_DD_002.jpg)
 
 ![[Carte_Namibie.png]]
 ###### Questions
 
-Quel pays possède le plus vieux désert du monde, le désert du [[Namib]], qui est estimé avoir au moins 55 millions d'années ?
+Quel pays possède le désert du [[Namib]], tenu pour le plus vieux désert du monde ?
 
-Quel pays abrite le [[Sossusvlei]], une célèbre plaine d'argile entourée par des dunes rouges emblématiques, et qui est située dans le parc national de [[Namib-Naukluft]] ?
-
-Quelle nation a introduit la première politique de conservation nationale au monde dans les années 1990, permettant aux communautés locales de gérer leurs propres zones de vie sauvage sous forme de « conservatoires » ?
+Quel pays abrite le [[Sossusvlei]], cuvette d'argile cernée de dunes rouges dans le parc national du [[Namib-Naukluft]] ?
 
 ###### Description
 

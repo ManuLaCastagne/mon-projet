@@ -27,17 +27,16 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Capitale du Liberia utile pour l’histoire de la colonisation afro-américaine, mais rarement interrogée seule."
+revue_claude: 2026-12-28
 ---
 ![Image de Monrovia](https://upload.wikimedia.org/wikipedia/commons/c/c6/MonroviaLB14.png)
 
 ![[Carte_Monrovia.png]]
 ###### Questions
 
-Quel est le nom de la capitale du [[Liberia]], un pays fondé par d'anciens esclaves américains en 1822?
+Quelle est la capitale du [[Liberia]], pays fondé par d'anciens esclaves américains ?
 
-Dans quelle ville, nommée en hommage au cinquième président des [[États-Unis]], [[James Monroe]], se trouve le siège du gouvernement libérien?
-
-Quel est le principal port de commerce et la plus grande ville de [[Liberia]], qui a officiellement été fondée en 1822? <!-- score: 4 -->
+Quelle capitale africaine porte le nom de [[James Monroe]], cinquième président des [[États-Unis]] ?
 
 ###### Description
 

@@ -29,17 +29,14 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Tobrouk est un repère classique de la guerre du désert, mais son intérêt général repose surtout sur quelques épisodes militaires."
+revue_claude: 2026-12-28
 ---
 ![Image de Tobrouk](https://upload.wikimedia.org/wikipedia/commons/2/28/Tobrouk_01.jpg)
 
 ![[Carte_Tobrouk.png]]
 ###### Questions
 
-Quel célèbre port libyen situé près de la frontière égyptienne a été le théâtre d'une importante bataille de la [[Seconde Guerre mondiale]] entre 1941 et 1942 ?
-
-Quelle ville côtière de [[Libye]] a été le point de départ de l'expédition d'évacuation connue sous le nom d'[[Operation Agreement]] en 1942 ?
-
-Quel site en [[Libye]], capturé par les forces britanniques en 1941, a joué un rôle clé dans le contrôle de la route côtière nord-africaine pendant la [[Seconde Guerre mondiale]] ? <!-- score: 3 -->
+Quel port libyen proche de l'Égypte est assiégé en 1941 pendant la [[Seconde Guerre mondiale]] ?
 
 ###### Description
 

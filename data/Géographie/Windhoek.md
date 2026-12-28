@@ -27,17 +27,16 @@ pays:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Capitale de la Namibie utile pour la géographie africaine et l’histoire coloniale, mais peu fréquente dans les quiz généralistes."
+revue_claude: 2026-12-28
 ---
 ![Image de Windhoek](https://upload.wikimedia.org/wikipedia/commons/5/5e/Iglesia_de_Cristo%2C_Windhoek%2C_Namibia%2C_2018-08-04%2C_DD_02.jpg)
 
 ![[Carte_Windhoek.png]]
 ###### Questions
 
-Quelle ville est devenue la capitale de la [[Namibie]] lorsque le pays a obtenu son indépendance en 1990 ?
+Quelle est la capitale de la [[Namibie]], indépendante depuis 1990 ?
 
-Quelle ville accueille annuellement le festival de l'Oktoberfest, en dehors de [[Munich]], depuis 1962 ?
-
-Quel est le nom de la ville où se trouve le parc national de [[Daan Viljoen]], une réserve naturelle populaire en [[Namibie]] ?
+Près de quelle capitale se trouve la réserve naturelle de [[Daan Viljoen]] ?
 
 ###### Description
 

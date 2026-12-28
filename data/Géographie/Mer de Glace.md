@@ -29,17 +29,18 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Glacier français connu du tourisme alpin et des questions sur le réchauffement climatique, mais relativement spécialisé."
+revue_claude: 2026-12-28
 ---
 ![Image de Mer de Glace](https://upload.wikimedia.org/wikipedia/commons/1/12/Mer_de_Glac%C3%A9%2C_ice_climbing.jpg)
 
 ![[Carte_Mer de Glace.png]]
 ###### Questions
 
-Quelle est la plus grande langue glaciaire du massif du [[Mont Blanc]] située en France qui attire chaque année environ 500 000 visiteurs ? 
+Quel glacier du massif du [[Mont-Blanc]] reçoit son nom actuel en 1741 de l'explorateur anglais William Windham ?
 
-Quel glacier, dont l'épaisseur a diminué d'environ 120 mètres depuis 1850, est accessible via le fameux train à crémaillère [[Montenvers]] chemin de fer construit en 1908 ?
+Quel glacier est desservi depuis [[Chamonix-Mont-Blanc|Chamonix]] par le chemin de fer à crémaillère du [[Montenvers]] ?
 
-Quel site célèbre héberge la grotte de glace, creusée chaque année depuis 1946, permettant aux visiteurs de découvrir l'intérieur d'un glacier ?
+Dans quel glacier creuse-t-on chaque année, depuis le milieu du XXe siècle, une grotte de glace ouverte aux visiteurs ?
 
 ###### Description
 

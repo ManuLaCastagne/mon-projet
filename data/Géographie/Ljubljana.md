@@ -27,17 +27,14 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale slovène identifiable et utile pour la géographie européenne, l’architecture de Plečnik, l’histoire yougoslave et l’écologie urbaine."
+revue_claude: 2026-12-28
 ---
 ![Image de Ljubljana](https://upload.wikimedia.org/wikipedia/commons/c/ca/Rifling_of_a_cannon_%28M75%3B_90mm%3B_y.1891%3B_Austro-Hungarian%3B_exposed_in_Ljubljana%2C_Slovenia%29.jpg)
 
 ![[Carte_Ljubljana.png]]
 ###### Questions
 
-Dans quelle ville d'Europe a eu lieu le premier vol humain en [[montgolfière]] dans les [[Balkans]] en 1791 ?
-
-Quelle capitale européenne a été la première à désigner une femme, [[Viktoria Potočnik]], comme maire en 1994 ?
-
-Quelle ville est désignée comme la [[capitale verte de l'Europe]] par la Commission européenne en 2016 pour son engagement en faveur du développement durable ?
+Quelle ville est [[capitale verte de l'Europe]] en 2016, titre décerné par la Commission européenne ?
 
 ###### Description
 

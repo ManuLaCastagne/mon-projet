@@ -24,7 +24,7 @@ indice_6 :
   - Basilique Saint-Julien de Brioude
 culture_g_score: 48
 culture_g_justification: "Département utile pour Le Puy-en-Velay, la source de la Loire, le Massif central et le patrimoine religieux, sans être une priorité nationale."
-revue_claude: 2026-12-08
+revue_claude: 2026-12-28
 ---
 ![[Carte_Haute-Loire.png]]
 
@@ -32,7 +32,7 @@ revue_claude: 2026-12-08
 
 Dans quel département se trouve Le [[Puy-en-Velay]], départ de la Via Podiensis vers Saint-Jacques-de-Compostelle ?
 
-Dans quel département se trouve la source de la [[Loire]], le plus long fleuve de France, qui prend naissance au [[Mont Gerbier-de-Jonc]] ?
+Dans quel département se trouve [[Le Puy-en-Velay]] ?
 
 Quel département est créé le 4 mars 1790 à partir du Velay et du Brivadois ?
 

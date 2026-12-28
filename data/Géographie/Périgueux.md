@@ -26,17 +26,14 @@ questions:
  - Ville située à 473 km au sud-ouest de Paris, je compte environ 30 000 habitants.  Etablie sur une boucle de l'Isle, je conserve la tour de Vésone datant de l'époque gallo-romaine, ainsi que de très belles maisons et hôtels particuliers du XVe siècle. Située au coeur du Périgord...
 culture_g_score: 51
 culture_g_justification: "Ville historique de Dordogne intéressante pour l’Antiquité et le patrimoine, mais assez rarement interrogée dans les quiz généralistes."
+revue_claude: 2026-12-28
 ---
 ![Image de Périgueux](https://upload.wikimedia.org/wikipedia/commons/f/f1/P%C3%A9rigueux_24_Borne_incendie_2014.jpg)
 
 ![[Carte_Périgueux.png]]
 ###### Questions
 
-Dans quelle ville, [[Bertrand de Got]], qui deviendra plus tard [[le pape Clément V]], est-il devenu évêque en 1296 ? 
-
-Où se trouve le [[Musée gallo-romain Vesunna]], conçu par l'architecte [[Jean Nouvel]], inauguré en 2003 et abritant d'importants vestiges archéologiques ? <!-- score: 4 -->
-
-Quelle ville abrite la célèbre [[réserve naturelle]] de la [[Tourbière de Vendoire]], offrant une vue unique de la faune et de la flore locales, à environ 30 kilomètres au nord ?
+Dans quelle ville se trouve le musée gallo-romain Vesunna, conçu par [[Jean Nouvel]] et inauguré en 2003 ?
 
 ###### Description
 

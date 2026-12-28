@@ -18,6 +18,7 @@ indice_6:
 culture_g_score: 45
 culture_g_justification: "Nouvelle capitale de la Guinée équatoriale depuis 2026, en remplacement de Malabo : utile pour les questions de capitales africaines et d'actualité."
 creation: cm033
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

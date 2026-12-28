@@ -26,17 +26,14 @@ questions:
   - Comptant beaucoup d'édifices coloniaux, en Asie du Sud-Est…
 culture_g_score: 60
 culture_g_justification: "Ancienne capitale birmane, Rangoun se rencontre dans les questions sur le Myanmar, la pagode Shwedagon et la guerre d’indépendance."
+revue_claude: 2026-12-28
 ---
 ![Image de Rangun](https://upload.wikimedia.org/wikipedia/commons/5/53/2016_Rangun%2C_Pagoda_Szwedagon_%28143%29.jpg)
 
 ![[Carte_Rangun.png]]
 ###### Questions
 
-Quelle était la capitale de la Birmanie avant d'être déplacée à [[Naypyidaw]] en 2006 ?
-
-Quelle ville fut connue sous le nom de [[Yangon]] et demeure l'une des plus grandes villes du [[Birmanie]] malgré le déplacement de la capitale ?
-
-Quelle ville birmane a été le théâtre de nombreux événements historiques, incluant la signature de l'accord de paix d'[[Aung San]] en 1947 ?
+Quelle ville est la capitale de la Birmanie jusqu'à son transfert à [[Naypyidaw]], officiel le 27 mars 2006 ?
 
 ###### Description
 

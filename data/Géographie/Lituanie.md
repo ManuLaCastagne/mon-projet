@@ -23,16 +23,15 @@ indice_6 :
   - Courlande
 culture_g_score: 60
 culture_g_justification: "Pays balte régulièrement interrogé pour son indépendance vis-à-vis de l’URSS, Vilnius, son histoire médiévale et sa géographie européenne."
+revue_claude: 2026-12-28
 ---
 ![[Carte_Lituanie.png]]
 
 ###### Questions
 
-Quel pays a été le premier au monde à déclarer son indépendance de l'[[Union soviétique]] le 11 mars 1990 ?
+Quelle république soviétique est la première à proclamer son indépendance, le 11 mars 1990 ?
 
-Quel pays a pour capitale [[Vilnius]], une ville qui a été désignée [[Capitale européenne de la culture]] en 2009 ?
-
-Quel pays d'[[Europe]] a pour langue officielle le [[lituanien]], une des langues indo-européennes les plus anciennes et les plus conservatrices encore parlées ?
+Quel pays a pour capitale [[Vilnius]], [[capitale européenne de la culture]] en 2009 ?
 
 ###### Description
 

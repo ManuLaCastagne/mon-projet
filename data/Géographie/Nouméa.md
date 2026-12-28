@@ -26,17 +26,14 @@ questions:
  - Dans quelle ville peut-on flâner sur la place des Cocotiers ou faire ses courses dans le marché de Port Moselle ?
 culture_g_score: 48
 culture_g_justification: "Capitale de la Nouvelle-Calédonie mobilisable en géographie ultramarine, dans la culture kanak et pour le lagon, mais peu fréquente."
+revue_claude: 2026-12-28
 ---
 ![Image de Nouméa](https://upload.wikimedia.org/wikipedia/commons/4/4b/Flag_of_Noum%C3%A9a%2C_New_Caledonia.png)
 
 ![[Carte_Nouméa.png]]
 ###### Questions
 
-Quelle ville est devenue la capitale de la [[Nouvelle-Calédonie]] en 1904, déplaçant la capitale précédente depuis 1860 ?
-
-Dans quelle ville se trouve l'un des plus grands lagons du monde, classé au [[patrimoine mondial de l'UNESCO]] depuis 2008 ?
-
-Dans quelle ville a eu lieu le premier [[Marathon international]] en 1986, attirant des coureurs de toute la région du [[Pacifique]] ?
+Quelle ville, créée en 1854 sous le nom de Port-de-France, prend son nom actuel en 1866 ?
 
 ###### Description
 

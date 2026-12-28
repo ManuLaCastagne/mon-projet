@@ -21,15 +21,15 @@ identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Plus haut sommet des États-Unis hors Alaska, repère classique de la géographie américaine et de la sierra Nevada."
 creation: cm033
-revue_claude: 2026-12-03
+revue_claude: 2026-12-28
 ---
 ![Image de Mont Whitney](https://upload.wikimedia.org/wikipedia/commons/f/f9/Mount_Whitney_2003-03-25.jpg)
 
 ###### Questions
 
-Quel sommet de Californie, culminant à 4 417 mètres, est le plus haut des États-Unis en dehors de l'[[Alaska]] ?
+Quel sommet de Californie, culminant à 4 417 mètres, est le plus haut des États-Unis hors [[Alaska]] ?
 
-Quel sommet de granite est le point culminant de la [[Sierra Nevada|sierra Nevada]], en Californie ?
+Quel sommet de granite est le point culminant de la [[Sierra Nevada (États-Unis)|sierra Nevada]] ?
 
 Quelle montagne de Californie, nommée par des membres du California Geological Survey en 1864, a été gravie pour la première fois en 1873 ?
 

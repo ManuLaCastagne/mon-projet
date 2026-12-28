@@ -26,17 +26,14 @@ questions:
  - Quel massif savoyard, culminant à plus de 3800 m, entre les vallées de l'Arc (cristal) et de l'Isère, abrite un parc national...
 culture_g_score: 48
 culture_g_justification: "Massif associé au premier parc national français, aux Alpes et à la protection de la faune, avec une fréquence modérée."
+revue_claude: 2026-12-28
 ---
 ![Image de Vanoise](https://upload.wikimedia.org/wikipedia/commons/a/aa/Mountain_massif_of_Fj%C3%B8lhaugen_at_Knutevika_in_Senja%2C_Troms%2C_Norway%2C_2015_September.jpg)
 
 ![[Carte_Vanoise.png]]
 ###### Questions
 
-Quel est le nom du premier parc national créé en France en 1963 pour protéger les populations de bouquetins dans les [[Alpes]]?
-
-Quel massif montagneux abrite la plus grande population de chamois de France depuis la création de son parc national en 1963?
-
-Quel parc national, situé dans le département de la [[Savoie]], offre une route célèbre appelée la "Route des Grandes Alpes" depuis son inauguration en 1937?
+Quel parc, créé en 1963 pour protéger le bouquetin, est le premier parc national français ?
 
 ###### Description
 
