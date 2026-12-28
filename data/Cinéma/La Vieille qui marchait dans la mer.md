@@ -28,8 +28,7 @@ culture_g_score: 40
 culture_g_justification: "Adaptation assez confidentielle de San-Antonio, surtout utile pour Jeanne Moreau et le cinéma français des années 1990."
 revue_claude: 2026-12-17
 ---
-![Image de Vieille qui marchait dans la mer](https://upload.wikimedia.org/wikipedia/commons/5/59/S%C3%A9gur_-_Jean_qui_grogne_et_Jean_qui_rit.djvu)
-
+![[Pasted image 20261228172945.png]]
 ###### Questions
 
 Quel film de [[Laurent Heynemann]] (1991) s'ouvre en Guadeloupe, où Lady M. initie un jeune plagiste à l'arnaque ?

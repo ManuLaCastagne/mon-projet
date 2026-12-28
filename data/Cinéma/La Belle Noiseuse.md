@@ -32,8 +32,7 @@ culture_g_score: 59
 culture_g_justification: "Œuvre importante de Jacques Rivette ouvrant sur Balzac, la peinture, la création artistique et Cannes, mais destinée surtout aux cinéphiles."
 revue_claude: 2026-12-16
 ---
-![Image de La Belle Noiseuse](https://upload.wikimedia.org/wikipedia/commons/9/9c/La_belle_noiseuse_%284189844555%29.jpg)
-
+![[Pasted image 20261228172912.png]]
 ###### Questions
 
 Quel film de [[Jacques Rivette]] (1991), avec [[Michel Piccoli]], [[Emmanuelle Béart]] et [[Jane Birkin]], reçoit le [[prix Méliès]] ?

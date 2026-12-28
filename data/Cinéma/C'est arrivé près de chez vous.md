@@ -31,8 +31,7 @@ culture_g_score: 77
 culture_g_justification: "Film culte du cinéma belge et du faux documentaire, régulièrement cité pour Benoît Poelvoorde, son humour noir et son approche controversée des médias."
 revue_claude: 2026-12-15
 ---
-![Image de C'est arrivé près de chez vous](https://upload.wikimedia.org/wikipedia/commons/9/9e/Camera_crew_of_the_Dutch_tv_program_Man_bites_dog.JPG)
-
+![[Pasted image 20261228173237.png]]
 ###### Questions
 
 Dans quel film belge de 1992, réalisé par [[Rémy Belvaux]], [[André Bonzel]] et [[Benoît Poelvoorde]], suit-on le quotidien fictif et violent d'un tueur en série, tout en adoptant le style d'un faux documentaire ?
@@ -43,4 +42,6 @@ Quel film culte belge de 1992, parodie de l'émission ''[[Strip-Tease (émission
 
 ###### Description
 
-Le film belge [[C'est arrivé près de chez vous]], réalisé par [[Rémy Belvaux]], [[André Bonzel]] et [[Benoît Poelvoorde]], est sorti en 1992. Ce faux documentaire noir et satirique suit le personnage de Ben, interprété par [[Benoît Poelvoorde]], un tueur en série charismatique, et explore les conséquences de la violence et du voyeurisme à travers un angle scandaleux et provocateur. Le film a été tourné avec un budget extrêmement limité, principalement en noir et blanc, et il est devenu culte grâce à sa critique acerbe de la société ainsi qu'à l'interprétation mémorable de [[Poelvoorde]]. Primé au [[Festival de Cannes]] dans la section [[Semaine de la Critique]], il a marqué les esprits par son audace et sa singularité.
+Le film belge [[C'est arrivé près de chez vous]], réalisé par [[Rémy Belvaux]], [[André Bonzel]] et [[Benoît Poelvoorde]], est sorti en 1992. 
+
+Ce faux documentaire noir et satirique suit le personnage de Ben, interprété par [[Benoît Poelvoorde]], un tueur en série charismatique, et explore les conséquences de la violence et du voyeurisme à travers un angle scandaleux et provocateur. 

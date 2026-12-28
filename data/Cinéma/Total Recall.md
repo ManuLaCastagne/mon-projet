@@ -29,8 +29,7 @@ culture_g_score: 76
 culture_g_justification: "Classique de science-fiction populaire, utile pour Verhoeven, Schwarzenegger, Philip K. Dick, Mars et les effets spéciaux."
 revue_claude: 2026-12-08
 ---
-![Image de Total Recall](https://upload.wikimedia.org/wikipedia/commons/4/4c/TotalRecall_2012_logo.PNG)
-
+![[Pasted image 20261228172816.png]]
 ###### Questions
 
 Quel film de [[Paul Verhoeven]] de 1990 met en scène [[Arnold Schwarzenegger]] dans un rôle où il ne sait plus si ses souvenirs de la planète [[Mars]] sont réels ou implantés ? <!-- score: 4 -->
