@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Jack Demsey
 tags: 
   - Sport
   - None
@@ -24,7 +26,7 @@ culture_g_score: 64
 culture_g_justification: "Champion poids lourds historique et adversaire de Carpentier, Dempsey constitue une bonne référence de l’histoire de la boxe."
 revue_claude: 2026-12-12
 ---
-![Image de Jack Demsey](https://upload.wikimedia.org/wikipedia/commons/e/e4/Jack_Demsey%27s_Restauant_as_it_appeared_in_2011.jpg)
+![Image de Jack Dempsey](https://upload.wikimedia.org/wikipedia/commons/e/e4/Jack_Demsey%27s_Restauant_as_it_appeared_in_2011.jpg)
 
 ###### Questions
 

@@ -1,4 +1,6 @@
 ---
+aliases:
+  - 9 semaines et demi
 tags:
   - Cinéma
   - États-Unis
@@ -37,6 +39,6 @@ Quel film de 1986 comprend une célèbre scène de strip-tease effectué sur la 
 
 ###### Description
 
-Le film "[[9 semaines et demi]]", réalisé par [[Adrian Lyne]] et sorti en 1986, est une oeuvre emblématique du cinéma érotique. Il met en scène [[Kim Basinger]] dans le rôle d'[[Elizabeth McGraw]] et [[Mickey Rourke]] dans celui de [[John Gray]], deux personnages qui vivent une relation passionnelle et complexe à New York. 
+Le film "[[9 semaines et demie]]", réalisé par [[Adrian Lyne]] et sorti en 1986, est une oeuvre emblématique du cinéma érotique. Il met en scène [[Kim Basinger]] dans le rôle d'[[Elizabeth McGraw]] et [[Mickey Rourke]] dans celui de [[John Gray]], deux personnages qui vivent une relation passionnelle et complexe à New York. 
 
 Inspiré du roman éponyme publié en 1978 par [[Elizabeth McNeill]], le film est célèbre pour sa bande originale, notamment le morceau "[[You Can Leave Your Hat On]]" interprété par [[Joe Cocker]], qui accompagne une scène mémorable. Bien que n'ayant pas obtenu un grand succès au box-office à sa sortie, "9 semaines et demi" est devenu un film culte grâce à sa diffusion sur le marché de la vidéo et à l'intérêt croissant pour ses scènes de séduction audacieuses.

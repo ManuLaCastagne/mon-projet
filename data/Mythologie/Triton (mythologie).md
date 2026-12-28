@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Triton
 tags: 
   - Mythologie
   - Grèce
@@ -20,7 +22,7 @@ culture_g_score: 64
 culture_g_justification: "Triton est reconnaissable par sa conque, sa filiation avec Poséidon et ses représentations artistiques, notamment à la fontaine de Trevi."
 revue_claude: 2026-12-27
 ---
-![Image de Triton](https://upload.wikimedia.org/wikipedia/commons/0/00/1Triton-en.svg)
+![Image de Triton (mythologie)](https://upload.wikimedia.org/wikipedia/commons/0/00/1Triton-en.svg)
 
 ###### Questions
 
@@ -39,9 +41,9 @@ Dans l'art et la littérature, son image émerge particulièrement à l’époqu
 
 ###### Archives description
 
-De manière surprenante, [[Triton]] est souvent associé à la [[Triton]]ia, une conque marine qu'il souffle en l'utilisant comme une trompette, pour contrôler les vagues et calmer les tempêtes selon [[Virgile]] dans l'[[Énéide]], démontrant ainsi son influence sur les phénomènes naturels. <!-- cm071 fait inexact (Tritonia) 2026-12-23 -->
+De manière surprenante, Triton est souvent associé à la Tritonia, une conque marine qu'il souffle en l'utilisant comme une trompette, pour contrôler les vagues et calmer les tempêtes selon [[Virgile]] dans l'[[Énéide]], démontrant ainsi son influence sur les phénomènes naturels. <!-- cm071 fait inexact (Tritonia) 2026-12-23 -->
 
-[[Triton]] est une divinité marine <!-- cm101 corrigée 2026-12-26 -->
+Triton est une divinité marine <!-- cm101 corrigée 2026-12-26 -->
 
 ###### Archives en-tête
 

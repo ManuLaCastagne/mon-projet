@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Wachoswki
 tags: 
   - Cinéma
   - États-Unis
@@ -26,9 +28,9 @@ culture_g_score: 80
 culture_g_justification: "Duo directement associé à Matrix, à la science-fiction, à la réalisation, à la transition de genre et à plusieurs œuvres connues."
 revue_claude: 2026-12-27
 ---
-![Image de Wachoswki](https://upload.wikimedia.org/wikipedia/commons/7/7e/Lana_and_Lilly_Wachowski.jpg)
+![Image de Wachowski](https://upload.wikimedia.org/wikipedia/commons/7/7e/Lana_and_Lilly_Wachowski.jpg)
 
-![Image de Wachoswki]()
+![Image de Wachowski]()
 
 ###### Questions
 

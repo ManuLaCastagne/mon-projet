@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Boiteux
 tags: 
   - Sport
   - None
@@ -24,7 +26,7 @@ culture_g_score: 12
 culture_g_justification: "Le sujet renvoie à une personnalité sportive peu connue et à des anecdotes trop spécifiques pour être prioritaire."
 revue_claude: 2026-12-27
 ---
-![Image de Boiteux](https://upload.wikimedia.org/wikipedia/commons/c/c7/Jean_Boiteux_1952.jpg)
+![Image de Jean Boiteux](https://upload.wikimedia.org/wikipedia/commons/c/c7/Jean_Boiteux_1952.jpg)
 
 ###### Questions
 
@@ -36,4 +38,4 @@ Il s'est illustré lors des [[Jeux Olympiques]] de [[Helsinki]] en [[1952]], où
 
 Fait étonnant : Il est l'un des rares nageurs français à avoir décroché une médaille olympique dans cette discipline à cette époque, un exploit qui restera longtemps inégalé.
 
-Après sa carrière sportive, [[Boiteux]] est devenu conseiller technique dans la région Rhône-Alpes, contribuant au développement de la natation française jusqu'à sa retraite.
+Après sa carrière sportive, [[Jean Boiteux]] est devenu conseiller technique dans la région Rhône-Alpes, contribuant au développement de la natation française jusqu'à sa retraite.

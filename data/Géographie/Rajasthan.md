@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Rahjastan
 description: Désert du Thar |  Jaipur |  Jodhpur |  Fort d'Amber |  Lac Pichola |  Udaipur |
 superficie: 342239
 tags:
@@ -25,7 +27,7 @@ culture_g_score: 68
 culture_g_justification: "Le Rajasthan est un État indien emblématique, régulièrement associé aux palais, au désert du Thar, à Jaipur et au patrimoine religieux."
 revue_claude: 2026-12-18
 ---
-![Image de Rahjastan]()
+![Image de Rajasthan]()
 
 ###### Questions
 

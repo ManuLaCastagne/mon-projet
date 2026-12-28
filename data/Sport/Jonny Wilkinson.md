@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Johnny Wilkinson
 tags: 
   - Sport
   - Français
@@ -24,7 +26,7 @@ culture_g_score: 77
 culture_g_justification: "Le drop de la finale de 2003 en fait une référence très classique des quiz de rugby et du sport britannique."
 revue_claude: 2026-12-12
 ---
-![Image de Johnny Wilkinson](https://upload.wikimedia.org/wikipedia/commons/2/2d/Jonathan_Peter_Wilkinson_London_2015_%284%29-trimmed.jpg)
+![Image de Jonny Wilkinson](https://upload.wikimedia.org/wikipedia/commons/2/2d/Jonathan_Peter_Wilkinson_London_2015_%284%29-trimmed.jpg)
 
 ###### Questions
 
@@ -36,7 +38,7 @@ Quel rugbyman anglais a rejoint le club français [[Rugby Club Toulonnais]] en [
 
 ###### Description
 
-[[Johnny Wilkinson]] est un joueur de rugby anglais légendaire, né le 25 mai 1979 à [[Frimley]], une ville du Surrey. 
+[[Jonny Wilkinson]] est un joueur de rugby anglais légendaire, né le 25 mai 1979 à [[Frimley]], une ville du Surrey. 
 
 Il est surtout connu pour avoir marqué le drop de la victoire lors de la finale de la [[Coupe du Monde de rugby]] en 2003, offrant ainsi à l'[[Angleterre]] son premier titre mondial de rugby. 
 

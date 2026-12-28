@@ -1,4 +1,6 @@
 ---
+aliases:
+  - East Ledger
 tags: 
   - Cinéma
   - États-Unis
@@ -26,7 +28,7 @@ culture_g_score: 0
 culture_g_justification: "Salle de cinéma très obscure et sans ancrage identifiable dans les références habituelles des quiz généralistes."
 revue_claude: 2026-12-17
 ---
-![Image de East Ledger](https://upload.wikimedia.org/wikipedia/commons/3/3e/S_Mary%2C_East_Ruston%2C_Norfolk_-_Ledger_slab_-_geograph.org.uk_-_2064338.jpg)
+![Image de Heath Ledger](https://upload.wikimedia.org/wikipedia/commons/3/3e/S_Mary%2C_East_Ruston%2C_Norfolk_-_Ledger_slab_-_geograph.org.uk_-_2064338.jpg)
 
 ###### Questions
 

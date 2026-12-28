@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Lampassée
 tags: 
   - DCDL
   - Animaux
@@ -17,7 +19,7 @@ indice_6 :
 revue_claude: 2026-12-27
 ---
 
-![Image de Lampassée](https://upload.wikimedia.org/wikipedia/commons/c/ca/Blason_Henri_Ier_de_Pologne.svg)
+![Image de Lampassé](https://upload.wikimedia.org/wikipedia/commons/c/ca/Blason_Henri_Ier_de_Pologne.svg)
 
 ###### Questions
 

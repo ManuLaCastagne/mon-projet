@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Grand Chemin
 tags: 
   - Cinéma
   - France
@@ -26,7 +28,7 @@ culture_g_score: 60
 culture_g_justification: "Classique du cinéma français familial, souvent associé à Jean-Loup Hubert, Anémone et au thème de l’enfance."
 revue_claude: 2026-12-16
 ---
-![Image de Grand Chemin](https://upload.wikimedia.org/wikipedia/commons/f/fd/Chemin_Grand_Br%C3%BBlaz_Crottet_1.jpg)
+![Image de Le Grand Chemin](https://upload.wikimedia.org/wikipedia/commons/f/fd/Chemin_Grand_Br%C3%BBlaz_Crottet_1.jpg)
 
 ###### Questions
 

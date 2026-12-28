@@ -1,4 +1,6 @@
 ---
+aliases:
+  - Triton
 tags: 
   - Animaux
 indice_1 : 
@@ -19,7 +21,7 @@ culture_g_score: 68
 culture_g_justification: "Le triton permet des questions croisées sur les amphibiens, la régénération et la lune de Neptune, ce qui le rend assez rentable."
 revue_claude: 2026-12-26
 ---
-![Image de Triton](https://upload.wikimedia.org/wikipedia/commons/0/00/1Triton-en.svg)
+![Image de Triton (amphibien)](https://upload.wikimedia.org/wikipedia/commons/0/00/1Triton-en.svg)
 
 ###### Questions
 
