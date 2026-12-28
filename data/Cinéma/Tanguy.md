@@ -29,16 +29,14 @@ culture_g_score: 64
 culture_g_justification: "Comédie française populaire ayant donné son nom à un phénomène social, avec des angles liés au film, aux acteurs et à la société."
 revue_claude: 2026-11-24
 ---
-
-![Image de Tanguy](https://upload.wikimedia.org/wikipedia/commons/8/8c/Brest_-_Tour_Tanguy.jpg)
-
+![[Pasted image 20261228160603.png]]
 ###### Questions
 
 Quel prénom porte le fils de 28 ans qui refuse de quitter ses parents dans le film d'[[Étienne Chatiliez]] (2001) ?
 
 Dans quel film de 2001 les parents joués par [[Sabine Azéma]] et [[André Dussollier]] tentent-ils de se débarrasser de leur fils ?
 
-Quel prénom, popularisé par une comédie de 2001, désigne familièrement un jeune adulte qui s'éternise chez ses parents ?
+Quel prénom, popularisé par une comédie de 2001, désigne familièrement un jeune adulte joué par Eric Berger qui s'éternise chez ses parents ?
 
 ###### Description
 
@@ -47,5 +45,3 @@ Le film "[[Tanguy]]" est une comédie française réalisée par [[Étienne Chati
 Il raconte l'histoire de [[Tanguy Guetz]], un trentenaire interprété par [[Éric Berger]], qui vit toujours chez ses parents, incarnés par [[André Dussollier]] et [[Sabine Azéma]]. 
 
 Le film explore avec humour le thème de la génération boomerang, où les enfants ont du mal à quitter le nid familial, une problématique qui devient centrale dans le cinéma des années 2000. 
-
-"Tanguy" a connu un succès notable au box-office français, réalisant plus de 4 millions d'entrées lors de sa sortie.

@@ -31,11 +31,10 @@ culture_g_score: 84
 culture_g_justification: "Film français mondialement identifiable, très rentable pour Jeunet, Tautou, Montmartre, Yann Tiersen et les Oscars."
 revue_claude: 2026-12-14
 ---
-![Image de Amélie Poulain](https://upload.wikimedia.org/wikipedia/commons/e/ef/Am%C3%A9lie_%28Piano_music_recording%2C_The_Fabulous_Destiny_of_Am%C3%A9lie_Poulai%29_played_in_the_real_piano_classroom_by_piano_teacher_Jason_M._C.%2C_Han_%28Jixun%29.wav)
-
+![[Pasted image 20261228160109.png]]
 ###### Questions
 
-Quel film réalisé par [[Jean-Pierre Jeunet]] en 2001, avec [[Audrey Tautou]], a été nommé cinq fois aux Oscars ?
+Quel film réalisé par [[Jean-Pierre Jeunet]] en 2001, avec [[Audrey Tautou]]et [[Matthieu Kassovitz]], a été nommé cinq fois aux Oscars ?
 
 Dans quel film l'héroïne, serveuse au Café des 2 Moulins à [[Montmartre]], organise-t-elle une chasse au trésor pour rendre un album photo perdu ?
 
@@ -43,4 +42,8 @@ Quel long-métrage, dont la bande originale réalisée par [[Yann Tiersen]] a re
 
 ###### Description
 
-[[Le Fabuleux Destin d'Amélie Poulain]] est un film emblématique du cinéma français, réalisé par [[Jean-Pierre Jeunet]] et sorti en 2001. Le rôle principal, [[Le Fabuleux Destin d'Amélie Poulain]], est magistralement interprété par [[Audrey Tautou]], une actrice alors peu connue qui a vu sa carrière décoller grâce à ce film. L'intrigue se déroule principalement dans le quartier de [[Montmartre]] à Paris, qui devient un personnage à part entière grâce à l'esthétique unique de Jeunet. La bande originale, composée par [[Yann Tiersen]], a également joué un rôle crucial dans le succès du film, contribuant à son ambiance poétique et rêveuse.
+[[Le Fabuleux Destin d'Amélie Poulain]] est un film emblématique du cinéma français, réalisé par [[Jean-Pierre Jeunet]] et sorti en 2001. 
+
+Le rôle principal, [[Le Fabuleux Destin d'Amélie Poulain]], est magistralement interprété par [[Audrey Tautou]], une actrice alors peu connue qui a vu sa carrière décoller grâce à ce film. 
+
+L'intrigue se déroule principalement dans le quartier de [[Montmartre]] à Paris, qui devient un personnage à part entière grâce à l'esthétique unique de Jeunet. La bande originale, composée par [[Yann Tiersen]], a également joué un rôle crucial dans le succès du film, contribuant à son ambiance poétique et rêveuse.

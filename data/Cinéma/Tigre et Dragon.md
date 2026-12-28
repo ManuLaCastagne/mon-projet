@@ -37,10 +37,14 @@ revue_claude: 2026-12-08
 
 Quel film d'[[Ang Lee]], présenté par Taïwan, remporte l'Oscar du meilleur film en langue étrangère en 2001 ?
 
-Quel film d'[[Ang Lee]], sur une musique de [[Tan Dun]], remporte quatre Oscars en 2001 ?
-
 Quel film d'arts martiaux de 2000, avec [[Chow Yun-fat]] et [[Michelle Yeoh]], relance l'intérêt pour le genre du wuxia ?
 
 ###### Description
 
-Le film [[Tigre et Dragon]], réalisé par [[Ang Lee]], est sorti en 2000 et a révolutionné le genre des arts martiaux en Occident grâce à son esthétique soignée et ses chorégraphies aériennes. Situé dans la Chine ancienne, le récit suit l'histoire de [[Li Mu Bai]], un célèbre épéiste interprété par [[Chow Yun-fat]], et [[Yu Shu Lien]], jouée par [[Michelle Yeoh]], alors qu'ils tentent de récupérer une épée légendaire appelée "Destinée de Jade". Le film a remporté quatre Oscars en 2001, y compris celui du meilleur film en langue étrangère, et s'est hissé au rang de film non anglophone le plus lucratif aux États-Unis à cette époque. En plus de son succès critique et commercial, [[Tigre et Dragon]] a été acclamé pour sa bande originale composée par [[Tan Dun]], qui a également valu un Oscar à son compositeur.
+Le film [[Tigre et Dragon]], réalisé par [[Ang Lee]], est sorti en 2000 et a révolutionné le genre des arts martiaux en Occident grâce à son esthétique soignée et ses chorégraphies aériennes. 
+
+Situé dans la Chine ancienne, le récit suit l'histoire de [[Li Mu Bai]], un célèbre épéiste interprété par [[Chow Yun-fat]], et [[Yu Shu Lien]], jouée par [[Michelle Yeoh]], alors qu'ils tentent de récupérer une épée légendaire appelée "Destinée de Jade". 
+
+Le film a remporté quatre Oscars en 2001, y compris celui du meilleur film en langue étrangère, et s'est hissé au rang de film non anglophone le plus lucratif aux États-Unis à cette époque. 
+
+En plus de son succès critique et commercial, [[Tigre et Dragon]] a été acclamé pour sa bande originale composée par [[Tan Dun]], qui a également valu un Oscar à son compositeur.
