@@ -34,7 +34,7 @@ identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Mer stratégique fréquemment liée à la géographie européenne, à la Russie, à la Crimée et à plusieurs conflits."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 ---
 ![Image de Mer Noire](https://upload.wikimedia.org/wikipedia/commons/f/fb/Black_Sea_Nasa_May_25_2004.jpg)
 
@@ -43,9 +43,7 @@ revue_claude: 2026-11-25
 
 Quelle mer a donné son ancien nom, le Pont-Euxin, au terme d'« euxinisme », qui désigne l'absence d'oxygène dans ses eaux profondes ?
 
-Quelle mer, située entre l'Europe de l'Est et l'Asie occidentale, a été le théâtre de la guerre de [[Crimée]] de 1853 à 1856 ?
-
-Dans quelle mer le sulfure d'hydrogène s'accumule-t-il à des niveaux toxiques en profondeur, parce que ses eaux profondes, plus salées, ne se mélangent pas avec les eaux de surface ?
+Quelle mer baigne [[Sébastopol]], base navale assiégée pendant la [[guerre de Crimée]] (1853-1856) ?
 
 ###### Description
 

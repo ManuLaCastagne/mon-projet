@@ -29,17 +29,18 @@ pays:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Le Baïkal est un grand classique des records géographiques grâce à sa profondeur, son ancienneté et ses réserves d’eau douce."
+revue_claude: 2026-12-28
 ---
 ![Image de Lac Baïkal](https://upload.wikimedia.org/wikipedia/commons/5/53/Lake_Baikal_in_winter.jpg)
 
 ![[Carte_Lac Baïkal.png]]
 ###### Questions
 
-Quel est le lac le plus profond du monde, atteignant environ 1 642 mètres de profondeur, situé en [[Russie]] ?
+Quel lac de [[Sibérie]] est le plus profond du monde, avec environ 1 642 mètres ?
 
-Quel lac est généralement reconnu comme étant le plus ancien du monde, formé il y a environ 25 millions d'années ? <!-- score: 7 -->
+Quel lac, formé il y a environ 25 millions d'années, est tenu pour le plus ancien du monde ?
 
-Quel lac contient environ 20 % des réserves mondiales d'eau douce non gelée, situé en [[Sibérie]] ?
+Quel lac renferme environ 20 % des réserves mondiales d'eau douce liquide ?
 
 ###### Description
 

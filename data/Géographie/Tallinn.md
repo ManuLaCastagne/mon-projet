@@ -27,17 +27,16 @@ pays:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale européenne intéressante par son patrimoine médiéval, son histoire estonienne, ses transports et ses festivals."
+revue_claude: 2026-12-28
 ---
 ![Image de Tallinn](https://upload.wikimedia.org/wikipedia/commons/b/b7/Catedral_de_Alejandro_Nevsky%2C_Tallin%2C_Estonia%2C_2012-08-11%2C_DD_46.JPG)
 
 ![[Carte_Tallinn.png]]
 ###### Questions
 
-Quelle est la première ville au monde à avoir offert gratuitement à ses résidents des transports en commun au début de l'année 2013 ?
+Quelle ville devient le 1er janvier 2013 la première capitale européenne dotée de transports en commun gratuits pour ses résidents ?
 
-Quelle ville d'[[Estonie]], anciennement connue sous le nom de [[Reval]], a vu son nom moderne officialisé le 24 février 1918 lors de la déclaration d'indépendance ?
-
-Quelle capitale accueille chaque année depuis 1997 le festival de musique [[Black Nights Film Festival]], l'un des plus grands festivals de cinéma du nord de l'Europe ?
+Quelle capitale accueille depuis 1997 le festival du film des Nuits noires, en novembre ?
 
 ###### Description
 

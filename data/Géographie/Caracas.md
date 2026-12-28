@@ -24,6 +24,7 @@ pays:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale régulièrement demandée, notamment via le Venezuela et Simón Bolívar, mais avec une portée culturelle plus limitée."
+revue_claude: 2026-12-28
 ---
 ![Image de Caracas](https://upload.wikimedia.org/wikipedia/commons/9/95/El_Para%C3%ADso_tunnel_main_gate_of_Caracas.jpg)
 
@@ -32,7 +33,7 @@ culture_g_justification: "Capitale régulièrement demandée, notamment via le V
 
 Quelle est la capitale du [[Venezuela]], fondée en 1567 par [[Diego de Losada]] ?
 
-Quelle ville était le lieu de naissance de [[Simon Bolivar]] en 1783, le libérateur d'une grande partie de l'Amérique du Sud ? <!-- score: 4 -->
+Dans quelle ville naît en 1783 [[Simón Bolívar]], le Libérateur ?
 ###### Description
 
 [[Caracas]], la capitale du [[Venezuela]], est nichée dans une vallée pittoresque située à environ 900 mètres d'altitude dans la chaîne de montagnes côtières des [[Andes]]. 

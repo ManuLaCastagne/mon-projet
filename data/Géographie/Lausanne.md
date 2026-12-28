@@ -29,17 +29,16 @@ pays:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Lausanne est utile pour le lac Léman, la Suisse, le mouvement olympique et les institutions internationales, avec plusieurs angles indépendants."
+revue_claude: 2026-12-28
 ---
 ![Image de Lausanne](https://upload.wikimedia.org/wikipedia/commons/8/8e/2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Evren_alam_et_Moritz_W.jpg)
 
 ![[Carte_Lausanne.png]]
 ###### Questions
 
-Quelle ville a accueilli en 1994 le siège du [[Comité international olympique]] qui était auparavant à [[Paris]]?
+Dans quelle ville [[Pierre de Coubertin]] transfère-t-il en 1915 le siège du [[Comité international olympique]], jusque-là à [[Paris]] ?
 
-Quelle ville suisse a été nommée capitale du développement durable par l'[[Union internationale pour la conservation de la nature]] lors de son congrès en 2008?
-
-Dans quelle ville se trouve le [[Musée olympique]], inauguré le [[23 juin 1993]]?
+Dans quelle ville se trouve le [[Musée olympique]], inauguré le 23 juin 1993 ?
 
 ###### Description
 

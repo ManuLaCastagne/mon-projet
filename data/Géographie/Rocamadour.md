@@ -26,17 +26,18 @@ questions:
  - Quelle cité touristique du Lot, bâtie sur un rocher dominant la gorge de l'Alzou, doit son nom à un ermite nommé Amadour?
 culture_g_score: 72
 culture_g_justification: "Site médiéval et pèlerin majeur, Rocamadour permet des questions sur le patrimoine, la religion, la géographie, la préhistoire et le fromage."
+revue_claude: 2026-12-28
 ---
 ![Image de Rocamadour](https://upload.wikimedia.org/wikipedia/commons/a/ae/Rocamadour_AOC.jpg)
 
 ![[Carte_Rocamadour.png]]
 ###### Questions
 
-Dans quel village du [[Lot (département)]], situé sur une falaise, peut-on admirer un célèbre sanctuaire marial qui a attiré des pèlerins depuis le XIIe siècle ?
+Quel village du [[Lot (département)|Lot]], accroché à une falaise, accueille depuis le XIIe siècle les pèlerins d'un sanctuaire marial ?
 
-Quel est le nom de la cité médiévale fortifiée qui a son nom inscrit sur un fromage d'appellation d'origine protégée (AOP) fabriqué depuis 1450 ?
+Quel village du [[Lot (département)|Lot]] donne son nom à un fromage de chèvre AOC depuis 1996 ?
 
-Dans quel village du sud-ouest de la France peut-on visiter une grotte ornée de peintures préhistoriques découverte en 1920 et qui illustre des pratiques rituelles anciennes ?
+Dans quelle commune du [[Lot (département)|Lot]] la grotte des Merveilles conserve-t-elle des dessins du Paléolithique ?
 
 ###### Description
 

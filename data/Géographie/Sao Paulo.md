@@ -24,17 +24,16 @@ questions:
  - Métropole d'Amérique latine, je suis reliée à mon aéroport par une route traversée par le tropique du Capricorne. Fondée en 1554, le jour de la fête du saint qui m'a donné son nom, j'ai connu une forte expansion...
 culture_g_score: 80
 culture_g_justification: "Immense métropole brésilienne, importante pour l’économie, la démographie, la culture et plusieurs repères nationaux."
+revue_claude: 2026-12-28
 ---
 ![Image de Sao Paulo](https://upload.wikimedia.org/wikipedia/commons/f/fd/Municipal_Market_of_S%C3%A3o_Paulo_city.jpg)
 
 ![[Carte_Sao Paulo.png]]
 ###### Questions
 
-Dans quelle ville se trouve l'[[avenue Paulista]], célèbre artère financière du [[Brésil]] inaugurée en 1891 ?
+Dans quelle ville se trouve l'[[avenue Paulista]], artère financière inaugurée en 1891 ?
 
-Quelle ville abrite la plus grande [[parade de carnaval]] au monde, avec un défilé qui a réuni plus de 5 millions de participants en 2017 ?
-
-Dans quelle ville a été inauguré le premier [[métro]] du [[Brésil]] en 1974 ?
+Dans quelle ville est inauguré en 1974 le premier [[métro]] du Brésil ?
 
 ###### Description
 

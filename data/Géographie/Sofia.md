@@ -27,17 +27,14 @@ pays:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale ancienne des Balkans, utile pour la Bulgarie, l’histoire européenne, la religion et la géographie régionale."
+revue_claude: 2026-12-28
 ---
 ![Image de Sofia](https://upload.wikimedia.org/wikipedia/commons/1/16/Sofia_Massif_and_Sofia_Glacier%2C_Karachay-Cherkessia%2C_Caucasus_Mountains.jpg)
 
 ![[Carte_Sofia.png]]
 ###### Questions
 
-Quelle est la ville où s'est tenue la première édition du [[Festival des arts de la rue]] en [[Bulgarie]] en 1989 ? 
-
-Quelle est la capitale européenne qui a accueilli le siège central du [[Parti communiste bulgare]] de 1946 jusqu'à sa dissolution en 1990 ? 
-
-Quelle ville est le lieu de naissance de l'actrice [[Nina Dobrev]], star de [[The Vampire Diaries]], en 1989 ?
+Dans quelle ville naît en 1989 l'actrice [[Nina Dobrev]], héroïne de « [[The Vampire Diaries]] » ?
 
 ###### Description
 
