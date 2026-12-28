@@ -26,8 +26,7 @@ culture_g_score: 40
 culture_g_justification: "Film fantastique de Terry Gilliam relativement secondaire, malgré son lien indirect avec les célèbres conteurs allemands."
 revue_claude: 2026-12-03
 ---
-![Image de Les Frères Grimm](https://upload.wikimedia.org/wikipedia/commons/b/b7/Les_fr%C3%A8res_Grimm%2C_leur_vie_et_leurs_travaux_%28IA_lesfrresgrimmleu00baud%29.pdf)
-
+![[Pasted image 20261228162319.png]]
 ###### Questions
 
 En 2005, dans quel film de [[Terry Gilliam]], [[Monica Bellucci]] interprète-t-elle le rôle d'une sorcière appelée la Reine du miroir ?

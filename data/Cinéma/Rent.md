@@ -31,8 +31,7 @@ culture_g_score: 63
 culture_g_justification: "Œuvre musicale importante autour de Broadway, du sida et de Jonathan Larson, mais son adaptation filmique est moins incontournable."
 revue_claude: 2026-12-16
 ---
-![Image de Rent](https://upload.wikimedia.org/wikipedia/commons/8/8f/Nederlander-theatre-rent.jpg)
-
+![[Pasted image 20261228162359.png]]
 ###### Questions
 
 Quel film de 2005 adapte la comédie musicale de [[Jonathan Larson]], mort en 1996 quelques jours avant la première représentation ?

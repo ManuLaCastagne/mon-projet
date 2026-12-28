@@ -28,8 +28,7 @@ culture_g_score: 47
 culture_g_justification: "Film connu lié aux diamants de la guerre et à Leonardo DiCaprio, mais généralement limité à quelques questions de cinéma et de géopolitique."
 revue_claude: 2026-12-27
 ---
-![Image de Blood Diamond](https://upload.wikimedia.org/wikipedia/commons/1/18/Blood-Diamond-Child-Labor-Amnesty-Game-fiend.jpg)
-
+![[Pasted image 20261228162659.png]]
 ###### Questions
 
 Dans quel film de [[Leonardo DiCaprio]] sorti en 2006 les enjeux du commerce des diamants de la guerre sont-ils explorés ? 
@@ -42,6 +41,4 @@ Quel long métrage réalisé par [[Edward Zwick]] traite des conflits en [[Sierr
 
 Le film met en vedette [[Leonardo DiCaprio]], [[Djimon Hounsou]] et [[Jennifer Connelly]] dans une histoire intense qui se déroule pendant la guerre civile en [[Sierra Leone]] dans les années 1990. 
 
-Il attire l'attention sur le sombre trafic de diamants de guerre, connus sous le nom de diamants de sang, utilisés pour financer les conflits armés. 
-
-[[Leonardo DiCaprio]] a reçu une nomination aux Oscars pour son rôle dans ce film, soulignant sa performance puissante en tant qu'archétype du protagoniste moralement ambigu.
+Il attire l'attention sur le sombre trafic de diamants de guerre, connus sous le nom de diamants de sang, utilisés pour financer les conflits armés.

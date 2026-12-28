@@ -29,8 +29,7 @@ culture_g_score: 32
 culture_g_justification: "Comédie française identifiable par son titre et Michel Blanc, mais peu fréquente et peu structurante dans les quiz."
 revue_claude: 2026-12-17
 ---
-![Image de Je vous trouve très beau](https://upload.wikimedia.org/wikipedia/commons/0/04/You_are_so_beautiful..._-_panoramio.jpg)
-
+![[Pasted image 20261228162232.png]]
 ###### Questions
 
 Dans quel film Aymé Pigrenet, agriculteur de la [[Drôme (département)|Drôme]], perd-il son épouse et s'inscrit-il dans une agence matrimoniale ?
@@ -41,4 +40,10 @@ Dans quel film de 2005 [[Medeea Marinescu]] joue-t-elle Elena, une jeune Roumain
 
 ###### Description
 
-[[Je vous trouve très beau]] est un film français réalisé par [[Isabelle Mergault]] et sorti en 2005. Le film met en scène [[Michel Blanc]] dans le rôle d'[[Aymé Pigrenet]], un agriculteur veuf et solitaire qui décide de chercher une nouvelle épouse en [[Roumanie]]. [[Medeea Marinescu]] joue le rôle d'[[Elena]], la jeune femme qu'il ramène en France, et leur relation évolue de manière touchante et souvent humoristique. Le film a été récompensé par le César du meilleur premier film en 2007, illustrant le talent d'[Isabelle Mergault]] pour la comédie dramatique.
+[[Je vous trouve très beau]] est un film français réalisé par [[Isabelle Mergault]] et sorti en 2005. 
+
+Le film met en scène [[Michel Blanc]] dans le rôle d'[[Aymé Pigrenet]], un agriculteur veuf et solitaire qui décide de chercher une nouvelle épouse en [[Roumanie]]. 
+
+[[Medeea Marinescu]] joue le rôle d'[[Elena]], la jeune femme qu'il ramène en France, et leur relation évolue de manière touchante et souvent humoristique. 
+
+Le film a été récompensé par le César du meilleur premier film en 2007, illustrant le talent d'[Isabelle Mergault]] pour la comédie dramatique.
