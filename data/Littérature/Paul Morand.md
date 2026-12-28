@@ -30,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Écrivain et diplomate important des années 1920, mais son œuvre et son parcours restent des connaissances secondaires."
-revue_claude: 2026-11-30
+revue_claude: 2026-12-28
 ---
 ![Image de Paul Morand](https://upload.wikimedia.org/wikipedia/commons/0/01/Paul_Morand.jpg)
 
@@ -41,6 +41,8 @@ Quel écrivain diplomate publie en 1922 le recueil de nouvelles [[Ouvert la nuit
 Quel écrivain n'est élu à l'[[Académie française]] qu'en 1968, après que [[Charles de Gaulle]] a longtemps mis son veto ?
 
 Quel écrivain fut le représentant de [[Régime de Vichy|Vichy]] à [[Bucarest]], puis en Suisse en 1944 ?
+
+Quel écrivain publie en 1941 chez [[Gallimard]] « [[L'Homme pressé (roman)|L'Homme pressé]] », histoire de l'antiquaire Pierre Niox obsédé par le temps qui passe, adaptée au cinéma par [[Édouard Molinaro]] avec [[Alain Delon]] ? <!-- cm043 enrichissement 2026-12-28 -->
 
 ###### Description
 

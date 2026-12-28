@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français récompensé, utile pour Tonie Marshall, les César et son casting, mais moins central que les grands classiques du cinéma."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-28
 ---
 ![Image de Vénus Beauté (Institut)](https://upload.wikimedia.org/wikipedia/commons/f/ff/Recueil_de_m%C3%A9moires%2C_rapports_et_documents_relatifs_%C3%A0_l%27observation_du_passage_de_V%C3%A9nus_sur_le_soleil._Tome_III%2C_1re_partie.pdf)
 
@@ -48,3 +48,5 @@ L'histoire se déroule autour d'Angèle, interprétée par [[Nathalie Baye]], un
 Ce film a remporté quatre César, notamment celui du [[Meilleur Film]] et du [[Meilleur Réalisateur]], lors de la cérémonie des Césars en 2000.
 
 Parmi les autres acteurs notables, on retrouve [[Samuel Le Bihan]], [[Mathilde Seigner]] et [[Audrey Tautou]], offrant au film une dimension humaine et chaleureuse axée sur les interactions personnelles et les émotions.
+
+Sa réalisatrice, [[Tonie Marshall]], est la fille de l'actrice [[Micheline Presle]], qui joue dans le film le rôle de la tante Maryse, et de l'acteur et réalisateur américain [[William Marshall (réalisateur)|William Marshall]]. Le film fait d'elle la première femme à recevoir le [[César de la meilleure réalisation]]. <!-- cm043 enrichissement 2026-12-28 -->
