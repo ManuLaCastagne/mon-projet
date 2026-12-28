@@ -480,3 +480,30 @@ Chaque nuit, après les fiches pauvres et la vérification des données, sur `cm
      nationalité : celle que retiendrait un quiz (pays moderne) ;
    - une fiche dont tout est juste passe à `identite: verifiee`.
 3. Compte rendu dans la demande de fusion : fiches complétées, vérifiées, corrections et leurs motifs.
+
+## Arbitrages du PO (décision du PO du 28/12/2026)
+
+Le PO arbitre en cochant des cases, sans relire les PR. Tous les doutes passent par **un seul ticket** du dépôt culture-max,
+ouvert, avec l'étiquette `arbitrage` (« Arbitrages du PO (à cocher) », #120 à sa création) :
+`curl -s "https://api.github.com/repos/ManuLaCastagne/culture-max/issues?labels=arbitrage&state=open"`.
+Chaque doute y est un bloc `### Annn · énoncé`, suivi de 2 à 4 cases `- [ ] option`, la recommandée en premier.
+
+**Au début de chaque nuit, avant les créations :**
+1. Lis le ticket. Pour chaque bloc qui a au moins une case cochée (`- [x]`), applique **la première option cochée**, comme une
+   demande du PO, avec les règles habituelles : source pour tout fait, QA par un agent séparé, renommage par `git mv`
+   (méthode CM-071), purge des archives de questions avant le commit.
+2. « Supprimer la fiche » est la seule suppression de fichier permise, et seulement sur arbitrage coché : `git rm` de la
+   fiche, et les liens `[[Nom]]` qui pointent vers elle sont remplacés par le texte simple `Nom`.
+3. Regroupe les changements dans une PR dédiée `arbitrages/AAAA-MM-JJ` (base main), qui reste ouverte.
+4. Mets le ticket à jour (corps du ticket, `PATCH /issues/<n>`) :
+   - retire chaque bloc appliqué et ajoute une ligne au « Journal » : `Annn · option retenue · résultat (PR #n)` ;
+   - un bloc coché mais impossible à appliquer (source introuvable, contradiction) reste en place, ses cases décochées, avec
+     sous son titre une ligne `> ⚠ nuit du JJ/MM : raison`.
+   Ne touche pas aux blocs sans case cochée.
+
+**À la fin de chaque nuit :** chaque doute pour le PO (question au PO, fiche qui mélange deux sujets, création ambiguë,
+renommage possible, donnée non sourcée à trancher…) devient un **nouveau bloc** du ticket, numéroté à la suite du plus grand
+`Annn` existant (journal compris). Rédige 2 à 4 options concrètes : la recommandée en premier, suivie de « — recommandé »,
+puis « Ne rien faire (déjà réglé, ou à laisser tel quel) » quand c'est pertinent. Les commentaires de lot et de ticket
+renvoient au ticket d'arbitrage au lieu de laisser des questions en suspens : plus aucun doute ne reste seulement dans une
+PR ou un ticket de signalements.
