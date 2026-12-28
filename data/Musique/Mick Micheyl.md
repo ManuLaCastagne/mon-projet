@@ -29,12 +29,13 @@ metier:
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Chanteuse et sculptrice liée à un succès précis des années 1950, aujourd’hui peu connue et rarement interrogée hors de la chanson française spécialisée."
+revue_claude: 2026-12-28
 ---
 ![Image de Mick Micheyl](https://upload.wikimedia.org/wikipedia/commons/4/46/%22C%27est_tellement_diff%C3%A9rent%2C_nous%22%2C_valse_de_Mick_Micheyl%2C_interpr%C3%A9t%C3%A9e_par_Jo_Krasker_%C3%A0_l%27accord%C3%A9on.jpg)
 
 ###### Questions
 
-En 1950, quelle chanteuse a reçu le [[Grand prix du disque de l'Académie Charles Cros]] pour sa chanson « [[Le Gamin de Paris]] » ? <!-- score: 5 -->
+Quelle chanteuse obtient en 1953 le grand prix de l'[[Académie Charles-Cros]] pour « Ni toi, ni moi » ?
 ###### Description
 
 [[Mick Micheyl]], de son vrai nom [[Paulette Michey]], est une chanteuse et sculptrice française née en 1922 à [[Lyon]]. 

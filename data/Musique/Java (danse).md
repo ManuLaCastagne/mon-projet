@@ -22,12 +22,13 @@ indice_6:
   - Costumes colorés
 culture_g_score: 48
 culture_g_justification: "Danse caractéristique du bal musette et de la culture parisienne, mais donnant lieu à peu de questions réellement distinctes."
+revue_claude: 2026-12-28
 ---
 ![Image de Java (danse)](https://upload.wikimedia.org/wikipedia/commons/2/27/Partitionlajava.jpg)
 
 ###### Questions
 
-Quelle danse de couple à 3 temps, dont chacun est marqué, est exécutée à petits pas ?
+Quelle danse de bal musette, dérivée de la [[mazurka]], est une valse rapide à trois temps qui se danse à petits pas dandinés ?
 ###### Description
 
 La [[Java]] est une danse apparue à Paris au début du XXe siècle, précisément en 1911. 

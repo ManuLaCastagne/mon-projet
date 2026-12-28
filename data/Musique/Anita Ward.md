@@ -24,6 +24,7 @@ questions:
  - En 1979, quelle chanteuse, originaire de Memphis connaît le succès avec le titre "Ring my bell"?
 culture_g_score: 36
 culture_g_justification: "Anita Ward est presque exclusivement connue pour « Ring My Bell », ce qui limite fortement la transversalité du sujet."
+revue_claude: 2026-12-28
 ---
 ![Image de Anita Ward](https://upload.wikimedia.org/wikipedia/commons/a/a9/Anita_Ward_%28cropped%29.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Anita Ward est presque exclusivement connue pour « Ri
 
 Dans le hit disco de 1979, quelle chanteuse américaine a atteint le sommet des charts avec la chanson "[[Ring My Bell]]" ?
 
-Quel artiste a débuté sa carrière comme enseignante avant de devenir célèbre mondialement grâce à un seul titre à succès en 1979 ?
+Quelle chanteuse disco, diplômée en psychologie du [[Rust College]], enregistre en 1979 son premier album, « Songs of Love » ?
 
-Quelle ancienne enseignante a conquis les classements musicaux avec un tube disco en 1979, intitulé "[[Ring My Bell]]" ?
+Quelle chanteuse de [[Memphis (Tennessee)|Memphis]] a enregistré en 1979 un tube disco écrit à l'origine par Frederick Knight pour [[Stacy Lattisaw]] ?
 
 ###### Description
 

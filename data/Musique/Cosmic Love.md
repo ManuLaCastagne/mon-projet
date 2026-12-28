@@ -22,16 +22,15 @@ indice_6 :
   - affinités astrales
 culture_g_score: 40
 culture_g_justification: "Chanson appréciée des amateurs de Florence and the Machine, mais encore trop spécifique pour revenir souvent dans les quiz généralistes."
+revue_claude: 2026-12-28
 ---
 ![Image de Cosmic Love](https://upload.wikimedia.org/wikipedia/commons/1/1a/Image_of_lungs_and_liver.jpg)
 
 ###### Questions
 
-Quelle chanson du groupe [[Florence and the Machine]] sortie en 2010 évoque les thèmes de l'amour et de l'univers?  
+Quel titre de [[Florence and the Machine]], extrait de l'album « [[Lungs]] », sort le 5 juillet 2010 comme sixième et dernier single ?
 
-Dans quel single de [[Florence Welch]] peut-on trouver une métaphore comparant une relation amoureuse à l'immensité cosmique?  
-
-Comment s'intitule le morceau de l'album "[[Lungs]]" qui a fait l'objet d'un clip vidéo où l'on voit des motifs célestes et stellaires?
+Quelle chanson de [[Florence Welch]] accompagne l'épisode 11 de la saison 6 de « [[Grey's Anatomy]] » ?
 
 ###### Description
 

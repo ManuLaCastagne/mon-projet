@@ -27,16 +27,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Artiste contemporain identifiable par «The Cure» et son mélange de rap et de chanson, mais encore peu installé dans les quiz classiques."
+revue_claude: 2026-12-28
 ---
 ![Image de Eddy de Pretto](https://upload.wikimedia.org/wikipedia/commons/e/ef/Eddy_de_Pretto_en_concert_au_Botanique_%C3%A0_Bruxelles_le_5_mai_2018_-_39.jpg)
 
 ###### Questions
 
-Quel chanteur a reçu le [[Prix Charles-Cros]] en 2018 pour son album [[The Cure]] ?  
+Quel lauréat des iNOUïS du [[Printemps de Bourges]] 2017 publie en mars 2018 son premier album, « [[Cure (album)|Cure]] » ?
 
-Quel artiste a été nominé pour le prix de l'album révélation de l'année aux [[Victoires de la musique]] 2019 avec son premier album [[The Cure]] ?  
+Quel chanteur de [[Créteil]] interroge l'virilité dominante dans son titre « [[Kid (chanson)|Kid]] », sorti en EP en 2017 ?
 
-Quel chanteur a fait une apparition dans la série [[Hippocrate (série)|Hippocrate]] diffusée sur [[Canal+]] en 2021 ?
+Quel chanteur a joué en 2013 dans le film « [[Paulette (film)|Paulette]] » de [[Jérôme Enrico]] ?
 
 ###### Description
 

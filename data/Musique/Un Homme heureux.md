@@ -5,6 +5,7 @@ tags:
 date: 1991
 culture_g_score: 44
 culture_g_justification: "Chanson française identifiable par son interprète et son incipit, mais offrant peu d’angles indépendants."
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

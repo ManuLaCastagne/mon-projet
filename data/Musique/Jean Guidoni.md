@@ -31,13 +31,13 @@ metier:
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Chanteur à textes reconnu dans un cercle spécialisé, mais très peu présent dans les quiz généralistes."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 ![Image de Jean Guidoni](https://upload.wikimedia.org/wikipedia/commons/8/89/Michel_Guidoni_et_la_troupe_des_2_%C3%A2nes.jpeg)
 
 ###### Questions
 
-En 1985, quel chanteur corse s'étant fait connaître avec "La Leçon d'amour" interprète "Drugstore 18 heures" ?
+Quel chanteur né à [[Toulon]] enregistre en 1982 l'album « Crime passionnel », composé par [[Astor Piazzolla]] ?
 ###### Description
 
 [[Jean Guidoni]] est un chanteur français né en 1952 à [[Toulon]], connu pour ses performances captivantes et ses chansons à textes riches en émotion. 

@@ -24,16 +24,17 @@ questions:
  - En 2004, quel groupe français rend hommage à l'ancien footballeur de l'AS Saint-Etienne Johnny Rep dans une chanson homonyme?
 culture_g_score: 44
 culture_g_justification: "Groupe français connu pour « Respire » et quelques récompenses, mais dont les possibilités de questions restent limitées."
+revue_claude: 2026-12-28
 ---
 ![Image de Mickey 3D](https://upload.wikimedia.org/wikipedia/commons/0/05/Mickey_3d_-_Brest_2016_-_05.jpg)
 
 ###### Questions
 
-Quelle formation musicale a remporté la [[Victoire de la musique]] du groupe ou artiste révélation de l'année en 2001 ?
+Quel groupe remporte en 2004 la Victoire de la chanson originale de l'année pour « [[Respire (chanson)|Respire]] » ?
 
-Quel groupe français a sorti l'album "[[Tu vas pas mourir de rire]]" en 1999 ?
+Quel groupe reçoit le grand prix du disque de l'[[Académie Charles-Cros]] pour l'album « [[Tu vas pas mourir de rire]] » ?
 
-Quel groupe a été fondé par [[Mickaël Furnon]] à [[Saint-Étienne]] au début des années 1990 ?
+Quel groupe de rock, fondé en 1996 à [[Montbrison (Loire)|Montbrison]], est mené par [[Mickaël Furnon]] ?
 
 ###### Description
 

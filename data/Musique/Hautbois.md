@@ -34,7 +34,7 @@ Quel instrument joue le thème de la « scène » lente du ballet « [[Le Lac de
 
 Dans « [[Pierre et le Loup]] » de [[Sergueï Prokofiev]], quel instrument représente le canard ?
 
-Quel instrument de musique à vent est le seul à avoir fait partie de l'équipage de l'astronaute américain [[Neil Armstrong]] lors de sa mission [[Apollo 11]] en 1969?
+Quel instrument à anche double fait sa première prestation dans un orchestre en 1657, dans le ballet « L'Amour malade » de [[Jean-Baptiste Lully]] ?
 
 ###### Description
 

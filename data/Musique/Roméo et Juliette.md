@@ -24,6 +24,7 @@ questions:
  - Comédie musicale dont la première représentation a eu lieu le 19 janvier 2001 au Palais des Congrès de Paris, je dois mon livret à Gérard Presgurvic. Différencié de ma version 2010 par mon sous-titre "De la haine à l'amour", je suis associé aux chansons "Jean Cocteau"...
 culture_g_score: 44
 culture_g_justification: "Cette comédie musicale française est connue, mais reste nettement moins incontournable que la tragédie de Shakespeare dont elle s’inspire."
+revue_claude: 2026-12-28
 ---
 ![Image de Roméo et Juliette](https://upload.wikimedia.org/wikipedia/commons/b/b6/Rom%C3%A9o_et_Juliette_2009.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Cette comédie musicale française est connue, mais re
 
 Quel spectacle musical, composé par [[Gérard Presgurvic]], a été présenté pour la première fois au [[Palais des congrès de Paris]] en 2001 ?
 
-Quel album, inspiré d'une célèbre pièce de [[William Shakespeare]], s'est vendu à plus de 2 millions d'exemplaires en 2012 en France ?
+Quelle comédie musicale révèle en 2001 [[Damien Sargue]] et [[Cécilia Cara]] dans les rôles des deux amants de Vérone ?
 
-Quel spectacle a été adapté en plusieurs langues, dont l'italien, le coréen et l'anglais, après son immense succès en France ?
+Quel spectacle musical français créé en 2001 a connu des versions hongroise, russe et mongole ?
 
 ###### Description
 

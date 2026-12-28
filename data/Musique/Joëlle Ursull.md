@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Sa participation à l’Eurovision 1990 constitue un repère identifiable, mais son intérêt quiz demeure ponctuel."
+revue_claude: 2026-12-28
 ---
 ![Image de Joëlle Ursull]()
 
@@ -36,9 +37,9 @@ culture_g_justification: "Sa participation à l’Eurovision 1990 constitue un r
 
 Quelle chanteuse, ancien membre du groupe [[Zouk Machine]], a représenté la France à l'[[Eurovision]] en 1990 avec la chanson "White and Black Blues" ?
 
-Quelle artiste a atteint la deuxième place du classement du [[Concours Eurovision de la chanson 1990]] grâce à une prestation écrite par [[Serge Gainsbourg]] ?
+Quelle chanteuse se classe deuxième à [[Zagreb]] en 1990 avec une chanson composée par [[Georges Augier de Moussac]] ?
 
-Qui a remporté le titre de [[Miss France]] [[Guadeloupe]] en 1979 avant de démarrer sa carrière musicale ?
+Quelle chanteuse, élue Miss [[Morne-à-l'Eau]], devient [[Miss Guadeloupe]] en 1979 ?
 
 ###### Description
 

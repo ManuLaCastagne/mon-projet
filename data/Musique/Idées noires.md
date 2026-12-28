@@ -24,16 +24,17 @@ questions:
  - En 1983, quelle chanson, débutant par  "Il se lève, c'est l'heure, écrase son mégot", est interprétée par Bernard Lavilliers et Nicoletta?
 culture_g_score: 20
 culture_g_justification: "Œuvre musicale précise et peu connue, dont l’identification est rarement nécessaire pour résoudre une question généraliste."
+revue_claude: 2026-12-28
 ---
 ![Image de Idées noires](https://upload.wikimedia.org/wikipedia/commons/9/9c/LL-Q150_%28fra%29-DenisdeShawi-id%C3%A9es_noires.wav)
 
 ###### Questions
 
-Quel album studio majeur du chanteur belge [[François Schuiten]] a été publié en 1983 ? 
+Quel duo de [[Bernard Lavilliers]] paru en 1983, extrait de l'album « [[État d'urgence (album)|État d'urgence]] », devait d'abord associer [[Rickie Lee Jones]] ?
 
-Quel travail collaboratif entre [[François Schuiten]] et [[Benoît Peeters]] a inspiré un groupe belge pour publier un album en 1983 ?
+Quelle chanson de 1983 [[Bernard Lavilliers]] reprend-il en 2014 en duo avec [[Catherine Ringer]] ?
 
-Quel est le titre de l'album de [[François Schuiten]] qui a reçu le Grand Prix du Disque de l'[[Académie Charles Cros]] en 1983 ?
+Quel titre coécrit par [[Bernard Lavilliers]] et Jean-Paul Drand s'écoule à plus de 200 000 exemplaires en 1983, en duo avec [[Nicoletta]] ?
 
 ###### Description
 

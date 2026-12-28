@@ -20,14 +20,15 @@ indice_6:
   - Papillons autocollants
 culture_g_score: 27
 culture_g_justification: "Chanson humoristique de Gotainer surtout connue d’un public français spécifique, avec une faible probabilité d’apparition en quiz généraliste."
+revue_claude: 2026-12-28
 ---
 ![Image de Le Mambo du décalco]()
 
 ###### Questions
 
-En 1975, quelle chanson humoristique de [[Richard Gotainer]] invite les auditeurs à un voyage musical autour d'une technique d'art original ? 
+Quelle chanson de [[Richard Gotainer]], composée par [[Claude Engel]], sort en 1982 comme premier extrait de l'album « [[Chants zazous]] » ?
 
-En 1982, dans quelle chanson Gotainer dit-il "Et une tête d'Indien, sur la tranche du vélo" ?
+En 1982, quel titre de Gotainer a pour face B « La Ballade de l'obsédé » ?
 ###### Description
 
 Le [[Mambo du décalco]] est une chanson émblematique de [[Richard Gotainer]], sortie en 1982 sur l'album "[[Contes de traviole]]". 

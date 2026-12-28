@@ -30,15 +30,15 @@ metier:
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Alexandre Lagoya est important dans la guitare classique, mais reste peu connu et rarement interrogé hors de ce domaine."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 ![Image de Alexandre Lagoya](https://upload.wikimedia.org/wikipedia/commons/b/bf/Alexandre_Lagoya.jpg)
 
 ###### Questions
 
-Quel guitariste égyptien naturalisé français, disparu en 1999, s'est produit durant plusieurs années en duo avec sa femme [[Ida Presti]] ?
+Quel guitariste français, mort en 1999, forme avec son épouse [[Ida Presti]] un duo de guitares de 1950 à 1967 ?
 
-Quel célèbre guitariste franco-égyptien est né à [[Alexandrie]] en 1924 ? <!-- score: 5 -->
+Quel guitariste fonde la classe de guitare de la [[Schola Cantorum de Paris|Schola Cantorum]] avant d'enseigner au Conservatoire de Paris de 1969 à 1994 ?
 
 ###### Description
 
