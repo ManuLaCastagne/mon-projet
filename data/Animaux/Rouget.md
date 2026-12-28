@@ -17,9 +17,11 @@ questions:
  - Quel poisson grégaire de la famille des mulidés doit son nom au fait qu'il devient rouge hors de l'eau ?
 culture_g_score: 40
 culture_g_justification: "Poisson culinaire identifiable surtout dans le contexte méditerranéen, avec une fréquence de quiz modeste."
+revue_claude: 2026-12-28
 ---
 
-![Image de Rouget](https://upload.wikimedia.org/wikipedia/commons/c/c8/Rouget%2C_Georges%2C_par_Nadar%2C_BNF_Gallica.jpg)
+![Image de Rouget](https://upload.wikimedia.org/wikipedia/commons/4/47/Rouget_barbet_de_Roche_%28Mullus_Surmuletus%29_%28Ifremer_00789-90129_-_50494%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/c8/Rouget%2C_Georges%2C_par_Nadar%2C_BNF_Gallica.jpg -->
 
 ###### Questions
 

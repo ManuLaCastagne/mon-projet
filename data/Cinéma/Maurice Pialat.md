@@ -24,7 +24,7 @@ metier:
 culture_g_score: 55
 culture_g_justification: "Cinéaste majeur du cinéma d'auteur français, Palme d'or 1987, dont le nom reste surtout familier des amateurs de cinéma."
 creation: cm033
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

@@ -17,9 +17,10 @@ questions:
  - Sous quel nom connaît-on également la panthère asiatique, dite longibande, dont la taille dépasse rarement 1m de long ?
 culture_g_score: 32
 culture_g_justification: "Félin peu connu du grand public et généralement limité à des questions spécialisées de zoologie."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
-![Image de Panthère nébuleuse](https://upload.wikimedia.org/wikipedia/commons/8/8b/Neofelis_nebulosa_in_Ouwehands_Dierenpark.jpg)
+![Image de Panthère nébuleuse](https://upload.wikimedia.org/wikipedia/commons/0/08/Clouded_Leopard_%28205918213%29.jpeg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/8b/Neofelis_nebulosa_in_Ouwehands_Dierenpark.jpg -->
 
 ###### Questions
 

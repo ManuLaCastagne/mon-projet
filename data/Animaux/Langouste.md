@@ -17,8 +17,10 @@ questions:
  - Crustacé présent dans les anfractuosités rocheuses françaises, je suis caractérisé par une longue carapace bombée avec un abdomen segmenté pouvant se replier.
 culture_g_score: 64
 culture_g_justification: "Crustacé connu en gastronomie et souvent distingué du homard, avec quelques angles zoologiques et culturels."
+revue_claude: 2026-12-28
 ---
-![Image de Langouste](https://upload.wikimedia.org/wikipedia/commons/a/ac/Palinuridae_-_MBA.webm)
+![Image de Langouste](https://upload.wikimedia.org/wikipedia/commons/9/99/Lobster_300.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/ac/Palinuridae_-_MBA.webm -->
 
 ###### Questions
 

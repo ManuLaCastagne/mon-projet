@@ -17,8 +17,10 @@ questions:
   - Quel terme dérivé du mot "bleu" désigne la centaurée des moissons ?
 culture_g_score: 64
 culture_g_justification: "Fleur bleue emblématique et symbole français de mémoire de la Première Guerre mondiale, ce qui lui donne plusieurs angles classiques."
+revue_claude: 2026-12-28
 ---
-![Image de Bleuet](https://upload.wikimedia.org/wikipedia/commons/d/d2/Bleuet_de_France_circa_1950.jpg)
+![Image de Bleuet](https://upload.wikimedia.org/wikipedia/commons/a/a8/Cyanus_segetum-Bleuet-Fleur-20200730.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/d2/Bleuet_de_France_circa_1950.jpg -->
 
 ###### Questions
 

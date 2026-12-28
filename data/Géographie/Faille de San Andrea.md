@@ -23,16 +23,15 @@ questions:
  - Quelle longue fracture de l'écorce terrestre, allant du golfe de Californie au nord de San Francisco, provoque d'importances secousses ?
 culture_g_score: 84
 culture_g_justification: "Faille mondialement célèbre, utile pour les séismes, la tectonique des plaques, la Californie et l’histoire de San Francisco."
+revue_claude: 2026-12-28
 ---
 ![Image de Faille de San Andrea](https://upload.wikimedia.org/wikipedia/commons/e/ef/San_Andreas_Fault_Aerial_View.gif)
 
 ###### Questions
 
-Quelle structure géologique, située en [[Géographie/Californie]], est responsable du séisme dévastateur de [[San Francisco]] en 1906 ?
+Quelle structure géologique de [[Californie]], longue d'environ 1 300 kilomètres, est à l'origine du séisme qui ravage [[San Francisco]] en 1906 ?
 
-Quel alignement de plaques tectoniques mesure environ 1 300 kilomètres et détermine de nombreux tremblements de terre sur la côte ouest des [[États-Unis]] ?
-
-Quel phénomène géologique traverse la [[Vallée de Coachella]] et est surveillé en raison de son potentiel sismique dans la région depuis la fin des années 1800 ?
+Quelle limite entre la [[plaque pacifique]] et la [[plaque nord-américaine]] provoque de nombreux tremblements de terre sur la côte ouest des États-Unis ?
 
 ###### Description
 

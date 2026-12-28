@@ -17,9 +17,10 @@ questions:
  - Vivant entre 200 et 600 m de profondeur, je peux atteindre 90 km/h  en fendant l'eau avec aisance.
 culture_g_score: 64
 culture_g_justification: "L'espadon est un poisson marin très identifiable, exploitable dans des questions de zoologie, de pêche et de records, sans être incontournable."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
-![Image de Espadon](https://upload.wikimedia.org/wikipedia/commons/3/39/Espadon-coque.jpg)
+![Image de Espadon](https://upload.wikimedia.org/wikipedia/commons/0/0e/White_Marlin_in_North_Carolina_1394318584.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/39/Espadon-coque.jpg -->
 
 ###### Questions
 

@@ -17,9 +17,10 @@ questions:
  - Quel poisson d'eau douce, proche du saumon, peut être de fontaine ou chevalier ?
 culture_g_score: 32
 culture_g_justification: "Poisson d’eau douce surtout connu des amateurs de pêche et de géographie régionale, rarement central dans les quiz."
-revue_claude: 2026-12-13
+revue_claude: 2026-12-28
 ---
-![Image de Omble](https://upload.wikimedia.org/wikipedia/commons/8/8f/Statue_of_Tukaram_Gopal_Omble.jpg)
+![Image de Omble](https://upload.wikimedia.org/wikipedia/commons/d/d3/Omble_chevalier_Kerguelen_%28cropped%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/8f/Statue_of_Tukaram_Gopal_Omble.jpg -->
 
 ###### Questions
 

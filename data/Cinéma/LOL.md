@@ -27,7 +27,7 @@ pays:
 culture_g_score: 50
 culture_g_justification: "Gros succès populaire français de 2009, film générationnel des adolescents de l'époque, sans être un classique du cinéma."
 creation: cm033
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

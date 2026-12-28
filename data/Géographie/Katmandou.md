@@ -27,17 +27,16 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale himalayenne fréquemment associée au Népal, à l’Everest, au bouddhisme, à l’hindouisme et au séisme de 2015."
+revue_claude: 2026-12-28
 ---
 ![Image de Katmandou](https://upload.wikimedia.org/wikipedia/commons/c/c8/Kathmandu_Avion_01.JPG)
 
 ![[Carte_Katmandou.png]]
 ###### Questions
 
-Quelle est la capitale du [[Népal]], ville où la montée à l'[[Mont Everest]] commence souvent, et qui a été le site du tremblement de terre dévastateur de 2015 ?
+Quelle capitale est durement frappée par le séisme d'avril 2015 au [[Népal]] ?
 
-Quelle ville a été le point de départ de la légendaire route commerciale [[Hippie Trail]] popularisée dans les années 1960-1970 ?
-
-Quelle ville abrite le plus ancien temple bouddhiste encore en activité, le [[Swayambhunath Stupa]], dont la construction remonte au Ve siècle ?
+Quelle capitale est surplombée, depuis une colline à l'ouest, par le stupa de [[Swayambhunath]], surnommé le « temple des singes » ?
 
 ###### Description
 

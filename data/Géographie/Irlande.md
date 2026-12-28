@@ -29,20 +29,18 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Pays européen très présent dans les quiz par son histoire, sa littérature, sa géographie, sa culture et la question de la partition de l’île."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 ---
 ![Image de Irlande](https://upload.wikimedia.org/wikipedia/commons/3/3c/Irlande1.jpg)
 
 ![[Carte_Irlande.png]]
 ###### Questions
 
-Quel pays, aujourd'hui une république, est issu de l'État libre créé par le [[traité de Londres]] de décembre 1921 ?
+Quel pays, aujourd'hui une république, est issu de l'État libre créé par le [[traité anglo-irlandais]] de décembre 1921 ?
 
-Quel pays, souvent surnommé l'[[île émeraude]], compte deux sites du [[patrimoine mondial de l'UNESCO]] : Brú na Bóinne et Skellig Michael ?
+Dans quel pays se trouvent les sites de Brú na Bóinne et de Skellig Michael, inscrits au [[patrimoine mondial de l'UNESCO]] ?
 
-Quel pays a interdit, le 29 mars 2004, de fumer dans tous les lieux de travail fermés, pubs compris ?
-
-Quel pays européen a vu l'élection de [[Mary Robinson]] comme [[première femme]] présidente en 1990, marquant une étape majeure dans l'histoire politique du pays ?
+Dans quel pays [[Mary Robinson]] devient-elle en 1990 la [[première femme]] présidente ?
 
 ###### Description
 

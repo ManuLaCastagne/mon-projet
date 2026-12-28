@@ -17,9 +17,10 @@ questions:
  - Quelle race française de chevaux, créée à partir de chevaux arabes orientaux et de juments anglaises...
 culture_g_score: 64
 culture_g_justification: "Race centrale des courses hippiques, liée à Ascot, au Kentucky Derby et au vocabulaire équestre."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
-![Image de Pur-sang](https://upload.wikimedia.org/wikipedia/commons/b/b9/%221930%22_Pur_Sang_Type_35_Replica_in_Brooklyn%2C_black%2C_front_right.jpg)
+![Image de Pur-sang](https://upload.wikimedia.org/wikipedia/commons/7/7b/Horseracing_Churchill_Downs.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b9/%221930%22_Pur_Sang_Type_35_Replica_in_Brooklyn%2C_black%2C_front_right.jpg -->
 
 ###### Questions
 

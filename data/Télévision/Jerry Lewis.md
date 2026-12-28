@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 72
 culture_g_justification: "Grand comique du cinéma américain, très populaire en France où il a présenté le premier Téléthon."
 creation: cm033
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 
 ###### Questions
@@ -36,6 +36,6 @@ Quel acteur tient un rôle à contre-emploi dans « [[La Valse des pantins]] » 
 
 ###### Description
 
-Jerry Lewis, né Joseph Levitch le 16 mars 1926 à Newark (New Jersey) et mort le 20 août 2017 à Las Vegas, est un humoriste, acteur, scénariste, réalisateur et producteur américain. Monté sur scène dès l'âge de cinq ans avec ses parents artistes de variétés, il se fait connaître au milieu des années 1940 en formant avec [[Dean Martin]] le duo comique Martin and Lewis. En solo, il écrit, joue, produit et réalise « [[Le Dingue du palace]] » (1960), puis « Le Tombeur de ces dames » et « [[Docteur Jerry et Mister Love]] » (1963). Il est le pionnier du « video assist », qui permet de revoir aussitôt une prise sur le plateau.
+Jerry Lewis, né Joseph Levitch le 16 mars 1926 à Newark ([[New Jersey]]) et mort le 20 août 2017 à [[Las Vegas]], est un humoriste, acteur, scénariste, réalisateur et producteur américain. Monté sur scène dès l'âge de cinq ans avec ses parents artistes de variétés, il se fait connaître au milieu des années 1940 en formant avec [[Dean Martin]] le duo comique Martin and Lewis. En solo, il écrit, joue, produit et réalise « [[Le Dingue du palace]] » (1960), puis « Le Tombeur de ces dames » et « [[Docteur Jerry et Mister Love]] » (1963). Il est le pionnier du « video assist », qui permet de revoir aussitôt une prise sur le plateau.
 
 Sa popularité décline aux États-Unis à la fin des années 1960, mais reste forte en Europe et surtout en France : il remet un César d'honneur à [[Louis de Funès]] en 1980, reçoit la [[Légion d'honneur]] en 1984 et présente le premier [[Téléthon]] français sur [[Antenne 2]] le 6 décembre 1987. Il joue à contre-emploi dans « [[La Valse des pantins]] » de [[Martin Scorsese]] (1983) et dans « [[Arizona Dream]] » d'[[Emir Kusturica]]. Il reçoit un Oscar d'honneur en 2009.

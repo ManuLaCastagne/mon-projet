@@ -25,7 +25,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur populaire lié notamment à Batman et Beetlejuice, mais dont la fréquence en quiz généralistes reste modérée."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-28
 ---
 
 ###### Questions
@@ -40,4 +40,4 @@ Quel acteur prête sa voix à la poupée Ken dans « [[Toy Story 3]] », après 
 
 Michael Keaton, né Michael John Douglas le 5 septembre 1951 à [[Kennedy Township]] en [[Pennsylvanie]], est un acteur, producteur et réalisateur américain. Ne pouvant garder son nom à l'écran à cause de l'homonymie avec [[Michael Douglas]], il choisit « Keaton » en référence à [[Buster Keaton]]. Il perce en 1988 avec « [[Beetlejuice]] » de [[Tim Burton]], qui le choisit ensuite pour incarner Bruce Wayne dans « [[Batman]] » (1989) et « [[Batman : Le Défi]] » (1992), deux grands succès.
 
-Il joue Ray Nicolette dans « [[Jackie Brown]] » de [[Quentin Tarantino]] puis dans « [[Hors d'atteinte]] » de [[Steven Soderbergh]], et prête sa voix à deux personnages de [[Pixar]] dans « [[Cars]] » et « [[Toy Story 3]] ». « [[Birdman]] » d'[[Alejandro González Iñárritu]] lui vaut une nomination à l'[[Oscar du meilleur acteur]] et un Golden Globe, avant « [[Spotlight]] », lauréat de l'[[Oscar du meilleur film]], où il joue [[Walter Robinson]]. Il incarne aussi [[Ray Kroc]] dans « [[Le Fondateur]] », le Vautour dans « [[Spider-Man: Homecoming]] », et reprend Batman dans « [[The Flash]] » en 2023.
+Il joue Ray Nicolette dans « [[Jackie Brown]] » de [[Quentin Tarantino]] puis dans « [[Hors d'atteinte]] » de [[Steven Soderbergh]], et prête sa voix à deux personnages de [[Pixar]] dans « [[Cars]] » et « [[Toy Story 3]] ». « [[Birdman]] » d'[[Alejandro González Iñárritu]] lui vaut une nomination à l'[[Oscar du meilleur acteur]] et un [[Golden Globe]], avant « [[Spotlight]] », lauréat de l'[[Oscar du meilleur film]], où il joue [[Walter Robinson]]. Il incarne aussi [[Ray Kroc]] dans « [[Le Fondateur]] », le Vautour dans « [[Spider-Man: Homecoming]] », et reprend Batman dans « [[The Flash]] » en 2023.

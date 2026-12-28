@@ -29,9 +29,10 @@ pays:
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "La Montagne magique est un grand roman européen, utile pour Thomas Mann, le sanatorium, la maladie et les tensions intellectuelles d’avant-guerre."
-revue_claude: 2026-12-10
+revue_claude: 2026-12-28
 ---
-![Image de La Montagne magique](https://upload.wikimedia.org/wikipedia/commons/e/ec/La_Montagne_magique_theatre.jpg)
+![Image de La Montagne magique](https://upload.wikimedia.org/wikipedia/commons/9/95/Thomas_Mann_1929.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ec/La_Montagne_magique_theatre.jpg -->
 
 ###### Questions
 
