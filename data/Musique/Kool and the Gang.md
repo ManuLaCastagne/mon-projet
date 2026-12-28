@@ -24,6 +24,7 @@ questions:
  - C'est aussi un excellent groupe de funk, effectivement. Je compose en 1976 l'hymne disco "Open sesame" qui figurera dans la bande-son du film "Saturday Night Fever". Auteur de tubes comme "Celebration", "Ladies night" ou...
 culture_g_score: 76
 culture_g_justification: "Groupe funk très présent grâce à Celebration et à son histoire, avec des liens vers le disco, la soul et la musique populaire américaine."
+revue_claude: 2026-12-28
 ---
 ![Image de Kool and the Gang](https://upload.wikimedia.org/wikipedia/commons/d/df/Kool_%26_The_Gang.jpg)
 
@@ -33,7 +34,7 @@ Quel groupe funk américain a sorti le single à succès "[[Celebration]]" en 19
 
 Quel groupe a été fondé à [[Jersey City]] en 1964, initialement connu sous le nom de [[The Jazziacs]] avant de devenir célèbre sous un autre nom ?
 
-Quel groupe a reçu un [[BET Lifetime Achievement Award]] en 2014 pour sa contribution significative à la musique funk et disco ?
+Quel groupe du [[New Jersey]] enregistre « Jungle Boogie », reprise en 1994 dans la bande originale de « [[Pulp Fiction]] » ?
 
 ###### Description
 

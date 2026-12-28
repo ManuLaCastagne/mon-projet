@@ -24,16 +24,17 @@ questions:
  - Adaptée par Claude Nougaro sous le titre de "Docteur", je m'adresse à l'être aimé et mes textes expriment l'aveu d'un amour brûlant et passionné.  Accompagnée de claquements de doigts dans ma version la plus connue due à Peggy Lee, en 1958, mon titre signifie fièvre en français.
 culture_g_score: 80
 culture_g_justification: "Standard repris par de nombreux artistes, permettant des questions sur le jazz, Peggy Lee, la culture populaire et les reprises."
+revue_claude: 2026-12-28
 ---
 ![Image de Fever](https://upload.wikimedia.org/wikipedia/commons/1/13/Symptoms-fever.jpg)
 
 ###### Questions
 
-Dans quelle chanson de [[Peggy Lee]], sortie en 1958, la fièvre est-elle décrite comme une sensation universelle ressenti à travers le temps et l'amour ?
+Quel standard, écrit par [[Otis Blackwell]] et Eddie Cooley, devient en 1958 un succès international de [[Peggy Lee]] ?
 
-Quel tube de [[The Black Keys]] issu de leur album ''[[Turn Blue]]'' de 2014 commence par des paroles évoquant une température montante, et partage son titre avec une sensation de chaleur corporelle ?
+Quelle chanson, créée en 1956 par [[Little Willie John]], [[Elvis Presley]] reprend-il en 1960 sur l'album « [[Elvis Is Back!]] » ?
 
-Quelle chanson de [[Madonna]], incluse dans l'album ''[[Erotica]]'' de 1992, décrit une montée en température intense et passionnée ?
+Quel standard du jazz [[Madonna]] reprend-elle sur son album « [[Erotica]] » en 1992 ?
 
 ###### Description
 

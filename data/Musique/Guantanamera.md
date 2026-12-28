@@ -27,12 +27,13 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Chanson cubaine mondialement reprise, Guantanamera relie musique, littérature, histoire cubaine et culture populaire."
+revue_claude: 2026-12-28
 ---
 ![Image de Guantanamera](https://upload.wikimedia.org/wikipedia/commons/2/25/Jose%C3%ADto_Fern%C3%A1ndez.jpg)
 
 ###### Questions
 
-Dans quelle chanson tristement célébrée inspirée d'un poème de [[José Martí]], les paroles parlent-elles de l’amour pour une femme cubaine ?
+Quelle chanson cubaine reprend dans ses couplets les « Versos sencillos » du poète [[José Martí]], parus en 1895 ?
 
 Quelle chanson cubaine a été reprise par [[Joe Dassin]] et [[Nana Mouskouri]] ? <!-- score: 5 -->
 

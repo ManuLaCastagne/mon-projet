@@ -23,16 +23,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Sinéad O’Connor combine un tube mondial, une forte personnalité artistique et des épisodes politiques et religieux souvent exploités en quiz."
+revue_claude: 2026-12-28
 ---
 ![Image de Sinéad O'Connor](https://upload.wikimedia.org/wikipedia/commons/2/2f/Sinead_O%27Connor_%2814828633401%29_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel artiste a rendu célèbre la chanson "[[Nothing Compares 2U]]" en 1990 ? <!-- score: 4 -->
+Quelle chanteuse fait en 1990 un succès mondial de « [[Nothing Compares 2U]] », chanson écrite par [[Prince]] ?
 
-Quel chanteuse irlandaise a provoqué une controverse en déchirant une photo de [[Jean-Paul II]] à la télévision américaine en 1992 ?
+Quelle chanteuse irlandaise déchire une photo du pape [[Jean-Paul II]] en octobre 1992 dans l'émission [[Saturday Night Live]] ?
 
-Quel musicien a connu une transformation notable en se convertissant à l'[[islam]] en 2018, adoptant le nom de [[Shuhada' Sadaqat]] ?
+Quelle chanteuse prend le nom de [[Shuhada' Sadaqat]] lors de sa conversion à l'[[islam]] en 2018 ?
 
 ###### Description
 

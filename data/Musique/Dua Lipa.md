@@ -29,16 +29,17 @@ metier:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Star mondiale de la pop contemporaine, régulièrement citée pour ses tubes, ses récompenses, ses origines et ses collaborations."
+revue_claude: 2026-12-28
 ---
 ![Image de Dua Lipa](https://upload.wikimedia.org/wikipedia/commons/f/f9/British_singer_and_songwriter_Dua_Lipa_at_the_SWR3_New_Pop_Festival_2016.jpg)
 
 ###### Questions
 
-Quel artiste a collaboré avec [[Elton John]] sur la chanson "Cold Heart" sortie en 2021 et qui a atteint les sommets des charts internationaux ? 
+Quelle chanteuse britannique enregistre en 2021 avec [[Elton John]] le titre « Cold Heart » ?
 
 Quelle chanteuse a débuté comme mannequin avant de se lancer dans la musique, et a ensuite sorti son premier album studio éponyme en 2017, qui comprenait des hits tels que "New Rules" et "IDGAF" ?
 
-Qui a remporté le [[Grammy Award]] de la [[révélation de l’année]] en 2019, devenant l'une des plus jeunes artistes à recevoir ce prix prestigieux à seulement 23 ans ?
+Quelle chanteuse britannique remporte en 2019 le [[Grammy Award]] du meilleur nouvel artiste ?
 
 ###### Description
 

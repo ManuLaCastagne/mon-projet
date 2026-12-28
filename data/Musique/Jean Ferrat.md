@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure de la chanson engagée, régulièrement interrogée par ses œuvres, ses positions politiques et son parcours."
+revue_claude: 2026-12-28
 ---
 ![Image de Jean Ferrat](https://upload.wikimedia.org/wikipedia/commons/9/99/Jean_Ferrat_%28chanteur%29.jpg)
 
 ###### Questions
 
-Quel chanteur français a composé la chanson "[[Nuits et brouillards]]", qui évoque les déportations de la [[Seconde Guerre mondiale]], en 1963 ?
+Quel chanteur évoque en 1963 la déportation nazie dans sa chanson « [[Nuit et Brouillard (chanson)|Nuit et Brouillard]] » ?
 
-Quel artiste a interprété "[[La Montagne]]", une chanson écrite en 1964 qui rend hommage à la vie rurale et aux valeurs humaines authentiques ?
+Quel chanteur évoque en 1964, sans la nommer, l'[[Ardèche (département)|Ardèche]] dans « [[La Montagne]] » ?
 
-Quel auteur-compositeur-interprète a été interdit de télévision en 1969 en raison de la chanson "[[Ma France]]", considérée comme subversive par le gouvernement de l'époque ?
+Quel chanteur voit en 1969 sa chanson « [[Ma France]] » interdite d'antenne à la télévision ?
 
 ###### Description
 

@@ -24,6 +24,7 @@ questions:
  - Du chef d'orchestre cubain Perez Prado. J'ai été doté de paroles dans lesquelles un séducteur cite les filles, Monica, Erica, Rita ou Tina, avec qui il flirte. Succès de Lou Bega...
 culture_g_score: 77
 culture_g_justification: "Tube mondial immédiatement reconnaissable, relié à Lou Bega, Pérez Prado et au mambo, même si ses angles culturels restent concentrés."
+revue_claude: 2026-12-28
 ---
 ![Image de Mambo No 5](https://upload.wikimedia.org/wikipedia/commons/9/9e/Women_Astronauts_%28Nando_Mambo%2C_2016%29.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Tube mondial immédiatement reconnaissable, relié à 
 
 Quelle chanson de [[Lou Bega]], sortie en 1999, est devenue un tube planétaire inspiré d'un morceau de [[Damaso Pérez Prado]] ?
 
-Quel titre inclut le refrain célèbre : "A little bit of [[Monica]] in my life, a little bit of [[Erica]] by my side…" et a dominé les charts en Europe à la fin des années 1990 ?
+Quel titre de la fin des années 1990 contient le refrain « A little bit of Monica in my life, a little bit of Erica by my side » ?
 
-Quel morceau a vu son succès réactualisé par la [[Coupe du Monde de football]] en 2006, où une version spéciale a été réalisée pour les fans de l'équipe [[allemande]] ?
+Quel tube de 1999 a été repris par [[Bob le bricoleur]], dont la version a atteint la première place au Royaume-Uni ?
 
 ###### Description
 

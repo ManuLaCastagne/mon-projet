@@ -20,15 +20,16 @@ indice_6 :
   - Rock 'n' Roller Coaster
 culture_g_score: 80
 culture_g_justification: "Aerosmith est un grand classique du rock, fréquemment mobilisé à travers ses tubes, ses albums, ses membres et le cinéma."
+revue_claude: 2026-12-28
 ---
 
 ![Image de Aerosmith](https://upload.wikimedia.org/wikipedia/commons/a/a4/Aerosmith_B.jpg)
 
 ###### Questions
 
-Quel groupe a interprété la célèbre chanson "[[I Don't Want to Miss a Thing]]" pour le film [[Armageddon]] en 1998 ? <!-- score: 2 -->
+Quel groupe a interprété « [[I Don't Want to Miss a Thing]] », ballade de la bande originale du film [[Armageddon]] en 1998 ?
 
-Quel groupe de rock a été immortalisé pour son usage de l'harmonica dans la chanson "[[Train Kept A-Rollin']]" durant leur performance au [[Woodstock '94]] ?
+Quel groupe de rock de Boston enregistre en 1986 une nouvelle version de son titre « Walk This Way » avec le groupe de rap [[Run-D.M.C.]] ?
 
 Quel groupe a réussi, avec son album "[[Get a Grip]]" de 1993, à se hisser à la première place du [[Billboard 200]] ?
 
