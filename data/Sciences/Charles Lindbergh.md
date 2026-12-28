@@ -20,6 +20,12 @@ indice_5:
   - New York
 indice_6:
   - Paris
+nationalite:
+  - "États-Unis"
+metier:
+  - "aviateur"
+  - "pilote"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Lindbergh est un pionnier emblématique de l’aviation, régulièrement interrogé sur la traversée de l’Atlantique et l’histoire aéronautique."
 verifie_cm034: "2026-11-25"
@@ -44,12 +50,6 @@ Il a effectué cette traversée entre New York et Paris, les 20 et 21 mai 1927, 
 Avant cette épopée, [[Lindbergh]] était un pilote de l'US Air Mail, ce qui lui a permis d'acquérir une grande expérience des vols à long terme.
 
 Outre ses exploits aéronautiques, [[Charles Lindbergh]] s'est également impliqué dans des controverses politiques dans les années 1930, fascinant le public par ses opinions isolationnistes et ses liens avec l'aviation allemande.
-
-###### Archives questions
-
-Quel pionnier de l'aviation a joué un rôle clé dans le développement des premiers cœurs artificiels dans les années [[1960]] grâce à sa collaboration avec le médecin [[Robert Jarvik]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel explorateur et scientifique notoire a contribué, dans les années [[1930]], aux recherches sur le vol supersonique et la réalisation future des avions à réaction avancés ? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

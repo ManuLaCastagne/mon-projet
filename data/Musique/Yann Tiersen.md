@@ -22,6 +22,12 @@ indice_6 :
   - multi-instrumentiste
 questions:
  - En 2016, sur l'album "Eusa", nom breton de l'île d'Ouessant, quel chanteur et musicien finistérien...
+nationalite:
+  - "France"
+metier:
+  - "multi-instrumentiste"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur français très identifié à Amélie Poulain, mais aussi à Good Bye Lenin! et à une approche instrumentale singulière."
 revue_claude: 2026-12-19
@@ -47,7 +53,3 @@ En 1995, il a sorti son premier album, "[[La Valse des monstres]]", qui a imméd
 Un fait étonnant concernant [[Yann Tiersen]] est qu'il joue non seulement du piano et du violon, mais aussi d'instruments moins conventionnels comme le [[toy piano]] et le [[xylophone]], ce qui lui permet de créer des ambiances sonores uniques. 
 
 En 2019, il a ouvert un centre d'art et de musique sur l'île d'Ouessant, où il vit, soulignant son engagement envers la créativité et la communauté locale.
-
-###### Archives questions
-
-Quel artiste, célèbre pour sa capacité à jouer de nombreux instruments lors de ses concerts, est né sur l'île d'[[Ouessant]] en 1970 ? <!-- cm003 remplacée 2026-11-23 -->

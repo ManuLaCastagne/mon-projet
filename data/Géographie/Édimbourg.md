@@ -21,6 +21,9 @@ indice_5 :
   - Calton Hill
 indice_6 : 
   - Festival d'Édimbourg
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Capitale écossaise très classique, associée à l’histoire britannique, aux festivals, aux monuments et à la littérature."
 revue_claude: 2026-11-25
@@ -44,11 +47,3 @@ Un fait étonnant à propos d'[[Édimbourg]] est qu'elle possède le [[Arthur's 
 C'est également la ville où l'[[Encyclopédie Britannica]] a été publiée pour la première fois en 1768, marquant un tournant dans l'histoire de la diffusion du savoir. 
 
 De plus, [[Édimbourg]] accueille chaque année le [[Festival international d'Édimbourg]], qui a débuté en 1947 et est devenu l'un des plus grands festivals d'arts du spectacle au monde.
-
-###### Archives questions
-
-Quelle est la capitale d'[[Écosse]], où se déroule depuis 1947 le célèbre [[Festival international d'Édimbourg]], connu pour être le plus grand festival de théâtre et d'arts vivants du monde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville se situe le [[Royal Mile]], un ensemble de rues historiques reliant le [[Palais de Holyrood]] à l'[[Édimbourg Castle]], où en 1707 fut signée l'[[Acte d'Union]] créant le [[Royaume-Uni de Grande-Bretagne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville, classée [[Patrimoine mondial de l'humanité]] par l'[[UNESCO]] en 1995, peut-on trouver le quartier historique de [[Old Town]] et [[New Town]] ? <!-- cm003 remplacée 2026-11-23 -->

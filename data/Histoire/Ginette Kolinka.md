@@ -24,8 +24,9 @@ culture_g_score: 62
 culture_g_justification: "Survivante de la Shoah devenue passeuse de mémoire, morte en décembre 2026 : figure du devoir de mémoire en France."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-21
+revue_claude: 2026-12-27
 ---
+![Image de Ginette Kolinka](https://upload.wikimedia.org/wikipedia/commons/f/f5/Ginette_Kolinka_en_2023.png)
 
 ###### Questions
 

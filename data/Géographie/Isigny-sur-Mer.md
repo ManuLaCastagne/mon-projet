@@ -46,11 +46,3 @@ Elle est célèbre pour sa production de produits laitiers, notamment le beurre 
 Fait étonnant, [[Isigny-sur-Mer]] a été le lieu de départ du célèbre [[drapeau américain]], dont les étoiles et rayures sont inspirées des armoiries de la famille de [[Hébert]], originaire de la région. 
 
 En 1957, Isigny fusionne avec la commune voisine de [[Neuilly-la-Forêt]], élargissant ainsi son territoire et son patrimoine culturel.
-
-###### Archives questions
-
-Dans quelle commune de [[Normandie]] a été fondée au début du XXe siècle la célèbre coopérative [[Isigny-Sainte-Mère]] spécialisée dans la production de beurre et de crème ? <!-- cm003 remplacée 2026-11-23 -->
-
-De quelle ville provient la famille d'origine de [[Walt Disney]], dont le nom de famille serait dérivé de « D'[[Isigny]] » ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la ville où se trouve l'église [[Saint-Georges d'Isigny]], un édifice partiellement détruit lors des bombardements de 1944 ? <!-- cm003 archivée 2026-11-23 -->

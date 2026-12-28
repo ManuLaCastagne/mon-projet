@@ -18,6 +18,12 @@ indice_5 :
   - Scénariste
 indice_6 : 
   - Réalisateur
+nationalite:
+  - "États-Unis"
+metier:
+  - "scénariste"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Réalisateur américain respectable, surtout utile pour quelques adaptations et scénarios, mais rarement ciblé hors des quiz cinéphiles."
 revue_claude: 2026-12-16
@@ -41,11 +47,3 @@ Connu pour ses adaptations littéraires, il a remporté l'Oscar du meilleur scé
 Avant de se lancer dans le cinéma, il a travaillé comme journaliste puis comme scénariste radio, ce qui témoigne de sa polyvalence en matière de médias. 
 
 Un fait peu connu est que [[Richard Brooks]] a tourné le film "[[Lord Jim]]" en 1965, un des premiers longs métrages à être entièrement filmé en extérieur en [[Malaisie]] et sur la [[Mer de Chine méridionale]], ce qui était un exploit logistique pour l'époque.
-
-###### Archives questions
-
-Quel réalisateur a remporté l'[[Oscar]] du meilleur scénario original en [[1961]] pour le film [[Elmer Gantry]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste a dirigé le film [[À Sang Froid]], adapté du livre de [[Truman Capote]], sorti en [[1967]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a réalisé le film [[The Professionals]], sorti en [[1966]], avec [[Burt Lancaster]] et [[Lee Marvin]] ? <!-- cm003 remplacée 2026-11-23 -->

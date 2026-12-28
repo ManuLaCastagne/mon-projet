@@ -24,8 +24,12 @@ indice_6 :
   - Architecture
 questions:
  - Quelle célèbre salle omnisports new-yorkaise, ayant accueilli de grands combats de boxe...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Le Madison Square Garden est une référence internationale du sport et du spectacle, permettant des questions sur New York, la musique et les événements célèbres."
+revue_claude: 2026-12-27
 ---
 ![Image de Madison Square Garden](https://upload.wikimedia.org/wikipedia/commons/4/4b/Madison_Square_Garden_%28MSG%29_-_Full_%2848124330357%29.jpg)
 
@@ -35,7 +39,7 @@ Quel célèbre lieu de divertissement de [[New York]], reconstruit en [[1968]], 
 
 Quelle salle polyvalente, renommée pour ses concerts et événements sportifs, a accueilli le célèbre "Concert for Bangladesh" organisé par [[George Harrison]] en [[1971]] ?
 
-Quel complexe, ayant accueilli plus de 4000 événements depuis son ouverture actuelle, est surnommé "The World's Most Famous Arena" ?
+Quelle salle new-yorkaise est surnommée « The World's Most Famous Arena » ?
 
 ###### Description
 

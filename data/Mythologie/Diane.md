@@ -42,9 +42,3 @@ Sa naissance est attribuée à l'année approximative de [[-600]], faisant parti
 Un fait étonnant sur [[Diane]] est que, selon la légende, elle aurait pu accoucher sans douleur, une capacité qu'elle accorde aux femmes qu'elle prend sous sa protection. 
 
 Son temple le plus célèbre, le [[Sanctuaire de Diane à Éphèse]], était l'une des [[Sept Merveilles du Monde Antique]], achevé en [[-550]], illustrant l'importance de son culte à travers les siècles.
-
-###### Archives questions
-
-Quelle déesse, sœur jumelle de [[Phoebus]] et assimilée à la Lune, était la protectrice des jeunes filles dans la [[mythologie romaine]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est la déesse vénérée depuis au moins le VIe siècle av. J.-C. dont le temple principal se trouvait sur l'[[Aventin]] à [[Rome]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -6,5 +6,7 @@ tags:
   - France
 date: 1965
 ---
-Question : Nombre figurant dans le titre d'un film de [[Nicolas Gessner]] sorti en 1965, je fus associé en 1825 à une indemnité accordée aux émigrés dépossédés de leurs biens durant la [[Révolution française]]. 
 
+###### Questions
+
+Quel nombre a été associé en 1825 à l'indemnité versée aux émigrés dépossédés de leurs biens pendant la Révolution ?

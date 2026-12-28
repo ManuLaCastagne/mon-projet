@@ -24,16 +24,17 @@ questions:
  - Le château de Barbe-Bleue et du ballet...
 culture_g_score: 72
 culture_g_justification: "Compositeur majeur du XXe siècle, intéressant pour la musique savante, l’ethnomusicologie, la Hongrie et l’histoire culturelle."
+revue_claude: 2026-12-28
 ---
 ![Image de Bela Bartok](https://upload.wikimedia.org/wikipedia/commons/1/1c/Bartok_-_Sonatina.ogg)
 
 ###### Questions
 
-Quel compositeur hongrois, ayant exploré les musiques traditionnelles de son pays avec [[Zoltán Kodály]], est né en 1881 et a contribué à la création de l'ethnomusicologie moderne ? 
+Quel compositeur hongrois, né en 1881, a collecté les musiques traditionnelles de son pays avec [[Zoltán Kodály]] ?
 
-Quel célèbre compositeur et pianiste a vu une de ses œuvres, la sonate pour piano en [[mi bémol mineur]], interdite en 1941 par le régime nazi en raison de son style jugé "dégénéré" ?
+Quel compositeur hongrois a écrit « Mikrokosmos », recueil de 153 pièces pour piano réparties en six livres ?
 
-Quel musicien et compositeur est mort à [[New York]] en 1945 après avoir marqué le XXe siècle par sa recherche d'allergie musicale et sa fusion des musiques populaires et savantes ?
+Quel compositeur hongrois, auteur du « Concerto pour orchestre » en 1943, meurt en exil à [[New York]] en 1945 ?
 
 ###### Description
 

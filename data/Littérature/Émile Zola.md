@@ -1,4 +1,9 @@
 ---
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure majeure du naturalisme et de l’affaire Dreyfus, Zola est omniprésent dans les quiz littéraires, historiques et politiques."
 ---

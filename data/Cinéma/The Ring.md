@@ -24,6 +24,7 @@ questions:
  - En 2003, quel film d'horreur de Gore Verbinski avec Naomi Watts a pour point de départ une cassette vidéo qui fait mourir celui qui la visionne ?
 culture_g_score: 73
 culture_g_justification: "Film d'horreur populaire facilement interrogé via son remake, Naomi Watts, la cassette maudite et le cinéma japonais."
+revue_claude: 2026-12-27
 ---
 ![Image de The Ring](https://upload.wikimedia.org/wikipedia/commons/4/42/Lens-ring-gaskets-01.jpg)
 
@@ -32,8 +33,6 @@ culture_g_justification: "Film d'horreur populaire facilement interrogé via son
 Dans quel film d'horreur sorti en 2002 les personnages doivent-ils copier une [[cassette VHS]] pour éviter la mort ?
 
 Quel remake américain réalisé par [[Gore Verbinski]] met en scène la journaliste [[Rachel Keller]] enquêtant sur une vidéo cauchemardesque ?
-
-Dans quel film la protagoniste découvre-t-elle un mystérieux anneau d'eau après avoir visionné une bande vidéo maudite ?
 
 ###### Description
 

@@ -22,6 +22,9 @@ indice_6:
   - Comté de Waterford
 questions:
   - De quelle province d'Irlande la ville de Cork est-elle le chef-lieu ?
+pays:
+  - "Irlande"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Province irlandaise utile pour sa géographie et le rugby, mais nettement moins fréquente que l’Irlande elle-même."
 revue_claude: 2026-12-04
@@ -42,9 +45,3 @@ Elle est réputée pour ses paysages époustouflants, notamment les montagnes [[
 Un fait étonnant concernant le [[Munster (Irlande)]] est que le comté de [[Cork]], le plus grand du pays, abrite l'île de [[Spike]], qui détient le record de la plus grande population de phoques gris en Irlande. 
 
 Historiquement, [[Munster]] a été un point central de la culture gaélique irlandaise, et c'est en [[1171]] que le roi d'[[Angleterre]], [[Henri II]], y a établi sa domination lors de l'invasion normande.
-
-###### Archives questions
-
-Quel est le nom de la province en [[Irlande]] où la ville médiévale de [[Limerick]] est située, célèbre pour son patrimoine historique et la cathédrale Saint-Jean, fondée en [[1168]] ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quelle ancienne région de l'île d'[[Irlande]], connue pour ses montagnes impressionnantes comme les [[MacGillycuddy's Reeks]], est la patrie de l’équipe de [[rugby]] du [[Munster]], fondée en [[1879]] ? <!-- cm003 remplacée 2026-11-23 -->

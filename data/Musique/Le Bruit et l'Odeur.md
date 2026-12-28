@@ -1,11 +1,12 @@
 ---
 culture_g_score: 60
 culture_g_justification: "Référence politico-culturelle liée à une polémique de Chirac et à Zebda, intéressante mais principalement ancrée dans le contexte français."
+revue_claude: 2026-12-28
 ---
 
 ###### Questions
 
-Quel phrase prononcée par [[Jacques Chirac]] en 1991 alors qu'il était maire de Paris a été le nom d'un album de [[Zebda]] ?
+Quelle expression, prononcée par [[Jacques Chirac]] lors d'un discours à [[Orléans]] le 19 juin 1991, donne son titre à un album de [[Zebda]] en 1995 ?
 
 ###### Description
 

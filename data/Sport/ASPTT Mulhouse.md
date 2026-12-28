@@ -22,14 +22,13 @@ questions:
  - En 2021, en volley-ball féminin, quel club alsacien a été sacré champion de France...
 culture_g_score: 24
 culture_g_justification: "Club de volley-ball français relativement peu connu, surtout utile dans des questions sportives spécialisées."
+revue_claude: 2026-12-27
 ---
 ![Image de ASPTT Mulhouse](https://upload.wikimedia.org/wikipedia/commons/e/e2/Asptt_MULHOUSE_VOLLEY_BALL_FEMININ_PRO_A_FRANCE.jpg)
 
 ###### Questions
 
-Quelle équipe de [[volley-ball féminin]] a remporté le championnat de France pour la première fois en [[1989]] ?
-
-Quelle équipe a été nommée meilleur club français féminin dans la discipline du [[volley-ball]] lors de la saison [[2020-2021]] ?
+Quel club de volley-ball féminin a été champion de France en 2017, puis en 2021 ?
 
 Quel club a accueilli la joueuse de [[volley-ball]] professionnelle [[Héléna Cazaute]] en [[2021]] ?
 

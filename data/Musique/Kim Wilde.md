@@ -20,25 +20,29 @@ indice_5:
   - Cambodia
 indice_6:
   - sœur de Ricky Wilde
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chanteuse pop britannique fortement associée aux années 1980 et à Kids in America, mais moins centrale que les très grandes icônes du genre."
+revue_claude: 2026-12-28
 ---
 
 ![Image de Kim Wilde](https://upload.wikimedia.org/wikipedia/commons/1/11/Kim_Wilde_2021_%28328%29.jpg)
 
 ###### Questions
 
-Qui a cultivé une image de fausse ingénue sexy, au début des années 80, avec des titres comme "View from a bridge", "Love Blonde" ou en reprenant en 1986 le titre de [[The Supremes]] "You keep me hanging on" ?
+Quelle chanteuse britannique se classe numéro un du [[Billboard Hot 100]] avec sa reprise, en 1986, de « You Keep Me Hangin' On » des [[The Supremes|Supremes]] ?
 
-Qui interprète en 1981 du tube "Kids in America" ?
+Quelle chanteuse britannique débute en janvier 1981 avec « Kids in America », écrit par son père et son frère ?
 
-Quel artiste a sorti "Closer" en 2025 44 ans après ses débuts de chanteuse ? <!-- score: 4 -->
+Quelle chanteuse britannique, révélée en 1981, publie en 2025 l'album « Closer » ?
 
-Quel artiste a remporté le [[BRIT Award]] du meilleur espoir féminin en 1983 ?
+Quelle chanteuse pop britannique, également horticultrice, a dessiné de nombreux jardins et publié deux livres sur le jardinage ?
 
-Quelle chanteuse a fait une tournée avec le groupe [[Michael Jackson]] en 1988 lors du [[Bad World Tour]] ?
-
-Qui est l'interprète de la chanson "Kids in America" sortie en 1981 ? <!-- score: 3 -->
+Quelle chanteuse britannique assure en 1988 la première partie de la tournée européenne de [[Michael Jackson]], le [[Bad World Tour]] ?
 
 ###### Description
 

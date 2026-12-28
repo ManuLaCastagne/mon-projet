@@ -20,6 +20,12 @@ indice_6 :
   - a influencé le droit de vote féminin en Angleterre
 questions:
  - Quelle suffragette, née à Manchester en 1858, a combattu...
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "militante"
+  - "suffragette"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure majeure du suffragisme britannique, régulièrement mobilisée dans les questions sur le féminisme, le Royaume-Uni et les droits des femmes."
 ---

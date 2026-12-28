@@ -20,18 +20,18 @@ indice_6 :
   - défenseur de l'outre-mer
 questions:
  - En France, quel petit-fils d'esclaves a été président du Sénat pendant 22 ans, de 1947 à 1968 ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Homme politique anticolonialiste important mais discret dans la mémoire collective, principalement utile pour l’histoire du Sénat et de l’outre-mer."
+revue_claude: 2026-12-26
 ---
 ![Image de Gaston Monnerville](https://upload.wikimedia.org/wikipedia/commons/6/6f/Gaston_Monnerville.jpg)
 
 ###### Questions
 
-Quel homme politique a été le premier président [[antillais]] du [[Sénat français]] en [[1947]], et qui a continué à occuper cette fonction pendant plus de deux décennies?
-
-Quel natif de [[Guyane française]] était [[avocat]] et a été un fervent défenseur de l'égalité raciale, tout en jouant un rôle clé dans la prévention de la révision de la [[Constitution de 1958]] en [[1962]]? <!-- score: 4 -->
-
-Quel personnage historique a succédé à [[Jules Jeanneney]] en tant que président du [[Conseil de la République]] avant de devenir l'une des plus importantes figures anticolonialistes françaises du XXe siècle?
+Quel homme politique guyanais préside le [[Conseil de la République]], puis le [[Sénat (France)|Sénat]], de [[1947]] à 1968 ?
 
 ###### Description
 

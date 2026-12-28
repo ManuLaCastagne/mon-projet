@@ -20,18 +20,20 @@ indice_6 :
   - médecine régénérative
 questions:
  - En 2010, quel chirurgien français a réussi la première greffe totale d'un visage ?
+nationalite:
+  - "France"
+metier:
+  - "chirurgien"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Chirurgien associé à une première médicale remarquable, mais dont la notoriété reste limitée hors des quiz médicaux."
+revue_claude: 2026-12-27
 ---
 ![Image de Laurent Lantieri](https://upload.wikimedia.org/wikipedia/commons/d/d3/Lantieri.jpg)
 
 ###### Questions
 
 Quel chirurgien plasticien français a réalisé la première greffe totale du visage au monde en [[2010]] ? <!-- score: 4 -->
-
-Quel médecin a été pionnier dans le domaine des greffes de visage, notamment en effectuant une opération de greffe presque complète en [[2007]] ?
-
-Qui est renommé pour ses contributions à la chirurgie reconstructrice à l'[[Hôpital Européen Georges-Pompidou]] à Paris ?
 
 ###### Description
 

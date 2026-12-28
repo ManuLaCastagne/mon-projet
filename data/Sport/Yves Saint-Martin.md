@@ -20,18 +20,22 @@ indice_6 :
   - France
 questions:
  - Quel jockey français, né en 1941, a remporté, pendant près de 30 ans, près de 3000 victoires dans les épreuves de galop du monde entier ?
+nationalite:
+  - "France"
+metier:
+  - "cavalier"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Jockey français historique associé au Prix de l’Arc de triomphe et aux grands palmarès hippiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Yves Saint-Martin](https://upload.wikimedia.org/wikipedia/commons/0/04/Yves_Saint-Martin.jpg)
 
 ###### Questions
 
-En 1974, quel célèbre jockey français a remporté huit des neuf courses lors d’un même meeting à [[Longchamp]] ?
+Quel jockey français remporte le [[Prix de l'Arc de Triomphe]] en 1970, 1974, 1982 et 1984 ?
 
-Quel cavalier a remporté la compétition du [[Prix de l'Arc de Triomphe]] en 1957 à l'âge de 19 ans, devenant ainsi le plus jeune vainqueur de cet événement prestigieux ?
-
-Quel sportif a été désigné meilleur jockey français à 15 reprises entre 1958 et 1986, marquant ainsi l'histoire des courses hippiques ?
+Quel jockey remporte à 15 reprises la [[Cravache d'or]], dès sa création en 1960 ?
 
 ###### Description
 

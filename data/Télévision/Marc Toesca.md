@@ -43,9 +43,3 @@ Connue pour son style dynamique et sa phrase culte "Salut les p'tits clous", son
 Un fait étonnant souvent méconnu est que [[Marc Toesca]] a également travaillé comme acteur de doublage, prêtant sa voix au personnage de "Sébastien", joué par l'acteur [[Billy Warlock]] dans le soap opera "[[Alerte à Malibu]]" entre 1991 et 1993. 
 
 En plus de sa carrière à la télévision, il a été impliqué dans plusieurs projets radiophoniques et notamment à [[Europe 2]], contribuant à définir le paysage médiatique musical en France durant les années 1980 et 1990.
-
-###### Archives questions
-
-Quel présentateur emblématique a popularisé l'expression "Salut les petits clous" dans les années [[1980]], célèbre pour son émission sur [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur a fait ses débuts en tant que DJ avant de devenir une figure emblématique de la télévision musicale française des années [[1980]] ? <!-- cm003 remplacée 2026-11-23 -->

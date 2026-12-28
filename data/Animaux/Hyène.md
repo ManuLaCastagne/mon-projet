@@ -36,11 +36,3 @@ Contrairement à la croyance populaire qui les décrit comme de simples charogna
 Un fait étonnant à leur sujet est que le cri de la [[hyène tachetée]], souvent comparé à un rire humain, est en réalité un moyen de communication complexe qui peut indiquer l'âge, le statut social ou même l'humeur d'un individu au sein du groupe. 
 
 En 2020, une étude a révélé que ces vocalisations spécifiques contiennent des informations aussi précises que celles reconnues dans certains échanges de primates, démontrant une intelligence sociale remarquablement avancée.
-
-###### Archives questions
-
-Quel animal a un cri souvent comparé à un rire humain, qui rend son surnom célèbre dans les dessins animés depuis les années [[1930]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel prédateur a une structure sociale matriarcale, où les femelles dominent les mâles, observée et étudiée par les biologistes dans les années [[1990]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal peut présenter une stratégie de chasse en groupe similaire à celle observée chez les [[loups]], particulièrement décrite dans des études de [[1995]] sur sa capacité à harceler et épuiser ses proies ? <!-- cm003 remplacée 2026-11-23 -->

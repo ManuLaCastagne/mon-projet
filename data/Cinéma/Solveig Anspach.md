@@ -45,13 +45,3 @@ Elle est surtout connue pour ses films à la fois poignants et drôles tels que 
 En 2013, elle sort "[[Lulu femme nue]]", une adaptation de la bande dessinée de [[Étienne Davodeau]], qui est bien reçue par la critique. 
 
 [[Solveig Anspach]] est décédée le 7 août 2015, laissant derrière elle un héritage cinématographique riche et sensible.
-
-###### Archives questions
-
-Qui est la réalisatrice d'origine [[islandaise]] et [[française]] connu pour son long métrage "Haut les coeurs !", sorti en 1999 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a remporté le César du meilleur scénario original en 2016 pour le film "[[L'Effet Aquatique]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste a réalisé le film "[[Lulu femme nue]]", sorti en 2014, inspiré de la bande dessinée de [[Étienne Davodeau]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1999, quelle cinéaste réalise le film dramatique "Haut les coeurs!", avec [[Karin Viard]] et [[Laurent Lucas]] ? <!-- cm003 remplacée 2026-11-23 -->

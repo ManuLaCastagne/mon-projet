@@ -17,6 +17,7 @@ questions:
  - Quelle race de chat originaire d'Écosse est représentée par des individus munis d'oreilles rabattues vers l'avant...
 culture_g_score: 44
 culture_g_justification: "Race féline populaire et reconnaissable, mais essentiellement limitée aux questions sur les animaux domestiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Scottish fold](https://upload.wikimedia.org/wikipedia/commons/2/2e/Purple-scottish-fold.png)
 
@@ -25,8 +26,6 @@ culture_g_justification: "Race féline populaire et reconnaissable, mais essenti
 Quelle race de chats, caractérisée par des oreilles pliées vers l'avant, a été découverte pour la première fois sur une ferme près de [[Coupar Angus]] en [[Écosse]] en [[1961]] ?
 
 Quelle race féline est connue pour avoir une apparence unique due à une mutation génétique dominante qui affecte le cartilage de ses oreilles ?
-
-Quelle race de chat a acquis une popularité mondiale grâce à sa présence dans les médias sociaux, souvent appréciée pour son apparence adorable rappelant un "chaton éternel" ?
 
 ###### Description
 

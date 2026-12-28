@@ -7,11 +7,11 @@ tags:
 debut: 1936
 fin: 2011
 indice_1 : 
-  - République tchèque
+  - dissident
 indice_2 : 
   - dramaturge
 indice_3 : 
-  - dissident
+  - République tchèque
 indice_4 : 
   - Chartes 77
 indice_5 : 
@@ -20,6 +20,7 @@ indice_6 :
   - révolution de Velours
 culture_g_score: 80
 culture_g_justification: "Dissident, dramaturge et président, Havel relie littérature, chute du communisme, Charte 77 et histoire de la Tchécoslovaquie."
+revue_claude: 2026-12-25
 ---
 
 ![Image de Vaclav Havel](https://upload.wikimedia.org/wikipedia/commons/2/2c/V%C3%A1clav_Havel.jpg)
@@ -34,7 +35,7 @@ Quel dramaturge tchèque a été élu à deux reprises président de la [[Répub
 
 [[Vaclav Havel]] était un dramaturge et homme politique tchèque qui a joué un rôle clé dans la transition de la [[Tchécoslovaquie]] vers la démocratie à la fin du XXe siècle. 
 
-Il a été élu premier président de la république tchèque en [[1993]] et a occupé ce poste jusqu'en [[2003]], après avoir été le dernier président de la [[Tchécoslovaquie]] de [[Culture générale/1989]] à [[1992]]. 
+Il a été élu premier président de la république tchèque en [[1993]] et a occupé ce poste jusqu'en [[2003]], après avoir été le dernier président de la [[Tchécoslovaquie]] de [[1989]] à [[1992]]. 
 
 Un fait étonnant et moins connu à son sujet est que, malgré ses débuts en tant qu'écrivain dissident, il est devenu le premier chef de l'État à être honoré par le prestigieux prix international [[Gandhi Peace Prize]] en [[1993]]. 
 

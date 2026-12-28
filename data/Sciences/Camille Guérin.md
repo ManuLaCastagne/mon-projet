@@ -18,8 +18,14 @@ indice_5 :
   - Vaccination
 indice_6 : 
   - Immunologiste
+nationalite:
+  - "France"
+metier:
+  - "vétérinaire"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Co-inventeur du BCG, Camille Guérin est utile pour l’histoire de la médecine, mais reste moins connu que Calmette ou Pasteur."
+revue_claude: 2026-12-27
 ---
 ![Image de Camille Guérin](https://upload.wikimedia.org/wikipedia/commons/6/67/Camille_Gu%C3%A9rin.jpg)
 
@@ -28,8 +34,6 @@ culture_g_justification: "Co-inventeur du BCG, Camille Guérin est utile pour l�
 Qui est le co-inventeur du vaccin BCG, utilisé pour la première fois en 1921 pour prévenir la tuberculose, aux côtés d'[[Albert Calmette]] ?
 
 Quelle personnalité, née en 1872, est devenue célèbre pour ses recherches menées à l'[[Institut Pasteur de Lille]] ayant conduit au développement d'un vaccin révolutionnaire contre la tuberculose ?
-
-Quel scientifique a poursuivi des expériences avec des bactéries atténuées en collaborant avec [[Albert Calmette]], menant au développement du vaccin BCG pour la première fois administré à un humain le 18 juillet 1921 ?
 
 ###### Description
 

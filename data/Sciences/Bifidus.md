@@ -22,16 +22,13 @@ questions:
  - Quelle bactérie, désignée par un mot latin signifiant fendu en 2...
 culture_g_score: 44
 culture_g_justification: "Terme connu par les produits laitiers et les probiotiques, mais relevant surtout d’une référence commerciale et biologique limitée."
+revue_claude: 2026-12-27
 ---
 ![Image de Bifidus](https://upload.wikimedia.org/wikipedia/commons/3/35/Bifidobacterium_adolescentis_Gram.jpg)
 
 ###### Questions
 
 Quel est le terme marketing utilisé par [[Danone]] pour désigner certaines souches de [[bactéries lactiques]] introduites dans ses produits laitiers depuis 1987 ?
-
-Quel ingrédient clé a été mis en avant dans les années 2000 pour promouvoir les bienfaits probiotiques des yaourts et qui est souvent associé à des marques comme [[Activia]] ?
-
-Quelle bactérie du genre [[Bifidobacterium]], reconnue pour ses bienfaits sur la santé digestive, est souvent désignée dans les produits laitiers grâce à un nom commercial ?
 
 Quel mot latin désigne la bactérie présente dans la flore intestinale des nourrissons, est utilisée comme ferment lactique ?
 

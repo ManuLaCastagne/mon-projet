@@ -43,13 +43,3 @@ Elle fut longtemps la plus grande église de la chrétienté, avant d'être surp
 Ce qui est étonnant, c'est que jusqu'au XVème siècle, l'abbaye était le siège de la plus grande communauté monastique du monde, comptant près de 10 000 moines à travers ses dépendances. 
 
 En [[1790]], lors de la Révolution française, l'abbaye fut largement détruite, mais elle reste aujourd'hui un symbole de l'influence spirituelle et culturelle de l'ordre clunisien.
-
-###### Archives questions
-
-Abbaye, fondée en 909, près de [[Mâcon]], qui devint au cours des 10e et 11e siècles le principal foyer du renouveau monastique en Occident ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle abbaye, fondée en [[910]], a-t-on vu le jour d'un des plus grands centres spirituels et intellectuels du [[Moyen Âge]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle abbaye, sous l'influence de [[Saint Odon]] au [[Xème siècle]], a joué un rôle clé dans la réforme monastique en Europe des [[années 900]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle abbaye, ayant possédé en [[1050]] le plus vaste ensemble d'édifices religieux du [[monde chrétien]], est considérée comme le centre de l'ordre de [[Cluny]] ? <!-- cm003 remplacée 2026-11-23 -->

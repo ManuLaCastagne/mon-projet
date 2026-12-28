@@ -14,6 +14,7 @@ indice_5 :
   - nourriture de survie
 indice_6 : 
   - conservation
+revue_claude: 2026-12-27
 ---
 
 ![Image de Pemmican](https://upload.wikimedia.org/wikipedia/commons/a/ae/Pemmican_ball.jpg)
@@ -23,8 +24,6 @@ indice_6 :
 Quel mot désigne une préparation énergétique faite à base de viande séchée, de graisse et parfois de baies, traditionnellement utilisée par les [[Amérindiens]] et les [[voyageurs des régions polaires]] ?
 
 Comment appelle-t-on l'aliment de survie utilisé par les [[explorateurs]] et les [[trappeurs]] d'[[Amérique du Nord]] pour ses qualités nutritives et sa longue conservation ?
-
-Quel est le nom de la nourriture traditionnellement utilisée par les groupes autochtones tels que les [[Cris]] et [[Inuits]] pour ses propriétés énergétiques et sa facilité de transport ?
 
 ###### Description
 

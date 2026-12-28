@@ -44,11 +44,3 @@ Leur album, sorti la même année, réussit à capturer l'atmosphère mélancoli
 Un fait étonnant est que la bande originale d'[[Air]] inclut une piste intitulée "Highschool Lover", qui est une version réinterprétée de leur propre morceau "Playground Love", mettant en avant leur signature sonore unique. 
 
 Cette bande sonore a été si bien accueillie qu'elle a permis à [[Air]] de gagner une reconnaissance internationale et figure souvent dans les classements des meilleures bandes originales de films, ce qui démontre l'impact durable de leur musique sur le public.
-
-###### Archives questions
-
-Quelle bande originale composée par le groupe [[Air]] a été réalisée pour le film [[Virgin Suicides]] sorti en 2000 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année est sortie la bande originale de [[Virgin Suicides]], qui a été le premier grand projet cinématographique du groupe français [[Air]] ? <!-- cm003 archivée 2026-11-23 -->
-
-De quel album, sorti en l'an 2000, le titre iconique "Playground Love" provient-il, composé par [[Air]] pour accompagner un film de [[Sofia Coppola]] ? <!-- cm003 remplacée 2026-11-23 -->

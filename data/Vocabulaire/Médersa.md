@@ -14,6 +14,7 @@ indice_5 :
   - Enseignement coranique
 indice_6 : 
   - Théologie
+revue_claude: 2026-12-27
 ---
 
 ![Image de Médersa]()

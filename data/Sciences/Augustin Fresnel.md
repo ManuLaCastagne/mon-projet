@@ -20,6 +20,12 @@ indice_6 :
   - Théorie de la diffraction
 questions:
  - A quel physicien français doit-on la lentille à échelon pour les phares à la fin du XVIIIe ?
+nationalite:
+  - "France"
+metier:
+  - "physicien"
+  - "ingénieur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Physicien majeur de l’optique ondulatoire et des lentilles de phare, mais moins fréquent que les figures scientifiques universellement connues."
 revue_claude: 2026-12-03
@@ -41,11 +47,3 @@ Physicien de renom, il est largement reconnu pour ses contributions fondamentale
 Un fait étonnant et peu connu est qu'en 1824, Fresnel a développé une méthode permettant de polariser la lumière par réflexion, un concept alors très novateur. 
 
 Il est décédé prématurément à l'âge de 39 ans le 14 juillet 1827, mais son impact sur l'optique moderne continue d'être célébré à travers diverses applications techniques et scientifiques.
-
-###### Archives questions
-
-En quelle année [[Augustin Fresnel]] a-t-il présenté son travail à l'[[Académie des Sciences]] qui démontrait la théorie ondulatoire de la lumière ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ingénieur et physicien français est célèbre pour l'invention de la lentille de [[Fresnel]], utilisée dans les [[phares maritimes]] pour focaliser la lumière ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scientifique, né en [[1788]], est connu pour avoir développé le concept de [[diffraction]] dans le cadre de la lumière ? <!-- cm003 archivée 2026-11-23 -->

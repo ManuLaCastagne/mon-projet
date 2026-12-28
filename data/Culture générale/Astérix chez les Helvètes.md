@@ -1,2 +1,5 @@
-Question : Quel album des aventures d'[[Astérix]] évoque l'épisode où [[Guillaume Tell]] doit traverser d'une flèche...
 
+
+###### Questions
+
+Dans quel album de [[René Goscinny]] et [[Albert Uderzo]], paru en 1970, les Gaulois partent-ils cueillir une edelweiss pour guérir un questeur empoisonné ?

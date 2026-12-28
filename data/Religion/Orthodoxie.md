@@ -20,6 +20,7 @@ indice_6 :
   - Église russe
 culture_g_score: 80
 culture_g_justification: "Grande branche du christianisme, l'orthodoxie est fréquemment liée au schisme de 1054, à Byzance, à la Russie et aux calendriers."
+revue_claude: 2026-12-27
 ---
 ![Image de Orthodoxie](https://upload.wikimedia.org/wikipedia/commons/9/9e/Orthodoxie_Kalk_3.JPG)
 
@@ -29,7 +30,7 @@ Quel courant chrétien a été officiellement séparé de l'[[Église catholique
 
 Quelle branche du christianisme observe le calendrier julien pour de nombreuses fêtes religieuses, occasionnant des différences de dates avec le calendrier grégorien utilisé par d'autres Églises ?
 
-Quel courant religieux est prédominant en [[Grèce]], ayant reçu le statut de religion d'État dans sa constitution de [[1975]] ?
+Quel courant chrétien la Constitution grecque de 1975 reconnaît-elle comme religion dominante en Grèce ?
 
 ###### Description
 

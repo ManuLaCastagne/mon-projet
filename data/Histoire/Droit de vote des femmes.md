@@ -43,11 +43,3 @@ Fait étonnant : en [[1979]], [[Simone Veil]] est devenue la [[première femme]]
 En [[Suisse]], bien que généralement perçue comme avant-gardiste sur de nombreux sujets, le droit de vote des femmes à l'échelle fédérale ne fut obtenu qu'en [[1971]], un des derniers en [[Europe]]. 
 
 Ce retard signifiait que lorsque [[Lise Meitner]], physicienne d'importance, vivait en [[Autriche]], elle ne bénéficiât du droit de vote chez elle qu'à partir de [[1919]], contrastant avec les délais helvétiques.
-
-###### Archives questions
-
-Dans quel domaine important les femmes suisses ont-elles obtenu de nouvelles prérogatives en [[1971]], bien après de nombreux autres pays européens ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel changement historique a été instauré en France en [[1944]] par le Général [[Charles de Gaulle]] via l'ordonnance du [[21 avril]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sujet majeur était au cœur de la résolution adoptée par les [[Nations Unies]] en [[1952]], appelant à sa reconnaissance mondiale ? <!-- cm003 remplacée 2026-11-23 -->

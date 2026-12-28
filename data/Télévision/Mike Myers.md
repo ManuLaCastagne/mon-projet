@@ -18,6 +18,12 @@ indice_5 :
   - The Gong Show
 indice_6 : 
   - sketchs comiques
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur comique associé à Shrek, Austin Powers, Wayne's World et Saturday Night Live, offrant de nombreuses entrées dans la culture populaire."
 revue_claude: 2026-12-21
@@ -36,7 +42,7 @@ Quel acteur de [[Saturday Night Live]] a incarné [[Wayne Campbell]] dans le fil
 
 [[Mike Myers]] est principalement connu pour son rôle emblématique de [[Austin Powers]] dans la trilogie humoristique éponyme, dont le premier film est sorti en [[1997]]. 
 
-En plus de son succès au cinéma, [[Myers]] a été une figure marquante de l'émission [[Saturday Night Live]] de [[Culture générale/1989]] à [[1995]], où il a créé des personnages mémorables qui ont marqué l'histoire de la télévision américaine. 
+En plus de son succès au cinéma, [[Myers]] a été une figure marquante de l'émission [[Saturday Night Live]] de [[1989]] à [[1995]], où il a créé des personnages mémorables qui ont marqué l'histoire de la télévision américaine. 
 
 Fait étonnant, peu de gens savent que [[Mike Myers]] a reçu une étoile sur le [[Hollywood Walk of Fame]] en [[2002]], et il est l'un des rares acteurs canadiens à avoir atteint cet honneur prestigieux avant l'âge de 40 ans. 
 

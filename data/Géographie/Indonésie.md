@@ -44,11 +44,3 @@ La capitale, [[Jakarta]], se trouve sur l'île de [[Java]], qui est l'île la pl
 Un fait étonnant est que l'Indonésie possède le plus grand nombre de volcans actifs au monde, avec environ 130 volcans, dont [[Krakatoa]], célèbre pour son éruption cataclysmique en [[1883]].  
 
 L'[[Indonésie]] a également une grande diversité culturelle, abritant plus de 300 groupes ethniques et plus de 700 langues différentes, ce qui en fait un des pays les plus culturellement variés au monde.
-
-###### Archives questions
-
-Quel pays est composé de plus de [[17 000 îles]], dont environ 6 000 sont habitées, constituant ainsi le plus vaste archipel du monde en termes de nombre d'îles ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays, en 2004, a été fortement touché par le [[tsunami de l'océan Indien]], qui a provoqué la mort de plus de 200 000 personnes dans la région ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays abrite le [[mont Tambora]], dont l'éruption en 1815 a été l'une des plus puissantes jamais enregistrées, conduisant à l'année sans été en 1816 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -14,16 +14,14 @@ indice_5 :
   - Cactoïdes
 indice_6 : 
   - Jardins arides
+revue_claude: 2026-12-27
 ---
-
-
-
 
 ![Image de Euphorbe](https://upload.wikimedia.org/wikipedia/commons/6/62/Euphorbia_February_2008-2.jpg)
 
 ###### Questions
 
-Quelle plante, souvent cultivée comme ornementale, est célèbre pour son apport diversifié en formes et couleurs dans les jardins et est souvent assimilée à tort à un cactus? <!-- score: 3 -->
+Quelle plante au latex irritant, dont certaines espèces ressemblent à des cactus, a donné son nom à une vaste famille botanique ?
 
 Quel genre de plantes doit son nom au médecin personnel du roi [[Juba II]] de [[Maurétanie]]?
 

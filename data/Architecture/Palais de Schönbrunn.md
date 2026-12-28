@@ -45,16 +45,6 @@ En 1996, il a été inscrit au patrimoine mondial de l'[[UNESCO]], soulignant ai
 
 Fait étonnant : le parc du [[Palais de Schönbrunn]] abrite le plus ancien zoo du monde encore en activité, la [[Ménagerie de Schönbrunn]], fondée en 1752.
 
-###### Archives questions
-
-Dans quel palais autrichien l'impératrice [[Marie-Thérèse]] a-t-elle passé ses étés à partir de 1743 ? <!-- cm034 corrigée 2026-11-25 -->
-
-Dans quel palais autrichien la famille de l'impératrice [[Marie-Thérèse]] a-t-elle passé tous ses étés à partir de 1745 ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel lieu emblématique de la capitale autrichienne se trouve la [[Gloriette]], construite en 1775, offrant une vue spectaculaire sur la ville de [[Vienne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel complexe architectural viennois était la résidence d'été de la famille impériale des [[Habsbourg]] et a été inscrit au patrimoine mondial de l'[[UNESCO]] en 1996 ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 Le [[Palais de Schönbrunn]], situé à [[Vienne]], est un chef-d'œuvre de l'architecture [[baroque]] autrichienne, construit principalement entre 1696 et 1713. <!-- cm034 corrigée 2026-11-25 -->

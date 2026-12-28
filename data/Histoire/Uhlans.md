@@ -22,16 +22,11 @@ questions:
  - Quel ordre religieux et militaire, fondé par des chevaliers allemands, a abandonné son but hospitalier  pour coloniser les marches de l'Est?
 culture_g_score: 40
 culture_g_justification: "Type de cavalerie historiquement réel mais spécialisé, surtout rencontré dans des questions militaires sur les guerres napoléoniennes."
+revue_claude: 2026-12-26
 ---
 ![Image de Uhlans](https://upload.wikimedia.org/wikipedia/commons/6/67/U%C5%82ani_Ksi%C4%99stwa_Warszawskiego.JPG)
 
 ###### Questions
-
-Quel était le nom des soldats de cavalerie légère polonaise au service de l'[[empire d'Autriche]] et de l'[[empire russe]] au début du XIXe siècle, connus pour leur lance et leur uniforme distinctif ?
-
-Comment appelle-t-on le régiment créé par [[Napoléon Bonaparte]] en 1807 et intégré à la [[Grande Armée]], inspiré des cavaliers légers de République des Deux Nations ?
-
-Quel type d'unités de cavalerie, célèbres dans les guerres napoléoniennes et plus tard dans l'armée allemande lors de la [[Première Guerre mondiale]], est lié à la tradition militaire de l'[[Empire austro-hongrois]] ?
 
 ###### Description
 

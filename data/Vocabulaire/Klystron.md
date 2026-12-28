@@ -16,14 +16,13 @@ indice_6 :
   - Amplificateur
 culture_g_score: 32
 culture_g_justification: "Composant important de l’histoire des radars et des micro-ondes, mais trop technique et peu fréquent."
+revue_claude: 2026-12-27
 ---
 ![Image de Klystron](https://upload.wikimedia.org/wikipedia/commons/5/51/K41_Klystron_reflective_vacuum_tube_01.jpg)
 
 ###### Questions
 
 Quel type de tube à faisceau linéaire est couramment utilisé dans les amplificateurs de haute fréquence et notamment dans les systèmes radars et de communication, inventé par [[Russell et Sigurd Varian]] ?
-
-Quel dispositif électronique utilise l'effet de [[résonance]] pour amplifier les micro-ondes et fut une innovation majeure durant la [[Seconde Guerre mondiale]] ?
 
 Quel composant clé est essentiel dans le fonctionnement des accélérateurs de particules pour moduler la vitesse des faisceaux d'électrons ?
 

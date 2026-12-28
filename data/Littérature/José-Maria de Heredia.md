@@ -20,6 +20,12 @@ indice_5:
   - membre de l'Académie française
 indice_6:
   - né à Cuba
+nationalite:
+  - "France"
+  - "Espagne"
+metier:
+  - "poète"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Poète parnassien important et académicien, mais principalement utile pour quelques questions spécialisées sur Les Trophées."
 revue_claude: 2026-12-21
@@ -36,7 +42,3 @@ Quel poète parnassien né à Santiago de Cuba publie en 1893 « Les Trophées �
 Ce recueil, composé de 118 sonnets, témoigne de son habileté à capturer des scènes historiques et mythologiques avec une précision presque picturale. 
 
 Un fait étonnant à son propos est que, bien qu'ayant écrit uniquement une centaine de sonnets, [[Heredia]] fut élu à l'[[Académie française]] en 1894, un an seulement après la parution de son unique recueil, un véritable exploit dans l'histoire littéraire française.  
-
-###### Archives questions
-
-En 1899, de quel poète [[parnassien]] cubano-français, auteur de son unique recueil "[[Les Trophées]]" en 1893, l'écrivain [[Pierre Louys]] devient-il le gendre ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -45,9 +45,3 @@ Le groupe est constitué de [[Billy Gibbons]] à la guitare et au chant, [[Dusty
 Un fait étonnant sur [[ZZ Top]] est que le groupe détient le record pour avoir conservé la même formation pendant plus de cinq décennies jusqu'à la mort de [[Dusty Hill]] en 2021, ce qui est exceptionnel dans l'industrie musicale. 
 
 En 1983, [[ZZ Top]] a connu un énorme succès avec l'album "[[Eliminator]]", qui a propulsé des hits comme "[[Sharp Dressed Man]]" et a contribué à leur reconnaissance internationale.
-
-###### Archives questions
-
-Quel groupe de rock américain, formé à [[Houston]] en 1969, est célèbre pour ses membres portant de longues barbes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe légendaire a été intronisé au [[Rock and Roll Hall of Fame]] en 2004 et est connu pour ses performances spectaculaires et son style unique ? <!-- cm003 remplacée 2026-11-23 -->

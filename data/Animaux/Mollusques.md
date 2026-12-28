@@ -32,11 +32,3 @@ Quel embranchement animal, qui compte la seiche et les huîtres, tire son nom du
 ###### Description
 
 Les [[mollusques]] représentent une vaste catégorie d'animaux invertébrés qui comprennent des créatures bien connues comme les [[escargots]], les [[calmars]] et les [[huîtres]]. Les premières preuves fossiles de mollusques remontent à environ 500 millions d'années, ce qui en fait l'un des groupes d'animaux les plus anciens de notre planète. Fait étonnant : l'[[architeuthis]], plus connu sous le nom de [[calmar géant]], détient le record du plus grand œil dans le règne animal, mesurant jusqu'à 27 cm de diamètre, une taille fascinante pour capter la faible lumière des profondeurs marines. En 2007, lors d'une expédition de recherche menée par [[le Musée national d'histoire naturelle de Paris]], un spécimen vivant de calmar géant a été observé à des profondeurs de plus de 900 mètres, confirmant la persistance de ces créatures légendaires dans nos océans.
-
-###### Archives questions
-
-Quelle famille d'animaux invertébrés, dont certains membres possèdent une coquille, regroupe des espèces comme les [[escargots]], les [[huitres]] et les [[pieuvres]], et est connue pour sa diversité exceptionnelle depuis plus de 500 millions d'années ? <!-- cm003 remplacée 2026-11-23 -->
-
-Ces animaux, regroupés sous un même phylum, possèdent souvent un pied musculeux et un manteau sécrétant leurs coquilles calcaires, définissant un groupe classifié d'abord par [[Carl von Linné]] dans le livre "[[Systema Naturae]]" publié en 1758. <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe, incluant des espèces comme les [[calmars]] et les [[seiches]], est-il vulnérable à l'acidification des océans, un phénomène documenté depuis le début des révolutions industrielles du milieu du XVIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

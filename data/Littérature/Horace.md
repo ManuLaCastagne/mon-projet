@@ -22,6 +22,12 @@ indice_6 :
   - Maecenas
 questions:
  - Un mécène, qui m'offrit une propriété. Auteur de "Satires", j'ai exposé ma conception de l'art dans l'"Art poétique"...
+nationalite:
+  - "Rome antique"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Poète latin majeur, associé à Carpe diem, aux Odes, aux Satires, à Mécène et à la théorie classique de la poésie."
 revue_claude: 2026-12-09
@@ -43,11 +49,3 @@ Quel poète latin est l'auteur de l'« Épître aux Pisons », plus connue sous 
 Un fait étonnant concernant [[Horace]] est qu'il a été l'un des premiers auteurs à être largement publié grâce à [[Mécène]], le célèbre mécène des arts, qui assurait la diffusion de ses œuvres, une démarche équivalente de nos jours à une diffusion massive par un agent littéraire moderne.
 
 Il est mort en [[8 av. J.-C.]], laissant derrière lui un héritage littéraire qui continue d'inspirer et d'influencer les poètes à travers les âges, faisant de lui une référence incontournable dans l'étude de la poésie antique.
-
-###### Archives questions
-
-Quel poète romain, né en [[65 av. J.-C.]], est célèbre pour sa maxime "[[Carpe diem|Carpe Diem]]" dans ses [[Odes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, ami de [[Mécène]] et acteur majeur de la littérature augustéenne, a contribué à l'établissement des [[genres littéraires]] latins avec son recueil intitulé "[[Satires]]" publié en [[35 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure littéraire a composé [[l'Ars Poetica]], un traité sur l'art de la poésie, influençant profondément la théorie littéraire de l'époque [[classique]] ? <!-- cm003 remplacée 2026-11-23 -->

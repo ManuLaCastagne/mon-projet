@@ -39,7 +39,3 @@ Quel grand tour s'est déroulé pour la première fois en [[1935]], formant ains
 La [[Vuelta a España]], l'un des trois grands tours du cyclisme mondial, a vu le jour en [[1935]] et se déroule principalement sur les routes d'[[Espagne]]. Sa ville de naissance, [[Madrid]], accueille souvent les dernières étapes, offrant un spectacle époustouflant dans ses rues emblématiques.
 
 Un fait étonnant est que le cycliste suisse [[Tony Rominger]] détient le record de trois victoires consécutives, marquées entre [[1992]] et [[1994]]. De plus, c'est lors de l'édition de [[2016]] que [[Esteban Chaves]] a marqué l'histoire en devenant le premier Colombien à terminer sur le podium de la Vuelta.
-
-###### Archives questions
-
-Quel événement cycliste a été remporté pour la première fois par un non-Espagnol, [[Gustaf Deloor]], en [[1936]] ? <!-- cm003 remplacée 2026-11-23 -->

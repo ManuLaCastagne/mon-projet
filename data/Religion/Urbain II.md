@@ -20,6 +20,7 @@ indice_6 :
   - Appel à la croisade
 culture_g_score: 64
 culture_g_justification: "Le lancement de la première croisade rend Urbain II important en histoire médiévale, mais sa notoriété reste inférieure à celle des grands papes."
+revue_claude: 2026-12-27
 ---
 ![Image de Urbain II](https://upload.wikimedia.org/wikipedia/commons/2/20/Fruit_urbain_II-Vincent_Du_Bois-Carouge-L1001647.jpg)
 
@@ -27,9 +28,7 @@ culture_g_justification: "Le lancement de la première croisade rend Urbain II i
 
 Quel pape est à l'origine du lancement de la [[Première Croisade]] lors du [[Concile de Clermont]] en [[1095]] ?
 
-Quel était le nom du pape qui succéda à [[Grégoire VII]] en [[1088]] et joua un rôle clé dans le renforcement de la réforme grégorienne ?
-
-Quel souverain pontife a été le premier à séjourner au [[Palais des Papes]] de [[Bénévent]] en tant que légat pontifical avant son élection au trône de Saint Pierre ?
+Quel pape, élu en 1088, poursuivit la réforme grégorienne ?
 
 ###### Description
 

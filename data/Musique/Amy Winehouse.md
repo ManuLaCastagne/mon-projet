@@ -22,8 +22,15 @@ indice_6 :
   - lutte contre les addictions
 questions:
  - Chanteuse, auteure et compositrice britannique née en 1983, je signe mon 1er contrat à 16 ans et sors 4 ans plus tard mon 1er album intitulé "Frank" en hommage à Sinatra.  Récompensée en Grande-Bretagne pour "Stronger than me", en 2006 je publie...
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chanteuse"
+  - "compositrice"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Amy Winehouse est une icône musicale contemporaine régulièrement questionnée par ses albums, ses récompenses et sa disparition précoce."
+revue_claude: 2026-12-28
 ---
 ![Image de Amy Winehouse](https://upload.wikimedia.org/wikipedia/commons/c/cf/Amy_Winehouse_f4962007_crop.jpg)
 
@@ -31,9 +38,9 @@ culture_g_justification: "Amy Winehouse est une icône musicale contemporaine r�
 
 Quelle chanteuse britannique a remporté un record de cinq [[Grammy Awards]] en une seule soirée en 2008 pour son album "[[Back to Black]]" ? <!-- score: 7 -->
 
-Qui est l'artiste découvert en 2002 grâce à son apparition dans la compilation "[[The Soul Sound]], The Best of Today's Blue-Eyed Soul" avant de sortir son premier album l'année suivante ? 
+Quelle chanteuse britannique publie en 2003 son premier album, « Frank », chez [[Island Records]] ?
 
-Quelle chanteuse est retournée dans les charts britanniques en 2011 avec l'album "[[Lioness: Hidden Treasures]]" après son décès tragique ?
+Quelle chanteuse britannique voit paraître après sa mort, en décembre 2011, l'album « [[Lioness: Hidden Treasures]] », numéro un au Royaume-Uni ?
 
 ###### Description
 

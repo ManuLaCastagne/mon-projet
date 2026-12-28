@@ -41,11 +41,3 @@ Ils possèdent une formation académique singulière : [[Igor]] a remporté un c
 Un fait étonnant est qu'ils détiennent le record de la paire de jumeaux les plus médiatisés en France, principalement grâce à leur transformation physique spectaculaire et à leur résurgence médiatique après les années [[2000]].
 
 En plus de leur carrière télévisuelle, ils ont également publié plusieurs ouvrages sur divers sujets scientifiques, bien que leur légitimité académique soit sujette à débat.
-
-###### Archives questions
-
-Dans quelle émission de [[science-fiction]] diffusée sur [[TF1]] à partir de [[1982]], les [[Frères Bogdanov]] ont-ils popularisé la science auprès du grand public ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année les [[Frères Bogdanov]] ont-ils sorti leur livre controversé intitulé "[[Dieu et la Science]]", coécrit avec [[Jean Guitton]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel duo de présentateurs a marqué la télévision française en animant le programme [[Temps X]] avec leurs célèbres costumes futuristes ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,6 +22,11 @@ indice_6 :
   - Emmanuel Macron
 questions:
  - En 2021, écrivain qui évoque dans "Le Dernier Enfant" le déchirement d'une mère voyant son dernier fils partir ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Écrivain français contemporain identifiable par ses romans intimes et leurs adaptations, mais de fréquence modérée dans les quiz."
 revue_claude: 2026-12-21
@@ -45,9 +50,3 @@ En 2001, il publie son premier roman, "[[En l'absence des hommes]]", qui reçoit
 Un fait étonnant concernant [[Philippe Besson]] est sa nomination, en 2018, comme Consul honoraire de France à [[Los Angeles]], une distinction assez rare pour un écrivain, marquant son influence internationale.  
 
 Né le 29 janvier 1967, [[Besson]] est connu pour ses histoires abordant des thèmes universels tels que l'amour et la solitude, capturant l'attention d'un large public à travers le monde.
-
-###### Archives questions
-
-Quelle personnalité du monde littéraire a adapté son propre roman "[[Arrête avec tes mensonges]]" en scénario pour un film sorti en 2023 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain français, facilement identifiable par son style intime et introspectif, a reçu le Grand Prix RTL-Lire pour "[[Son frère]]" en 2001 ? <!-- cm003 remplacée 2026-11-23 -->

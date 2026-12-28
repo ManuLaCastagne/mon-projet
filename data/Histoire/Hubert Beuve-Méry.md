@@ -7,31 +7,35 @@ tags:
 debut: 1902
 fin: 1989
 indice_1 : 
-  - Le Monde
-indice_2 : 
-  - fondateur
-indice_3 : 
-  - journalisme
-indice_4 : 
   - France
-indice_5 : 
-  - résistant
-indice_6 : 
+indice_2 : 
+  - journalisme
+indice_3 : 
   - journaliste
+indice_4 : 
+  - résistant
+indice_5 : 
+  - fondateur
+indice_6 : 
+  - Le Monde
 questions:
  - Quel journaliste français, fondateur en 1944 du journal "Le Monde (journal)", y publia…
+nationalite:
+  - "France"
+metier:
+  - "résistant"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Fondateur du Monde, il est utile pour l’histoire de la presse française mais offre peu d’angles indépendants dans un quiz généraliste."
+revue_claude: 2026-12-26
 ---
-![Image de Hubert Beuve-Méry](https://upload.wikimedia.org/wikipedia/commons/4/47/Place_Hubert_Beuve_M%C3%A9ry_-_Ivry-sur-Seine_%28FR94%29_-_2021-01-17_-_1.jpg)
+![Image de Hubert Beuve-Méry](https://upload.wikimedia.org/wikipedia/commons/b/be/Hubert_Beuve-M%C3%A9ry_%281969%29_%28cropped%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/47/Place_Hubert_Beuve_M%C3%A9ry_-_Ivry-sur-Seine_%28FR94%29_-_2021-01-17_-_1.jpg -->
 
 ###### Questions
 
-Quel journaliste a fondé le quotidien [[Le Monde (journal)]] en [[1944]], devenant un pionnier de la presse moderne en France ?
-
-Quel directeur du [[Centre de formation des journalistes]] a contribué en [[1956]] à la professionnalisation du journalisme en France ? <!-- score: 4 -->
-
-Qui a reçu en [[1955]] le prix [[Albert_Londres]] pour son reportage sur les conséquences du [[traité de Genève]] en [[Indochine]] ? <!-- score: 3 -->
+Quel journaliste fonde en [[1944]] le quotidien [[Le Monde (journal)|Le Monde]] ?
 
 ###### Description
 

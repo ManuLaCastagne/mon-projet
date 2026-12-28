@@ -45,7 +45,3 @@ Le groupe a connu une renommée mondiale avec la sortie de leur album emblémati
 Un fait étonnant est que le bébé photographié sur la pochette de l'album "Nevermind" est devenu l'une des couvertures les plus reconnaissables de l'histoire de la musique; il s'appelle [[Spencer Elden]] et avait seulement quatre mois au moment de la prise de vue.
 
 Malgré un succès fulgurant et une influence immense sur la scène rock, [[Nirvana]] s'est brusquement dissous après la mort tragique de [[Kurt Cobain]] en avril 1994.
-
-###### Archives questions
-
-Quel groupe a sorti l'album emblématique "[[Nevermind]]" en 1991, changeant le paysage musical mondial ? <!-- cm003 remplacée 2026-11-23 -->

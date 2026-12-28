@@ -45,11 +45,3 @@ Ce long-métrage met en scène [[Patrick Dewaere]], dans l'un de ses derniers r�
 Un fait étonnant est que [[Le Paradis pour tous]] est le premier film français à traiter de manière si profonde et sombre des questions relatives à la dépression et au bonheur artificiel à travers la psychanalyse. 
 
 La musique originale de [[René Koering]] et l'interprétation poignante des acteurs ont contribué à faire de ce film une œuvre marquante et unique dans le paysage cinématographique français du début des années 1980.
-
-###### Archives questions
-
-Dans quel film, sorti au début des années 1980, [[Jacques Dutronc]] et [[Patrick Dewaere]] jouent-ils sous la direction d'[[Alain Jessua]], autour d'une intrigue sur la psychologie humaine ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre du film réalisé par [[Alain Jessua]] en 1982 qui aborde le thème de l'aliénation à travers des traitements expérimentaux ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Comment se nomme le long métrage sorti en 1982, avec pour acteur principal [[Patrick Dewaere]], qui traite des expériences psychiatriques controversées propres à un thriller psychologique ? <!-- cm003 remplacée 2026-11-23 -->

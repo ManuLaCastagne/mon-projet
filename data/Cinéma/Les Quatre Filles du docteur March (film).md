@@ -42,9 +42,3 @@ L'adaptation de 1933 met en vedette [[Katharine Hepburn]] dans le rôle de [[Jo 
 En 1994, une autre itération célèbre voit [[Winona Ryder]] incarner [[Jo March]], avec un casting prestigieux comprenant [[Susan Sarandon]] et [[Kirsten Dunst]]. 
 
 Plus récemment, en 2019, la réalisatrice [[Greta Gerwig]] propose une nouvelle adaptation acclamée, réunissant [[Saoirse Ronan]], [[Emma Watson]], [[Florence Pugh]] et [[Timothée Chalamet]].
-
-###### Archives questions
-
-Quelle adaptation cinématographique d'une œuvre de [[Louisa May Alcott]] fut réalisée par [[Greta Gerwig]] en 2019 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film mettant en scène les [[March sisters]] a pour titre original "[[Little Women]]" ? <!-- cm003 remplacée 2026-11-23 -->

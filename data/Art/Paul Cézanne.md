@@ -23,6 +23,11 @@ indice_6 :
   - précurseur du cubisme
 questions:
  - Qui a peint "La Sainte-Victoire", près d'Aix-en-Provence ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Cézanne est une figure fondamentale de la peinture moderne, fréquemment lié à Aix-en-Provence, à l’impressionnisme, au cubisme et à la montagne Sainte-Victoire."
 revue_claude: 2026-12-01
@@ -46,11 +51,3 @@ Bien que souvent associé à l'[[Impressionnisme]], Cézanne s'est démarqué en
 Un fait étonnant sur [[Paul Cézanne]] est qu'il a produit plus de 60 peintures consacrées à la montagne [[Sainte-Victoire]], située près de sa ville natale, ce qui témoigne de son obsession pour ce thème; sa passion pour la montagne a commencé peu après 1886, l'année où son père est décédé, lui laissant un héritage confortable. 
 
 Lors d'une exposition posthume de 1907 à [[Paris]], organisée un an après sa mort, Cézanne a été élevé au statut de maître incontesté par les peintres de l'avant-garde, soulignant son influence durable et significative sur l'art moderne.
-
-###### Archives questions
-
-En quelle année [[Paul Cézanne]] a-t-il présenté sa première exposition personnelle à Paris, influençant notamment les [[Impressionnistes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre peintre post-impressionniste, né en 1839 à [[Aix-en-Provence]], était connu pour son obsession de peindre le même sujet sous différentes perspectives, notamment la [[Montagne Sainte-Victoire]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, souvent considéré comme le « père de l'art moderne », a été l'un des premiers à inclure des objets tridimensionnels, comme des feuilles de papier peint, dans ses peintures dès 1862 ? <!-- cm003 remplacée 2026-11-23 -->

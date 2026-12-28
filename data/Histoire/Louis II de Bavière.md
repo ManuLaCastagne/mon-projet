@@ -43,7 +43,3 @@ Réputé pour son amour des arts et de l'architecture, il est à l'origine de la
 Un fait étonnant concernant [[Louis II]] est qu'il ne vit jamais l'achèvement de son projet monumental, le château de [[Neuschwanstein]], car il est mort en des circonstances mystérieuses en 1886, dans le lac de [[Starnberg]]. 
 
 Enfin, la gestion controversée de son règne conduisit à sa destitution pour cause de présumée instabilité mentale, faisant de lui l'un des monarques les plus romantiques et énigmatiques de l'histoire européenne.
-
-###### Archives questions
-
-Quel roi de [[Bavière]], connu pour ses châteaux de conte de fées, a commandé la construction du château de [[Neuschwanstein]] qui a débuté en [[1869]]? <!-- cm003 remplacée 2026-11-23 -->

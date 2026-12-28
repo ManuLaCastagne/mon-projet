@@ -25,6 +25,9 @@ indice_6 :
   - vestige du 1er siècle avant J.-C.
 questions:
  - Au sommet du Mont Cavalier à Nîmes, quelle tour…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "La Tour Magne est un vestige romain significatif, mais nettement moins fréquent et transversal que les grands monuments antiques."
 revue_claude: 2026-12-19
@@ -50,11 +53,3 @@ Sa structure, qui atteint environ 32 mètres de hauteur aujourd'hui, est un reco
 Elle faisait autrefois partie de l'enceinte augustéenne et servait de point stratégique pour surveiller la plaine environnante. 
 
 Un fait étonnant est que la [[Tour Magne]] a été intégrée au blason de la ville de [[Nîmes]], un honneur partagé par peu de monuments.
-
-###### Archives questions
-
-Quel monument, aujourd'hui célèbre pour sa vue spectaculaire, fut érigé à la demande de l'empereur [[Auguste]] pour renforcer les défenses de la ville romaine ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle structure construite en [[16 av. J.-C.]], située sur les hauteurs de [[Nîmes]], faisait à l'origine partie des fortifications de la cité ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel vestige romain a servi de tour d'observation et fait partie intégrante du [[Parc régional de Camargue]] ? <!-- cm003 remplacée 2026-11-23 -->

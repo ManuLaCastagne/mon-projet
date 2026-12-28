@@ -43,13 +43,3 @@ Sa capitale, [[Buenos Aires]], est connue pour son architecture européenne et s
 Un fait étonnant est que [[Monte Aconcagua]], la plus haute montagne en dehors de l'Asie, culmine à 6 962 mètres dans la région des [[Andes]] de l'Argentine. 
 
 L'Argentine est également célèbre pour avoir adopté la législation sur le mariage homosexuel dès [[2010]], devenant le premier pays d'Amérique du Sud à le faire.
-
-###### Archives questions
-
-Dans quel pays peut-on visiter la célèbre ville d'[[Ushuaïa]], connue comme la ville la plus australe du monde, située en [[Terre de Feu]], à la pointe sud du [[continent américain]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays peut-on explorer les [[glaciers]] de [[Patagonie]], comme le célèbre [[glacier]] [[Perito Moreno]] situé dans le [[Parc national Los Glaciares]], classé au [[patrimoine mondial de l'UNESCO]] depuis [[1981]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays possède le [[parc national]] de la [[Iguazú]] où se trouvent les spectaculaires [[chutes d'Iguazú]], partagées avec le [[Brésil]] et désignées [[merveille naturelle du monde]] en [[2011]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays possède les villes de [[La Plata]], [[Rosario]] et [[Mendoza]], toutes parmi les plus grandes du pays ? <!-- cm003 remplacée 2026-11-23 -->

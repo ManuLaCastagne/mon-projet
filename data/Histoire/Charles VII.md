@@ -20,8 +20,10 @@ indice_6 :
   - traité d'Arras
 culture_g_score: 80
 culture_g_justification: "Roi étroitement lié à Jeanne d’Arc, à la fin de la guerre de Cent Ans et à la construction de l’État royal."
+revue_claude: 2026-12-27
 ---
-![Image de Charles VII](https://upload.wikimedia.org/wikipedia/commons/e/eb/Charles_VII_entour%C3%A9_de_son_conseil_de_guerre.jpg)
+![Image de Charles VII](https://upload.wikimedia.org/wikipedia/commons/7/71/KarlVII.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/eb/Charles_VII_entour%C3%A9_de_son_conseil_de_guerre.jpg -->
 
 ###### Questions
 

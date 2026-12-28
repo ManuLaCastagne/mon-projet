@@ -18,6 +18,11 @@ indice_5 :
   - Partenaire de Jean Reno dans Jo
 indice_6 : 
   - Actrice dans Liens de Sang
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Actrice française reconnue pour Balthazar et quelques séries, mais encore peu incontournable et peu transversale dans les quiz."
 revue_claude: 2026-11-30
@@ -39,11 +44,3 @@ Elle s'est illustrée dans la série télévisée [[Balthazar]], diffusée à pa
 Un fait étonnant, peu connu, est qu'elle a reçu une nomination pour le [[César]] du meilleur espoir féminin dès 1999 pour son rôle dans "Que la lumière soit", une marque précoce de reconnaissance de son talent. 
 
 En 2020, elle a également participé à l'émission [[Danse avec les stars]], montrant ainsi sa polyvalence et son charme en dehors des plateaux de séries télévisées.
-
-###### Archives questions
-
-Dans quel programme télévisé diffusé en [[2021]] sur [[TF1]], [[Hélène de Fougerolles]] interprète-t-elle le rôle principal d'une neuropsychiatre unique en son genre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans la série emblématique "[[Balthazar]]" à partir de [[2018]], qui incarne le personnage de [[Hélène Bach]], une capitaine de police audacieuse et tenace ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'actrice française qui, en [[2020]], fait ses adieux à la série policière "[[Balthazar]]" après trois saisons captivantes ? <!-- cm003 archivée 2026-11-23 -->

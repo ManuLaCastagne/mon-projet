@@ -25,16 +25,14 @@ questions:
  - Quelle station balnéaire de la Côte d'Azur abrite la villa Kérylos, une habitation construite sur le modèle des villas de la Grèce antique?
 culture_g_score: 31
 culture_g_justification: "Beaulieu-sur-Mer est une commune touristique notable pour quelques villas, mais trop locale pour être prioritaire."
+revue_claude: 2026-12-27
 ---
-![Image de Beaulieu-sur-Mer](https://upload.wikimedia.org/wikipedia/commons/9/93/Port_de_Beaulieu-sur-Mer.JPG)
+![Image de Beaulieu-sur-Mer](https://upload.wikimedia.org/wikipedia/commons/5/5e/919_KER1006.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/93/Port_de_Beaulieu-sur-Mer.JPG -->
 
 ###### Questions
 
 Dans quelle commune de la [[Côte d'Azur]] peut-on visiter la [[Villa Kerylos]], un somptueux palais de style grec antique, construit entre 1902 et 1908 ?
-
-Quel lieu touristique de la côte méditerranéenne abrite la célèbre [[Villa Ephrussi de Rothschild]], un chef-d'œuvre d'architecture de la Belle Époque bâti entre [[Mutinerie de Potemkine]] et 1912 ?
-
-Où se situe l'impressionnant ensemble immobilier connu sous le nom de [[La Rotonde]], construit en 1909, qui est un exemple emblématique de l'[[architecture Belle Époque]] ?
 
 ###### Description
 

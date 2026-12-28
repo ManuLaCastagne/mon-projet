@@ -22,6 +22,9 @@ indice_6 :
   - série de films des années 80
 questions:
  - En 1984, dans quelle comédie américaine suit-on les aventures du turbulent Carey Mahoney, dans une école destinée à former de futurs policiers?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Série de comédies très connue, régulièrement interrogée par ses personnages, ses acteurs, ses suites et son succès populaire."
 revue_claude: 2026-12-03
@@ -41,7 +44,3 @@ Dans quel film trouve-t-on le personnage emblématique de [[Mahoney]], interpré
 Le film original, réalisé par [[Hugh Wilson]], suit les aventures burlesques de nouvelles recrues dans une académie de police, incarnées notamment par l'acteur [[Steve Guttenberg]] qui interprète le personnage principal, [[Carey Mahoney]]. 
 
 En tout, la franchise se compose de sept films, avec le dernier volet, [[Police Academy: Mission to Moscow]], sorti en 1994. Coïncidant avec un intérêt marqué pour les comédies légères des années 80, la série a acquis une popularité internationale, marquant la décennie avec son humour décalé et ses personnages excentriques.
-
-###### Archives questions
-
-Quel long métrage, devenu culte, a donné naissance à sept suites, diffusées de 1984 à 1994, relatant les aventures rocambolesques de jeunes recrues rigolotes ? <!-- cm003 archivée 2026-11-23 -->

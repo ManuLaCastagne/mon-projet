@@ -24,17 +24,16 @@ indice_6 :
   - Via Domitia
 culture_g_score: 52
 culture_g_justification: "Ville utile pour l'histoire romaine de la Gaule et la Via Domitia, mais dont les apparitions restent assez spécialisées et principalement régionales."
+revue_claude: 2026-12-28
 ---
 
 ![[Carte_Narbonne.png]]
 
 ###### Questions
 
-Quelle ville abritait un port maritime antique à l'époque romaine grâce à un canal relié à la mer Méditerranée, faisant d'elle un important centre commercial sous le nom de [[Narbo Martius]] fondée en [[118 av. J.-C.]] ? <!-- score: 4 -->
+Quelle ville est fondée en 118 av. J.-C. sous le nom de Narbo Martius ?
 
-Quelle ville, premier établissement romain en Gaule, est traversée par la célèbre route antique, la [[Via Domitia]], qui relie l'Italie à l'Espagne depuis [[118 av. J.-C.]] ?
-
-Quelle ville française a été la capitale de la province romaine de [[Gaule narbonnaise]] et a prospéré en tant que centre commercial et administratif sous l'Empire romain ?
+Quelle ville est la capitale de la province romaine de [[Gaule narbonnaise]] ?
 
 ###### Description
 

@@ -46,11 +46,3 @@ Connue pour sa beauté éblouissante et ses salons littéraires, elle a rassembl
 Fait peu connu, elle a été l'une des rares femmes à recevoir une proposition de mariage de [[Napoléon Bonaparte]], qu'elle a poliment refusée, un événement qui témoigne de son influence exceptionnelle dans les cercles mondains.
 
 Elle a passé ses dernières années au sein de l'[[Abbaye-aux-Bois]] à Paris, où elle est décédée en 1849, continuant d'inspirer des générations avec son charme et son esprit.
-
-###### Archives questions
-
-En quelle année [[Madame Récamier]] a-t-elle commencé à tenir son célèbre salon littéraire, lieu de rencontre pour les intellectuels et écrivains de son époque à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage historique est connu pour avoir été peinte par le célèbre artiste [[Jacques-Louis David]] en 1800, immortalisée dans son célèbre tableau "[[Portrait de Madame Récamier]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain et salonnière célèbre a inspiré le personnage de [[Juliette]] dans le roman "[[Corinne ou l'Italie]]" publié en 1807 par [[Madame de Staël]] ? <!-- cm003 remplacée 2026-11-23 -->

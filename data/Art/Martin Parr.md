@@ -23,8 +23,14 @@ indice_6 :
   - couleurs vives
 questions:
  - Qui est ce photographe britannique, représenté ici en 1997, tenant l'une de ses oeuvres, qui est célèbre pour des photos de ses compatriotes ou de touristes empreintes d'humour et de dérision?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "photographe"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Photographe contemporain important pour la photographie documentaire et Magnum, mais encore peu incontournable dans les quiz généralistes."
+revue_claude: 2026-12-23
 ---
 ![Image de Martin Parr](https://upload.wikimedia.org/wikipedia/commons/f/ff/Martin-Parr_rennes2010.jpg)
 
@@ -32,7 +38,7 @@ culture_g_justification: "Photographe contemporain important pour la photographi
 
 Quel photographe britannique, connu pour son approche satirique de la société moderne, a intégré en 1994 l'agence [[Magnum Photos]] ?
 
-Quel artiste, dont les clichés documentent ironiquement la culture du tourisme de masse, a été commissaire de l'exposition "Only in [[England]]" au [[Science and Media Museum]] en 2013 ?
+Quel photographe britannique documente avec ironie, en couleurs saturées, la classe moyenne britannique des années Thatcher ?
 ###### Description
 
 [[Martin Parr]] est un photographe britannique né en 1952 à [[Epsom]], connu pour capturer la vie quotidienne avec humour et ironie à travers ses clichés colorés et saturés.  

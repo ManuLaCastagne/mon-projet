@@ -1,2 +1,5 @@
-Question : Destiné à être planté dans le sol, de différentes tailles selon le type de club utilisé en [[golf]]...
 
+
+###### Questions
+
+Au [[golf]], quel petit support planté dans le sol sert à surélever la balle au départ ?

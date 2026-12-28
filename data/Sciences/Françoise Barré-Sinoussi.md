@@ -20,6 +20,12 @@ indice_6 :
   - Luc Montagnier
 questions:
  - En 2008, quelle biologiste française a reçu, avec Luc Montagnier, le prix Nobel de médecine pour avoir découvert le virus responsable du SIDA ?
+nationalite:
+  - "France"
+metier:
+  - "biologiste"
+  - "virologue"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Codécouvreuse du VIH et prix Nobel, importante pour l’histoire du sida et de la virologie mais relativement spécialisée."
 revue_claude: 2026-12-14
@@ -43,9 +49,3 @@ Elle a reçu le prix Nobel de physiologie ou médecine en 2008, partageant cette
 Un fait étonnant sur [[Françoise Barré-Sinoussi]] est qu'elle fut la [[première femme]] française à recevoir un prix Nobel en physiologie ou médecine depuis [[Marie Curie]]. 
 
 Son engagement continue de s'étendre au-delà des laboratoires, puisqu'elle a également joué un rôle clé dans le soutien de nombreuses initiatives internationales pour accélérer la recherche sur le VIH/SIDA.
-
-###### Archives questions
-
-Quel chercheur a co-découvert le [[virus de l'immunodéficience humaine]] ([[VIH]]) en [[1983]], contribuant ainsi de manière significative à la compréhension du [[SIDA]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été présidente de la [[Société internationale sur le SIDA]] de [[2012]] à [[2014]], jouant un rôle clé dans la lutte contre la pandémie mondiale ? <!-- cm003 remplacée 2026-11-23 -->

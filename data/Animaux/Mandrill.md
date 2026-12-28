@@ -17,14 +17,13 @@ questions:
  - Primate faisant l'objet depuis 2012 d'un projet d'étude près du village de Bakoumba au Gabon, je vis en groupes importants dans les forêts d'Afrique centrale. Voisin du babouin, je présente un important dimorphisme sexuel avec un mâle...
 culture_g_score: 52
 culture_g_justification: "Primate spectaculaire par ses couleurs et sa morphologie, mais généralement limité à quelques questions de zoologie africaine."
+revue_claude: 2026-12-27
 ---
 ![Image de Mandrill](https://upload.wikimedia.org/wikipedia/commons/9/93/Mandril.jpg)
 
 ###### Questions
 
-Quelle espèce animale a été identifiée comme la plus colorée des primates par les chercheurs en [[Afrique centrale]] en [[2010]] ?
-
-Quel animal possède des canines pouvant mesurer jusqu'à 6,5 centimètres, faisant de lui l'un des primates les plus armés de [[Gabón]] ? <!-- score: 4 -->
+Quel primate d'Afrique centrale, au museau rouge et bleu, possède des canines pouvant atteindre 6 cm ?
 
 ###### Description
 

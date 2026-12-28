@@ -41,9 +41,3 @@ Mariée d'abord à [[Louis VII]] en 1137, elle accompagne son époux lors de la 
 Elle épouse peu après le futur [[Henri II d'Angleterre]], devenant ainsi reine d'[[Angleterre]], et joue un rôle crucial dans la gestion des affaires de l'Empire [[Plantagenêt]]. 
 
 Un fait étonnant est qu'elle fut la mère de dix enfants, dont deux devenaient rois d'Angleterre : [[Richard Coeur de Lion]] et [[Jean sans Terre]], illustrant ainsi son influence durable sur les affaires dynastiques européennes.
-
-###### Archives questions
-
-Quelle femme influente a joué un rôle clé dans le développement de la [[Cour des Troubadours]], contribuant ainsi à l'évolution de la poésie et de la musique courtoises en [[Europe médiévale]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Qui a organisé la célèbre expédition militaire de la [[Deuxième Croisade]] en 1147 aux côtés de son époux, le roi [[Louis VII]] de France ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,9 +43,3 @@ Le concept repose sur Antoine voyageant seul avec sa caméra aux quatre coins du
 Un fait étonnant est que parmi les nombreux pays visités, [[Antoine de Maximy]] a tourné un épisode mémorable en [[Corée du Nord]], un des rares pays où il est extrêmement difficile d'entrer en contact libre avec la population locale. 
 
 Ce concept innovant a même donné naissance à un film, intitulé [[J'irai mourir dans les Carpates]], sorti en [[2020]], qui mélange réalité et fiction, prouvant ainsi la popularité et l'influence de cette série télévisée atypique.
-
-###### Archives questions
-
-Quelle émission de [[télévision]] française montrant [[Antoine de Maximy]] voyageant avec une caméra, a été diffusée pour la première fois en [[2005]] sur [[France 5]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série documentaire a inspiré un long-métrage sorti en [[2019]] où [[Antoine de Maximy]] part en [[États-Unis]] et prévoit de rendre visite à une mystérieuse amie ? <!-- cm003 remplacée 2026-11-23 -->

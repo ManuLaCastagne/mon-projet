@@ -27,16 +27,16 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Pays sud-américain très rentable grâce à Machu Picchu, aux Incas, aux Andes, au lac Titicaca et à la géographie du Pacifique."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 ---
 ![Image de Pérou](https://upload.wikimedia.org/wikipedia/commons/b/bb/Plaza_Rep%C3%BAblica_del_Per%C3%BA_%28Buenos_Aires%29_.jpg)
 
 ![[Carte_Pérou.png]]
 ###### Questions
 
-Quel pays d'Amérique du Sud abrite la [[montagne arc-en-ciel]], aussi connue sous le nom de [[Vinicunca]], qui culmine à plus de 5 000 mètres d'altitude ?
+Quel pays d'Amérique du Sud abrite la « montagne arc-en-ciel », ou [[Vinicunca]], qui culmine à plus de 5 000 mètres ?
 
-Quel pays partage avec la [[Bolivie]] le [[Lac Titicaca]], présenté comme le plus haut lac navigable du monde, à environ 3 812 mètres d'altitude ?
+Quel pays partage avec la [[Bolivie]] le [[lac Titicaca]], situé à environ 3 812 mètres d'altitude ?
 
 En 1911, dans quel pays l'explorateur [[Hiram Bingham]] fit-il connaître au monde la cité inca de [[Machu Picchu]] ?
 
@@ -51,14 +51,6 @@ La capitale, [[Géographie/Lima]], fondée en 1535, est à la fois la plus grand
 Un fait étonnant est que la cité de [[Machu Picchu]], révélée au monde en 1911 par l'explorateur américain [[Hiram Bingham]], a été désignée en 2007 comme l'une des sept nouvelles merveilles du monde. 
 
 Record notable, le lac [[Titicaca]], partagé avec la [[Bolivie]], est souvent présenté comme le lac navigable le plus haut du monde, à environ 3 812 mètres d'altitude.
-
-###### Archives questions
-
-Quel pays d'Amérique du Sud abrite la [[montagne arc-en-ciel]], aussi connue sous le nom de [[Vinicunca]], située à 5 200 mètres d'altitude? <!-- cm034 corrigée 2026-11-25 -->
-
-Dans quel pays se trouve le [[Lac Titicaca]], souvent considéré comme le lac navigable le plus haut du monde, situé à environ 3 812 mètres d'altitude? <!-- cm034 corrigée 2026-11-25 -->
-
-En 1911, dans quel pays l'explorateur [[Hiram Bingham]] découvrit-il la cité inca emblématique de [[Machu Picchu]]? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

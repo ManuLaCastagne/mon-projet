@@ -46,9 +46,3 @@ En 1482, [[Ivan III]] fit appel à des architectes italiens, comme [[Aristotele 
 Un fait étonnant sur le [[Kremlin]] est qu'il abrite la plus grosse cloche jamais réalisée, la [[Tsar Kolokol]], fondue en 1735, pesant environ 200 tonnes, bien qu'elle n'ait jamais sonné, ce qui pourrait être une question intrigante pour un quiz. 
 
 Le [[Kremlin]] n'est pas seulement une forteresse historique, mais aussi le centre du pouvoir politique en [[Russie]], où se trouvent les bureaux de la présidence depuis 1991, remplaçant l'ancien siège à [[Leningrad]].
-
-###### Archives questions
-
-Quelle forteresse historique a connu une reconstruction majeure entre 1485 et 1516 sous la supervision de l'architecte italien [[Aristotele Fioravanti]], devenant ainsi un symbole emblématique du pouvoir russe ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel bâtiment, utilisé comme résidence officielle du Président de [[Russie]], possède des murs entourant une place construite au XIIe siècle par des architectes russes et italiens ? <!-- cm003 remplacée 2026-11-23 -->

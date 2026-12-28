@@ -25,19 +25,21 @@ indice_6 :
   - randonnée populaire
 questions:
  - Massif volcanique de 3071 m de haut, proche du Gros Morne et du grand Bénare, je suis entouré de 3 vastes cirques  Cilaos, Salazie et Mafate.  Au centre ouest d'une île de l'océan Indien...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Point culminant de La Réunion, ce sommet fournit quelques repères géographiques mais demeure peu fréquent dans les quiz généralistes."
+revue_claude: 2026-12-28
 ---
 ![Image de Piton des Neiges](https://upload.wikimedia.org/wikipedia/commons/7/71/R%C3%A9union_Piton_des_Neiges_Lune.JPG)
 
 ![[Carte_Piton des Neiges.png]]
 ###### Questions
 
-Quelle montagne, culminant à 3 070 mètres, est le point culminant de l'[[île de la Réunion]] depuis sa dernière éruption il y a environ 20 000 ans ?
+Quel sommet, haut de 3 070 mètres, est le point culminant de [[La Réunion]] ?
 
-Quel sommet, situé dans l'[[océan Indien]], est reconnu pour être le plus ancien volcan éteint de l'[[île de la Réunion]] datant d'environ 3 millions d'années ?
-
-Quel massif appartient à l'archipel des [[Mascareignes]] et est accessible principalement par le cirque naturel de [[Cilaos]] ?
+Quel sommet de [[La Réunion]] domine le cirque de [[Cilaos]] ?
 
 ###### Description
 

@@ -22,6 +22,11 @@ indice_6 :
   - music-hall
 questions:
  - Quel film de Duvivier avec Gabin comporte une fin optimiste en 1936 ?
+realisateur:
+  - "[[Julien Duvivier]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Classique du réalisme français associé à Duvivier, Gabin, au Front populaire et à ses deux fins, mais moins incontournable que les plus grands films."
 revue_claude: 2026-12-16
@@ -45,11 +50,3 @@ Ce film met en scène [[Jean Gabin]] et [[Charles Vanel]], et traite de l'optimi
 Fait étonnant : le film a connu deux fins différentes, en raison du climat socio-politique de l'époque ; la version originale, plus sombre, a été modifiée afin de présenter une issue plus optimiste pour sa sortie. 
 
 [[La Belle Équipe]] est souvent cité comme un exemple marquant du réalisme poétique dans le cinéma français des années trente.
-
-###### Archives questions
-
-Quel film, sorti en 1936, est connu pour présenter deux fins différentes, l'une optimiste et l'autre tragique, pour explorer les conséquences des choix des personnages principaux? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film réalisé par [[Julien Duvivier]] en 1936 met en scène cinq ouvriers gagnant à la loterie nationale et décidant de créer un café-restaurant? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film l'acteur [[Jean Gabin]] joue-t-il le rôle de [[Jean]], un ouvrier désabusé qui tente, avec ses amis, de bâtir un avenir meilleur après un gain providentiel? <!-- cm003 remplacée 2026-11-23 -->

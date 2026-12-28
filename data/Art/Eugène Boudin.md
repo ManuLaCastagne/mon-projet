@@ -23,6 +23,11 @@ indice_6 :
   - mentor de Claude Monet
 questions:
  - En 1872, à quel peintre français, auteur de nombreuses marines, doit-on la toile "Port de Camaret" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Précurseur de l'impressionnisme et mentor de Monet, Boudin est une connaissance classique mais secondaire de l'histoire de l'art."
 revue_claude: 2026-12-11
@@ -46,11 +51,3 @@ Bien qu'il soit surtout connu pour ses scènes de bord de mer en Normandie, beau
 Il a partagé un lien profond avec [[Johan Barthold Jongkind]], dont l'approche lumineuse des paysages l'a inspiré, et a été l'un des premiers à encourager {{Monet}} à peindre en plein air. 
 
 Fait étonnant : en 1892, lors d'une vente aux enchères à Paris, l'une de ses œuvres a atteint un prix record pour l'époque, soulignant la reconnaissance de son travail de son vivant, un événement rare pour les impressionnistes de cette période.
-
-###### Archives questions
-
-Quel peintre français, né en 1824, est souvent considéré comme l'un des précurseurs de l'[[Impressionnisme]] grâce à ses paysages côtiers réalisés sur le motif ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure majeure de l'art, originaire de [[Honfleur]], est connu pour avoir encouragé un jeune [[Claude Monet]] à peindre en plein air ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, reconnu pour ses marines et scènes de plage, exposa ses œuvres aux côtés de [[Claude Monet]] en 1874 lors de la première exposition impressionniste ? <!-- cm003 remplacée 2026-11-23 -->

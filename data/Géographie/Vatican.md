@@ -26,6 +26,7 @@ questions:
  - Site occupé par les jardins et les cirques de Néron, lieu de persécution des chrétiens dont Saint-Pierre.
 culture_g_score: 100
 culture_g_justification: "Micro-État universellement connu, central pour la papauté, le catholicisme, Rome, l’art et les institutions internationales."
+revue_claude: 2026-12-27
 ---
 ![Image de Vatican](https://upload.wikimedia.org/wikipedia/commons/1/15/Vatican_City_map_EN.png)
 
@@ -36,7 +37,7 @@ Quel pays indépendant, situé en Europe, a été officiellement fondé en 1929 
 
 Quel micro-État enclavé est le siège spirituel de l'[[Église catholique]] et abrite la célèbre chapelle Sixtine ? 
 
-Quel pays possède la plus petite armée du monde, connue sous le nom de [[Gardes suisses]] pontificaux, et est dirigé par le [[Pape]] ?
+Quel État est gardé depuis 1506 par la [[Garde suisse pontificale]] ?
 
 ###### Description
 

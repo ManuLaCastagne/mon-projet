@@ -39,9 +39,3 @@ Quel roman de [[Frédéric Beigbeder]], paru chez Grasset en 2007, a été réé
 ###### Description
 
 [[Au secours, pardon]] est un roman intriguant de [[Frédéric Beigbeder]], publié en 2007. Ce livre est la suite du célèbre roman [[99 Francs]], où l'on retrouve le protagoniste [[Octave Parango]], un publicitaire cynique et désabusé. Fait étonnant : [[Au secours, pardon]] détient le record du roman français ayant eu le plus de traductions effectué dans l'intervalle d'une année pour un ouvrage de [[Frédéric Beigbeder]], ce qui témoigne de son impact international. Étonnamment, une partie significative de l'histoire se déroule en [[Russie]], un choix singulier qui reflète l'intérêt de [[Beigbeder]] pour la culture russe, rarement explorée dans ses autres œuvres.
-
-###### Archives questions
-
-Quel ouvrage de [[Frédéric Beigbeder]] aborde le thème de la rédemption sous un titre évoquant une demande de pardon ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre suit les aventures du publicitaire [[Octave Parango]] après sa démission et son départ pour [[Moscou]] ? <!-- cm003 remplacée 2026-11-23 -->

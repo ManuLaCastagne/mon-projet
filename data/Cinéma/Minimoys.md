@@ -24,14 +24,14 @@ questions:
  - Personnages considérés par les Bogo Matassalai comme des frères, nous apparaissons notamment dans un film de 2006, mêlant des images en 3D et des prises de vues réelles.
 culture_g_score: 44
 culture_g_justification: "Univers associé à Arthur et les Minimoys, connu du public familial mais peu rentable au-delà de quelques questions sur Luc Besson."
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Minimoys](https://upload.wikimedia.org/wikipedia/commons/0/0a/Minimoys_040418.jpg)
 
 ###### Questions
 
-Quel mélange fantastique dans les films de [[Luc Besson]] permet à [[Freddie Highmore]] de devenir un personnage d'animation ? <!-- score: 5 -->
+Quel peuple minuscule, dont la princesse Sélénia tente d'extirper l'épée des pouvoirs, Arthur rejoint-il dans un film de [[Luc Besson]] de 2006 ?
 ###### Description
 
 L'univers des [[Minimoys]], créé par [[Luc Besson]], a pris vie sur grand écran en 2006 avec la sortie du film d'animation "[[Arthur et les Minimoys]]". 

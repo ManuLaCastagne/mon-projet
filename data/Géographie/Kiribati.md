@@ -48,11 +48,3 @@ Elle est composée de 33 atolls et îles répartis sur trois groupes d'archipels
 Un fait surprenant est que Kiribati est le seul pays au monde à être traversé par l'équateur et le 180ème méridien, ce qui signifie qu’il est le premier pays à voir le lever du soleil chaque jour après avoir adopté le fuseau horaire UTC+14 en 1995 pour ses [[îles de la Ligne]].
 
 En raison des changements climatiques menaçants, [[Tarawa]], la capitale, pourrait voir ses îles submergées d'ici la fin du 21ème siècle, un défi majeur pour ses habitants et son gouvernement.
-
-###### Archives questions
-
-Quelle nation insulaire est le seul pays au monde à être situé à la fois dans les [[hémisphères Nord et Sud]] ainsi que dans les [[hémisphères Est et Ouest]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a choisi de déplacer la [[Ligne internationale de changement de date]] en 1995 afin de se retrouver dans le même fuseau horaire que ses voisins d'[[Océanie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays est devenu indépendant du [[Royaume-Uni]] en 1979 et est le troisième plus petit État par la population dans le monde ? <!-- cm003 remplacée 2026-11-23 -->

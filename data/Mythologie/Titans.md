@@ -21,6 +21,7 @@ questions:
  - Contre quelles divinités grecques primitives, au nombre de 12, Zeus a-t-il lutté pour récupérer l'Olympe?
 culture_g_score: 80
 culture_g_justification: "Les Titans sont indispensables pour comprendre la succession des générations divines, Cronos, Zeus et la Titanomachie, avec de nombreux prolongements."
+revue_claude: 2026-12-27
 ---
 ![Image de Titans](https://upload.wikimedia.org/wikipedia/commons/4/4c/Gustave_Dor%C3%A9_-_Dante_Alighieri_-_Inferno_-_Plate_65_%28Canto_XXXI_-_The_Titans%29.jpg)
 
@@ -29,8 +30,6 @@ culture_g_justification: "Les Titans sont indispensables pour comprendre la succ
 Dans la [[mythologie grecque]], quels êtres divins formèrent une première génération de dieux et furent les ancêtres des [[Olympiens]] ? <!-- score: 4 -->
 
 Quelles figures de la mythologie furent emprisonnées par [[Zeus]] dans le [[Tartare]] après la [[Titanomachie]] ?
-
-À quelle race de dieux le nom de [[Gaïa]] est-il lié pour avoir engendré les premiers dieux de l'[[Histoire]] selon les récits mythologiques grecs ?
 
 ###### Description
 

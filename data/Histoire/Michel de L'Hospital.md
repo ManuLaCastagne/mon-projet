@@ -20,8 +20,15 @@ indice_6 :
   - réforme judiciaire et législative
 questions:
  - En 1560, à quel homme politique, nommé chancelier de France, fait-elle appel pour tenter de réconcilier catholiques et protestants?
+nationalite:
+  - "France"
+metier:
+  - "juriste"
+  - "chancelier"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Chancelier important des guerres de Religion, mais relativement spécialisé et moins fréquent que les grandes figures de cette période."
+revue_claude: 2026-12-26
 ---
 ![Image de Michel de L'Hospital](https://upload.wikimedia.org/wikipedia/commons/7/7e/Michel_de_l%27Hospital_statue%2C_Louis-Pierre_Deseine%2C_Palais_Bourbon%2C_Paris%2C_2016.jpg)
 
@@ -29,9 +36,7 @@ culture_g_justification: "Chancelier important des guerres de Religion, mais rel
 
 Quel homme d'État français a été nommé [[chancelier]] de France en [[1560]] sous le règne de [[Charles IX]] et a joué un rôle clé dans la tentative de réconciliation entre [[catholiques]] et [[protestants]] durant les [[guerres de religion]] ?
 
-Sous quel [[chancelier]] de France, nommé en [[1560]], a-t-on vu la promulgation de l'[[édit de janvier]] en [[1562]], un texte tolérant provisoirement le culte [[protestant]] en dehors des villes fortifiées ?
-
-Quel [[chancelier]] de France, servant sous [[Charles IX]], a pris des mesures significatives pour limiter le pouvoir des [[parlements]], en particulier avec l'abolition des remontrances en [[1566]] ?
+Quel [[chancelier]] de France, nommé en [[1560]], inspire l'[[édit de janvier]] [[1562]], qui tolère le culte protestant hors des villes ?
 
 ###### Description
 

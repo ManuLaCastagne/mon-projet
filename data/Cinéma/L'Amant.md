@@ -24,6 +24,7 @@ questions:
  - En 1992, quel film de Jean-Jacques Annaud ayant pour cadre l'Indochine de années 20 raconte les amours d'une adolescente et d'un trentenaire ?
 culture_g_score: 71
 culture_g_justification: "Adaptation connue de Marguerite Duras, exploitable par la littérature, le cinéma français et le contexte colonial, mais pas omniprésente."
+revue_claude: 2026-12-27
 ---
 ![Image de L'Amant](https://upload.wikimedia.org/wikipedia/commons/8/89/Marguerite_Duras_1993.jpg)
 
@@ -33,8 +34,6 @@ culture_g_justification: "Adaptation connue de Marguerite Duras, exploitable par
 Quel film, sorti en 1992, est une adaptation du roman de [[Marguerite Duras]] et a été réalisé par [[Jean-Jacques Annaud]] ?
 
 Quel long métrage [[français]] explore la relation passionnée entre une jeune fille et son amant chinois pendant l'ère coloniale en [[Indochine]] ?
-
-Quel film a remporté l'[[Oscar de la meilleure création de costumes]] en 1993 et est basé sur un roman autobiographique publié en 1984 ?
 
 ###### Description
 

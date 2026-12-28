@@ -23,18 +23,22 @@ indice_6 :
   - Collection de textiles
 questions:
  - Qui a popularisé la jupe-culotte qui était porté par les femmes faisant du vélo ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Poiret est un pionnier important de la mode moderne, associé à la libération du corset, aux parfums, au marketing et aux arts décoratifs."
+revue_claude: 2026-12-23
 ---
 ![Image de Paul Poiret](https://upload.wikimedia.org/wikipedia/commons/a/a6/Paulpoiret.jpg)
 
 ###### Questions
 
-Quel couturier français, connu pour avoir révolutionné la mode au début du XXe siècle, a présenté sa première collection sans corset en 1906 ?
+Quel couturier français supprime le corset en 1906, avec [[Madeleine Vionnet]], en créant des robes taille haute ?
 
-Quel créateur de mode a lancé en 1911 une ligne de parfums appelée "Parfums de Rosine", une innovation à son époque ?
+Quel couturier lance en 1911 « Les Parfums de Rosine », du prénom de sa première fille, devenant le premier à imaginer le « parfum de couturier » ?
 
-Qui est devenu célèbre pour avoir organisé l'une des premières campagnes de marketing de mode en organisant un bal somptueux, connu sous le nom de "La Mille et Deuxième Nuit", en 1911 ? <!-- score: 9 -->
+Quel couturier donne le 24 juin 1911 la fête costumée persane « La mille & deuxième nuit », à laquelle sont conviés 300 invités ?
 
 ###### Description
 

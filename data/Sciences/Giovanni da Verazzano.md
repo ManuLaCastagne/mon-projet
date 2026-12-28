@@ -22,6 +22,7 @@ questions:
  - En 1524, quel navigateur découvre New York et la baptise "Terre d'Angoulême", a également donné son nom à un pont ?
 culture_g_score: 40
 culture_g_justification: "Explorateur de la Renaissance surtout retenu par le pont Verrazzano, avec une présence assez ponctuelle dans les quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Giovanni da Verazzano](https://upload.wikimedia.org/wikipedia/commons/6/68/RCT_Da_Verazzano_Fraccaroli_Allan_1968a.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Explorateur de la Renaissance surtout retenu par le po
 Quel navigateur italien a été le premier Européen, en [[1524]], à explorer la côte de l'actuelle [[Caroline du Nord]], bien avant les célèbres expéditions de [[Jacques Cartier]] et de [[Samuel de Champlain]] ? <!-- score: 4 -->
 
 Quel explorateur, souvent éclipsé par [[Christophe Colomb]], a donné son nom au célèbre pont suspendu qui relie [[Staten Island]] à [[Brooklyn]], redéfini la cartographie du [[Nouvel Monde]] au début du XVIe siècle ?
-
-Quel explorateur a envoyé un rapport en [[1524]] à [[François Ier de France]] sur les « homards géants » de l'[[Atlantique Nord]], et a par la suite inspiré une route maritime longtemps utilisée par les marins français ?
 
 ###### Description
 

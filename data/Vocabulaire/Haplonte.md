@@ -14,6 +14,7 @@ indice_5 :
   - Méiose
 indice_6 : 
   - Production gamètes
+revue_claude: 2026-12-27
 ---
 
 ![Image de Haplonte](https://upload.wikimedia.org/wikipedia/commons/1/10/Life_cycle_strategies_of_phytoplankton.png)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel terme désigne un organisme dont toutes les cellules sont dans un état [[haploïde]], comme chez certaines espèces de [[plantes]] et [[champignons]]?
-
-Quel mot décrit un type d'organisation des cycles de vie rencontrée chez quelques [[algues]] et [[myxomycète]], caractérisée par un seul jeu de chromosomes dans chaque [[cellule]]?
 
 ###### Description
 

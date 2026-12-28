@@ -20,8 +20,15 @@ indice_6 :
   - entrepreneur de spectacles
 questions:
  - Quel haltérophile français, sacré champion olympique en 1924, surnommait-on l'homme le plus fort du monde?
+nationalite:
+  - "France"
+metier:
+  - "haltérophile"
+  - "pilote"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Champion français d'haltérophilie historiquement intéressant, mais peu fréquent en dehors des questions sportives spécialisées."
+revue_claude: 2026-12-27
 ---
 ![Image de Charles Rigoulot](https://upload.wikimedia.org/wikipedia/commons/f/fd/Charles_Rigoulot_1923.jpg)
 
@@ -31,7 +38,7 @@ Quel champion d'haltérophilie français a remporté la médaille d'or aux [[Jeu
 
 Quel athlète célèbre a utilisé sa force phénoménale pour plier les barreaux d'une cellule et s'évader d'un camp de prisonniers pendant [[la Seconde Guerre mondiale]] ?
 
-Quel sportif est devenu célèbre non seulement pour ses performances en haltérophilie, mais aussi en tant qu'acteur et lutteur professionnel en [[1930]] ?
+Quel haltérophile, champion olympique en 1924, est aussi devenu catcheur, chanteur et acteur ?
 
 ###### Description
 

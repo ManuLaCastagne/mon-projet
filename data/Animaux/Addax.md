@@ -15,16 +15,15 @@ indice_6:
   - Symbole de survie en milieu aride
 culture_g_score: 40
 culture_g_justification: "Antilope désertique remarquable mais rarement demandée hors des quiz spécialisés sur la faune africaine."
+revue_claude: 2026-12-27
 ---
 ![Image de Addax](https://upload.wikimedia.org/wikipedia/commons/8/8d/A_big_male_Addax_showing_as_the_power_of_his_horns.jpg)
 
 ###### Questions
 
-Quelle [[antilope]] à cornes spiralées mangeant des plantes désertiques qui poussent après les pluies ?
+Quelle antilope du [[Sahara]] aux cornes spiralées se nourrit de plantes qui poussent après les pluies ?
 
 Quel animal dont le nom commence par "A" est capable de survivre aux températures extrêmes des déserts africains en ayant rarement besoin de boire de l'eau ?
-
-Quel type d'[[antilope]] a été réintroduit dans la réserve de [[Saharan Wildlife Recovery Center]] en [[1998]] après avoir été quasi-extinct dans la nature ? <!-- score: 3 -->
 
 Quel animal, principalement nocturne et herbivore, est reconnaissable à ses cornes en forme de spirale et vit principalement dans le [[Sahara]] ?
 

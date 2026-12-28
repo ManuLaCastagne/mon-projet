@@ -43,11 +43,3 @@ Ce groupe de cinéastes a révolutionné le septième art en intégrant des tech
 Un fait étonnant est que le film "[[À bout de souffle]]" de [[Jean-Luc Godard]] (1960), improvisé en grande partie, a été tourné avec un budget dérisoire et est devenu l'un des films les plus emblématiques du mouvement. 
 
 En 1968, année marquante pour le cinéma, la [[Nouvelle Vague]] a influencé la suspension du [[Festival de Cannes]], qui s'est arrêté prématurément en signe de solidarité avec les manifestations de mai, renforçant ainsi l'idée de cinéma engagé.
-
-###### Archives questions
-
-Quel mouvement cinématographique, initié à la fin des années 1950, a été fortement influencé par les théories des [[Cahiers du cinéma]] et figure parmi les réalisations de jeunes réalisateurs français comme [[François Truffaut]] et [[Jean-Luc Godard]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1959, quel courant a révolutionné le cinéma français avec des œuvres telles que "[[Les Quatre Cents Coups]]" et "[[À bout de souffle]]", mettant en lumière une approche plus personnelle et expérimentale du cinéma ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mouvement, nommé par le critique [[François Giroud]] en 1964, a permis à des cinéastes comme [[Claude Chabrol]] et [[Agnès Varda]] de s'affranchir des traditions cinématographiques établies pour créer des films reflétant la réalité contemporaine de la France ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,11 +43,3 @@ Il est intéressant de noter que cette lettre ne fut jamais réellement envoyée
 Un fait peu connu est que le manuscrit original de ce texte, qui comptait environ 47 pages, a été conservé par [[Max Brod]], un ami proche et exécuteur testamentaire de [[Kafka]], ce qui témoigne de l'importance accordée à cet écrit malgré son caractère inabouti.
 
 Ce récit éclairant sur les tensions familiales est désormais reconnu comme l'une des œuvres de littérature autobiographique les plus poignantes du XXe siècle, permettant à quiconque l'étudie de se plonger dans l'intimité de l'auteur tchèque et donc de mieux comprendre les influences derrière ses œuvres majeures comme [[Le Procès]] et [[Le Château]].
-
-###### Archives questions
-
-Quelle œuvre de [[Franz Kafka]] est une lettre autobiographique qui explore sa relation conflictuelle avec [[Hermann Kafka]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel texte de [[Franz Kafka]] écrit en 1919 cible les tensions et incompréhensions entre lui et son père ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel écrit de [[Franz Kafka]] découvre-t-on un regard introspectif sur les dynamiques familiales, rédigé en 1919 ? <!-- cm003 archivée 2026-11-23 -->

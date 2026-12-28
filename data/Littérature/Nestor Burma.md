@@ -45,11 +45,3 @@ Le personnage apparaît pour la première fois dans le roman "120, rue de la Gar
 Un fait étonnant à propos de [[Nestor Burma]] est qu'il est considéré comme le tout premier détective privé de la littérature policière française, ce qui lui confère une place de pionnier aux côtés des détectives anglo-saxons comme [[Sherlock Holmes]]. 
 
 L'œuvre de [[Léo Malet]] a été adaptée à plusieurs reprises, notamment en bande dessinée par [[Jacques Tardi]], ce qui a contribué à populariser encore davantage le personnage et son univers.
-
-###### Archives questions
-
-Dans quel roman publié en 1943 par [[Léo Malet]] apparaît pour la première fois le détective privé nommé [[Nestor Burma]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage interprétant un détective dans la série télévisée éponyme a été créé par [[Léo Malet]] et est souvent associé à la ville de [[Paris]] pour ses enquêtes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel détective mène ses investigations dans le célèbre cycle des "Nouveaux Mystères de [[Paris]]", écrit par [[Léo Malet]] à partir de 1954 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,7 +46,3 @@ Cette pièce impressionnante, extraite du ballet "Gayaneh," illustre une scène 
 Un fait étonnant : en 1980, la [[Danse du sabre]] a surpris le public en entrant dans le [[Livre Guinness des records]] comme l'œuvre musicale la plus jouée au monde sur une période d'une année. 
 
 Curieusement, ce morceau a aussi fortement influencé la culture populaire, apparaissant dans des films, des séries télévisées et même des publicités, ce qui témoigne de son attrait intemporel.
-
-###### Archives questions
-
-Quelle œuvre musicale est souvent associée à des scènes de bataille et a été utilisée dans des productions aussi diverses que [[2001 l'odyssée de l'espace]] et [[Californication]], et a été initialement composée par [[Aram Khachaturian]] en 1942 ? <!-- cm003 remplacée 2026-11-23 -->

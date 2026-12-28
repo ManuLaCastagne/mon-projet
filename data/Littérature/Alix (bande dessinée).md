@@ -43,9 +43,3 @@ Elle met en scène le personnage éponyme, [[Alix Gracchus]], un jeune esclave g
 Un fait étonnant est que le premier album d'[[Alix]], intitulé « [[Alix l'intrépide]] », a été publié en 1956 et a captivé le public par sa combinaison unique d’histoire et de fiction, étant l'une des premières bande dessinées à introduire une approche éducative sur l'Antiquité. 
 
 Dans les années 1980, [[Jacques Martin]] a également supervisé la création de plusieurs séries dérivées, comme [[Lefranc]] et [[Les Voyages d'Alix]], prouvant l'importance et la longévité de l'univers qu'il avait bâti.
-
-###### Archives questions
-
-Dans quelle bande dessinée créée par [[Jacques Martin]] en 1948 retrouve-t-on l'aventurier [[romain]] nommé [[Alix]] qui voyage à travers l'[[Empire romain]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel univers de bande dessinée historique retrouve-t-on des aventures centrées sur le personnage d'[[Alix Graccus]], se déroulant principalement durant l'[[Antiquité romaine]] ? <!-- cm003 archivée 2026-11-23 -->

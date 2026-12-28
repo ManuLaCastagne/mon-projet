@@ -44,7 +44,3 @@ Datant de 1089, elle a été fondée grâce à une donation du margrave [[Leopol
 Un fait étonnant est que l'abbaye abrite l'une des plus anciennes écoles encore opérationnelles au monde, la Stiftsgymnasium Melk, fondée au 12ème siècle. 
 
 Elle contient également une bibliothèque impressionnante, qui a même inspiré l'auteur [[Umberto Eco]] pour son roman "Le Nom de la Rose".
-
-###### Archives questions
-
-Quel monastère bénédictin, situé dans la région de [[Basse-Autriche]], a été immortalisé dans le roman [[Le Nom de la rose]] d'[[Umberto Eco]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -26,13 +26,14 @@ questions:
  - En 1973, quel artiste rend hommage à la capitale de la Belgique, dans une chanson débutant par  "Bruxelles, ma belle"?
 culture_g_score: 31
 culture_g_justification: "Chanteur francophone apprécié des amateurs, mais sa présence dans les quiz généralistes reste très occasionnelle."
+revue_claude: 2026-12-28
 ---
 ![Image de Dick Annegarn](https://upload.wikimedia.org/wikipedia/commons/1/1b/Dick_Annegarn_annees_80_salle_des_fetes_mairie_de_paris_14e_photo_Olivier_Dumay.jpg)
 
 ![[Carte_Dick Annegarn.png]]
 ###### Questions
 
-Quel chanteur néerlandais est né au  [[Liban]] en 1952 ? <!-- score: 5 -->
+Quel chanteur néerlandais, né à La Haye en 1952, a vécu son enfance à [[Bruxelles]], citée dans l'une de ses chansons ?
 ###### Description
 
 [[Dick Annegarn]], chanteur et compositeur néerlandais, est né le 9 mai 1952 à [[La Haye]], aux [[Pays-Bas]]. 

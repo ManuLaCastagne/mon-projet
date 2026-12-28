@@ -16,9 +16,8 @@ indice_5:
 indice_6:
 culture_g_score: 20
 culture_g_justification: "Saint-Amas est une commune très obscure, connue essentiellement pour un épisode précis de la Première Guerre mondiale."
+revue_claude: 2026-12-28
 ---
 ###### Questions
-
-Durant la [[Première Guerre mondiale]], dans quelle village de Normandie le gouvernement de [[Belgique]] a été installé ?
 
 ###### Description

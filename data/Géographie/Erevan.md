@@ -23,19 +23,23 @@ indice_5 :
   - Récemment célébré son 2800ème anniversaire
 indice_6 : 
   - Ville jumelée avec Los Angeles
+pays:
+  - "Arménie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale nationale identifiable, associée à l’Arménie, au génocide, à l’Antiquité et à plusieurs repères culturels."
+revue_claude: 2026-12-28
 ---
 ![Image de Erevan](https://upload.wikimedia.org/wikipedia/commons/8/8a/Mount_Ararat_and_the_Yerevan_skyline.jpg)
 
 ![[Carte_Erevan.png]]
 ###### Questions
 
-Quelle est la capitale de [[l'Arménie]] qui a célébré son 2800ème anniversaire en 2018 ? <!-- score: 7 -->
+Quelle capitale du [[Caucase]] fête en 2018 ses 2 800 ans ?
 
-Dans quelle ville peut-on trouver un monument commémoratif qui symbolise le [[Génocide arménien]] de 1915 ?
+Dans quelle ville se trouve le mémorial de Tsitsernakaberd, dédié aux victimes du [[génocide arménien]] ?
 
-Quelle ville a été désignée en 2012 comme [[Capitale mondiale du livre par l'UNESCO]] grâce à son programme de promotion de la lecture et de l'alphabétisation ?
+Quelle ville est désignée [[capitale mondiale du livre]] par l'UNESCO en 2012 ?
 
 ###### Description
 

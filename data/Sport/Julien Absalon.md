@@ -20,6 +20,11 @@ indice_6 :
   - Jeux Olympiques de Pékin 2008
 questions:
  - Entre 2004 et 2014, en VTT, quel cycliste a remporté 2 titres olympiques et 5 titres mondiaux de cross ?
+nationalite:
+  - "France"
+metier:
+  - "vététiste"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Champion olympique et mondial dominant du VTT, mais sujet relativement circonscrit à une discipline sportive spécialisée."
 revue_claude: 2026-12-02
@@ -43,11 +48,3 @@ Il a remporté le titre de champion olympique deux fois de suite, en 2004 à [[A
 En dehors de ses succès olympiques, il détient également le record du plus grand nombre de victoires en Coupe du Monde de cross-country, avec un total impressionnant de 33 victoires.
 
 Fait étonnant et peu connu, [[Julien Absalon]] a également été nommé membre du Comité national olympique et sportif français en 2009, ce qui témoigne de son influence dans le monde du sport au-delà de ses performances cyclistes.
-
-###### Archives questions
-
-Dans quelle discipline sportive [[Julien Absalon]] a-t-il remporté une médaille d'or aux [[Jeux Olympiques de 2004]] à [[Athènes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel athlète français est devenu champion du monde de [[VTT cross-country]] en [[2004]] et [[2005]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre cycliste a remporté la [[Coupe du Monde de VTT cross-country]] à 7 reprises entre [[2003]] et [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->

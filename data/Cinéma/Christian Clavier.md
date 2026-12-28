@@ -18,6 +18,12 @@ indice_5 :
   - Qu'est-ce qu'on a fait au Bon Dieu ?
 indice_6 : 
   - Les Couloirs du temps  Les Visiteurs 2
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Figure très présente du cinéma comique français, reliée au Splendid, aux Visiteurs, à Astérix et à plusieurs succès populaires."
 revue_claude: 2026-12-15
@@ -41,9 +47,3 @@ Il est notamment connu pour ses rôles comiques marquants dans des films cultes 
 Un fait étonnant est que Christian Clavier a commencé sa carrière dans la troupe du Splendid, célèbre pour ses engagements théâtraux, où il côtoyait [[Gérard Jugnot]], [[Thierry Lhermitte]] et [[Josiane Balasko]]. 
 
 En 2015, il a également prêté sa voix pour le doublage français de [[Kevin Spacey]] dans le film "[[Nine Lives]]", montrant ainsi ses talents variés dans l'industrie du cinéma.
-
-###### Archives questions
-
-Quel acteur français a joué le personnage de [[Jacquouille la Fripouille]] dans le film [[Les Visiteurs]] sorti en [[1993]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a incarné le rôle de [[Asterix]] dans le film [[Astérix et Obélix contre César]] en [[1999]] ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

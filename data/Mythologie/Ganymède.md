@@ -39,7 +39,3 @@ Selon les récits mythologiques, [[Zeus]] fut tant séduit par son apparence qu'
 Un fait étonnant est que [[Ganymède]] est également le nom de la plus grande lune de [[Jupiter]], découverte par [[Galilée]] en 1610, et il s'agit de la plus grande lune du système solaire, plus grande même que la planète [[Mercure]]. 
 
 Dans certains récits, il est dit que pour consoler le roi troyen [[Tros]], père de Ganymède, [[Zeus]] lui offrit une somme considérable de chevaux immortels, soulignant ainsi l'importance et le respect que cette figure divine accordait au jeune homme.
-
-###### Archives questions
-
-Quel personnage de la mythologie [[grecque]], échanson des dieux, est parfois associé à la constellation du [[Verseau]] et aux lunes de [[Jupiter]], dont l'une a été découverte en 1610 par [[Galilée]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -20,8 +20,12 @@ indice_6 :
   - Deutéronome
 questions:
  - En son sens premier, quel terme, équivalent au grec Pentateuque, désigne les 5 premiers livres de la Bible hébraïque?
+auteur:
+  - "[[Moïse]]"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Texte fondateur du judaïsme et repère central des traditions abrahamiques, la Torah est incontournable dans de nombreux quiz religieux et historiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Torah](https://upload.wikimedia.org/wikipedia/commons/1/12/Hiddushei_ha-Torah_Lisbon_1489.jpg)
 
@@ -29,9 +33,7 @@ culture_g_justification: "Texte fondateur du judaïsme et repère central des tr
 
 Quel est le texte sacré composé de cinq livres, appelé [[Pentateuque]] dans le christianisme, qui est fondamental dans la tradition [[juive]] ?
 
-Comment appelle-t-on le document central de la loi juive, divisé en [[Génèse]], [[Exode]], [[Lévitique]], [[Nombres]], et [[Deutéronome]], qui selon la tradition a été transmis à [[Moïse]] vers [[1312 av. J.-C.]] ?
-
-Quel est le nom donné à la compilation des enseignements et récits légaux et éthiques du peuple [[juif]], écrite principalement en [[Hébreu]], et terminée vers [[500 av. J.-C.]] ?
+Comment appelle-t-on le texte central de la loi juive, formé de la Genèse, de l'Exode, du Lévitique, des Nombres et du Deutéronome ?
 
 ###### Description
 

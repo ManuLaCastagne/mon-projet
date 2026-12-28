@@ -22,19 +22,19 @@ indice_5 :
   - Île d'Hispaniola
 indice_6 : 
   - Champs de Mars
+pays:
+  - "Haïti"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale d'Haïti régulièrement mobilisée par l'histoire de l'indépendance, le séisme de 2010 et les enjeux caribéens."
+revue_claude: 2026-12-28
 ---
 ![Image de Port-au-Prince](https://upload.wikimedia.org/wikipedia/commons/e/e3/Downtown_Port_au_Prince_after_earthquake.jpg)
 
 ![[Carte_Port-au-Prince.png]]
 ###### Questions
 
-Quelle est la capitale d'[[Haïti]] où un tremblement de terre dévastateur a eu lieu en 2010 ?
-
-Dans quelle ville a eu lieu la révolte des esclaves ayant conduit à l'indépendance de [[Haïti]] en 1804 ?
-
-Quelle ville accueille chaque année le festival de [[Jakmel]], célébrant toute la richesse de la culture haïtienne contemporaine ?
+Quelle capitale est dévastée par le séisme du 12 janvier 2010 en [[Haïti]] ?
 
 ###### Description
 

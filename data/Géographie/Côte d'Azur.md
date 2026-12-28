@@ -1,7 +1,8 @@
 ---
 culture_g_score: 84
 culture_g_justification: "Région littorale mondialement connue, abondamment liée au tourisme, à Cannes, Nice, Monaco, au cinéma et à l’histoire artistique."
+revue_claude: 2026-12-28
 ---
 ###### Questions
 
-Quel lieu de villégiature doit son nom à un roman écrit par [[Stephen Liégeard]] en 1887 ?
+Quelle région touristique doit son nom au livre publié en 1887 par l'écrivain [[Stéphen Liégeard]], récit d'un voyage de Marseille à [[Gênes]] ?

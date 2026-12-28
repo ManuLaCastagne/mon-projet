@@ -17,16 +17,15 @@ questions:
  - Quels triangles forment l'œil de la mouche ?
 culture_g_score: 23
 culture_g_justification: "Les facettes de l'œil composé relèvent d'une notion anatomique étroite et rarement demandée comme réponse autonome."
+revue_claude: 2026-12-27
 ---
 ![Image de Facettes](https://upload.wikimedia.org/wikipedia/commons/a/a3/Elderly_Gambian_woman_face_portrait.jpg)
 
 ###### Questions
 
-Dans les yeux de certaines [[insectes]], combien de structures appelées "ommatidies" sont utilisées pour la vision et qui peuvent atteindre plus de 30 000 chez les [[libellules]] ? 
+Comment appelle-t-on les unités visibles de l'œil composé, qui peuvent dépasser 30 000 chez les libellules ?
 
-Comment s'appelle la surface qui divise l'œil composé des [[arthropodes]], permettant une vision en mosaïque, découverte par [[Karl von Frisch]] dans les années [[1910]] ? 
-
-Quel est le nom donné aux structures répétitives, semblables à de petits miroirs, trouvées sur les ailes de certains [[papillons]], contribuant à leurs irisations et découvertes en [[2010]] dans la revue [[Journal of the Royal Society Interface]] ?
+Comment appelle-t-on les petites surfaces qui composent l'œil des [[Insectes|insectes]], chacune correspondant à une ommatidie ?
 
 ###### Description
 

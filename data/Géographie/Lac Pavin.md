@@ -24,6 +24,9 @@ indice_6 :
   - écosystème unique
 questions:
  - Quel lac du Massif central, situé près de Besse, à 1197 m d'altitude, est établi dans un cratère?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Lac volcanique français doté de quelques particularités géologiques et légendaires, le lac Pavin demeure un sujet régional."
 revue_claude: 2026-11-25
@@ -48,11 +51,3 @@ Ce lac rond, dont le diamètre atteint environ 750 mètres, est le plus profond 
 Un fait étonnant est que le [[Lac Pavin]] est souvent qualifié de meromictique, signifiant que ses eaux profondes ne se mélangent pas avec les eaux de surface, un phénomène rare pour un lac en [[Europe]]. 
 
 En 1943, le géographe [[Henri Birot]] fut le premier à documenter ce phénomène en détails, contribuant ainsi à l'intérêt scientifique continu pour ce lieu.
-
-###### Archives questions
-
-Quel lac français est réputé pour sa forme circulaire parfaite et ses légendes mystérieuses, dont celle du "dragon du [[Lac Pavin]]"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle étendue d'eau, située dans le département du [[Puy-de-Dôme]], est un lac de cratère formé il y a environ 7000 ans? <!-- cm003 remplacée 2026-11-23 -->
-
-Lequel parmi les lacs des [[Monts Dore]] culmine à une altitude de 1197 mètres et est entouré par une légende selon laquelle il serait sans fond et connecté à d'autres lacs d'Europe? <!-- cm003 remplacée 2026-11-23 -->

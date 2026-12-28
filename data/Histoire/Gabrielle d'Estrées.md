@@ -20,6 +20,9 @@ indice_6 :
   - intrigues à la cour de France
 questions:
  - Quelle favorite d'Henri IV la marquise de Monceau surnommée la presque Reine serait à l'origine de la conversion du roi au catholicisme ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Favorite d’Henri IV associée à un tableau célèbre et à la cour de France, mais avec une portée historique assez spécialisée."
 revue_claude: 2026-12-11
@@ -43,11 +46,3 @@ Ce qui est particulièrement étonnant, c'est que malgré son statut non royal, 
 Elle et [[Henri IV]] ont eu quatre enfants, mais ce qui distingue particulièrement [[Gabrielle d'Estrées]] reste leur lien passionné, si fort que le roi envisageait de l'épouser, ce qui était hautement inhabituel pour une favorite. 
 
 Malheureusement, elle mourut subitement en [[1599]], à seulement vingt-six ans, sa disparition entraînant une onde de choc à travers la cour et toute la France.
-
-###### Archives questions
-
-Quelle femme, née en [[1573]] et décédée en [[1599]], est connue pour avoir influencé la politique française en persuadant [[Henri IV]] de se convertir au catholicisme, facilitant ainsi son accession au trône en [[1594]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage historique, célèbre pour avoir été la favorite du roi [[Henri IV]] et immortalisée dans un célèbre tableau peint par un artiste anonyme vers 1594, est souvent liée à [[L'École de Fontainebleau]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité historique, mère d'un enfant qui fut légitimé et titré [[Duc de Vendôme]] en [[1598]], fut reconnue pour son influence à la cour de France à la fin du [[16ème siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

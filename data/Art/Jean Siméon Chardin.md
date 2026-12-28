@@ -23,18 +23,24 @@ indice_6 :
   - influence sur les impressionnistes
 questions:
  - Vers 1725, dans la toile "La Raie", quel peintre a représenté un chat, le poil hérissé...
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Chardin est un peintre français majeur des natures mortes et scènes de genre, utile pour le XVIIIe siècle et l’influence sur l’art moderne."
+revue_claude: 2026-12-23
 ---
 ![Image de Chardin](https://upload.wikimedia.org/wikipedia/commons/4/4e/Beaux-Arts_de_Carcassonne_-_La_table_d%27office_ou_Les_appr%C3%AAts_d%27un_d%C3%A9jeuner_1756_-_Jean-Sim%C3%A9on_Chardin_-_Joconde04400000593.jpg)
 
 ###### Questions
 
-Quel artiste français du XVIIIe siècle, né en 1699 et connu pour ses natures mortes, est célèbré pour l'œuvre "Le Bénédicité", finalisée en 1740 ?
+Quel peintre français né à Paris en 1699, surtout reconnu pour ses natures mortes, offre « [[Le Bénédicité]] » à [[Louis XV]] ?
 
-Quel peintre de l'époque [[rococo]], reconnu pour sa maîtrise des textures et des lumières, a vu ses œuvres influencées par les styles de [[Lieu]] et [[Johannes Vermeer]] alors qu'il étudiait à [[Paris]] au début du XVIIIe siècle ?
+Quel peintre est reçu à l'Académie royale le 25 septembre 1728 avec « [[La Raie]] » et « Le Buffet » comme morceaux de réception ?
 
-Quel membre de l'Académie royale de peinture et de sculpture à partir de 1728, admiré pour sa représentation de la vie quotidienne, a fortement inspiré [[Paul Cézanne]] et d'autres artistes modernes tels que [[Henri Matisse]] ?
+Quel peintre français du XVIIIe siècle, né et mort à Paris (1699-1779), est l'auteur du « [[Le Panier de fraises des bois|Panier de fraises des bois]] » ?
 
 ###### Description
 

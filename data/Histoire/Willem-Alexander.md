@@ -18,6 +18,11 @@ indice_5 :
   - épouse Maxima Zorreguieta
 indice_6 : 
   - père de Catharina-Amalia
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roi actuel des Pays-Bas identifiable dans l’actualité monarchique, mais encore peu central et peu rentable dans la culture générale historique."
 revue_claude: 2026-12-01
@@ -41,11 +46,3 @@ En devenant roi en 2013, il a été le premier homme à monter sur le trône né
 Fait surprenant, [[Willem-Alexander]] est un passionné d'aviation et détient une licence de pilote; il a même piloté incognito des avions commerciaux pour la compagnie [[KLM]] jusqu'à ce que cela devienne public en 2017. 
 
 En tant que roi, il joue un rôle principalement cérémonial mais est néanmoins une figure de proue importante pour le peuple néerlandais, participant activement à la promotion de diverses causes nationales et internationales.
-
-###### Archives questions
-
-Dans quelle ville [[Willem-Alexander]] a-t-il prêté serment pour devenir le premier roi des [[Pays-Bas]] après une pause de 123 ans sans monarque masculin en 2013 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de la famille royale, [[Willem-Alexander]], a participé à des compétitions de voile lors des jeux olympiques de [[Barcelone]] en 1992 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[roi des Pays-Bas]], [[Willem-Alexander]], a suivi des études d'histoire à l'université de [[Leyde]] avant d'accéder au trône ? <!-- cm003 remplacée 2026-11-23 -->

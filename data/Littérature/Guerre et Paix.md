@@ -18,6 +18,11 @@ indice_5 :
   - Russie impériale
 indice_6 : 
   - Natache Rostov
+auteur:
+  - "[[Léon Tolstoï]]"
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Chef-d’œuvre mondial de Tolstoï, mobilisable en littérature, histoire, Russie, guerres napoléoniennes et culture artistique."
 revue_claude: 2026-12-09
@@ -37,11 +42,3 @@ Quel roman de [[Léon Tolstoï]] culmine avec la campagne de Russie de 1812 ?
 Un fait peu connu est qu'il contient plus de 500 personnages fictifs et historiques, ce qui en fait un des récits les plus vastes et détaillés de son époque. 
 
 La première version française complète de l'œuvre, traduction d'[[Émile Pigoreau]], a été publiée en 1884, ce qui en a permis une diffusion plus large à l'international.
-
-###### Archives questions
-
-Quel livre est souvent considéré comme un chef-d'œuvre de [[littérature]] russe, publié pour la première fois entre [[1865]] et [[1869]] par [[Léon Tolstoï]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre littéraire célèbre commence par décrire [[l'invasion]] de la [[Russie]] par les [[forces napoléoniennes]] en [[1812]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roman épique, explorant la vie de plusieurs familles aristocratiques russes durant les guerres napoléoniennes, a influencé de nombreux écrivains, dont [[James Joyce]] et [[Virginia Woolf]] ? <!-- cm003 archivée 2026-11-23 -->

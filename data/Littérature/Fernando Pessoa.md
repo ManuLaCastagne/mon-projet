@@ -22,6 +22,12 @@ indice_6 :
   - Alvaro de Campos
 questions:
  - Quel poète écrivain portugais né en 1888 n'ayant quasiment jamais signé ses œuvres est l'auteur de "Odes de Ricardo Reis" ?
+nationalite:
+  - "Portugal"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Poète moderniste majeur, fréquemment interrogé pour ses hétéronymes, Le Livre de l’intranquillité et la littérature portugaise."
 revue_claude: 2026-12-09
@@ -45,11 +51,3 @@ Il est particulièrement célèbre pour avoir écrit sous plusieurs [[hétérony
 En 1934, il publie sous son propre nom "[[Mensagem]]", une œuvre qui lui vaudra d'être finaliste pour le prestigieux prix littéraire portugais [[Prémio Antero de Quental]].
 
 Un fait étonnant, peu connu, est que [[Pessoa]] a créé plus de 70 hétéronymes tout au long de sa vie, un record qui témoigne de sa créativité extraordinaire et de la profondeur de son univers littéraire.
-
-###### Archives questions
-
-Quel poète portugais, célèbre pour avoir écrit sous de multiples [[hétéronymes]] comme [[Alberto Caeiro]] et [[Ricardo Reis]], a révolutionné la littérature au début du XXe siècle et a influencé de nombreux auteurs de son temps ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain est l'auteur du livre culte [["Le Livre de l'intranquillité"]], un chef-d'œuvre publié en 1982, près de 47 ans après sa mort en 1935, et considéré comme un monument de la littérature moderniste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poète et auteur portugais a fondé et coédité la revue littéraire avant-gardiste [[Orpheu]] en 1915, marquant un tournant esthétique et formaliste dans la littérature portugaise moderne ? <!-- cm003 remplacée 2026-11-23 -->

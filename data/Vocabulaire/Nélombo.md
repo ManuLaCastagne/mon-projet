@@ -14,6 +14,7 @@ indice_5 :
   - Graines comestibles
 indice_6 : 
   - Fleur sacrée
+revue_claude: 2026-12-27
 ---
 
 ![Image de Nélombo](https://upload.wikimedia.org/wikipedia/commons/2/29/Onelombo_Roman_Catholic_Church.jpg)
@@ -22,9 +23,7 @@ indice_6 :
 
 Quel genre de plante aquatique aux grandes feuilles circulaires est couramment connu sous le nom scientifique de [[Nelumbo nucifera]] ?
 
-Quel est le nom courant du lotus sacré, souvent associé à la culture et à la religion dans des pays comme [[l'Inde]] et [[la Chine]] ?
-
-Quel est le terme qui désigne une plante aquatique vénérée dans le [[bouddhisme]] et l'[[hindouisme]] pour sa pureté et son symbolisme spirituel ?
+Quel nom désigne le lotus sacré, plante aquatique vénérée en Inde et en Chine ?
 
 ###### Description
 

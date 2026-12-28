@@ -43,11 +43,3 @@ Le personnage principal, [[Monsieur Hulot]], incarné par [[Jacques Tati]] lui-m
 La musique emblématique du film a été composée par [[Alain Romans]], ajoutant une couche mémorable à cet univers visuel unique. 
 
 Ce long métrage, qui a inspiré de nombreux réalisateurs par son style visuel et son humour sans paroles, a été nominé pour l'[[Oscar du Meilleur Scénario Original]] en 1956.
-
-###### Archives questions
-
-Dans quel film de [[Jacques Tati]] de 1953 trouve-t-on le célèbre personnage [[Monsieur Hulot]] en vacances dans une station balnéaire de [[Bretagne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage a été filmé en noir et blanc par [[Jacques Tati]] pour capturer les aventures burlesques de [[Monsieur Hulot]] à l'hôtel de [[Saint-Marc-sur-Mer]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre cinématographique le personnage extrait des bruits humoristiques dans une ambiance balnéaire, ce qui est devenu une signature du style de [[Jacques Tati]] ? <!-- cm003 archivée 2026-11-23 -->

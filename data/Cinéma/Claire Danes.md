@@ -22,11 +22,17 @@ indice_6 :
   - Actrice américaine
 questions:
  - Dans Roméo + Juliette de Baz Luhrmann, quelle actrice jouait Juliette avec DiCaprio ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Actrice connue pour Homeland, Roméo + Juliette et Angela, 15 ans, mais moins centrale dans la culture cinématographique générale."
 revue_claude: 2026-11-24
 ---
-![Image de Claire Danes](https://upload.wikimedia.org/wikipedia/commons/6/65/Claire_Danes.jpg)
+![Image de Claire Danes](https://upload.wikimedia.org/wikipedia/commons/2/2a/Claire_Danes_in_2015.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/65/Claire_Danes.jpg -->
 
 ###### Questions
 
@@ -45,11 +51,3 @@ Elle a acquis une renommée internationale à l'âge de 16 ans grâce à son rô
 En 2010, elle a remporté un [[Golden Globe Award]] pour sa performance dans le téléfilm "[[Temple Grandin]]", où elle incarne avec brio la protagoniste autiste, Temple Grandin. 
 
 En 2012, elle a été acclamée par la critique pour le rôle de [[Carrie Mathison]] dans la série "[[Homeland]]", une performance qui lui a valu plusieurs [[Emmy Awards]] et un large éloge du public.
-
-###### Archives questions
-
-Dans quel film de 1994, une jeune [[Claire Danes]] joue aux côtés de [[Winona Ryder]] et [[Kirsten Dunst]] dans une adaptation d'une œuvre littéraire classique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rôle marquant [[Claire Danes]] a-t-elle joué dans la série télévisée de 1996 où elle incarne une adolescente aux prises avec les défis de la vie et de l'amour ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1996, quel film voit [[Claire Danes]] partager l'écran avec [[Leonardo DiCaprio]], revisitant une célèbre tragédie de [[William Shakespeare]] avec une approche contemporaine ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->

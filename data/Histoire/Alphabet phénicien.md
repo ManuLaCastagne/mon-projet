@@ -41,7 +41,3 @@ Cet alphabet a été la base de nombreux alphabets modernes, notamment l'[[Alpha
 Un fait étonnant est que l'[[Alphabet phénicien]] ne comptait que 22 consonnes, et ne possédait aucune voyelle, un aspect qui a été modifié dans les systèmes alphabétiques ultérieurs.
 
 En 1855, une inscription phénicienne fut retrouvée sur le [[Sarcophage d'Eshmunazar]], prouvant que cet alphabet fut utilisé pour des inscriptions royales, reflétant son importance dans la culture et l'administration du royaume phénicien.
-
-###### Archives questions
-
-Quel système d'écriture, apparu vers [[1050 av. J.-C.]], est considéré comme l'un des premiers alphabets au monde et a influencé le développement de nombreux alphabets dont le [[Grec]] et le [[latin]] ? <!-- cm003 remplacée 2026-11-23 -->

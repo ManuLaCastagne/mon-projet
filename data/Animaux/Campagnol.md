@@ -17,16 +17,13 @@ questions:
  - Je suis caractérisé par une queue courte et velue. Mon espèce terrestre est redoutée des agriculteurs et creuse des galeries...
 culture_g_score: 32
 culture_g_justification: "Rongeur utile pour l’écologie des populations, mais peu connu comme référence autonome de quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Campagnol](https://upload.wikimedia.org/wikipedia/commons/2/2c/Claudia-Campagnol_DSC05513.jpg)
 
 ###### Questions
 
 Quel petit rongeur est connu pour créer de vastes réseaux souterrains et dont le cycle de population influence drastiquement l'écosystème des [[forêts scandinaves]] ?
-
-Quel animal a été observé en [[Écosse]] en [[1876]], où il a joué un rôle majeur dans l'étude originale des cycles de populations animales par [[Charles Elton]] en [[1924]] ?
-
-Quel est le nom de cet animal dont l'expansion démographique en [[Nouvelle-Zélande]] dans les [[années 1970]] a conduit à une modification de la végétation locale en raison de sa surpopulation soudaine ?
 
 ###### Description
 

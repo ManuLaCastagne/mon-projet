@@ -20,18 +20,24 @@ indice_5 :
   - Ensemble de 1984
 indice_6 : 
   - Ennio Morricone
+realisateur:
+  - "[[Sergio Leone]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Épopée criminelle importante de Sergio Leone, mais moins fréquemment interrogée que ses westerns les plus célèbres."
-revue_claude: 2026-12-04
+revue_claude: 2026-12-27
 ---
-![Image de Il était une fois en Amérique](https://upload.wikimedia.org/wikipedia/commons/f/f1/Pont_de_Manhattan_-_2007.jpg)
+![Image de Il était une fois en Amérique](https://upload.wikimedia.org/wikipedia/commons/1/17/Il_etait_une_fois_en_amerique.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/f1/Pont_de_Manhattan_-_2007.jpg -->
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/06/C%27era_una_volta_in_America_%28Once_Upon_a_Time_in_America%29_logo.png -->
 
 ###### Questions
 
 Quel film réalisé par [[Sergio Leone]] en 1984 relate l'évolution des [[Etats-Unis]] à travers la vie d'un groupe de jeunes gangsters new-yorkais sur plusieurs décennies ?
 
-Quel long-métrage a eu besoin de seize ans de travail et a vu [[Robert De Niro]] jouer le rôle de [[David "Noodles" Aaronson]] ?
+Dans quel film de [[Sergio Leone]] [[Robert De Niro]] joue-t-il le gangster [[David "Noodles" Aaronson]] ?
 
 Dans quel film la bande originale composée par [[Ennio Morricone]] ajoute une dimension dramatique aux scènes se déroulant durant la période de la prohibition aux [[États-Unis]] ?
 

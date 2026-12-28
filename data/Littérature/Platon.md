@@ -17,6 +17,9 @@ indice_5:
   - Socrate
 indice_6:
   - République
+metier:
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Philosophe absolument incontournable, dont les dialogues, l’Académie, les Formes, la République et l’Atlantide alimentent d’innombrables questions."
 revue_claude: 2026-11-26
@@ -44,11 +47,3 @@ Il est l'élève de [[Socrate]] et le maître d'[[Aristote]], contribuant ainsi 
 Un fait peu connu est que [[Platon]] a participé aux Jeux Isthmiques, une compétition sportive de l'Antiquité, où il s'est illustré en lutte.  
 
 Il est également l'auteur de travaux littéraires et philosophiques, tels que [[La République (recueil)]], rédigée vers [[-380]], dans laquelle il explore la justice et la nature de l'âme.
-
-###### Archives questions
-
-Quel philosophe de l'[[Antiquité grecque]], fondateur de l'[[Académie de Platon]], a développé la théorie des [[Formes]], une notion centrale dans son œuvre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel disciple de [[Socrate]] a écrit les célèbres dialogues comme le [[Banquet]] et [[La République]], ce dernier datant de 380 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel penseur grec, né en [[427 av. J.-C.]], est considéré comme l'un des plus grands auteurs de la philosophie occidentale, influençant des générations entières avec ses œuvres écrites sous forme de dialogues ? <!-- cm003 remplacée 2026-11-23 -->

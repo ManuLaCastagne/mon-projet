@@ -19,6 +19,9 @@ indice_5 :
   - France 5
 indice_6 : 
   - chroniqueurs en plateau
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Rendez-vous quotidien très identifiable de la télévision française, avec des angles sur les animateurs, les invités et l’actualité."
 ---

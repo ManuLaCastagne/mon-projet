@@ -24,16 +24,17 @@ questions:
  - En 2005, dans un film de James Huth dont l'action débute à Nice, quel prénom porte le surfeur...
 culture_g_score: 57
 culture_g_justification: "Comédie populaire française aux répliques célèbres, mais dont l’intérêt quiz reste surtout centré sur Jean Dujardin et quelques scènes cultes."
+revue_claude: 2026-12-27
 ---
 ![Image de Brice de Nice](https://upload.wikimedia.org/wikipedia/commons/e/ed/People_cosplaying_%22Brice_de_Nice%22.jpg)
 
 ###### Questions
 
-Quel film sorti en 2005 met en scène [[Jean Dujardin]] dans le rôle d'un surfeur aux cheveux blonds décolorés, dont le leitmotiv est de « casser », en particulier la ville de [[Nice]] ?
+Quel film de [[James Huth]], sorti en 2005, met en scène [[Jean Dujardin]] en surfeur blond qui attend une vague géante sur la [[Côte d'Azur]], comme celle de 1979 ?
 
-Dans quel film, une scène culte se déroule-t-elle lors d'un concours de t-shirts mouillés, où le protagoniste interprété par [[Jean Dujardin]] se ridiculise après avoir transformé un mannequin en planche de surf ?
+Dans quel film [[Clovis Cornillac]] joue-t-il Marius Lacaille, qui emmène le héros à une compétition de surf à Hossegor ?
 
-Quel film met en lumière des références à la culture populaire comme le film [[Point Break]], tout en mettant en scène des répliques devenues cultes et un personnage qui affirme être capable de surfer sur une vague artificielle dans une piscine ?
+Dans quel film le héros, fan de Bodhi, le personnage de [[Patrick Swayze]] dans « [[Point Break]] », tente-t-il de braquer une banque en imitant ce film ?
 
 ###### Description
 

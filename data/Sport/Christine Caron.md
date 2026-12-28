@@ -20,8 +20,14 @@ indice_6 :
   - papillon
 questions:
  - Lors des JO de 64 à Tokyo, quelle nageuse française décroche la médaille d'argent du 100m dos ?
+nationalite:
+  - "France"
+metier:
+  - "nageuse"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Nageuse française emblématique des années 1960, connue pour ses records, son surnom et sa médaille olympique."
+revue_claude: 2026-12-27
 ---
 ![Image de Christine Caron](https://upload.wikimedia.org/wikipedia/commons/c/c6/Christine_Caron_1966b.jpg)
 
@@ -29,9 +35,9 @@ culture_g_justification: "Nageuse française emblématique des années 1960, con
 
 Quel est le nom de la nageuse qui a remporté la médaille d'argent du 100 mètres dos aux [[Jeux olympiques]] de [[Tokyo]] en [[1964]] ?
 
-Quelle sportive surnommée "Kiki" a battu le record mondial du 200 mètres dos à seulement 14 ans en [[1962]] ?
+Quelle nageuse surnommée « Kiki » bat en 1964 le record du monde du 100 m dos ?
 
-Qui est la nageuse française ayant remporté pas moins de 29 titres de [[championne de France]] entre [[1960]] et [[1967]] ?
+Quelle nageuse française, 29 fois championne de France, est porte-drapeau de la délégation française aux Jeux de 1968 ?
 
 ###### Description
 

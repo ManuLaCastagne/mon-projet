@@ -18,11 +18,15 @@ indice_5 :
   - Jean-Antoine Poisson
 indice_6 : 
   - guerre de Sept Ans
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Favorite de Louis XV, elle ouvre de nombreux angles sur Versailles, la politique, les arts et la société du XVIIIe siècle."
-revue_claude: 2026-12-11
+revue_claude: 2026-12-28
 ---
-![Image de Madame de Pompadour](https://upload.wikimedia.org/wikipedia/commons/1/1b/Bidet_of_Madame_Pompadour_du_cabinet_des_D%C3%A9p%C3%AAches.jpg)
+![Image de Madame de Pompadour](https://upload.wikimedia.org/wikipedia/commons/e/e7/Fran%C3%A7ois_Boucher_-_Madame_de_Pompadour_%28ca._1758%29_-_Google_Art_Project.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/1b/Bidet_of_Madame_Pompadour_du_cabinet_des_D%C3%A9p%C3%AAches.jpg -->
 
 ###### Questions
 
@@ -41,9 +45,3 @@ Elle est souvent reconnue pour son influence dans les milieux artistiques et pol
 Fait étonnant : Madame de Pompadour a supervisé l'établissement de la Manufacture de [[Sèvres]] en 1756, qui est devenue l'une des plus prestigieuses fabriques de porcelaine d'Europe. 
 
 Depuis son plus jeune âge, elle était prédestinée à un grand destin, étant surnommée "Reinette" par une voyante qui avait prédit qu'elle deviendrait un jour la maîtresse du roi.
-
-###### Archives questions
-
-Quelle figure influente du XVIIIe siècle est connue pour avoir encouragé le développement des [[arts]] et [[sciences]] à la cour de France et fondé la [[Manufacture de Porcelaine de Sèvres]] en [[1759]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est la noble dame, née [[Jeanne-Antoinette Poisson]], qui a joué un rôle important dans la politique étrangère de la France durant la [[guerre de Succession d'Autriche]] entre [[1740]] et [[1748]] ? <!-- cm003 remplacée 2026-11-23 -->

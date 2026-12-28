@@ -45,7 +45,3 @@ Lors de sa première représentation le 29 mai 1913 au Théâtre des [[Champs-É
 Fait remarquable, le chef d'orchestre [[Pierre Monteux]] a réussi à mener l'œuvre à bien ce soir-là malgré le tumulte incessant, démontrant une maîtrise et un calme exceptionnel sous pression.
 
 Un fait étonnant est que cette œuvre, aujourd'hui considérée comme un chef-d'œuvre classique, était à l'époque si avant-gardiste qu'elle a d'abord été qualifiée de "massacre musical" par certains critiques.
-
-###### Archives questions
-
-Quel chef-d'œuvre du XXe siècle, présentant un thème païen lié au renouveau de la nature, fut mis en scène pour la première fois par les [[Ballets Russes]] en mai 1913 ? <!-- cm003 remplacée 2026-11-23 -->

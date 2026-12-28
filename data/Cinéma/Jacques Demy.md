@@ -20,6 +20,11 @@ indice_5 :
   - Peau d'Âne
 indice_6 : 
   - Les Parapluies de Cherbourg
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grand réalisateur français associé à plusieurs classiques, aux comédies musicales et à la Nouvelle Vague, mais moins incontournable que les figures suprêmes du cinéma."
 revue_claude: 2026-12-15
@@ -45,11 +50,3 @@ Il a collaboré étroitement avec sa femme, [[Agnès Varda]], également une fig
 Un fait étonnant à propos de [[Jacques Demy]] est qu'il a été l'un des premiers cinéastes français à réaliser un film en utilisant exclusivement le langage des signes, avec le court métrage "L'arbre" en 1964, un exploit qui était très inhabituel à l'époque.  
 
 Sa comédie musicale "Les Parapluies de [[Cherbourg]]", sortie en 1964, a remporté la [[Palme d'or|Palme d'Or]] au festival de Cannes, marquant l'histoire du cinéma par son intégralité en dialogues chantés.
-
-###### Archives questions
-
-Quel réalisateur français a remporté la [[Palme d'or]] au [[Festival de Cannes]] en 1964 pour son film "[[Les Parapluies de Cherbourg]]" ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste a été l'époux de la célèbre réalisatrice [[Agnès Varda]], avec qui il a partagé sa vie de 1958 jusqu'à son décès en 1990 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste est particulièrement reconnu pour ses comédies musicales colorées et a collaboré fréquemment avec le compositeur [[Michel Legrand]] tout au long des années 1960 ? <!-- cm003 remplacée 2026-11-23 -->

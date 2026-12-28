@@ -1,6 +1,7 @@
 ---
 culture_g_score: 44
 culture_g_justification: "Appellation viticole française connue des amateurs et parfois associée au foie gras, mais peu transversale."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions 

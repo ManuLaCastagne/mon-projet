@@ -22,6 +22,12 @@ indice_6 :
   - comédie légère
 questions:
  - En 1851, à quel auteur doit-on la pièce "Un Chapeau de paille d'Italie"?
+nationalite:
+  - "France"
+metier:
+  - "dramaturge"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Grand auteur français du vaudeville, utile pour plusieurs pièces et pour l’histoire du théâtre, mais moins transversal que Molière ou Ionesco."
 revue_claude: 2026-12-20
@@ -45,7 +51,3 @@ Il a écrit plus de 170 pièces tout au long de sa carrière, mettant en scène 
 En 1880, il reçoit le Grand Prix de littérature de l'[[Académie française]], affirmant sa place prépondérante dans le patrimoine culturel français. 
 
 Fait étonnant, Eugène Labiche reste l'un des rares auteurs dramatiques dont les pièces sont jouées sans interruption depuis le XIXe siècle, ce qui pourrait surprendre même les amateurs de théâtre chevronnés.
-
-###### Archives questions
-
-Quel dramaturge français, auteur de plus de 174 pièces, a vu sa pièce "Le Voyage de Monsieur Perrichon" jouée pour la première fois en 1860 ? <!-- cm003 remplacée 2026-11-23 -->

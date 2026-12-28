@@ -20,18 +20,24 @@ indice_5:
   - Roméo et Juliette
 indice_6:
   - Ouverture 1812
+nationalite:
+  - "Russie"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: Compositeur mondialement célèbre, ses ballets, œuvres symphoniques et liens avec la littérature offrent de nombreux points d'entrée classiques.
+revue_claude: 2026-12-28
 ---
 ![Image de Piotr Illitch Tchaïkovski](https://upload.wikimedia.org/wikipedia/commons/0/02/Tchaikowsky.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
 ###### Questions
 
-Quel compositeur russe a créé le célèbre ballet [[Casse-Noisette]] en 1892 ?
+Quel compositeur russe voit son ballet « [[Casse-Noisette]] » créé au théâtre Mariinsky de Saint-Pétersbourg le 18 décembre 1892 ?
 
 Qui est l'auteur de l'ouverture-fantaisie [[Roméo et Juliette]], inspirée de l'œuvre de [[William Shakespeare]], composée en 1869 ?
 
-Quel compositeur a assisté à la première représentation de sa [[Symphonie « Pathétique »]] neuf jours avant sa mort en 1893 ?
+Quel compositeur dirige lui-même à [[Saint-Pétersbourg]], le 28 octobre 1893, la création de sa [[Symphonie « Pathétique »]], neuf jours avant sa mort ?
 
 ###### Description
 

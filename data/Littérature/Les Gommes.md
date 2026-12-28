@@ -9,9 +9,13 @@ date:
 debut: 1953
 fin: 
 indice_1 : 
-  - roman de Claude Simon
+  - "Prix Fénéon 1954"
+indice_1_archive_cm102:
+  - "roman de Claude Simon"
 indice_2 : 
-  - prix Nobel de littérature
+  - "Enquêteur nommé Wallas"
+indice_2_archive_cm102:
+  - "prix Nobel de littérature"
 indice_3 : 
   - inspiration d'Alain Robbe-Grillet
 indice_4 : 
@@ -22,10 +26,17 @@ indice_6 :
   - courant du Nouveau Roman
 questions:
  - En 1953, dans quel romain d'Alain Robbe-Grillet la montre du détective Wallas se remet-elle en marche 24h après s'être arrêtée ?
+auteur:
+  - "[[Alain Robbe-Grillet]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roman fondateur du Nouveau Roman intéressant pour Robbe-Grillet et ses procédés narratifs, mais relativement spécialisé."
+revue_claude: 2026-12-27
 ---
-![Image de Les Gommes](https://upload.wikimedia.org/wikipedia/commons/1/1e/Erasers_2023.jpg)
+![Image de Les Gommes](https://upload.wikimedia.org/wikipedia/commons/6/6a/Alain_Robbe-Grillet.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/1e/Erasers_2023.jpg -->
 
 ###### Questions
 

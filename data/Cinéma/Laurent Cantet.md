@@ -20,11 +20,15 @@ indice_5:
   - adaptation de roman
 indice_6:
   - 2008
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Réalisateur français important, notamment grâce à la Palme d’or d’Entre les murs, mais dont la notoriété reste surtout cinéphile."
 revue_claude: 2026-12-16
 ---
-
 
 ![Image de Laurent Cantet](https://upload.wikimedia.org/wikipedia/commons/4/4a/Laurent_Cantet_Cannes_2008.jpg)
 
@@ -38,7 +42,3 @@ En 2008, quel réalisateur reçoit la [[Palme d'or]] à l'unanimité du jury pou
 Il a remporté la [[Palme d'Or]] au [[Festival de Cannes]] en 2008 pour son film « [[Entre les murs]] », une œuvre qui dépeint la vie quotidienne d'une classe de collège à Paris, inspirée du roman éponyme de [[François Bégaudeau]]. 
 
 Un autre de ses films notables est « [[Ressources humaines]] », sorti en 1999, qui explore les tensions sociales et familiales dans le monde du travail. Laurent Cantet est également connu pour son association avec la maison de production [[Les Films du Lendemain]], qui a produit plusieurs de ses œuvres.
-
-###### Archives questions
-
-En 2008, quel réalisateur reçoit la [[Palme d'or]] à Cannes pour son film "[[Entre les murs]]" adapté du livre de [[François Bégaudeau]] ? <!-- cm003 remplacée 2026-11-23 -->

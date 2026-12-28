@@ -22,6 +22,11 @@ indice_6 :
   - anti-héros
 questions:
  - En 1884, dans quel roman de Huysmans le duc des Esseintes tente-t-il de repousser ses hallucinations olfactives en créant des parfums à rebours ?
+auteur:
+  - "[[Joris-Karl Huysmans]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman-clé du décadentisme, utile pour Huysmans, Dorian Gray et l’histoire des mouvements littéraires, mais relativement spécialisé."
 revue_claude: 2026-12-21
@@ -45,9 +50,3 @@ L'œuvre est souvent considérée comme le manifeste du décadentisme, un mouvem
 Un fait étonnant à propos de ce roman est qu'il a été cité comme une des influences majeures dans le procès d'[[Oscar Wilde]] en 1895, l'accusant de « corrompre la jeunesse », témoignage de son impact controversé sur la société de l'époque.
 
 Ce livre a eu une telle influence qu'il a même été cité dans le célèbre roman [[Le Portrait de Dorian Gray]] de [[Wilde]] (1890), comme étant le livre « empoisonné » qui corrompt le personnage de Dorian.
-
-###### Archives questions
-
-Quel est le livre écrit par [[Joris-Karl Huysmans]] publié en 1884 qui est considéré comme le manifeste du mouvement [[Décadentisme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roman a inspiré la pièce jaune recouverte de percaline dans le célèbre roman [[Le Portrait de Dorian Gray]] de [[Oscar Wilde]], publié en 1890 ? <!-- cm003 remplacée 2026-11-23 -->

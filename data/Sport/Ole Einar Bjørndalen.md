@@ -20,8 +20,14 @@ indice_6 :
   - Skis
 questions:
  - Quel sportif norvégien, 8 fois médaillé d'or aux JO entre 98 et 2014, est considéré comme le plus grand champion de l'histoire du biathlon?
+nationalite:
+  - "Norvège"
+metier:
+  - "biathlète"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Légende du biathlon et détenteur de records olympiques, régulièrement interrogé mais dans un domaine sportif relativement spécialisé."
+revue_claude: 2026-12-27
 ---
 ![Image de Ole Einar Bjørndalen](https://upload.wikimedia.org/wikipedia/commons/6/6c/Biathlon_Sochi_2014.jpg)
 
@@ -29,7 +35,7 @@ culture_g_justification: "Légende du biathlon et détenteur de records olympiqu
 
 Quel biathlète norvégien a remporté un record de huit médailles d'or olympiques entre [[1998]] et [[2014]] ?
 
-Quel athlète est connu comme le "roi du biathlon" pour avoir accumulé le plus grand nombre de victoires en Coupe du Monde avec un total de [[95]] victoires en [[2018]] ?
+Quel biathlète norvégien, surnommé « le roi », compte 95 victoires en Coupe du monde ?
 
 Quel sportif a été élu "Athlète de l'année" en [[Norvège]] en [[2002]] suite à sa performance exceptionnelle aux [[Jeux olympiques d'hiver de Salt Lake City]] ?
 

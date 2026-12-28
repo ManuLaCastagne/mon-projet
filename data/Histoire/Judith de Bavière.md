@@ -20,12 +20,11 @@ indice_6 :
   - influente à la cour franque
 culture_g_score: 31
 culture_g_justification: "Judith de Bavière est utile pour la généalogie carolingienne, mais son rôle demeure trop précis et peu fréquent pour constituer une priorité."
+revue_claude: 2026-12-26
 ---
 ![Image de Judith de Bavière](https://upload.wikimedia.org/wikipedia/commons/5/50/Judith_of_Bavaria_%28cropped%29.jpg)
 
 ###### Questions
-
-Quelle épouse de [[Louis le Pieux]], couronnée impératrice des [[Romains]] en [[819]], était également la belle-mère de [[Charles le Chauve]] ? <!-- score: 2 -->
 
 ###### Description
 

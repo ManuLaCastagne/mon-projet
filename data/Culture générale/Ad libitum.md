@@ -1,2 +1,5 @@
-Question : Indique que l'interprète peut exécuter le morceau dans le mouvement de son choix, je suis, dans le langage courant...
 
+
+###### Questions
+
+Quelle locution latine, inscrite sur une partition, laisse l'interprète libre du mouvement, et signifie couramment « à volonté » ?

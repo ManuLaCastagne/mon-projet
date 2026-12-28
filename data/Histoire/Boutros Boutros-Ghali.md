@@ -7,21 +7,28 @@ tags:
 debut: 1922
 fin: 2016
 indice_1 : 
-  - Égypte
+  - francophonie
 indice_2 : 
   - diplomate
 indice_3 : 
-  - sixième Secrétaire général de l'ONU
+  - Accords de paix israélo-arabes
 indice_4 : 
   - 1992-1996
 indice_5 : 
-  - Accords de paix israélo-arabes
+  - Égypte
 indice_6 : 
-  - francophonie
+  - sixième Secrétaire général de l'ONU
 questions:
  - Quel ancien secrétaire général de l'ONU, né en Égypte, a aussi dirigé l'Organisation internationale de la francophonie, de 1998 à 2002 ?
+nationalite:
+  - "Égypte"
+metier:
+  - "diplomate"
+  - "secrétaire"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Diplomate important de l’ONU et de la Francophonie, mais dont la place reste secondaire dans les quiz généralistes."
+revue_claude: 2026-12-25
 ---
 ![Image de Boutros Boutros-Ghali](https://upload.wikimedia.org/wikipedia/commons/7/7e/Boutros_Boutros_Ghali_%281993%29.jpg)
 
@@ -31,7 +38,7 @@ Quel homme politique égyptien a été le [[premier Africain]] à occuper le pos
 
 Quel diplomate a contribué à la négociation de l'accord de [[Camp David]] de [[1978]] entre [[Israël]] et [[Égypte]] avant de devenir une figure importante des [[Nations Unies]] ?  
 
-Quel haut fonctionnaire a été Secrétaire général de la [[Francophonie]] entre [[1997]] et [[2002]] après sa carrière à l'[[Histoire/ONU]] ?
+Quel ancien secrétaire général de l'[[Organisation des Nations unies|ONU]] devient secrétaire général de la [[Francophonie]] de [[1997]] à [[2002]] ?
 
 ###### Description
 

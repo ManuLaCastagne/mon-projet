@@ -18,8 +18,12 @@ indice_6 :
   - Omphalos
 questions:
  - Dans quelle ville de Phocide, où un temple lui était dédié, Apollon rendait-il…
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Site majeur de l'Antiquité, incontournable pour l'oracle, Apollon, la Pythie, l'omphalos et le monde grec."
+revue_claude: 2026-12-27
 ---
 ![Image de Delphes](https://upload.wikimedia.org/wikipedia/commons/a/ac/Aurige._Mus%C3%A9e_Delphes._Gr%C3%A8ce.png)
 
@@ -28,8 +32,6 @@ culture_g_justification: "Site majeur de l'Antiquité, incontournable pour l'ora
 Quel site accueillait l'un des plus célèbres [[oracles]] de l'[[Antiquité]], qui attirait des visiteurs désireux de consulter la [[Pythie]] ?
 
 Quelle ville était considérée comme le centre du monde ((omphalos)) dans la [[Grèce antique]], selon la mythologie et avait aussi un sanctuaire dédiée à [[Apollon]] ?
-
-Quel site, depuis les alentours de [[1400 av. J.-C.]], a abrité le célèbre [[Sanctuaire d'Apollon]] et a été reconnu comme un lieu de pèlerinage important au sein du monde grec ?
 
 ###### Description
 

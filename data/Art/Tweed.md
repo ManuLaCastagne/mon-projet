@@ -25,16 +25,15 @@ questions:
  - Quel tissu de laine que Coco Chanel confectionna venait d'Angleterre, d'Ecosse, pour donner son tailleur ?
 culture_g_score: 47
 culture_g_justification: "Textile associé à l’Écosse et à la mode, mais le nom précis est seulement occasionnellement mobilisé dans les quiz généralistes."
+revue_claude: 2026-12-23
 ---
 ![Image de Tweed](https://upload.wikimedia.org/wikipedia/commons/0/03/Tweed_fabric.jpg)
 
 ###### Questions
 
-Quelle matière peut être associée à la [[mode]] écologique grâce au designer britannique [[Vivienne Westwood]], qui en utilise abondamment dans ses créations depuis 1981 ?
+Quel tissu de laine, popularisé par [[Coco Chanel]], est porté dès le XVIIIe siècle par des paysans anglais qui le tissent eux-mêmes ?
 
-Quel tissu est devenu un symbole de la production textile inventive dans les [[Highlands]] écossais après que le vêtement a été immortalisé par la photographie par l'artiste américain [[Irving Penn]] en 1950 ? <!-- score: 4 -->
-
-Quel matériau a constitué l'oeuvre d'art exposée au [[Museum of Modern Art]] de [[New York]] lors de l'exposition "Counter Space: Design and the Modern Kitchen" en 2010 ?
+Quel tissu de laine cardée, dont le plus réputé est fabriqué sur l'île de Harris dans les Hébrides, est typique de la garde-robe du gentleman-farmer ?
 
 ###### Description
 

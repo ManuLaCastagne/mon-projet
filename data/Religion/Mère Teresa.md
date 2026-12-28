@@ -21,6 +21,12 @@ indice_6 :
 questions:
  - En 2016, quelle religieuse d'origine albanaise, fut prix Nobel de la paix en 79 ?
  - A quelle religieuse originaire des Balkans doit-on ces mots, "la vie est un défi à relever, un bonheur à mériter, une aventure "à tenter" ?
+nationalite:
+  - "Albanie"
+  - "Inde"
+metier:
+  - "religieuse"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Personnalité religieuse et humanitaire mondialement connue, associée à Calcutta, au Nobel, aux Missionnaires de la Charité et à la canonisation."
 revue_claude: 2026-12-03
@@ -44,9 +50,3 @@ En 1950, elle fonde la congrégation des Missionnaires de la Charité à [[Calcu
 Un fait étonnant concernant [[Mère Teresa]] est qu'elle a reçu le [[Prix Nobel de la paix]] en 1979, mais a refusé le banquet officiel proposé, demandant que l'argent soit utilisé pour aider les nécessiteux. 
 
 Elle a été canonisée par le Pape [[François]] le 4 septembre 2016, devenant ainsi une sainte dans l'église catholique, faisant d'elle l'une des figures religieuses les plus influentes du XXe siècle.
-
-###### Archives questions
-
-Dans quelle ville [[Mère Teresa]] a-t-elle fondé l'ordre des [[Missionnaires de la Charité]] en [[1950]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel prix prestigieux a été décerné à [[Mère Teresa]] en [[1979]] pour ses actions humanitaires ? <!-- cm003 remplacée 2026-11-23 -->

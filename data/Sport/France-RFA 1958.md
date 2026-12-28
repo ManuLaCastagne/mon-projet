@@ -22,14 +22,13 @@ questions:
  - En 1958, sur quel score la France s'impose-t-elle face à la RFA lors du match de classement de la Coupe du monde organisé en Suède?
 culture_g_score: 60
 culture_g_justification: "Match historique de la Coupe du monde 1958 associé à Just Fontaine, mais son intérêt quiz reste principalement sportif et ponctuel."
+revue_claude: 2026-12-28
 ---
-![Image de France-RFA 1958](https://upload.wikimedia.org/wikipedia/commons/7/76/M%C3%A9moires_de_la_Soci%C3%A9t%C3%A9_royale_des_sciences_de_Li%C3%A8ge_%28IA_moiresdelasociro2267soci%29.pdf)
+<!-- image retirée (arbitrage A067, 2026-12-28) : https://upload.wikimedia.org/wikipedia/commons/7/76/M%C3%A9moires_de_la_Soci%C3%A9t%C3%A9_royale_des_sciences_de_Li%C3%A8ge_%28IA_moiresdelasociro2267soci%29.pdf -->
 
 ###### Questions
 
-Dans quel match de [[Coupe du Monde de la FIFA]] de [[football]] de [[1958]] a eu lieu le score le plus élevé pour un match de demi-finale ?
-
-Quelle rencontre a vu au total dix buts marqués lors des quarts de finale de la [[Coupe du Monde 1958]] entre la [[France]] et la [[RFA]] ? <!-- score: 10 -->
+Quel match de la [[Coupe du monde de football 1958|Coupe du monde 1958]], la « petite finale », voit la France s'imposer 6 buts à 3 ?
 
 Dans quelle confrontation historique de la [[Coupe du Monde 1958]] [[Just Fontaine]] a-t-il réalisé une performance remarquable en marquant quatre buts ? <!-- score: 7 -->
 

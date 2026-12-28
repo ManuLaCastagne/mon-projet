@@ -20,6 +20,11 @@ indice_6 :
   - contribution au design de l'hôtel Mama Shelter
 questions:
  - A quel designer français, né en 1949, François Mitterrand a-t-il commandé un salon-bibliothèque et une chambre pour décorer les appartements privés de l'Elysée?
+nationalite:
+  - "France"
+metier:
+  - "designer"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Designer très connu, exploitable par ses créations, ses aménagements et la culture populaire, malgré une importance historique modérée."
 revue_claude: 2026-12-02
@@ -41,9 +46,3 @@ En 1983, il gagne en reconnaissance internationale après avoir été choisi pou
 Un fait étonnant est qu'il est le premier designer à créer avec succès des chaises transparentes en polycarbonate, les célèbres chaises [[Louis Ghost]], lancées en 2002, devenues un best-seller mondial. 
 
 Outre ses réalisations en architecture, [[Starck]] a aussi conçu une gamme variée de produits, allant des brosses à dents aux hôtels, tels que l'hôtel [[Mama Shelter]] à [[Paris]].
-
-###### Archives questions
-
-Quel architecte et designer français [[Philippe Starck]] a conçu l'intérieur de l'hôtel [[Royalton]] à New York en 1988 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel architecte a conçu le bâtiment des [[Chèques postaux]], renommé Halles de la Villette, à [[Paris]] en 1987 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

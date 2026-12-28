@@ -40,9 +40,3 @@ Fait étonnant, ce n'est qu'après l'émission que le public a appris que [[Gré
 Le format et le concept ont captivé une large audience, contribuant à populariser le genre de la téléréalité en France au début des années 2000. 
 
 C'est à la suite de cette émission que [[Grégory Basso]] a acquis une notoriété durable, lui permettant de participer à d'autres productions médiatiques.
-
-###### Archives questions
-
-Quel programme marquant du début des années 2000 a propulsé [[Grégory Basso]] sur le devant de la scène médiatique française avec le rôle d'un faux millionnaire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Cette émission, diffusée en 2003 sur [[TF1]] et adaptée d'un concept américain, a fait croire que le personnage principal détenait une fortune colossale, quel était son titre ? <!-- cm003 archivée 2026-11-23 -->

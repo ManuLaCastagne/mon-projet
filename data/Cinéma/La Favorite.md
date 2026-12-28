@@ -14,18 +14,23 @@ indice_3:
 indice_4:
 indice_5:
 indice_6:
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: Film d'auteur bien récompensé, exploitable par le cinéma, les Oscars et l'histoire britannique, mais de notoriété intermédiaire.
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
-![Image de La Favorite](https://upload.wikimedia.org/wikipedia/commons/d/d3/Gilbert_Duprez_%26_Rosine_Stoltz_in_Donizetti%27s_La_Favorite.jpg)
+![[Pasted image 20261227164811.png]]
 
 ###### Questions
 
 Quel film réalisé par [[Yorgos Lanthimos]] en 2018 explore les rivalités politiques et personnelles dans la cour de la reine Anne au début du XVIIIe siècle ?
 
-En 2019, quel film avec [[Emma Stone]] et Olivia Colman dépeint les rivalités féminines autour de la reine Anne à la cour britannique au XVIIIe siècle ?
+Pour quel film de [[Yórgos Lánthimos]] [[Olivia Colman]] a-t-elle reçu l'[[Oscar de la meilleure actrice]] en 2019 dans le rôle de la reine Anne ?
 
 ###### Description
 
-[[La Favorite]] est un film réalisé par [[Yórgos Lánthimos]], sorti en 2018. Situé au début du XVIIIe siècle, ce long-métrage plonge le spectateur dans la cour de la reine [[Anne d'Angleterre]], incarnée par [[Olivia Colman]]. Ce film acclamé a remporté de nombreuses récompenses, dont le [[BAFTA]] du meilleur film britannique en 2019. [[Olivia Colman]] a également reçu l'[[Oscar de la meilleure actrice]] pour sa performance dans ce film.
+[[La Favorite]] est un film réalisé par [[Yórgos Lánthimos]], sorti en 2018. Situé au début du XVIIIe siècle, ce long-métrage plonge le spectateur dans la cour de la reine [[Anne Stuart]], incarnée par [[Olivia Colman]]. 
+
+Ce film acclamé a remporté de nombreuses récompenses, dont le [[BAFTA]] du meilleur film britannique en 2019. [[Olivia Colman]] a également reçu l'[[Oscar de la meilleure actrice]] pour sa performance dans ce film.

@@ -18,13 +18,13 @@ indice_6:
 culture_g_score: 24
 culture_g_justification: "Film très récent et encore peu installé dans la mémoire collective, dont les occasions de questionnement généraliste sont limitées."
 actualite: 2025
-revue_claude: 2026-12-21
+revue_claude: 2026-12-27
 ---
 ![Image de La Femme de ménage voit tout](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Paul_Feig_by_Gage_Skidmore.jpg/1280px-Paul_Feig_by_Gage_Skidmore.jpg)
 
 ###### Questions
 
-Quel film de [[Paul Feig]] sorti en 2025 raconte la vie d'une détenue libérée en tant que domestique dans une famille de [[New York]] ?
+Quel roman de [[Freida McFadden]], troisième volet de sa série « The Housemaid », paraît en français en 2024 chez City Éditions ?
 
 ###### Description
 

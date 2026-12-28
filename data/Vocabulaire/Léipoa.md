@@ -14,17 +14,14 @@ indice_5 :
   - Nid de terre
 indice_6 : 
   - Température contrôle
+revue_claude: 2026-12-27
 ---
 
 ![Image de Léipoa](https://upload.wikimedia.org/wikipedia/commons/e/e6/Leipoa_ocellata.jpg)
 
 ###### Questions
 
-Quel est l'autre nom de l'oiseau australien connu pour sa capacité à incuber ses œufs grâce à la chaleur du soleil et du sol, également appelé [[Talégalle de Latham]] ?
-
-Quel animal est principalement étudié pour sa méthode de couvaison unique qui n'implique pas la chaleur corporelle, mais utilise plutôt des tas de végétaux décomposés dans les forêts d'[[Australie]] ?
-
-Quel est le nom de l'espèce d'oiseau appartenant à la famille des [[Megapodiidae]], découverte par John [[Latham]], qui utilise l'environnement naturel pour l'incubation de ses œufs ?
+Quel oiseau australien de la famille des mégapodes, au plumage ocellé, couve ses œufs dans un monticule de végétaux en décomposition ?
 
 ###### Description
 

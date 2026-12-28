@@ -7,31 +7,38 @@ tags:
 debut: 1926
 fin: 2016
 indice_1 : 
-  - Révolution cubaine
-indice_2 : 
-  - leader communiste
-indice_3 : 
   - allié de l'URSS
+indice_2 : 
+  - renversement de Batista
+indice_3 : 
+  - premier secrétaire du Parti communiste cubain
 indice_4 : 
   - crise des missiles de Cuba
 indice_5 : 
-  - renversement de Batista
+  - leader communiste
 indice_6 : 
-  - premier secrétaire du Parti communiste cubain
+  - Révolution cubaine
 questions:
  - En 2009, quel dirigeant politique cubain est incarné par Demian Bichir ?
+nationalite:
+  - "Cuba"
+metier:
+  - "révolutionnaire"
+  - "chef d'État"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Dirigeant majeur de la guerre froide et de la révolution cubaine, associé à de nombreux thèmes historiques et géopolitiques."
+revue_claude: 2026-12-24
 ---
 ![Image de Fidel Castro](https://upload.wikimedia.org/wikipedia/commons/c/c5/Fidel_Castro_-_MATS_Terminal_Washington_1959.jpg)
 
 ###### Questions
 
-Quel leader révolutionnaire cubain a survécu à plus de 600 tentatives d'assassinat orchestrées principalement par la [[CIA]] au cours de la [[Guerre froide]] ?
+Quel dirigeant cubain aurait été visé par 638 projets d'assassinat, selon Fabian Escalante, ancien chef des services secrets cubains ?
 
-Quel chef d'État a prononcé le discours le plus long jamais enregistré aux [[Nations Unies]], durant 4 heures et 29 minutes, en [[1960]] ?
+Quel dirigeant cubain prononce à l'automne 1960, devant les Nations unies, un discours de 4 h 25, record pour l'époque ?
 
-Quel dirigeant a joué un rôle clé dans la crise des [[Missiles de Cuba]] en [[1962]], rapprochant dangereusement les [[États-Unis]] et l'[[Union soviétique]] d'une confrontation nucléaire ?
+Quel dirigeant cubain voit Khrouchtchev retirer les lance-missiles soviétiques de son île en 1962, contre la promesse américaine de ne pas envahir Cuba ?
 
 ###### Description
 

@@ -45,9 +45,3 @@ En 1954, l'[[Observatoire du Teide]] a été établi sur Tenerife pour tirer par
 Fait peu connu, [[La Palma]] abrite le télescope optique le plus grand du monde, le [[Gran Telescopio Canarias]], avec un diamètre impressionnant de 10,4 mètres, inauguré en 2009.
 
 Un autre record notable est que l'île de [[Tenerife]] est le lieu du carnaval de Santa Cruz, l'un des plus grands et célèbres carnavals du monde, derrière celui de Rio de Janeiro, attirant chaque année des milliers de visiteurs depuis sa déclaration en tant que fête d'intérêt touristique international en 1980.
-
-###### Archives questions
-
-[[Quelle chaîne d'îles]], située à environ 100 kilomètres à l'ouest des côtes du [[Maroc]], fait partie de l'[[Espagne]] et est connue pour son climat doux toute l'année ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel, dont l'île [[Tenerife]] est la plus grande, abrite le [[Pico del Teide]], le troisième plus haut volcan du monde mesuré depuis le fond de l'océan ? <!-- cm003 remplacée 2026-11-23 -->

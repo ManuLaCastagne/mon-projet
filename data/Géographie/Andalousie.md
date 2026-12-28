@@ -23,6 +23,9 @@ indice_6 :
   - Sierra Nevada
 questions:
  - Des monuments tels que la Mezquita de Cordoue ou l'Alhambra de Grenade.  Communauté autonome du sud de l'Espagne dont la capitale est Séville, je suis…
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Région espagnole très rentable grâce à l’Alhambra, au flamenco, à l’histoire musulmane, aux paysages et à plusieurs villes majeures."
 revue_claude: 2026-12-17
@@ -47,9 +50,3 @@ La ville de [[Grenade (Espagne)]] abrite le magnifique [[Alhambra]], un palais e
 Un fait étonnant à propos de la [[Sierra Nevada]], une chaîne montagneuse en Andalousie, est qu'elle abrite [[Mulhacén]], le point culminant de la péninsule ibérique avec une altitude de 3 479 mètres, ce qui est souvent un piège dans les quiz demandant le sommet le plus élevé d'Europe (souvent confondu avec le [[Mont Blanc]]). 
 
 De plus, la ville de [[Séville]], capitale de l'Andalousie, a accueilli l'[[Exposition Universelle de 1992]], marquant le 500e anniversaire du voyage de [[Christophe Colomb]] vers le Nouveau Monde.
-
-###### Archives questions
-
-Quelle région d'Espagne abrite le palais de l'[[Alhambra]], un célèbre monument construit au [[XIVe siècle]] par les [[Nasrides]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle communauté autonome se trouve la [[Sierra Nevada]], qui accueille les sports d'hiver grâce à ses pistes de ski réputées ? <!-- cm003 remplacée 2026-11-23 -->

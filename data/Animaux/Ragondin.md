@@ -17,16 +17,15 @@ questions:
  - Quel animal d'Amérique est également appelé myocastor ?
 culture_g_score: 60
 culture_g_justification: "Rongeur invasif régulièrement associé aux milieux humides, à l’environnement et aux espèces introduites."
+revue_claude: 2026-12-27
 ---
 ![Image de Ragondin](https://upload.wikimedia.org/wikipedia/commons/5/56/Ragondin_%28Myocastor_coypus%29_%2839%29.jpg)
 
 ###### Questions
 
-Quel animal, originaire d'[[Amérique du Sud]], a été introduit en [[Europe]] dans les [[années 1920]] pour sa fourrure et s'est ensuite largement répandu dans les milieux humides européens ?
+Quel rongeur sud-américain, introduit en Europe pour sa fourrure, s'est répandu dans les milieux humides ?
 
 Quel mammifère semi-aquatique a un profond impact sur l'environnement, notamment en creusant des terriers qui peuvent déstabiliser les berges des rivières et des étangs en [[France]] ?
-
-Quel animal, connu pour son apparence de gros rongeur avec une queue en forme de pagaie, est souvent confondu avec le [[castor]] ou le [[rat musqué]] ?
 
 ###### Description
 

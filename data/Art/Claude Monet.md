@@ -20,21 +20,27 @@ indice_5:
   - Rouen
 indice_6:
   - Cathédrale
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure centrale de l'impressionnisme, liée à de nombreuses œuvres, lieux, techniques, influences et épisodes de l'histoire de l'art."
+revue_claude: 2026-12-23
 ---
 
 ![Image de Claude Monet](https://upload.wikimedia.org/wikipedia/commons/1/1b/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg)
 
 ###### Questions
 
-Quel célèbre peintre impressionniste, auteur de la série des [[Nymphéas]], est né en 1840 à [[Paris]] ?
+Quel peintre, l'un des fondateurs de l'[[impressionnisme]] et auteur des « [[Nymphéas]] », naît en 1840 à [[Paris]] ?
 
-En 1878, quel peintre impressionniste représente la rue Montorgueil, à Paris, peuplée de gens célébrant la révolution ?
+Quel peintre impressionniste est l'auteur de « [[La Rue Montorgueil (Monet)|La Rue Montorgueil]] », conservée au [[musée d'Orsay]] ?
 
 Quel artiste a dû subir une opération de la cataracte en 1923, influençant fortement sa perception des couleurs ?
 
-Quel peintre a transformé son jardin à [[Giverny]] en véritable œuvre d'art vivante, inspirant ses tableaux à partir de 1883 ? <!-- score: 4 -->
+Quel peintre s'installe définitivement à [[Giverny]] en 1883, avec ses deux enfants et la famille Hoschedé ?
 
 ###### Description
 

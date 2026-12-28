@@ -23,6 +23,11 @@ indice_6 :
   - portraitiste de musiciens
 questions:
  - En 1870, quel peintre français  représente un groupe d'artistes de l'époque dont ont Edouard Manet et Auguste Renoir, sur son tableau "Un atelier aux Batignolles" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Fantin-Latour est utile pour les natures mortes, les portraits d’artistes et la lithographie, mais reste peu présent dans les quiz généralistes."
 revue_claude: 2026-12-11
@@ -46,11 +51,3 @@ Il a été fortement influencé par ses amitiés avec des artistes majeurs tels 
 Fait étonnant, [[Henri Fantin-Latour]] est également connu pour avoir refusé à plusieurs reprises la [[Légion d'honneur]], un acte inhabituel pour un artiste de son calibre, traduisant son désir de rester loin des honneurs officiels. 
 
 Décédé en 1904, il laisse derrière lui un riche héritage artistique souvent célébré dans d'importantes expositions et rétrospectives, conservé par des institutions prestigieuses telles que le [[Musée d'Orsay]] à [[Paris]].
-
-###### Archives questions
-
-Quel artiste, né en 1836 à [[Grenoble]], est renommé pour ses toiles de groupes de [[société artistique]] parisienne, notamment « [[Un coin de table]] » en 1872 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre français, célèbre pour ses natures mortes avec des fleurs et des fruits, a également créé une célèbre lithographie marquant l'anniversaire du compositeur allemand [[Richard Wagner]] en 1876 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'artiste ayant réalisé le tableau « [[Hommage à Delacroix]] » en 1864, mettant en avant plusieurs figures éminentes de l'art français de l'époque ? <!-- cm003 remplacée 2026-11-23 -->

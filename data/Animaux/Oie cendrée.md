@@ -17,16 +17,13 @@ questions:
  - Principalement en Europe du Nord. Doté d'un bec et de pattes rose orangé et d'un plumage gris-brun et blanc, je suis l'ancêtre des oies domestiques de notre continent et la plus grosse...
 culture_g_score: 52
 culture_g_justification: "Oiseau important dans les travaux de Konrad Lorenz et présent dans une œuvre littéraire célèbre, mais peu fréquent comme sujet autonome."
+revue_claude: 2026-12-27
 ---
 ![Image de Oie cendrée](https://upload.wikimedia.org/wikipedia/commons/3/3d/Graugans_Anser_Anser.jpg)
 
 ###### Questions
 
-Quel oiseau a inspiré le personnage de [[Martin]], l'oie qui accompagne [[Nils Holgersson]] dans le roman "Le merveilleux voyage de Nils Holgersson à travers la Suède" publié en [[1906]] par [[Selma Lagerlöf]] ?
-
 Quel animal a été choisi par le biologiste autrichien [[Konrad Lorenz]] pour ses études pionnières sur le comportement animal et l'empreinte dans les années [[1930]] ?
-
-Quel oiseau fut l'un des premiers à être observé développer un comportement de "sentinelle" dans les années [[1950]], signalant la présence de prédateurs à ses congénères ?
 
 ###### Description
 

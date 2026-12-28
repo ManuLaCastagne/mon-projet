@@ -18,18 +18,21 @@ indice_5:
   - Recherche en physique théorique
 indice_6:
   - Contributions à la science
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "botaniste"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Botaniste surtout retenu pour le genre Gardenia, avec une présence très rare dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Alexander Garden](https://upload.wikimedia.org/wikipedia/commons/b/b7/Alexander_Garden_Gates.JPG)
 
 ###### Questions
 
 Quel botaniste d'origine écossaise a donné son nom au genre de plante [[Gardenia]] en reconnaissance de ses contributions botaniques au XVIIIe siècle ?
-
-Quelle figure éminente de l'[[American Philosophical Society]] a introduit le premier spécimen de [[hicotea]] en [[1755]], conduisant à la classification de cette nouvelle espèce de tortue en [[1779]] ?
-
-Qui a été honoré par [[Carl von Linné]] pour ses contributions à l'histoire naturelle, particulièrement après avoir communiqué en [[1754]] sur la découverte de la [[serpentaire à gorge rouge]] au [[Sud des États-Unis]] ?
 
 ###### Description
 

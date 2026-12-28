@@ -43,11 +43,3 @@ Le programme est animé par plusieurs présentateurs au fil des années, dont [[
 Un fait étonnant à propos de [[Échappées belles]] est qu'il s'agit de l'une des rares émissions de voyage à avoir diffusé plus de 500 épisodes depuis sa création, un record en France pour ce type de programme. 
 
 Chaque épisode propose non seulement des visites touristiques, mais aussi une immersion dans la culture locale, en mettant en lumière les traditions, la gastronomie et les habitants des lieux visités.
-
-###### Archives questions
-
-Quel programme de voyage a amené les téléspectateurs de [[France 5]] à découvrir les côtes sauvages d'[[Irlande]] en [[2018]] ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme de [[France 5]] inauguré en [[2006]] offre des découvertes culturelles à travers des reportages en plein air tous les samedis soirs ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission de télévision a vu [[Sophie Jovillard]] devenir l'une de ses figures iconiques dès sa première diffusion en 2006 sur [[France 5]] ? <!-- cm003 remplacée 2026-11-23 -->

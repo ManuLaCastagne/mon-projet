@@ -23,18 +23,24 @@ indice_6 :
   - expositions controversées
 questions:
  - En 1854, à quel peintre français chef de file du mouvement réaliste doit-on "Les Cribleuses de blé" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Courbet permet des questions fréquentes sur le réalisme, L’Origine du monde, la Commune, la peinture sociale et les rapports avec l’Académie."
+revue_claude: 2026-12-23
 ---
 ![Image de Gustave Courbet](https://upload.wikimedia.org/wikipedia/commons/a/a0/Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg)
 
 ###### Questions
 
-Quel peintre réaliste français a créé le scandale avec son œuvre [[L'Origine du monde]] en 1866 ? <!-- score: 7 -->
+Quel peintre réaliste peint « [[L'Origine du monde]] » pour le diplomate ottoman [[Khalil-Bey]] ?
 
-Quel artiste, connu pour son engagement contre l'Académie des Beaux-Arts, a ouvert sa propre exposition en face de l'[[Exposition Universelle de 1855]] à Paris ?
+Quel peintre réaliste organise en 1855 une exposition personnelle en marge du Salon et de l'[[Exposition universelle de 1855|Exposition universelle]] ?
 
-Quel maître du réalisme a été emprisonné en 1871 pour sa participation à la destruction de la [[Colonne Vendôme]] pendant la [[Commune de Paris]] ?
+Quel peintre, accusé d'avoir fait renverser la [[colonne Vendôme]] sous la [[Commune de Paris]], est condamné à la faire relever à ses frais ?
 
 ###### Description
 

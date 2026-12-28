@@ -23,18 +23,20 @@ indice_6 :
   - art contemporain français
 questions:
  - M'imposant sur le marché de l'art  avec des toiles labyrinthiques inspirées de la BD et du rock, je joue  avec la figure de Mickey.  Représentant de la figuration libre, je suis…
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Robert Combas est important pour la Figuration Libre, mais reste une figure contemporaine relativement spécialisée du paysage artistique français."
+revue_claude: 2026-12-24
 ---
 ![Image de Robert Combas](https://upload.wikimedia.org/wikipedia/commons/7/79/L%27artiste_Combas_avec_Jean-Pierre_Lorriaux_devant_la_Galerie_Laurent_Strouk_-_IMGP9851.JPG)
 
 ###### Questions
 
-Quel artiste, né en 1957 à [[Lyon]], est considéré comme le père du mouvement de la [[Figuration Libre]] ?
-
-Qui a créé l'œuvre monumentale "1984", qui fut exposée pour la première fois à la [[FIAC]] de 1984 ?
-
-Quel peintre et sculpteur français a collaboré avec le musicien [[Jean-Luc Dessès]] pour explorer le lien entre l'art et la musique à partir de 1990 ? <!-- score: 4 -->
+Quel artiste né à Lyon en 1957 et élevé à Sète est l'initiateur, avec [[Hervé Di Rosa]], de la [[Figuration libre]] ?
 
 ###### Description
 

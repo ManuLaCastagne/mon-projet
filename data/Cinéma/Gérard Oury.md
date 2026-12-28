@@ -20,11 +20,18 @@ indice_5 :
   - Bourvil
 indice_6 : 
   - Le Cerveau
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur de grandes comédies françaises, notamment La Grande Vadrouille, offrant des liens avec les acteurs, le box-office et l’histoire du cinéma."
 revue_claude: 2026-12-01
 ---
-![Image de Gérard Oury](https://upload.wikimedia.org/wikipedia/commons/d/dc/G%C3%A9rard_Oury_Mich%C3%A8le_Morgan.jpg)
+![Image de Gérard Oury](https://upload.wikimedia.org/wikipedia/commons/b/bf/G%C3%A9rard_Oury_en_1984.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/dc/G%C3%A9rard_Oury_Mich%C3%A8le_Morgan.jpg -->
 
 ###### Questions
 
@@ -43,11 +50,3 @@ Il a dirigé l'un des films les plus emblématiques de l'humour français, [[La 
 Un fait étonnant à son sujet est qu'il a failli ne pas reconnaître l'opportunité de ce succès, hésitant initialement à faire appel au duo comique [[Bourvil]] et [[Louis de Funès]], qui sont devenus cultes grâce à ce film. 
 
 Avant de se consacrer à la réalisation, Oury avait une carrière d'acteur au [[Théâtre national populaire]], mais il s'est tourné vers la mise en scène après que la [[Seconde Guerre mondiale]] l'ait contraint à fuir la France en raison de ses origines juives.
-
-###### Archives questions
-
-En quelle année [[Gérard Oury]] a-t-il réalisé le film culte [[La Grande Vadrouille]], réunissant [[Bourvil]] et [[Louis de Funès]] pour la deuxième fois à l'écran ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de [[Gérard Oury]] sorti en 1973 a été le plus grand succès au box-office français en cumulant plus de 7 millions d'entrées avec [[Jean-Paul Belmondo]] dans un rôle comique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lien familial unit [[Gérard Oury]] à l'actrice [[Danièle Thompson]], célèbre pour être la scénariste du film [[La Boum]] ? <!-- cm003 remplacée 2026-11-23 -->

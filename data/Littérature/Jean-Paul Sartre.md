@@ -7,9 +7,13 @@ tags:
 debut: 1905
 fin: 1980
 indice_1:
-  - philosophe et écrivain français
+  - "Pièce Bariona (Noël 1940)"
+indice_1_archive_cm102:
+  - "philosophe et écrivain français"
 indice_2:
-  - né à Paris en 1905
+  - "Professeur au lycée du Havre"
+indice_2_archive_cm102:
+  - "né à Paris en 1905"
 indice_3:
   - existentialisme
 indice_4:
@@ -18,10 +22,16 @@ indice_5:
   - refuse le prix Nobel de littérature en 1964
 indice_6:
   - auteur de « La Nausée » et de « Huis clos »
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Sartre est incontournable pour l’existentialisme, la philosophie, la littérature, l’engagement politique et les débats intellectuels du XXe siècle."
 creation: cm033
-revue_claude: 2026-12-09
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

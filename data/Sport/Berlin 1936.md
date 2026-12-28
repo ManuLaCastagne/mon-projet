@@ -37,9 +37,3 @@ Lors de quels [[Jeux Olympiques|Jeux olympiques]] le basket-ball, le canoë-kaya
 ###### Description
 
 Les [[Jeux olympiques d'été de 1936]] se sont déroulés à [[Berlin]], en Allemagne, du 1er au 16 août. Cet événement, orchestré par le régime nazi dirigé par [[Adolf Hitler]], a été utilisé comme une plateforme de propagande pour démontrer la supériorité idéologique du Troisième Reich. L'athlète américain [[Jesse Owens]] a marqué l'histoire en remportant quatre médailles d'or, défiant les théories raciales nazies, dans les disciplines du 100 mètres, 200 mètres, saut en longueur et relais 4 x 100 mètres. De plus, la cérémonie d'ouverture des Jeux de Berlin a été la première à être retransmise à la télévision en direct, symbolisant une avancée technologique majeure de cette époque.
-
-###### Archives questions
-
-Quels ont été les premiers [[Jeux olympiques]] où la [[Flamme olympique]] a été allumée et transportée en relais, innovant ainsi une tradition toujours pratiquée aujourd'hui ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville a eu lieu la première présentation de [[basket-ball]] en tant que sport olympique officiel lors des [[Jeux olympiques d'été]] ? <!-- cm003 remplacée 2026-11-23 -->

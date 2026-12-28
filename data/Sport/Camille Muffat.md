@@ -20,6 +20,11 @@ indice_6 :
   - Record du monde
 questions:
  - En 2012, quelle nageuse remporte 3 médailles aux JO, dont une en or sur le 400 m nage libre?
+nationalite:
+  - "France"
+metier:
+  - "nageuse"
+identite: a_verifier
 culture_g_score: 69
 culture_g_justification: "Championne olympique française de Londres 2012, sa carrière et sa disparition donnent plusieurs repères fortement mémorisables."
 ---

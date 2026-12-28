@@ -23,6 +23,12 @@ indice_6 :
   - Café Müller
 questions:
  - En 2007, quelle danseuse et chorégraphe allemande reçut le Lion d'or ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "chorégraphe"
+  - "danseuse"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pina Bausch est une grande figure de la danse contemporaine, mais ses questions concernent surtout un domaine culturel précis."
 revue_claude: 2026-12-01
@@ -46,11 +52,3 @@ Elle a dirigé le [[Tanztheater Wuppertal]] à partir de 1973, où elle a bâti 
 Un fait étonnant est que [[Pina Bausch]] a utilisé de véritables matériaux naturels, comme de la terre et de l'eau, sur scène pour créer une atmosphère immersive, une innovation qui a redéfini les scénographies de l'époque.
 
 En 2009, l'année de son décès, elle a été immortalisée dans le film documentaire éponyme "Pina", réalisé par [[Wim Wenders]] et nommé aux [[Oscars]] en 2012, consacrant son héritage artistique mondial.
-
-###### Archives questions
-
-En quelle année [[Pina Bausch]] a-t-elle fondé la compagnie de danse [[Tanztheater Wuppertal]] qui a révolutionné le monde de la danse en combinant le théâtre et la danse? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville allemande [[Pina Bausch]] a-t-elle dirigé une compagnie de danse qui est devenue un centre influent pour le [[Tanztheater]] à partir de l'année 1973? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre chorégraphe allemand a été l'inspiratrice du film [[Pina 3D]] réalisé par [[Wim Wenders]] et sorti en 2011 pour rendre hommage à son œuvre? <!-- cm003 remplacée 2026-11-23 -->

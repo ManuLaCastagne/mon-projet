@@ -18,6 +18,13 @@ indice_5:
   - Attentats du 11 septembre 2001
 indice_6:
   - Guerre contre le terrorisme
+nationalite:
+  - "États-Unis"
+metier:
+  - "personnalité politique"
+  - "gouverneur"
+identite: a_verifier
+revue_claude: 2026-12-26
 ---
 
 ![Image de George W. Bush](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/George-W-Bush.jpeg/960px-George-W-Bush.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -26,7 +33,7 @@ indice_6:
 
 Quelle personnalité politique a dirigé les [[États-Unis]] lors des attentats du [[11 septembre 2001]] ?
 
-Quel dirigeant a contesté la victoire électorale face à [[Al Gore]] et a été déclaré vainqueur après un arrêt de la [[Cour suprême]] le [[12 décembre 2000]] ?
+Quel candidat est déclaré vainqueur de l'élection présidentielle américaine face à [[Al Gore]], après un arrêt de la [[Cour suprême des États-Unis|Cour suprême]] du [[12 décembre 2000]] ?
 
 Quel ancien président américain a reçu un diplôme de licence de [[Yale]] et un MBA de la [[Harvard Business School]] ?
 

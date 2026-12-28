@@ -22,8 +22,16 @@ indice_6 :
   - cherchez musicien America
 questions:
  - Quel chanteur américain, auteur des albums "Innervisions" et "Songs in the key of life", a reçu 25 Grammy Awards au cours de sa carrière ?
+nationalite:
+  - "États-Unis"
+  - "Ghana"
+metier:
+  - "pianiste"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Stevie Wonder est une légende mondiale de la soul et de la pop, abondamment interrogée pour ses chansons, Motown, ses récompenses et son handicap."
+revue_claude: 2026-12-28
 ---
 ![Image de Stevie Wonder](https://upload.wikimedia.org/wikipedia/commons/8/8f/Stevie_Wonder_1994.jpg)
 
@@ -31,9 +39,9 @@ culture_g_justification: "Stevie Wonder est une légende mondiale de la soul et 
 
 Quel artiste aveugle a sorti l'album révolutionnaire "[[Songs in the Key of Life]]" en 1976 ?
 
-Qui a remporté le [[Grammy Award]] de l'album de l'année trois fois durant la décennie des [[années 1970]] ? <!-- score: 4 -->
+Quel musicien remporte le [[Grammy Award]] de l'album de l'année en 1974, 1975 et 1977, d'abord pour « Innervisions » ?
 
-Quel musicien a enregistré à l'âge de [[11 ans]] le tube "Fingertips" qui est devenu numéro un au [[Billboard Hot 100]] en 1963 ?
+Quel chanteur aveugle de 13 ans se classe en 1963 numéro un du [[Billboard Hot 100]] avec « Fingertips » ?
 
 ###### Description
 

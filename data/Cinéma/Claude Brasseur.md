@@ -18,6 +18,11 @@ indice_5 :
   - César du meilleur acteur
 indice_6 : 
   - L'Italien
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur populaire du cinéma français, régulièrement identifié par La Boum, les César et ses liens familiaux avec Odette Joyeux."
 revue_claude: 2026-12-16
@@ -41,11 +46,3 @@ Il a remporté deux [[César]], l'un pour son rôle dans "Un éléphant ça trom
 Fait étonnant, peu connu de sa vie, [[Claude Brasseur]] a également été champion de bobsleigh en 1965, un sport peu associé à sa carrière cinématographique. 
 
 Issu d'une célèbre famille du spectacle, il est le fils de [[Pierre Brasseur]] et le filleul de [[Ernest Hemingway]].
-
-###### Archives questions
-
-Quel acteur a remporté le [[César du meilleur acteur]] en [[1977]] pour son rôle dans « [[Un éléphant, ça trompe énormément]] » ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel comédien a incarné le personnage de [[Jacques]], le père de [[Sophie Marceau]], dans le film à succès « [[La Boum]] » sorti en [[1980]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le fils de l'actrice [[Odette Joyeux]] et a débuté sa carrière cinématographique dans le film « [[La Foire aux cancres]] » en [[1963]] ? <!-- cm003 remplacée 2026-11-23 -->

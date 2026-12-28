@@ -21,6 +21,10 @@ indice_5:
   - 900 Thèses
 indice_6:
   - érudit
+metier:
+  - "philosophe"
+  - "humaniste"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Humaniste emblématique de la Renaissance, Pic de la Mirandole ouvre des questions sur la philosophie, les langues, les Médicis et la dignité humaine."
 revue_claude: 2026-12-04
@@ -44,11 +48,3 @@ En 1486, à seulement 23 ans, il rédige ses fameuses "900 Thèses", proposition
 Un fait étonnant sur [[Jean Pic de la Mirandole]] est qu'il aurait prétendu pouvoir maîtriser toutes les connaissances humaines de son temps et être capable d'en débattre avec n'importe quel spécialiste, un exploit rarissime pour l'époque. 
 
 Bien qu'accusé par l’Église de plusieurs hérésies, ce qui retarda la présentation publique de ses thèses, ses travaux, notamment l'[[Oratio de hominis dignitate]], écrite en 1486, sont encore aujourd'hui considérés comme des manifestes emblématiques de la Renaissance.
-
-###### Archives questions
-
-Quel érudit de la Renaissance, proche de [[Laurent de Médicis]] et influent dans la querelle des universaux, est né en 1463 à [[Mirandole]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel humaniste italien, disparu en 1494, ayant bénéficié de la protection de [[Laurent de Médicis]], était célèbre pour son érudition ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel philosophe et doctorant de [[Paris]] a été emprisonné en 1488 pour hérésie en raison de ses thèses controversées, avant d'être défendu par le pape [[Innocent VIII]] ? <!-- cm003 archivée 2026-11-23 -->

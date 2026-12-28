@@ -20,6 +20,9 @@ indice_5:
   - Buffalo Bill
 indice_6:
   - Anthony Hopkins
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Classique universel du thriller, incontournable pour les Oscars, Hannibal Lecter, Jodie Foster, Anthony Hopkins et le cinéma policier.
 revue_claude: 2026-12-14
@@ -44,7 +47,3 @@ Basé sur le roman de [[Thomas Harris]], il raconte l'histoire de [[Clarice Star
 Ce film a marqué l'histoire du cinéma en remportant les cinq principaux Oscars : Meilleur film, Meilleur réalisateur pour [[Jonathan Demme]], Meilleur acteur pour [[Anthony Hopkins]], Meilleure actrice pour [[Jodie Foster]] et Meilleur scénario adapté pour [[Ted Tally]]. 
 
 Le succès du film a également renforcé le statut iconique de [[Hannibal Lecter]] comme l'un des plus célèbres antagonistes de l'histoire du cinéma.
-
-###### Archives questions
-
-Quel film de [[Jodie Foster]] et [[Anthony Hopkins]] a été *couronné* par les cinq plus prestigieux Oscars lors de la 64e cérémonie ? <!-- cm003 remplacée 2026-11-23 -->

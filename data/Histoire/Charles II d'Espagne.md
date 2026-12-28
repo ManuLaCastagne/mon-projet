@@ -43,11 +43,3 @@ Son règne fut marqué par de nombreux troubles politiques et économiques, souv
 Un fait étonnant, peu connu, est que [[Charles II d'Espagne]] souffrait de divers maux, probablement dus à la consanguinité, comme un handicap mental, et il ne put jamais scolariser ses enfants, puisqu'il n'en eut jamais, raison pour laquelle sa mort le 1er novembre 1700 déclencha la guerre de succession d'Espagne.
 
 Les relations entre [[Charles II d'Espagne]] et les autres cours européennes furent complexes, influencées par les alliances matrimoniales et les conflits d'intérêts, reflétant ses tentatives infructueuses de maintenir l'hégémonie [[Habsbourg]].
-
-###### Archives questions
-
-Quel roi d'[[Espagne]] a régné de [[1665]] à [[1700]] et est connu pour les nombreux problèmes politiques causés par sa succession, menant à la [[Guerre de Succession d'Espagne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monarque, en raison de sa santé fragile et de la consanguinité, est souvent cité comme l'exemple le plus notable de l'impact de la consanguinité dans la famille des [[Habsbourg]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure historique, en raison de son apparence physique et de ses troubles de santé, a été surnommée de manière péjorative "[[l'Envoûté]]" (El Hechizado) dans l'histoire espagnole ? <!-- cm003 remplacée 2026-11-23 -->

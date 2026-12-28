@@ -44,9 +44,3 @@ Commandée par le noble [[Marino Contarini]] et achevée en 1430, elle est cél�
 Fait étonnant : la [[Ca' d'Oro]] a été l'une des premières demeures à intégrer un système de chauffage central primitif au 15ème siècle, exploitant l'air chaud provenant d'un fourneau dans le sous-sol. 
 
 Depuis 1927, elle abrite une galerie d'art, le [[Museo Giorgio Franchetti]], qui expose des œuvres remarquables de [[Titien]] et de [[Van Dyck]].
-
-###### Archives questions
-
-Dans quelle ville italienne peut-on visiter le palais gothique connu sous le nom de [[Ca' d'Oro]], construit en 1428 et célèbre pour sa façade recouverte de marbre doré ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du palais qui, après avoir survécu à des dommages pendant le [[XVIIIe siècle]] puis restauré, est aujourd'hui un exemple emblématique de l'architecture [[gothique vénitien]] ? <!-- cm003 archivée 2026-11-23 -->

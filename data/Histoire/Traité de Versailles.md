@@ -20,6 +20,9 @@ indice_6 :
   - signé au Palais de Versailles
 questions:
  - Quel traité signé le 28 juin 1919 dans la galerie des Glaces. A mis fin à la 1re Guerre mondiale ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Traité incontournable de l’après-Première Guerre mondiale, lié aux réparations, à l’Allemagne, à la Société des Nations et aux tensions futures."
 revue_claude: 2026-12-06
@@ -43,7 +46,3 @@ Ce traité a été signé dans la galerie des glaces du Château de [[Versailles
 Un fait étonnant est que le président américain [[Woodrow Wilson]] a voyagé à travers l'Atlantique quatre fois pendant les négociations de paix, un exploit rare pour un chef d'État à cette époque. 
 
 Le traité a également mené à la création de la [[Société des Nations]], ancêtre de l'[[Organisation des Nations Unies]], bien que les États-Unis, ironiquement, n'y aient jamais adhéré.
-
-###### Archives questions
-
-Quel traité historique, négocié dans la Galerie des Glaces du [[Château de Versailles]], attribue la responsabilité exclusive de la guerre à l'[[Allemagne]] et à ses alliés ? <!-- cm003 remplacée 2026-11-23 -->

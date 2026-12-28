@@ -20,6 +20,11 @@ indice_6 :
   - monarchie absolue
 questions:
  - En 1791, quel roi de France échoue à Varennes dans sa tentative de quitter clandestinement le royaume, sous l'identité d'un certain M. Durand?
+nationalite:
+  - "France"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Louis XVI est incontournable pour la Révolution française, la monarchie, l’indépendance américaine, les sciences et la chute de l’Ancien Régime."
 ---

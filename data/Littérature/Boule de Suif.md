@@ -22,6 +22,9 @@ indice_6 :
   - sacrifice d'une prostituée
 questions:
  - Dans quelle nouvelle de Maupassant se déroulant durant la guerre franco-allemande les passagers d'une diligence descendent-ils à l'hôtel du Commerce ?
+auteur:
+  - "[[Guy de Maupassant]]"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Nouvelle emblématique de Maupassant, utile pour le naturalisme, la guerre de 1870, Les Soirées de Médan et la critique sociale."
 revue_claude: 2026-11-26
@@ -45,9 +48,3 @@ L'intrigue suit [[Elisabeth Rousset]], surnommée **Boule de Suif**, une prostit
 Un fait étonnant à propos de "Boule de Suif" est que cette œuvre a été inspirée par un trajet en diligence que [[Maupassant]] a réellement fait entre Rouen et Le Havre en pleine nuit, ce qui a stimulé son imagination pour créer ce récit hautement symbolique.
 
 Ce texte fait partie de l'anthologie "Les Soirées de Médan", qui a fortement contribué à asseoir la réputation des écrivains naturalistes en France.
-
-###### Archives questions
-
-Dans quelle nouvelle de [[Guy de Maupassant]] publiée en 1880 trouve-t-on le personnage de [[Élisabeth Rousset]], surnommée [[Boule de Suif]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage de fiction, qui dépeint les tensions entre la bourgeoisie et une femme de mauvaise réputation, a été largement inspiré par les événements de la [[défaite française de 1871]] ? <!-- cm003 remplacée 2026-11-23 -->

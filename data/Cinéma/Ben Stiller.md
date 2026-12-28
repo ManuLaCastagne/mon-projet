@@ -20,19 +20,21 @@ indice_5 :
   - Tropic Thunder
 indice_6 : 
   - The Secret Life of Walter Mitty
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Comédien populaire associé à plusieurs comédies et à la famille Stiller, avec de nombreux indices immédiatement exploitables."
+revue_claude: 2026-12-27
 ---
 ![Image de Ben Stiller](https://upload.wikimedia.org/wikipedia/commons/c/c8/Ben_Stiller%2C_Paris_%28France%29.jpg)
 
-
 ###### Questions
 
-Qui détient le record du nombre de personnages joués dans un seul film : "La Nuit au musée" en 2014 avec six personnages différents ?
-
 En 2001, qui joue le personnage principal dans Zoolander dans lequel il cherche à retrouver sa place dans l'univers impitoyable de la mode après un lavage de cerveau ? 
-
-En 1999, qui a remporté le Prix de l'American Comedy Awards pour son rôle dans le film "[[Mary à tout prix]]" un an après sa sortie ? <!-- score: 5 -->
 
 ###### Description
 

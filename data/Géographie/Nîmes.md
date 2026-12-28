@@ -27,7 +27,7 @@ questions:
  - Celles de Clarensac et de Bouillargues. Située à 700 km au sud-est de Paris, j'abrite le centre d'art contemporain du Carré d'art et suis dominée par la tour Magne.
 culture_g_score: 80
 culture_g_justification: "Ville française fréquemment associée aux Arènes, à la Maison carrée, à la romanité et à l'origine du denim."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-28
 ---
 ![Image de Nîmes](https://upload.wikimedia.org/wikipedia/commons/8/83/N%C3%AEmes%2C_Centre_ville.jpg)
 <!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/8/86/N%C3%AEmes_Olympique_1938-1939.jpg -->
@@ -35,7 +35,7 @@ revue_claude: 2026-12-03
 ![[Carte_Nîmes.png]]
 ###### Questions
 
-Quelle ville, reconnue pour sa [[Maison carrée]], est la seule de France où cet édifice de l'époque romaine est entièrement préservé depuis sa construction en [[16 av. J.-C.]] ?
+Quelle ville possède la [[Maison carrée]], temple romain inscrit au patrimoine mondial de l'UNESCO en 2023 ?
 
 ###### Description
 

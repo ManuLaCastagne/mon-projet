@@ -20,6 +20,9 @@ indice_6 :
   - Hémicycle
 questions:
  - A quel philosophe grec, à l'origine de la maïeutique ou "art d'accoucher les esprits", a dit   "connais-toi toi-même" ?
+metier:
+  - "philosophe"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure fondatrice de la philosophie occidentale, omniprésente dans les quiz et reliée à l'histoire, à la politique, à la littérature et à la pensée critique."
 revue_claude: 2026-12-14
@@ -43,11 +46,3 @@ Il n'a laissé aucun écrit, et toutes les connaissances sur ses pensées provie
 Un fait étonnant et peu connu est que [[Socrate]] était célèbre pour sa résistance physique incroyable; selon les écrits de [[Xénophon]], il pouvait rester debout immobile et en pleine réflexion pendant des heures, voire toute une journée, un talent pouvant inspirer une question de quiz sur ses habitudes de concentration. 
 
 Il est mort en 399 avant J.-C. en buvant la ciguë, condamné à mort par les autorités athéniennes sous l'accusation de corrompre la jeunesse et d'impiété.
-
-###### Archives questions
-
-Quel philosophe a influencé les courants de la pensée scientifique occidentale en promouvant le dialogue et le raisonnement dialectique pendant le [[Vème siècle av. J.-C.]], préfigurant ainsi la méthode scientifique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre philosophe figure sur la fresque de [[Raphaël]], ''[[L'École d'Athènes]]'', et est souvent considéré comme un pionnier des approches critiques et rationnelles qui ont fondé les bases de la pensée scientifique moderne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel philosophe grec de l'[[Antiquité]] est célèbre pour avoir déclaré lors de son procès en [[399 av. J.-C.]] : « Tout ce que je sais, c'est que je ne sais rien » ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,6 +20,12 @@ indice_5:
   - 1960
 indice_6:
   - Scout Finch
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancière"
+  - "écrivaine"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: Harper Lee est fortement associée à un roman majeur, au prix Pulitzer, aux droits civiques et à Truman Capote.
 revue_claude: 2026-12-03
@@ -43,7 +49,3 @@ Elle est née à [[Monroeville]], en [[Alabama]], le [[28 avril 1926]], et son �
 Un fait étonnant est qu’après la publication de ce premier roman, Harper Lee est restée presque silencieuse pendant plus de cinquante ans avant de publier « [[Go Set a Watchman]] » en 2015, ce qui est l'un des plus longs intervalles entre deux romans d'un même auteur. 
 
 Harper Lee était également très proche de [[Truman Capote]], un ami d'enfance, qui a servi de modèle pour le personnage de Dill dans son célèbre roman.
-
-###### Archives questions
-
-Quel écrivain célèbre, ami proche de [[Truman Capote]], est connu pour avoir écrit un seul roman majeur, "[[To Kill a Mockingbird]]" ? <!-- cm003 remplacée 2026-11-23 -->

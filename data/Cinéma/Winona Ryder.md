@@ -18,6 +18,11 @@ indice_5:
   - Edward aux mains d'argent
 indice_6:
   - Reality Bites
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice très connue pour plusieurs films cultes des années 1980-1990 et pour Stranger Things, mais d'importance culturelle limitée."
 revue_claude: 2026-12-16
@@ -39,9 +44,3 @@ Elle a reçu deux nominations aux [[Oscars]] : la première en 1994 pour "[[Le T
 Un fait étonnant peu connu est que [[Winona Ryder]] a été précurseur dans le domaine du shopping en ligne en étant l'une des premières célébrités à acheter sur [[Internet]] dès 1995, ce qui était relativement rare à l'époque. 
 
 En 2016, elle a fait un retour remarqué à la télévision grâce à son rôle de [[Joyce Byers]] dans la série à succès "[[Stranger Things]]", diffusée sur [[Netflix]].
-
-###### Archives questions
-
-Qui joue dans [[Beetlejuice]] de [[Tim Burton]], sorti en [[1988]], un rôle iconique aux côtés de [[Michael Keaton]] et [[Alec Baldwin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel actrice joue avec [[Johnny Depp]] dans le film [[Edward aux mains d'argent]] de [[1990]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -25,6 +25,9 @@ indice_6 :
   - site de Makhtesh Ramon
 questions:
  - Quel désert du Proche-Orient débouchant sur le golfe d'Aqaba occupe...
+pays:
+  - "Israël"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Désert israélien utile pour la géographie du Proche-Orient, les paysages, les mines antiques et les sites de Beersheba et Mitzpe Ramon."
 revue_claude: 2026-12-08
@@ -49,11 +52,3 @@ Le [[Néguev]] est un désert situé dans le sud d'[[Israël]], couvrant enviro
 Un fait étonnant est la présence du [[cratère Ramon]], le plus grand érosif au monde, s'étendant sur 40 kilomètres de long et 2 à 10 kilomètres de large. 
 
 En 1946, 11 colonies juives ont été établies en une nuit lors de l'opération nommée "Les Onze Points du Néguev", illustrant l'ingéniosité et la détermination des premiers pionniers sionistes.
-
-###### Archives questions
-
-Quel désert, couvrant plus de la moitié de la superficie de l'[[Israël]], est l'emplacement du parc temporellement unique du [[Timna Park]], célèbre pour ses formations géologiques et ses anciennes mines de cuivre datant de l'époque des [[Pharaons]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel désert israélien se trouve la ville universitaire de [[Beersheba]], fondée en 1970 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel désert israélien est situé le cratère de [[Mitzpe Ramon]], formé il y a environ 220 millions d'années durant la période du [[Trias]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,16 +22,17 @@ questions:
  - Que j'ai effectué l'essentiel de ma carrière et avec lequel j'ai remporté la Coupe de France en 1994.  Successeur de Joël Bats en équipe de France, devenu après ma retraite...
 culture_g_score: 52
 culture_g_justification: "Gardien français important des années 1980-1990, mais moins connu et moins souvent interrogé que les grandes vedettes des Bleus."
+revue_claude: 2026-12-27
 ---
 ![Image de Bruno Martini](https://upload.wikimedia.org/wikipedia/commons/c/cd/Bruno_Martini_football_Juillet_2015_Grammont.jpg)
 
 ###### Questions
 
-Quel joueur de football a été le gardien titulaire de l'équipe de [[France]] lors des [[Coupes du monde]] de [[FIFA]] en [[1990]] et [[1994]] ?
+Quel gardien formé à l'[[AJ Auxerre]] a été l'entraîneur des gardiens de l'équipe de France de 1999 à 2010 ?
 
-Quel ancien footballeur français est devenu entraîneur des gardiens du [[Montpellier Hérault Sport Club]] après sa carrière de joueur dans les années [[2010]] ?
+Quel gardien de but a joué quatre saisons au [[Montpellier Hérault Sport Club]] après avoir quitté Auxerre en 1995 ?
 
-Quel gardien de but a remporté le championnat de [[France]] avec l'[[AJ Auxerre]] en [[1996]] ?
+Quel gardien de l'[[AJ Auxerre]] est resté 892 minutes sans encaisser de but entre octobre 1987 et février 1988 ?
 
 ###### Description
 

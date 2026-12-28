@@ -20,6 +20,9 @@ indice_6 :
   - Metro-Goldwyn-Mayer
 questions:
  - Ou de nous allier temporairement pour faire face notamment au bouledogue Spike. Formant un duo d'animaux dont le plus petit...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Duo d’animation mondialement célèbre, exploitable par ses créateurs, ses personnages, ses récompenses, ses films et l’histoire de l’animation."
 revue_claude: 2026-12-21
@@ -43,7 +46,3 @@ Les aventures rocambolesques de ces personnages ont valu à la série de remport
 Un fait étonnant est que dans l'un des épisodes, intitulé "Blue Cat Blues" de 1956, l'histoire a une fin tragique surprenante où [[Tom]] et [[Jerry]] semblent se laisser emporter par le désespoir, une tonalité rarement vue dans la série. 
 
 Bien que la production originale ait cessé en [[1958]], [[Tom et Jerry]] a été relancé à plusieurs reprises, témoignant de sa popularité durable à travers les générations.
-
-###### Archives questions
-
-Quel programme télévisé iconique diffusé depuis les années [[1940]] met en scène un chat nommé [[Tom]] et une souris nommée [[Jerry]] ? <!-- cm003 remplacée 2026-11-23 -->

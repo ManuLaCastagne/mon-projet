@@ -22,6 +22,11 @@ indice_6 :
   - Samoa
 questions:
  - En 1878, quel écrivain britannique, auteur de "L'Île au trésor"...
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 89
 culture_g_justification: "Auteur de deux classiques mondiaux, L’Île au trésor et Jekyll et Hyde, avec des liens supplémentaires vers les Cévennes et la littérature jeunesse."
 revue_claude: 2026-12-20
@@ -47,9 +52,3 @@ Ce qui est peu connu, c'est que Stevenson a écrit une bonne partie de ses œuvr
 En 1890, il a même acheté une parcelle de terre sur l'île de [[Upolu]] aux [[Îles Samoa]], où il est devenu un grand chef respecté par la population locale. 
 
 Fait étonnant, Stevenson a souffert toute sa vie de problèmes pulmonaires, mais cela ne l'a pas empêché d'écrire certains de ses chefs-d'œuvre les plus célèbres, laissant une empreinte indélébile sur la littérature mondiale.
-
-###### Archives questions
-
-Qui a écrit le célèbre recueil de poèmes "[[A Child's Garden of Verses]]" en 1885, considéré comme un classique de la littérature enfantine ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a donné son nom à un chemin de randonnée du GR 70 dans les [[Cévennes]] ? <!-- cm003 remplacée 2026-11-23 -->

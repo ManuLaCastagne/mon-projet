@@ -20,18 +20,18 @@ indice_6 :
   - Longines
 questions:
  - Sur l'hippodrome de Chantilly...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Course hippique française prestigieuse, mais surtout exploitable dans le cadre étroit de l’histoire des courses."
+revue_claude: 2026-12-27
 ---
 ![Image de Prix de Diane](https://upload.wikimedia.org/wikipedia/commons/b/be/PodiumPrixdeDianeChantilly.jpg)
 
 ###### Questions
 
-Quelle célèbre course hippique française, exclusivement réservée aux pouliches de trois ans, a célébré son bicentenaire en [[2019]]? <!-- score: 5 -->
-
-Quel événement sportif prestigieux, souvent comparé au [[Sport/Derby d'Epsom]] pour son importance dans le calendrier des courses, se déroule chaque année à l'hippodrome de [[Chantilly]] depuis [[1843]]?
-
-Quel rendez-vous incontournable des courses sur gazon, connu pour ses défilés de mode somptueux et étant le pinacle des courses françaises féminines, a vu triompher la première pouliche en [[1848]]?
+Quelle course hippique de Chantilly, créée en 1843, est surnommée « French Oaks » par les Britanniques ?
 
 ###### Description
 

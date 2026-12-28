@@ -20,8 +20,14 @@ indice_6 :
   - Double champion du monde
 questions:
  - Quel nageur américain est considéré comme le plus grand plongeur des années 1980 ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "plongeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Plongeur olympique emblématique associé à des exploits, à une blessure célèbre et à la question du VIH dans le sport."
+revue_claude: 2026-12-27
 ---
 ![Image de Greg Louganis](https://upload.wikimedia.org/wikipedia/commons/2/24/Greg_Louganis_%284226269508%29.jpg)
 
@@ -29,9 +35,7 @@ culture_g_justification: "Plongeur olympique emblématique associé à des explo
 
 Quel célèbre plongeur américain a remporté une médaille d'or aux [[Jeux olympiques]] de [[Séoul]] en [[1988]] malgré une blessure à la tête?
 
-Qui a été nommé [[Athlète de l'année]] en [[1988]] par l'Amateur Athletic Union après avoir remporté deux médailles d'or olympiques en plongeon?
-
-Quel plongeur a dévoilé sa séropositivité lors des [[Jeux olympiques]] de [[Sydney]] en [[2000]], choquant le monde du sport?
+Quel plongeur américain, quadruple champion olympique en 1984 et 1988, annonce publiquement sa séropositivité ?
 
 ###### Description
 

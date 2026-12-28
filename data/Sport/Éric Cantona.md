@@ -21,8 +21,15 @@ indice_6 :
 questions:
  - En 2001, quel attaquant formé à Auxerre...
  - En 1995, quel footballeur français agresse un supporter...
+nationalite:
+  - "France"
+metier:
+  - "footballeur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Footballeur charismatique, figure de Manchester United et acteur, fréquemment mobilisé dans les quiz sportifs et populaires."
+revue_claude: 2026-12-26
 ---
 ![Image de Éric Cantona](https://upload.wikimedia.org/wikipedia/commons/f/f4/Eric_Cantona_Cannes_2009.jpg)
 
@@ -30,9 +37,7 @@ culture_g_justification: "Footballeur charismatique, figure de Manchester United
 
 Quel ancien footballeur français célèbre pour avoir porté un coup de pied à un supporter de [[Crystal Palace]] en 1995 a également connu une carrière d'acteur ? <!-- score: 6 -->
 
-Quel joueur a reçu le titre de joueur du siècle de [[Manchester United]] en 2001, célébrant sa maîtrise du ballon et son charisme sur le terrain ?
-
-Quel ancien attaquant de l'équipe de [[France]] a endossé le rôle de directeur sportif de l'équipe de [[New York Cosmos]] après avoir pris sa retraite sportive en 1997 ?
+Quel ancien footballeur français devient directeur sportif du [[Cosmos de New York (2010)|Cosmos de New York]], l'ancien club de [[Pelé]] ?
 
 ###### Description
 

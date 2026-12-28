@@ -23,7 +23,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Film culte des années 1990, qui révèle Matt Damon et Ben Affleck et vaut un Oscar à Robin Williams."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

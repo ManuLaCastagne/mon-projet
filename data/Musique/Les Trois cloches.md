@@ -45,11 +45,3 @@ Originellement intitulée "Les trois cloches", elle fut écrite par [[Jean Villa
 Un fait étonnant est que cette chanson a connu une renommée internationale lorsqu'elle fut reprise par la chanteuse américaine [[Édith Piaf]] en collaboration avec [[Les Compagnons de la chanson]], atteignant une notoriété inédite pour une chanson francophone à cette époque.
 
 En 1959, une version anglaise intitulée "The Three Bells" par le groupe américain [[The Browns]] a atteint la première place au Billboard Hot 100, popularisant encore davantage la mélodie originale et établissant un pont culturel transatlantique.
-
-###### Archives questions
-
-Quel morceau emblématique, racontant des étapes clés de la vie, a-t-il été chanté par les [[Browns]] et atteint la première place des charts [[Billboard]] dans la catégorie [[Country and Western]] en 1959 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de chanson interprété par [[Edith Piaf]] avec les [[Compagnons de la chanson]] en 1946 raconte la vie d'un personnage nommé [[Jean-François Nicot]] au rythme de trois événements marquants ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson, écrite par [[Jean Villard Gilles]] et popularisée par les [[Compagnons de la chanson]] en 1945, a connu une nouvelle popularité avec une reprise qui figure sur l'album "[[Feels like Home]]" en 2004 par [[Linda Ronstadt]] ? <!-- cm003 remplacée 2026-11-23 -->

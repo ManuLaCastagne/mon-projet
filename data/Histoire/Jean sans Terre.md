@@ -20,6 +20,11 @@ indice_6 :
   - bataille de Bouvines
 questions:
  - Quel roi, frère de Richard Coeur de Lion...
+nationalite:
+  - "Angleterre"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roi lié à la Magna Carta, à Aliénor d’Aquitaine, à Philippe Auguste et à la perte des possessions normandes, ce qui le rend très exploitable."
 revue_claude: 2026-12-01
@@ -43,11 +48,3 @@ Il monte sur le trône en 1199, après la mort de son frère, [[Richard Coeur de
 Un fait étonnant concernant [[Jean sans Terre]] est qu'il est connu pour avoir perdu la totalité de ses trésors personnels lors d'une traversée des marais de [[Wash]] en 1216, un désastre qui a encore plus terni son image. 
 
 Il meurt la même année, en 1216, laissant derrière lui une réputation de faiblesse et d'inefficacité en tant que monarque.
-
-###### Archives questions
-
-Quel dirigeant anglais du début du [[XIIIe siècle]], célèbre pour avoir perdu la [[Normandie]] au profit du roi de France [[Philippe Auguste]] en [[1204]], est également connu sous le sobriquet de [[Jean sans Terre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roi d'[[Angleterre]], connu pour avoir signé la [[Magna Carta]] en [[1215]], a reçu ce surnom en raison de sa relative impuissance et absence de terres au début de son règne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fils d'[[Aliénor d'Aquitaine]] et frère de [[Richard Coeur de Lion]], ayant accédé au trône d'[[Angleterre]] en [[1199]], est célèbre pour ses conflits avec ses barons et son échec à rétablir l'autorité royale ? <!-- cm003 remplacée 2026-11-23 -->

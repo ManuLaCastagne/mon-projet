@@ -7,25 +7,27 @@ tags:
 debut: 1519
 fin: 1559
 indice_1 : 
-  - Roi de France
+  - père de François II
 indice_2 : 
   - mari de Catherine de Médicis
 indice_3 : 
-  - père de François II
+  - dynastie des Valois
 indice_4 : 
   - mort en 1559
 indice_5 : 
-  - tournoi fatal
+  - Roi de France
 indice_6 : 
-  - dynastie des Valois
+  - tournoi fatal
 culture_g_score: 68
 culture_g_justification: "Roi de France de la Renaissance, surtout retenu pour son duel fatal, ses guerres contre les Habsbourg et son règne entre François Ier et les guerres de Religion."
+revue_claude: 2026-12-27
 ---
-![Image de Henri II](https://upload.wikimedia.org/wikipedia/commons/b/be/Henri_II_et_Catherine_de_M%C3%A9dicis_edit.JPG)
+![Image de Henri II](https://upload.wikimedia.org/wikipedia/commons/9/9a/Henri_d%27Orl%C3%A9ans%2C_duc_de_Longueville_-_Mus%C3%A9e_Cond%C3%A9.jpeg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/be/Henri_II_et_Catherine_de_M%C3%A9dicis_edit.JPG -->
 
 ###### Questions
 
-Quelle roi de France, né en [[1519]] et mort en [[1559]], fut grièvement blessé lors d'un tournoi de joute à l'occasion du mariage de sa fille [[Élisabeth de France]] ? 
+Quel roi de France, né en [[1519]] et mort en [[1559]], fut mortellement blessé lors d'un tournoi donné pour le mariage de sa fille [[Élisabeth de France]] ?
 
 Quel souverain fut le second roi de la [[dynastie des Valois]]-[[Angoulême]], succédant à [[François Ier]] sur le trône en [[1547]] ?
 

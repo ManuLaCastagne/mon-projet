@@ -39,11 +39,3 @@ Quel type de film, souvent produit par les petits studios de Poverty Row, pouvai
 ###### Description
 
 Les films de série B sont souvent perçus comme des productions à petit budget, mais ils sont devenus culte pour leur créativité et leur audace. Un exemple emblématique est [[Plan 9 from Outer Space]], réalisé par [[Ed Wood]] en 1957, qui est souvent qualifié de "pire film jamais réalisé", mais qui fascine par son charme kitsch. En 1960, [[Roger Corman]], connu pour ses méthodes de tournage rapides et économiques, réalise [[La Petite Boutique des Horreurs]] en seulement deux jours et une nuit, devenant un classique instantané. Enfin, le réalisateur [[George A. Romero]] a redéfini le genre des films de zombies avec [[La Nuit des morts-vivants]] en 1968, un film qui a influencé de nombreux cinéastes et reste une référence incontournable.
-
-###### Archives questions
-
-Quel type de production cinématographique, connue pour être une sorte de laboratoire créatif, a donné naissance à des classiques inattendus tels que "[[La Nuit des mort-vivants]]" de [[George A. Romero]] en 1968 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle catégorie de films à petit budget, souvent caractérisée par des effets spéciaux rudimentaires et des scénarios improbables, se trouve le célèbre long-métrage de science-fiction "[[Plan 9 from Outer Space]]" réalisé par [[Ed Wood]] en 1959 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel genre de films, souvent projeté lors de séances double programme, inclut des œuvres comme "[[L'Attaque de la femme de 50 pieds]]" réalisée par [[Nathan H. Juran]] en 1958 ? <!-- cm003 remplacée 2026-11-23 -->

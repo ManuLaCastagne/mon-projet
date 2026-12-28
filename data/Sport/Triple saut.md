@@ -22,16 +22,17 @@ questions:
  - Le 16 janvier 2021, dans quelle discipline de saut le Burkinabé Hugues-Fabrice Zango a-t-il battu le record du monde en salle, du coup, on arrive à une distance de fou, 18,07 m ? (Il a amélioré la marque de 17,92 m, qui était détenue par un Français, Teddy Tamgho)
 culture_g_score: 77
 culture_g_justification: "Épreuve olympique classique, rentable grâce à son histoire, ses champions, ses records et sa présence dans l’athlétisme."
+revue_claude: 2026-12-27
 ---
 ![Image de Triple saut](https://upload.wikimedia.org/wikipedia/commons/8/83/Men_triple_jump_French_Athletics_Championships_2013_t154029.jpg)
 
 ###### Questions
 
-Dans quelle discipline unique des [[Jeux olympiques]] modernes le [[Brésil]] a-t-il remporté sa première médaille d'or en athlétisme grâce à [[Adhemar Ferreira da Silva]] en [[1952]] et [[1956]] ?
+Dans quelle épreuve d'athlétisme le Brésilien [[Adhemar Ferreira da Silva]] est-il champion olympique en 1952 et en 1956 ?
 
-Quel sport a été marqué par le record mondial en salle établi par [[Hugues Fabrice Zango]] à [[Aubière, France]] en janvier [[2021]] avec une distance de 18,07 mètres ?
+Dans quelle discipline le Burkinabè [[Hugues Fabrice Zango]] établit-il en 2021 le record du monde en salle, avec 18,07 m ?
 
-Quelle épreuve d'athlétisme inventée par [[James Connolly]] a fait partie du programme des [[premiers Jeux olympiques modernes]] en [[1896]] à [[Athènes]], où Connolly est devenu le premier champion olympique moderne ?
+Dans quelle épreuve l'Américain [[James Connolly (athlétisme)|James Connolly]] est-il sacré aux Jeux d'Athènes en 1896 ?
 
 ###### Description
 

@@ -21,6 +21,7 @@ indice_6:
   - Straddle
 culture_g_score: 80
 culture_g_justification: Épreuve classique de l’athlétisme, reliée aux Jeux olympiques, au Fosbury-flop, aux records et à plusieurs champions célèbres.
+revue_claude: 2026-12-26
 ---
 ![Image de Saut en hauteur](https://upload.wikimedia.org/wikipedia/commons/2/2b/Nawal_Meniker_-_Saut_en_hauteur_f%C3%A9minin_-_Championnats_de_France_d%27athl%C3%A9tisme_en_salle_2015.jpg)
 
@@ -28,7 +29,7 @@ culture_g_justification: Épreuve classique de l’athlétisme, reliée aux Jeux
 
 Quel sport a vu [[Dick Fosbury]] révolutionner la technique avec son célèbre "Fosbury Flop" aux [[Jeux olympiques]] de [[1968]] à [[Mexico]] ?
 
-Dans quelle discipline l'ukrainienne [[Yaroslava Mahuchikh]] est-elle devenue en 2026 recordwoman d'Europe avec 1,97 mètre ? Elle possède également le record du monde avec 2,10 mètres ?
+Dans quelle discipline l'Ukrainienne [[Yaroslava Mahuchikh]] détient-elle le record du monde féminin, avec 2,10 m en 2024 ?
 
 ###### Description
 

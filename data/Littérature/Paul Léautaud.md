@@ -22,6 +22,12 @@ indice_6 :
   - Auteur de Le Petit Ami
 questions:
  - Quel écrivain français, auteur d'un "Journal littéraire" publié entre 1954 et 1966, a recueilli 300 chats et 150 chiens au cours de sa vie?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "critique dramatique"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Écrivain apprécié des connaisseurs pour son Journal et son anticonformisme, mais peu présent dans les quiz généralistes."
 revue_claude: 2026-12-21
@@ -45,9 +51,3 @@ Quel écrivain, installé en 1912 dans un pavillon de [[Fontenay-aux-Roses]], y 
 Un fait peu connu est qu'il a entretenu une correspondance avec plus de huit cent personnes tout au long de sa vie, maison qu'il n'a jamais quittée entre 1927 et sa mort en 1956, à [[Fontenay-aux-Roses]].
 
 Les observations acérées et souvent humoristiques de [[Paul Léautaud]] sur la société de son époque ont continué à séduire les amateurs de littérature, et ses journaux intimes restent une source précieuse d'informations sur la vie intellectuelle française du XXe siècle.
-
-###### Archives questions
-
-Quel auteur, qui a travaillé comme critique dramatique pour le [[Mercure de France]] en 1904, est réputé pour son esprit caustique et ses anecdotes mémorables sur la vie littéraire à [[Paris]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, dont l'œuvre est marquée par une forte influence autobiographique, a vécu en reclus avec de nombreux chats dans sa maison de [[Fontenay-aux-Roses]] jusqu'à sa mort en 1956 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,6 +22,7 @@ questions:
  - En 1936, quel appareil électroacoustique Jean Sablon a-t-il été le 1er en France à utiliser ?
 culture_g_score: 85
 culture_g_justification: "Objet universel lié au téléphone, à la radio, à l’enregistrement, au spectacle et aux technologies de communication."
+revue_claude: 2026-12-27
 ---
 ![Image de Microphone](https://upload.wikimedia.org/wikipedia/commons/8/80/Patti_Smith_performing_in_Finland%2C_2007.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Objet universel lié au téléphone, à la radio, à l
 Quel objet inventé par [[Emile Berliner]] en [[1877]] est crucial pour la technologie de transmission vocale et a été initialement développé pour le téléphone avant d'être largement utilisé dans la radio et la télévision ?
 
 Quel dispositif convertit les ondes sonores en signaux électriques, jouant un rôle fondamental dans les premiers enregistrements sonores et les systèmes de sonorisation développés par [[Thomas Edison]] ?
-
-Quel appareil, souvent associé à la captation de sons ambiants et utilisé par les scientifiques pour enregistrer des données biométriques, a été un élément central dans l'évolution des tests de [[sonar]] sous-marin pendant la [[Seconde Guerre mondiale]] ?
 
 ###### Description
 

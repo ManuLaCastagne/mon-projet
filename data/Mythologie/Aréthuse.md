@@ -20,6 +20,7 @@ questions:
  - Dans la [[mythologie grecque]], après une chasse, quelle nymphe fut métamorphosée en fontaine pour échapper aux avances du dieu-fleuve Alphée?
 culture_g_score: 40
 culture_g_justification: "Nymphe liée à la source de Syracuse et au mythe d’Alphée, sujet précis et peu fréquent hors des quiz spécialisés."
+revue_claude: 2026-12-27
 ---
 ![Image de Aréthuse](https://upload.wikimedia.org/wikipedia/commons/c/c2/Ar%C3%A9thuse%2C_Legras.jpg)
 
@@ -27,7 +28,7 @@ culture_g_justification: "Nymphe liée à la source de Syracuse et au mythe d’
 
 Quel personnage de la [[mythologie grecque]] a été poursuivi par le dieu-riverain [[Alphée]] à travers la mer Ionienne avant de se transformer en source en [[Sicile]]? <!-- score: 5 -->
 
-Quel nymphe a été transformée en source pour échapper à [[Apollon]] sur l'île d'[[Ortygie]]?
+Quelle nymphe fut changée en source sur l'île d'Ortygie pour échapper au dieu-fleuve Alphée ?
 
 Qui a demandé de l'aide à la déesse [[Artémis]] pour échapper à un admirateur amoureux et devenir une célèbre source près de [[Syracuse]]?
 

@@ -17,16 +17,13 @@ questions:
  - Animaux dont le nom est associé à l'adjectif rouge dans l'appellation courante de l'un de nos représentants. On comprend de nombreuses espèces classées parmi les arachnides. Utilisés pour façonner la croûte des fromages...
 culture_g_score: 64
 culture_g_justification: "Sujet fréquent autour des allergies, de la poussière et des arachnides, mais peu transversal au-delà de ces thèmes."
+revue_claude: 2026-12-27
 ---
 ![Image de Acariens](https://upload.wikimedia.org/wikipedia/commons/6/6f/Acariens_3.jpg)
 
 ###### Questions
 
 Quel type d'animaux microscopiques vivent en abondance dans les poussières de nos maisons, pouvant atteindre une concentration de jusqu'à 1 500 individus par gramme de poussière ?
-
-Quels arthropodes, découverts dès [[1720]] par le naturaliste italien [[Giovanni Cosimo Bonomo]], sont connus pour provoquer des allergies ?
-
-Quel groupe d'organismes, comptant plus de 50 000 espèces décrites, a été l'objet d'une étude par [[Anton van Leeuwenhoek]] en [[1694]] pour la première observation d'un microscope simple ?
 
 ###### Description
 

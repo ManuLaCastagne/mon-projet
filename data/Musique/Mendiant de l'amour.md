@@ -24,16 +24,13 @@ questions:
  - Chanson sortie en 1980 sur un 45-tours dont la face B avait pour titre "Juif espagnol", ma musique est écrite par Claude Morgan et mes paroles en partie par Didier Barbelivien. Abordant les thèmes de la fraternité et du partage chers à mon interprète, je reste célèbre...
 culture_g_score: 24
 culture_g_justification: "Cette chanson précise d’Enrico Macias reste une référence musicale très ponctuelle, avec peu d’angles de questions indépendants."
+revue_claude: 2026-12-28
 ---
 ![Image de Mendiant de l'amour](https://upload.wikimedia.org/wikipedia/commons/5/51/L%27Amour_mendiant%2C_J_891%281%29.jpg)
 
 ###### Questions
 
-Quel est le titre de la chanson interprétée par [[Édith Piaf]] en 1956 mettant en avant une supplication amoureuse désespérée ?
-
-Quel morceau d'[[Édith Piaf]] sorti en 1956 se traduit par "Beggar of Love" en anglais ?
-
-Quel célèbre titre, évoquant une quête amoureuse, a été enregistré par [[Édith Piaf]] lors de l'année 1956 ?
+En 1980, quelle chanson d'[[Enrico Macias]] tire son titre de l'image d'un homme qui quémande l'affection ?
 
 ###### Description
 

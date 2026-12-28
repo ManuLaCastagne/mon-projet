@@ -17,16 +17,11 @@ questions:
  - A quel animal associe-t-on la race pie rouge des plaines et rouge danoise?
 culture_g_score: 84
 culture_g_justification: "La vache est une référence fondamentale de l'agriculture, de l'alimentation, de l'économie et des traditions, avec de nombreux angles de quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Vache](https://upload.wikimedia.org/wikipedia/commons/f/f2/Vache_et_v%C5%93ux_%C3%A0_Alasora_Madagascar_01.jpg)
 
 ###### Questions
-
-Quel est l'animal majeur d'inspiration derrière le trafic parallèle de [[lait]] en [[Inde]] au cours des années 1960, résultat ayant mené à l'initiative [[Operation Flood]] en 1970 ?
-
-Quel animal a été responsable de la popularisation de la mode des [[corridas]] dans l'Espagne du XVIIIe siècle avant que cette pratique n'intègre le [[taureau]] comme principale attraction ?
-
-Quel est l'animal qui a participé à l'astronautique en 1985 avec l'expérience [[Limes]] dans la navette [[Discovery]] pour étudier les effets de l'apesanteur sur la lactation ?
 
 ###### Description
 

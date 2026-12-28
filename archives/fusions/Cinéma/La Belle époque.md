@@ -37,11 +37,3 @@ Le film met en vedette [[Daniel Auteuil]] et [[Guillaume Canet]], racontant l'hi
 Un fait surprenant est que le tournage a inclus la reconstitution exacte d'un bar emblématique des années 70, à tel point que les décorateurs craignaient de devoir demander des droits d'auteur pour l'authenticité visuelle. 
 
 "La Belle Époque" a reçu 11 nominations aux [[César]] en 2020, ce qui en fait un des films les plus nommés de cette cérémonie cette année-là.
-
-###### Archives questions
-
-Durant quelle période historique, souvent décrite comme une ère de progrès et de joie de vivre, se déroule principalement le film [[La Belle époque]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film réalisé par [[Nicolas Bedos]] en [[2019]] met en scène [[Daniel Auteuil]] et [[Guillaume Canet]] dans un voyage temporel vers une époque révolue ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage contemporain revisite avec nostalgie et humour l'époque mythique de la France des [[années 1900]] à travers une narrative cinématographique en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -15,12 +15,12 @@ indice_6:
   - Loyal compagnon
 culture_g_score: 32
 culture_g_justification: "Race canine française assez spécialisée, rencontrée surtout dans des questions sur les chiens de chasse."
+revue_claude: 2026-12-27
 ---
-![Image de Barbet](https://upload.wikimedia.org/wikipedia/commons/6/61/Lineated_barbet_%28Psilopogon_lineatus%29%2C_Bangladesh.jpg)
+![Image de Barbet](https://upload.wikimedia.org/wikipedia/commons/c/cf/Chien_de_race_Barbet.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/61/Lineated_barbet_%28Psilopogon_lineatus%29%2C_Bangladesh.jpg -->
 
 ###### Questions
-
-Quel chien d'eau français, utilisé pour la chasse notamment dans des zones marécageuses, a donné son nom à une race reconnue depuis [[2006]] par l'[[American Kennel Club]] ?
 
 Quel animal à poil frisé, connu pour être un excellent nageur, est souvent confondu à tort avec le [[Caniche]] avec lequel il partage un ancêtre commun ?
 
@@ -32,7 +32,7 @@ Le [[Barbet]] est un chien d'eau originaire de [[France]], portant le nom scient
 
 Appartenant à l'ordre des [[Carnivora]] et à la famille des [[Canidae]], ce chien se distingue par son pelage abondant et frisé, qui le protège de l'eau.
 
-Historiquement, le Barbet a joué un rôle culturel important en servant d'ancêtre à plusieurs autres races de chiens d'eau, renforçant ainsi son influence dans le monde cynophile.
+Historiquement, le Barbet a joué un rôle culturel important en servant d'ancêtre à plusieurs autres races de [[Chiens|chiens]] d'eau, renforçant ainsi son influence dans le monde cynophile.
 
 Fait étonnant : le Barbet est souvent crédité comme l'un des inspirateurs du mot "barbouiller" en français, en raison de son habitude de se salir en courant dans les marécages.
 

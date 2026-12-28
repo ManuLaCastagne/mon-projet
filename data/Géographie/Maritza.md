@@ -46,11 +46,3 @@ Il traverse également le territoire de la [[Grèce]] et sert en partie de front
 Un fait étonnant à propos du Maritza est qu'il est le fleuve le plus long à s'écouler uniquement hors des frontières turques, contrairement à plusieurs autres fleuves majeurs comme le [[Danube]] qui traversent plusieurs pays.  
 
 En 2020, au cours de la pandémie de COVID-19, le fleuve a connu des niveaux anormalement bas en raison de faibles précipitations, révélant des rivages rarement visibles, ce qui a suscité l'intérêt des autorités géographiques.
-
-###### Archives questions
-
-Quelle rivière forme la frontière naturelle entre la [[Bulgarie]] et la [[Grèce]], avant de se jeter dans la [[Mer Égée]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cours d'eau prend sa source dans le [[Massif des Rhodopes]] en [[Bulgarie]] et a pour affluents principaux l'[[Arda]] et la [[Tundzha]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fleuve d'environ 480 kilomètres traverse les [[Balkans]] et est également connu sous le nom de [[Evros]] en [[Grèce]] ? <!-- cm003 remplacée 2026-11-23 -->

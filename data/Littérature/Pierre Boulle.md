@@ -22,6 +22,12 @@ indice_6 :
   - adaptation cinématographique
 questions:
  - En 1963, quel écrivain français publie le roman de science-fiction "La Planète des singes"?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "ingénieur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur français associé à deux adaptations cinématographiques célèbres, mais moins incontournable que les grands classiques littéraires."
 revue_claude: 2026-12-21
@@ -45,9 +51,3 @@ Il est notamment l'auteur du roman "[[Le Pont de la rivière Kwaï]]", publié e
 Un fait étonnant à propos de Pierre Boulle est qu'il a remporté l'[[Oscar]] du meilleur scénario adapté pour le film "Le Pont de la rivière Kwaï" sous le pseudonyme de deux scénaristes fictifs, car les véritables auteurs, [[Carl Foreman]] et [[Michael Wilson]], étaient blacklistés à Hollywood. 
 
 En 1963, Pierre Boulle a également publié "[[La Planète des singes]]", un roman de science-fiction qui a connu une immense popularité et de nombreuses adaptations cinématographiques.
-
-###### Archives questions
-
-Quel écrivain est à l'origine du livre "[[Le Pont de la rivière Kwaï]]", adapté en[[ 1957]] en un célèbre film qui a remporté sept [[Oscars]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ingénieur devenu écrivain a écrit sous pseudonyme pendant la [[Seconde Guerre mondiale]] alors qu'il travaillait comme agent secret pour la [[France libre]] ? <!-- cm003 remplacée 2026-11-23 -->

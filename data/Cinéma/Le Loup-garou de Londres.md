@@ -22,6 +22,12 @@ indice_6:
   - Londres la nuit
 questions:
   - En 1981, dans quel film de John Landis, se passant en Grande-Bretagne, un homme se transforme-t-il en un lycanthrope?
+realisateur:
+  - "[[John Landis]]"
+pays:
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Classique de l’horreur et du maquillage, relié à John Landis, Michael Jackson, la culture pop et le cinéma de genre."
 revue_claude: 2026-12-08
@@ -46,9 +52,3 @@ Ce long métrage raconte l'histoire de deux jeunes Américains, [[David Kessler]
 David survit à l'incident, mais découvre progressivement qu'il est en train de se transformer en loup-garou, tandis que [[Jack]], devenu un mort-vivant, le hante. 
 
 Le film a été salué pour ses effets spéciaux révolutionnaires réalisés par [[Rick Baker]], qui lui ont valu l'Oscar inaugural des meilleurs maquillages lors de la cérémonie de 1982.
-
-###### Archives questions
-
-Quelle œuvre cinématographique a influencé la création du clip "[[Thriller]]" de [[Michael Jackson]], réalisé par [[John Landis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film retrouve-t-on la célèbre chanson "[[Blue Moon]]" jouée lors d'une transformation en [[loup-garou]] en 1981 ? <!-- cm003 remplacée 2026-11-23 -->

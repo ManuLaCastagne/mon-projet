@@ -17,8 +17,10 @@ questions:
   - Quel arbuste du genre Philadelphus également appelé jasmin des poètes, qui produit des fleurs blanches parfumées?
 culture_g_score: 44
 culture_g_justification: "Arbuste de jardin connu pour son parfum et son surnom de faux jasmin, avec peu d’angles de quiz indépendants."
+revue_claude: 2026-12-28
 ---
-![Image de Seringat](https://upload.wikimedia.org/wikipedia/commons/b/b8/Philadelphus_coronarius_MHNT.jpg)
+![Image de Seringat](https://upload.wikimedia.org/wikipedia/commons/a/ab/Seringat_Jean-Cousin.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b8/Philadelphus_coronarius_MHNT.jpg -->
 
 ###### Questions
 

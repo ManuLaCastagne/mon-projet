@@ -20,6 +20,9 @@ indice_6 :
   - Mère du mouvement des droits civiques
 questions:
  - En 1955, quelle couturière noire refuse de céder sa place dans un bus ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Icône mondiale des droits civiques, immédiatement liée à la ségrégation, au boycott de Montgomery et à Martin Luther King."
 revue_claude: 2026-12-11

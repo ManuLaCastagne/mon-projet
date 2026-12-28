@@ -41,7 +41,3 @@ Il devint l'un des Pères de l'Église et est surtout connu pour son ouvrage maj
 Un fait étonnant, mais peu connu, est qu'il a mené une vie de débauche notable avant sa conversion, vivant en concubinage pendant quinze ans et ayant un fils illégitime nommé [[Adéodat]]. 
 
 [[Saint-Augustin]] est mort en [[430]] à [[Hippone]], pendant le siège de la ville par les [[Vandales]].
-
-###### Archives questions
-
-Quel saint, évêque d'[[Hippone]] de [[396]] jusqu'à sa mort en [[430]], est l'auteur de [[La Cité de Dieu]], un texte fondamental dans la théologie chrétienne ? <!-- cm003 remplacée 2026-11-23 -->

@@ -6,5 +6,7 @@ tags:
   - Années_1980
 date: 1987
 ---
-Question : Au [[Burkina]], quel sport doit une partie de sa grande popularité à l'organisation, chaque année, depuis 1987, du [[Tour du Faso]]?
 
+###### Questions
+
+Au [[Burkina]], quel sport doit une partie de sa grande popularité à l'organisation, chaque année, depuis 1987, du [[Tour du Faso]]?

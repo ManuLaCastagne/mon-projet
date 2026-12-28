@@ -22,16 +22,23 @@ indice_6 :
   - Whole Lotta Love
 questions:
  - Quel musicien, futur leader de Led Zeppelin, accompagnait E.Mitchell à la guitare, sur cette chanson?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "guitariste"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Guitariste fondateur de Led Zeppelin, il intervient dans de nombreuses questions sur le rock, les albums et l’histoire de la musique populaire."
+revue_claude: 2026-12-28
 ---
 ![Image de Jimmy Page](https://upload.wikimedia.org/wikipedia/commons/9/9f/Jimmy_Page_at_the_Echo_music_award_2013.jpg)
 
 ###### Questions
 
-Quel célèbre guitariste britannique, né en 1944, a été membre du groupe légendaire [[Led Zeppelin]] de 1968 à 1980 ?
+Quel guitariste britannique, né en 1944 à [[Heston]] près de Londres, fonde [[Led Zeppelin]] en 1968 ?
 
-Quel musicien a commencé sa carrière en tant que session guitarist pour des artistes comme [[The Who]] et [[The Kinks]] avant de fonder son propre groupe influent en 1968 ? <!-- score: 4 -->
+Quel guitariste, musicien de studio surnommé « Little Jim », rejoint les [[Yardbirds]] fin 1966 ?
 
 Quel artiste a produit l'album "[[Led Zeppelin IV]]" sorti en 1971, qui contient le fameux morceau "[[Stairway to Heaven]]" ?
 

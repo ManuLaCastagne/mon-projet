@@ -22,6 +22,11 @@ indice_6 :
   - chanteur français
 questions:
  - Chanteur né en 1967 à La Réunion, j'ai reçu en 1995 la Victoire de la musique de la révélation variétés masculine grâce à mon 1er album "La Dernière Année". Ayant écrit la chanson "Marie" pour Johnny Hallyday, je dois à Jean-Jacques Goldman les paroles de "J'en rêve encore"...
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Chanteur français associé à plusieurs tubes et récompenses, mais dont l’intérêt quiz reste surtout centré sur la variété française des années 1990."
 revue_claude: 2026-11-25
@@ -43,11 +48,3 @@ Il se fait remarquer en 1994 avec son premier album "[[La Dernière Année]]," q
 Un fait étonnant à propos de [[Gérald de Palmas]] est qu'il a coécrit pour [[Johnny Hallyday]] la chanson "[[Marie]]" en 2002, qui s'est vendue à plus de 1,8 million d'exemplaires, devenant ainsi l'un des singles les plus vendus en France. 
 
 En 2002, il reçoit également le prix de l'Album de l'année pour "[[Marcher dans le sable]]," confirmant son statut d'artiste majeur de la scène musicale française.
-
-###### Archives questions
-
-Quelle chanson de [[Gérald de Palmas]] a remporté le [[Victoires de la musique]] pour la catégorie Chanson de l'année en 2002 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste français a composé pour [[Johnny Hallyday]] la chanson ''[[Marie]]'' en 2002 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur a vu son album ''[[Marcher dans le sable]]'' certifié [[disque de diamant]] en 1999 ? <!-- cm003 archivée 2026-11-23 -->

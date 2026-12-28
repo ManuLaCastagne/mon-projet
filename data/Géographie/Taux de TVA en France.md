@@ -19,16 +19,13 @@ indice_6 :
   - harmonisation au niveau européen
 culture_g_score: 65
 culture_g_justification: "Repère économique et civique utile en France, mais la valeur du sujet dépend de l'année et du taux considéré."
+revue_claude: 2026-12-28
 ---
 ![Image de Taux de TVA en France](https://upload.wikimedia.org/wikipedia/commons/5/54/Taux_standard_de_TVA_dans_les_pays_europ%C3%A9ens.svg)
 
 ###### Questions
 
-Quel est le pourcentage de taxe ajouté aux biens et services pour financer le budget de l'État en France depuis 2014 ?
-
-Quel indicateur économique est passé de 19,6 % à 20 % en France le 1er janvier 2014 ?
-
-Quel taux était annoncé lors du débat sur la fiscalité au sein du [[Conseil des ministres]] français en 2013 et appliqué l'année suivante ?
+Quel taux normal passe en France de 19,6 % à 20 % le 1er janvier 2014 ?
 
 ###### Description
 

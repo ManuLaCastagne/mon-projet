@@ -22,6 +22,9 @@ indice_6 :
   - adaptation cinématographique par Claude Miller en 2012
 questions:
  - Dans quel roman de François Mauriac l'héroïne se remémore-t-elle sa jeunesse passée avec Anne de la Trave ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Roman classique de Mauriac, régulièrement interrogé pour son intrigue criminelle, son contexte provincial et ses thèmes de liberté et de normes sociales."
 revue_claude: 2026-11-30
@@ -45,11 +48,3 @@ Situé dans les Landes, le livre explore les tourments intérieurs de son héro�
 Fait étonnant, [[Mauriac]] s'est inspiré d'un fait divers réel pour créer son personnage principal : l'affaire célèbre de [[Henriette Canaby]], qui avait tenté d'empoisonner son mari dans les années 1920. 
 
 En 1962, le roman a été adapté en un film éponyme par le réalisateur [[Georges Franju]], marquant le cinéma français et contribuant à perpétuer la renommée de l'œuvre littéraire.
-
-###### Archives questions
-
-Quel personnage principal de [[Thérèse Desqueyroux]], un roman de [[François Mauriac]] publié en 1927, devient célèbre pour avoir tenté d'empoisonner son mari avec de l'arsenic ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel roman de [[François Mauriac]], publié en 1927, le procès de [[Thérèse Desqueyroux]] captive-t-il les lecteurs en dévoilant les motivations complexes et le malaise intérieur d'une femme dans la société provinciale française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roman publié en 1927 par [[François Mauriac]] met en scène une protagoniste troublée, [[Thérèse Desqueyroux]], qui est acquittée dans un procès pour tentative de meurtre, révélant ainsi la tension entre liberté personnelle et normes sociales ? <!-- cm003 remplacée 2026-11-23 -->

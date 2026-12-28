@@ -18,6 +18,12 @@ indice_5 :
   - Ronan Badel
 indice_6 : 
   - Illustratrice française
+nationalite:
+  - "France"
+metier:
+  - "illustratrice"
+  - "autrice de bande dessinée"
+identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Autrice de bande dessinée reconnue dans son milieu, mais encore trop spécialisée pour être prioritaire en culture générale."
 actualite: 2025
@@ -42,11 +48,3 @@ Elle est particulièrement connue pour sa série humoristique "Anna et Froga", q
 Un fait étonnant concernant [[Anouk Ricard]] est qu'elle a commencé sa carrière professionnelle en tant que marionnettiste, une expérience qui a influencé son approche narrative et visuelle dans l'illustration. 
 
 En 2012, son talent a été récompensé lors du Festival international de la bande dessinée d'[[Angoulême]], où elle a été sélectionnée pour le prestigieux "Prix des écoles".
-
-###### Archives questions
-
-Quel artiste est connu pour avoir publié en [[2011]] le roman graphique humoristique intitulé [[Coucous Bouzon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur et illustrateur français a créé la série de bandes dessinées pour enfants [[Anna et Froga]], débutée en [[2007]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de bandes dessinées pour enfants et adultes a reçu le Fauve d'or au [[Festival International de la Bande Dessinée d'Angoulême]] en [[2025]] ? <!-- cm003 remplacée 2026-11-23 -->

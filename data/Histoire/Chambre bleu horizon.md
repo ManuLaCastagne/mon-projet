@@ -39,11 +39,3 @@ Sa particularité réside dans sa composition dominée par un large regroupement
 Un fait étonnant est que cette chambre a accueilli l'un des plus jeunes députés de l'histoire de France : [[Marcel Cachin]], qui n'avait que 28 ans lors de son élection.
 
 Un élément souvent méconnu est que malgré son nom, elle a été une étape importante vers l'instauration des réformes sociales en France, notamment avec la mise en place de la journée de huit heures de travail.
-
-###### Archives questions
-
-Comment appelle-t-on la chambre du parlement français, élue en [[1919]], caractérisée par des députés vétérans de la [[Première Guerre mondiale]], évoquant la couleur de leur uniforme ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la couleur associée au gouvernement d'union nationale mis en place en France sous [[Paul Painlevé]] en novembre [[1917]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom donné à la composition du Parlement français avec une majorité de députés partis à la dérive après la [[Première Guerre mondiale]] lors des élections législatives de [[1919]] ? <!-- cm003 archivée 2026-11-23 -->

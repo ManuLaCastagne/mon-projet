@@ -8,7 +8,9 @@ date:
   - 1981/08/04
 annee: 1981
 indice_1 : 
-  - actrice américaine
+  - "Mallette dans Deal or No Deal"
+indice_1_archive_cm102:
+  - "actrice américaine"
 indice_2 : 
   - duchesse de Sussex
 indice_3 : 
@@ -18,11 +20,18 @@ indice_4 :
 indice_5 : 
   - mariage royal en 2018
 indice_6 : 
-  - engagée dans des causes humanitaires
+  - "Mère d'Archie et Lilibet"
+indice_6_archive_cm102:
+  - "engagée dans des causes humanitaires"
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Actrice de Suits devenue duchesse de Sussex, elle ouvre de nombreux angles médiatiques, royaux et people et revient fréquemment dans les quiz."
 actualite: 2025
-revue_claude: 2026-12-21
+revue_claude: 2026-12-27
 ---
 ![Image de Meghan Markle](https://upload.wikimedia.org/wikipedia/commons/f/ff/Meghan_Markle_visits_Northern_Ireland_-_2018_%2841014635181%29.jpg)
 
@@ -42,9 +51,3 @@ Elle est devenue mondialement célèbre après son mariage avec le [[prince Harr
 Un fait étonnant et peu connu à son sujet est qu'elle a été la première personne de l'histoire britannique moderne à intégrer la famille royale tout en étant membre d'une [[église protestante]] et ayant des ancêtres africains, remettant ainsi en question certaines traditions séculaires. 
 
 Avant d'épouser le prince Harry, Meghan a tenu pendant plusieurs années un blog personnel appelé "The Tig", où elle partageait ses passions pour le voyage, la mode et la gastronomie.
-
-###### Archives questions
-
-Qui a fait une apparition en tant qu'invitée dans la série télévisée [[Suits]], jouant le rôle de [[Rachel Zane]] avant de devenir duchesse de [[Sussex]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité a créé en 2025 la marque lifestyle As Ever, après avoir quitté ses fonctions de membre actif de la famille royale britannique avec son époux en 2020 ? <!-- cm003 remplacée 2026-11-23 -->

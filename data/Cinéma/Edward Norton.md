@@ -22,6 +22,12 @@ indice_6 :
   - The Illusionist
 questions:
  - Dans ce film de David Fincher,  quel acteur américain incarne le narrateur qui deviendra membre du Fight club ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur associé à plusieurs films très questionnés comme Fight Club, American History X et Moonrise Kingdom."
 revue_claude: 2026-12-15
@@ -43,11 +49,3 @@ Quel acteur incarne Bruce Banner dans « [[L'Incroyable Hulk (film)|L'Incroyable
 [[Edward Norton]] est un acteur, réalisateur et producteur américain né en 1969 à [[Boston]], [[Massachusetts]]. Il se fait connaître du grand public grâce à son rôle dans le film [[Primal Fear]] (Peur Primale) en 1996, pour lequel il reçoit une nomination à l'Oscar du meilleur acteur dans un second rôle. Norton obtient ensuite une renommée mondiale avec son rôle emblématique dans [[Fight Club]] de [[David Fincher]], sorti en 1999. En 2014, il reçoit une nouvelle nomination aux Oscars pour son interprétation dans le film [[Birdman]] d'[[Alejandro González Iñárritu]], affirmant ainsi son statut d'acteur de talent dans le paysage cinématographique contemporain.
 
 En 2008, il incarne Bruce Banner, alias [[Hulk]], dans « [[L'Incroyable Hulk (film)|L'Incroyable Hulk]] » de [[Louis Leterrier]], dont il participe aussi à l'écriture ; la collaboration avec [[Marvel]] s'avère houleuse et, au début des années 2010, Marvel Studios confie le rôle à [[Mark Ruffalo]], qui le reprend à partir d'« [[Avengers]] » (2012). <!-- cm043 enrichissement 2026-12-11 -->
-
-###### Archives questions
-
-Dans quel film de 1999, [[Edward Norton]] joue-t-il le rôle d'un personnage souffrant de trouble dissociatif de l'identité, coïncidant avec la révélation choquante de l'identité secrète de [[Tyler Durden]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 2001, [[Edward Norton]] incarne-t-il un jeune homme placé en détention pour trafic de drogue, avec ses dernières 24 heures de liberté avant d'entrer en prison, basé sur le roman de [[David Benioff]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film d'animation de 2014, [[Edward Norton]] prête sa voix à un personnage de flic gâteau, dans une histoire de stop-motion réalisée par [[Wes Anderson]] ? <!-- cm003 remplacée 2026-11-23 -->

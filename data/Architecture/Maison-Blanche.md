@@ -21,6 +21,9 @@ indice_5:
   - aile Ouest
 indice_6:
   - portique sud
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Résidence présidentielle américaine et symbole politique mondial, la Maison-Blanche est un marronnier très transversal des quiz."
 ---

@@ -22,8 +22,15 @@ indice_6 :
   - West Coast
 questions:
  - Sous quel nom connaît-on mieux le rappeur américain Calvin Cordozar Broadus Jr., interprète en 2020 du titre "Nipsey Blue"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "rappeur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Snoop Dogg est une figure majeure du rap américain, reliée au gangsta rap, à Dr. Dre, à de nombreux tubes et à la culture populaire."
+revue_claude: 2026-12-28
 ---
 ![Image de Snoop Dogg](https://upload.wikimedia.org/wikipedia/commons/1/17/Snoop_Dogg_2019_by_Glenn_Francis.jpg)
 
@@ -33,7 +40,7 @@ Quel artiste de [[rap]] a sorti un album intitulé "Doggystyle" en 1993 ?
 
 Quel musicien a collaboré avec [[Pharrell Williams]] sur le tube "Drop It Like It's Hot" en 2004 ?
 
-Quel artiste a été intronisé au [[WWE Hall of Fame]] en 2016 pour ses contributions à la popularité du [[catch]] ?
+Quel rappeur entre en 2016 au [[WWE Hall of Fame]], après être apparu aux côtés de sa cousine, la catcheuse Sasha Banks ?
 
 ###### Description
 

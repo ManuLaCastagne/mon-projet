@@ -42,7 +42,3 @@ Selon les légendes, [[Pégase]] est le fils de [[Poséidon]] et de [[Méduse]],
 Un fait peu connu est que [[Pégase]] a été choisi par le roi des dieux, [[Zeus]], pour porter son tonnerre et ses éclairs, marquant ainsi son statut exceptionnel parmi les créatures mythiques. 
 
 De plus, en 1973, la clé d'or pour ouvrir la [[fontaine Hippocrène]] sur le mont [[Hélicon]], censée inspirer les poètes, a été attribuée à [[Pégase]], symbolisant perpétuellement le lien entre cet être céleste et la créativité artistique.
-
-###### Archives questions
-
-Quel est le nom du cheval qui serait devenu une constellation après sa mort, et est souvent associé au [[Mont Hélicon]], où il a ouvert la source [[Hippocrène]] d'un coup de sabot ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

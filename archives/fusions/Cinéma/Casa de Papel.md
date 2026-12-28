@@ -45,11 +45,3 @@ Le scénario captivant, centré autour du personnage charismatique du [[Professe
 Un fait étonnant à propos de [[La Casa de Papel]] est que la chanson [[Bella Ciao]], utilisée de manière récurrente dans la série, a vu un regain de popularité mondial et est devenue un hymne de résistance dans divers pays après sa diffusion. 
 
 Enfin, la série a bouleversé l'industrie télévisuelle en Espagne, devenant le programme le plus populaire de tous les temps sur [[Netflix]] pour une série non anglophone en termes de volume de vues durant ses premières semaines.
-
-###### Archives questions
-
-Dans quelle série espagnole de [[Netflix]], sortie en 2017, un groupe de criminels portant des masques de [[Salvador Dalí]] effectue-t-il un braquage spectaculaire sur la [[Monnaie royale d'Espagne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé, qui a débuté en 2017, a battu des records d'audience sur [[Netflix]] en devenant la première série non-anglophone à remporter un [[Emmy Award International]] dans la catégorie meilleure série dramatique en 2018 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle la série télévisée dans laquelle un personnage surnommé "[[El Profesor]]" orchestre des braquages planifiés contre de grandes institutions espagnoles et qui a pris fin avec sa cinquième saison en 2021 ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -46,9 +46,3 @@ Ce chef-d'œuvre architectural a été construit entre 1853 et 1864 sous la supe
 Un fait étonnant peu connu est que la basilique détient un record en accueillant un nombre impressionnant de plus de 2 millions de visiteurs chaque année, en faisant l'un des monuments français les plus visités. 
 
 L'un des éléments distinctifs de [[Notre-Dame-de-la-Garde]] est ses ex-voto marins, qui témoignent du lien profond entre les Marseillais et la Méditerranée, souvent sauvés des dangers lors de traversées grâce à des prières à la "Bonne Mère".
-
-###### Archives questions
-
-Quelle structure architecturale, connue pour sa statue dorée de la [[Vierge Marie]] haute de [[11,2]] mètres, se dresse sur la colline de la [[Garde]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument, dédié à [[Marie]], a été construit à l'emplacement d'une ancienne chapelle du [[XVe]] siècle sur une colline culminant à [[162]] mètres au-dessus du niveau de la mer ? <!-- cm003 remplacée 2026-11-23 -->

@@ -9,19 +9,20 @@ fin: 1861
 indice_1 : 
   - Politicien italien du XIXe siècle
 indice_2 : 
-  - Premier ministre du Royaume de Sardaigne
-indice_3 : 
-  - rôle clé dans l'unification italienne
-indice_4 : 
   - allié de Napoléon III
-indice_5 : 
+indice_3 : 
   - protagoniste du Risorgimento
-indice_6 : 
+indice_4 : 
+  - Premier ministre du Royaume de Sardaigne
+indice_5 : 
   - fondateur du journal Il Risorgimento
+indice_6 : 
+  - rôle clé dans l'unification italienne
 questions:
  - Au cours du 19e siècle, quel homme d'Etat italien fondateur du journal Caserio (journal), fut le principal artisan de l'unité italienne ?
 culture_g_score: 84
 culture_g_justification: "Architecte essentiel de l’unité italienne, fréquemment associé à Garibaldi, Victor-Emmanuel II, Napoléon III et au Risorgimento."
+revue_claude: 2026-12-24
 ---
 ![Image de Comte de Cavour](https://upload.wikimedia.org/wikipedia/commons/c/c2/Camillo_Benso_Cavour_di_Ciseri.jpg)
 

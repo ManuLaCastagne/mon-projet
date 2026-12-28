@@ -44,7 +44,7 @@ questions:
 culture_g_score: 20
 culture_g_justification: "Court métrage oscarisé de Claude Berri, utile pour les questions sur les Oscars et le cinéma français des années 1960, mais peu connu du grand public."
 culture_g_justification_archive_cm034: "\"Le sujet précis est ambigu et renvoie surtout à des références secondaires ou à un simple élément de titres et de répliques.\""
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
 ![Image de Poulet](https://upload.wikimedia.org/wikipedia/commons/5/5e/Poulet_pantalonais.jpg)
 
@@ -65,14 +65,6 @@ Un petit garçon s'attache à un poulet : pour lui éviter la casserole, il fait
 Le scénario est signé Charles Nastat, la photographie Ghislain Cloquet et la musique René Urtreger ; Claude Berri produit le film avec sa société Renn Productions. 
 
 L'un des tout premiers films de Claude Berri, il lui vaut l'Oscar du meilleur court métrage en prises de vues réelles lors de la cérémonie de 1966.
-
-###### Archives questions
-
-Quel est le titre du court métrage de [[Claude Berri]], tourné en 1962, qui met en scène l'histoire d'un paysan essayant de protéger son unique volaille ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel mot désigne le film d'animation de 2000 réalisé par [[Peter Lord]] et [[Nick Park]] qui parle de volailles cherchant à s'échapper d'une ferme poulailler en [[Grande-Bretagne]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel plat est devenu célèbre dans un dialogue culte du film [[Les Tontons Flingueurs]] de 1963, réalisé par [[Georges Lautner]], où [[Lino Ventura]] mentionne un « masque de [...] » dans une scène avec [[Bernard Blier]] ? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

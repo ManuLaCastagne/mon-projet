@@ -20,6 +20,11 @@ indice_6 :
   - exploit inspirant
 questions:
  - En 2010, quel athlète est devenu le premier homme quadri-amputé à effectuer la traversée de la Manche ?
+nationalite:
+  - "France"
+metier:
+  - "nageur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Son exploit de traverser la Manche amputé des quatre membres constitue une question marquante, mais assez ciblée."
 ---

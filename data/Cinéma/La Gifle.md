@@ -40,11 +40,3 @@ Les principaux interprètes sont [[Lino Ventura]] dans le rôle de [[Jean Douél
 Le scénario, co-écrit par [[Claude Pinoteau]] et [[Jean-Loup Dabadie]], est accompagné d'une musique composée par [[Georges Delerue]].
 
 Ce film a contribué à la révélation d'[[Isabelle Adjani]] au grand public en raison de son interprétation remarquable.
-
-###### Archives questions
-
-Quel film réalisé par [[Claude Pinoteau]] en [[1974]] met en scène un conflit générationnel avec des acteurs comme [[Lino Ventura]] et [[Isabelle Adjani]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre cinématographique de [[1974]] peut-on voir une performance musicale de [[Georges Delerue]] et des interprétations de [[Annie Girardot]] et [[Richard Berry]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage de [[Claude Pinoteau]], sorti en [[octobre 1974]], aborde la relation tumultueuse entre un père et sa fille, avec [[Lino Ventura]] en professeur désemparé ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,12 +20,12 @@ indice_6:
 culture_g_score: 62
 culture_g_justification: "Grand nom du néoréalisme italien, Palme d'or et plusieurs Oscars ; cité dans les quiz de cinéma classique."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-27
 ---
 
 ###### Questions
 
-Quel cinéaste italien a remporté la [[Palme d'or]] du [[Festival de Cannes]] 1951 avec « Miracle à Milan » ?
+Quel cinéaste italien a remporté le Grand Prix du [[Festival de Cannes]] 1951 (ex aequo) avec « Miracle à Milan » ?
 
 Quel réalisateur, figure majeure du néoréalisme, a tourné « [[Le Voleur de bicyclette]] », distingué par un Oscar d'honneur ?
 

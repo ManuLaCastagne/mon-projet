@@ -18,14 +18,18 @@ indice_5:
   - Milan-San Remo
 indice_6:
   - Flèche Wallonne
+nationalite:
+  - "Irlande"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grand cycliste des années 1980, remarquable par ses victoires à Paris-Nice et dans les classiques, mais moins connu du grand public actuel."
+revue_claude: 2026-12-27
 ---
 ![Image de Sean Kelly](https://upload.wikimedia.org/wikipedia/commons/4/42/Sean_Kelly%2C_Tour_de_France_2009.jpg)
 
 ###### Questions
 
-Quel [[cycliste]] irlandais a remporté le [[Tour de France]] des points à quatre reprises dans les années 1980, notamment en 1982, 1983, 1985 et 1989?
+Quel coureur irlandais remporte le classement par points du [[Tour de France]] en 1982, 1983, 1985 et 1989 ?
 
 Quel vainqueur de [[Paris-Roubaix]] en 1984 et 1986 est également connu pour avoir remporté sept fois le classement général de [[Paris-Nice]] consécutivement de 1982 à 1988?
 

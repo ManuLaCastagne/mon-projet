@@ -45,13 +45,3 @@ Un de ses symboles les plus emblématiques, le [[Golden Gate Bridge]], a été a
 Peu de gens savent que [[San Francisco]] a été le site de la première case postale de l'histoire en 1850, due à son importance croissante pendant la ruée vers l'or en [[Géographie/Californie]].  
 
 Enfin, [[Alcatraz]], l'île tristement célèbre pour sa prison fédérale, a fonctionné de 1934 à 1963, et aujourd'hui, elle est une destination touristique prisée, accessible en ferry depuis le [[Pier 39]].
-
-###### Archives questions
-
-Dans quelle ville, construite sur plus de 50 collines, se trouve la célèbre [[Lombard Street]], connue pour son tronçon en zigzag entre [[Hyde Street]] et [[Leavenworth Street]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle [[ville]] a été le site de la découverte d'un gisement d'or déclenchant la célèbre [[Ruée vers l'or]] en [[Géographie/Californie]] en 1849 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Le 18 avril 1906, quelle grande ville côtière des Etats-Unis est détruite par un important un tremblement de terre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le lieu d'origine du sandwich [[Joe's Special]], un plat créé durant les années 1930 dans une ville de la [[Californie]] ? <!-- cm003 archivée 2026-11-23 -->

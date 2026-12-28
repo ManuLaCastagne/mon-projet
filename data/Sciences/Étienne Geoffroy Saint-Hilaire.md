@@ -18,6 +18,11 @@ indice_5:
   - monogenèse des espèces
 indice_6:
   - Muséum national d'Histoire naturelle
+nationalite:
+  - "France"
+metier:
+  - "naturaliste"
+identite: a_verifier
 culture_g_score: 39
 culture_g_justification: "Naturaliste français intéressant pour l’anatomie comparée et l’expédition d’Égypte, mais rarement demandé au niveau généraliste."
 revue_claude: 2026-12-14
@@ -43,13 +48,3 @@ Il est connu pour avoir voyagé en [[Égypte]] avec l'expédition de [[Napoléon
 Un fait étonnant à son sujet est qu'il a proposé l'idée de "monstre" dans une perspective scientifique, affirmant que les anomalies de la nature pouvaient être étudiées et classifiées, ce qui était révolutionnaire pour l'époque. 
 
 [[Georges Cuvier]], son contemporain et parfois rival, a souvent débattu avec lui sur la question de l'évolution des espèces, marquant un tournant dans l'histoire de la biologie.
-
-###### Archives questions
-
-En 1798, quel naturaliste français a accompagné [[Napoléon Bonaparte]] lors de la [[Campagne d'Égypte]], contribuant ainsi à fonder l'[[Institut d'Égypte]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors de l'année 1830, qui a participé à la célèbre controverse avec [[Georges Cuvier]] sur la question de l'anatomie des vertébrés, posant ainsi les bases de la [[théorie de l'évolution]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Au cours de l'expédition, quel naturaliste, ayant créé la [[ménagerie du Jardin des Plantes]], a recueilli plusieurs spécimens de la faune locale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scientifique a introduit le concept d'[[unité de composition]] dans le domaine de l'anatomie comparée en 1822, remettant en question les idées de [[Jean-Baptiste Lamarck]] ? <!-- cm003 remplacée 2026-11-23 -->

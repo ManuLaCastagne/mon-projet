@@ -18,14 +18,19 @@ indice_5:
   - Philosophiæ Naturalis Principia Mathematica
 indice_6:
   - Cambridge
+nationalite:
+  - "Angleterre"
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Newton est une figure absolument incontournable reliant gravitation, optique, mathématiques, astronomie et naissance de la science moderne."
+revue_claude: 2026-12-27
 ---
 ![Image de Isaac Newton](https://upload.wikimedia.org/wikipedia/commons/f/fe/Sir_Isaac_Newton_bust_in_METU_Campus_Ankara_Turkey.jpg)
 
 ###### Questions
 
-En 1671, à quel physicien et astronome anglais, auteur de la théorie e la gravitation universelle, doit-on la réalisation du 1er télescope ?
+À quel savant anglais, auteur de la théorie de la gravitation universelle, doit-on le télescope à miroir présenté à la Royal Society en 1671 ?
 
 Lequel des scientifiques célèbre pour avoir co-développé le calcul infinitésimal en même temps que [[Gottfried Wilhelm Leibniz]] a réalisé des études sur la lumière et les couleurs ?
 

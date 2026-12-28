@@ -26,17 +26,16 @@ questions:
  - Quelle localité de Saône-et-Loire, peuplée de Parodiens, doit une partie de son nom aux nombreuses communautés religieuses qui s'y sont établies?
 culture_g_score: 40
 culture_g_justification: "Ville française importante pour le Sacré-Cœur et l’art roman clunisien, mais trop spécialisée pour une priorité généraliste."
+revue_claude: 2026-12-28
 ---
 ![Image de Paray-le-Monial](https://upload.wikimedia.org/wikipedia/commons/1/13/Bourbince_in_Paray-le-Monial_%282%29.jpg)
 
 ![[Carte_Paray-le-Monial.png]]
 ###### Questions
 
-Dans quelle ville française, située en [[Bourgogne-Franche-Comté]], se trouve la célèbre basilique du Sacré-Cœur, un exemple remarquable de l'art roman clunisien du XIIe siècle ?
+Quelle ville de [[Saône-et-Loire]] possède une basilique du Sacré-Cœur, chef-d'œuvre de l'art roman clunisien du XIIe siècle ?
 
-Selon la tradition catholique, dans quelle ville les apparitions sacrées du [[Sacré-Cœur de Jésus]] ont-elles eu lieu pour la première fois en 1673 ?
-
-Dans quelle ville française est implanté le Centre Hospitalier [[Jean Bouveri]], un établissement fondé en 1907, devenu un point de référence pour la région ?
+Dans quelle ville [[Marguerite-Marie Alacoque]] reçoit-elle à partir de 1673 les apparitions du [[Sacré-Cœur de Jésus]] ?
 
 ###### Description
 

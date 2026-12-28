@@ -20,6 +20,9 @@ indice_6 :
   - affiches
 questions:
  - Quelle affaire, provoquée par l'affichage d'un texte anticatholique sur les lieux publics à Paris en 1534, signe la dissidence entre François Ier et les Luthériens ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Épisode important des guerres de Religion, mais relativement spécialisé et moins fréquent que les grands événements de la Réforme."
 revue_claude: 2026-12-06
@@ -41,11 +44,3 @@ Ce scandale a été provoqué par l'affichage de pamphlets anti-catholiques à p
 Un fait étonnant est que cet événement est l'une des premières manifestations publiques de l'opposition au catholicisme en France, ce qui a conduit [[François Ier]] à intensifier la répression contre les protestants, amorçant ainsi une période de persécutions religieuses. 
 
 En conséquence, plusieurs imprimeurs et auteurs, dont certains avaient participé à la réalisation et à la diffusion des placards, ont été arrêtés et exécutés, marquant un tournant décisif dans la politique religieuse du pays.
-
-###### Archives questions
-
-Quelle crise religieuse marquant le début des persécutions contre les [[huguenots]] a débuté par l'affichage de placards critiquant la messe en [[octobre 1534]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement historique a conduit [[François Ier]] à renforcer la répression contre les protestants après la découverte de placards anti-catholiques à [[Paris]] et dans d'autres villes françaises en [[1534]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle affaire a provoqué la diabolisation des réformés protestants et marqué une rupture définitive entre [[François Ier]] et les partisans de la Réforme suite à la distribution de placards dans la nuit du 17 au [[18 octobre 1534]] ? <!-- cm003 archivée 2026-11-23 -->

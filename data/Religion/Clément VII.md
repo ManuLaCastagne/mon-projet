@@ -43,7 +43,3 @@ Avant son pontificat, il a été un acteur clé dans la politique italienne de l
 Un fait étonnant est que sa naissance fut considérée illégitime, car [[Jules de Médicis]] était le fils du frère cadet du célèbre [[Lorenzo le Magnifique]], qui ne s'est jamais officiellement marié avec sa mère. 
 
 Clément VII a également joué un rôle crucial dans le refus de l'annulation du mariage d’[[Henri VIII]] d’Angleterre avec [[Catherine d'Aragon]], conduisant ainsi à la rupture de l'Église anglaise avec Rome en 1534.
-
-###### Archives questions
-
-Quel pape a excommunié [[Henry VIII]] en [[1533]] après que ce dernier a demandé l'annulation de son mariage avec [[Catherine d'Aragon]]? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -14,17 +14,12 @@ indice_5 :
   - Blette
 indice_6 : 
   - Sauce
+revue_claude: 2026-12-27
 ---
 
 ![Image de Grulette](https://upload.wikimedia.org/wikipedia/commons/8/83/LL-Q150_%28fra%29-Lyoko%C3%AF-avoir_la_grulette.wav)
 
 ###### Questions
-
-Quel est le surnom de [[Laurence Boccolini]] donné par [[Tata Véro]] dans [[Le Maillon Faible]] ?  
-
-Comment appelle-t-on le personnage fictif souvent mentionné par [[Tata Véro]] dans l'émission télévisée [[Le Maillon Faible]] ?  
-
-Quel mot a été popularisé par [[Tata Véro]] pour désigner [[Laurence Boccolini]] dans les années 2000 ?
 
 ###### Description
 

@@ -22,9 +22,10 @@ questions:
 culture_g_score: 84
 culture_g_justification: "Héros majeur de l'Iliade et défenseur de Troie, régulièrement mobilisé dans les questions sur la guerre de Troie."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
-![Image de Hector](https://upload.wikimedia.org/wikipedia/commons/2/20/Hector_lying_on_his_funeral_pyre_MET_225140.jpg)
+![Image de Hector](https://upload.wikimedia.org/wikipedia/commons/b/bd/Hector_Cassandra_Pomarici_Santomasi.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/20/Hector_lying_on_his_funeral_pyre_MET_225140.jpg -->
 
 ###### Questions
 
@@ -43,10 +44,6 @@ Bien que non divin, Hector est parfois comparé aux dieux pour ses prouesses gue
 Le [[Xanthos]] prophétique, cheval immortel qui annonce à [[Achille]] sa mort prochaine, appartient à Achille ; Hector possède lui aussi un cheval du même nom. 
 
 Dans l'[[Iliade]], ouvrage écrit par [[Homère]] vers le VIIIe siècle av. J.-C., Hector est présenté non seulement comme un guerrier redoutable, mais aussi comme un père et un époux aimant, profondément attaché à sa famille, notamment à sa femme [[Andromaque]] et leur fils [[Astyanax]].
-
-###### Archives questions
-
-Qui, dans l'[[Illiade]] d'[[Homère]], s'est illustré dans le duel contre [[Ajax le Grand]] et était considéré comme le plus grand défenseur de [[Troie]] ? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

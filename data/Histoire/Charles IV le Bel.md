@@ -20,18 +20,21 @@ indice_6 :
   - Loi salique
 questions:
  - Quel roi de France disparu en 1328 sans héritier mâle à l'âge de 34 ans, fut le dernier représentant des capétiens ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Dernier Capétien direct, repère utile de la succession dynastique française mais rarement interrogé pour lui-même."
+revue_claude: 2026-12-27
 ---
-![Image de Charles IV le Bel](https://upload.wikimedia.org/wikipedia/commons/d/d9/Hommage_d%27%C3%89douard_III_%C3%A0_Charles_IV_le_Bel.png)
+![Image de Charles IV le Bel](https://upload.wikimedia.org/wikipedia/commons/c/cd/Charles-IV-le-bel_1-422x621.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/d9/Hommage_d%27%C3%89douard_III_%C3%A0_Charles_IV_le_Bel.png -->
 
 ###### Questions
 
 Quel roi de France, dernier de la dynastie des [[Capétiens directs]], est monté sur le trône en [[1322]] ? 
 
 Qui a régné sur la France jusqu'en [[1328]], marquant la fin de la lignée des [[Capétiens directs]] ? 
-
-Quel roi a permis la restitution de l'[[Agenais]] à la France lors du traité d'[[Amiens]] en [[1327]] ?
 
 ###### Description
 

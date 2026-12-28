@@ -37,9 +37,3 @@ Quel film de [[Woody Allen]], sorti en 1986, lui a valu l'Oscar du meilleur scé
 ###### Description
 
 [[Hannah et ses sœurs]] est un film réalisé par [[Woody Allen]], sorti en 1986, qui a connu un grand succès critique et commercial. Le film se déroule principalement à New York et dépeint la complexité des relations familiales et amoureuses à travers les yeux de trois sœurs : [[Hannah]], [[Lee]] et [[Holly]], interprétées respectivement par [[Mia Farrow]], [[Barbara Hershey]] et [[Dianne Wiest]]. [[Michael Caine]], jouant le rôle d'[[Elliot]], a remporté l'[[Oscar du meilleur acteur dans un second rôle]] pour sa performance exceptionnelle dans ce film. [[Hannah et ses sœurs]] a également remporté l'[[Oscar du meilleur scénario original]], soulignant le talent de [[Woody Allen]] en tant que scénariste.
-
-###### Archives questions
-
-Quel film de [[Woody Allen]] de 1986 explore les relations entre soeurs en utilisant des éléments narratifs tels que des flashbacks et différentes perspectives sur le temps, et a remporté un Oscar du [[Meilleur scénario original]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long-métrage sorti en 1986, les personnages principaux discutent-ils régulièrement de philosophie et de l'angoisse existentielle lors de repas conviviaux en famille ? <!-- cm003 archivée 2026-11-23 -->

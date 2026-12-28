@@ -32,11 +32,3 @@ Il est principalement présent dans les forêts tropicales d'[[Amérique du Sud]
 Dans certaines cultures indigènes, le [[Saïmiri]] est symbolisé comme un messager entre le monde des esprits et celui des vivants.
 
 Fait étonnant : le [[Saïmiri]] a un cerveau relativement grand par rapport à sa taille, ce qui a longtemps intrigué les scientifiques et pourrait surprendre lors d'un quiz télévisé.
-
-###### Archives questions
-
-Quel animal, dont le nom scientifique est [[Saimiri sciureus]], est parfois surnommé "singe écureuil" en raison de sa taille et de son agilité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel petit singe, connu pour ses cris stridents et ses grands yeux, est originaire des forêts tropicales d'Amérique du Sud et est souvent utilisé en recherche spatiale depuis les années [[1960]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel [[primate]], souvent visible dans les forêts de la [[Guyane française]], a un cerveau particulièrement grand par rapport à la taille de son corps ? <!-- cm003 archivée 2026-11-23 -->

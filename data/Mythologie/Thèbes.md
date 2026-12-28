@@ -41,9 +41,3 @@ Elle est souvent associée à la légendaire esplanade des [[Sept Portes]], que 
 Un fait étonnant sur [[Thèbes]] est que lors de sa rivalité avec [[Athènes]], elle fut brièvement la cité dominante de la Grèce antique après sa victoire à la bataille de Leuctres en 371 av. J.-C., une réalisation remarquable qui brisa la supposée invincibilité spartiate. 
 
 Également, [[Œdipe]], tristement célèbre pour son destin tragique de tuer son père [[Laios]] et épouser sa mère [[Jocaste]], est sans doute l'une des figures mythologiques les plus associées à cette ville fascinante.
-
-###### Archives questions
-
-Quel est le cadre principal de la tragédie antique « [[Les Sept contre Thèbes]] » d'[[Eschyle]], mise en scène pour la première fois en -467 lors des Grandes Dionysies à Athènes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville [[Œdipe]] a-t-il résolu l'énigme du [[Sphinx]], selon Sophocle dans la pièce « [[Œdipe Roi]] » présentée pour la première fois en -429 ? <!-- cm003 remplacée 2026-11-23 -->

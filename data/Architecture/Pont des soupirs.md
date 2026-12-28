@@ -45,11 +45,3 @@ Son nom provient des soupirs des prisonniers passant par ce pont en route vers l
 Un fait étonnant est que le [[Pont des Soupirs]] est intégré à une superstition locale : il est dit que si deux amoureux s'embrassent en dessous du pont au coucher du soleil tandis que les cloches de [[Saint-Marc]] sonnent, leur amour durera éternellement. 
 
 Contrairement à ce que l'on pourrait croire, ce pont est complètement couvert, une caractéristique rare qui a aidé à préserver son architecture des intempéries depuis le XVIIe siècle.
-
-###### Archives questions
-
-Comment s'appelle le pont couvert de [[Venise]] qui est souvent associé aux soupirs des condamnés qui le traversaient pour se rendre à la [[Chambre des Jugements]] au début du XVIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre pont de [[Venise]], également connu sous le nom de [[Ponte dei Sospiri]], a été construit en 1602 pour relier la [[Prison des Plombs]] au [[Palais des Doges]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel pont iconique de [[Venise]], construit par [[Antonio Contino]], est une passerelle fermée de style [[baroque]] reliant deux importants bâtiments historiques depuis 1602 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

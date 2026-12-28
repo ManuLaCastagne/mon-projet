@@ -20,6 +20,7 @@ questions:
  - Quel massif, situé aux confins de la Thessalie…
 culture_g_score: 88
 culture_g_justification: "Demeure mythique des dieux grecs et sommet réel majeur, l’Olympe constitue une référence très classique reliant mythologie, littérature et géographie."
+revue_claude: 2026-12-27
 ---
 ![Image de Olympe](https://upload.wikimedia.org/wikipedia/commons/3/3d/Olympe_and_Flore_Chauveau_by_Theophile_Hamel%2C_1851-1852.jpg)
 
@@ -27,9 +28,7 @@ culture_g_justification: "Demeure mythique des dieux grecs et sommet réel majeu
 
 Quel est le lieu de résidence des [[dieux olympiens]] selon la [[mythologie grecque]], situé sur une montagne en [[Thessalie]]?
 
-Quel est le sommet qui, selon [[Homère]], sert de demeure aux douze principaux dieux grecs, mentionné pour la première fois dans l'[[Iliade]] vers 762 avant J.-C.? <!-- score: 6 -->
-
-Quel endroit est décrit par [[Hésiode]] dans sa [[Théogonie]] (vers 700 avant J.-C.) comme étant entouré d'une barrière infranchissable de nuages, servant de palais aux dieux grecs?
+Quel sommet sert de demeure aux principaux dieux grecs dans les poèmes d'Homère ?
 
 ###### Description
 

@@ -1,2 +1,5 @@
-Question : Ou à [[Blois]].  [[Transformant]] des graines par des procédés tels que la torréfaction et le broyage, je produis une pâte onctueuse qui est brassée...
 
+
+###### Questions
+
+Quel établissement transforme les fèves de cacao, torréfiées puis broyées, en tablettes et en bonbons ?

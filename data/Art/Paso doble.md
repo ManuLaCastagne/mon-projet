@@ -25,16 +25,17 @@ questions:
  - Quelle danse de bal d'origine espagnole, à la mode dans les années 30 en Europe, est caractérisée par des postures inspirées de la corrida?
 culture_g_score: 64
 culture_g_justification: "Danse emblématique associée à la corrida et aux compétitions de salon, le paso doble est régulièrement mobilisable mais sur un nombre d’angles limité."
+revue_claude: 2026-12-23
 ---
 ![Image de Paso doble](https://upload.wikimedia.org/wikipedia/commons/2/2f/Paso_Doble_Sivak_Raczova_0991.JPG)
 
 ###### Questions
 
-Quelle danse à deux, popularisée dans les [[corridas]] espagnoles, est connue pour sa marche rythmée et ses mouvements de cape imitant le [[toréador]] ?
+Quelle danse de couple, dans laquelle le cavalier joue le rôle du torero et la cavalière celui de sa muleta, est née de la musique accompagnant l'entrée des toreros dans l'arène ?
 
-Quelle danse, souvent performée dans le cadre de compétitions de [[danse sportive]] et présente dans l'émission [[Danse avec les stars]] depuis ses débuts en 2011, tire son nom d'une expression signifiant "deux pas" en espagnol ?
+Quelle danse latine de compétition tire son nom de mots espagnols signifiant « pas » et « double » ?
 
-Quelle danse dramatique et passionnée, introduite dans les compétitions de [[danse de salon]] en 1930, trouve ses racines dans les traditions musicales et culturelles d'[[Espagne]] et du sud-ouest de la France ?
+Quelle marche militaire, apparue en Espagne dès la fin du XVIIIe siècle, a donné naissance à une danse de salon et à une danse sportive ?
 
 ###### Description
 

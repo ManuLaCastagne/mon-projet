@@ -18,6 +18,11 @@ indice_5 :
   - Ralph
 indice_6 : 
   - Société patriarcale
+auteur:
+  - "[[George Sand]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Roman important de George Sand sur la condition féminine, mais nettement moins présent dans les quiz que ses autrices et œuvres les plus célèbres."
 revue_claude: 2026-12-05
@@ -37,9 +42,3 @@ Quel roman de [[George Sand]], paru en 1832, a pour héroïne une jeune femme co
 [[Indiana]] est un roman emblématique de l'écrivaine [[George Sand]], publié pour la première fois en [[1832]] à [[Paris]]. L'intrigue se déroule en grande partie à [[Île Bourbon]] (aujourd'hui [[La Réunion]]), lieu de naissance de l'héroïne, [[Indiana Delmare]], une jeune femme mariée à un homme plus âgé et tyrannique. 
 
 Fait étonnant, "[[Indiana]]" a été l'un des premiers romans à aborder frontalement la question de l'oppression des femmes dans le mariage au XIXème siècle, ce qui était audacieux pour l'époque. Le succès de ce roman a grandement contribué à établir [[George Sand]] comme une figure de proue de la littérature romantique française.
-
-###### Archives questions
-
-Quel livre publié sous le pseudonyme de [[George Sand]] explore les thèmes de l'amour, de la liberté et de l'émancipation des femmes à travers le destin de l'héroïne [[Indiana]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre est considérée comme le premier roman de [[George Sand]] et a pour titre le prénom d'une héroïne confrontée aux inégalités de genre ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

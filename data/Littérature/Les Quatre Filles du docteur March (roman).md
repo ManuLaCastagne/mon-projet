@@ -42,7 +42,3 @@ Ce roman raconte la vie et les aventures des quatre sœurs [[March]] : [[Meg]], 
 Un fait étonnant est que Louisa May Alcott aurait rédigé la première partie de son roman en seulement quelques mois et qu'il s'est vendu à plus de 2 000 exemplaires en quelques semaines après sa sortie, un record impressionnant pour l'époque. 
 
 Peu de gens savent aussi que le personnage de [[Jo March]] est inspiré par [[Alcott]] elle-même, un détail qui ajoute une dimension autobiographique au récit.
-
-###### Archives questions
-
-Quel livre célèbre pour ses valeurs de famille et d'entraide est inspiré des propres expériences de son auteure Louisa avec ses sœurs dans le [[Massachusetts]] du 19e siècle ? <!-- cm003 remplacée 2026-11-23 -->

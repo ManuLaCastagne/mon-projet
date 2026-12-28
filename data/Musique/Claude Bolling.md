@@ -22,6 +22,12 @@ indice_6 :
   - Les films de Jacques Tati
 questions:
  - Quel pianiste de jazz, compositeur de musique de films, disparu en décembre dernier, est à l'origine de la création des Parisiennes dans les anneés 60 ?
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Musicien français respecté pour le jazz et les musiques de film, mais relativement peu connu et peu rentable pour un généraliste."
 revue_claude: 2026-12-19
@@ -45,7 +51,3 @@ En 1975, il a connu un grand succès avec son album "[[Suite for Flute and Jazz 
 [[Bolling]] a également composé la bande originale pour de nombreux films français, dont "Borsalino" en 1970, un classique du cinéma français, avec [[Jean-Paul Belmondo]] et [[Alain Delon]]. 
 
 Son influence s'étendait bien au-delà des frontières françaises, ayant collaboré avec des artistes américains de renom, ce qui lui a valu une reconnaissance internationale.
-
-###### Archives questions
-
-Quelle personnalité, célèbre pour avoir collaboré avec le flûtiste [[Jean-Pierre Rampal]] sur une suite pour flûte et jazz piano trio en 1975, a vu cet enregistrement rester en tête des charts classiques américains pendant plus de 10 ans ? <!-- cm003 remplacée 2026-11-23 -->

@@ -39,7 +39,3 @@ Quel artiste est connu pour avoir effectué une traversée illégale et pérille
 ###### Description
 
 [[Philippe Petit]], né en 1949, est célèbre pour son exploit audacieux de funambulisme entre les tours du [[World Trade Center]] le 7 août 1974. Cette performance étonnante a été immortalisée dans le film documentaire "[[Man on Wire]]", qui a remporté l'Oscar du meilleur documentaire en 2009. L'épopée de Petit a également inspiré le film dramatique "[[The Walk]]", réalisé par [[Robert Zemeckis]] et sorti en 2015, avec [[Joseph Gordon-Levitt]] dans le rôle titre. Cet événement emblématique et ces adaptations cinématographiques soulignent l'impact durable de Petit's exploit dans l'histoire du cinéma et de la culture populaire.
-
-###### Archives questions
-
-Quel est le titre du documentaire de [[James Marsh]], sorti en 2008, qui relate l'exploit audacieux d'un célèbre funambule français au [[World Trade Center]] en 1974 ? <!-- cm003 remplacée 2026-11-23 -->

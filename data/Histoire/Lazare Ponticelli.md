@@ -20,8 +20,14 @@ indice_6 :
   - centenaire
 questions:
  - Quel centenaire, disparu en mars 2008 à 110 ans, restera dans l'histoire comme le dernier soldat de la grande guerre ayant combattu pour la France?
+nationalite:
+  - "France"
+metier:
+  - "soldat"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Figure mémorielle de la Première Guerre mondiale, assez classique en quiz français mais limitée à quelques repères biographiques."
+revue_claude: 2026-12-26
 ---
 ![Image de Lazare Ponticelli](https://upload.wikimedia.org/wikipedia/commons/1/1f/LazarePonticelli.jpg)
 
@@ -29,7 +35,7 @@ culture_g_justification: "Figure mémorielle de la Première Guerre mondiale, as
 
 Quel était le dernier [[poilu]] survivant de la [[Première Guerre mondiale]], décédé en [[2008]] ? 
 
-Quel homme d'origine [[italienne]] a combattu pour la France pendant la [[Première Guerre mondiale]] et a vécu jusqu'à l'âge de [[110 ans]] ?
+Quel soldat d'origine italienne, dernier poilu, s'éteint en 2008 à l'âge de 110 ans ?
 
 Quel vétéran de la [[Première Guerre mondiale]] a reçu la [[Légion d'honneur]] en [[1996]] pour ses services rendus à la France ?
 

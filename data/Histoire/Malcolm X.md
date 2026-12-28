@@ -22,6 +22,11 @@ indice_6 :
   - Islam et droits des Afro-Américains
 questions:
  - Le 21 février 1965, quel homme politique américain, ancien membre des Black Muslims est assassiné à New York?
+nationalite:
+  - "États-Unis"
+metier:
+  - "militant"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure des droits civiques américains, exploitable par l’histoire, la politique, les discriminations et la religion."
 revue_claude: 2026-12-01
@@ -45,11 +50,3 @@ En 1946, après avoir été arrêté pour cambriolage, il a passé six ans en pr
 Peu de gens savent que [[Malcolm X]] a réussi, en 1964, à parcourir plus de 48 000 km en moins de quatre mois, voyageant à travers l'[[Afrique]] et le [[Moyen-Orient]], ce qui souligne l'ampleur de son influence internationale. 
 
 Malheureusement, il a été assassiné en 1965 à [[New York]], mais son héritage perdure grâce à sa puissante autobiographie et son impact indélébile sur la lutte pour l'égalité.
-
-###### Archives questions
-
-Dans quelle prison au [[Massachusetts]] en 1946 [[Malcolm X]] adopte-t-il les enseignements de la [[Nation of Islam]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom de famille, signifiant la perte de son identité africaine, [[Malcolm X]] a-t-il choisi en quittant son nom de naissance, [[Malcolm Little]], en 1952 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année [[Malcolm X]] a-t-il visité la [[Mecque]] lors d'un pèlerinage qui a profondément modifié ses vues sur la race et l'égalité ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,7 +45,3 @@ Inscrite au patrimoine mondial de l'[[UNESCO]] en 2010, elle se distingue par so
 Un fait étonnant à propos d'[[Albi]] est qu’elle abrite le [[Musée Toulouse-Lautrec]], qui possède la plus grande collection publique des œuvres de cet artiste français, natif de la ville. 
 
 Par ailleurs, [[Albi]] est également réputée pour son lien avec le compositeur [[Jean-Louis Florentz]], dont le talent a été influencé par sa jeunesse passée dans cette ville dès 1947.
-
-###### Archives questions
-
-Quelle ville, située dans le sud-ouest de la [[France]], est connue pour être le lieu de naissance de l'artiste [[Toulouse-Lautrec]] en [[1864]] ? <!-- cm003 remplacée 2026-11-23 -->

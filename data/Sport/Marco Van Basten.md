@@ -43,7 +43,3 @@ Il a marqué l'histoire du football en remportant trois Ballons d'or, en 1988, 1
 Un fait étonnant et peu connu à son sujet est qu'il a marqué un coup franc direct dans une finale de Ligue des Champions, ce qui est extrêmement rare, et l'a fait pour le [[AC Milan]] en 1989. 
 
 Malheureusement, sa carrière a été prématurément arrêtée par une blessure à la cheville en 1995 à l'âge de 30 ans, ce qui a laissé ses fans se demander ce qu'il aurait encore pu accomplir s'il avait pu continuer à jouer.
-
-###### Archives questions
-
-Quel ancien joueur de [[AC Milan]] et de l'[[Ajax Amsterdam]] a mis fin à sa carrière en [[1995]] à seulement 31 ans en raison de blessures récurrentes ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

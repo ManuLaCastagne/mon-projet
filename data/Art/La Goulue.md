@@ -23,6 +23,11 @@ indice_6 :
   - Louise Weber
 questions:
  - En 1893, quelle danseuse du Moulin-Rouge (théâtre) est immortalisée par Toulouse-Lautrec dans un tableau montrant son entrée en scène?
+nationalite:
+  - "France"
+metier:
+  - "danseuse"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "La Goulue est une figure pittoresque du Moulin-Rouge et de Toulouse-Lautrec, mais son usage en quiz reste surtout anecdotique."
 revue_claude: 2026-12-01
@@ -44,9 +49,3 @@ Quelle danseuse figure sur la première affiche de [[Henri de Toulouse-Lautrec]]
 Un fait étonnant à propos de [[La Goulue]] est qu'elle a gagné son surnom pour avoir l'habitude de terminer les boissons des clients tout en dansant. 
 
 Après avoir quitté le [[Moulin Rouge]] en 1895, elle s'est essayée à plusieurs carrières différentes, y compris celle de dompteuse de lions, avant de finir sa vie dans l'anonymat en 1929.
-
-###### Archives questions
-
-Quelle danseuse fut surnommée La Goulue par [[Charles Zidler]] pour son appétit vorace lors des repas pendant les années 1890 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage, incarné par Louise Weber, est devenue célèbre pour sa routine de [[can-can]] endiablée, immortalisée dans les affiches créées par [[Henri de Toulouse-Lautrec]] en 1891 ? <!-- cm003 remplacée 2026-11-23 -->

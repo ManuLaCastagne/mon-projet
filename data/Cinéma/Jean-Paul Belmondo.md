@@ -22,14 +22,19 @@ indice_6 :
   - L'As des As
 questions:
  - Quel acteur, né le 9 avril 1933, est à l'affiche de nombreux films à succès, comme "L'Homme de Rio" ou "L'As des as"?
+nationalite:
+  - "France"
+metier:
+  - "cascadeur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Monument du cinéma populaire français, couvrant Nouvelle Vague, films d’action, cascades, comédies et collaborations majeures."
+revue_claude: 2026-12-27
 ---
 ![Image de Jean-Paul Belmondo](https://upload.wikimedia.org/wikipedia/commons/b/b2/Belmondo_1960.jpg)
 
 ###### Questions
-
-Dans un film sorti en 1981 qui incarne un cascadeur nommé Michel Gerfaut, dans un rôle qui a consolidé sa réputation d'acteur audacieux effectuant ses propres cascades ? <!-- score: 5 -->
 
 En 1960 dans "A bout de souffle" qui incarne le personnage de Michel Poiccard, marquant l'une des icônes de la [[Nouvelle Vague française]] ? <!-- score: 5 -->
 ###### Description

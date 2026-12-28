@@ -14,6 +14,7 @@ indice_5 :
   - Élevage de bovins
 indice_6 : 
   - Propriété terrienne
+revue_claude: 2026-12-27
 ---
 
 ![Image de Estancia](https://upload.wikimedia.org/wikipedia/commons/d/d1/Lake_Estancia_and_Lake_Willard.png)
@@ -23,8 +24,6 @@ indice_6 :
 Quel mot désigne une grande exploitation agricole typique des pays hispanophones d'[[Amérique du Sud]], souvent spécialisée dans l'élevage de bétail, semblable au [[ranch]] nord-américain ?
 
 Quel terme est utilisé pour décrire une vaste propriété en [[Argentine]] souvent associée à des activités économiques liées au bétail ou à l'agriculture?
-
-Comment appelle-t-on, en [[Uruguay]] et au [[Paraguay]], une étendue de terre dans la [[pampa]] qui fonctionne à la fois comme un domaine agricole et un symbole culturel de la région?
 
 ###### Description
 

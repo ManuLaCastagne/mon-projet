@@ -44,9 +44,3 @@ Elle est célèbre pour sa danse des sept voiles, un épisode relaté dans le [[
 Fait étonnant, [[Salomé]] est également mentionnée par l'historien [[Flavius Josèphe]], qui raconte qu'elle a été mariée quatre fois, un détail moins connu de sa vie. 
 
 Elle a ainsi traversé des alliances nuptiales notables durant sa vie, souvent avec des membres influents de la royauté herodienne.
-
-###### Archives questions
-
-Quelle figure biblique est devenue un symbole de séduction depuis le récit fait par [[Flavius Josèphe]] dans son œuvre « [[Antiquités juives]] » publiée en [[93]] ou [[94]] après Jésus-Christ ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage féminin, illustré par [[Oscar Wilde]] dans sa pièce de [[1893]], est connue pour sa danse des sept voiles ? <!-- cm003 remplacée 2026-11-23 -->

@@ -13,6 +13,7 @@ indice_4:
   - Bois pourri
 indice_5: 
 indice_6:
+revue_claude: 2026-12-27
 ---
 ###### Questions
 

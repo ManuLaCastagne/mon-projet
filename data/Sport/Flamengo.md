@@ -7,21 +7,22 @@ tags:
 debut: 1895
 fin: 
 indice_1 : 
-  - Rio de Janeiro
-indice_2 : 
-  - Maracanã
-indice_3 : 
   - Jorge Jesus
-indice_4 : 
-  - Libertadores
-indice_5 : 
+indice_2 : 
   - Zico
-indice_6 : 
+indice_3 : 
   - Rubro-Negro
+indice_4 : 
+  - Maracanã
+indice_5 : 
+  - Libertadores
+indice_6 : 
+  - Rio de Janeiro
 questions:
  - Au Brésil, quel club de football carioca dispute le derby appelé Fla-Flu contre le club de Fluminense?
 culture_g_score: 80
 culture_g_justification: "Grand club brésilien régulièrement interrogé pour ses Libertadores, ses titres mondiaux, Rio et ses joueurs emblématiques."
+revue_claude: 2026-12-26
 ---
 ![Image de Flamengo](https://upload.wikimedia.org/wikipedia/commons/0/09/Museu-do-flamengo-sala-de-trofeus.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Grand club brésilien régulièrement interrogé pour 
 Quel club de football a remporté la [[Copa Libertadores]] en [[1981]] pour la première fois ?
 
 Quelle équipe a battu [[Liverpool]] pour remporter la [[Coupe intercontinentale]] en [[1981]] à [[Tokyo]] ?
-
-Quelle formation brésilienne a gagné la [[Copa Libertadores]] et le [[Championnat du monde des clubs de la FIFA]] en [[2019]] ?
 
 ###### Description
 

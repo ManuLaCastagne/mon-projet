@@ -43,9 +43,3 @@ L'histoire du roman se déroule dans un univers nostalgique et mélancolique, ex
 Peu de gens savent que [[Dominique]] est le seul roman écrit par [[Eugène Fromentin]], qui a ensuite consacré le reste de sa carrière littéraire à des ouvrages d'art et des récits de voyage.
 
 Fait surprenant, malgré sa parution discrète, [[Dominique]] a été salué par [[George Sand]], qui a décrit le roman comme un chef-d'œuvre de la littérature française.
-
-###### Archives questions
-
-Quel roman de [[Dominique]] est considéré comme une œuvre phare du [[romantisme]] français du XIXe siècle et a été salué par [[Marcel Proust]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage littéraire de 1862 se concentre sur les thèmes de l'amitié et de la nostalgie et a été récompensé par l'[[Académie française]] lors de sa publication ? <!-- cm003 archivée 2026-11-23 -->

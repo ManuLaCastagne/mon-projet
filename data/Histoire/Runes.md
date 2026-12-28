@@ -7,29 +7,28 @@ tags:
 annee: 
 deces: 
 indice_1 : 
-  - Alphabet ancien
+  - Écriture magique
 indice_2 : 
-  - Utilisé par les Vikings
+  - Symboles mystérieux
 indice_3 : 
   - Pierres gravées
 indice_4 : 
   - Germaniques
 indice_5 : 
-  - Écriture magique
+  - Utilisé par les Vikings
 indice_6 : 
-  - Symboles mystérieux
+  - Alphabet ancien
 questions:
  - Issu de l'ancien scandinave signifiant "écriture secrète", ce mot désigne les caractères de l'alphabet utilisé dans le Nord.
 culture_g_score: 60
 culture_g_justification: "Système d’écriture associé aux Vikings et aux peuples germaniques, utile en histoire et en archéologie mais assez circonscrit."
+revue_claude: 2026-12-26
 ---
 ![Image de Runes](https://upload.wikimedia.org/wikipedia/commons/6/62/Runic_Square_Font.png)
 
 ###### Questions
 
 Au Moyen Âge, quel système d'écriture a été principalement utilisé par les peuples germaniques, notamment les Vikings, pour inscrire des messages sur des pierres commémoratives ? 
-
-Comment appelle-t-on les symboles gravés dans les années 700 sur la Pierre de [[Rök]] en [[Suède]], réputée comme étant la pierre runique la plus longue du monde ? 
 
 Quel système d'écriture utilisé par les anciens peuples nordiques est mentionné dans le poème anglo-saxon connu sous le nom de [[Poème Runique]] rédigé autour de l'année 1000 ?
 

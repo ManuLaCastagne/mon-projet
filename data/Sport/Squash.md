@@ -22,14 +22,11 @@ questions:
  - Obligeant mes joueurs, après chaque coup, à se replacer sur le T central de mon court, j'ai été affilié...
 culture_g_score: 60
 culture_g_justification: "Sport de raquette connu et identifiable par son terrain fermé, son histoire et ses compétitions, mais moins central que le tennis ou le badminton."
+revue_claude: 2026-12-27
 ---
 ![Image de Squash](https://upload.wikimedia.org/wikipedia/commons/6/69/Cucurbita_2011_G1.jpg)
 
 ###### Questions
-
-Quel sport a été utilisé dans le cadre d'un test par la [[NASA]] en 1992 afin d'évaluer la manière dont les astronautes peuvent interagir dans des environnements confinés ?
-
-Quel jeu de raquette, souvent joué en intérieur, a bénéficié d'une couverture pour la première fois par [[Eurosport]] en 1985, gagnant ainsi en popularité ?
 
 Quel sport a été introduit pour la première fois aux [[Jeux du Commonwealth]] en 1998, se jouant sur un terrain rectangulaire entouré de quatre murs ?
 

@@ -23,6 +23,13 @@ indice_6 :
   - hommage aux maîtres anciens
 questions:
  - Quel artiste colombien, né en 1932, est célèbre pour ses sculptures et ses peintures de personnages aux formes généreuses ?
+nationalite:
+  - "Colombie"
+  - "France"
+metier:
+  - "sculpteur"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Botero est immédiatement identifiable par ses formes volumineuses et permet des questions sur la peinture, la sculpture et l'art latino-américain."
 revue_claude: 2026-12-05
@@ -44,11 +51,3 @@ Un fait étonnant est que sa sculpture monumentale intitulée "Cheval", réalis�
 La signature artistique de [[Botero]] est parfois qualifiée de "boterismo", et elle évoque une critique subtile de la société par le biais de ses formes généreuses et humoristiques. 
 
 En 2005, il a créé une série d'œuvres provocatrices dénonçant les abus dans la prison d'[[Abou Ghraib]], illustrant son engagement pour les droits de l'homme à travers son art.
-
-###### Archives questions
-
-Quel artiste a réalisé la sculpture monumentale intitulée "[[Cheval de Botero]]", installée à Paris, devant le [[Musée d'Orsay]], en 1992 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel artiste colombien, connu pour ses sculptures aux formes arrondies, a créé une série d'œuvres en 2005 inspirées des abus dans la prison d'[[Abou Ghraib]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre et sculpteur célèbre pour ses personnages aux proportions exagérément larges et voluptueuses est né à [[Medellín]], en [[Colombie]], en 1932 ? <!-- cm003 remplacée 2026-11-23 -->

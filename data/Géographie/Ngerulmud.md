@@ -21,8 +21,12 @@ indice_5 :
   - Palais Présidentiel
 indice_6 : 
   - Édifices gouvernementaux modernes
+pays:
+  - "Palaos"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Capitale très obscure des Palaos, principalement interrogée comme curiosité parmi les capitales les moins peuplées du monde."
+revue_claude: 2026-12-28
 ---
 ![Image de Ngerulmud](https://upload.wikimedia.org/wikipedia/commons/0/08/Flag_at_Melekeok%2C_Palau.jpg)
 
@@ -30,10 +34,6 @@ culture_g_justification: "Capitale très obscure des Palaos, principalement inte
 ###### Questions
 
 Quelle est la capitale de [[Palaos]] depuis 2006, un lieu-dit situé dans la ville de [[Melekeok]] ?
-
-Quelle ville détient le titre de la plus petite capitale nationale en termes de population recensée en 2006 ? 
-
-Quelle capitale mondiale a été construite au début des années 2000 spécifiquement pour remplacer [[Koror]] ?
 
 ###### Description
 

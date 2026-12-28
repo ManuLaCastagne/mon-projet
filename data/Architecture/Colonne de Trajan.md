@@ -43,11 +43,3 @@ Mesurant environ 30 mètres de haut, elle est ornée d'une frise en spirale de p
 Fait étonnant, peu connu : la colonne a servi de tombeau à [[Trajan]], un cas unique pour un empereur romain, puisque ses cendres ont été placées à sa base après sa mort en [[117 ap. J.-C.]] 
 
 En 1588, sous le pontificat de [[Sixte V]], une statue de [[Saint Pierre]] a remplacé celle de [[Trajan]] au sommet de la colonne, soulignant l'évolution des symboles au cours des siècles.
-
-###### Archives questions
-
-Quelle structure commémorative romaine, inaugurée en [[113 ap. J.-C.]], a été érigée pour célébrer la victoire de l'empereur [[Trajan]] dans les guerres daciques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument de [[Rome]] est célèbre pour sa frise en spirale détaillée représentant les campagnes militaires de [[Trajan]], et fut achevé en [[113 ap. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel chef-d'œuvre architectural, situé dans le forum de [[Trajan]] et mesurant environ 30 mètres de haut, sert également de tombeau à l'empereur romain qui l'a commandé ? <!-- score: 9 --> <!-- cm003 archivée 2026-11-23 -->

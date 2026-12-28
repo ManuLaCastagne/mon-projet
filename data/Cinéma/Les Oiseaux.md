@@ -18,6 +18,11 @@ indice_5 :
   - 1963
 indice_6 : 
   - thriller aviaire
+realisateur:
+  - "[[Alfred Hitchcock]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grand classique d’Hitchcock, fréquemment interrogé par son réalisateur, Tippi Hedren, Daphne du Maurier et son intrigue fantastique."
 revue_claude: 2026-12-14

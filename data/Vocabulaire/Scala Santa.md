@@ -14,6 +14,7 @@ indice_5 :
   - Escaliers
 indice_6 : 
   - Indulgence
+revue_claude: 2026-12-27
 ---
 
 ![Image de Scala Santa](https://upload.wikimedia.org/wikipedia/commons/4/4a/Forchtenstein_-_Scala_Santa_%2802%29.jpg)
@@ -22,7 +23,7 @@ indice_6 :
 
 Quel est l'escalier situé à Rome, réputé pour avoir 28 marches venant prétendument du palais de [[Ponce Pilate]] à Jérusalem, associées à la montée de [[Jésus-Christ]] lors de sa Passion ?
 
-Quel escalier, que l'on peut escalader uniquement à genoux en signe de pénitence, se trouve à proximité de la basilique [[Saint-Jean-de-Latran]] [[Latran]] ?
+Quel escalier proche de la basilique [[Saint-Jean-de-Latran]] ne se gravit qu'à genoux, en signe de pénitence ?
 
 Quel est le nom de l'escalier sacré qui, selon la tradition chrétienne, a été apporté à Rome par [[Sainte Hélène]] et est considéré comme un point de pèlerinage important ?
 

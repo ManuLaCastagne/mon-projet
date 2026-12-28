@@ -20,6 +20,7 @@ questions:
  - Quelle divinité grecque, fils de Cronos et de Rhéa, est le père d'Apollon?
 culture_g_score: 80
 culture_g_justification: "Jupiter est le principal dieu romain et l’équivalent de Zeus, ce qui le rend fréquent dans les questions de mythologie et de religion antique."
+revue_claude: 2026-12-27
 ---
 ![Image de Jupiter](https://upload.wikimedia.org/wikipedia/commons/7/75/Portrait_of_Jupiter_from_Cassini.jpg)
 
@@ -27,9 +28,9 @@ culture_g_justification: "Jupiter est le principal dieu romain et l’équivalen
 
 Quel est le nom du roi des dieux dans la [[mythologie romaine]], fréquemment associé à la foudre et au tonnerre, qui correspond au dieu grec [[Zeus]] ? <!-- score: 6 -->
 
-Quel astre massif du système solaire a été nommé d'après la divinité romaine associée à la lumière, aux éclairs, et qui a été vénéré dès le VIIIe siècle av. J.-C. ?
+Quelle planète, la plus massive du système solaire, porte le nom du roi des dieux romains ?
 
-Quel dieu romain, équivalent du grec [[Zeus]], est né de [[Saturne]] et [[Ops]], et a une statue colossale érigée dans le temple éponyme sur le [[Capitole (Rome)]] en 509 av. J.-C. ? <!-- score: 4 -->
+Quel dieu romain, équivalent de Zeus, recevait un culte au temple du Capitole, dédié en 509 av. J.-C. ?
 
 ###### Description
 

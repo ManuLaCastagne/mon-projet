@@ -25,6 +25,7 @@ questions:
  - Depuis 1976, quel duo d'artistes contemporains français, influencé par le pop art et le style kitsch, mélange photographie et de peinture ?
 culture_g_score: 47
 culture_g_justification: "Le duo Pierre et Gilles possède une signature visuelle identifiable, mais reste une référence contemporaine assez spécialisée."
+revue_claude: 2026-12-23
 ---
 ![Image de Pierre et Gilles](https://upload.wikimedia.org/wikipedia/commons/6/62/Pierre_et_Gilles_%C3%A0_Perpignan_dans_le_cadre_du_FILAF_2018.jpg)
 
@@ -32,9 +33,9 @@ culture_g_justification: "Le duo Pierre et Gilles possède une signature visuell
 
 Quel duo d'artistes français a commencé à collaborer en 1976, mêlant photographie et peinture pour créer des œuvres visuellement distinctes ?
 
-Quel couple d'artistes est connu pour ses portraits artistiques influencés par la culture populaire et la mythologie, souvent exposés lors de leurs premières expositions à [[Paris]] dans les années 1980 ?
+Quel duo d'artistes organise en 1983 sa première exposition personnelle à la galerie Texbraun, à Paris ?
 
-Quel duo utilise un style unique combinant imagerie kitsch et iconographie religieuse, les plaçant à la croisée de l'art classique et contemporain depuis les années 1990 ?
+Quel duo d'artistes doit en partie ses sujets religieux au frère de l'un d'eux, moine jardinier au monastère de Ganagobie ?
 
 ###### Description
 

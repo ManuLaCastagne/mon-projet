@@ -36,14 +36,6 @@ Quel dieu marin primitif, surnommé le « Vieillard de la mer », est l'époux d
 
 Il est le fils de [[Pontos]] et de [[Gaïa]] et est surtout connu pour être le père des [[Néréides]], un groupe de cinquante nymphes de la mer, dont les plus célèbres incluent [[Thétis]] et [[Amphitrite]]. 
 
-Un fait surprenant concernant [[Nérée]] est qu'il est également reconnu pour posséder le don de prophétie, un pouvoir qu’il partage avec quelques autres créatures mythiques comme le [[Triton]] et qui était extrêmement rare pour les divinités de la mer. 
+Un fait surprenant concernant [[Nérée]] est qu'il est également reconnu pour posséder le don de prophétie, un pouvoir qu’il partage avec quelques autres créatures mythiques comme le [[Triton (mythologie)|Triton]] et qui était extrêmement rare pour les divinités de la mer. 
 
 Bien que peu mentionné en dehors des anciennes épopées, [[Nérée]] incarne une figure paternaliste et sereine, contrastant avec les représentations plus belliqueuses et capricieuses de son homologue romain, [[Neptune]].
-
-###### Archives questions
-
-Dans quel ouvrage du poète grec [[Hésiode]], écrit au VIIIe siècle av. J.-C., trouve-t-on les premières mentions de [[Nérée]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel ancien [[dieu marin grec]], connu pour sa capacité à changer de forme et sa sagesse prophétique, est le père des [[Néréides]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de la [[mythologie grecque]], décrit par [[Hésiode]] dans la [[Théogonie]], est souvent nommé le "Vieil Homme de la Mer" ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,6 +20,12 @@ indice_6 :
   - A travaillé pour I-Télé
 questions:
  - Quelle ancienne présentatrice de l'émission "L'effet papillon" a fait ses débuts en 1995 sur une chaîne...
+nationalite:
+  - "France"
+metier:
+  - "présentatrice"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Journaliste connue principalement des amateurs de Canal+, avec une présence limitée dans les questions généralistes."
 revue_claude: 2026-12-22
@@ -43,11 +49,3 @@ Elle commence sa carrière en 1991 chez [[Canal+]] en tant que rédactrice et pr
 Un fait étonnant à propos de [[Daphné Roulier]] est qu'elle a été l'animatrice du programme culturel "L'Hebdo Cinéma" dès 2003 et a continué d'y travailler jusqu'en 2011, ce qui représente l'un des records de longévité pour un magazine culturel sur [[Canal+]]. 
 
 Elle est mariée depuis 2004 au producteur [[Antoine de Caunes]], célèbre lui-même pour ses nombreuses collaborations sur la même chaîne.
-
-###### Archives questions
-
-Quelle journaliste a rejoint [[Canal+]] en [[1997]] pour animer l'émission [[Nulle Part Ailleurs]] en remplacement d'[[Isabelle Giordano]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a co-présenté le [[Concert pour la Tolérance]] diffusé sur [[M6]] en [[2007]] aux côtés de [[Nagui]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle animatrice a été à la tête de l'émission culturelle [[L'Effet Papillon]] sur [[Canal+]] à partir de [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->

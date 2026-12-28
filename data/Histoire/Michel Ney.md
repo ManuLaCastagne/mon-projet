@@ -20,6 +20,11 @@ indice_6 :
   - proche de Napoléon Bonaparte
 questions:
  - Qui était surnommé "le brave des braves" en 1815 parce qu'il ne voulait pas qu'on bande ses yeux pendant son exécution ?
+nationalite:
+  - "France"
+metier:
+  - "officier"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Maréchal emblématique de Napoléon, régulièrement associé à la retraite de Russie, Waterloo et son exécution."
 revue_claude: 2026-12-11
@@ -44,9 +49,3 @@ Il est célèbre pour sa participation cruciale à des batailles décisives tell
 Un fait étonnant à son sujet est que [[Michel Ney]] reste l'une des rares personnes de son rang à avoir été reconnu coupable de trahison, ce qui le conduisit à être exécuté par un peloton d'exécution le 7 décembre 1815, qui eut lieu à [[Paris]], au jardin du [[Luxembourg]]. 
 
 Malgré sa fin tragique, sa bravoure légendaire a perduré dans l'histoire et est souvent évoquée comme un exemple de courage militaire.
-
-###### Archives questions
-
-Quel officier de [[l'Armée]] est connu pour avoir commandé l'arrière-garde lors de la retraite tragique de [[Russie]] en [[1812]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'ancien maréchal de France qui a été réhabilité en [[1886]] après une controverse sur les circonstances de sa mort ? <!-- cm003 remplacée 2026-11-23 -->

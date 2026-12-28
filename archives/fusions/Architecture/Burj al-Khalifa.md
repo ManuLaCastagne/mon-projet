@@ -43,9 +43,3 @@ Il a été inauguré en 2010 après six années de construction marquées par de
 Fait étonnant : la tour accueille l'ascenseur de service le plus rapide au monde, atteignant une vitesse de 64 km/h, soit environ 17 mètres par seconde. 
 
 Le projet a été conçu par l'architecte [[Adrian Smith]], qui faisait partie de la firme d'architecture [[Skidmore, Owings & Merrill]], également connue pour avoir conçu de nombreux gratte-ciel emblématiques dans le monde.
-
-###### Archives questions
-
-Dans quelle ville des [[Émirats arabes unis]] se trouve le [[Burj al-Khalifa]], la structure artificielle la plus haute de la planète ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre édifice a été conçu par l'architecte [[Adrian Smith]] et est situé à [[Dubaï]], mesurant 829,8 mètres lorsqu'on inclut son antenne ? <!-- cm003 archivée 2026-11-23 -->

@@ -22,12 +22,13 @@ questions:
  - Quelle station de sports d'hiver organise les championnats du monde de ski alpin sur les massifs savoyards de Solaise et Bellevarde ?
 culture_g_score: 60
 culture_g_justification: "Station française majeure du ski alpin, utile pour des questions de géographie et de compétitions, mais à portée limitée."
+revue_claude: 2026-12-27
 ---
 ![Image de Val-d'Isère](https://upload.wikimedia.org/wikipedia/commons/e/e8/RGA_231.JPG)
 
 ###### Questions
 
-Quel village alpin a accueilli des épreuves de ski lors des [[Jeux olympiques d'hiver]] de [[1992]] ?
+Quelle station accueille les épreuves masculines de ski alpin des Jeux d'Albertville en 1992 ?
 
 Quel endroit a été rendu célèbre par la [[Critérium de la première neige]], une compétition de ski alpin de la [[Coupe du Monde FIS]] qui commence souvent la saison en [[Europe]] ?
 

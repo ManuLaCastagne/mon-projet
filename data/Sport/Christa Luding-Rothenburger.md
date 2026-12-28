@@ -21,6 +21,7 @@ indice_6:
   - originaire d'Allemagne de l'Est
 culture_g_score: 44
 culture_g_justification: "Son exploit unique aux Jeux d'été et d'hiver la rend mémorable, mais le sujet reste ponctuel et spécialisé."
+revue_claude: 2026-12-27
 ---
 ![Image de Christa Luding-Rothenburger](https://upload.wikimedia.org/wikipedia/commons/9/9d/Christa_Rothenburger_%28cropped%29v2.JPG)
 
@@ -30,7 +31,7 @@ Quelle athlète allemande a remporté des médailles olympiques à la fois aux [
 
 Qui est la première et unique personne à avoir remporté des médailles olympiques aux [[Jeux olympiques d'hiver et d'été]] la même année en 1988 ? 
 
-Quel sportif a marqué l'histoire en oscillant entre deux disciplines lors des jeux olympiques de 1988, décrochant l'argent en [[cyclisme sur piste]] et l'or en [[patinage de vitesse]] ?
+Quelle patineuse de vitesse a décroché son second titre olympique à [[Calgary 1988]], avant une médaille d'argent en cyclisme sur piste à [[Séoul]] la même année ?
 
 ###### Description
 

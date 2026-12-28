@@ -39,11 +39,3 @@ Elle est souvent représentée comme une jeune femme portant une coupe, car son 
 Un fait étonnant peu connu est que [[Hébé]] a épousé le célèbre héros [[Héraclès]] (Hercule pour les Romains) après que ce dernier ait obtenu sa place parmi les dieux, ce qui symbolise le mariage entre la jeunesse et le courage immortel aux alentours de 1280 avant J.-C. selon les récits mythologiques. 
 
 Dans l'art, elle a notamment inspiré le peintre [[Antonio Canova]], qui a réalisé une célèbre sculpture d'elle en 1800, mettant en lumière son influence durable sur la culture et l'art européens.
-
-###### Archives questions
-
-Quel rôle [[Hébé]] jouait-elle lors des banquets des dieux sur le [[Mont Olympe]] avant d'être remplacée par [[Ganymède]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle sculpture de [[Antonio Canova]] datant de [[1800-1805]], la déesse [[Hébé]] est-elle représentée en train de tenir une coupe et une cruche ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle déesse assure la fonction de [[Cupsidon]], c’est-à-dire celle qui sert le [[nectar]] aux dieux, dans la [[mythologie grecque]] ? <!-- cm003 remplacée 2026-11-23 -->

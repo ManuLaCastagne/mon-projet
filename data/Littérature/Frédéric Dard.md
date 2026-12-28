@@ -20,6 +20,12 @@ indice_5:
   - 173 volumes
 indice_6:
   - humour noir
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur français très prolifique, surtout connu par le pseudonyme San-Antonio et une importante tradition de romans populaires."
 revue_claude: 2026-12-05
@@ -45,11 +51,3 @@ Au cours de sa carrière, [[Dard]] a écrit environ 300 livres, montrant une inc
 Un fait peu connu est que [[Frédéric Dard]] a aussi utilisé plus d'une vingtaine de pseudonymes pour signer certains de ses écrits, notamment pour diversifier son style et ses genres littéraires.
 
 L'année 1949 est notamment marquante dans sa carrière, car c'est alors qu'il publie le premier roman de la série [[San-Antonio]], intitulé "Réglez-lui son compte !", amorçant une saga qui connaîtra un succès phénoménal.
-
-###### Archives questions
-
-Qui est l'écrivain dont le véritable nom est [[Frédéric Charles Antoine Dard]], né le 29 juin 1921 à [[Bourgoin-Jallieu]], et qui a vendu plus de 200 millions de livres de son vivant? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur français, également connu pour avoir utilisé le pseudonyme [[San-Antonio]], ont signé plus de 175 romans dans la série portant le même nom et est reconnu pour son style inimitable de 1949 à 2001? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, également connu pour ses talents de dramaturge et scénariste, a remporté le [[Prix du Quai des Orfèvres]] en 1957 avec son roman [[Le Bourreau pleure]]? <!-- cm003 archivée 2026-11-23 -->

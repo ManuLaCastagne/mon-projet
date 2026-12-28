@@ -22,16 +22,13 @@ questions:
  - Ayant pour principale méthode d'investigation l'étude du spectre électromagnétique, je suis associée à des scientifiques comme Stephen Hawking et Hubert Reeves.
 culture_g_score: 75
 culture_g_justification: "Domaine très transversal de l’espace, reliant étoiles, relativité, cosmologie, trous noirs et grands savants."
+revue_claude: 2026-12-27
 ---
 ![Image de Astrophysique](https://upload.wikimedia.org/wikipedia/commons/1/16/Nord_america.jpg)
 
 ###### Questions
 
 Quel domaine scientifique a été révolutionné par la publication de la théorie de la relativité générale d'[[Albert Einstein]] en [[1915]] ?
-
-Dans quel champ scientifique musulman le savant islamique [[Ibn al-Haytham]] a-t-il contribué par ses travaux précurseurs sur l'optique et la lumière au 11ème siècle ?
-
-Quel domaine a été marqué par la découverte des [[trous noirs]] par [[Stephen Hawking]] et d'autres chercheurs dans les années [[1970]] ? <!-- score: 4 -->
 
 ###### Description
 

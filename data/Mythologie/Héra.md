@@ -20,16 +20,13 @@ questions:
  - Quelle déesse, fille de Cronos et de Rhéa, a été suspendue au-dessus des nuages par son mari, Zeus, qui lui a lié les mains et les pieds?
 culture_g_score: 72
 culture_g_justification: "Reine des dieux et épouse de Zeus, Héra revient dans les récits olympiens, la guerre de Troie et les mythes de jalousie divine."
+revue_claude: 2026-12-27
 ---
 ![Image de Héra](https://upload.wikimedia.org/wikipedia/commons/6/68/Hera_spacecraft_design.jpg)
 
 ###### Questions
 
-Quel est le nom de la déesse qui a pris la forme d'une vache en 1957 selon la bande dessinée [[Asterix et les Goths]] ?
-
-Quelle déesse de l'[[Olympe]] a été nourrie aux orteils par la nymphe [[Amalthea]] selon les recherches archéologiques du [[sanctuaire d'Argos]] découvert en 1897 ? <!-- score: 6 -->
-
-Qui est l'épouse de [[Zeus]] qui aurait lancé des tempêtes sur les [[Argonautes]] selon les récits retrouvés dans un parchemin de l'[[Euphorion de Chalcis]] ?
+Quelle déesse, épouse de Zeus, persécuta Héraclès dès sa naissance ?
 
 ###### Description
 

@@ -20,16 +20,13 @@ indice_6 :
   - Œuf au plat
 culture_g_score: 27
 culture_g_justification: "Dénomination culinaire spécialisée désignant une variante d'œuf sur le plat aux possibilités de questionnement limitées."
+revue_claude: 2026-12-27
 ---
 ![Image de Oeuf miroir]()
 
 ###### Questions
 
-Dans la cuisine de [[Gastronomie]], quelle appellation utilise-t-on pour désigner un [[œuf]] cuit sans retourner avec le jaune légèrement cuit ?  
-
-Quel type de cuisson des [[œufs]] est populaire dans la [[cuisine américaine]] depuis le début du XXe siècle et souvent associé aux petits-déjeuners composés ?  
-
-Comment appelle-t-on un [[œuf sur le plat]] cuit à basse température, où le blanc est juste pris et le jaune reste liquide, selon une technique décrite dans des ouvrages culinaires de [[1934]] ?
+Comment appelle-t-on un œuf sur le plat dont le jaune est voilé d'une fine pellicule de blanc cuit ?
 
 ###### Description
 

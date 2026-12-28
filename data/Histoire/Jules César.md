@@ -18,6 +18,11 @@ indice_5 :
   - assassinat aux ides de mars
 indice_6 : 
   - dictateur perpétuel
+nationalite:
+  - "Rome antique"
+metier:
+  - "militaire"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Jules César est un pilier absolu des quiz, couvrant Rome, la République, la Gaule, le calendrier, la littérature, la guerre et l’assassinat politique."
 revue_claude: 2026-12-17
@@ -42,7 +47,3 @@ En 49 av. J.-C., lors du passage du [[Rubicon]], une petite rivière du nord de 
 Fait étonnant, en 46 av. J.-C., [[Jules César]] introduisit le calendrier julien, corrigeant le calendrier romain antérieur; ce système resta en vigueur en Europe jusqu'à l'introduction du calendrier grégorien en 1582.
 
 Il fut assassiné en 44 av. J.-C. par des membres du [[Sénat romain]], dont [[Marcus Junius Brutus]], le 15 mars, journée connue sous le nom des Ides de Mars.
-
-###### Archives questions
-
-Quel personnage historique est l'auteur de l'œuvre célèbre "Commentaires sur la [[Guerre des Gaules]]", écrite en [[latin]] au [[Ier siècle av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

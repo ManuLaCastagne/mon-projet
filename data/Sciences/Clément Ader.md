@@ -18,6 +18,12 @@ indice_5:
   - Ingénieur français
 indice_6:
   - Pionnier aéronautique
+nationalite:
+  - "France"
+metier:
+  - "ingénieur"
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Clément Ader est un pionnier important de l’aviation française, utile pour plusieurs questions historiques et technologiques."
 ---

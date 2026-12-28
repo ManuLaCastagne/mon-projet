@@ -22,14 +22,13 @@ questions:
  - Quelle jeune esclave chrétienne fut livrée aux bêtes à Lyon, a connu ce sort en 177 en même temps que Saint-Pothin ?
 culture_g_score: 48
 culture_g_justification: "Martyre célèbre surtout à Lyon, Sainte-Blandine demeure une référence chrétienne régionale et historiquement assez étroite."
+revue_claude: 2026-12-27
 ---
 ![Image de Sainte-Blandine](https://upload.wikimedia.org/wikipedia/commons/a/a0/Sainte-Blandine-de-Rimouski.jpg)
 
 ###### Questions
 
 Quel est le nom de la sainte chrétienne martyrisée en [[177]] à [[Lyon]] durant les persécutions de [[Marc Aurèle]] ?
-
-Quel nom porte la basilique située à [[Lyon]], construite en 1853 et dédiée à une martyre chrétienne de la fin du IIe siècle ?
 
 Qui est la patronne des servantes et des jeunes filles, ayant subi le martyre dans l'arène sous l'Empire romain ?
 

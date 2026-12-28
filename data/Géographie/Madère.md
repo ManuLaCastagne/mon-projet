@@ -21,6 +21,9 @@ indice_5:
   - célèbre pour ses vins
 indice_6:
   - montagnes et forêts verdoyantes
+pays:
+  - "Portugal"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: Archipel connu pour Cristiano Ronaldo, Funchal, le vin, les fleurs et les découvertes portugaises, avec une fréquence quiz bonne mais ciblée.
 revue_claude: 2026-12-18
@@ -52,17 +55,3 @@ La capitale, [[Funchal]], est située sur la plus grande île de l'archipel, ég
 Un fait étonnant sur [[Madère]] est qu'elle est l'une des régions viticoles les plus anciennes au monde, avec le vin de [[Madère]] qui aurait obtenu son goût distinct grâce au long voyage par mer au XVIIe siècle. 
 
 Un record remarquable de l'archipel est la tour connue sous le nom de [[Cabo Girão]], qui est l'une des plus hautes falaises maritimes d'Europe, culminant à 589 mètres au-dessus du niveau de la mer.
-
-###### Archives questions
-
-Dans quel territoire autonome du [[Portugal]] a été établie la première ligne de téléphérique en 1999, reliant [[Funchal]] à [[Monte]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel de l'[[océan Atlantique]] est reconnu comme étant le lieu de naissance du célèbre [[Football]]eur [[Cristiano Ronaldo]] en 1985 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel, connu pour ses festivals de [[fleurs]] et son [[vin fortifié]], a été découvert par les navigateurs portugais en 1419 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel est situé à 100 km au nord des Canaries ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle île appartenant au Portugal et ayant [[Funchal]] pour capitale a laissé son nom à un vin et à une sauce ? <!-- cm003 remplacée 2026-11-23 -->
-
-De quel archipel portugais de l'[[Atlantique]] situé au large des côtes marocaines, la ville de [[Funchal]] en est la capitale ? <!-- fusion 2026-12-22 : reprise de « Madère », écartée à la main -->

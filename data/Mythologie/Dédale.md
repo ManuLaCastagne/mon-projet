@@ -41,9 +41,3 @@ Il est connu pour avoir conçu le célèbre [[Labyrinthe de Crète]] sur ordre d
 Un fait étonnant est que [[Dédale]] est également crédité de l'invention de la voile, un progrès qui aurait révolutionné la navigation en Méditerranée aux alentours du deuxième millénaire avant notre ère. 
 
 Enfin, son histoire est intimement liée à celle de son fils [[Icare]], avec qui il parvint à s'évader du labyrinthe, bien que [[Icare]] ait trouvé la mort en volant trop près du soleil, une leçon dramatique sur les dangers de l'hubris.
-
-###### Archives questions
-
-Quel personnage mythologique, père de [[Icare]], est connu pour avoir fabriqué des ailes en cire et en plumes dans un récit attribué à [[Ovide]] datant du Ier siècle avant [[Jésus]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a conçu le plan pour faire échapper le roi [[Minos]] de [[Crète]] en construisant une vache en bois décrite dans la première pièce de théâtre de [[Sophocle]] datant de 493 avant notre ère ? <!-- cm003 remplacée 2026-11-23 -->

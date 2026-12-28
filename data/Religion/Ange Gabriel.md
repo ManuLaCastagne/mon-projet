@@ -20,6 +20,7 @@ indice_6 :
   - Marie
 culture_g_score: 100
 culture_g_justification: "Gabriel est une figure religieuse universelle reliant christianisme, islam, judaïsme, Annonciation et révélation coranique."
+revue_claude: 2026-12-27
 ---
 ![Image de Ange Gabriel](https://upload.wikimedia.org/wikipedia/commons/6/68/Ange_Jacques_Gabriel_door_Jean-Baptiste_Greuze_Louvre.jpg)
 
@@ -29,9 +30,7 @@ Quel être céleste annonce la naissance de [[Jésus]] à [[Marie]] selon l'[[É
 
 Quel messager divin apparaît au prophète [[Mahomet]] lors de la révélation du [[Coran]] sur le [[mont Hira]] entre les années [[610]] et [[632 ]] ?
 
-Quel archange est fêté par l'[[Église]]
-
-[[catholique]] le [[29 septembre]], partageant cette date avec [[Michel]] et [[Raphaël]] ?
+Quel archange l'[[Église catholique]] fête-t-elle le 29 septembre, avec Michel et Raphaël ?
 
 ###### Description
 

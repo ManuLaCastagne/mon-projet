@@ -45,11 +45,3 @@ Dans ses romans, notamment "Crash" publié en 1973, Ballard explore l'obsession 
 Un fait étonnant à son sujet est sa nomination au prix Booker Prize en 1984 pour son livre semi-autobiographique "[[Empire of the Sun]]", basé sur son expérience dans un camp de prisonniers japonais durant la [[Seconde Guerre mondiale]].
 
 [[James Graham Ballard]] est également l'auteur du mot "ballardien", qui est utilisé pour décrire une situation dystopique de déshumanisation technologique, soulignant son impact durable sur la culture et la langue.
-
-###### Archives questions
-
-Quel auteur anglais connu pour des récits de science-fiction tels que [[Crash]] et [[L'Empire du Soleil]] est né en 1930 à [[Shanghai]], en [[Chine]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a vu son roman [[Crash]], publié en 1973, adapté au cinéma par [[David Cronenberg]] en 1996 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a été interné dans un camp japonais pendant la [[Seconde Guerre mondiale]], une expérience qui a inspiré son roman [[L'Empire du Soleil]], publié en 1984 ? <!-- cm003 remplacée 2026-11-23 -->

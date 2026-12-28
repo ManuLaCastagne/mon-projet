@@ -14,6 +14,7 @@ indice_5 :
   - Infection bactérienne
 indice_6 : 
   - Maladies sexuellement transmissibles
+revue_claude: 2026-12-27
 ---
 
 ![Image de Tréponème](https://upload.wikimedia.org/wikipedia/commons/1/16/TreponemaPallidum.jpg)
@@ -23,8 +24,6 @@ indice_6 :
 Quel est le nom du genre de bactéries, responsable de la maladie [[syphilis]], découvert par [[Fritz Schaudinn]] et [[Erich Hoffmann]] ?
 
 Quel type de spirochète, un genre de bactéries hélicoïdales, inclut l'agent pathogène de la [[syphilis]] ?
-
-Quel terme scientifique désigne le type de bactéries, tel le [[Tréponema pallidum]], qui peut cibler les humains et transmettre la [[syphilis]] ?
 
 ###### Description
 

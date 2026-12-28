@@ -17,16 +17,13 @@ questions:
  - A quelle classe de mollusques, comptant...
 culture_g_score: 52
 culture_g_justification: "Les gastéropodes regroupent des animaux familiers comme les escargots et les limaces, mais le terme scientifique reste modérément fréquent."
+revue_claude: 2026-12-26
 ---
 ![Image de Gastéropodes](https://upload.wikimedia.org/wikipedia/commons/7/77/Mollusques_%28c%C3%A9phalopodes%2C_gast%C3%A9ropodes%29_%28IA_mollusquescpha00gran%29.pdf)
 
 ###### Questions
 
-Quel type d'animaux a été utilisé pour étudier l'effet des drogues sur le cerveau dans les recherches du [[National Institute on Drug Abuse]] dans les années [[1970]] ?
-
-Quel groupe d'animaux possède une espèce capable de produire une substance capable de résoudre le [[code ADN]] des soldats disparus pendant la [[Second Guerre mondiale]] ?
-
-Quel embranchement animal comprend des créatures capables de supporter des radiations élevées, une découverte faite par les [[scientifiques]] de l'[[Institut de radioprotection et de sûreté nucléaire]] en [[2010]] ?
+Quelle classe de mollusques, dont le nom signifie « ventre-pied », réunit entre autres les escargots et les limaces ?
 
 ###### Description
 

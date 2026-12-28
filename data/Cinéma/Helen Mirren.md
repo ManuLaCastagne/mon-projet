@@ -13,17 +13,28 @@ indice_1 :
 indice_2 : 
   - rôle de la reine Elizabeth II
 indice_3 : 
-  - actrice britannique
+  - "Prix d'interprétation Cannes 1984 (Cal)"
+indice_3_archive_cm102:
+  - "actrice britannique"
 indice_4 : 
-  - biographie nommée à plusieurs reprises aux Oscars
+  - "Jane Tennison dans Suspect numéro 1"
+indice_4_archive_cm102:
+  - "biographie nommée à plusieurs reprises aux Oscars"
 indice_5 : 
   - film The Last Station
 indice_6 : 
   - carrière débutée dans les années 1960
 questions:
  - En 2007, quelle actrice britannique a été récompensée d'un Oscar pour son interprétation de la reine Elisabeth II dans "The Queen"?
+nationalite:
+  - "Royaume-Uni"
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Actrice britannique majeure, liée à The Queen, aux Oscars, à la monarchie britannique et à une longue carrière théâtrale et cinématographique."
+revue_claude: 2026-12-27
 ---
 
 

@@ -22,18 +22,25 @@ indice_6 :
   - Dancing in the Dark
 questions:
  - En octobre 2020, quel chanteur américain surnommé The Boss a sorti l'album "Letter to you". Un petit extrait du dernier album ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Grande figure du rock américain, très rentable grâce à ses albums, ses chansons, ses récompenses et son engagement social."
+revue_claude: 2026-12-28
 ---
 ![Image de Bruce Springsteen](https://upload.wikimedia.org/wikipedia/commons/3/3b/Bruce_Springsteen_-_Roskilde_Festival_2012.jpg)
 
 ###### Questions
 
-Quel artiste américain a gagné un [[Academy Award]] pour la chanson "[[Streets of Philadelphia]]" en 1994 ?
+Quel chanteur américain remporte en 1994 l'Oscar de la meilleure chanson originale pour « [[Streets of Philadelphia]] » ?
 
-Quel chanteur surnommé "The Boss" a vendu plus de 150 millions d'albums dans le monde ?
+Quel chanteur surnommé « The Boss » perce en 1975 avec l'album « [[Born to Run]] » ?
 
-Quel artiste a donné un concert mémorable au [[Super Bowl]] en 2009 ?
+Quel chanteur assure avec le [[E Street Band]] le spectacle de la mi-temps du [[Super Bowl]], le 1er février 2009 ?
 
 ###### Description
 

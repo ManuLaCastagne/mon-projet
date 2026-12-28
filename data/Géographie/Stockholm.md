@@ -11,19 +11,23 @@ tags:
   - Comté_de_Stockholm
 
 indice_1 : 
-  - Suède
-indice_2 : 
   - archipel
-indice_3 : 
-  - prix Nobel
-indice_4 : 
+indice_2 : 
   - Gamla Stan
-indice_5 : 
-  - ABBA
-indice_6 : 
+indice_3 : 
   - Scandinavie
+indice_4 : 
+  - ABBA
+indice_5 : 
+  - prix Nobel
+indice_6 : 
+  - Suède
+pays:
+  - "Suède"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Capitale très connue, associée aux prix Nobel, aux Jeux olympiques, à la Suède et à de nombreux repères culturels."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Stockholm](https://upload.wikimedia.org/wikipedia/commons/9/99/Stockholm_August_2020_-_Kastellet%2C_Vasa_Museum%2C_and_Nordic_Museum.jpg)
@@ -31,11 +35,11 @@ culture_g_justification: "Capitale très connue, associée aux prix Nobel, aux J
 ![[Carte_Stockholm.png]]
 ###### Questions
 
-Quelle ville a accueilli les [[Jeux olympiques]] d'été de 1912 où furent introduites pour la première fois des épreuves de nage sur de longues distances ?
+Quelle ville a accueilli en 1912 les [[Jeux Olympiques|Jeux olympiques]] d'été où [[Jim Thorpe]] remporta le pentathlon et le décathlon ?
 
 Quelle ville est associée au syndrome psychologique identifié pour la première fois en 1973 lors d'une prise d'otages dans une banque ?
 
-Dans quelle ville le [[Prix Nobel de la paix]] est-il officiellement remis chaque année ? <!-- score: 8 -->
+Dans quelle ville les [[prix Nobel]] de physique, de chimie, de médecine et de littérature sont-ils remis chaque 10 décembre ?
 
 ###### Description
 

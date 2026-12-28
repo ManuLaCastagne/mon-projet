@@ -14,6 +14,7 @@ indice_5 :
   - Traduction biblique
 indice_6 : 
   - Tora
+revue_claude: 2026-12-27
 ---
 
 ![Image de Targum]()
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quelle est la traduction en [[araméen]] des parties de la [[Bible hébraïque]] réalisée pour les [[juifs]] de langue araméenne au cours de l'Antiquité ? 
-
-Quel nom désigne les ouvrages qui contiennent souvent des commentaires et des explications, en plus de la traduction des [[Écritures bibliques]] ?
 
 Quel est le terme utilisé pour désigner les traductions orales en [[araméen]] qui étaient récitées dans les synagogues en complément de la lecture de la [[Torah]] ?
 

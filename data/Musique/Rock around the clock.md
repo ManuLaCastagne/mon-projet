@@ -43,11 +43,3 @@ Sorti en 1954, le titre connut un succès mondial après avoir été utilisé da
 Un fait étonnant est que cette chanson a été le premier disque rock à être diffusé en Chine, marquant une révolution culturelle dans un pays qui restait encore largement fermé à la musique occidentale. 
 
 Elle est souvent considérée comme l'hymne qui a lancé la révolution du rock n' roll, propulsant le genre à l'attention du grand public à travers le monde.
-
-###### Archives questions
-
-Quelle chanson de [[Bill Haley & His Comets]] est souvent considérée comme ayant lancé la popularité mondiale du [[rock 'n' roll]] après son inclusion dans le film [[Blackboard Jungle]] en 1955 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson de 1954 est devenue numéro un dans les charts américains un an après sa sortie initiale, devenant ainsi l'un des premiers grands succès commerciaux du [[rock 'n' roll]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson a été immortalisée en entrant dans la collection de la Bibliothèque du Congrès des [[États-Unis]] en raison de son impact culturel significatif, et est interprétée par [[Bill Haley & His Comets]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -40,11 +40,3 @@ Connue pour ses sketchs décalés, elle a fait ses premiers pas sur la chaîne [
 Un fait étonnant est que cette troupe a contribué à révolutionner le format de la comédie d'improvisation à la télévision française, inspirant de nombreux autres collectifs et comédiens par la suite. 
 
 En 2001, les Robins ont réussi un record en étant l'un des rares groupes d'humoristes à se produire au [[Palais des Glaces]] de [[Paris]] pendant plusieurs semaines consécutives, cumulant ainsi un nombre impressionnant de représentations à guichets fermés.
-
-###### Archives questions
-
-Quel collectif d'humoristes français, composé entre autres de [[Marina Foïs]], [[Jean-Paul Rouve]] et [[Maurice Barthélemy]], a fait ses débuts sur [[Comédie !]] en 1997 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe célèbre pour ses sketchs humoristiques a été révélé dans l'émission [[La Grosse Émission]] sur la chaîne [[Comédie !]] dans les années 1990 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ensemble d'acteurs, à l'origine d'un humour absurde et décalé, a formé une troupe comique à la fin des années 1990, avant de devenir célèbre avec leur film [[Rrrrrrr!!!]] en 2004 ? <!-- cm003 remplacée 2026-11-23 -->

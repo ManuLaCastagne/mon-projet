@@ -22,6 +22,7 @@ questions:
  - Par quel terme, issu du grec  signifiant livre, désigne-t-on l'ouvrage sacré du christianisme ?
 culture_g_score: 100
 culture_g_justification: "Texte fondateur de plusieurs traditions et source d’innombrables questions historiques, religieuses, littéraires et culturelles."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Bible](https://upload.wikimedia.org/wikipedia/commons/5/56/Gustave_Dor%C3%A9_-_The_Holy_Bible_-_Plate_I%2C_The_Deluge.jpg)
@@ -31,8 +32,6 @@ culture_g_justification: "Texte fondateur de plusieurs traditions et source d’
 Quel est le livre sacré qui contient le récit de la création du monde en sept jours tel que raconté dans le livre de la [[Genèse]] ? <!-- score: 4 -->
 
 Quel est le texte religieux majeur comportant 66 livres canoniques pour les Protestants et contenant le célèbre [[Sermon sur la montagne]] de [[Jésus]] ?
-
-Quel ouvrage, achevé vers l'an 100 apr. J.-C., inclut le récit de [[Moses]] menant son peuple hors d'[[Égypte]] et recevant les [[Dix Commandements]] ?
 
 ###### Description
 

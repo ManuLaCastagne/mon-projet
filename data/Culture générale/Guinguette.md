@@ -3,5 +3,7 @@ tags:
   - France
   - Danse
 ---
-Question : Nom, signifiant "[[étroit]]" en ancien français, d'un cabaret où on danse, le dimanche.
 
+###### Questions
+
+Quel cabaret populaire, souvent au bord de l'eau, accueille les danseurs le dimanche ?

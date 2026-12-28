@@ -14,6 +14,7 @@ indice_5 :
   - Gascon
 indice_6 : 
   - Rugby
+revue_claude: 2026-12-27
 ---
 
 ![Image de Tarusate](https://upload.wikimedia.org/wikipedia/commons/b/b8/Gemeindeverband_Pays_Tarusate_2019.png)

@@ -22,6 +22,11 @@ indice_6 :
   - Album Zen
 questions:
  - Sous quel pseudonyme connaît-on mieux la chanteuse Isabelle de Truchis de Varennes, interprète des tubes...
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Chanteuse et autrice française très connue, exploitable via ses albums, ses textes, les Victoires et The Voice."
 revue_claude: 2026-12-19
@@ -45,9 +50,3 @@ Elle a commencé sa carrière en solo en 1992 avec l'album "Je, tu, ils", mais c
 Fait étonnant, Zazie détient le record de l'artiste la plus nommée aux [[Victoires de la Musique]], ayant été nommée 40 fois au total, un exploit rare dans l'industrie musicale française. 
 
 Elle a également fait partie, en tant que coach, de plusieurs saisons de l'émission de télévision "[[The Voice]]", contribuant à faire découvrir de nombreux talents au grand public.
-
-###### Archives questions
-
-Quel est le nom de scène d'[[Isabelle de Truchis de Varennes]], qui a également collaboré avec [[Johnny Hallyday]] sur son album "[[Ça ne finira jamais]]" en 2008 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre du jury de l'émission [[The Voice]] France a sorti l'album "[[Made in Love]]" en 1998 ? <!-- cm003 remplacée 2026-11-23 -->

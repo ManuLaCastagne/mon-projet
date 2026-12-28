@@ -24,6 +24,11 @@ indice_6 :
   - totalitarisme
 questions:
  - M'inspirant de mes années dans la police en Asie pour "Une histoire birmane", je dénonce la situation politique en Russie dans "La Ferme des animaux".
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Auteur incontournable grâce à 1984 et La Ferme des animaux, qui relient littérature, politique, totalitarisme et histoire contemporaine."
 revue_claude: 2026-11-26
@@ -47,11 +52,3 @@ Il est surtout connu pour ses romans dystopiques, notamment "1984" et "[[La Ferm
 Un fait étonnant peu connu est que [[Orwell]] a en fait créé le concept moderne de "télécran" dans "1984", qui préfigurait les technologies de surveillance modernes et les émissions de téléréalité, bien avant leur existence. 
 
 Saviez-vous qu'en 1946, [[Orwell]] a écrit un livre intitulé "[[Le Quai de Wigan]]", basé sur ses propres expériences, traitant des conditions de vie difficiles des classes ouvrières dans le nord de l'Angleterre, ce qui lui a valu une reconnaissance pour son engagement social?
-
-###### Archives questions
-
-Quel auteur britannique, connu pour son œuvre 1984, a écrit sous le pseudonyme de [[George Orwell]], alors que son vrai nom est [[Eric Arthur Blair]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année [[George Orwell]] a-t-il publié le roman [[La Ferme des animaux]], une satire politique qui dénonce le [[stalinisme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a travaillé comme policier au [[Burma]] avant de devenir célèbre pour ses récits dystopiques, notamment 1984 et [[La Ferme des animaux]] ? <!-- cm003 remplacée 2026-11-23 -->

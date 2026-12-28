@@ -41,9 +41,3 @@ Quelle impératrice, née [[Alix de Hesse-Darmstadt]], était une petite-fille d
 Étonnamment, elle était une fervente admiratrice et mécène du mystique [[Raspoutine]], croyant en ses prétendus pouvoirs de guérisseur pour aider son fils hémophile, le tsarévitch [[Alexis Nikolaïevitch]]. 
 
 Malgré ses origines allemandes, elle a adopté la foi orthodoxe russe avec dévotion et a été surnommée « une vraie croyante » par ses contemporains russes, ce qui n'a pas empêché sa popularité de décliner durant les tumultes politiques du début du XXe siècle.
-
-###### Archives questions
-
-Quelle impératrice, née [[Alix de Hesse-Darmstadt]], a été la petite-fille de la reine [[Victoria]] et a changé son nom en [[Alexandra Fedorovna]] après son mariage ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle [[impératrice]] de [[Russie]] a été la dernière à porter ce titre avant l'abolition de la monarchie en [[1917]] ? <!-- cm003 remplacée 2026-11-23 -->

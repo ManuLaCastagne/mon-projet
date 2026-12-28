@@ -4,6 +4,7 @@ tags:
   - Grèce
 culture_g_score: 48
 culture_g_justification: "Solide géométrique classique permettant quelques questions de définition, de volume et de propriétés mathématiques."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

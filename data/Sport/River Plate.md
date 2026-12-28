@@ -43,9 +43,3 @@ Un fait étonnant est que River Plate détient le record du plus grand nombre de
 Le club est également connu pour son intense rivalité avec le [[Club Atlético Boca Juniors]], aboutissant au célèbre « Superclásico », l'un des derbies les plus passionnés et rivalitaires du monde du football. 
 
 En [[1996]], River Plate a remporté la prestigieuse [[Copa Libertadores]], confirmant ainsi sa stature au niveau continental.
-
-###### Archives questions
-
-À quel club emblématique appartient le stade [[Monumental]], le plus grand stade d'[[Argentine]], inauguré en [[1938]]? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle équipe de football [[argent]]ine a été fondée en [[1901]] et porte un nom inspiré d'une inscription sur des caisses de marchandises? <!-- cm003 remplacée 2026-11-23 -->

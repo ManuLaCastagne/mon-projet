@@ -24,16 +24,17 @@ questions:
  - Quelle musique de danse brésilienne, dont le rythme est plus rapide que celui de la rumba, est associée au carnaval de Rio?
 culture_g_score: 92
 culture_g_justification: "Danse et genre musical emblématiques du Brésil, ouvrant de nombreuses questions sur le carnaval, l’histoire, la culture et les rythmes."
+revue_claude: 2026-12-28
 ---
 ![Image de La Samba](https://upload.wikimedia.org/wikipedia/commons/c/c5/Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Brice_Samba_en_extension.jpg)
 
 ###### Questions
 
-Quelle danse, populaire lors du [[Carnaval de Rio de Janeiro]], a été reconnue comme patrimoine culturel immatériel de l'humanité par l'[[UNESCO]] en 2005 ?
+Quel genre musical brésilien, roi du [[Carnaval de Rio de Janeiro]], a vu sa forme bahianaise « de roda » proclamée chef-d'œuvre du patrimoine oral et immatériel par l'[[UNESCO]] en 2005 ?
 
-Quel rythme musical brésilien, rendu célèbre par la chanson "Aquarela do Brasil" de [[Ary Barroso]] en 1939, est un élément incontournable de la culture brésilienne ?
+À quel genre musical brésilien appartient « [[Aquarela do Brasil]] », composée par [[Ary Barroso]] en 1939 ?
 
-Quelle danse a été introduite aux [[États-Unis]] via un spectacle de variétés à [[New York]] en 1928, marquant le début de sa popularité internationale ?
+Quel genre musical brésilien a pour premier enregistrement, selon la plupart des auteurs, « Pelo Telefone » de [[Donga]], sorti en 1917 ?
 
 ###### Description
 

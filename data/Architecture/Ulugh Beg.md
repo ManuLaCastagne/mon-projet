@@ -24,6 +24,7 @@ indice_6 :
   - Mathématiques islamiques
 culture_g_score: 56
 culture_g_justification: "Prince savant timouride intéressant pour l’astronomie, Samarcande et l’histoire de l’Asie centrale, mais peu fréquent dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Ulugh Beg]()
 
@@ -32,8 +33,6 @@ culture_g_justification: "Prince savant timouride intéressant pour l’astronom
 Quel prince et savant du [[XVe siècle]] est à l'origine de la construction de la madrasa située sur la place du [[Registan]] à [[Samarkand]] ?
 
 Quel mécène de la culture a fondé un observatoire dans les [[années 1420]], remarquable par un grand instrument astronomique en maçonnerie à [[Samarkand]] ?
-
-Quel dirigeant de [[Transoxiane]] est connu pour ses contributions architecturales qui illustrent le style monumental et ornemental de l’architecture [[Timouride]] ?
 
 ###### Description
 

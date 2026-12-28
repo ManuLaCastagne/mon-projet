@@ -16,6 +16,7 @@ indice_6 :
   - Siècle des Lumières
 culture_g_score: 27
 culture_g_justification: "Groupe important dans l’histoire hussite, mais trop spécialisé et peu fréquent dans la culture générale francophone."
+revue_claude: 2026-12-27
 ---
 ![Image de Taborite](https://upload.wikimedia.org/wikipedia/commons/b/b8/Flag_of_the_Taborites.svg)
 

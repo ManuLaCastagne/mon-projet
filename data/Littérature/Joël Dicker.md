@@ -22,6 +22,11 @@ indice_6 :
   - best-seller international
 questions:
  - Quel est cet écrivain suisse, né en 1985, fondateur à 10 ans d'une gazette sur les animaux qui me vaudra de recevoir le prix Cunéo.
+nationalite:
+  - "Suisse"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Auteur contemporain très vendu et associé à Harry Quebert, mais encore limité en importance culturelle générale."
 revue_claude: 2026-12-21
@@ -45,9 +50,3 @@ Né en 1985 à [[Genève]], il est devenu célèbre en 2012 grâce à son roman 
 Fait étonnant, peu de gens savent que [[Joël Dicker]] a été le plus jeune lauréat du Prix de la Fondation de l'Écriture pour la Diversité Linguistique en 2010, pour son roman « Les Derniers Jours de nos Pères », très peu connu du grand public. 
 
 Il a définitivement marqué la littérature internationale non seulement par son talent narratif, mais aussi par sa capacité à créer des œuvres traduites dans plus de 40 langues.
-
-###### Archives questions
-
-Quel écrivain a été membre du jury du [[Prix Goncourt]] en 2022, célèbre pour son roman vendu dans plus de 45 pays ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur dont le livre [[Le Livre des Baltimore]] a été décrit comme une réussite dans la catégorie des ventes en 2015 ? <!-- cm003 remplacée 2026-11-23 -->

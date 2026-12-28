@@ -22,16 +22,11 @@ questions:
  - Dès le VIe millénaire, berceau d'un empire qui déclina avant d'être dominé par Babylone, j'ai été abandonnée au IIe siècle avant notre ère. Cité sumérienne, aujourd'hui située...
 culture_g_score: 27
 culture_g_justification: "Cette rivière des Ardennes constitue une connaissance géographique assez secondaire et peu rentable dans les quiz généralistes."
+revue_claude: 2026-12-26
 ---
 ![Image de Our](https://upload.wikimedia.org/wikipedia/commons/8/8c/Our_Luxemburg_Germany.JPG)
 
 ###### Questions
-
-Quel est le titre de la première Constitution écrite et adoptée lors de la guerre d'indépendance américaine en [[1777]] ?
-
-Quel mot était utilisé pour désigner les forces militaires révolutionnaires pendant la [[Révolution française]] en [[1792]] ?
-
-Quel était le nom du symbolique peuple antique décrit par [[Homère]] dans l'[[Iliade]] en [[1194-1184 avant J.C.]] ?
 
 ###### Description
 

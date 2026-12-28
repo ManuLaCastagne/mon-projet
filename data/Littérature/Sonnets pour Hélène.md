@@ -22,6 +22,9 @@ indice_6 :
   - Deuxième moitié du XVIe siècle
 questions:
  - Quel ouvrage de Ronsard contient le vers  "Cueillez dès aujourd'hui les roses de la vie"?
+auteur:
+  - "[[Pierre de Ronsard]]"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Recueil important de Ronsard, intéressant pour la Pléiade et la poésie de la Renaissance mais assez spécialisé."
 revue_claude: 2026-12-05
@@ -43,11 +46,3 @@ Ce recueil, composé de deux livres, est le résultat du deuil que ressent [[Ron
 Fait étonnant, bien que ces sonnets soient essentiellement un hommage admiratif, ils sont aussi une sorte de record littéraire : ils représentent l'un des premiers cas documentés où l'auteur utilise la poésie pour faire courtage, du moins en apparence. 
 
 Un détail peu connu est que l'influence de [[Ronsard]] à travers ces sonnets s’étendit bien au-delà de sa mort, à tel point que ses écrits furent souvent cités lors des cours de poésie et de rhétorique des siècles suivants.
-
-###### Archives questions
-
-Quel recueil de [[poèmes]] a été écrit en 1578 par [[Pierre de Ronsard]] en l'honneur de [[Hélène de Surgères]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'œuvre composée par [[Pierre de Ronsard]] en réponse au décès d'[[Hélène de Surgères]] en 1574 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel ouvrage de 1578, [[Pierre de Ronsard]] cherche-t-il à consoler [[Hélène de Surgères]] après la perte d'un être cher ? <!-- cm003 archivée 2026-11-23 -->

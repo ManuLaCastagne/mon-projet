@@ -20,8 +20,14 @@ indice_6 :
   - France
 questions:
  - Lors des JO de 2010 à Vancouver, quel biathlète, champion olympique 4 ans plus tôt était le porte-drapeau de la délégation française?
+nationalite:
+  - "France"
+metier:
+  - "biathlète"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Biathlète français médaillé olympique, mais sa notoriété et ses possibilités de questionnement restent limitées."
+revue_claude: 2026-12-27
 ---
 ![Image de Vincent Defrasne](https://upload.wikimedia.org/wikipedia/commons/5/55/Vincent_Defrasne.JPG)
 
@@ -29,9 +35,9 @@ culture_g_justification: "Biathlète français médaillé olympique, mais sa not
 
 Quel biathlète français a remporté la médaille d'or sur l'épreuve du 12,5 km poursuite aux [[Jeux olympiques d'hiver]] de [[Turin]] en [[2006]] ?
 
-Quel sportif a été porte-drapeau de la délégation française lors de la cérémonie de clôture des [[Jeux olympiques d'hiver]] de [[Vancouver]] en [[2010]] ?
+Quel biathlète a été le porte-drapeau de la délégation française aux [[Jeux olympiques d'hiver de 2010|Jeux de Vancouver]] en 2010 ?
 
-Quel athlète a aidé l'équipe de France à remporter le titre mondial en relais lors des Championnats du monde de [[Biathlon]] en [[2009]] à [[Pyeongchang]] ?
+Quel biathlète français, champion olympique de la poursuite en 2006, compte deux titres mondiaux en relais (hommes et mixte) ?
 
 ###### Description
 

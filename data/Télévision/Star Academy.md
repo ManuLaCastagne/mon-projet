@@ -19,6 +19,9 @@ indice_5 :
   - professeurs
 indice_6 : 
   - Nikos Aliagas
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Télé-crochet majeur de la télévision française, ouvrant sur ses candidats célèbres, la musique, la télé-réalité et l’évolution des formats."
 ---

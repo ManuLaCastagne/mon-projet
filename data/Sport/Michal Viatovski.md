@@ -22,16 +22,11 @@ questions:
  - En 2014 à Pontferrada d'Espagne, quel coureur polonais est champion du monde sur route ?
 culture_g_score: 0
 culture_g_justification: "Le sujet n’est pas identifiable de manière fiable et semble relever d’une confusion ou d’un nom mal orthographié."
+revue_claude: 2026-12-27
 ---
 ![Image de Michal Viatovski]()
 
 ###### Questions
-
-Quel athlète polonais a remporté le titre de champion du monde en [[course d'orientation]] en [[2021]] ?  
-
-Quel médaillé olympique a battu le record européen au [[saut à la perche]] en [[2023]] ?
-
-Quel sportif a remporté la [[Coupe d'Europe d'athlétisme]] pour la [[Pologne]] en [[2022]] ?
 
 ###### Description
 

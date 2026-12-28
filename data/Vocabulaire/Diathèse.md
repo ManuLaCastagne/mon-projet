@@ -14,6 +14,7 @@ indice_5:
   - Verbe
 indice_6:
   - Complément d'objet direct
+revue_claude: 2026-12-27
 ---
 
 

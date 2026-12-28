@@ -24,6 +24,11 @@ indice_6 :
   - le deuxième plus long fleuve d'Europe
 questions:
  - Quel fleuve d'Europe centrale et orientale né dans la Forêt-Noire forme de vastes marécages dans la plaine de Hongrie ?
+pays:
+  - "Hongrie"
+  - "Allemagne"
+  - "Roumanie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand fleuve européen fréquemment interrogé pour son parcours, ses pays traversés, son rôle historique et ses paysages."
 revue_claude: 2026-12-17
@@ -46,11 +51,3 @@ Ce fleuve emblématique traverse des capitales européennes telles que [[Vienne]
 Peu de gens savent que le [[Danube]] est unique en Europe car il traverse plus de pays que tout autre fleuve du continent. 
 
 En 1991, une partie du delta du Danube a été inscrite au patrimoine mondial de l'[[UNESCO]] en raison de sa biodiversité exceptionnelle et de ses habitats importants pour de nombreuses espèces d'oiseaux migrateurs.
-
-###### Archives questions
-
-Quelle est la rivière où la Convention relative à sa protection, signée en 1994, a été la première au monde à établir un plan de gestion pour un bassin fluvial transfrontalier ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle est la rivière qui a été le site du célèbre pont de bateaux construit par [[Trajan]] en l'an [[105]] pour mener ses légions vers la [[Dacie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la rivière qui traverse dix pays européens et qui est la deuxième plus longue d'[[Europe]] après la [[Volga]] ? <!-- cm003 remplacée 2026-11-23 -->

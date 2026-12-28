@@ -22,6 +22,9 @@ indice_6 :
   - Wehrmacht
 questions:
  - Récit de Vercors traitant du silence…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Récit majeur de la Résistance et de la littérature française, souvent associé à Vercors, à l’Occupation et aux Éditions de Minuit."
 revue_claude: 2026-12-04
@@ -43,9 +46,3 @@ Ce texte, à la symbolique profonde et évocatrice, met en scène un officier al
 Un fait étonnant est que le livre a été l'une des toutes premières publications des [[Éditions de Minuit]], maison d'édition créée pour résister par les mots aux persécutions nazies. 
 
 Fait curieux, dans les adaptions télévisées et cinématographiques, le personnage central a souvent été interprété pour souligner le contraste entre les idéaux culturels de la France et la complexité de l'humanisme allemand pendant la [[Seconde Guerre mondiale]].
-
-###### Archives questions
-
-Dans quelle œuvre littéraire le personnage principal, un officier allemand, révèle-t-il ses pensées profondes sur la [[Seconde Guerre mondiale]] et la France tout en étant confronté au silence des habitants de la maison où il réside? <!-- cm003 archivée 2026-11-23 -->
-
-Quel récit, conçu pour être une forme de résistance passive à l'occupant nazi, a été diffusé par les [[Éditions de Minuit]] pendant la période de censure en 1942, transmettant ainsi un message subtile de défiance? <!-- cm003 remplacée 2026-11-23 -->

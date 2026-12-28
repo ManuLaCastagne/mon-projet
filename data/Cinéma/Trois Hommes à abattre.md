@@ -22,8 +22,14 @@ indice_6 :
   - Adapté de Jean-Patrick Manchette
 questions:
  - Dans quel film, réalisé par Jacques Deray en 1980, Alain Delon interprète-t-il le rôle de Michel Gerfaut?
+realisateur:
+  - "[[Jacques Deray]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Polar d'Alain Delon identifiable dans le cinéma français des années 1980, mais assez peu fréquent et peu transversal."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Trois Hommes à abattre](https://upload.wikimedia.org/wikipedia/commons/c/c0/Killer_stellen_sich_nicht_vor.svg)
@@ -32,9 +38,9 @@ culture_g_justification: "Polar d'Alain Delon identifiable dans le cinéma fran�
 
 Quel film français réalisé par [[Jacques Deray]], sorti en 1980, met en scène [[Alain Delon]] dans le rôle principal d'un homme traqué après avoir aidé une victime d'accident ?
 
-Quel thriller français est basé sur le roman "Le [[Fugitif]]" de [[Jean-Patrick Manchette]] et critique la société et les jeux de pouvoir ? <!-- score: 2 -->
+Quel film de 1980 est une adaptation très libre du roman « [[Le Petit Bleu de la côte ouest]] » de [[Jean-Patrick Manchette]] ?
 
-Dans quel long-métrage peut-on voir une performance magistrale de [[Michel Auclair]] aux côtés de [[Dalila Di Lazzaro]], où les personnages sont impliqués dans une intrigue complexe ?
+Dans quel polar de 1980 [[Michel Auclair]] joue-t-il Leprince, adjoint du patron du groupe d'armement Emmerich ?
 
 ###### Description
 

@@ -20,16 +20,13 @@ indice_6 :
   - Dépressions cycloniques
 culture_g_score: 51
 culture_g_justification: "Expression géographique et maritime évocatrice, mais assez spécialisée et principalement limitée à la météorologie et à la navigation."
+revue_claude: 2026-12-27
 ---
 ![Image de Quarantièmes rugissants](https://upload.wikimedia.org/wikipedia/commons/5/54/Worst_Journey_in_the_World-1-113.jpg)
 
 ###### Questions
 
 Quels sont les vents puissants qui soufflent entre les 40e et 50e parallèles dans l'hémisphère sud et sont connus pour rendre difficiles les traversées maritimes dans les années 1800 ?
-
-Comment appelle-t-on les vents qui, en raison de l'absence de masses terrestres, soufflent de manière continue sur l'océan [[Austral]] et ont été redoutés par les navigateurs dès le milieu du XIXe siècle ?
-
-Quel phénomène météorologique a été étudié par le capitaine [[Joshua Slocum]] lors de son tour du monde en solitaire entre 1895 et 1898, célèbre pour sa stabilité et sa puissance dans l'hémisphère sud ?
 
 ###### Description
 

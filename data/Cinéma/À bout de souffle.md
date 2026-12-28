@@ -20,6 +20,11 @@ indice_5:
   - Patricia Franchini
 indice_6:
   - 1960
+realisateur:
+  - "[[Jean-Luc Godard]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Film emblématique de la Nouvelle Vague, très rentable pour les questions sur Godard, Belmondo, Jean Seberg et les innovations de montage.
 revue_claude: 2026-12-08
@@ -39,11 +44,3 @@ Quel film de [[Jean-Luc Godard]] (1960) est tourné d'après une idée originale
 Ce long métrage met en vedette [[Jean-Paul Belmondo]] dans le rôle de [[Michel Poiccard]], un jeune délinquant en cavale, et [[Jean Seberg]] dans le rôle de [[Patricia Franchini]], une étudiante américaine à Paris. 
 
 La scène finale, où [[Michel]] prononce "C'est vraiment dégueulasse", est l'une des plus célèbres de l'histoire du cinéma et incarne l'anti-héros moderne. 
-
-###### Archives questions
-
-Dans quel film emblématique de la Nouvelle Vague réalisé par [[Jean-Luc Godard]] en 1960 peut-on voir [[Jean-Paul Belmondo]] et [[Jean Seberg]] déambuler dans les rues de Paris ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film utilise une technique de jump-cut innovante qui a influencé de nombreux cinéastes depuis sa sortie en 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre du cinéma français sorti en 1960 fait partie de la liste des "100 films à voir avant de mourir" selon le [[British Film Institute]] ? <!-- cm003 archivée 2026-11-23 -->

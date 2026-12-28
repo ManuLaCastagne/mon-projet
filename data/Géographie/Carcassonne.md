@@ -44,9 +44,3 @@ La structure défensive de sa cité est impressionnante, avec ses doubles rempar
 Fait étonnant, la fortification de [[Carcassonne]] détient le record du plus long rempart médiéval d'Europe, s'étendant sur environ 3 kilomètres, étant entièrement restauré au XIXe siècle par [[Eugène Viollet-le-Duc]].
 
 En plus de son héritage médiéval, [[Carcassonne]] est aussi réputée pour ses vignobles, contribuant à la production de vin dans la région du [[Languedoc-Roussillon]].
-
-###### Archives questions
-
-Quel est le nom de la ville traversée par le [[canal du Midi]], une réalisation de [[Pierre-Paul Riquet]] inaugurée en [[1681]], classée au patrimoine mondial de l'[[UNESCO]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville française peut-on visiter un système de fortifications dont les origines remontent au [[VIe siècle avant J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

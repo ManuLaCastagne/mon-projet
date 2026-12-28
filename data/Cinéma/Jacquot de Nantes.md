@@ -22,6 +22,11 @@ indice_6 :
   - cinéaste français
 questions:
  - Quel film d'Agnès Varda raconte la jeunesse de Jacques Demy ?
+realisateur:
+  - "[[Agnès Varda]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Film biographique intéressant pour les liens entre Varda et Demy, mais peu interrogé en dehors de quelques questions spécialisées."
 revue_claude: 2026-12-03
@@ -41,9 +46,3 @@ Le film retrace l'enfance du cinéaste [[Jacques Demy]], connu pour ses œuvres 
 En s'inspirant des souvenirs de [[Jacques Demy]], [[Agnès Varda]] mélange des éléments de fiction et des archives familiales pour peindre un tableau riche et nostalgique de cette époque. 
 
 Ce chef-d'œuvre est reconnu pour sa manière unique de combiner mémoire personnelle et histoire du cinéma, soulignant l'influence des premières années de Demy sur sa carrière future de réalisateur.
-
-###### Archives questions
-
-En quelle année est sorti le film autobiographique qui relate la jeunesse du réalisateur français [[Jacques Demy]] à [[Nantes]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel film français de 1991, réalisé par [[Agnès Varda]], est centré sur les premières années de vie du cinéaste [[Jacques Demy]] ? <!-- cm003 archivée 2026-11-23 -->

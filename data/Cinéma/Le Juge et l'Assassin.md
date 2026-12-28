@@ -22,16 +22,20 @@ indice_6 :
   - Michel Galabru
 questions:
  - Film français inspiré de faits réels sorti en 1976, j'ai pour cadre la campagne ardéchoise, je retrace la cavale sanguinaire de Joseph Bouvier à la fin du XIXe.
+realisateur:
+  - "[[Bertrand Tavernier]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film reconnu de Bertrand Tavernier, intéressant pour le cinéma français, les faits divers historiques et la représentation de la justice."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261222134500.png]]
 
 ###### Questions
 
 Quel est le film réalisé par [[Bertrand Tavernier]] en 1976 qui explore la relation entre un criminel et un magistrat ?
-
-Quel film a inspiré une chanson du groupe [[Trust]], incluse dans leur album "[[Repression]]" sorti en 1980 ?
 
 Quel film met en scène [[Philippe Noiret]] dans le rôle d'un juge confronté à un tueur joué par [[Michel Galabru]] ?
 

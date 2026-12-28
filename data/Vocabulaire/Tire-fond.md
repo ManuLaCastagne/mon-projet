@@ -14,6 +14,7 @@ indice_5 :
   - Fixation
 indice_6 : 
   - Bois
+revue_claude: 2026-12-27
 ---
 
 ![Image de Tire-fond](https://upload.wikimedia.org/wikipedia/commons/3/37/Tire-fond_cropped.JPG)

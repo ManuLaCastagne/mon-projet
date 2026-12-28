@@ -21,6 +21,11 @@ indice_5:
   - pêche à la mouche
 indice_6:
   - Robert Redford
+realisateur:
+  - "[[Robert Redford]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film américain reconnu reliant Robert Redford, Brad Pitt, le Montana et la pêche à la mouche, mais sans être un incontournable absolu."
 revue_claude: 2026-12-16
@@ -45,7 +50,3 @@ Le film est particulièrement connu pour avoir contribué à révéler [[Brad Pi
 Œuvre contemplative et visuellement marquante, [[Et au milieu coule une rivière]] est salué pour sa photographie, signée [[Philippe Rousselot]], qui obtient l’[[Oscar de la meilleure photographie]]. Le film est souvent cité comme un exemple du cinéma humaniste et naturaliste de [[Robert Redford]] réalisateur.
 
 Il s’inscrit dans la continuité des œuvres réalisées par [[Redford]] telles que [[Des gens comme les autres]] et [[Quiz Show]], qui privilégient les drames intimistes et les récits ancrés dans l’histoire américaine.
-
-###### Archives questions
-
-Dans quel film peut-on voir l'acteur [[Brad Pitt]] incarner un rôle emblématique qui lui a permis de se faire connaître du grand public au début des années 1990 ? <!-- cm003 remplacée 2026-11-23 -->

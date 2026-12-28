@@ -22,6 +22,11 @@ indice_6 :
   - actrice française
 questions:
  - En 2003, quelle actrice née en 1979 partage l'affiche du film "Swimming Pool" aux côtés de Charlotte Rampling ?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Actrice française reconnue dans plusieurs films populaires et d’auteur, mais rarement prioritaire face aux grandes vedettes."
 revue_claude: 2026-11-24
@@ -45,11 +50,3 @@ Elle a acquis une notoriété internationale grâce à son rôle dans le film "[
 En 2003, elle joue également dans "[[Swimming Pool]]" avec [[Charlotte Rampling]] un thriller dramatique réalisé par le même [[François Ozon]], qui a renforcé sa réputation d'actrice aux rôles audacieux et intenses. 
 
 Notons qu'en 2013, elle a été nominée pour le César de la meilleure actrice pour sa prestation dans "La fille du 14 juillet", consolidant ainsi sa place au sein du cinéma français.
-
-###### Archives questions
-
-Dans quel film de [[François Ozon]] sorti en 2002, [[Ludivine Sagnier]] joue-t-elle aux côtés de [[Catherine Deneuve]] et [[Fanny Ardant]] dans une maison isolée au cœur de l'hiver ? <!-- cm003 remplacée 2026-11-23 -->
-
-Pour quel film de [[Yvan Attal]] sorti en 2014, [[Ludivine Sagnier]] partage-t-elle l'affiche avec [[Charlotte Gainsbourg]] et [[Tahar Rahim]] dans une comédie dramatique sur le thème des relations amoureuses ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle adaptation de [[Stephen Frears]] de [[Chéri]] de [[Colette]], sortie en 2009, [[Ludivine Sagnier]] incarne-t-elle un personnage féminin principal aux côtés de [[Michelle Pfeiffer]] ? <!-- cm003 remplacée 2026-11-23 -->

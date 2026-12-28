@@ -45,11 +45,3 @@ Alors que les adaptations cinématographiques, en particulier celle de [[Walt Di
 Un fait étonnant à noter est que l'adaptation cinématographique avec [[Julie Andrews]] a remporté cinq [[Oscars]], dont celui de la meilleure actrice pour Andrews, marquant les seuls Oscars de sa carrière. 
 
 En 2004, pour célébrer les 70 ans de [[Mary Poppins]], une pièce de théâtre grandement inspirée des livres originaux, co-produite par la famille Travers et Disney, a vu le jour à [[Londres]].
-
-###### Archives questions
-
-Quel livre, écrit par [[Pamela Lyndon Travers]], a été publié en 1934 et introduit le personnage emblématique qui était gouvernante des [[Banks]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage littéraire créé au début du XXe siècle utilise un parapluie volant pour voyager tout en incarnant une gouvernante avec des pouvoirs magiques dans le livre publié en 1934 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre, associée aux [[Banks]] et parue pour la première fois en 1934, peut-on rencontrer une gouvernante pour enfants qui a changé à jamais la littérature pour la jeunesse ? <!-- cm003 remplacée 2026-11-23 -->

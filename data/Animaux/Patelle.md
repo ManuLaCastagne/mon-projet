@@ -17,16 +17,15 @@ questions:
  - Quel mollusque gastéropode à coquille conique est également appelé "bernicle" ou "chapeau chinois" ?
 culture_g_score: 32
 culture_g_justification: "Mollusque côtier intéressant pour la biomimétique et l’écologie, mais rarement rencontré dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Patelle](https://upload.wikimedia.org/wikipedia/commons/3/32/Saltwater_Limpet_Diagram-en.svg)
 
 ###### Questions
 
-Quel animal marin est connu pour avoir la force de morsure la plus puissante par rapport à sa taille grâce à ses dents composées de nanofibres de goethite selon une étude de [[l'Université de Portsmouth]] publiée en [[2015]] ?
+Quel mollusque possède des dents renforcées de goethite, présentées en 2015 comme le matériau biologique le plus résistant connu ?
 
 Quel petit mollusque est capable de revenir exactement à sa place d'origine après avoir été déplacé, démontrant ainsi une capacité exceptionnelle à retrouver son "home scar" ?
-
-Quel animal marin est souvent étudié pour ses capacités d'adhésion et est un modèle de recherche pour développer des colles biomimétiques, notamment dans le domaine des [[ambulances et soins d'urgence]] ?
 
 ###### Description
 

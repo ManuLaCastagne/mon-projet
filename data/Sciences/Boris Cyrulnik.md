@@ -20,18 +20,22 @@ indice_6 :
   - Travail de neuropsychiatre
 questions:
  - En 2019, pour 3 points, quel neuropsychiatre évoque l'enfance d'écrivains dans l'ouvrage "La nuit, j'écrirai des soleils", en se fondant sur le concept de résilience qu'il a popularisé?
+nationalite:
+  - "France"
+metier:
+  - "psychiatre"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Cyrulnik est une référence francophone de la résilience, mais sa présence reste surtout liée à la psychologie et aux médias."
+revue_claude: 2026-12-27
 ---
 ![Image de Boris Cyrulnik](https://upload.wikimedia.org/wikipedia/commons/c/ce/Boris_Cyrulnik_-_2011-11-01_-_cropped.jpg)
 
 ###### Questions
 
-En 2008, quel neuropsychiatre français a popularisé le concept de la [[résilience]] dans son ouvrage intitulé "[[Un merveilleux malheur]]" ?
+Quel neuropsychiatre français a popularisé la notion de résilience avec « Un merveilleux malheur » (1999) ?
 
 Quel célèbre psychiatre né en 1937 à [[Bordeaux]] a survécu à l'[[Holocauste]] et a ensuite exploré les liens entre traumatisme et développement dans ses écrits ?
-
-Quel expert en psychologie et sciences humaines est connu pour son travail avec les enfants traumatisés et a été l'un des invités remarquables dans l'émission "La Tête au carré" de [[France Inter]] en 2017 ?
 
 ###### Description
 

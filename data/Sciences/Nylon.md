@@ -43,11 +43,3 @@ Une des propriétés fascinantes du [[Nylon]] est qu'il a été la première fib
 Ce matériau a été introduit au grand public pour la première fois en 1939 lors de l'Exposition universelle de New York, où il a notamment été appliqué à la fabrication des bas féminins, révolutionnant l'industrie textile. 
 
 Fait étonnant, en 1940, environ 64 millions de paires de bas en [[Nylon]] ont été vendues aux [[États-Unis]] en un an seulement, établissant un record historique pour un produit nouvellement lancé dans l'industrie de la mode.
-
-###### Archives questions
-
-Quel matériau inventé dans les années [[1930]] a été initialement utilisé pour remplacer la [[soie]] dans la fabrication des [[bas féminins]], devenant ainsi une innovation majeure dans la mode? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel polymère synthétique, commercialisé pour la première fois en [[1938]], a été développé pour remplacer des ressources naturelles dans des applications variées comme dans les [[parachutes]] militaires pendant la [[Seconde Guerre mondiale]]? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle matière créée par [[DuPont]] en [[1935]] doit-on majoritairement la découverte de fibres synthétiques populaires dans l'industrie textile? <!-- cm003 remplacée 2026-11-23 -->

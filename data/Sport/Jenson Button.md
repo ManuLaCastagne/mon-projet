@@ -18,8 +18,14 @@ indice_5 :
   - Grand Prix de Hongrie 2006
 indice_6 : 
   - GP de Belgique 2012
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Champion britannique de Formule 1 assez connu, mais principalement exploitable dans le cadre de l’automobile."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Jenson Button](https://upload.wikimedia.org/wikipedia/commons/7/7b/2018_British_Grand_Prix_-_Jenson_Button_%2808%29.jpg)
@@ -28,9 +34,7 @@ culture_g_justification: "Champion britannique de Formule 1 assez connu, mais pr
 
 Quel pilote britannique a remporté le championnat du monde de [[Formule 1]] en [[2009]] ? <!-- score: 4 -->
 
-Quel coureur automobile est devenu le plus jeune britannique à participer à un Grand Prix de [[Formule 1]] en l'an [[2000]] ?
-
-Quel ancien champion de [[Formule 1]] a triomphé aux [[24 Heures de Spa]] dans la catégorie [[GT Series]] en [[2018]] ?
+Quel pilote, débutant chez [[Williams F1 Team|Williams]] en 2000, devient à 20 ans le plus jeune à marquer des points en championnat du monde ?
 
 ###### Description
 

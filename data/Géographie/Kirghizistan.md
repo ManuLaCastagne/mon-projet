@@ -41,11 +41,3 @@ La capitale de ce pays montagneux est [[Bichkek]], mais une autre ville d'import
 Le [[Kirghizistan]] est connu pour son lac [[Issyk-Koul]], le deuxième plus grand lac de montagne du monde après le lac [[Titicaca]], célèbre pour ne jamais geler malgré une altitude de 1 607 mètres. 
 
 En 2005, lors de la "Révolution des Tulipes", le peuple kirghiz a renversé le gouvernement en place, marquant un tournant important dans l'histoire politique récente du pays.
-
-###### Archives questions
-
-[[Quel]] pays possède une région appelée [[Vallée de Fergana]], partagée avec l'[[Ouzbékistan]] et le [[Tadjikistan]], connue pour sa production agricole et son histoire complexe ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel]] pays d'[[Asie centrale]] est entièrement enclavé entre [[Kazakhstan]], [[Ouzbékistan]], [[Tadjikistan]] et la [[Chine]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-De quel pays l'ancien chef Manas, né à [[Och]], est-il le héros national ? <!-- cm003 remplacée 2026-11-23 -->

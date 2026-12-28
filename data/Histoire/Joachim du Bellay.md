@@ -18,6 +18,12 @@ indice_5:
   - Les Regrets
 indice_6:
   - l'Anjou
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Poète classique de la Pléiade, du Bellay est régulièrement associé aux Regrets et à la Défense de la langue française, avec une portée surtout littéraire."
 revue_claude: 2026-12-01
@@ -42,7 +48,3 @@ Il est surtout connu pour son recueil de poèmes, les "Regrets", publié en [[15
 Un fait étonnant à propos de [[Joachim du Bellay]] est que, bien qu'il ait vécu à une époque pleine de bouleversements politiques et religieux, ses écrits ne reflètent que peu ces préoccupations majeures de son temps, se concentrant plutôt sur des thèmes personnels et humanistes.
 
 [[Joachim du Bellay]] est mort relativement jeune, à l'âge de 37 ans, en [[1560]], mais son œuvre a continué d'influencer de nombreux poètes et écrivains français à travers les siècles.
-
-###### Archives questions
-
-En quelle année [[Joachim du Bellay]] publie-t-il le célèbre recueil de poèmes intitulé "[[Les Regrets]]", qui évoque ses impressions lors de son séjour à [[Rome]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

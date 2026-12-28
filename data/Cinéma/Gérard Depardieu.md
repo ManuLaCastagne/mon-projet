@@ -22,11 +22,19 @@ indice_5 :
   - Collaboration avec Jean-Paul Rappeneau
 indice_6 : 
   - Acteur et producteur
+nationalite:
+  - "France"
+  - "Russie"
+metier:
+  - "acteur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Figure incontournable du cinéma français et international, liée à de nombreux films, réalisateurs, récompenses et épisodes biographiques."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-23
 ---
-![Image de Gérard Depardieu](https://upload.wikimedia.org/wikipedia/commons/4/4c/Star_of_G%C3%A9rard_Depardieu_on_walk_of_Actor%27s_Fame_of_Vyborg.jpg)
+![Image de Gérard Depardieu](https://upload.wikimedia.org/wikipedia/commons/9/92/G%C3%A9rard_Depardieu_2001.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/4c/Star_of_G%C3%A9rard_Depardieu_on_walk_of_Actor%27s_Fame_of_Vyborg.jpg -->
 
 ###### Questions
 
@@ -47,20 +55,6 @@ Il a travaillé avec de grands réalisateurs tels que [[François Truffaut]], [[
 Fait étonnant : en 2013, [[Gérard Depardieu]] est entré dans le [[Livre Guinness des records]] pour avoir été l'acteur ayant joué dans le plus grand nombre de films principaux, plus précisément, il avait tourné dans 170 films à cette date. 
 
 En parallèle de sa carrière cinématographique, [[Gérard Depardieu|Depardieu]] s'est également illustré dans le domaine du vin en acquérant plusieurs vignobles en [[Bordeaux]] et en [[Loire]], soulignant ainsi sa passion pour l'œnologie.
-
-###### Archives questions
-
-Dans quel film de [[Ridley Scott]] sorti en 1492 [[Gérard Depardieu]] incarne-t-il le célèbre explorateur [[Christophe Colomb]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Avec quel acteur [[Gérard Depardieu]] a-t-il partagé l'affiche dans le film [[La Chèvre]] sorti en 1981, marquant le début d'une collaboration fructueuse avec le réalisateur [[Francis Veber]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film français de [[Maurice Pialat]], récompensé de la [[Palme d'Or]] au [[Festival de Cannes]] en 1987, [[Gérard Depardieu]] joue-t-il le rôle principal de [[Loulou]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Peter Weir]] sorti en 1990 [[Gérard Depardieu]] partage-t-il l'affiche avec [[Andie MacDowell]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur français a joué dans le film [[Green Card]], qui a remporté le [[Golden Globe]] du meilleur acteur dans une comédie ou une comédie musicale en 1991 ? <!-- fusion 2026-12-22 : reprise de « Depardieu », écartée à la main -->
-
-En 1985, quel acteur a interprété le rôle de [[Cyrano de Bergerac]] dans une adaptation cinématographique qui lui a valu le César du meilleur acteur en 1991 ? <!-- fusion 2026-12-22 : reprise de « Depardieu », écartée à la main -->
 
 ###### Archives description
 

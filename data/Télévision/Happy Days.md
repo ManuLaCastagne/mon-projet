@@ -35,6 +35,8 @@ Dans quelle série Fonzie saute-t-il par-dessus un requin en ski nautique, épis
 
 Quelle série voit son pilote, d'abord refusé, recyclé par Paramount en épisode de l'anthologie « [[Love, American Style]] » ?
 
+Dans quelle série [[Ron Howard]] incarne-t-il Richie Cunningham, étudiant un peu coincé de l'Amérique des années 1950 ? <!-- cm043 enrichissement 2026-12-26 -->
+
 ###### Description
 
 [[Happy Days]] est une série télévisée américaine créée par [[Garry Marshall]], diffusée pour la première fois sur le réseau [[ABC]] entre 1974 et 1984.   
@@ -45,8 +47,4 @@ Fait étonnant, [[Henry Winkler]], en tant que [[Fonzie]], a été écrit dans l
 
 « Happy Days » détient un record impressionnant : la série totalise 255 épisodes, un chiffre marquant pour une série sitcom de l'époque, devenant ainsi l'une des séries les plus longues et influentes du genre.
 
-###### Archives questions
-
-Quelle série télévisée met en scène les aventures des [[Cunningham]] à [[Milwaukee]] et est considérée comme un spin-off de l'émission de [[1972]], "[[Love, American Style]]" ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé a introduit l'expression populaire "jump the shark" après un épisode controversé diffusé en [[1977]], où [[Fonzie]] saute par-dessus un requin à ski nautique ? <!-- cm003 remplacée 2026-11-23 -->
+La série met en scène Richie Cunningham ([[Ron Howard]]), étudiant un peu coincé, sa famille, et son ami Arthur « Fonzie » Fonzarelli. Elle a donné le « syndrome Chuck Cunningham », du nom du fils aîné de la famille, disparu sans explication après la deuxième saison. <!-- cm043 enrichissement 2026-12-26 -->

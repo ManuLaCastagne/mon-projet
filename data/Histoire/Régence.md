@@ -41,9 +41,3 @@ Ce gouvernement provisoire a été dirigé par [[Philippe II, duc d'Orléans]], 
 Un fait étonnant lié à cette période est que durant la Régence a eu lieu le système de la [[banqueroute du Système de Law]], une expérimentation économique menée par [[John Law]], qui est considérée comme une des premières bulles spéculatives de l'histoire. 
 
 Cette période de la Régence est notable pour avoir vu l'émergence de certaines formes d'art comme le [[rococo]], influençant notablement la culture française et européenne du début du XVIIIe siècle.
-
-###### Archives questions
-
-Quelle période, marquée par l'essor culturel et artistique, notamment avec le style [[rococo]], s'est déroulée entre la mort de [[][[Louis XIV]]]] et la majorité de [[Louis XV]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel terme désigne également la période en [[Angleterre]], après la mort de [[George I]], où [[George II]] était trop jeune pour régner, et qui s'est déroulée entre [[1714]] et [[1727]] ? <!-- cm003 remplacée 2026-11-23 -->

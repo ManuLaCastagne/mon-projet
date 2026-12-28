@@ -43,7 +43,3 @@ Diffusée pour la première fois en 2017, elle se déroule dans un futur autorit
 L'actrice principale, [[Elisabeth Moss]], a remporté le [[Primetime Emmy Award]] de la meilleure actrice en 2017 pour sa performance dans le rôle de [[June Osborne]], également connue sous le nom de [[Defred]]. 
 
 Fait étonnant : le premier épisode de la série a été diffusé le 26 avril 2017, exactement 32 ans jour pour jour après la publication du roman de [[Margaret Atwood]] aux États-Unis, un clin d'œil insolite qui constitue un fait intriguant pour les amateurs de coïncidences littéraires et cinématographiques.
-
-###### Archives questions
-
-Dans quelle série le personnage principal [[June Osborne]], interprété par [[Elisabeth Moss]], lutte-t-il pour retrouver sa liberté et sa fille dans une société totalitaire ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

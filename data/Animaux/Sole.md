@@ -35,11 +35,3 @@ La [[Solea solea]], espèce spécifique de sole européenne, vit généralement 
 Un fait étonnant concernant la sole est que la plus grande espèce, la [[sole géante]] (Hippoglossus stenolepis), enregistrée en 1973, pesait près de 333 kg, ce qui en fait l'un des plus gros poissons plats jamais capturés. 
 
 En France, la saison de pêche de la sole est rigoureusement réglementée pour préserver les stocks, un effort qui a commencé sérieusement dans les années 1980 pour lutter contre la surpêche.
-
-###### Archives questions
-
-Quel animal marin de la famille des [[Soleidae]] est particulièrement apprécié pour sa chair délicate, souvent utilisée dans la gastronomie française comme dans le célèbre plat de [[Sole Meunière]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poisson a été immortalisé dans le tableau "Poisson Sole" de [[Vincent van Gogh]] en [[1889]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel poisson plat est connu pour sa capacité à se camoufler en changeant de couleur pour se fondre dans les fonds marins ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

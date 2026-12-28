@@ -20,6 +20,7 @@ indice_6:
   - architecte espagnol
 culture_g_score: 72
 culture_g_justification: "Architecte contemporain reconnaissable grâce à plusieurs bâtiments emblématiques, reliant architecture, ingénierie, urbanisme et géographie européenne."
+revue_claude: 2026-12-27
 ---
 ![Image de Calatrava](https://upload.wikimedia.org/wikipedia/commons/b/bf/Flag_of_Calatrava%2C_Romblon.png)
 
@@ -27,11 +28,9 @@ culture_g_justification: "Architecte contemporain reconnaissable grâce à plusi
 
 A quel architecte espagnol doit-on le building appelé Turning Torso à [[Malmö]] en [[Suède]] et la [[gare de Lyon-Saint-Exupéry]] en France ? <!-- score: 4 -->
 
-Quel architecte a conçu le bâtiment emblématique surnommé le [[Pont de l'Europe]] à [[Orléans]], inauguré en 2000 ?
+Quel architecte espagnol a conçu le pont de l'Europe à Orléans ?
 
 Quel célèbre architecte espagnol est à l'origine de l'[[Auditorio de Tenerife]], achevé en 2003 aux [[Îles Canaries]] ?
-
-Quel architecte a dessiné l'[[estació del Nord]] de [[Valencia]] inaugurée en 1917, connue pour son style moderniste et ses mosaïques vibrantes? <!-- score: 4 -->
 
 ###### Description
 

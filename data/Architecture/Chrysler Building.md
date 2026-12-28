@@ -23,6 +23,9 @@ indice_6 :
   - pointe en acier inoxydable
 questions:
  - Gratte-ciel inauguré en 1930, devant son nom à un magnat de l'automobile, qui est resté durant 11 mois le plus haut monument de New York avant l'érection de...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Gratte-ciel emblématique de New York et de l’Art déco, régulièrement cité mais moins incontournable que l’Empire State Building."
 revue_claude: 2026-12-07
@@ -46,9 +49,3 @@ Avec ses 77 étages et une hauteur de 319 mètres (antenne incluse), il a déten
 Un fait étonnant est que les pièces d'acier de la flèche du Chrysler Building ont été fabriquées en secret et installées en seulement 90 minutes, permettant à l'édifice de surpasser la hauteur prévue et d'obtenir temporairement le record du monde.  
 
 Le bâtiment a été commandé par [[Walter Chrysler]], fondateur de la célèbre entreprise automobile, ce qui explique les nombreux motifs décoratifs inspirés de l'industrie automobile présents sur sa façade, tels que les répliques d'ornements de radiateur.
-
-###### Archives questions
-
-Quel édifice de style [[Art déco]] a été conçu par l'architecte américain [[William Van Alen]] et est connu pour son ornementation avec des motifs inspirés des [[bouchons de radiateur automobile]] de l’époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle structure iconique de [[New York City]], achevée en 1930, arbore une flèche en acier inoxydable qui fut secrètement assemblée à l'intérieur de la tour pour surprendre ses concurrents ? <!-- cm003 remplacée 2026-11-23 -->

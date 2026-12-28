@@ -43,11 +43,3 @@ Elle a été introduite en Europe au XVIIe siècle, mais son usage s'est largeme
 Un fait étonnant est que l'utilisation excessive de la poudre de riz a parfois conduit à des problèmes respiratoires, car la poudre volait dans l'air, à tel point que certains salons avaient des pièces spécialement réservées à l'application pour éviter de contaminer l'ensemble de la maison. 
 
 En plus de son utilisation esthétique, elle a représenté à une époque l'élégance et le luxe, mais elle est tombée en désuétude après la [[Révolution française]] de 1789, marquant ainsi un tournant vers des modes plus naturelles et un rejet des associations avec l'ancien régime.
-
-###### Archives questions
-
-Quel produit était employé comme un cosmétique incontournable par les [[Geishas]] au [[Japon]] pendant l'époque [[Edo]], notamment dès le début du XVIIe siècle, pour obtenir un teint porcelaine ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel produit cosmétique était largement utilisé dans la [[Chine]] ancienne pour blanchir le visage et était fabriqué à partir de grains écrasés, et a commencé à être populaire durant la dynastie [[Tang]] dès le VIIe siècle ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle substance a été un élément essentiel des rituels esthétiques à la cour de [[Versailles]] sous le règne de [[Louis XIV]] dans les années 1680 pour donner une peau pâle, symbole de noblesse ? <!-- cm003 remplacée 2026-11-23 -->

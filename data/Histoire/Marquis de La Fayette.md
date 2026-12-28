@@ -9,21 +9,22 @@ aliases:
 debut: 1757
 fin: 1834
 indice_1 : 
-  - Révolution américaine
+  - Château de Chavaniac
 indice_2 : 
-  - Ami de George Washington
+  - Prisonnier à Olmütz
 indice_3 : 
   - Déclaration des Droits de l'Homme
 indice_4 : 
-  - Prisonnier à Olmütz
+  - Révolution américaine
 indice_5 : 
-  - Marie-Joseph Paul Yves Roch Gilbert du Motier
+  - Ami de George Washington
 indice_6 : 
-  - Château de Chavaniac
+  - Marie-Joseph Paul Yves Roch Gilbert du Motier
 questions:
  - Quel général français est enterré à Picpus en 1834 a un drapeau des USA sur sa tombe ?
 culture_g_score: 80
 culture_g_justification: "Lafayette est un excellent repère pour relier Révolution américaine, Révolution française, Washington et la Garde nationale."
+revue_claude: 2026-12-25
 ---
 ![Image de Marquis de La Fayette](https://upload.wikimedia.org/wikipedia/commons/6/6b/Galerie_Lafayette_Haussmann_Dome.jpg)
 
@@ -56,11 +57,3 @@ En 1777, à seulement 19 ans, il a défié les autorités françaises en navigua
 Fait étonnant : en 1824, lors de son voyage triomphal aux États-Unis, 75 villes ont été nommées en son honneur, un record qui témoigne de sa popularité auprès des Américains. 
 
 Revenu en France, il a également joué un rôle important lors de la [[Révolution française]] de 1789, contribuant à l'écriture de la [[Déclaration des droits de l'homme et du citoyen]].
-
-###### Archives questions
-
-Quel jeune aristocrate français, né en [[1757]], a joué un rôle crucial dans la [[Révolution américaine]] en rejoignant les troupes du [[général George Washington]] à l'âge de 19 ans ? <!-- fusion 2026-12-22 : reprise de « Marquis de Lafayette », écartée à la main -->
-
-Quel héros de la [[Révolution américaine]] a été nommé général dans l'armée continentale des [[États-Unis]] avant même la déclaration d'indépendance du pays en [[1777]] ? <!-- fusion 2026-12-22 : reprise de « Marquis de Lafayette », écartée à la main -->
-
-Quel militaire français a été invité par [[Histoire/Thomas Jefferson]] à poser la première pierre de l'[[Université de Virginie]] en raison de son statut d'ami proche des [[Pères fondateurs américains]] pendant et après la [[Révolution]] ? <!-- fusion 2026-12-22 : reprise de « Marquis de Lafayette », écartée à la main -->

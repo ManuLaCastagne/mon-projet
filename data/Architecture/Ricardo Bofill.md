@@ -23,6 +23,11 @@ indice_6 :
   - Ricardo Bofill Taller de Arquitectura
 questions:
  - En 1963, quel architecte espagnol fonde à Barcelone un atelier regroupant plusieurs corps de métier ?
+nationalite:
+  - "Espagne"
+metier:
+  - "architecte"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Architecte postmoderne associé à plusieurs réalisations remarquables, mais encore relativement spécialisé pour le grand public."
 ---

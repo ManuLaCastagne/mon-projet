@@ -3,6 +3,11 @@ tags:
   - XXIe
   - Années_2010
 date: 2019
+pays:
+  - "France"
+identite: a_verifier
 ---
-Question : En 2019, série télé évoquant le quotidien des [[Martinet]] dans laquelle 2 nouvelles familles...
 
+###### Questions
+
+Quelle série humoristique de France 2 suit le quotidien de la famille [[Martinet]] ?

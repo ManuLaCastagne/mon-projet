@@ -17,6 +17,7 @@ questions:
  - Quel est cet échassier des lacs salins peu profonds, des estuaires et des lagunes, que l'on qualifie d'élégant pour son plumage et sa démarche gracieuse?
 culture_g_score: 40
 culture_g_justification: "Échassier reconnaissable mais spécialisé, principalement mobilisé dans des questions sur les oiseaux et les zones humides."
+revue_claude: 2026-12-27
 ---
 ![Image de Avocette](https://upload.wikimedia.org/wikipedia/commons/3/30/Recurvirostra_avosetta_MHNT.JPG)
 
@@ -24,9 +25,7 @@ culture_g_justification: "Échassier reconnaissable mais spécialisé, principal
 
 Quel oiseau échassier, reconnaissable à son bec recourbé vers le haut, est souvent observé dans les marais salants du sud de la [[France]] ?
 
-Quel est le nom de l'oiseau qui est devenu emblématique pour la [[Royal Society for the Protection of Birds]] depuis la création de cette organisation en [[1889]] ?
-
-Comment s'appelle le volatile qui figure en tête d'affiche de l'édition australienne de [[1981]] de l'ouvrage de [[Roger Tory Peterson]], célèbre pour ses illustrations naturalistes ?
+Quel échassier au bec retroussé figure sur l'emblème de la Royal Society for the Protection of Birds ?
 
 ###### Description
 

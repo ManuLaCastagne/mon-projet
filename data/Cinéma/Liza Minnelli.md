@@ -18,14 +18,20 @@ indice_5 :
   - Judy Garland
 indice_6 : 
   - Bob Fosse
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du cinéma et de la comédie musicale, reliée à Judy Garland, Cabaret, Scorsese et aux Oscars."
+revue_claude: 2026-12-27
 ---
 ![Image de Liza Minelli](https://upload.wikimedia.org/wikipedia/commons/7/79/LIZA_MINELLI_1997.jpg)
 
 ###### Questions
 
-Quelle actrice est la fille de [[Judy Garland]] et d'un réalisateur italien ?
+Quelle actrice est la fille de [[Judy Garland]] et du réalisateur d'« Un Américain à Paris » ?
 
 Qui a remporté l'[[Oscar]] de la meilleure actrice pour son rôle dans le film [[Cabaret]] ?
 

@@ -22,6 +22,11 @@ indice_6 :
   - expatriation à Paris
 questions:
  - En 1954, quel écrivain, auteur de "L'Adieu aux Armes" et de "Pour qui sonne le glas" est récompensé par le prix Nobel?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de la littérature mondiale, liée au Nobel, à la guerre, au journalisme, aux voyages et à de nombreux classiques."
 revue_claude: 2026-12-19
@@ -45,9 +50,3 @@ L'une de ses œuvres les plus célèbres, [[Le Vieil Homme et la Mer]], publiée
 Fait étonnant, [[Hemingway]] a survécu à deux écrasements d'avion consécutifs en deux jours seulement en janvier 1954, une mésaventure incroyable à laquelle peu de gens auraient résisté. 
 
 Décédé en 1961, [[Ernest Hemingway]] a laissé derrière lui un héritage littéraire qui continue d'inspirer écrivains et lecteurs à travers le monde.
-
-###### Archives questions
-
-Quel auteur a été recruté par le [[gouvernement américain]] pendant la [[Seconde Guerre mondiale]] pour surveiller les activités du [[réseau d'espionnage]] nazi à [[Géographie/Cuba]] en 1942 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain mythique a remporté le [[Prix Nobel de littérature]] en 1954, la même année où il a survécu à deux accidents d'avion ? <!-- cm003 remplacée 2026-11-23 -->

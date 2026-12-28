@@ -22,11 +22,20 @@ indice_6 :
   - Lübeck
 questions:
  - A quel écrivain allemand, Prix Nobel de littérature en 1929, doit-on le récit "Mort à Venise"?
+nationalite:
+  - "États-Unis"
+  - "Tchéquie"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Prix Nobel et grand romancier allemand, utile pour des questions sur la littérature, l'exil, le nazisme et des œuvres comme Les Buddenbrook et La Montagne magique."
+revue_claude: 2026-12-28
 ---
 
-![Image de Thomas Mann](https://upload.wikimedia.org/wikipedia/commons/a/a6/Animated_phenakistiscope_disc_-_Running_rats_Fantascope_by_Thomas_Mann_Baynes_1833.gif)
+![Image de Thomas Mann](https://upload.wikimedia.org/wikipedia/commons/9/95/Thomas_Mann_1929.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a6/Animated_phenakistiscope_disc_-_Running_rats_Fantascope_by_Thomas_Mann_Baynes_1833.gif -->
 
 ###### Questions
 

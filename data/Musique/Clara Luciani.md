@@ -22,18 +22,24 @@ indice_6 :
   - Cœur
 questions:
  - ui a fait ses débuts dans le groupe La Femme. Auteure de la chanson "Monstre d'amour" et de l'album "Sainte-Victoire" incluant le tube "La Grenade" que l'on a tous en tête,
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Chanteuse contemporaine connue pour La Grenade et ses récompenses, mais encore peu incontournable et surtout limitée à la variété francophone récente."
+revue_claude: 2026-12-28
 ---
 ![Image de Clara Luciani](https://upload.wikimedia.org/wikipedia/commons/4/4f/P2N2019ClaraLuciani_02.jpg)
 
 ###### Questions
 
-Quelle artiste française a remporté le [[Victoire de la Musique]] de l'artiste féminine de l'année en 2020 ? <!-- score: 9 -->
+Quelle chanteuse a remporté en 2020 la [[Victoires de la musique|Victoire]] de l'artiste interprète féminine ?
 
-Qui a interprété la chanson [[La Grenade]] parue en 2017 et devenue un grand succès ? <!-- score: 10 -->
+Quelle chanteuse née à [[Martigues]] interprète le tube « [[La Grenade]] » ?
 
-Quel membre du groupe [[La Femme (groupe)]] a entamé une carrière solo à partir de 2017 avec l'album [[Sainte-Victoire]] ?
+Quelle chanteuse, ancienne voix du groupe [[La Femme (groupe)|La Femme]], publie en 2018 son premier album « [[Sainte-Victoire]] » ?
 
 ###### Description
 

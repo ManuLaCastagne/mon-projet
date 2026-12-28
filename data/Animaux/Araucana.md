@@ -17,6 +17,7 @@ questions:
  - Quelle race de poule dépourvue de queue, originaire d'Amérique  du Sud, pond des oeufs bleus ?
 culture_g_score: 31
 culture_g_justification: "Race de poule originale par ses œufs colorés, mais très rarement rencontrée dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Araucana](https://upload.wikimedia.org/wikipedia/commons/3/3a/Araucana_hen_showing_ear_tufts.jpg)
 
@@ -24,9 +25,7 @@ culture_g_justification: "Race de poule originale par ses œufs colorés, mais t
 
 Quelle race de poule, connue pour pondre des œufs à coquille bleu-vert, a été développée par les peuples indigènes de [[Chili]] ?
 
-Quelle race de poule sud-américaine, aussi appelée "gallina mapuche", est réputée pour l'absence de croupion et la présence d'un gène letal homozygote identifiée vers 1960 ?
-
-Quelle race de poule a été exposée pour la première fois au public international lors de l'Exposition universelle de [[1915]] à [[San Francisco]], suscitant l'étonnement par la couleur unique de ses œufs ?
+Quelle race de poule, élevée chez les Mapuches du Chili, est dépourvue de queue ?
 
 ###### Description
 

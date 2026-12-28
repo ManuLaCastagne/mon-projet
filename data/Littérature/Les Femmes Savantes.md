@@ -45,9 +45,3 @@ Cette pièce met en scène la volonté excessive de certaines femmes de s'adonne
 Fait étonnant, ce qui pourrait vous surprendre, est que [[Les Femmes Savantes]] est l'une des rares pièces de Molière à avoir été publiée du vivant de l'auteur, précisément en 1673. 
 
 De plus, bien que cette œuvre soit l'une des plus célèbres de Molière, elle n'a pas connu le succès escompté lors de ses premières représentations, une anecdote peu connue qui pourrait troubler les amateurs de cette œuvre iconique.
-
-###### Archives questions
-
-Quel ouvrage de [[Molière]], également mis en lumière par la performance de l'actrice [[Armande Béjart]] dans le rôle de [[Henriette]], remet en question le phénomène des salons littéraires fréquentés par des femmes au [[XVIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle comédie en cinq actes, terminée par [[Molière]] peu avant sa mort en 1673, aborde les thèmes sociaux de la pédanterie et de l'érudition forcée au sein d'une famille bourgeoise ? <!-- cm003 remplacée 2026-11-23 -->

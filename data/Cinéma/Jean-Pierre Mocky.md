@@ -22,18 +22,25 @@ indice_6 :
   - style iconoclaste
 questions:
  - Quel réalisateur français, auteur du "Miraculé", était réputé pour ses colères noires, tant sur les plateaux de cinéma qu'à la télévision?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Cinéaste prolifique et satirique du cinéma français, intéressant historiquement mais peu prioritaire face aux réalisateurs plus canonisés."
+revue_claude: 2026-12-27
 ---
 ![Image de Jean-Pierre Mocky](https://upload.wikimedia.org/wikipedia/commons/8/80/Mocky-95-villandraut.jpg)
 
 ###### Questions
 
-En 1991, quel réalisateur a organisé une sortie unique de son film [["Sniper"]] sur un écran en plein air devant son propre cinéma, Le Brady, pour protester contre le manque de salles disponibles ?
+Quel cinéaste achète en 1994 la salle parisienne [[Le Brady]] pour y projeter ses propres films ?
 
-En 1959, quel cinéaste français a surpris le public en remportant le prix Jean-Vigo pour son premier long métrage [["Les Dragueurs"]] ?
+Quel cinéaste réalise en 1959 son premier film, « [[Les Dragueurs]] », inspiré de ses propres virées pour aborder les filles sur les Champs-Élysées ?
 
-En 1972, quel réalisateur a étonné le monde du cinéma en sortant un film avec plus de 1 200 figurants dont une scène de course-poursuite à travers les rues de [[Nice]] dans [["L'Albatros"]] ?
+Quel cinéaste dirige [[Bourvil]] dans « [[Un drôle de paroissien]] » (1963), histoire d'un aristocrate désargenté qui pille les troncs des églises ?
 
 ###### Description
 

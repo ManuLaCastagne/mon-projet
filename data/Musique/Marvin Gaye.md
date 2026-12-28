@@ -22,6 +22,12 @@ indice_6 :
   - I Heard It Through the Grapevine
 questions:
  - Choriste pour la compagnie Motown, je m'impose ensuite comme l'un des plus grands chanteurs de soul avec des tubes..
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure de la soul et de Motown, reliée à des albums, chansons, enjeux sociaux et collaborations souvent interrogés."
 revue_claude: 2026-12-19
@@ -45,7 +51,3 @@ Sa carrière a véritablement décollé en 1962 avec des succès tels que "Stubb
 Un fait étonnant est que Marvin Gaye a été le premier artiste à sortir un album avec des chansons intégralement composées par lui-même, révolutionnant ainsi les standards de l'industrie musicale de l'époque. 
 
 Tragiquement, il est décédé en 1984, un jour avant son 45e anniversaire, lorsqu'il a été mortellement blessé par balle par son propre père, [[Marvin Gay Sr.]], un événement qui a profondément secoué le monde de la musique.
-
-###### Archives questions
-
-En 1982, quel musicien emblématique a remporté son premier [[Grammy Award]] pour la chanson "[[Sexual Healing]]" ? <!-- cm003 remplacée 2026-11-23 -->

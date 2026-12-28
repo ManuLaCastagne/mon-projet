@@ -1,6 +1,7 @@
 ---
 culture_g_score: 57
 culture_g_justification: "Crème anglaise identifiable et assez utile en pâtisserie, mais peu transversale au-delà de la cuisine."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions 

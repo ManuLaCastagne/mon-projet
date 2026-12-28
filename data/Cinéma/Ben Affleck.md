@@ -22,14 +22,19 @@ indice_6 :
   - Gone Girl
 questions:
  - En 2012, dans le film "Argo", quel acteur américain se met en scène dans le rôle d'un agent de la CIA spécialiste des exfiltrations?
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Acteur-réalisateur très connu, exploitable via Good Will Hunting, Argo, Batman, les Oscars et Hollywood."
+revue_claude: 2026-12-27
 ---
 ![Image de Ben Affleck](https://upload.wikimedia.org/wikipedia/commons/7/70/Ben_Affleck_by_Gage_Skidmore_3.jpg)
 
 ###### Questions
-
-Quel acteur a tenté d'apaiser le scandale des [[emails secrets de la CIA]] en 2012 en réalisant le film [[Argo (film)|Argo]] ?
 
 Qui a remporté l'Oscar du meilleur scénario original en 1998 pour le film [[Good Will Hunting]] co-écrit avec [[Matt Damon]] ?
 

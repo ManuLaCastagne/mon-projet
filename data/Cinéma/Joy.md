@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 35
 culture_g_justification: "Film récent connu surtout pour Jennifer Lawrence, moins fréquent en culture générale."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-27
 ---
 ![Image de Joy](https://upload.wikimedia.org/wikipedia/commons/1/16/TIFF_2017_Jennifer_Lawrence_%2828436152588%29.jpg)
 

@@ -1,2 +1,5 @@
-Question : En matière de construction ou de réhabilitation de bâtiments, que signifie le sigle [[HQE]]...
 
+
+###### Questions
+
+En matière de construction, que signifie le sigle [[HQE]] ?

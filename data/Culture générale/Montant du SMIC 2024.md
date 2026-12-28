@@ -38,9 +38,3 @@ En janvier 2024, le Smic horaire brut est fixé à un montant spécifique, susce
 Un fait étonnant est que, depuis l'établissement du SMIC en 1970, c'est la première fois qu'une augmentation en pourcentage, due uniquement à une révision annuelle hors inflation, se produit sur deux années consécutives. 
 
 En se référant aux données actuelles, le montant du SMIC mensuel brut en 2024 pourrait approcher ou franchir le seuil symbolique des 2000 euros, une première historique depuis l'institution du salaire minimum interprofessionnel.
-
-###### Archives questions
-
-En quelle année le [[Montant du SMIC 2024]] a-t-il été appliqué en France ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le montant mensuel brut, pour un travail à temps plein, du [[SMIC]] en France au début de l'année 2024 ? <!-- cm003 archivée 2026-11-23 -->

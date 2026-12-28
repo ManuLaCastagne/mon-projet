@@ -39,11 +39,3 @@ Cette discipline barbare combine la technique et la brutalité, incitant parfois
 Un fait étonnant à propos de ce sport est que les gants utilisés par les pugilistes antiques, appelés « himantes », étaient souvent en cuir brut et parfois renforcés de métal ou de clous, augmentant ainsi considérablement la dangerosité des combats. 
 
 Contrairement à l'idée actuelle d'un ring, les pugilats antiques n'avaient pas de limites géographiques précises, ce qui signifie que les combats continuaient jusqu'à ce que l'un des adversaires abandonne ou soit incapable de poursuivre.
-
-###### Archives questions
-
-Dans quel épisode mythologique, pendant les jeux funéraires en l'honneur de [[Patrocle]] en 1184 av. J.-C., [[Achille]] a-t-il organisé une compétition de [[Pugilat]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel art martial gréco-romain, connu pour être utilisé lors des Jeux Olympiques de [[776 av. J.-C.]], se base sur le combat à mains nues et est aussi appelé [[Pugilat]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors des jeux en l'honneur de [[Nestor]] dans la [[mythologie grecque]], quel sport de combat équivalant à la boxe était pratiqué et est connu sous le nom de [[Pugilat]]? <!-- cm003 archivée 2026-11-23 -->

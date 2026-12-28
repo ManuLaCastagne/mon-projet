@@ -18,6 +18,12 @@ indice_5 :
   - producteur
 indice_6 : 
   - animateur télé français
+nationalite:
+  - "France"
+metier:
+  - "producteur"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Animateur contemporain très visible grâce au Petit Journal et à Quotidien, mais d'importance culturelle encore limitée."
 revue_claude: 2026-12-22
@@ -36,7 +42,3 @@ En 2016, il rejoint le groupe [[TF1]] pour animer "Quotidien" sur [[TMC]], une �
 Peu de gens savent que [[Yann Barthès]] a commencé sa carrière dans le service de communication interne de [[Canal+]] avant de passer à l'antenne en tant que chroniqueur, un parcours atypique qui démontre son talent et sa polyvalence. 
 
 Un fait étonnant est qu'il détient le record de l'invité ayant répété le plus de fois la même anecdote en direct puisqu'il a raconté à près de sept reprises, entre 2009 et 2016, une histoire où il confondait [[Johnny Hallyday]] avec un autre artiste en coulisses.
-
-###### Archives questions
-
-Quel journaliste a commencé comme stagiaire pour [[Canal+]] avant de devenir l'un des visages emblématiques de [[Le Grand Journal]] et de la [[télévision française]] en 2004 ? <!-- cm003 remplacée 2026-11-23 -->

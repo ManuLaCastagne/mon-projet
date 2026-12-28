@@ -17,6 +17,7 @@ questions:
  - Quel mammifère ovipare d'Australie possède un corps massif recouvert d'une épaisse fourrure mêlée à des piquants?
 culture_g_score: 49
 culture_g_justification: "L’échidné est une curiosité zoologique utile grâce aux monotrèmes et à l’Australie, mais reste peu fréquent."
+revue_claude: 2026-12-27
 ---
 
 

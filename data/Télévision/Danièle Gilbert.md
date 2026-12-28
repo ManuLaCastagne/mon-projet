@@ -19,6 +19,11 @@ indice_5:
   - France
 indice_6:
   - sourire
+nationalite:
+  - "France"
+metier:
+  - "animatrice de télévision"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Animatrice populaire des années 1970, mais aujourd’hui surtout mobilisée dans des questions rétrospectives sur la télévision française."
 ---

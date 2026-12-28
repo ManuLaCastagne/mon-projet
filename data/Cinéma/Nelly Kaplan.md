@@ -22,12 +22,13 @@ indice_6:
   - Cinéma érotique et féministe
 culture_g_score: 35
 culture_g_justification: "Réalisatrice et écrivaine originale de l’histoire du cinéma français, mais sa faible notoriété limite fortement sa fréquence en quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Nelly Kaplan](https://upload.wikimedia.org/wikipedia/commons/6/63/Nelly_Kaplan.jpg)
 
 ###### Questions
 
-Quelle réalisatrice née en Argentine en 1931, passionnée d'art, de cinéma, s'installe à 21 ans à Paris, et est engagée par [[Abel Gance]] comme assistante sur le film "Austerlitz" ?
+Quelle réalisatrice née à [[Buenos Aires]] en 1931, assistante d'[[Abel Gance]], réalise en 1969 « [[La Fiancée du pirate]] » avec [[Bernadette Lafont]] ?
 
 ###### Description
 

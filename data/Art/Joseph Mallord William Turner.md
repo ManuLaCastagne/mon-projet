@@ -46,7 +46,3 @@ Il est surtout connu pour ses paysages marins et ses représentations atmosphér
 Un fait étonnant à son sujet est qu'il a été élu à la [[Royal Academy of Arts]] à l'âge exceptionnellement jeune de 26 ans, en 1801, ce qui fait de lui l'un des plus jeunes membres à y avoir été admis à cette époque. 
 
 [[Turner]] est décédé le 19 décembre 1851, laissant un héritage durable qui continue d'influencer les artistes contemporains.
-
-###### Archives questions
-
-Qui est l'artiste britannique, né en 1775, connu pour avoir révolutionné l'utilisation de la lumière dans ses peintures marines, notamment dans des œuvres comme «[[The Fighting Temeraire]]» ? <!-- cm003 remplacée 2026-11-23 -->

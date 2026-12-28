@@ -38,11 +38,3 @@ Dans quel film de 1992 [[Javier Bardem]] joue-t-il Raúl, un prétendant de Silv
 Fait étonnant : ce film a remporté le Lion d'argent Prix spécial du jury à la Mostra de [[Venise]] en [[1992]], marquant ainsi l'un des rares succès internationaux pour le cinéma espagnol de cette époque. 
 
 [[Javier Bardem]], né à [[Las Palmas de Gran Canaria]], y joue l'un de ses premiers rôles, ce qui a lancé sa carrière vers des sommets hollywoodiens.
-
-###### Archives questions
-
-Quel comédie dramatique a marqué les débuts d'acteur de [[Javier Bardem]] en [[1992]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel comédie dramatique réalisée par [[Bigas Luna]] en [[1992]] a pour titre un aliment répété deux fois ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel comédie dramatique le couple d'acteurs Penélope Cruz et [[Javier Bardem]] se sont rencontrés pour la première fois en [[1992]] ? <!-- cm003 remplacée 2026-11-23 -->

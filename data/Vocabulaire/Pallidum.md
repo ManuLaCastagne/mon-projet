@@ -14,17 +14,14 @@ indice_5 :
   - IST
 indice_6 : 
   - chancre
+revue_claude: 2026-12-27
 ---
 
 ![Image de Pallidum](https://upload.wikimedia.org/wikipedia/commons/7/7f/Globus_pallidus_small.gif)
 
 ###### Questions
 
-Quel élément du cerveau, impliqué dans la régulation du mouvement et récompense, se trouve dans le [[striatum]] ventral et a été nommé pour sa couleur pâle distincte ?
-
 Quelle structure du [[système nerveux central]], jouant un rôle dans la pathologie de la [[maladie de Parkinson]], se situe près du [[noyau caudé]] et du [[putamen]] et participe à la modulation des mouvements volontaires ?
-
-Dans quel noyau situé à la base du [[télencéphale]] trouve-t-on une partie des circuits impliqués dans la coordination des mouvements et, par conséquent, souvent étudié en neurologie pour ses effets sur le contrôle moteur ?
 
 ###### Description
 

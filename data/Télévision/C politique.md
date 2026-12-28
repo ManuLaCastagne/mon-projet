@@ -19,6 +19,9 @@ indice_5 :
   - réformes
 indice_6 : 
   - président
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Émission politique connue des téléspectateurs de France 5, mais encore peu susceptible d’être une réponse classique de quiz généraliste."
 ---

@@ -23,11 +23,17 @@ indice_6 :
   - influence de Rubens
 questions:
  - A quel peintre français né en 1798, chef de file du romantisme, Baudelaire avait-il beaucoup d'admiration ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Delacroix est incontournable pour le romantisme, La Liberté guidant le peuple, l'orientalisme et l'histoire culturelle française."
 revue_claude: 2026-12-10
 ---
-![Image de Eugène Delacroix](https://upload.wikimedia.org/wikipedia/commons/a/a7/Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg)
+![Image de Eugène Delacroix](https://upload.wikimedia.org/wikipedia/commons/9/97/Eug%C3%A8ne_Delacroix_-_Portrait_de_l%27artiste_%28ca.1837%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a7/Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg -->
 
 ###### Questions
 
@@ -46,9 +52,3 @@ Bien qu'il soit surtout célébré pour ses œuvres monumentales, [[Delacroix]] 
 Un fait étonnant concernant [[Eugène Delacroix]] est que son œuvre "La Chasse aux lions" a influencé des peintres impressionnistes comme [[Edouard Manet]], qui admirait particulièrement la manière dont [[Delacroix]] capturait le mouvement. 
 
 Il est amusant de noter que malgré son talent immense, [[Eugène Delacroix]] n’a jamais remporté le Prix de Rome, une distinction souvent décernée aux meilleurs artistes de son temps pour poursuivre leurs études en [[Italie]].
-
-###### Archives questions
-
-Quel peintre romantique, ami de [[Théophile Gautier]] et [[George Sand]], a été choisi en 1855 pour décorer le plafond de la galerie d'[[Apollon]] au [[Louvre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre artiste, influencé par les styles orientaux après un voyage au [[Maroc]] en 1832, a contribué à populariser l'orientalisme dans toute l'[[Europe]] à travers ses œuvres ? <!-- cm003 remplacée 2026-11-23 -->

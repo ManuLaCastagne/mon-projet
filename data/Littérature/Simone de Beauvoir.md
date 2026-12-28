@@ -23,6 +23,12 @@ indice_6 :
 questions:
  - Publiant dans les années 40 les romans "L'Invitée", "Le Sang des autres", je sors en 1954 "Les Mandarins" qui sera couronné par le prix Goncourt.  Philosophe théoricienne du féminisme auteure de la phrase "On ne naît pas femme, on le devient" dans "Le Deuxième Sexe", je suis...
  - En 1929, alors que Jean-Paul Sartre est reçu 1er à l'agrégation de philosophie, quelle femme de lettres finissa derrière lui, surnommée "Le Castor" ?
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "écrivaine"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure centrale de la littérature, de la philosophie et du féminisme, associée à Sartre et au Deuxième Sexe."
 revue_claude: 2026-11-26
@@ -46,11 +52,3 @@ Elle est surtout connue pour son ouvrage phare, [[Le Deuxième Sexe]], publié e
 Un fait étonnant à propos de Simone de Beauvoir est qu’elle a été la [[première femme]] à obtenir un diplôme de philosophie à la [[Sorbonne]], en 1929, la même année où elle rencontre [[Jean-Paul Sartre]], avec qui elle partagea une longue et célèbre relation intellectuelle et amoureuse.  
 
 Peu de gens savent qu’elle a également reçu le titre de docteur honoris causa de l'[[Université de Cambridge]] en 1975, une distinction rarement décernée à un auteur féminin à l'époque.
-
-###### Archives questions
-
-Quel ouvrage autobiographique publié en 1958 par [[Simone de Beauvoir]] a remporté le prix [[Goncourt]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel philosophe français a formé un "pacte de deux ans" pour lire, écrire et publier avec [[Jean-Paul Sartre]] en 1929 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a écrit le livre "Le Deuxième Sexe" en 1949, une œuvre pionnière dans le domaine du féminisme ? <!-- cm003 remplacée 2026-11-23 -->

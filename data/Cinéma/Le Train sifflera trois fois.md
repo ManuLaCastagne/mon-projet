@@ -43,7 +43,3 @@ L'histoire se déroule dans une petite ville du Far West où le shérif interpr�
 Fait étonnant, [[Gary Cooper]] a remporté l'[[Oscar]] du meilleur acteur pour ce rôle, et les scènes de l'intrigue se déroulent presque en temps réel, ce qui était une innovation cinématographique pour l'époque. 
 
 Connu également sous son titre original [[High Noon]], ce film a marqué les esprits par son approche narrative unique et son intensité dramatique, faisant de lui un classique inoubliable du cinéma et un sujet de choix pour les amateurs de quiz.
-
-###### Archives questions
-
-Quel long métrage a remporté quatre [[Oscars]] lors de la cérémonie de 1953, dont celui du meilleur acteur pour [[Gary Cooper]], et est célèbre pour son compte à rebours dramatique jusqu'à l'arrivée d'un train ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,6 +20,9 @@ indice_6 :
   - comédie dramatique
 questions:
  - Série qui réunit un curé et un élu municipal…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Série française populaire mais relativement secondaire, généralement interrogée sur son duo de personnages et sa diffusion sur TF1."
 revue_claude: 2026-12-22
@@ -43,9 +46,3 @@ Elle raconte les aventures de [[Hugo Boski]], maire d'une petite commune et diac
 La série s'est étendue sur 34 épisodes répartis en 9 saisons, s'achevant en [[2009]], et elle est réputée pour avoir fréquemment tourné dans le village pittoresque de [[Barfleur]] en [[Normandie]]. 
 
 Un fait peu connu est qu'[[Hugo Boski]] est le seul personnage dans l'histoire des séries françaises à cumuler les rôles officiels de maire et de représentant religieux, ce qui en fait un cas unique intéressant pour les amateurs de trivia.
-
-###### Archives questions
-
-Quelle série, produite par [[Elephant Story]] et s'achevant en [[2009]], raconte les aventures cocasses d'un duo composé d'un prêtre et d'un maire dans un petit village français ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé a bénéficié de la collaboration de [[Thierry Lhermitte]] en tant qu'acteur principal dans un épisode spécial en [[2005]] tout en suivant les histoires d'amitié et de solidarité dans une petite commune ? <!-- cm003 remplacée 2026-11-23 -->

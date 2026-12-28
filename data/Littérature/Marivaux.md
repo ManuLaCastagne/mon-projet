@@ -45,11 +45,3 @@ Connu pour ses œuvres comme "Le Jeu de l'amour et du hasard" et "Les Fausses Co
 Fait surprenant, il a été un contributeur prolifique pour la presse de son temps et a fondé un journal satirique nommé "Le Spectateur Français" en 1721, faisant de lui l'un des pionniers de ce genre littéraire. 
 
 Il est mort en 1763, mais son influence perdure, et le terme "marivaudage", inspiré de son nom, désigne un style de langage sophistiqué et subtil que de nombreux auteurs cherchent à imiter.
-
-###### Archives questions
-
-Dans quelle œuvre publiée en 1724, [[Marivaux]] utilise-t-il pour la première fois le terme "[[marivaudage]]" pour désigner un style de conversation élégante et raffinée ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle pièce écrite par [[Marivaux]] en 1737 explore les thèmes de l'utopie et de l'égalité des sexes dans une île imaginaire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur français, reconnu pour ses comédies comme "[[Le Jeu de l'amour et du hasard]]", a intégré l'[[Académie française]] en 1742 ? <!-- cm003 remplacée 2026-11-23 -->

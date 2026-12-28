@@ -39,9 +39,3 @@ Les forces de [[Jean de Montfort]], appuyées par l'Angleterre, remportèrent la
 Un fait étonnant peu connu est que [[Bertrand du Guesclin]], un capitaine renommé du camp de [[Charles de Blois]], fut capturé à l'issue de cette bataille, mais fut libéré rapidement après avoir payé une rançon de 100 000 écus, une somme considérable pour l'époque. 
 
 Cette bataille est également notable pour avoir été l'une des premières à démontrer l'avantage tactique des archers anglais équipés de longbows sur les chevaliers français en armure.
-
-###### Archives questions
-
-Quel affrontement historique mettant fin à la [[Guerre de Succession de Bretagne]] a eu lieu près de la ville d'[[Auray]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement marquant de la [[Guerre de Succession de Bretagne]] s'est déroulé le 29 septembre [[1364]] ? <!-- cm003 archivée 2026-11-23 -->

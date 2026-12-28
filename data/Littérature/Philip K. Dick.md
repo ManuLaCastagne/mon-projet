@@ -12,7 +12,9 @@ debut: 1928
 debut_archive_cm034: "2023"
 fin: 1982
 indice_1 : 
-  - métaphysique
+  - "Prix Hugo 1963"
+indice_1_archive_cm102:
+  - "métaphysique"
 indice_2 : 
   - critique sociale
 indice_3 : 
@@ -22,13 +24,22 @@ indice_4 :
 indice_5 : 
   - réalité altérée
 indice_6 : 
-  - vision du futur
+  - "Adapté au cinéma dans Blade Runner"
+indice_6_archive_cm102:
+  - "vision du futur"
 questions:
  - En 1969, quel écrivain américain est l'auteur du roman "Ubik"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur central de la science-fiction moderne, relié à Blade Runner, aux uchronies, aux dystopies et à de nombreuses adaptations."
-revue_claude: 2026-12-20
+revue_claude: 2026-12-27
 ---
+![Image de Philip K. Dick](https://upload.wikimedia.org/wikipedia/commons/2/2c/Philip_K_Dick_in_early_1960s_%28photo_by_Arthur_Knight%29_02_%28cropped%29.jpg)
+
 <!-- image archivée (cm034), sujet incorrect : https://upload.wikimedia.org/wikipedia/commons/a/ac/1961_Philipp_SCHWARTZ_%26_dr_WOLFE.png -->
 
 ###### Questions
@@ -50,22 +61,6 @@ Parmi ses romans figurent [[Le Maître du Haut Château]], publié en 1962 et co
 Il est l'auteur de 44 romans et d'environ 121 nouvelles, dont la plupart sont parues dans des magazines de science-fiction. Il meurt le 2 mars 1982 à Santa Ana, en Californie.
 
 Plusieurs de ses récits ont été adaptés au cinéma : [[Blade Runner]] de [[Ridley Scott]] (1982), d'après Les androïdes rêvent-ils de moutons électriques ?, puis [[Total Recall]] de [[Paul Verhoeven]] (1990), d'après la nouvelle Souvenirs à vendre.
-
-###### Archives questions
-
-Quel auteur de science-fiction américain, dont le nom est [[Philip K. Dick]], a vu son roman [[Do Androids Dream of Electric Sheep?]] adapté en 1982 par [[Ridley Scott]] sous le titre de [[Blade Runner]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-En quelle année [[Philip K. Dick]] a-t-il remporté le [[prix Hugo]] pour son roman [[The Man in the High Castle]], qui imagine une histoire alternative où les [[puissances de l'Axe]] ont gagné la [[Seconde Guerre mondiale]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel écrivain, né en 1928 à [[Chicago]], est connu pour ses œuvres dystopiques qui ont inspiré des films célèbres tels que [[Total Recall]], adapté à partir de sa nouvelle "We Can Remember It for You Wholesale" ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel écrivain américain a reçu à titre posthume le prix [[Hugo]] en 1963 pour son roman [[Le Maître du Haut Château]] imaginant une uchronie où les [[Forces de l'Axe]] ont gagné la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de science-fiction a inspiré le film [[Blade Runner]] sorti en 1982, basé sur son roman "[[Les androïdes rêvent-ils de moutons électriques ?]]" ? <!-- fusion 2026-12-22 : reprise de « Philippe K Dick », doublon -->
-
-Quel écrivain américain, né à Chicago, a reçu le prix [[Hugo]] du meilleur roman à 33 ans pour ''[[Le Maître du Haut Château]]'' ? <!-- fusion 2026-12-22 : reprise de « Philippe K Dick », écartée à la main -->
-
-En 1969, quel écrivain américain est l'auteur du roman "[[Ubik]]"? <!-- fusion 2026-12-22 : reprise de « Philipp K. Dick », écartée à la main -->
 
 ###### Archives description
 

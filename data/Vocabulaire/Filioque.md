@@ -14,6 +14,7 @@ indice_5 :
   - Schisme d'Orient
 indice_6 : 
   - Trinité
+revue_claude: 2026-12-27
 ---
 
 ![Image de Filioque]()

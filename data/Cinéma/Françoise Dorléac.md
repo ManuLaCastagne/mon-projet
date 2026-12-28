@@ -20,6 +20,11 @@ indice_5:
   - Actrice des années 60
 indice_6:
   - La Peau douce
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Actrice française surtout connue pour quelques collaborations et son lien avec Catherine Deneuve, ce qui limite sa fréquence de quiz."
 revue_claude: 2026-11-23

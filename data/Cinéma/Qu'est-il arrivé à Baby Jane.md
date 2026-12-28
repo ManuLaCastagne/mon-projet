@@ -24,7 +24,7 @@ questions:
  - 63, film de Robert Aldrich dans lequel B. Davis et J. Crawford incarnent deux soeurs ?
 culture_g_score: 80
 culture_g_justification: "Classique de l’horreur psychologique porté par Davis et Crawford, souvent mobilisé autour de Hollywood, de ses acteurs et de sa production."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![Image de Qu'est-il arrivé à Baby Jane](https://upload.wikimedia.org/wikipedia/commons/1/1e/Joan_Crawford_in_Whatever_Happened_to_Baby_Jane_trailer2.jpg)
 
@@ -39,7 +39,3 @@ Comment s'intitule le film réalisé par [[Robert Aldrich]] qui a été nommé p
 ###### Description
 
 [[Qu'est-il arrivé à Baby Jane]] est un film américain sorti en 1962, réalisé par [[Robert Aldrich]]. Cette œuvre culte met en scène les légendaires actrices [[Bette Davis]] et [[Joan Crawford]], qui incarnent deux sœurs rivales, autrefois célébrités du cinéma, vivant désormais recluses dans une maison de Los Angeles. Le film est célèbre pour sa tension dramatique, son atmosphère troublante, et pour avoir relancé la carrière de [[Bette Davis]], lui valant une nomination aux Oscars pour la meilleure actrice en 1963. Basé sur le roman de [[Henry Farrell]], "Qu’est-il arrivé à Baby Jane ?" explore des thèmes de jalousie, de vieillesse et de folie, laissant une empreinte durable sur le genre du thriller psychologique.
-
-###### Archives questions
-
-Dans quel film de 1962, interprété par [[Bette Davis]] et [[Joan Crawford]], deux sœurs autrefois actrices vivent une rivalité dévastatrice ? <!-- cm003 remplacée 2026-11-23 -->

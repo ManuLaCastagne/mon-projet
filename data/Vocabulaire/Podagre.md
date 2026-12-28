@@ -14,6 +14,7 @@ indice_5 :
   - Douleur au gros orteil
 indice_6 : 
   - Crise de goutte
+revue_claude: 2026-12-27
 ---
 
 ![Image de Podagre](https://upload.wikimedia.org/wikipedia/commons/0/0b/Gout_Signs_and_Symptoms.jpg)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quelle est l'appellation historique de la [[goutte]], une maladie qui affecte les articulations, souvent associée à une consommation excessive de nourriture et d'alcool ?
-
-Quel terme était utilisé pour désigner l'infirmité caractéristique chez les personnes atteintes de [[goutte]], souvent représentée dans l'art comme un symbole de richesse et de démesure ?
-
-Comment appelait-on la maladie articulaire liée à un excès d'acide urique au sein du [[Royaume de France]] au Moyen Âge, principalement observée chez les hommes nobles ?
 
 ###### Description
 

@@ -44,14 +44,6 @@ En 2001, Jamel Debbouze s'est illustré au cinéma dans le film "[[Le Fabuleux D
 
 Un fait étonnant sur Jamel Debbouze est qu'il détient le record du plus long sketch jamais joué à ce jour au célèbre festival de comédie de [[Montreux]], en Suisse, avec une performance mémorable et ininterrompue de 6 heures, réalisée en 2005.
 
-###### Archives questions
-
-Dans quel programme humoristique de [[Canal+]] Jamel Debbouze a-t-il exercé ses talents d'humoriste en [[1998]], contribuant ainsi à sa notoriété grandissante auprès du public en étant l'un des acteurs principaux de la série [[H]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle émission de télévision française diffusée en [[2000]] Jamel Debbouze a-t-il fait partie de la distribution en créant un personnage humoristique illuminé nommé [[Jamel]] lorsque [[Canal+]] lançait une émission comique qui parodiait les journaux télévisés? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel célèbre spectacle télévisé de [[2001]] Jamel Debbouze a-t-il été récompensé pour sa performance comique lors de la cérémonie des [[Victoires de la musique]]? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 [[Jamel Debbouze]] est un humoriste, acteur et producteur français né le 18 juin 1975 à [[Paris]]. <!-- cm043 corrigée 2026-12-10 -->

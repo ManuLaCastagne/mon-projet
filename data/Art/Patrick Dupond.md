@@ -23,14 +23,22 @@ indice_6 :
   - carrière internationale
 questions:
  - Ayant incarné Basilio dans le ballet "Don Quichotte" et Vaslav Nijinski dans une création de John Neumeier, j'ai eu notamment pour partenaire Sylvie Guillem et Marie-Claude...
+nationalite:
+  - "France"
+metier:
+  - "danseur"
+  - "chorégraphe"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Patrick Dupond est une figure reconnue de la danse française et de la télévision, mais son intérêt quiz reste assez circonscrit."
+revue_claude: 2026-12-23
 ---
-![Image de Patrick Dupond](https://upload.wikimedia.org/wikipedia/commons/b/b0/DUPOND_Patrick-24x30-1994.jpg)
+![Image de Patrick Dupond](https://upload.wikimedia.org/wikipedia/commons/6/64/Patrick_Dupond_1997.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b0/DUPOND_Patrick-24x30-1994.jpg -->
 
 ###### Questions
 
-Quel danseur étoile français a remporté le [[Concours international de ballet de Varna]] en 1976, devenant le plus jeune lauréat de cette compétition à l'âge de 16 ans ?
+Quel danseur français remporte en 1976 la médaille d'or du concours international de ballet de Varna, avant d'être nommé étoile de l'[[Opéra de Paris]] en 1980 ?
 
 Quel artiste a été nommé directeur de la [[danse]] à l'[[Opéra de Paris]] en 1990, succédant à [[Rudolf Noureev]] ?
 

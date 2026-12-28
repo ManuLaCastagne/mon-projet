@@ -14,17 +14,14 @@ indice_5:
   - lessive
 indice_6:
   - essorer
+revue_claude: 2026-12-27
 ---
 
 ![Image de Essanger](https://upload.wikimedia.org/wikipedia/commons/9/9d/LL-Q150_%28fra%29-Lyoko%C3%AF-essanger.wav)
 
 ###### Questions
 
-Quel terme normand désigne l'action de rincer le linge à grande eau, en particulier dans un ruisseau ou une rivière ?
-
-Quel mot d'origine [[normande]] est utilisé pour parler de la pratique traditionnelle de lavage à l'eau courante dans le milieu rural ?
-
-Comment s'appelle l'activité consistant à plonger et agiter le linge dans un cours d'eau pour le débarrasser du savon et des impuretés, notamment en [[Normandie]] ?
+Quel verbe signifie laver grossièrement le linge sale avant de le mettre à la lessive ?
 
 ###### Description
 

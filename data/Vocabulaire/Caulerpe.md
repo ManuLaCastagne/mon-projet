@@ -14,14 +14,13 @@ indice_5 :
   - Aquariophilie
 indice_6 : 
   - Éradication
+revue_claude: 2026-12-27
 ---
 
 ![Image de Caulerpe](https://upload.wikimedia.org/wikipedia/commons/5/5d/Caulerpa_parvifolia_448545958.jpg)
 
 ###### Questions
 
-Quel est le nom de l'algue invasive qui a été surnommée « le [[tapis-vert]] » en [[Méditerranée]] ?  
-  
 Quelle algue marine a été introduite accidentellement en [[Europe]] dans les années 1980 et a menacé les écosystèmes locaux ?
 
 Quel organisme végétal aquatique, utilisé dans certains aquariums, est connu pour sa croissance rapide et représente un danger pour la biodiversité marine ?

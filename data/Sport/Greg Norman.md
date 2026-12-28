@@ -20,6 +20,11 @@ indice_6 :
   - Hall of Fame
 questions:
  - Quel golfeur australien, né en 1955, vainqueur à 2 reprises du British Open, a été surnommé le Grand Requin blanc ?
+nationalite:
+  - "Australie"
+metier:
+  - "golfeur"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Golfeur australien de premier plan, surtout interrogé sur le Masters 1996, le British Open et son surnom, avec une portée généraliste limitée."
 revue_claude: 2026-12-02
@@ -43,11 +48,3 @@ Surnommé "The Great White Shark" en raison de sa chevelure blonde et son audace
 On ne le sait pas toujours, mais [[Greg Norman]] a aussi conçu plus de 100 parcours de golf à travers le monde, ce qui le distingue parmi les golfeurs professionnels souvent uniquement valorisés pour leur jeu. 
 
 En 1986, il a remporté le British Open, un des tournois majeurs du golf, devenant le premier Australien à le faire depuis [[Kel Nagle]] en 1960.
-
-###### Archives questions
-
-Dans quel épisode emblématique en [[1996]], le golfeur [[Greg Norman]] a-t-il perdu le [[Masters de golf]] après avoir mené avec six coups d'avance lors de la dernière journée ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité du golf connue sous le surnom de "[[Great White Shark]]" a remporté son premier [[British Open]] en [[1986]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel golfeur d'origine australienne a été intronisé au [[World Golf Hall of Fame]] en [[2001]] ? <!-- cm003 remplacée 2026-11-23 -->

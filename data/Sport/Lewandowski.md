@@ -22,6 +22,7 @@ questions:
  - Meilleur buteur de l'histoire de l'équipe nationale polonaise. Champion d'Europe 2020 avec le Bayern de Munich...
 culture_g_score: 77
 culture_g_justification: "Buteur polonais aux records spectaculaires, régulièrement interrogé sur la Bundesliga, le Bayern et les distinctions individuelles."
+revue_claude: 2026-12-26
 ---
 ![Image de Lewandowski](https://upload.wikimedia.org/wikipedia/commons/a/ad/Robert_Lewandowski_2018_%28cropped%29.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Buteur polonais aux records spectaculaires, régulièr
 Quel joueur de football a marqué cinq buts en seulement neuf minutes lors d'un match de [[Bundesliga]] en [[2015]] ?
 
 Quel joueur a remporté le prix du [[FIFA]] [[Meilleur Joueur de l'Année]] en [[2020]], battant [[Cristiano Ronaldo]] et [[Lionel Messi]] ?
-
-Quel footballeur a été le meilleur buteur de la [[Bundesliga]] pendant six saisons d'affilée à partir de [[2017]] ?
 
 ###### Description
 

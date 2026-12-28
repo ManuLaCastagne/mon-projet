@@ -25,6 +25,11 @@ indice_6 :
   - Hammurabi
 questions:
  - C'est une réplique de la porte d'Ishtar. Dans quelle ville...
+pays:
+  - "Babylonie"
+  - "Irak"
+  - "empire néo-babylonien"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Référence incontournable de l’Antiquité et de la Mésopotamie, associée à Nabuchodonosor, aux jardins suspendus et aux empires anciens."
 revue_claude: 2026-12-08
@@ -49,11 +54,3 @@ Au VIe siècle avant J.-C., Babylone a connu son apogée en tant que centre cult
 Un fait étonnant est que le [[Code de Hammurabi]], l'un des plus anciens systèmes juridiques, a été compilé à [[Babylone]] autour de 1754 avant J.-C., marquant une avancée significative dans la codification des lois.
 
 À son sommet, la ville était l'une des plus grandes au monde, couvrant plus de 10 kilomètres carrés, ce qui la rend exceptionnelle pour son époque.
-
-###### Archives questions
-
-Quelle ville est célèbre pour ses [[Jardins suspendus]], considérés comme l'une des [[Sept Merveilles du Monde antique]], bien qu'aucune preuve archéologique ne prouve leur existence ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle cité est considérée comme l'une des plus grandes de l'Antiquité et était la capitale du royaume de [[Mésopotamie]] sous le règne de [[Nabuchodonosor II]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville antique a été conquise en 539 avant J.-C. par [[Cyrus le Grand]], marquant la fin de l'empire néo-babylonien ? <!-- cm003 remplacée 2026-11-23 -->

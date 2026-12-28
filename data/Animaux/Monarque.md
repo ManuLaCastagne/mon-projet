@@ -17,16 +17,13 @@ questions:
  - Quel papillon, aux ailes orangées parcourues de nervures noires, se repère grâce au soleil quand il migre dans les territoires d'Amérique?
 culture_g_score: 64
 culture_g_justification: "Papillon migrateur emblématique, exploitable en zoologie, migration, écologie et Amérique du Nord."
+revue_claude: 2026-12-27
 ---
 ![Image de Monarque](https://upload.wikimedia.org/wikipedia/commons/4/4f/Polistes_May_2013-2.jpg)
 
 ###### Questions
 
-Quel papillon, connu pour ses migrations massives à travers l'Amérique du Nord, a été étudié pour la première fois de manière détaillée par [[Fred Urquhart]] en [[1975]] ?
-
-Quel insecte est célèbre pour être un exemple de mimétisme müllérien en imitant les couleurs vives de l'espèce toxique qu'est le papillon Vice-Roi en [[Amérique]] ?
-
-Quelle espèce, observée pour ses capacités d'adaptation climatique, a été l'objet de recherches intensives par [[Lincoln Brower]] dans les [[années 1980]] ?
+Quel papillon d'Amérique du Nord, qui accomplit des migrations massives, passe l'hiver dans les forêts de sapins du Mexique ?
 
 ###### Description
 

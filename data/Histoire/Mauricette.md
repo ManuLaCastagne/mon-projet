@@ -9,29 +9,28 @@ fin:
 indice_1 : 
   - France
 indice_2 : 
-  - première vaccination
-indice_3 : 
-  - COVID-19
-indice_4 : 
-  - décembre 2020
-indice_5 : 
-  - Pfizer-BioNTech
-indice_6 : 
   - Ehpad
+indice_3 : 
+  - décembre 2020
+indice_4 : 
+  - Pfizer-BioNTech
+indice_5 : 
+  - COVID-19
+indice_6 : 
+  - première vaccination
 questions:
  - Quel est le prénom de la septuagénaire devenue célèbre pour avoir été la 1re Française vaccinée contre le covid 19, fin 2020?
 culture_g_score: 40
 culture_g_justification: "Son identification comme première vaccinée en France est mémorable, mais correspond à un fait ponctuel de l’actualité sanitaire."
+revue_claude: 2026-12-26
 ---
 ![Image de Mauricette](https://upload.wikimedia.org/wikipedia/commons/a/a3/Amandine_Mauricette_and_Pauline_Soullard.jpg)
 
 ###### Questions
 
-Quelle est le nom de la première personne à avoir reçu le vaccin [[COVID-19]] développé par [[Pfizer-BioNTech]] en France en [[2020]] ?
+Quel est le prénom de la première personne vaccinée contre la [[Covid-19]] en France, en décembre 2020 ?
 
 Quel est le prénom de la femme âgée de 78 ans qui est devenue célèbre en [[2020]] lors d'un événement marquant lié à la lutte contre le [[COVID-19]] en France ?
-
-Quel prénom était au cœur de l'actualité en [[décembre 2020]] en raison d'une première mondiale pour la campagne de vaccination en France ? <!-- score: 6 -->
 
 ###### Description
 

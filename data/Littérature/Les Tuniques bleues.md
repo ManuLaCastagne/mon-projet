@@ -45,9 +45,3 @@ L'histoire se déroule durant la [[Guerre de Sécession]] aux États-Unis et sui
 Un fait étonnant et record méconnu sur cette série est que le tome 54, intitulé "L'Envoyé spécial", publié en 2010, est le seul album des Tuniques bleues à figurer dans le Top 10 des ventes de bande dessinée en France pour cette année-là. 
 
 Le succès de la série repose en grande partie sur le talent de [[Raoul Cauvin]], qui est également connu pour être le scénariste de plusieurs autres séries humoristiques à succès, ce qui fait de lui un pilier incontournable de la bande dessinée franco-belge.
-
-###### Archives questions
-
-Quel œuvre littéraire met en scène le personnage de [[Sergent Cornelius Chesterfield]] aux côtés du [[Caporal Blutch]] dans un style comique en relation avec le contexte militaire du [[19e siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel série de BD est publié un album par [[Lambil]] et [[Cauvin]] chaque année, ayant débuté par un premier album intitulé "Un chariot dans l'Ouest" chez [[Dupuis]] ? <!-- cm003 remplacée 2026-11-23 -->

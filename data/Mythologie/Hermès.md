@@ -20,12 +20,13 @@ indice_6 :
   - Vol des troupeaux
 culture_g_score: 100
 culture_g_justification: "Grand dieu olympien aux fonctions multiples, omniprésent dans les mythes, les œuvres antiques et les questions de culture générale."
+revue_claude: 2026-12-27
 ---
 ![Image de Hermès](https://upload.wikimedia.org/wikipedia/commons/e/e5/Exterior_view_of_the_illuminated_facade_of_Maison_Herm%C3%A8s%2C_Ginza%2C_Tokyo%2C_Japan.jpg)
 
 ###### Questions
 
-Quel dieu de la mythologie grecque est connu pour avoir créé la lyre en 1406 av. J.-C. à partir d'une carapace de tortue ?  
+Quel dieu grec a fabriqué la première lyre à partir d'une carapace de tortue ?
 
 Quel messager des dieux, fils de [[Zeus]] et de [[Maïa]], est souvent représenté avec des sandales ailées, et joue un rôle central dans les récits écrits par [[Homère]] au VIIIe siècle av. J.-C. ?  
 

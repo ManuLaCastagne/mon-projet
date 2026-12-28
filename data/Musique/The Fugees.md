@@ -45,7 +45,3 @@ Ils ont connu un succès mondial avec leur deuxième album, "[[The Score]]", sor
 Un fait surprenant est que cet album est devenu l'un des albums de hip-hop les plus vendus de l'histoire, tout en remportant le [[Grammy Award]] du Meilleur Album de Rap en 1997. 
 
 Bien que le groupe se soit séparé en 1997, ils se sont réunis en 2005 pour une tournée, mais n'ont pas sorti de nouvel album jusqu'à présent.
-
-###### Archives questions
-
-Quel groupe formé en 1994 est composé de [[Wyclef Jean]], [[Pras Michel]] et [[Lauryn Hill]] ? <!-- cm003 remplacée 2026-11-23 -->

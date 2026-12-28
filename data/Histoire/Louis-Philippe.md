@@ -20,6 +20,7 @@ indice_6:
   - connu pour une période de Monarchie de Juillet
 culture_g_score: 71
 culture_g_justification: "Roi central de la Monarchie de Juillet, utile pour comprendre les révolutions françaises et la transition vers la Deuxième République."
+revue_claude: 2026-12-25
 ---
 ![Image de Louis-Philippe](https://upload.wikimedia.org/wikipedia/commons/0/06/1841_portrait_painting_of_Louis_Philippe_I_%28King_of_the_French%29_by_Winterhalter.jpg)
 
@@ -30,8 +31,6 @@ Quel roi des Français eut 5 fils du mariage qu'il contracta avec Marie-Amélie 
 Quel [[roi de France]] a régné de [[1830]] à [[1848]] après la [[Révolution de Juillet]], marquant le début de la [[Monarchie de Juillet]] ? 
 
 Quel souverain a été le dernier roi à régner avant la proclamation de la [[Deuxième République]] en [[1848]] ?
-
-Quel membre de la famille [[Orléans]] a émigré aux [[États-Unis]] à la suite de son abdication forcée, passant ses dernières années en [[Angleterre]] ?
 
 ###### Description
 

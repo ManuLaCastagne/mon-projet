@@ -24,16 +24,17 @@ questions:
  - En 2006, dans quel film  Didier Bourdon interprète-t-il le rôle...
 culture_g_score: 27
 culture_g_justification: "Comédie française de 2006 peu marquante dans l’histoire du cinéma et rarement interrogée comme réponse principale."
+revue_claude: 2026-12-27
 ---
 ![Image de Madame Irma](https://upload.wikimedia.org/wikipedia/commons/5/5b/Irma_Gramatica_1938.jpg)
 
 ###### Questions
 
-Quel film français sorti en 2006 met en scène [[Josiane Balasko]] dans le rôle d'une cartomancienne devenue prétendument voyante ?
+Dans quel film de 2006 [[Didier Bourdon]] joue-t-il Francis Lenoir, cadre licencié qui se reconvertit en voyante ?
 
-Dans quel long-métrage, sorti en 2006, peut-on voir [[Thierry Lhermitte]] jouer le rôle d'un personnage nommé François ?
+Dans quel film de 2006 [[Pascal Légitimus]] joue-t-il Ludovic, riche médecin et ami fidèle d'un cadre au chômage ?
 
-Quel film réalisé par [[Didier Bourdon]] en 2006 raconte l'histoire d'une femme qui se réinvente en tant que voyante pour s'adapter à sa nouvelle situation professionnelle ?
+Dans quel film [[Julie Ferrier]] joue-t-elle Olga, voyante qui souffle à un cadre licencié l'idée de se reconvertir ?
 
 ###### Description
 

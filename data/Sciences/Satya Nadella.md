@@ -20,14 +20,19 @@ indice_5 :
   - indien
 indice_6 : 
   - transformation numérique
+nationalite:
+  - "Inde"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Dirigeant technologique contemporain régulièrement cité, mais dont les angles de quiz restent surtout liés à Microsoft et à l'économie numérique."
+revue_claude: 2026-12-27
 ---
 ![Image de Satya Nadella](https://upload.wikimedia.org/wikipedia/commons/7/78/MS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel PDG de [[Microsoft]] a succédé à [[Steve Ballmer]] en 2014 et a supervisé le développement de [[Azure]], propulsant l'entreprise au sommet du marché des services cloud ?
+Quel dirigeant d'origine indienne a succédé à Steve Ballmer à la tête de Microsoft en 2014 ?
 
 Quel dirigeant, né en 1967 à [[Hyderabad, Inde]], a joué un rôle clé lors de la transition de [[Microsoft]] vers une stratégie axée sur le cloud et l'open source depuis sa prise de fonction ?
 

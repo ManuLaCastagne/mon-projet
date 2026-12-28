@@ -10,31 +10,35 @@ date:
 debut: 1933
 fin: 2000
 indice_1 : 
-  - Photographe français
+  - travail pour Vogue
 indice_2 : 
-  - noir et blanc
+  - années 1960-1970
 indice_3 : 
   - style sensuel
 indice_4 : 
   - portrait et mode
 indice_5 : 
-  - travail pour Vogue
+  - noir et blanc
 indice_6 : 
-  - années 1960-1970
+  - Photographe français
 questions:
  - Quel photographe français, né de parents polonais et disparu en 2000, est célèbre pour avoir réalisé un cliché de Yves Saint-Laurent nu?
+nationalite:
+  - "France"
+metier:
+  - "photographe"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Photographe reconnu dans les milieux artistiques, mais assez rarement mobilisé dans les quiz généralistes."
+revue_claude: 2026-12-24
 ---
 ![Image de Jeanloup Sieff]()
 
 ###### Questions
 
-Quel photographe célèbre, né en 1933 à [[Paris]], a immortalisé des personnalités comme [[Yves Saint Laurent]] et [[Alfred Hitchcock]] ?
+Quel photographe né à Paris en 1933 fait scandale en 1970 en photographiant nu [[Yves Saint Laurent]] pour une publicité ?
 
-Quel artiste a capturé la célèbre photo de [[Rudolf Noureev]] sur un toit de [[New York]] en 1965 ?
-
-Qui a publié en 1974 un livre intitulé “Torses nus”, mettant en lumière son talent pour la photographie de nu ?
+Quel photographe français publie en 1986, chez Contrejour, le livre « Torses nus » ?
 
 ###### Description
 

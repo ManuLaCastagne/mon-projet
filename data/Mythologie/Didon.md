@@ -21,7 +21,7 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Figure centrale de l'Énéide, liée à la fondation de Carthage, à Énée et à un épisode tragique très classique."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
 ![Image de Didon](https://upload.wikimedia.org/wikipedia/commons/f/ff/%C3%89n%C3%A9e_et_Didon%2C_Gu%C3%A9rin.jpg)
 
@@ -42,7 +42,3 @@ Selon la mythologie, elle s'est enfuie de [[Phénicie]] après la mort de son ma
 Fait surprenant, le stratagème de [[Didon]] a inspiré le concept juridique du "peau de bœuf", encore mentionné dans le domaine du droit foncier et de l'urbanisme dans certaines cultures. 
 
 Didon est également célèbre pour son rôle dans l'[[Énéide]] de [[Virgile]], où son amour tragique pour [[Énée]] symbolise les tensions entre [[Rome]] et [[Carthage]], ajoutant une dimension politique et émotionnelle à sa légende.
-
-###### Archives questions
-
-Quelle reine mythique a eu une histoire d'amour tragique avec le héros troyen [[Énée]], racontée dans l'[[Enéide]] de [[Virgile]], publiée en [[29 av. J.-C.]] ? <!-- cm034 corrigée 2026-11-25 -->

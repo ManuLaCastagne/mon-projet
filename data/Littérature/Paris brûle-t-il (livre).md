@@ -20,5 +20,7 @@ questions:
 culture_g_score: 48
 culture_g_justification: "Roman associé à la Libération de Paris et à son adaptation cinématographique, avec un nombre d’angles de quiz limité."
 ---
-Question : En 1964, quel roman de [[Lapierre]] et [[Collins]], adapté par la suite au cinéma, qui retrace l'histoire de la libération de la capitale française en 1944 ?
 
+###### Questions
+
+En 1964, quel roman de [[Lapierre]] et [[Collins]], adapté par la suite au cinéma, qui retrace l'histoire de la libération de la capitale française en 1944 ? <!-- source: tv -->

@@ -14,6 +14,7 @@ indice_5 :
   - Chant classique
 indice_6 : 
   - Patrimoine culturel
+revue_claude: 2026-12-27
 ---
 
 ![Image de Malouf](https://upload.wikimedia.org/wikipedia/commons/d/d5/David_Malouf%2C_February_2019_%28cropped%29.jpg)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le genre musical traditionnel issu de l'[[Andalousie]] médiévale, surtout pratiqué en [[Algérie]], [[Tunisie]] et [[Libye]] ?
-
-Quel nom donne-t-on à la musique classique arabo-andalouse héritée des pratiques musicales de [[Cordoue]] et en particulier associée au mouvement musical juif et musulman ?
-
-Quel style musical est particulièrement connu pour ses noubas et est associé aux [[confréries soufi]] d'[[Afrique du Nord]] ?
 
 ###### Description
 

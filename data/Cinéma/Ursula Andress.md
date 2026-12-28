@@ -22,6 +22,11 @@ indice_6 :
   - actrice suisse
 questions:
  - En 1963, dans une scène devenu culte de "James Bond 007 contre Dr No"...
+nationalite:
+  - "Suisse"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Ursula Andress est une figure classique grâce à Honey Ryder dans James Bond, mais sa carrière offre moins d’angles incontournables."
 revue_claude: 2026-11-24
@@ -43,13 +48,3 @@ Quelle actrice affronte [[Marcello Mastroianni]] dans « [[La Dixième Victime]]
 [[Ursula Andress]] est une actrice [[suisse]] renommée, née le 19 mars 1936 à [[Ostermundigen]]. Elle a acquis une renommée internationale en incarnant le personnage de [[Honey Ryder]] dans le premier film de la série [[James Bond]], [[Dr. No]], sorti en 1962. 
 
 Aux côtés de [[Sean Connery]], elle a marqué les esprits avec sa célèbre scène de sortie de l'eau, qui est devenue emblématique. [[Ursula Andress]] a également remporté le [[Golden Globe]] de la révélation féminine en 1964, consolidant son statut d'icône du cinéma.
-
-###### Archives questions
-
-Dans quelle adaptation cinématographique du roman d'[[H.G. Wells]] intitulée "[[La Montagne Sacrée]]", sortie en 1973, Ursula Andress tient-elle un rôle où elle joue avec des thèmes ésotériques et mystiques sous la direction du réalisateur [[Alejandro Jodorowsky]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a marqué les esprits en sortant de l'eau en bikini blanc en 1962 aux côtés de Sean Connery, devenant ainsi un symbole iconique du cinéma ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a acquis une renommée internationale en incarnant le personnage de [[Honey Ryder]] dans le premier film de la série [[James Bond]] contre [[Dr. No]], sorti en 1962 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui partage l'affiche avec [[Marcello Mastroianni]] et joue le rôle d'une chasseuse professionnelle dans le futur, dans une société qui organise des chasses à l'homme légales dans "[[La Dixième Victime]]" ? <!-- cm003 remplacée 2026-11-23 -->

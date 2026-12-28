@@ -26,6 +26,7 @@ questions:
  - Quel est cette sorte de gratin de pommes de terre aux anchois, plat suédois... (tentation de Jansson)
 culture_g_score: 88
 culture_g_justification: "Pays très rentable grâce à Stockholm, ABBA, IKEA, la Scandinavie, l'histoire européenne et de nombreux repères sociaux."
+revue_claude: 2026-12-27
 ---
 ![[Carte_Suède.png]]
 
@@ -33,9 +34,9 @@ culture_g_justification: "Pays très rentable grâce à Stockholm, ABBA, IKEA, l
 
 Quel pays a décidé en 1967 de changer le sens de la circulation de la gauche vers la droite avec la réforme appelée [[Dagen H]] ?
 
-Quel pays a offert à l'humanité [[ABBA]], le célèbre groupe pop qui a remporté l'[[Eurovision Song Contest]] en 1974 avec la chanson "Waterloo" ?
+De quel pays est originaire le groupe [[ABBA]], vainqueur du [[Concours Eurovision de la chanson]] 1974 avec « Waterloo » ?
 
-Quel pays a conçu et donné naissance au constructeur phare de meubles [[IKEA]], fondé par [[Ingvar Kamprad]] en 1943 ?
+Dans quel pays [[Ingvar Kamprad]] fonde-t-il l'enseigne [[IKEA]] en 1943 ?
 
 ###### Description
 

@@ -14,17 +14,12 @@ indice_5 :
   - Figures de style
 indice_6 : 
   - Poésie de la Renaissance
+revue_claude: 2026-12-27
 ---
 
 ![Image de Concetti](https://upload.wikimedia.org/wikipedia/commons/2/24/Emanuele-concetti.jpg)
 
 ###### Questions
-
-Quel est le nom du candidat qui a remporté la saison 9 de [[N'oubliez pas les paroles]] ?
-
-Quel musicien a été surnommé "Le Maestro des mots" après avoir accumulé plus de 380 000 euros dans [[N'oubliez pas les paroles]] ?
-
-Quel est le patronyme de l'individu connu pour son succès exceptionnel dans un jeu télévisé musical animé par [[Nagui]] ?
 
 ###### Description
 

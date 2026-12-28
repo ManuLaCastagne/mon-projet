@@ -21,6 +21,12 @@ indice_5 :
   - acteur et réalisateur
 indice_6 : 
   - figure du théâtre français
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Jean Vilar est un repère important du théâtre français grâce au Festival d’Avignon, au TNP et à la démocratisation culturelle."
 revue_claude: 2026-12-01

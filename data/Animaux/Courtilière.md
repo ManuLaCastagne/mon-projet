@@ -17,16 +17,13 @@ questions:
  - Quel est ce gros insecte des jardins, également appelé Taupe-grillon,  qui creuse des galeries à l'aide de ses pattes antérieures fouisseuses?
 culture_g_score: 40
 culture_g_justification: "Insecte original par ses pattes fouisseuses, mais rarement demandé en dehors de questions entomologiques spécialisées."
+revue_claude: 2026-12-27
 ---
 ![Image de Courtilière](https://upload.wikimedia.org/wikipedia/commons/c/cf/Gryllotalpa_gryllotalpa_01.JPG)
 
 ###### Questions
 
 Quel insecte, également appelé [[grillon-taupier]], est connu pour ses pattes fossoriales adaptées à la vie souterraine ?
-
-Quel animal, appartenant à la famille des [[Gryllotalpidae]], fut la vedette de nombreuses études entomologiques en [[1973]] pour mieux comprendre son impact sur les sols agricoles ?
-
-Quelle créature, parfois appelée également « grand laboureur des champs », fait partie d'une enquête scientifique réalisée en [[2002]] pour évaluer sa population dans les zones humides françaises ?
 
 ###### Description
 

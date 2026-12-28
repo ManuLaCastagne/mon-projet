@@ -21,6 +21,11 @@ indice_5:
   - Collaborations avec Abdellatif Kechiche
 indice_6:
   - César du Meilleur espoir féminin
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice française très médiatisée, notamment grâce à La Vie d'Adèle et à plusieurs films et récompenses."
 revue_claude: 2026-12-08
@@ -44,15 +49,3 @@ En 2013, ce film, réalisé par [[Abdellatif Kechiche]], remporte la [[Palme d'o
 Un fait étonnant à propos d'Adèle est qu'elle a commencé sa carrière d'actrice à l'âge de 9 ans dans un épisode de la série télévisée "[[R.I.S, police scientifique]]". 
 
 En dehors de sa carrière en France, elle est également reconnue à l'international, notamment avec un rôle aux côtés de [[Sean Penn]] dans le film "[[The Last Face]]" en 2016.
-
-###### Archives questions
-
-En 2013, quelle actrice française a remporté la [[Palme d'Or]] au [[Festival de Cannes]] pour sa performance dans le film "[[La Vie d'Adèle]] : Chapitres 1 et 2", devenant ainsi la plus jeune lauréate de ce prix prestigieux dans l'histoire du festival ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice partageait l'affiche avec [[Léa Seydoux]] dans le film qui a valu une [[Palme d'Or]] au [[Festival de Cannes]] en 2013, marquant un tournant décisif dans sa carrière ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle actrice française joue aux côtés de Gilles Lellouche dans [[Je verrai toujours vos visages]] (2023), film de Jeanne Herry consacré à la justice restaurative, qui a remporté le César du meilleur second rôle féminin en 2024 pour [[Miou-Miou]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice française partage l’affiche avec [[François Civil ]]dans [[BAC Nord]] (2020), un thriller policier inspiré d’une affaire réelle ayant dépassé les deux millions d’entrées en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice française partage l’affiche avec [[François Civil ]]dans [[l'Amour Ouf]], un thriller policier inspiré d’une affaire réelle ayant dépassé les deux millions d’entrées en France ? <!-- cm003 archivée 2026-11-23 -->

@@ -22,6 +22,11 @@ indice_6 :
   - science et philosophie
 questions:
  - En 1998, quel roman de Michel Houellebecq, au titre évoquant les constituants fondamentaux de la...
+auteur:
+  - "[[Michel Houellebecq]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman emblématique de Houellebecq, utile pour la littérature contemporaine et les prix littéraires, mais encore relativement spécialisé."
 ---

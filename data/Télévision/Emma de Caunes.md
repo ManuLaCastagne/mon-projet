@@ -20,6 +20,12 @@ indice_6 :
   - Guillaume Canet
 questions:
  - En février dernier, dans la minisérie télévisée "Neuf meufs", quelle actrice et réalisatrice française dresse le portrait de 9 femmes vivant dans le même immeuble?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Actrice et animatrice liée à Canal+ et à une famille médiatique célèbre, avec une présence modérée dans les quiz."
 revue_claude: 2026-12-22
@@ -43,11 +49,3 @@ Elle se fait connaître du grand public en animant l'émission musicale "La Musi
 Fille du célèbre acteur et réalisateur [[Antoine de Caunes]], elle compte parmi ses exploits d'avoir prêté sa voix au personnage de [[Margot]] dans la série animée "[[Lascars]]", diffusée pour la première fois en 2000. 
 
 Fait étonnant : Emma de Caunes a remporté en 1998 le [[César]] du [[Meilleur Espoir Féminin]] pour son rôle dans le film "Un frère", devançant ainsi de futures grandes actrices du cinéma français.
-
-###### Archives questions
-
-Quel membre du jury original de l'émission [[Nouvelle Star]] a remporté un [[César]] pour son interprétation dans le film [[Un frère]] en 1998 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice a joué le rôle de [[Camille]], la fille du personnage principal de la série [[Zen]] en 2011, diffusée sur [[BBC]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle présentatrice a animé l'émission française de voyage [[La Nuit des Molières]] en 2003 ? <!-- cm003 remplacée 2026-11-23 -->

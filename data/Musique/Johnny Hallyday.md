@@ -18,6 +18,11 @@ indice_5 :
   - Stade de France
 indice_6 : 
   - Sylvie Vartan
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Icône incontournable de la culture populaire française, avec une carrière, des chansons, des films et des repères historiques très quizables."
 revue_claude: 2026-12-19
@@ -43,11 +48,3 @@ Souvent surnommé le "[[Elvis Presley]] français", sa carrière a duré plus de
 Un fait étonnant est que [[Johnny Hallyday]] détient le record du plus grand nombre de couvertures du magazine [[Paris Match]] avec plus de 80 parutions, montrant l'ampleur de sa popularité. 
 
 Il est le père de [[Laura Smet]] et de [[David Hallyday]].
-
-###### Archives questions
-
-Quel artiste a chanté la version française de "[[House of the Rising Sun]]" sous le titre "[[Le Pénitencier]]" en [[1964]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur français a été décoré de la [[Légion d'honneur]] par le président [[Jacques Chirac]] en [[1997]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1967, qui interprète la chanson du générique de la série TV "[[Les Chevaliers du ciel]]" ? <!-- cm003 remplacée 2026-11-23 -->

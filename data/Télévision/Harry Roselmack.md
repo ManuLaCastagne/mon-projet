@@ -20,6 +20,12 @@ indice_6 :
   - a animé Sept à Huit
 questions:
  - Depuis 2006, quel journaliste présente l'émission télévisée dominicale "Sept à huit"?
+nationalite:
+  - "France"
+metier:
+  - "présentateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Journaliste français associé à un moment symbolique de l'histoire de TF1 et à plusieurs émissions d'information grand public."
 revue_claude: 2026-12-22
@@ -43,11 +49,3 @@ Il a succédé à [[Patrick Poivre d'Arvor]] pour les journaux du week-end, cons
 Ce qui est moins connu, c'est qu'en 2012, [[Harry Roselmack]] a réalisé un documentaire intitulé "Devoir d'Enquête : Au cœur des Restos", générant une approche empathique et engagée des réalités sociales.   
 
 En plus de sa carrière à l'écran, il a aussi une nouvelle corde à son arc : l'écriture, avec la publication de son roman "Nouveau départ" en 2020.
-
-###### Archives questions
-
-Quel journaliste a marqué l'histoire de [[TF1]] en 2006 en devenant le premier Noir à présenter le [[journal télévisé]] de 20 heures ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien animateur de [[Radio France]] et [[Canal+]] a été choisi en 2006 pour remplacer [[Patrick Poivre d'Arvor]] durant l'été ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été le premier animateur noir à intégrer l'équipe de l'émission [[Sept à Huit]] sur [[TF1]] en 2006 ? <!-- cm003 remplacée 2026-11-23 -->

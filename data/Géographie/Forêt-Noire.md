@@ -24,6 +24,9 @@ indice_6 :
   - randonnée
 questions:
  - Massif montagneux séparé des Vosges par la vallée du Rhin, je dois mon nom à l'aspect sombre...
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Massif allemand classique, exploitable en géographie, contes, tourisme, gastronomie et repères européens."
 revue_claude: 2026-12-17
@@ -48,11 +51,3 @@ Elle s'étend sur environ 160 km de long et jusqu'à 60 km de large, offrant de 
 Un fait étonnant à propos de la [[Forêt-Noire]] est qu'elle abrite le [[Titisee]], un lac glaciaire formé lors de la dernière période glaciaire, âgée d'environ 10 000 ans.  
 
 Assez curieusement, ce massif est également le berceau de l'horlogerie allemande, car c'est là que les célèbres horloges à coucou auraient été créées pour la première fois vers 1737, une information idéale pour les amateurs de quiz.
-
-###### Archives questions
-
-Dans quelle région montagneuse d'Allemagne, célèbre pour le gâteau du même nom, se trouve la source du [[Danube]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel massif forestier, ayant inspiré de nombreux contes des [[Frères Grimm]], est situé au sud-ouest de l'[[Allemagne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle forêt allemande, abritant le point culminant du [[Feldberg]] à 1 493 mètres, est un haut lieu du tourisme depuis le début du XIXème siècle ? <!-- cm003 remplacée 2026-11-23 -->

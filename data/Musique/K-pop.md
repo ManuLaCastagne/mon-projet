@@ -45,7 +45,3 @@ Un fait étonnant est que le groupe [[BTS]] a été le premier groupe de K-pop �
 En 2012, la chanson [[Gangnam Style]] de [[PSY]] a brisé les records en devenant la première vidéo sur [[YouTube]] à atteindre un milliard de vues, révolutionnant la popularité de la K-pop en ligne. 
 
 Les groupes de l'agence [[SM Entertainment]], tels que [[EXO]] et [[Super Junior]], ont également joué un rôle crucial en élargissant l'influence de la K-pop en Europe et en Amérique du Sud dès les années 2010.
-
-###### Archives questions
-
-Quel genre musical intègre des éléments de [[pop]], [[rock]], [[hip-hop]] et [[R&B]] et a conquis le monde grâce à des groupes comme [[BLACKPINK]] et [[EXO]] depuis le début des années 2000 ? <!-- cm003 remplacée 2026-11-23 -->

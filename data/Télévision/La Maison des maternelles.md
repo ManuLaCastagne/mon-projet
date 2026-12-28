@@ -39,9 +39,3 @@ Présentée par [[Agathe Lecaron]] depuis [[2016]], elle offre des conseils prat
 Un fait étonnant est que l'émission détient le record du plus long direct jamais réalisé en France pour une émission sur la parentalité, avec une diffusion spéciale de huit heures pour son 500e épisode.
 
 Elle a su fidéliser son public, en partie grâce au charme et à la compétence des animateurs, mais aussi par sa capacité à traiter de sujets sérieux avec décontraction et bienveillance.
-
-###### Archives questions
-
-Quel programme diffusé sur [[France Télévisions]] a changé de nom en [[2016]] pour devenir une émission quotidienne dédiée à la parentalité, remplaçant "Les Maternelles" ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle émission française créée en [[2001]] a pour but d'informer et d'accompagner les parents et futurs parents sur des sujets liés à la parentalité et la petite enfance ? <!-- cm003 archivée 2026-11-23 -->

@@ -40,11 +40,3 @@ Quel film adapte un roman homonyme de [[Pierre Pelot]], où les frères Voke con
 ###### Description
 
 Le film "Un été en pente douce", réalisé par [[Gérard Krawczyk]], est sorti en 1987. Il met en vedette [[Jean-Pierre Bacri]], [[Pauline Lafont]] et [[Jacques Villeret]], qui délivrent des prestations mémorables dans ce drame empreint de sensualité et de tension. L'intrigue, adaptée du roman éponyme de [[Pierre Pelot]] publié en 1980, se déroule dans un village du sud de la France, où les personnages principaux sont confrontés à des rivalités et des passions ardentes. La musique du film, composée par [[Louis Chedid]], contribue à créer une atmosphère à la fois languissante et captivante.
-
-###### Archives questions
-
-Quel film français de [[Gérard Krawczyk]] sorti en 1987 met en scène les acteurs [[Jean-Pierre Bacri]] et [[Pauline Lafont]] dans un cadre rural et dramatique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, adapté du roman éponyme de [[Pierre Pelot]], explore les tensions familiales et les relations complexes entre habitants d'un village avec une bande sonore composée par [[Coluche]] et [[Charlélie Couture]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long métrage le personnage de [[Fane]], interprété par [[Jean-Pierre Bacri]], retourne-t-il dans son village natal pour s'occuper de l'héritage familial après la mort de sa mère ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,14 +24,13 @@ questions:
  - En 1988, quel film de Jean-Jacques Annaud a pour personnages deux plantigrades poursuivis par deux chasseurs ?
 culture_g_score: 64
 culture_g_justification: "Film populaire de Jean-Jacques Annaud, mémorable par son ours, ses paysages et son adaptation littéraire, mais aux angles limités."
+revue_claude: 2026-12-27
 ---
 ![Image de L'Ours](https://upload.wikimedia.org/wikipedia/commons/3/3d/Polar_Bear_AdF.jpg)
 
 ###### Questions
 
 Quel film de [[Jean-Jacques Annaud]] sorti en 1988 met en scène un ours orphelin qui lutte pour survivre dans la nature sauvage ?
-
-Dans quel long-métrage basé sur le roman de [[James Oliver Curwood]], un ours nommé [[Thor]] doit-il affronter des chasseurs dans les montagnes canadiennes ?
 
 Quel film, dont la bande originale a été composée par [[Philippe Sarde]], a remporté le César du meilleur réalisateur en 1989 ?
 

@@ -17,16 +17,11 @@ questions:
  - Primate pouvant être dit jaune ou olive en Afrique. Je vis en troupe mixte, dormant la nuit dans les arbres et me déplaçant le jour sur...
 culture_g_score: 64
 culture_g_justification: "Primate bien connu, associé à l'Afrique, aux sociétés animales et à quelques observations comportementales."
+revue_claude: 2026-12-27
 ---
 ![Image de Babouin](https://upload.wikimedia.org/wikipedia/commons/e/e9/Papio_papio_and_juvenile_Port_Lympne_Wild_Animal_Park.jpg)
 
 ###### Questions
-
-En 2009, quel [[Primates|primate]] a été découvert utilisant des outils pour creuser afin d'extraire de la nourriture dans une étude menée en [[Éthopie]] par l'Université de [[Stirling]] ?
-
-Quel animal a été observé en 2011 mettant en place un système de hiérarchie sociale complexe dans le [[Calendar Garden]] du [[Zoo de Sydney]] ?
-
-Quel animal, en 2020, a obtenu des scores comparables à ceux de jeunes enfants dans des tests cognitifs menés par la [[Université de l'Ohio]] ?
 
 ###### Description
 

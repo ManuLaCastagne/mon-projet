@@ -22,18 +22,25 @@ indice_6 :
   - Premier artiste à mélanger gospel et rhythm and blues
 questions:
  - En 1955, avec la chanson "I Got A Woman", parlant de sexe sur un rythme liturgique, quel chanteur et pianiste provoque un énorme scandale?
+nationalite:
+  - "États-Unis"
+metier:
+  - "pianiste"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Ray Charles est une figure majeure du rhythm and blues et de la soul, avec des liens fréquents au jazz, au gospel, aux Grammy Awards et à l'histoire américaine."
+revue_claude: 2026-12-28
 ---
 ![Image de Ray Charles](https://upload.wikimedia.org/wikipedia/commons/e/e8/Ray_Charles_classic_piano_pose.jpg)
 
 ###### Questions
 
-Quel célèbre musicien, ayant perdu la vue à l'âge de sept ans, a reçu 17 [[Grammy Awards]] au cours de sa carrière ?
+Quel chanteur et pianiste, aveugle depuis l'âge de sept ans, improvise « [[What'd I Say]] » en 1959 lors d'un concert à [[Milwaukee]] ?
 
-Quel artiste a fait partie de la première promotion d'intronisés au [[Rock and Roll Hall of Fame]] en 1986 ?
+Quel musicien surnommé « Genius » fait partie des premiers intronisés au [[Rock and Roll Hall of Fame]] en 1986 ?
 
-Quel chanteur a réalisé une célèbre reprise de la chanson "Georgia on My Mind" en 1960, qui est devenue la chanson officielle de la [[Géorgie (USA)]] en 1979 ? <!-- score: 4 -->
+Quel chanteur a enregistré en 1960 « Georgia on My Mind », devenue en 1979 l'hymne officiel de l'État de [[Géorgie (USA)]] ?
 
 ###### Description
 

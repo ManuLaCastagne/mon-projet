@@ -18,6 +18,9 @@ indice_6 :
   - légende romantique
 questions:
  - Héroïne de légende ayant inspiré à Franz Liszt un lied composé en 1841 sur un poème de Heinrich Heine, je suis présentée comme une femme dont la beauté irrésistible a fait le malheur. Imaginée ou popularisée au Culture_G/XIXe siècle par le poète allemand Klemens Brentano, je peignais mes longs cheveux...
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "La Lorelei relie folklore allemand, Rhin, poésie et musique, mais demeure une référence moins incontournable que les grands mythes européens."
 revue_claude: 2026-12-13
@@ -41,7 +44,3 @@ Selon la légende, elle aurait hypnotisé les marins par son chant envoûtant, l
 Un fait étonnant est que le poème célèbre sur la [[Lorelei]], écrit par [[Heinrich Heine]], a été publié en 1824, mais beaucoup ne savent pas que ce poème a donné lieu à de nombreuses compositions musicales, dont une part savante attribue souvent à [[Franz Liszt]] sa popularité bien que ce dernier n'ait jamais explicitement mis en musique ces vers. 
 
 En 2002, le paysage culturel du [[Rhin moyen]] supérieur, incluant le rocher de la [[Lorelei]], a été inscrit au patrimoine mondial de l'[[UNESCO]], en raison de sa fusion unique entre nature et culture.
-
-###### Archives questions
-
-Quelle figure mythique de la culture allemande a inspiré une chanson interprétée par la chanteuse [[Nico]] en 1969, et est aussi évoquée dans l'œuvre lyrique du compositeur [[Friedrich Silcher]] en 1837 ? <!-- cm003 remplacée 2026-11-23 -->

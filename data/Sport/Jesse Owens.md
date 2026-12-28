@@ -18,6 +18,12 @@ indice_5:
   - Long saut
 indice_6:
   - 100 mètres
+nationalite:
+  - "États-Unis"
+metier:
+  - "athlète"
+  - "sprinteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Jesse Owens est une figure universelle, au croisement de l’athlétisme, des Jeux de 1936, de l’histoire du nazisme et de la lutte contre le racisme."
 revue_claude: 2026-12-12
@@ -41,9 +47,3 @@ Lors des [[Jeux olympiques]] de [[Berlin]] en [[1936]], il a remporté quatre m�
 Fait moins connu, pendant ces jeux, [[Jesse Owens]] a établi trois records du monde et a égalé un quatrième en moins d'une heure, un exploit qui reste inégalé dans l'histoire de l'athlétisme. 
 
 En plus de son talent sur la piste, [[Owens]] a été salué pour sa capacité à utiliser sa notoriété pour promouvoir l'égalité et lutter contre les injustices raciales aux [[États-Unis]].
-
-###### Archives questions
-
-Qui est devenu célèbre pour avoir contredit la théorie de la supériorité aryenne de [[Adolf Hitler]] lors des [[Jeux Olympiques|Jeux olympiques]] de [[Berlin]]? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1936 à Berlin, quel athlète américain réussit l'exploit de remporter 4 titres olympiques en sprint dans le 100 m ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,11 +43,3 @@ Diplômé en 1981 de l'Université [[Amherst]] dans le [[Massachusetts]] en scie
 En 2006, il est devenu le premier chef d'État en fonction à se rendre au [[Pôle Nord]], où il a planté le drapeau de Monaco, marquant un engagement en faveur des causes environnementales.
 
 [[Albert II]] a épousé [[Charlène Wittstock]], une ancienne nageuse olympique sud-africaine, le 2 juillet 2011, consolidant ainsi les relations internationales de Monaco avec l'Afrique du Sud.
-
-###### Archives questions
-
-En quelle année le [[Albert II]] de [[Monaco]] a-t-il participé aux [[Jeux olympiques d'hiver]] pour la première fois en tant que membre de l'équipe de [[bobsleigh]] monégasque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement marquant dans la carrière de naviguant le prince [[Albert II]] a-t-il vécu en 2005, devenant ainsi le premier chef d'État à visiter le [[Pôle Nord]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre honorifique a été conféré au prince [[Albert II]] en 2009 en raison de son engagement envers la protection de l'[[environnement]] et du patrimoine maritime ? <!-- cm003 remplacée 2026-11-23 -->

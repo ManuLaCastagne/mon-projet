@@ -22,16 +22,15 @@ indice_6:
   - montagne de Krasnaya Polyana
 culture_g_score: 80
 culture_g_justification: "Jeux d’hiver très médiatisés, exploitables par leur coût, leur contexte russe, leurs controverses et l’introduction de nouvelles épreuves."
+revue_claude: 2026-12-26
 ---
 ![Image de Sotchi 2014](https://upload.wikimedia.org/wikipedia/commons/9/9c/Stamps_of_Russia_2012_No_1559-61_Mascots_2014_Winter_Olympics.jpg)
 
 ###### Questions
 
-Quel événement sportif a vu [[Vladimir Poutine]] superviser la cérémonie d'ouverture en [[Russie]] pour la première fois depuis l'effondrement de l'[[Union soviétique]] ?
+Quels [[Jeux olympiques d'hiver]], disputés en Russie, sont déclarés ouverts par [[Vladimir Poutine]] ?
 
-Dans quelle ville la [[patineuse artistique]] [[Adelina Sotnikova]] a-t-elle remporté la médaille d'or controversée face à la favorite [[Yuna Kim]] ?
-
-À quels [[Jeux olympiques d'hiver]] a-t-on introduit pour la première fois le style de snowpark en [[slope style]] ?
+À quels [[Jeux olympiques d'hiver]] le [[slopestyle]] fait-il son apparition, en ski comme en snowboard ?
 
 ###### Description
 

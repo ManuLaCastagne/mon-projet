@@ -14,6 +14,7 @@ indice_5 :
   - Mur Servius
 indice_6 : 
   - Tracer à la charrue
+revue_claude: 2026-12-27
 ---
 
 ![Image de Pomoerium](https://upload.wikimedia.org/wikipedia/commons/3/32/Roma_quadrata_-_Palatina%2C_Vierregionenstadt_und_Servianische_Stadt.jpg)

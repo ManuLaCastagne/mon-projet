@@ -24,16 +24,15 @@ indice_6 :
   - Place centrale historique
 culture_g_score: 71
 culture_g_justification: "Ensemble monumental majeur de Samarcande, utile pour l'histoire timouride, l'islam, l'Ouzbékistan et l'architecture persane."
+revue_claude: 2026-12-27
 ---
 ![Image de Registan]()
 
 ###### Questions
 
-Dans quelle ville d'Ouzbékistan peut-on trouver un ensemble historique de madrasas des [[XVe]] et [[XVIIe]] siècles, classé au patrimoine mondial de l'[[UNESCO]] ?
+Quelle place de [[Samarcande]], en Ouzbékistan, est bordée de trois madrasas des XVe et XVIIe siècles ?
 
 Quel site architectural au cœur de [[Samarkand]] inclut des madrasas bâties sous les règnes timouride et shaybanide, célèbre pour ses riches décorations en mosaïques et dorures ?
-
-Quel ensemble monumental, restauré au [[XXe]] siècle, est une expression majeure de l'architecture islamique d'Asie centrale, associant architecture persane et traditions locales ?
 
 ###### Description
 

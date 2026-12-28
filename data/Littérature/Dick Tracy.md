@@ -45,7 +45,3 @@ Connu pour son style distinctif, Dick Tracy se distingue par sa mâchoire carré
 Un fait étonnant sur Dick Tracy est qu'il a été l'un des premiers à populariser l'utilisation d'un dispositif de communication portable, inspirant par la suite des innovations technologiques, bien avant l'avènement des téléphones portables et des montres connectées. 
 
 Son impact sur la culture populaire a été tel qu'il a même reçu une adaptation cinématographique en 1990, réalisée par [[Warren Beatty]], qui a remporté trois [[Oscars]] l'année suivante.
-
-###### Archives questions
-
-Quel détective fictif est connu pour son utilisation d'un équipement high-tech et est devenu un symbole de la lutte contre le crime dans la bande dessinée américaine depuis son introduction en 1931 ? <!-- cm003 remplacée 2026-11-23 -->

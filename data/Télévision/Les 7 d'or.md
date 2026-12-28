@@ -43,9 +43,3 @@ L'une des éditions marquantes a eu lieu en [[1994]], lorsque l'animateur [[Bern
 Un fait peu connu est que c'est en [[1999]] que l'émission a eu lieu pour la dernière fois, mettant fin à une tradition de 14 ans qui a souvent été comparée aux [[Emmy Awards]] américains dans son approche et son influence sur l'industrie télévisuelle française. 
 
 Un record étonnant est celui de [[Patrick Poivre d'Arvor]], qui détient le plus grand nombre de 7 d'or reçus pour un présentateur de journal télévisé, avec pas moins de six trophées, ce qui fait de lui une figure incontournable de l'info en France pendant la période d'activité de la cérémonie.
-
-###### Archives questions
-
-Quel événement télévisuel français, créé en [[1985]], a récompensé les programmes et les personnalités du petit écran jusqu'en [[2003]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel prix, souvent comparé aux [[Emmy Awards]] américains, célèbre chaque année la télévision française et a été organisé par l'[[Académie des 7 d'or]] ? <!-- cm003 remplacée 2026-11-23 -->

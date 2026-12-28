@@ -8,19 +8,20 @@ date:
   - 1992/02/08
 annee: 1992
 indice_1:
-  - Jeux Olympiques d'hiver
+  - patinage artistique
 indice_2:
-  - France
+  - cérémonie d'ouverture
 indice_3:
   - Savoie
 indice_4:
-  - cérémonie d'ouverture
+  - France
 indice_5:
-  - patinage artistique
-indice_6:
   - cinq anneaux olympiques
+indice_6:
+  - Jeux Olympiques d'hiver
 culture_g_score: 80
 culture_g_justification: "Édition française marquante des Jeux d’hiver, utile pour des questions sur l’olympisme, les sites et les innovations sportives."
+revue_claude: 2026-12-26
 ---
 ![Image de Albertville 1992](https://upload.wikimedia.org/wikipedia/commons/d/da/1992_Winter_Olympics_Albertville_monument.JPG)
 
@@ -28,7 +29,7 @@ culture_g_justification: "Édition française marquante des Jeux d’hiver, util
 
 Quel événement sportif d'envergure internationale a marqué la France en hiver et a été inauguré par le président [[François Mitterrand]] ? <!-- score: 4 -->
 
-Quelle ville française a accueilli les [[Jeux olympiques d'hiver]] pour la toute première fois en 1992 ? <!-- score: 8 -->
+Quelle ville française accueille les [[Jeux olympiques d'hiver de 1992]] ?
 
 Quelle compétition a révélé pour la première fois en 1992 le programme de ski freestyle aux [[Jeux olympiques]], se tenant dans cette ville française ?
 

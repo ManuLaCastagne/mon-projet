@@ -18,8 +18,14 @@ indice_5 :
   - Nicolas Mahut
 indice_6 : 
   - ATP
+nationalite:
+  - "États-Unis"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Isner est principalement retenu pour le plus long match de l’histoire contre Nicolas Mahut, ce qui limite sa transversalité."
+revue_claude: 2026-12-27
 ---
 ![Image de John Isner](https://upload.wikimedia.org/wikipedia/commons/1/16/Isner_WM19_%2818%29_%2848522000702%29.jpg)
 
@@ -28,8 +34,6 @@ culture_g_justification: "Isner est principalement retenu pour le plus long matc
 Quel joueur de tennis a remporté le match de tennis le plus long de l'histoire lors du tournoi de [[Wimbledon]] en [[2010]] ? 
 
 Quel athlète est connu pour avoir joué le match le plus long dans l'histoire des tournois du Grand Chelem, durant une rencontre contre [[Nicolas Mahut]] ? 
-
-Quel joueur de tennis a été vainqueur en simple de la [[Coupe Davis]] avec l'équipe des [[États-Unis]] en [[2018]] ?
 
 ###### Description
 

@@ -20,6 +20,7 @@ indice_6 :
   - Noé
 culture_g_score: 100
 culture_g_justification: "L'Ancien Testament est un socle majeur de culture religieuse, littéraire et artistique, source de récits et de références extrêmement fréquents."
+revue_claude: 2026-12-27
 ---
 ![Image de Ancien Testament](https://upload.wikimedia.org/wikipedia/commons/2/2e/Kinh_Thanh_Cuu_Uoc_Va_Tan_Uoc_1925.pdf)
 
@@ -29,7 +30,7 @@ Dans quel recueil de textes, souvent daté entre le XIIᵉ et le IIᵉ siècle a
 
 Comment s'appelle la partie de la [[Bible]] contenant des livres tels que la [[Genèse]], l'[[Exode]] et les [[Psaumes]], souvent lue et étudiée dans le judaïsme et le christianisme ?
 
-Dans quel texte religieux, dont les premières versions ont commencé à être compilées vers 1200 avant J.-C., trouve-t-on des récits comme ceux de [[Adam]] et [[Ève]] ou [[Noé]] et le déluge ?
+Comment les chrétiens appellent-ils la première partie de la Bible, où figurent les récits d'Adam et Ève et de Noé ?
 
 ###### Description
 

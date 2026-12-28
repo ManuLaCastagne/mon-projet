@@ -20,12 +20,13 @@ questions:
  - Dans la [[mythologie grecque]], quel devin fut frappé de cécité par Héra après avoir révélé qu'en amour, la femme prenait plus de plaisir que l'homme ?
 culture_g_score: 80
 culture_g_justification: "Tirésias est un personnage très rentable grâce à ses prophéties, sa cécité, sa transformation, Thèbes et son rôle dans l'Odyssée."
+revue_claude: 2026-12-27
 ---
 ![Image de Tirésias](https://upload.wikimedia.org/wikipedia/commons/5/5c/Pr%C3%A9sident_Tir%C3%A9sias_Simon_Sam.png)
 
 ###### Questions
 
-Quel devin [[Grec]] aveugle a été transformé en femme pendant sept ans après avoir séparé des serpents en train de s'accoupler ? <!-- score: 6 -->
+Quel devin grec aveugle a été transformé en femme pendant sept ans après avoir séparé des serpents en train de s'accoupler ?
 
 Quel célèbre prophète de la mythologie [[grecque]] a vécu une querelle divine entre [[Héra]] et [[Zeus]] sur la question de qui, entre l'homme et la femme, éprouve le plus de plaisir pendant l'acte sexuel ? <!-- score: 6 -->
 

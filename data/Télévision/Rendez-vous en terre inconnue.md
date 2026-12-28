@@ -19,6 +19,9 @@ indice_5 :
   - rencontre culturelle
 indice_6 : 
   - découverte
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Programme durable et populaire, ouvrant sur les personnalités participantes, les peuples rencontrés, la géographie et le voyage."
 ---

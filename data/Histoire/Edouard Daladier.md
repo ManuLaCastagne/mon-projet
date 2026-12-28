@@ -7,21 +7,22 @@ tags:
 debut: 1884
 fin: 1970
 indice_1 : 
-  - Léon Blum
-indice_2 : 
-  - Accords de Munich
-indice_3 : 
-  - Front populaire
-indice_4 : 
   - Troisième République
+indice_2 : 
+  - Front populaire
+indice_3 : 
+  - Léon Blum
+indice_4 : 
+  - Président du Conseil français
 indice_5 : 
   - Déclaration de guerre à l'Allemagne
 indice_6 : 
-  - Président du Conseil français
+  - Accords de Munich
 questions:
  - En 1938, qui succède à Léon Blum ?
 culture_g_score: 64
 culture_g_justification: "Personnalité significative de la Troisième République et des accords de Munich, avec une présence régulière mais non centrale dans les quiz."
+revue_claude: 2026-12-25
 ---
 ![Image de Edouard Daladier](https://upload.wikimedia.org/wikipedia/commons/e/ec/%C3%89douard_Daladier.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Personnalité significative de la Troisième Républiq
 Quel homme politique français a signé les [[Accords de Munich]] en [[1938]], permettant à [[Adolf Hitler]] d'annexer une partie de la [[Tchécoslovaquie]] sans intervention militaire ? <!-- score: 4 -->
 
 Qui était le Premier ministre français lors du début de la [[Seconde Guerre mondiale]] en [[1939]], avant d'être remplacé par [[Paul Reynaud]] après avoir créé une fin de "drôle de guerre" ?
-
-Quel homme politique a été emprisonné à [[Feldafing]] en [[Allemagne]] pendant l'[[Occupation nazie]] après avoir été accusé de trahison lors du procès de [[Riom]] en [[1942]] ?
 
 ###### Description
 

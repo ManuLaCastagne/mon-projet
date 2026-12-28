@@ -23,18 +23,24 @@ indice_6 :
   - Giovanni Antonio Canal
 questions:
  - Sous quel pseudonyme connaît-on Giovanni Antonio Canal qui a notamment peint le pont du Rialto à Venise ?
+nationalite:
+  - "Italie"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Peintre emblématique des vedute vénitiennes, utile pour l’art du XVIIIe siècle, Venise et la perspective, mais de portée assez spécialisée."
+revue_claude: 2026-12-23
 ---
 ![Image de Canaletto](https://upload.wikimedia.org/wikipedia/commons/5/5b/House_of_Canaletto%2C_Venice.jpg)
 
 ###### Questions
 
-Quel peintre vénitien, connu pour ses paysages urbains caractéristiques appelés "[[vedute]]", a partagé ses compositions à partir des années 1720 en allant jusqu'à s'installer à [[Londres]] en 1746 ?
+Quel peintre vénitien, auteur de vedute de Venise, part pour Londres en 1746 à l'âge de 49 ans ?
 
-Quel artiste, appartenant à l'école vénitienne du [[XVIIIe siècle]], a inspiré des générations de peintres avec son approche novatrice de la perspective, notamment dans le célèbre cycle de tableaux des [[Vedute de Rome]], produit entre 1740 et 1750 ? <!-- score: 4 -->
+Quel peintre vénitien peint en 1723 ses premières vedute de Venise, peut-être commandées par le prince Joseph Wenzel Ier de Liechtenstein ?
 
-Quel créateur, maître incontesté des vues détaillées de [[Venise]], a intégré des méthodes scientifiques comme la [[camera obscura]] pour renforcer la précision de ses paysages au cours de sa carrière florissante du début du [[XVIIIe siècle]] ?
+Quel peintre vénitien utilisait une chambre optique, dont un modèle est conservé au museo Correr de Venise ?
 
 ###### Description
 

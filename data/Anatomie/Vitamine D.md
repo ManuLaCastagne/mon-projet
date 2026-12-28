@@ -7,7 +7,3 @@ revue_claude: 2026-12-07
 ###### Questions 
 
 Quel nutriment, appelé aussi calciférol, est synthétisé par la peau exposée au soleil ?
-
-###### Archives questions
-
-Quelle vitamine existant sous cinq formes également appelée [[Calciférol]] est synthétisée  par le corps lors de l'exposition au soleil ? <!-- cm003 remplacée 2026-11-23 -->

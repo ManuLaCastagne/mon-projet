@@ -43,9 +43,3 @@ Commandée par le général [[George G. Meade]], l'armée de l'[[Union]] a repou
 Fait étonnant, la bataille a été l'une des plus meurtrières de l'histoire des États-Unis, avec environ 51 000 soldats blessés, tués ou portés disparus en à peine trois jours, un chiffre colossal dans le contexte du 19e siècle. 
 
 Le célèbre [[Discours de Gettysburg]], prononcé par le président [[Abraham Lincoln]] le 19 novembre [[1863]], a ensuite transformé le champ de bataille en un symbole de sacrifice et de renouveau national.
-
-###### Archives questions
-
-Quel événement militaire a été l'un des engagements les plus meurtriers sur le sol américain avec environ 51 000 victimes, y compris les morts, les blessés et les disparus ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on le point culminant de l'invasion du [[Nord]] par l'Armée de [[Robert E. Lee]], qui s'est déroulé en [[Pennsylvanie]] et a été immortalisé dans le discours d'[[Abraham Lincoln]] plus tard cette même année ? <!-- cm003 remplacée 2026-11-23 -->

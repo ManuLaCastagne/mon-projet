@@ -20,16 +20,15 @@ questions:
  - Dans la [[mythologie grecque]], quel roi de Lydie est célèbre pour son extraordinaire richesse...
 culture_g_score: 68
 culture_g_justification: "Roi célèbre pour sa richesse et sa chute face à Cyrus, mais moins fréquent que les grandes figures de l'Antiquité."
+revue_claude: 2026-12-27
 ---
 ![Image de Crésus](https://upload.wikimedia.org/wikipedia/commons/c/cd/Notodontid_Moth_%28Chliara_cresus%29_%2838299673425%29.jpg)
 
 ###### Questions
 
-Quel roi légendaire de [[Lydie]], célèbre pour sa richesse inégalée, a régné de 595 à 546 av. J.-C. ?
+Quel roi de Lydie, à la richesse proverbiale, offrit au sanctuaire de Delphes un lion tout en or ?
 
-Quel personnage mythologique aurait, selon l'histoire, obtenu de [[Dionysos]] le pouvoir de transformer tout ce qu'il touchait en or ? <!-- score: 4 -->
-
-De quel roi mythique le poète [[Hérodote]] a-t-il décrit la chute face à [[Cyrus II]] en 546 av. J.-C. ?
+Quel roi lydien, selon l'historien Hérodote, fut vaincu par Cyrus II ?
 
 ###### Description
 

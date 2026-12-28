@@ -22,6 +22,11 @@ indice_6:
   - Memphis
 questions:
   - C'est Aristide Bruant qui interprète ici "Auprès de ma blonde", qui aurait été écrite par André Joubert du Collet, un lieutenant de la marine royale de Louis XIV. En 1967, dans le film "Croisière surprise", quel rockeur interprète une version anglaise de "Auprès de ma blonde"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure fondatrice du rock et icône américaine, mobilisable sur la musique, le cinéma, l'armée, les États-Unis et la culture populaire."
 revue_claude: 2026-12-19
@@ -49,15 +54,3 @@ Bien que ses débuts aient eu lieu à [[Memphis]], c'est en 1956 qu'il atteint l
 Fait étonnant, [[Elvis]] est également reconnu pour avoir tenu le record du plus grand nombre d'albums certifiés or et platine par la [[RIAA]] jusqu'à ce jour dans la catégorie rock masculin. 
 
 En 1973, son concert "Aloha from Hawaii" a été l'un des premiers à être diffusé à l'international via satellite, atteignant un milliard de téléspectateurs à travers le monde.
-
-###### Archives questions
-
-Quel artiste a reçu une carte de membre officiel du [[FBI]] en 1970 après avoir rencontré le président [[Richard Nixon]] à la [[Maison-Blanche]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1967, dans le film "Croisière surprise", quel rockeur interprète une version anglaise de "Auprès de ma blonde" de [[Georges Brassens]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été persécuté par son impresario, le Colonel Parker ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur a acheté la propriété de [[Graceland]] en 1957, faisant de cette demeure l'une des plus célèbres des États-Unis ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est devenu sergent dans l'armée américaine en 1960 après avoir interrompu sa carrière musicale pour servir deux ans en [[Allemagne de l'Ouest]] ? <!-- cm003 remplacée 2026-11-23 -->

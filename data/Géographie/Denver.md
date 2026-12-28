@@ -24,16 +24,15 @@ indice_6 :
   - Musée d'Art de Denver
 culture_g_score: 64
 culture_g_justification: "Grande ville américaine identifiable par le Colorado et les Rocheuses, avec quelques repères classiques mais une portée culturelle moyenne."
+revue_claude: 2026-12-28
 ---
 ![[Carte_Denver.png]]
 
 ###### Questions
 
-Dans quelle ville américaine a été fondée en [[1961]] l'entreprise de câble et communication [[TCI]] qui a dominé le marché jusqu'aux années 1990 ?
+Quelle ville, située à environ 1 609 mètres d'altitude, est surnommée « Mile High City » ?
 
-Quelle ville, située à une altitude de 1609 mètres au-dessus du niveau de la mer, est surnommée la "[[Mile-High City]]" ?
-
-Dans quelle ville les [[Journées Mondiales de la Jeunesse]] ont-elles été organisées en [[1993]], attirant des milliers de jeunes catholiques du monde entier ?
+Dans quelle ville américaine se tiennent les [[Journées mondiales de la jeunesse]] de 1993 ?
 
 ###### Description
 

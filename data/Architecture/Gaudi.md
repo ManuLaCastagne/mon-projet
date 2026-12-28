@@ -23,6 +23,7 @@ indice_6:
   - formes organiques
 culture_g_score: 89
 culture_g_justification: "Figure majeure de l’architecture mondiale, identifiable par la Sagrada Família, le modernisme catalan et de nombreuses œuvres barcelonaises."
+revue_claude: 2026-12-27
 ---
 ![Image de Gaudi](https://upload.wikimedia.org/wikipedia/commons/6/68/%28Barcelona%29_Tenebrae_Candelabra_-_Antoni_Gaud%C3%AD_-_Museums_of_the_Sagrada_Fam%C3%ADlia.jpg)
 
@@ -30,7 +31,7 @@ culture_g_justification: "Figure majeure de l’architecture mondiale, identifia
 
 Quel architecte espagnol, connu pour son style unique et exubérant, a commencé à travailler sur la [[Basilique de la Sagrada Família]] à [[Barcelone]] en 1883 et n'a jamais vu son achèvement de son vivant ? <!-- score: 6 -->
 
-Quel artiste et architecte, célèbre pour ses créations organiques et avant-gardistes, a conçu le parc [[Parc Güell]] entre 1900 et 1914 à [[Barcelone]] ?
+Quel artiste et architecte aux créations organiques a conçu le [[parc Güell]] à Barcelone entre 1900 et 1914 ?
 
 Qui est l'architecte à l'origine de la [[Casa Batlló]], un bâtiment remarquable de l'architecture moderniste catalane, rénové entre 1904 et 1906 à [[Barcelone]] ?
 

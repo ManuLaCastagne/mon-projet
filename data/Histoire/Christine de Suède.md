@@ -20,8 +20,14 @@ indice_6 :
   - elle s'est convertie au catholicisme
 questions:
  - Quelle souveraine, ayant régné sur la Suède de 1632…
+nationalite:
+  - "Suède"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Reine atypique par son abdication, sa conversion et son mécénat, permettant des questions historiques, religieuses et intellectuelles."
+revue_claude: 2026-12-25
 ---
 ![Image de Christine de Suède](https://upload.wikimedia.org/wikipedia/commons/f/fc/Christine%2C_reine_de_Su%C3%A8de_MET_DP832698.jpg)
 
@@ -30,8 +36,6 @@ culture_g_justification: "Reine atypique par son abdication, sa conversion et so
 Quelle reine, ayant abdiqué en [[1654]], est connue pour avoir favorisé les arts et les sciences et invité des intellectuels comme [[René Descartes]] à sa cour ?
 
 Quelle souveraine de [[Suède]] a choqué l'Europe en se convertissant au [[Catholicisme]] en [[1654]], après avoir abdiqué en faveur de son cousin ?
-
-Qui est cette monarque qui a instauré en [[1645]] la [[liberté de presse]] en [[Suède]], contribuant à la circulation des idées éclairées ? <!-- score: 5 -->
 
 ###### Description
 

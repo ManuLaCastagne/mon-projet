@@ -22,8 +22,15 @@ indice_6 :
   - rôle dans The Butler
 questions:
  - En 2013, dans le film "Le Majordome", magnifique, quel acteur incarne un domestique discret qui a servi 7 présidents américains ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "producteur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur oscarisé associé à quelques rôles marquants, mais moins transversal et incontournable que les très grandes stars américaines."
+revue_claude: 2026-12-27
 ---
 ![Image de Forest Whitaker](https://upload.wikimedia.org/wikipedia/commons/4/4b/Forest_Whitaker_by_Gage_Skidmore.jpg)
 
@@ -33,7 +40,7 @@ Quel acteur américain a remporté l'Oscar du meilleur acteur en 2007 pour son r
 
 Qui a incarné [[Idi Amin Dada]], l'ancien dictateur ougandais, dans un film sorti en 2006 ?
 
-Quel acteur a joué dans le film "[[Ghost Dog : La Voie du samouraï]]" réalisé par [[Jim Jarmusch]] en 1999 ?
+Quel acteur tient le rôle-titre du film « [[Ghost Dog : La Voie du samouraï]] » réalisé par [[Jim Jarmusch]] en 1999 ?
 
 ###### Description
 

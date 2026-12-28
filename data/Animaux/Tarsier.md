@@ -15,16 +15,15 @@ indice_6:
   - Animal nocturne et mystérieux
 culture_g_score: 40
 culture_g_justification: "Le tarsier est une curiosité zoologique connue pour ses yeux et ses bonds, mais rarement central dans un quiz généraliste."
+revue_claude: 2026-12-27
 ---
 ![Image de Tarsier](https://upload.wikimedia.org/wikipedia/commons/e/ec/Tarsier_Hugs_Mossy_Branch.jpg)
 
 ###### Questions
 
-Quel animal, vivant exclusivement dans certaines îles des [[Philippines]], est connu pour avoir des yeux proportionnellement plus grands que son cerveau ?
+Quel petit primate d'Asie du Sud-Est a des yeux dont chacun est aussi gros que son cerveau ?
 
-Quel petit [[Primates|primate]], dont les longs doigts sont adaptés pour chasser des insectes, appartient à la famille des [[Tarsiidae]] et a été étudié pour la première fois par [[Karl von Frisch]] en [[1916]] ?
-
-Quel mammifère, souvent mis en avant pour ses compétences en saut pouvant atteindre cinquante fois la longueur de son corps, vit principalement dans les forêts de [[Bornéo]] et [[Sumatra]] ?
+Quel petit primate nocturne de Bornéo et de [[Sumatra]] capture ses proies en bondissant d'une branche à l'autre ?
 
 ###### Description
 

@@ -45,9 +45,3 @@ Basé sur le roman éponyme de [[James Jones]], ce long-métrage se déroule pen
 Le film a été nominé pour sept Oscars, y compris celui du meilleur film, et se distingue par son casting d'ensemble impressionnant, comprenant des acteurs renommés tels que [[Sean Penn]] ou [[George Clooney]].
 
 Malgré le succès critique, [[La Ligne rouge]] est également connue pour son exploration philosophique et ses longues scènes contemplatives, marquant le retour de [[Terrence Malick]] au cinéma après une absence de 20 ans.
-
-###### Archives questions
-
-Quel long métrage, connu pour sa distribution impressionnante incluant [[Sean Penn]], [[Jim Caviezel]], [[Nick Nolte]] et [[George Clooney]], a été nommé à sept reprises aux Oscars en 1999 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, traitant de l'impact psychologique de la guerre, a été célébré pour sa bande originale composée par [[Hans Zimmer]] et a reçu une nomination pour la meilleure musique originale aux Oscars de 1999 ? <!-- cm003 remplacée 2026-11-23 -->

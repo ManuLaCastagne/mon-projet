@@ -7,21 +7,22 @@ tags:
 debut: 1870
 fin: 1870
 indice_1 : 
-  - Prusse
-indice_2 : 
-  - Napoléon III
-indice_3 : 
-  - défaite française
-indice_4 : 
   - siège de Paris
-indice_5 : 
+indice_2 : 
   - traité de Francfort
-indice_6 : 
+indice_3 : 
   - Troisième République
+indice_4 : 
+  - Napoléon III
+indice_5 : 
+  - défaite française
+indice_6 : 
+  - Prusse
 questions:
  - Conflit déclenché à la suite d'une manipulation diplomatique liée à la candidature d'un Hohenzollern au trône d'Espagne. J'ai débuté un 18 juillet. Ayant connu la charge de Reichshoffen. J'ai entraîné la chute du Second Empire...
 culture_g_score: 80
 culture_g_justification: "Guerre déterminante pour la chute du Second Empire, la Commune et la naissance de l'Allemagne impériale, avec de nombreuses entrées de quiz."
+revue_claude: 2026-12-24
 ---
 ![Image de Guerre de 1870](https://upload.wikimedia.org/wikipedia/commons/5/5c/Ulysses_S._Grant_1870-1880.jpg)
 

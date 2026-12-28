@@ -22,16 +22,13 @@ questions:
  - Quelle épouse de Philippe d'Orléans était surnommée la bonne grosse Allemande ?
 culture_g_score: 52
 culture_g_justification: "Témoin important de la cour de Louis XIV grâce à sa correspondance, mais personnalité moins connue du grand public."
+revue_claude: 2026-12-26
 ---
 ![Image de Princesse Palatine](https://upload.wikimedia.org/wikipedia/commons/7/78/Statue_Princesse_Palatine_Place_Princesse_Palatine_-_Asni%C3%A8res-sur-Seine_%28FR92%29_-_2024-04-06_-_2.jpg)
 
 ###### Questions
 
-Quel membre de la cour française, célèbre pour sa correspondance épistolaire, était une grande amie de [[Madame de Sévigné]] au XVIIᵉ siècle ?
-
-Quelle personnalité historique, ayant marié [[Philippe Ier, duc d'Orléans]], est connue pour ses lettres détaillant la vie à la cour de [[Louis XIV]] ?
-
-Quel titre portait [[Elisabeth Charlotte de Bavière]] après son mariage en 1671, faisant d'elle un personnage influent de l'histoire française ?
+Quelle épouse de [[Philippe d'Orléans (1640-1701)|Philippe d'Orléans]], frère de [[Louis XIV]], décrit dans ses lettres la vie de la cour ?
 
 ###### Description
 

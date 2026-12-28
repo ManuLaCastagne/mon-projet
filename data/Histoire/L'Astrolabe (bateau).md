@@ -9,28 +9,28 @@ debut_archive_cm034: "1826"
 fin: 1788
 fin_archive_cm034: ""
 indice_1 : 
-  - "La Pérouse"
+  - navire de la marine française
 indice_1_archive_cm034:
   - "Expédition de Jules Dumont d'Urville"
 indice_2 : 
-  - navire de la marine française
+  - découvertes scientifiques
 indice_3 : 
   - "la Boussole"
 indice_3_archive_cm034:
   - "exploration de l'Antarctique"
 indice_4 : 
-  - "Fleuriot de Langle"
+  - "Vanikoro"
 indice_4_archive_cm034:
   - "années 1830"
 indice_5 : 
-  - "Vanikoro"
+  - "Fleuriot de Langle"
 indice_5_archive_cm034:
   - "compagnon de La Zélée"
 indice_6 : 
-  - découvertes scientifiques
+  - "La Pérouse"
 culture_g_score: 39
 culture_g_justification: "L’Astrolabe est identifiable dans l’histoire des explorations et de La Pérouse, mais le navire lui-même constitue une connaissance très spécialisée."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-26
 ---
 ![Image de L'Astrolabe (bateau)](https://upload.wikimedia.org/wikipedia/commons/c/c8/Le_navire_l%27Astrolabe_%C3%A0_Hawai_en_mai_1786.jpg)
 <!-- image remplacée (cm034) : https://upload.wikimedia.org/wikipedia/commons/a/a8/Astrolabe_Zelee_Le_Breton.jpg -->
@@ -52,12 +52,6 @@ Construite à l'arsenal du Havre et lancée en 1781 sous le nom d'Autruche, elle
 Fleuriot de Langle meurt en décembre 1787 ; Robert Sutton de Clonard prend le commandement en janvier 1788, jusqu'au naufrage. 
 
 En 1827, le capitaine [[Peter Dillon]] découvre à Vanikoro le lieu de l'échouage. En souvenir de la frégate, [[Jules Dumont d'Urville]] rebaptise Astrolabe la corvette [[La Coquille]], avec laquelle il part sur la trace de La Pérouse.
-
-###### Archives questions
-
-Quel navire a été utilisé par [[Jean-François de La Pérouse]] lors de son expédition autour du monde commencée en [[1785]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel navire de l'expédition française a été retrouvé échoué près de l'île de [[Vanikoro]] par l'explorateur [[Dillon]] en [[1826]] ? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

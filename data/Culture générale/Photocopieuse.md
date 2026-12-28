@@ -1,2 +1,5 @@
-Question : Je fonctionne par [[Xérographie]]...
 
+
+###### Questions
+
+Quelle machine de bureau reproduit des documents par [[Xérographie]] ?

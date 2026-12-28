@@ -1,6 +1,7 @@
 ---
 culture_g_score: 72
 culture_g_justification: "Notion utile en neurologie, psychologie, comportement et physiologie, avec plusieurs formulations classiques."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions 

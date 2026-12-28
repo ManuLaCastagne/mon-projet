@@ -18,6 +18,9 @@ indice_5:
   - site archéologique
 indice_6:
   - pyramides
+pays:
+  - "Mexique"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Site maya majeur associé à Pakal et au patrimoine mondial, mais moins incontournable que Chichén Itzá ou Tikal."
 revue_claude: 2026-12-11
@@ -44,11 +47,3 @@ La cité a prospéré sous le règne du célèbre roi [[Pakal le Grand]], qui a 
 Un fait étonnant, peu connu, est qu'en 1952, l'archéologue [[Alberto Ruz Lhuillier]] a découvert une tombe magnifiquement ornée sous le [[Temple des Inscriptions]], marquant la première découverte d'un souverain maya connu à l'intérieur d'une pyramide. 
 
 [[Palenque]] est reconnue pour ses inscriptions détaillées et ses sculptures complexes, prenant une place importante dans l'étude de la mythologie et de l'écriture maya.
-
-###### Archives questions
-
-Quel ancien site culturel a été intégré à la liste du [[patrimoine mondial]] de l'[[UNESCO]] en [[1987]], notamment célèbre pour ses sculptures et architectures complexes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site archéologique [[maya]] a révélé la tombe du roi [[Pakal]], découverte en [[1952]], dans le [[Temple des Inscriptions]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle cité-état [[maya]], située dans l'actuel [[Chiapas]], a été l'une des plus puissantes pendant la période [[classique]] entre [[600]] et [[750]] apr. J.-C. ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

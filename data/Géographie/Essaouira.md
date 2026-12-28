@@ -26,17 +26,18 @@ questions:
  - Quelle ville du Maroc, sur l'Atlantique, était autrefois appelée Mogador ?
 culture_g_score: 60
 culture_g_justification: "Ville marocaine patrimoniale associée à Mogador, à l’UNESCO, au cinéma et à la musique, avec une bonne mais limitée rentabilité."
+revue_claude: 2026-12-28
 ---
 ![Image de Essaouira](https://upload.wikimedia.org/wikipedia/commons/9/97/Maroc_Essaouira_Luc_Viatour_4.JPG)
 
 ![[Carte_Essaouira.png]]
 ###### Questions
 
-Dans quelle ville marocaine a été tourné en 1952 le film [[Othello]] réalisé par [[Cinéma/Orson Welles]] ?  
+Dans quelle ville marocaine [[Orson Welles]] tourne-t-il des scènes de son « [[Othello (film, 1951)|Othello]] » ?
   
-Quelle ville portuaire était autrefois appelée [[Mogador]] et a été fortifiée par les ingénieurs européens au XVIIIe siècle ?  
+Quelle ville portuaire marocaine s'appelait autrefois [[Mogador]] ?
   
-Dans quel lieu inscrit au [[Patrimoine mondial de l’UNESCO]] depuis 2001 se déroule chaque année le [[Festival Gnaoua et Musiques du Monde]] ?
+Dans quelle ville, dont la médina est inscrite au patrimoine mondial depuis 2001, se tient le [[Festival Gnaoua et musiques du monde]] ?
 
 ###### Description
 

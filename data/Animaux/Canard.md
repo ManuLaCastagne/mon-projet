@@ -38,11 +38,3 @@ Cet animal appartient à l'ordre zoologique des [[Ansériformes]] et se trouve d
 Dans de nombreuses cultures, le [[Canard]] symbolise la liberté et l’adaptabilité en raison de sa capacité à se déplacer habilement entre l'eau, la terre et l'air. 
 
 Un fait intéressant est que certains canards sont capables de dormir avec un œil ouvert pour surveiller les prédateurs, ce qui pourrait être une question posée dans un quiz de jeux télévisés.
-
-###### Archives questions
-
-Quel animal est capable de produire un quacking qui ne fait pas d'écho, phénomène longtemps considéré comme un mythe mais étudié par des chercheurs en [[2003]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau pouvant être des espèces à sourcils ou à oreilles roses, a un corps fuselé aplati sur le ventre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau a la particularité d'avoir un pénis en forme de spirale qui peut mesurer jusqu'à 20 cm lorsqu'il est déployé chez certaines espèces ? <!-- cm003 remplacée 2026-11-23 -->

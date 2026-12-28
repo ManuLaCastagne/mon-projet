@@ -22,6 +22,9 @@ indice_6 :
   - patrimoine historique
 questions:
  - Lieu d'un conte de fées intitulé "Dornroschen" dans la version des frères Grimm, j'ai été représenté par Banksy dans une exposition temporaire en forme de parc d'attractions.  Inspiré à Charles Perrault  par le château d'Ussé, mes occupants sont plongés...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Château ligérien pittoresque associé à La Belle au bois dormant, mais cette association fournit peu d’angles indépendants en quiz."
 revue_claude: 2026-12-05
@@ -43,9 +46,3 @@ Construit au XVe siècle, ce château a été successivement embelli par les fam
 Un fait étonnant concernant le Château d'Ussé est qu'il abrite un ancien donjon restauré où [[Vauban]], célèbre ingénieur militaire, séjourna au XVIIe siècle pour planifier une partie de ses fortifications.
 
 En 1941, le Château d'Ussé fut classé monument historique, permettant ainsi de préserver son histoire riche et pleine de magie pour les générations futures.
-
-###### Archives questions
-
-Quel château a inspiré [[Charles Perrault]] pour écrire le conte de [[La Belle au bois dormant]] publié en 1697 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel château de la [[Vallée de la Loire]], connu pour son allure de conte de fées, est souvent associé à l'œuvre littéraire de [[Charles Perrault]] et son célèbre conte de 1697 ? <!-- cm003 remplacée 2026-11-23 -->

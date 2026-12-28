@@ -39,7 +39,3 @@ Quelle candidate remporte en décembre 2026 la 97e élection de [[Miss France]],
 Shana Mendes, née le 5 décembre 2007 à [[Croix (Nord)|Croix]], dans le Nord, est une reine de beauté française. Élue Miss Nord-Pas-de-Calais le 26 septembre 2026, elle devient [[Miss France]] 2027 le 12 décembre 2026, lors de la 97e élection du concours, organisée à l'Arena [[Futuroscope]] et diffusée sur [[TF1]].
 
 Elle succède à [[Hinaupoko Devèze]], Miss Tahiti 2025, et devient la cinquième Miss Nord-Pas-de-Calais couronnée Miss France, après notamment [[Camille Cerf]].
-
-###### Archives questions
-
-Quelle candidate remporte en 2026 la 97e élection de [[Miss France]], présentée par [[Jean-Pierre Foucault]] pour la 32e année consécutive ? <!-- cm003 remplacée 2026-11-23 -->

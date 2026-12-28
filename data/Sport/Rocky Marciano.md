@@ -18,6 +18,11 @@ indice_5:
   - KO contre Jersey Joe Walcott
 indice_6:
   - Brockton Blockbuster
+nationalite:
+  - "États-Unis"
+metier:
+  - "boxeur"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Légende historique de la boxe connue pour son invincibilité et son titre mondial des poids lourds, avec toutefois des angles de quiz assez concentrés."
 ---

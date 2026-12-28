@@ -20,6 +20,9 @@ indice_6 :
   - Architecte du socialisme de marché
 questions:
  - Proche de Mao, déchu puis réhabilité...
+nationalite:
+  - "Chine"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Dirigeant central de la Chine contemporaine, fréquemment associé aux réformes économiques, à l’ouverture et à Tian’anmen."
 ---
@@ -31,7 +34,7 @@ Quel dirigeant chinois a instauré la politique de la "porte ouverte" en [[1978]
 
 Quel leader chinois a lancé les réformes économiques et l'ouverture de la Chine aux investissements étrangers à partir de [[1978]] ?
 
-En [[Culture générale/1989]], qui était le leader chinois qui a ordonné la répression des manifestations de la [[place Tian'anmen]] ?
+En [[1989]], qui était le leader chinois qui a ordonné la répression des manifestations de la [[place Tian'anmen]] ?
 
 ###### Description
 

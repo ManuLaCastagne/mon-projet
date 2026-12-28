@@ -14,6 +14,7 @@ indice_5 :
   - conjonctivite
 indice_6 : 
   - chirurgie corrective
+revue_claude: 2026-12-27
 ---
 
 ![Image de Ectropion](https://upload.wikimedia.org/wikipedia/commons/3/37/Ectropion.JPG)

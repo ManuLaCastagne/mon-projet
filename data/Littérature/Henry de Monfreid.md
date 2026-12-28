@@ -21,6 +21,12 @@ indice_5:
   - Ethiopie
 indice_6:
   - Secrets de la Mer Rouge
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "aventurier"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Aventurier et écrivain associé à la mer Rouge, sujet pittoresque mais peu fréquent et faiblement structurant."
 ---

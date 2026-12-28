@@ -19,18 +19,23 @@ indice_6 :
   - Pâris
 questions:
  - Quel poème en 1924 chants, attribué à Homère, relate un épisode de la guerre de Troie et notamment la mort de Patrocle?
+auteur:
+  - "[[Homère]]"
+pays:
+  - "Grèce antique"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "L’Iliade est une œuvre fondatrice de la littérature mondiale, omniprésente dans les questions sur Homère, Achille, Troie et la civilisation grecque."
+revue_claude: 2026-12-27
 ---
-![Image de Iliade](https://upload.wikimedia.org/wikipedia/commons/6/6c/Fonderia_Nebiolo_art_studio_%28cropped%29.jpg)
+![Image de Iliade](https://upload.wikimedia.org/wikipedia/commons/d/dd/AmbrosianIliadPict47Achilles.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/6c/Fonderia_Nebiolo_art_studio_%28cropped%29.jpg -->
 
 ###### Questions
 
 Quel poème épique attribué à [[Homère]], composé au VIIIe siècle av. J.-C., raconte les exploits d'[[Achille]] pendant la guerre de [[Troie]] ?
 
 Quel récit antique commence par le mot grec "Μῆνις" (mênis), qui signifie "colère", et se concentre sur la colère d'[[Achille]] contre [[Agamemnon]] ?
-
-Quel texte célèbre évoque la présence du cheval de [[Troie]], bien que sa construction soit racontée de manière complète dans l'[[Odyssée]] ? <!-- score: 6 -->
 
 ###### Description
 

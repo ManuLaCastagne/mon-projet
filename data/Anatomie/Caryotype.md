@@ -7,7 +7,7 @@ tags:
 date: 1955
 culture_g_score: 72
 culture_g_justification: "Notion importante de génétique et de diagnostic, reliée aux chromosomes, aux anomalies et au dépistage prénatal."
-revue_claude: 2026-12-17
+revue_claude: 2026-12-27
 ---
 ![Image de Caryotype](https://upload.wikimedia.org/wikipedia/commons/d/df/Human_male_karyotpe_high_resolution.jpg)
 

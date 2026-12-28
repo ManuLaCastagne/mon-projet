@@ -22,6 +22,12 @@ indice_6 :
   - voix envoûtante
 questions:
  - Entre 2004 et 2007, quelle chanteuse a reçu 3 trophées dont un pour "La Marche de l'Empereur" ?
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+  - "musicienne"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Artiste française contemporaine identifiable par quelques bandes originales et récompenses, mais peu prioritaire en culture générale."
 revue_claude: 2026-11-26
@@ -45,9 +51,3 @@ Elle s'est fait connaître en 2003 avec son premier album éponyme, qui a obtenu
 Un fait étonnant sur [[Émilie Simon]] est qu'elle a également composé la bande originale du documentaire primé [[La Marche de l'empereur]], sorti en 2005, qui a connu un succès international, bien qu'en Amérique du Nord, c'est la version du compositeur [[Alex Wurman]] qui a été utilisée.  
 
 Elle détient également le record d'être l'une des rares artistes françaises à avoir réalisé une tournée nationale aux États-Unis, où elle a été acclamée par la critique.
-
-###### Archives questions
-
-Quel album d'[[Émilie Simon]] a remporté la [[Victoire de la Musique]] de l'[[Album électronique/groove/dance de l'année]] en 2004 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel album d'[[Émilie Simon]] a été utilisé pour la bande sonore du jeu vidéo [[Vampyr]] sorti en 2018 ? <!-- cm003 remplacée 2026-11-23 -->

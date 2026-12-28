@@ -17,6 +17,11 @@ indice_5:
   - Divorce à l'italienne
 indice_6:
   - La Grande Bouffe
+nationalite:
+  - "Italie"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur emblématique du cinéma italien et européen, lié à Fellini, à de nombreux classiques et à plusieurs prix internationaux."
 creation: cm033

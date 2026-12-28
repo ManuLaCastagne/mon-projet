@@ -6,6 +6,9 @@ tags:
   - Italie
   - France
 date: 1914
+revue_claude: 2026-12-27
 ---
-Question : Quel industriel français, d'origine italienne, né à [[Turin]] en 1914, est célèbre pour avoir commercialisé le stylo à bille en France?
 
+###### Questions
+
+Quel industriel français, d'origine italienne, né à [[Turin]] en 1914, est célèbre pour avoir commercialisé le stylo à bille en France?

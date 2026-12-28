@@ -39,11 +39,3 @@ Née à [[Paris]], cette icône de l'automobile française a été la première 
 Fait impressionnant, lors de son lancement, la [[Citroën DS]] a enregistré 12 000 commandes en seulement une journée, un record inégalé pour l'époque.
 
 Ce modèle est également célèbre pour sa suspension hydropneumatique, une technologie que [[Citroën]] a développée pour offrir un confort de conduite inégalé, notamment en absorbant les irrégularités de la route avec une fluidité remarquable.
-
-###### Archives questions
-
-Quel modèle de la marque [[Citroën]] a été présenté lors du salon de l'automobile de Paris en [[1955]], révolutionnant le design automobile par son aérodynamisme et sa suspension hydropneumatique innovante ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel véhicule a été utilisé par [[Charles de Gaulle]] pour sa parade en [[1968]], célèbre pour ses technologies avancées et sa silhouette futuriste ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel modèle de voiture a été surnommé "La déesse" en référence à sa désignation en français "Déesse", étant la première automobile à être dotée de freins à disque à l'avant en [[1955]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->

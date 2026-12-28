@@ -23,6 +23,7 @@ indice_6 :
   - Expéditions polaires
 culture_g_score: 88
 culture_g_justification: "Repère géographique et symbolique mondial, fréquemment associé aux explorations, à l’Arctique, aux pôles et aux enjeux climatiques."
+revue_claude: 2026-12-27
 ---
 ![[Carte_Pôle Nord.png]]
 
@@ -30,9 +31,9 @@ culture_g_justification: "Repère géographique et symbolique mondial, fréquemm
 
 Quel endroit a été atteint pour la première fois par voie terrestre en 1968 après une expédition dirigée par [[Ralph Plaisted]] ?
 
-À quel lieu a-t-on associé de nombreux mythes concernant l'existence d'une mystérieuse "mer polaire libre de glace" que l'explorateur [[Robert Peary]] tenta de valider en 1909 ?
+Quel lieu [[Robert Peary]] affirme-t-il avoir atteint le 6 avril 1909 avec [[Matthew Henson]], une revendication contestée ?
 
-Quel lieu a été officiellement survolé pour la première fois en 1926 par [[Richard Byrd]] et [[Floyd Bennett]] dans un vol controversé quant à sa véracité ?
+Quel lieu [[Richard Byrd]] et [[Floyd Bennett]] affirment-ils avoir survolé en avion le 9 mai 1926, un exploit contesté ?
 
 ###### Description
 

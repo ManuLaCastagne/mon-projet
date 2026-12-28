@@ -14,17 +14,14 @@ indice_5 :
   - Hérédité
 indice_6 : 
   - Dynastie
+revue_claude: 2026-12-27
 ---
 
 ![Image de Lignager](https://upload.wikimedia.org/wikipedia/commons/7/7f/LL-Q150_%28fra%29-LoquaxFR-lignager.wav)
 
 ###### Questions
 
-Quel terme désigne un système de filiation qui détermine l'appartenance à un groupe familial particulier, notamment dans les sociétés traditionnelles, et qui est souvent mentionné dans l'étude des structures sociales africaines et océaniennes ?
-
-Quel mot décrit un mode d'organisation sociale basé sur une ascendance commune, souvent exploité par les anthropologues pour comprendre la transmission culturelle et les relations familiales au sein d'une communauté ?
-
-Quel concept est utilisé en anthropologie pour désigner une structure familiale où des droits et des responsabilités sont transmis par l'appartenance à une lignée commune, souvent étudiée dans le contexte des systèmes de parenté des sociétés tribales ?
+Quel adjectif qualifie ce qui se rapporte à une lignée, c'est-à-dire aux descendants d'un ancêtre commun ?
 
 ###### Description
 

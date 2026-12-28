@@ -20,6 +20,9 @@ indice_6 :
   - musique de Lalo Schifrin
 questions:
  - C'est l'actrice Gail Fischer qui a reçu 2 Golden Globes dans les années 70.  Dans quelle série jouait-elle rôle de Peggy Fair, l'assistante d'un détective privé incarné par Mike Connors?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Série policière américaine classique utile pour Mike Connors, Gail Fisher et les poursuites télévisuelles, mais assez datée et spécialisée."
 revue_claude: 2026-12-10
@@ -41,9 +44,3 @@ Un fait peu connu est que [[Mannix]] a été l'une des premières séries télé
 La série est réputée pour ses scènes d'action intenses et réalistes, ce qui a valu à [[Mike Connors]] de réaliser la plupart de ses propres cascades, une pratique rare à cette époque. 
 
 En tout, la série [[Mannix]] compte 8 saisons et un total de 194 épisodes, marquant l'époque comme l'une des séries policières les plus longues jusqu'à sa fin.
-
-###### Archives questions
-
-Quelle série télévisée a marqué une transition majeure dans l'inclusion de la diversité culturelle en ayant [[Gail Fisher]] comme l'une des premières actrices afro-américaines à recevoir un [[Emmy Award]] en [[1970]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle série télévisée, diffusée de [[1967]] à [[1975]], utilise-t-on régulièrement des séquences de poursuites automobiles, souvent considérées comme spectaculaires pour l'époque ? <!-- cm003 remplacée 2026-11-23 -->

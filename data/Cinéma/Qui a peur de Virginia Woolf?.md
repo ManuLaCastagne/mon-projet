@@ -41,11 +41,3 @@ Dans quel film [[Elizabeth Taylor]] et [[Richard Burton]] incarnent-ils Martha e
 Ce drame, mettant en vedette [[Elizabeth Taylor]] et [[Richard Burton]], explore les complexités d'un couple marié à travers une soirée tumultueuse d'alcool et de jeux menteurs. Fait étonnant : ce film est le premier de l'histoire des [[Oscars]] à recevoir une nomination dans chacune des 13 catégories possibles à l'époque, remportant finalement cinq récompenses. 
 
 La performance d'[[Elizabeth Taylor]] fut particulièrement saluée, lui valant son deuxième [[Oscar de la meilleure actrice]], après celui obtenu pour "Une chatte sur un toit brûlant".
-
-###### Archives questions
-
-Quelle œuvre cinématographique, adaptée d'une pièce d'[[Edward Albee]], a marqué les débuts au cinéma de [[Mike Nichols]] comme réalisateur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, sorti en 1966, a remporté cinq [[Oscars]] malgré ses dialogues jugés alors particulièrement acerbes par la critique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film interprété par [[Elizabeth Taylor]] et [[Richard Burton]] explore les thèmes de la désillusion et de l'usure du mariage ? <!-- cm003 remplacée 2026-11-23 -->

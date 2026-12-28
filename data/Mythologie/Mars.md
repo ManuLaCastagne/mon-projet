@@ -20,6 +20,7 @@ questions:
  - Voyant mes amours avec Vénus chantées par Lucrèce au début de son poème "De La Nature", je suis fêté au printemps…
 culture_g_score: 80
 culture_g_justification: "Mars est le dieu romain de la guerre et le père légendaire de Romulus et Rémus, ce qui le rend fréquent dans les questions sur Rome antique."
+revue_claude: 2026-12-27
 ---
 ![Image de Mars](https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg)
 
@@ -28,8 +29,6 @@ culture_g_justification: "Mars est le dieu romain de la guerre et le père lége
 Quel dieu romain est associé à la guerre et a été un parent central dans la fondation légendaire de [[Rome]] ?
 
 Dans la [[mythologie romaine]], qui est le père mythologique de [[Romulus]] et [[Rémus]], les fondateurs de [[Rome]] ?
-
-Quel nom est donné à la planète rouge, d'après le dieu romain de la guerre, observée pour la première fois par l'astronome [Heinrich Wilhelm Olbers]] en 1802 ?
 
 ###### Description
 

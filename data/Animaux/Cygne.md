@@ -15,6 +15,7 @@ indice_6:
   - Symbole de pureté et de grâce
 culture_g_score: 84
 culture_g_justification: "Oiseau universellement reconnaissable, fortement présent dans la musique, la littérature, le ballet, les mythes et les expressions culturelles."
+revue_claude: 2026-12-27
 ---
 ![Image de Cygne](https://upload.wikimedia.org/wikipedia/commons/8/8d/Cygne_tubercul%C3%A9_juv%C3%A9nile_%28Cygnus_olor%29_-_t%C3%AAte_%281%29.jpg)
 
@@ -25,8 +26,6 @@ Quel grand oiseau est dit « tuberculé » ?
 Quel animal a inspiré l'œuvre de ballet emblématique créée par [[Piotr Ilitch Tchaïkovski]] en [[1877]] ? <!-- score: 5 -->
 
 Quel oiseau est connu pour son long cou élancé et a inspiré le célèbre mythe raconté par [[Hans Christian Andersen]] en [[1843]], intitulé "Le vilain petit canard" ?
-
-Quel animal est utilisé pour décrire la symphonie n°8 en ut majeur D.944, appelée "La Grande", par le compositeur [[Franz Schubert]], et est également connu pour parader élégamment sur l'eau ?
 
 ###### Description
 

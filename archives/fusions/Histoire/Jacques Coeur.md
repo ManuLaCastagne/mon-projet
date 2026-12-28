@@ -43,11 +43,3 @@ En [[1440]], il fut nommé argentier du roi, une position qui lui permit de dév
 Fait étonnant : il fut l'un des premiers Européens à introduire la poudre de sucre en provenance du [[Levant]] dans le royaume de France, un ingrédient de luxe à l'époque. 
 
 Accusé à tort de malversations en [[1451]], [[Jacques Coeur]] fut emprisonné, mais s'échappa en [[1455]] pour finir ses jours au service du pape à [[Rome]], où il mourut la même année.
-
-###### Archives questions
-
-Quel célèbre marchand français du [[15ème siècle]], connu pour être l'un des premiers à importer les produits de luxe du [[Moyen-Orient]], est décédé en [[1456]] après une carrière remplie de succès mais marquée par la disgrâce ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[grand Argentier]] de [[Charles VII]] a été accusé de malversations en [[1451]] et emprisonné au château de [[Lusignan]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage historique, ayant joué un rôle majeur dans la réorganisation financière de la [[Couronne de France]] au sortir de la [[Guerre de Cent Ans]], est né en [[1395]] à [[Bourges]] ? <!-- cm003 remplacée 2026-11-23 -->

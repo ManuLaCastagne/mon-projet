@@ -15,6 +15,7 @@ indice_6 :
   - Symbole de vitesse et agilité
 culture_g_score: 64
 culture_g_justification: "Catégorie animale familière, surtout utile pour quelques espèces, records de vitesse et références africaines."
+revue_claude: 2026-12-27
 ---
 ![Image de Antilope](https://upload.wikimedia.org/wikipedia/commons/c/c0/Zooparc_de_Beauval_-_Antilope_asiatique_-_2016_-_001.jpg)
 
@@ -23,8 +24,6 @@ culture_g_justification: "Catégorie animale familière, surtout utile pour quel
 Quel animal peut courir aussi vite que 98 km/h, rivalisant avec le célèbre [[guépard]] sur de courtes distances? 
 
 Quel type d'animal figure sur le logo de l'équipe de rugby sud-africaine depuis [[1906]]? <!-- score: 4 -->
-
-Quel animal fait partie des "Big Five" africains aux côtés de l'[[éléphant]], du [[lion]], du [[léopard]] et du [[rhinocéros]]?
 
 ###### Description
 

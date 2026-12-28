@@ -20,16 +20,13 @@ questions:
  - Est donné à un cyclone tropical très violent en Extrême-Orient.
 culture_g_score: 64
 culture_g_justification: "Monstre majeur de la mythologie grecque, régulièrement associé à Zeus, à Hésiode et à l'origine du terme typhon."
+revue_claude: 2026-12-27
 ---
 ![Image de Typhon](https://upload.wikimedia.org/wikipedia/commons/9/93/Typhon_Staatliche_Antikensammlungen_596.jpg)
 
 ###### Questions
 
 Selon la [[mythologie grecque]], quel monstre colossal, qualifié de "plus puissant et terrible des créatures", a été engendré par [[Gaïa]] et [[Tartare]] pour défier [[Zeus]] ?
-
-Dans quel récit mythologique, datant d'environ 700 av. J.-C., retrouvé dans les écrits d'[[Hésiode]], ce monstre menaçant est-il décrit comme ayant cent têtes de dragon ?
-
-Les [[Olympiens]], dirigés par [[Zeus]], ont affronté et vaincu ce monstre lors d'une bataille épique située sur une montagne qui partage son nom avec cette créature légendaire ; quel est le nom de ce monstre ?
 
 ###### Description
 

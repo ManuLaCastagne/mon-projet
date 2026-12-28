@@ -8,7 +8,7 @@ date:
   - 1940/03/15
 debut: 1940
 fin: 
-fin: None
+
 indice_1 : 
   - Steinbeck
 indice_2 : 
@@ -23,12 +23,16 @@ indice_6 :
   - 1940
 questions:
  - Quel film des années 40 avec Henry Fonda, tiré d'une oeuvre de John Steinbeck...
+realisateur:
+  - "[[John Ford]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grand classique de John Ford et de la littérature américaine, riche en questions sur Steinbeck, la crise de 1929, les Oscars et le cinéma engagé."
 revue_claude: 2026-12-14
 ---
-![Image de Les Raisins de la colère](https://upload.wikimedia.org/wikipedia/commons/0/07/Recueil._%22Les_raisins_de_la_col%C3%A8re%22_film_de_John_Ford_-_btv1b10525528p_%2807_of_71%29.jpg)
-
+![[Pasted image 20261227160347.png]]
 ###### Questions
 
 Quel film réalisé par [[John Ford]] en 1940, basé sur un roman de [[John Steinbeck]], a remporté deux Oscars, dont celui du meilleur réalisateur ?
@@ -46,7 +50,3 @@ L'histoire suit la famille [[Joad]], obligée de quitter l'[[Oklahoma]] en raiso
 Le rôle principal, celui de [[Tom Joad]], est brillamment interprété par [[Henry Fonda]], ce qui lui vaudra une nomination à l'Oscar du meilleur acteur. 
 
 Le film a reçu deux Oscars, dont celui du meilleur réalisateur pour [[John Ford]] et reste un témoignage poignant des difficultés économiques de l'époque.
-
-###### Archives questions
-
-Quel film, salué pour sa représentation réaliste des difficultés économiques et sociales, a été conservé en 1989 dans le [[National Film Registry]] de la bibliothèque du [[Congrès des États-Unis]] pour son importance culturelle ? <!-- cm003 remplacée 2026-11-23 -->

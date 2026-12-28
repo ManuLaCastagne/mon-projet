@@ -20,6 +20,11 @@ indice_5 :
   - roman gothique
 indice_6 : 
   - portrait enchanté
+auteur:
+  - "[[Oscar Wilde]]"
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique mondial d’Oscar Wilde, fréquemment associé au fantastique, à l’esthétisme, à la décadence et à l’époque victorienne."
 revue_claude: 2026-12-04
@@ -43,16 +48,6 @@ L'intrigue tourne autour de [[Dorian Gray]], un jeune homme dont le portrait pei
 Fait étonnant : lors de sa première publication en 1890 dans le « Lippincott's Monthly Magazine », le roman provoqua un scandale en raison de ses sous-entendus homoérotiques et fut même utilisé contre Oscar Wilde lors de son procès en 1895, ce qui illustre l'impact culturel et juridique de l'œuvre.  
 
 Curieusement, l'édition originale en livre de 1891 fut augmentée de plusieurs chapitres par rapport à la version magazine, ajoutant des détails essentiels sur les personnages et renforçant les critiques de morale sociale, une décision inhabituelle à l'époque qui changea la perception de l'œuvre.
-
-###### Archives questions
-
-[[Quel roman]], publié pour la première fois en [[1890]], explore le thème de la décadence morale à travers l'histoire d'un jeune homme dont le portrait peint vieillit à sa place? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel roman, le personnage principal conserve sa jeunesse et sa beauté à travers une mystérieuse et terrifiante peinture, devenant un symbole de l'esthétisme et de la corruption à l'époque victorienne? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel roman publié en 1890, écrit par [[Oscar Wilde]], trouve-t-on un personnage dont le portrait vieillit à sa place ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oeuvre littéraire, souvent associée à des controverses sur la morale victorienne, présente une exploration du thème de la jeunesse éternelle à travers un portrait enchanté ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
 
 ###### Archives description
 

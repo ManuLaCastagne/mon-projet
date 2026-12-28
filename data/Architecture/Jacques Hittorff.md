@@ -20,14 +20,21 @@ indice_6 :
   - style néoclassique
 questions:
  - A quel architecte français, d'origine allemande, doit-on la construction de la gare du Nord à Paris en 1861? Qui est l'architecte à qui on doit la très belle gare du Nord, d'ailleurs? Français d'origine allemande.
+nationalite:
+  - "France"
+metier:
+  - "architecte"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Jacques Hittorff est utile pour plusieurs monuments parisiens et l’architecture métallique, mais il reste moins connu que les grands architectes français."
+revue_claude: 2026-12-27
 ---
-![Image de Jacques Hittorff](https://upload.wikimedia.org/wikipedia/commons/0/01/Jacques_Hittorff.jpg)
+![Image de Jacques Hittorff](https://upload.wikimedia.org/wikipedia/commons/c/c4/Portrait_de_Jacques_Ignace_Hittorff_%281792-1867%29%2C_architecte%2C_PH51803%282%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/01/Jacques_Hittorff.jpg -->
 
 ###### Questions
 
-Quel architecte a conçu en 1840 la [[gare du Nord]] à Paris, marquant ainsi une étape clé dans le développement des infrastructures ferroviaires de la capitale française ? 
+Quel architecte a conçu la gare du Nord à Paris, construite de 1861 à 1865 ?
 
 Qui a été chargé de réaménager la célèbre [[Place de la Concorde]] en 1836, en y intégrant notamment l'[[Obélisque de Louxor]] ?
 

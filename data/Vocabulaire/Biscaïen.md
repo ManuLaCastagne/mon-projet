@@ -14,15 +14,12 @@ indice_5 :
   - Bayonne
 indice_6 : 
   - San Sebastian
+revue_claude: 2026-12-27
 ---
 
 ![Image de Biscaïen](https://upload.wikimedia.org/wikipedia/commons/f/f4/Grapeshot_treatise_closeup.jpg)
 
 ###### Questions
-
-Quel est le synonyme de [[Golfe de Gascogne]] utilisé dans le domaine de la navigation ?
-
-Comment appelle-t-on le vent violent pouvant souffler sur la côte ouest de la [[France]], notamment autour du [[Golfe de Gascogne]] ?
 
 Quel terme désigne également les habitants de la région historique de [[Biscaye]] en [[Espagne]] ?
 

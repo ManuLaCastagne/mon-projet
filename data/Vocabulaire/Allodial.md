@@ -14,13 +14,14 @@ indice_5 :
   - Propriété inaliénable
 indice_6 : 
   - Seigneurie
+revue_claude: 2026-12-27
 ---
 
 ![Image de Allodial](https://upload.wikimedia.org/wikipedia/commons/e/e4/Allodium_Cronheim.jpg)
 
 ###### Questions
 
-Quel est le terme utilisé pour désigner un système de propriété foncière libre de toute obligation envers un [[seigneur]], particulièrement en [[Angleterre]] et dans certains [[États-Unis]]?
+Quel adjectif qualifie une terre possédée en pleine propriété, libre de toute obligation envers un seigneur ?
 
 Comment appelle-t-on le type de propriété qui implique une totale indépendance vis-à-vis d'autorités féodales, octroyant un titre complet aux propriétaires terriens?
 

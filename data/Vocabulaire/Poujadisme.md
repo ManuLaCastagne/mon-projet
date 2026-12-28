@@ -14,6 +14,7 @@ indice_5 :
   - Fiscalité
 indice_6 : 
   - Assemblée nationale
+revue_claude: 2026-12-27
 ---
 
 ![Image de Poujadisme](https://upload.wikimedia.org/wikipedia/commons/3/3e/Poujade1.webp)

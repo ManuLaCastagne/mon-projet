@@ -14,6 +14,7 @@ indice_5 :
   - Conservation
 indice_6 : 
   - Forêt tropicale
+revue_claude: 2026-12-27
 ---
 
 ![Image de Hocco](https://upload.wikimedia.org/wikipedia/commons/4/45/Bare-faced_curassow_%28Crax_fasciolata%29_female_head.JPG)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le nom d'un grand oiseau d'Amérique centrale et du Sud connu pour ses plumes noires brillantes et son imposante crête distinctive?
-
-Quel volatile, généralement forestier, est souvent évoqué dans les documentaires sur les oiseaux tropicaux d'[[Amérique]]?
-
-Quel est ce magnifique oiseau que les amateurs de photographie animalière cherchent souvent à capturer dans les régions tropicales pour ses couleurs éclatantes et son allure majestueuse?
 
 ###### Description
 

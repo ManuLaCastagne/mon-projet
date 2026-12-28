@@ -20,6 +20,12 @@ indice_6 :
   - 17e siècle
 questions:
  - Scientifique français né  en 1601, on me doit un principe général de l'optique géométrique concernant le trajet de la lumière. Précurseur du calcul des probabilités, je suis l'un des créateurs du calcul différentiel et intégral.
+nationalite:
+  - "France"
+metier:
+  - "mathématicien"
+  - "juriste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Mathématicien français classique, fréquemment associé au dernier théorème, aux probabilités, à Diophante et à Pascal."
 ---

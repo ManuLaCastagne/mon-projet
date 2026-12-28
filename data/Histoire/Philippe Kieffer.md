@@ -7,31 +7,35 @@ tags:
 debut: 1899
 fin: 1962
 indice_1 : 
-  - Normandie
-indice_2 : 
-  - Commando
-indice_3 : 
-  - D-Day
-indice_4 : 
   - Marine française
-indice_5 : 
-  - 1944
-indice_6 : 
+indice_2 : 
   - Honfleur
+indice_3 : 
+  - 1944
+indice_4 : 
+  - Commando
+indice_5 : 
+  - D-Day
+indice_6 : 
+  - Normandie
 questions:
  - Ayant raconté mon expérience de la guerre dans le livre "Béret vert", j'avais persuadé mes supérieurs de créer une unité de fusiliers marins dont j'avais pris le commandement. Officier dont le commando de Français ayant  débarqué parmi les premiers le 6 juin 1944 en Normandie...
+nationalite:
+  - "France"
+metier:
+  - "officier"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Héros français du Débarquement, régulièrement associé aux commandos Kieffer et à la participation française à la Libération."
+revue_claude: 2026-12-25
 ---
 ![Image de Philippe Kieffer](https://upload.wikimedia.org/wikipedia/commons/8/8e/Kieffer_philippe.jpg)
 
 ###### Questions
 
-Officier et héros de la [[Seconde Guerre mondiale]], qui a mené ses [[commandos]] le 6 juin [[1944]] lors du [[Débarquement de Normandie]] ?
+Quel officier français mène ses commandos lors du [[débarquement de Normandie]] le 6 juin [[1944]] ?
 
-Fondateur et commandant du 1er Bataillon de Fusiliers Marins [[Commandos]] à partir de [[1942]], intégré à la 4e Brigade des [[Commandos]] britanniques ?
-
-Ancien employé de banque devenu militaire, qui a reçu la [[Légion d'honneur]] en [[1944]] pour sa bravoure lors des opérations en [[Normandie]] ?
+Qui fonde et commande à partir de [[1942]] le 1er bataillon de fusiliers marins commandos, intégré aux commandos britanniques ?
 
 ###### Description
 

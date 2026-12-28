@@ -14,15 +14,14 @@ indice_5 :
   - Digestion facilitée
 indice_6 : 
   - Laboratoires
+revue_claude: 2026-12-27
 ---
 
 ![Image de Lithiné](https://upload.wikimedia.org/wikipedia/commons/8/8a/LITHINES.jpg)
 
 ###### Questions
 
-Quelle poudre utilisée pour rendre l'eau de [[Vichy]] effervescente tire son nom du terme latin "lithium" ?
-
-Comment appelle-t-on le produit célèbre qui combine du bicarbonate de soude et des sels minéraux, souvent associé à l'eau de [[Vichy]] et inventé en [[1920]] ?
+Quelle poudre effervescente à base de sels de lithium servait autrefois à préparer chez soi une eau minérale gazeuse ?
 
 ###### Description
 

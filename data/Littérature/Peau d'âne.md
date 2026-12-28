@@ -46,11 +46,3 @@ Curieusement, un aspect moins connu de ce conte est qu'il servait à l'origine c
 L'adaptation cinématographique réalisée par [[Jacques Demy]] en 1970, avec [[Catherine Deneuve]] dans le rôle-titre, a laissé une empreinte indélébile et est devenue un classique du cinéma français. 
 
 Un fait étonnant est que lors de cette adaptation cinématographique, le film a été le premier à utiliser du papier peint psycho-délicat, un style radicalement avant-gardiste pour l'époque.
-
-###### Archives questions
-
-Quel conte, écrit par [[Charles Perrault]] en 1694, met en scène une princesse qui se déguise en portant une peau d'âne pour échapper à un mariage forcé ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'œuvre littéraire dans laquelle une jeune fille reçoit pour cadeau des robes de couleur du soleil, de la lune et des temps, ainsi qu'une peau d'âne comme déguisement ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1970, quel film réalisé par [[Jacques Demy]] est basé sur un conte de fées classique de [[Charles Perrault]], mettant en vedette [[Catherine Deneuve]] dans le rôle principal ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,6 +20,9 @@ indice_6:
   - HIV
 questions:
   - Quel basketteur, champion olympique avec la Dream Team en 1992 et comptant parmi les meilleurs passeurs de la NBA était surnommé "Magic" ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Icône mondiale du basket, de la NBA et de la Dream Team, également liée à l’histoire médiatique du VIH."
 revue_claude: 2026-12-12
@@ -45,7 +48,3 @@ Avec les [[Los Angeles Lakers]], il a remporté cinq championnats de la [[NBA]] 
 Un fait surprenant est que [[Magic Johnson]] a été le premier rookie dans l'histoire de la [[NBA]] à décrocher le titre de [[Finals MVP]] en 1980, à seulement 20 ans, en finissant le dernier match avec un triplé-double alors qu'il jouait à la fois au poste d'ailier fort et de pivot. 
 
 Son impact sur le terrain est légendaire, mais [[Magic Johnson]] est également connu pour son annonce publique en 1991 concernant sa séropositivité, ce qui a bouleversé les perceptions du sida à l'époque.
-
-###### Archives questions
-
-Quel joueur de [[Basketball]] américain des [[Los Angeles Lakers]] a fait un retour inattendu aux [[Jeux olympiques]] de [[1992]] dans l'équipe surnommée la "[[Dream Team]]" après avoir annoncé sa retraite en [[1991]] ? <!-- cm003 remplacée 2026-11-23 -->

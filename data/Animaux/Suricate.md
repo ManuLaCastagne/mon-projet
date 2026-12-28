@@ -17,16 +17,15 @@ questions:
  - Animal aux yeux cerclés de noir et au front en saillie, au corps étiré et au pelage brun clair, je suis surnommé la sentinelle du désert…
 culture_g_score: 64
 culture_g_justification: "Animal rendu célèbre par Le Roi Lion, avec des liens à l’Afrique, au comportement social et à la zoologie."
+revue_claude: 2026-12-27
 ---
 ![Image de Suricate](https://upload.wikimedia.org/wikipedia/commons/c/c4/Meerkat_%28Suricata_suricatta%29.jpg)
 
 ###### Questions
 
-Quel animal mentionné dans [[Le Roi Lion]] apparaît fréquemment à partir de 1994 et est connu pour son attitude enjouée et ses airs comiques?
+Quel animal est Timon, le compagnon de Pumbaa dans « Le Roi lion » (1994) ?
 
 Quel est le petit mammifère social d'Afrique, souvent observé en train de se dresser sur ses pattes arrière pour guetter l'environnement, habitant principalement dans le [[désert du Kalahari]]?
-
-Quel animal joue un rôle clé dans le documentaire populaire de [[BBC]] de 2008, "Les [[Suricates]] : un drôle de chasseur"?
 
 ###### Description
 

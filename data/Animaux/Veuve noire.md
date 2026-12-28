@@ -17,6 +17,7 @@ questions:
   - Nom courant de l'araignée venimeuse américaine du genre Latrodectus dont la femelle...
 culture_g_score: 73
 culture_g_justification: "La veuve noire est une araignée très célèbre, mobilisable en zoologie, toxicologie, comportement animal et culture populaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Veuve noire](https://upload.wikimedia.org/wikipedia/commons/5/54/Latrodectus_mactans_eating.JPG)
 
@@ -25,10 +26,6 @@ culture_g_justification: "La veuve noire est une araignée très célèbre, mobi
 Dans le bassin méditerranéen, comment appelle-t-on la "[[malmignatte]]", une araignée dont la piqûre est douloureuse et dangereuse ?
 
 Quel arachnide femelle est connu pour manger le mâle après l'accouplement, un comportement qui inspire son nom légendaire ?
-
-Quel est le surnom de l'araignée du genre [[Latrodectus]] découvert en 1834, célèbre pour sa morsure potentiellement dangereuse pour les êtres humains ?
-
-Quel animal du sous-ordre des [[Araneomorphae]] possède une coloration noire brillante avec un marqueur rouge distinctif, souvent associé à la toile en forme de zigzag qu'il tisse ?
 
 ###### Description
 

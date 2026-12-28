@@ -8,9 +8,13 @@ date:
 debut: 1929
 fin: 1999
 indice_1:
-  - guitariste classique renommé
+  - "Tríptico de Rodrigo lui est dédié"
+indice_1_archive_cm102:
+  - "guitariste classique renommé"
 indice_2:
-  - duo avec Ida Presti
+  - "Professeur au Conservatoire de Paris"
+indice_2_archive_cm102:
+  - "duo avec Ida Presti"
 indice_3:
   - professeur d'Alvaro Pierri
 indice_4:
@@ -19,16 +23,22 @@ indice_5:
   - compositions pour guitare
 indice_6:
   - mari et partenaire musical d'Ida Presti
+nationalite:
+  - "France"
+metier:
+  - "guitariste"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Alexandre Lagoya est important dans la guitare classique, mais reste peu connu et rarement interrogé hors de ce domaine."
+revue_claude: 2026-12-28
 ---
 ![Image de Alexandre Lagoya](https://upload.wikimedia.org/wikipedia/commons/b/bf/Alexandre_Lagoya.jpg)
 
 ###### Questions
 
-Quel guitariste égyptien naturalisé français, disparu en 1999, s'est produit durant plusieurs années en duo avec sa femme [[Ida Presti]] ?
+Quel guitariste français, mort en 1999, forme avec son épouse [[Ida Presti]] un duo de guitares de 1950 à 1967 ?
 
-Quel célèbre guitariste franco-égyptien est né à [[Alexandrie]] en 1924 ? <!-- score: 5 -->
+Quel guitariste fonde la classe de guitare de la [[Schola Cantorum de Paris|Schola Cantorum]] avant d'enseigner au Conservatoire de Paris de 1969 à 1994 ?
 
 ###### Description
 

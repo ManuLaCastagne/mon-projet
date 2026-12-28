@@ -34,11 +34,3 @@ Quel film français, nommé à l'Oscar du meilleur film étranger en 1987, doit 
 ###### Description
 
 [[37,2 le matin]] est un film français réalisé par [[Jean-Jacques Beineix]], basé sur le roman éponyme de [[Philippe Djian]], sorti en [[1986]]. Le film met en vedette [[Béatrice Dalle]] dans le rôle de [[Betty]], dont la performance captivante a été son début remarquable au cinéma, Béatrice étant née à [[Brest]]. Un fait étonnant est que le film a été sélectionné pour l'[[Oscar]] du meilleur film étranger, bien qu'il n'ait pas remporté de prix, ce qui a contribué à sa reconnaissance internationale. En [[1987]], [[37,2 le matin]] a également été un succès commercial, réalisant plus de 3 millions d'entrées en [[France]], un exploit remarquable pour un premier film d'aussi jeune réalisateur.
-
-###### Archives questions
-
-Quel film réalisé par [[Jean-Jacques Beineix]] en [[1986]] est basé sur le roman de [[Philippe Djian]] du même nom ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage, mettant en vedette [[Béatrice Dalle]] et [[Jean-Hugues Anglade]], a été nominé pour le [[César]] du meilleur film en [[1987]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage français, nommé à l’Oscar du meilleur film en langue étrangère en 1987, doit son titre à la température corporelle supposée de son héroïne Betty lorsqu’elle est amoureuse, selon une croyance évoquée dans le roman de [[Philippe Djian]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -14,17 +14,14 @@ indice_5 :
   - Océan profond
 indice_6 : 
   - Genre Neopilina
+revue_claude: 2026-12-27
 ---
 
 ![Image de Néopilina](https://upload.wikimedia.org/wikipedia/commons/5/52/Neopilina.jpg)
 
 ###### Questions
 
-Quel est le seul genre connu de mollusques [[Monoplacophora]] qui fut longtemps considéré comme un fossile vivant avant sa redécouverte en 1952 ? 
-
-Quel organisme marin, découvert par l'expédition danoise [[Galathea]], a remis en question notre compréhension de l'évolution des mollusques en raison de ses similitudes avec des espèces éteintes depuis plusieurs centaines de millions d'années ? 
-
-Comment appelle-t-on ce genre de mollusques qui constitue une découverte clé en paléontologie marine en illustrant un lien évolutif entre les mollusques [[Gastropoda]] et [[Cephalopoda]] ?
+Quel mollusque monoplacophore, découvert en 1952 par l'expédition danoise Galathea, passait pour un fossile vivant ?
 
 ###### Description
 

@@ -21,6 +21,11 @@ indice_5 :
   - Cinema Paradiso
 indice_6 : 
   - Collaboration avec Sergio Leone
+nationalite:
+  - "Italie"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Compositeur incontournable de la musique de film, lié à Sergio Leone, au western spaghetti, à de nombreux classiques et aux Oscars."
 revue_claude: 2026-12-14
@@ -44,7 +49,3 @@ Un fait étonnant est que Morricone a vendu plus de 70 millions d'albums à trav
 Il a été nominé six fois aux [[Oscars]] et a finalement remporté son premier Oscar compétitif en 2016 pour le film "[[The Hateful Eight]]" de [[Quentin Tarantino]]. 
 
 Parmi ses collaborations notables, on retrouve aussi son travail avec le réalisateur italien [[Bernardo Bertolucci]], ainsi que ses compositions pour les classiques du cinéma de [[Brian De Palma]].
-
-###### Archives questions
-
-Quel célèbre compositeur a reçu un [[Oscar d'honneur]] en 2007 pour sa carrière dans le domaine de la musique de film, avant de remporter un Oscar compétitif plus tard ? <!-- cm003 remplacée 2026-11-23 -->

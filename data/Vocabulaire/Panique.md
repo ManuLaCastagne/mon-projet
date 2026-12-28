@@ -2,6 +2,7 @@
 tags:
   - Vocabulaire
   - Grèce
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

@@ -20,18 +20,20 @@ indice_6:
   - candidate à l'élection présidentielle de 2002
 questions:
   - Quelle avocate française, soucieuse des questions écologiques, a été ministre de l'Environnement de 1995 à 1997 ?
+nationalite:
+  - "France"
+metier:
+  - "avocate"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Ancienne ministre et militante écologiste identifiable dans la politique française, mais peu centrale dans la culture générale internationale."
+revue_claude: 2026-12-26
 ---
 ![Image de Corinne Lepage](https://upload.wikimedia.org/wikipedia/commons/1/1b/Lepage%2C_Corinne-2493.jpg)
 
 ###### Questions
 
-Quel ministre de l'Environnement fut en poste sous la présidence de [[Jacques Chirac]] de [[1995]] à [[1997]] ?
-
-Quelle avocate et femme politique française fut porte-parole de l'association des victimes de la catastrophe de [[Tchernobyl]] en France en [[1986]] ?
-
-Qui a cofondé en [[2009]] le parti écologiste [[Cap21]], maintenant intégré dans l'alliance [[MoDem]] ?
+Quelle ministre de l'Environnement est en poste de [[1995]] à [[1997]], sous la présidence de [[Jacques Chirac]] ?
 
 ###### Description
 

@@ -3,5 +3,7 @@ tags:
   - Religion
   - Italie
 ---
-Question : Quel mot italien désigne [[Marie]] ?
 
+###### Questions
+
+Quel nom, venu de l'italien, désigne la Vierge [[Marie]] et ses représentations ?

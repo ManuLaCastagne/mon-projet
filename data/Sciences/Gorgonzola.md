@@ -22,16 +22,13 @@ questions:
  - Quel fromage italien, portant le nom d'une commune de Lombardie, doit ses veinures bleutées à l'action du champignon Penicillium glaucum ?
 culture_g_score: 56
 culture_g_justification: "Fromage italien très reconnaissable, mais principalement exploitable dans quelques questions de gastronomie et de géographie."
+revue_claude: 2026-12-27
 ---
 ![Image de Gorgonzola](https://upload.wikimedia.org/wikipedia/commons/d/de/Gorgonzola_1.jpg)
 
 ###### Questions
 
-Quel fromage italien, créé dans la région de [[Lombardie]], en [[Italie]] au XIe siècle, est célèbre pour ses veines bleu-vert ?
-
-Quel fromage à pâte persillée a été étudié dans les années 1900 pour sa capacité à héberger une variété spécifique de moisissures du genre [[Penicillium]] ?
-
-Quel aliment a été identifié dans une étude de [[l'Université de Milan]] en 2005 comme contenant des niveaux élevés de protéines et de bonnes bactéries bénéfiques pour la santé intestinale humaine ? <!-- score: 10 -->
+Quel fromage italien à pâte persillée porte le nom d'une commune de [[Lombardie]] proche de Milan ?
 
 ###### Description
 

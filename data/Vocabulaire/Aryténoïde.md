@@ -14,6 +14,7 @@ indice_5 :
   - voix
 indice_6 : 
   - trachée
+revue_claude: 2026-12-27
 ---
 
 ![Image de Aryténoïde](https://upload.wikimedia.org/wikipedia/commons/2/21/Sobo_1906_431.png)

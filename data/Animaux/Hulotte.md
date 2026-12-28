@@ -17,16 +17,11 @@ questions:
  - Quelle revue des amoureux de la nature créée par Pierre Déon a pour titre le nom d'un rapace également appelé "chat-huant" ?
 culture_g_score: 60
 culture_g_justification: "Chouette commune et culturellement identifiable, avec des angles sur les oiseaux nocturnes, les cris et la littérature naturaliste."
+revue_claude: 2026-12-27
 ---
 ![Image de Hulotte](https://upload.wikimedia.org/wikipedia/commons/8/8e/Noctua_comes.01.jpg)
 
 ###### Questions
-
-Quel oiseau nocturne, souvent confondu avec la chouette effraie, est surnommé "dame blanche" dans certaines régions et peut être observé en pleine activité dans les bois au crépuscule ?
-
-Quelle espèce de rapace, présente en [[Europe]] et très adaptable, a été choisie par [[Harry Potter]] comme l'une des compagnies de [[Poudlard]] sous le nom de [[Hedwige]] avant de découvrir une erreur dans l'identification ?
-
-Quel oiseau, dont le nom signifie "petite hache" en [[vieil anglais]], est connu pour ses cris distinctifs et est le sujet principal d'un célèbre journal naturaliste publié pour la première fois en [[1972]] ?
 
 ###### Description
 

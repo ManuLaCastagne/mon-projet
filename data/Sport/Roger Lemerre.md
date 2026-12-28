@@ -20,8 +20,15 @@ indice_6 :
   - Football
 questions:
  - Qui était sélectionneur de l'Equipe de France en 2000, vainqueure de l'Euro 2000 face à l'Italie ?
+nationalite:
+  - "France"
+metier:
+  - "entraîneur"
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Sélectionneur associé à l’Euro 2000 et à la CAN 2004, utile dans les quiz sportifs francophones mais moins célèbre que les grandes figures du football."
+revue_claude: 2026-12-27
 ---
 ![Image de Roger Lemerre](https://upload.wikimedia.org/wikipedia/commons/8/8a/Morocco_vs_Gabon%2C_Roger_Lemerre%2C_March_28_2009.jpg)
 
@@ -30,8 +37,6 @@ culture_g_justification: "Sélectionneur associé à l’Euro 2000 et à la CAN 
 Quel sélectionneur a mené l'équipe de [[France]] à remporter le championnat d'Europe de football en [[2000]] ?
 
 Quel entraîneur a pris la tête de l'équipe de [[Tunisie]] et l'a conduite à la victoire lors de la [[Coupe d'Afrique des Nations]] en [[2004]] ?
-
-Quel joueur a remporté la [[Ligue 1]] avec le club de [[Nantes]] en [[1973]] avant de devenir célèbre en tant que sélectionneur ?
 
 ###### Description
 

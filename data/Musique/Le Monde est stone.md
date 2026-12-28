@@ -45,7 +45,3 @@ Interprétée initialement par [[Fabienne Thibeault]], cette chanson dépeint un
 Fait étonnant : bien que devenue un emblème de la chanson française, sa première représentation internationale s'est déroulée à Londres en 1989, marquant le dixième anniversaire de la comédie musicale. 
 
 Le rôle principal de ce titre a été repris par de nombreux artistes au fil des ans, comme [[Catherine Lara]] et [[Céline Dion]], accentuant son statut d'incontournable dans le paysage musical.
-
-###### Archives questions
-
-Quel titre issu de l'opéra-rock [[Starmania]] évoque une désillusion face à la modernité et est interprété par [[Fabienne Thibeault]] dans le rôle de [[Marie-Jeanne]] depuis sa première présentation à Paris au [[Palais des Congrès]] en 1979 ? <!-- cm003 remplacée 2026-11-23 -->

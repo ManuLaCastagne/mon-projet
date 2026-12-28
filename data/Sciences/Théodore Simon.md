@@ -18,6 +18,11 @@ indice_5 :
   - psychologie de l'enfant
 indice_6 : 
   - QI (Quotient Intellectuel)
+nationalite:
+  - "France"
+metier:
+  - "psychologue"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Sa collaboration avec Binet est significative en psychologie, mais constitue presque son unique point d'entrée généraliste."
 ---

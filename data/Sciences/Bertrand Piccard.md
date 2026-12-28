@@ -18,6 +18,13 @@ indice_5:
   - Explorateur en énergie renouvelable
 indice_6:
   - Psychiatre et environnementaliste
+nationalite:
+  - "Suisse"
+  - "Belgique"
+metier:
+  - "explorateur"
+  - "psychiatre"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Bertrand Piccard est associé à deux exploits aéronautiques marquants, mais reste une personnalité relativement spécialisée."
 revue_claude: 2026-12-07
@@ -39,13 +46,3 @@ Il est surtout célèbre pour avoir réalisé, en 1999, le premier tour du monde
 En 2016, il a de nouveau marqué l'histoire en co-pilotant [[Solar Impulse 2]], le premier avion solaire capable de voler jour et nuit sans carburant, autour du globe. 
 
 Un fait étonnant est que Piccard a grandi dans une maison où se déroulaient fréquemment des expériences scientifiques et des explorations, influençant probablement sa carrière d'explorateur et d'innovateur.
-
-###### Archives questions
-
-Quelle personnalité a établi un lien familial impressionnant avec son grand-père [[Auguste Piccard]], célèbre pour l'exploration stratosphérique, tout en poursuivant sa propre carrière d'inventeur et d'aventurier ? <!-- cm003 archivée 2026-11-23 -->
-
-En 2016, quel aérostier suisse, petit-fils d'un célèbre physicien nommé Auguste, achève son tour du monde à bord de Solar Impulse ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-[[Solar Impulse]] a été le premier avion à énergie solaire à compléter un tour du monde sans utiliser de carburant fossile en [[2016]]. Quel aventurier et scientifique suisse a co-piloté cet avion révolutionnaire ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel psychiatre et explorateur suisse a réalisé le premier tour du monde en [[ballon Breitling Orbiter 3]] sans escale en [[1999]], marquant l'histoire par cet exploit aéronautique ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

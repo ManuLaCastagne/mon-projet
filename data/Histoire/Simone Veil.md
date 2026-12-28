@@ -7,25 +7,28 @@ tags:
 debut: 1927
 fin: 2017
 indice_1:
-  - Déportée à Auschwitz pendant la Seconde Guerre mondiale
-indice_2:
-  - Première présidente du Parlement européen
-indice_3:
   - Portée par la lutte pour les droits des femmes
-indice_4:
-  - Ministre de la Santé
-indice_5:
-  - Loi sur l'IVG en 1975
-indice_6:
+indice_2:
   - Académicienne française
+indice_3:
+  - Déportée à Auschwitz pendant la Seconde Guerre mondiale
+indice_4:
+  - Première présidente du Parlement européen
+indice_5:
+  - Ministre de la Santé
+indice_6:
+  - Loi sur l'IVG en 1975
+nationalite:
+  - "France"
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Personnalité française incontournable, associée à la loi sur l’IVG, à la déportation, à l’Europe et aux droits des femmes."
+revue_claude: 2026-12-24
 ---
 ![Image de Simone Veil](https://upload.wikimedia.org/wikipedia/commons/e/e0/Simone_Veil_bij_uitreiking_Four_Freedoms_Awards_in_Middelburg%2C_Bestanddeelnr_933-0124_-_Restoration.jpg)
 
 ###### Questions
-
-En 1986, dans l'émission "[[Toutes folles de lui]]", à quelle femme politique [[Christophe Dechavanne]] demande-t-il de défaire son chignon ? <!-- score: 6 -->
 
 En 1975, quelle femme politique française, alors ministre de la Santé publique, fit voter la loi sur l'interruption volontaire de grossesse?
 

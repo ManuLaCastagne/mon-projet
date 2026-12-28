@@ -41,7 +41,3 @@ Fondée à l'époque punique, elle est devenue un important centre économique e
 La ville abrite le célèbre [[Ribat de Monastir]], un impressionnant édifice fortifié datant de 796, considéré comme l'un des plus anciens et mieux préservés de l'époque islamique en Afrique du Nord. 
 
 Un fait étonnant sur Monastir est qu'elle est célèbre pour avoir été la première ville en [[Tunisie]] où des scènes du film "La Vie de Brian" des [[Monty Python]] ont été tournées en 1979, ce qui en fait un lieu souvent recherché par les cinéphiles curieux.
-
-###### Archives questions
-
-Dans quelle ville côtière se situe un aéroport au nom de [[Habib Bourguiba]], sa ville de naissance en 1903 et célèbre pour son [[ribat]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -24,12 +24,12 @@ questions:
  - Dans quelle chanson populaire, sur la route de quelle ville un cantonnier se promène ?
 culture_g_score: 20
 culture_g_justification: "Chanson française ancienne et peu connue, offrant très peu d'angles de questionnement généraliste."
+revue_claude: 2026-12-28
 ---
 ![Image de Sur la route de Louviers](https://upload.wikimedia.org/wikipedia/commons/0/0e/27375-Louviers-Sols.png)
 
 ###### Questions
 
-Dans quelle chanson de [[Guy Béart]], sortie en 1965 et rendue célèbre par [[Françoise Hardy]] en 1966, le protagoniste rencontre-t-il une série de personnages curieux en se promenant dans une ville française ? <!-- score: 5 -->
 ###### Description
 
 [[Sur la route de Louviers]] est une chanson publiée en 1962 par l'artiste français [[Gérard Bourgeois]], avec des paroles écrites par [[Jean-Max Rivière]]. 

@@ -43,7 +43,3 @@ Elle est connue pour son paysage urbain métissé d'architecture moderne et de s
 Une particularité peu connue d'[[Ivry-sur-Seine]] est qu’elle abrite l'un des plus grands cimetières parisiens, le cimetière parisien d'[[Ivry]], qui est non seulement un lieu de repos pour de nombreuses figures importantes, mais aussi célèbre pour ses catacombes où près de 200 000 ossements provenant d'exhumations des cimetières parisiens reposent depuis 1848, faisant de cet endroit un record de concentration d'ossements. 
 
 En 1969, [[Ivry-sur-Seine]] a vu l'inauguration du [[{\Maurice Thorez Stadium]], une structure emblématique dédiée aux compétitions sportives et commémorant l'engagement sportif et politique de la région.
-
-###### Archives questions
-
-Dans quelle ville française d'Île-de-France, connue pour son patrimoine industriel, se trouve la plus grande [[nécropole en béton]], construite par l'architecte [[Auguste Perret]] dans les années 1930 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -17,16 +17,13 @@ questions:
  - A quel genre d'araignée s'apparente la matoutou falaise qui vit en Martinique ?
 culture_g_score: 60
 culture_g_justification: "Araignée associée aux tarentules, aux poils urticants et à quelques références culturelles, assez classique sans être prioritaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Mygale](https://upload.wikimedia.org/wikipedia/commons/9/9e/A_New_View_of_the_Tarantula_Nebula.jpg)
 
 ###### Questions
 
-Quel type d'araignée a été choisi par les studios [[Lucasfilm]] pour représenter les [[Kowakian monkey-lizards]] dans le film [[Star Wars: Episode VI - Return of the Jedi]] sorti en [[1983]] ?
-
-Quel animal est capable de projeter des poils urticants en guise de mécanisme de défense et a été filmé par [[David Attenborough]] dans sa série documentaire [[Life in the Undergrowth]] diffusée pour la première fois en [[2005]] ?
-
-Quelle araignée, parfois surnommée "tarentule", peut atteindre une taille impressionnante et a même été associée à un mythe de danse en [[Italie]] au cours du [[XVIe siècle]], où les habitants croyaient que la danse pouvait soigner une morsure ?
+Quelle grande araignée velue projette des poils urticants pour se défendre ?
 
 ###### Description
 

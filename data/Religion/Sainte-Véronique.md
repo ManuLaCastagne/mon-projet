@@ -37,11 +37,3 @@ Quelle figure traditionnelle de la sixième station du [[chemin de croix]] est l
 [[Sainte-Véronique]] est une figure notable du christianisme, réputée pour avoir essuyé le visage du Christ avec un tissu sur lequel son empreinte se serait miraculeusement imprimée. Bien que la véritable ville de naissance de [[Sainte-Véronique]] soit inconnue, elle est souvent associée à [[Jérusalem]], où cet événement extraordinaire aurait eu lieu durant la Passion du Christ, autour de l'an 33.
 
 Un fait étonnant lié à [[Sainte-Véronique]] est que la relique de son voile, connu sous le nom de "Sainte Face", est conservée à la [[Basilique Saint-Pierre]] à [[Vatican City]], ce qui en fait une des reliques les plus vénérées du christianisme. Ce voile a inspiré de nombreuses œuvres d'art et suscite encore de grands pèlerinages, marquant profondément l’histoire de l'iconographie religieuse.
-
-###### Archives questions
-
-Quel personnage [[biblique]] est souvent associé au fait d'avoir essuyé le visage de [[Jésus]] lors de son chemin vers la crucifixion, aboutissant à l'apparition miraculeuse de son visage sur le tissu, événement commémoré au [[Vième siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle sainte est notamment vénérée le 12 juillet selon le [[calendrier liturgique]], et est célébrée pour son interaction légendaire avec [[Jésus]] pendant la Passion ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage est honoré dans la [[tradition chrétienne]] pour avoir dévoilé le vrai visage de [[Jésus]] sur un linge sacré, une relique prétendument conservée à [[Saint-Pierre-de-Rome]] depuis le [[Moyen Âge]] ? <!-- cm003 remplacée 2026-11-23 -->

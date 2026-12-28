@@ -14,15 +14,12 @@ indice_5 :
   - École épicurienne
 indice_6 : 
   - École stoïcienne
+revue_claude: 2026-12-27
 ---
 
 ![Image de Boute-hors](https://upload.wikimedia.org/wikipedia/commons/4/4c/LL-Q150_%28fra%29-LoquaxFR-boute-hors.wav)
 
 ###### Questions
-
-Quel mot désigne une espèce de bûche utilisée autrefois par les marins sur les plages pour faire avancer un canot à terre ?
-
-Quel terme est employé dans le vocabulaire maritime pour désigner une pièce de bois servant à désengluer un navire échoué ?
 
 Quel mot français du vocabulaire nautique est également connu comme une pièce de bois servant de levier pour divers usages à bord d’un navire ?
 

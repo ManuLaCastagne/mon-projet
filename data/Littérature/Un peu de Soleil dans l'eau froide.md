@@ -45,9 +45,3 @@ Le livre raconte l'histoire d'amour tourmentée entre [[Gilles Lantier]], un jou
 Un fait étonnant concernant ce roman est qu'il s'agit du quatrième livre de Françoise Sagan à être adapté pour le cinéma, la version filmique réalisée par [[Jacques Deray]] sortant en 1971, seulement deux ans après sa publication, ce qui témoigne de l'engouement immédiat pour les œuvres de Sagan à cette époque. 
 
 Bien que moins connu que son premier succès "Bonjour tristesse", "Un peu de Soleil dans l'eau froide" témoigne de la capacité de [[Sagan]] à capturer les affres de l'amour et la complexité des sentiments humains avec une sensibilité particulière.
-
-###### Archives questions
-
-Quel livre, adapté en téléfilm en 1971, met en scène l'histoire d'amour tourmentée entre [[Gilles Lantier]] et [[Nathalie Silvener]] et se déroule à la fin des [[années 1960]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre littéraire le personnage central voyage-t-il de [[Paris]] à [[Limoges]] pour se reconstruire émotionnellement ? <!-- cm003 remplacée 2026-11-23 -->

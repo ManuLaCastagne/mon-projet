@@ -19,16 +19,15 @@ questions:
  - Quelle variété domestique du guanaco, proche du lama, est élevé dans les alpages des Andes pour sa laine douce, plus légère...
 culture_g_score: 64
 culture_g_justification: "Animal domestique populaire associé aux Andes, au lama et au textile, avec une présence régulière mais non centrale."
+revue_claude: 2026-12-27
 ---
 ![Image de Alpaga](https://upload.wikimedia.org/wikipedia/commons/e/ed/Alpaga_ferme_exotique.jpg)
 
 ###### Questions
 
-Quel animal est connu pour sa capacité à nager et a été domestiqué par les [[Incans]] comme source de laine il y a environ 6000 ans?
+Quel camélidé domestique, cousin du lama et de la vigogne, est élevé dans les Andes pour sa laine ?
 
 Quel animal appartient à la famille des [[camelidés]] et est souvent confondu avec le [[lama]], bien qu'il ait des oreilles plus courtes et une laine plus douce?
-
-Quel animal a vu sa popularité croître dans les années [[2020]] en [[Europe]] comme animal d'agrément en raison de sa nature douce et de sa capacité à être dressé pour les visites thérapeutiques?
 
 ###### Description
 

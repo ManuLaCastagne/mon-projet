@@ -45,13 +45,3 @@ Cette musique, qui accompagne la danse, utilise des instruments spécifiques tel
 Un fait étonnant à propos de la Sardane est qu'elle a été déclarée "danse nationale de la Catalogne" dès le début du XXe siècle, précisément en 1906, témoignant de son importance culturelle dans la région. 
 
 Enfin, une performance remarquable a eu lieu en 2014 lorsque plus de 13 000 danseurs se sont rassemblés à Perpignan pour réaliser la plus grande Sardane jamais dansée, établissant ainsi un record impressionnant.
-
-###### Archives questions
-
-Quel symbole culturel de [[Catalogne]], souvent pratiqué lors de [[fêtes populaires]] comme la [[Festa Major]] à Barcelone, a été déclaré [[Patrimoine Culturel Immatériel de l'Humanité]] par l'[[UNESCO]] en 2010? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel genre musical collectif, se dansant en [[ronde]], est joué lors de grands événements comme le [[Concours de Música de Cobla]] à [[Palamós]] selon une tradition amorcée au [[XIXe siècle]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel type de danse [[traditionnelle catalane]] retrouve-t-on l'utilisation d'une [[cobla]], un ensemble instrumental composé de onze musiciens? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle danse en cercle en se tenant par la main sur la place publique en [[Catalogne]] ? <!-- fusion 2026-12-22 : reprise de « Sardane », écartée à la main -->

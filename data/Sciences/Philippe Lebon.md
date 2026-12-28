@@ -20,8 +20,15 @@ indice_6 :
   - Prix Montyon
 questions:
  - A quel ingénieur français, né en 1767, doit-on l'invention de l'éclairage au gaz provenant de la distillation du bois ?
+nationalite:
+  - "France"
+metier:
+  - "ingénieur"
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Inventeur français intéressant pour l’histoire du gaz et des moteurs, mais rarement requis hors de questions spécialisées."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Philippe Lebon](https://upload.wikimedia.org/wikipedia/commons/6/6b/Philippe_Lebon.png)
@@ -31,8 +38,6 @@ culture_g_justification: "Inventeur français intéressant pour l’histoire du 
 Quel inventeur français a créé l'éclairage au gaz en 1799 en découvrant la technique de la distillation du bois ?  
 
 Quel ingénieur né en [[1767]] à [[Brachay]] est connu pour avoir obtenu un brevet pour un moteur à combustion interne utilisant du gaz d'éclairage ?  
-
-Quel pionnier de l'énergie gazière a développé en [[1801]] un modèle de moteur à véritable [[combustion]] pour lequel il reçut une mention lors d'une exposition à l'[[Institut de France]] ? <!-- score: 3 -->
 
 ###### Description
 

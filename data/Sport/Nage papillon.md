@@ -22,16 +22,13 @@ questions:
  - Technique sportive codifiée en 1953 par une fédération internationale, la FINA, 3 ans avant de devenir une discipline olympique, je nécessite une bonne coordination du corps, allongé sur le ventre. Faisant projeter les bras ensemble en avant au-dessus...
 culture_g_score: 60
 culture_g_justification: "Nage olympique classique permettant des questions sur les techniques, l’histoire de la natation et les grands champions."
+revue_claude: 2026-12-27
 ---
 ![Image de Nage papillon](https://upload.wikimedia.org/wikipedia/commons/4/43/40._Schwimmzonen-_und_Mastersmeeting_Enns_2017_100m_Butterfly-9318.jpg)
 
 ###### Questions
 
-Quel style de nage a été introduit lors des [[Jeux olympiques]] d'[[Helsinki]] en [[1952]] ?
-
-Quel type de nage est devenue une épreuve individuelle distincte pour la première fois aux [[Championnats du monde de natation]] en [[1973]] ?
-
-Quelle technique a été perfectionnée par le nageur américain [[Jack Sieg]] à l'[[Université de l'Iowa]] dans les années [[1930]] ?
+Quel style de nage fait son entrée aux [[Jeux Olympiques|Jeux olympiques]] en 1956, à Melbourne ?
 
 ###### Description
 

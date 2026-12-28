@@ -18,12 +18,11 @@ indice_6:
   - fête de Beltaine
 culture_g_score: 44
 culture_g_justification: "Dieu celtique solaire et guérisseur comparable à Apollon, mais peu présent dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ###### Questions
 
 Quel dieu gaulois, des sources, des sanctuaires prophétiques et de la médecine portait un nom signifiant puissant ou resplendissant?
-
-Quel dieu [[celtique]] reçoit une fête en son honneur appelée [[Beltaine]], célébrée le 1er mai pour marquer le début de l'été ? <!-- score: 3 -->
 
 Quel dieu pourrait être comparable à l'[[Apollon]] gréco-romain en raison de son rôle de divinité solaire et guérisseuse dans la croyance [[celtique]], tel que décrit par les [[Romains]] dans des écrits datant d'environ [[50 avant Jésus-Christ]] ? <!-- score: 6 -->
 

@@ -37,11 +37,3 @@ Vers la fin du XIXe siècle, cette toile de coton a gagné en popularité grâce
 [[Paul Poiret]], célèbre couturier français, a régulièrement employé la tarlatane pour ses créations audacieuses et révolutionnaires. 
 
 Aujourd'hui, la tarlatane est parfois associée à l'artisanat, surtout dans l'[[imprimerie]] où elle sert pour fabriquer des filtres ou des supports de sérigraphie.
-
-###### Archives questions
-
-Quel est le tissu léger et fin, souvent utilisé pour la fabrication de costumes de [[ballet]] et de [[théâtre]], qui a été nommé d'après un village en [[France]] connu pour sa production textile ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel textile, fabriqué à partir de fils de [[coton]] ou de [[soie]], est utilisé dans la restauration d'œuvres d'art pour sa transparence et sa légèreté ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on le tissu populaire au [[XIXe siècle]] pour les vêtements d'été grâce à sa structure aérée et sa capacité à être teint facilement ? <!-- cm003 remplacée 2026-11-23 -->

@@ -39,11 +39,3 @@ Quel maréchal de France, tué à la bataille de Pavie en 1525, a donné son nom
 Il est mort le [[24 février 1525]] lors de la célèbre bataille de Pavie, mais ce qui est peu connu est l'origine du terme "vérité de La Palice", issue d'une chanson écrite en son honneur qui, par une erreur de transcription, contenait des tautologies évidentes le faisant passer pour un homme déclarant des évidences. 
 
 En tant que maréchal de France, [[La Palice]] a notamment servi sous trois rois, [[Charles VIII]], [[Louis XII]] et [[François Ier]], devenant l'une des figures militaires les plus distinguées de son temps.
-
-###### Archives questions
-
-Quel personnage historique, connu comme le [[sire de La Palice]], a donné naissance à l'expression "une vérité de La Palice" à la suite d'un quiproquo lié à des chants en son honneur? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel militaire français, célèbre pour avoir participé à la [[Bataille de Marignan]] en [[1515]], est souvent associé à des formules évidentes appelées "lapalissades"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel noble français mort lors du [[siège de Pavie]] en [[1525]] a vu son nom se transformer en expression désignant des vérités banales à la suite d'une erreur de transcription? <!-- cm003 archivée 2026-11-23 -->

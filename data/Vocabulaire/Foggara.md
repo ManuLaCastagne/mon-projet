@@ -14,6 +14,7 @@ indice_5 :
   - Canaux souterrains
 indice_6 : 
   - Agriculture aride
+revue_claude: 2026-12-27
 ---
 
 ![Image de Foggara](https://upload.wikimedia.org/wikipedia/commons/a/a9/Qanat_persian.png)
@@ -23,8 +24,6 @@ indice_6 :
 Quel est le système traditionnel de gestion de l'eau utilisé dans les oasis du [[Sahara]], notamment en [[Algérie]], permettant de transporter l'eau depuis des sources souterraines jusqu'aux champs agricoles ?
 
 Comment s'appelle la technique ancestrale, similaire aux [[Qanat]] d'Iran, employée dans les zones arides pour gérer l'irrigation par la construction de galeries souterraines ?
-
-Quel nom porte l'ingénieux système hydraulique, dont la structure permet de réguler l'eau en cas de précipitations rares, utilisé historiquement par les communautés vivant près des oasis ?
 
 ###### Description
 

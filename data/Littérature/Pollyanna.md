@@ -18,6 +18,11 @@ indice_5 :
   - New England
 indice_6 : 
   - Avellaneda
+auteur:
+  - "[[Eleanor H. Porter]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Roman jeunesse connu et à l’origine d’un terme désignant l’optimisme excessif, mais moins central dans les quiz francophones."
 revue_claude: 2026-12-20
@@ -41,7 +46,3 @@ L'histoire met en scène une orpheline, Pollyanna Whittier, qui utilise un "jeu 
 Un fait étonnant à propos de Pollyanna est que son nom a donné naissance à un terme psychologique, le "[[complexe de Pollyanna]]", qui décrit une personne excessivement ou irrémédiablement optimiste. 
 
 Moins connu, le livre a été un succès commercial retentissant dès sa sortie, au point de se hisser parmi les best-sellers de l'époque au [[États-Unis]], ce qui a conduit à de nombreuses adaptations, notamment une célèbre version cinématographique de [[1960]] avec [[Hayley Mills]] dans le rôle-titre.
-
-###### Archives questions
-
-Comment s'appelle la protagoniste d'un livre publié en [[1913]], qui a inspiré des suites littéraires, des adaptations cinématographiques, théâtrales et une série télévisée, et dont les aventures débutent dans la petite ville de [[Beldingsville]] ? <!-- cm003 remplacée 2026-11-23 -->

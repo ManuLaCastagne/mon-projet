@@ -23,18 +23,18 @@ indice_6 :
   - Renaissance italienne
 questions:
  - Quelle villa italienne, près de Vincenze, fut construite par Andrea Palladio et doit son nom à la salle circulaire sous coupole qui en marque le centre ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Œuvre majeure de Palladio, fréquemment mobilisable pour la Renaissance, le classicisme, l’architecture résidentielle et l’influence internationale."
+revue_claude: 2026-12-27
 ---
 ![Image de Villa Rotonda](https://upload.wikimedia.org/wikipedia/commons/8/86/07-Villa-Rotonda-Palladio.jpg)
 
 ###### Questions
 
 Quel chef-d'œuvre de [[l'architecte]] [[Andrea Palladio]], construit à partir de 1567 à [[Vicence]], est reconnu pour son plan symétrique avec un dôme central influençant de nombreux bâtiments ultérieurs ? 
-
-Quelle résidence italienne alignée avec les principes de [[l'architecture de la Renaissance]], symbolisant l'harmonie entre l'art et la nature, est classée au [[Patrimoine mondial de l'UNESCO]] depuis 1994 ? 
-
-Quel bâtiment, appelé originellement [[Villa Almerico Capra]], est célèbre pour son portique inspiré des temples [[romains]] et a été achevé au début des années 1580 ?
 
 ###### Description
 

@@ -20,18 +20,25 @@ indice_5:
   - Bonnie and Clyde
 indice_6:
   - Couleur café
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Gainsbourg est une référence incontournable de la chanson française, exploitable par ses œuvres, ses provocations, ses collaborations et son influence culturelle."
+revue_claude: 2026-12-28
 ---
 ![Image de Serge Gainsbourg](https://upload.wikimedia.org/wikipedia/commons/9/9a/Serge_Gainsbourg_par_Claude_Truong-Ngoc_1981.jpg)
 
 ###### Questions
 
-Quel célèbre chanteur et compositeur français a représenté [[Monaco]] avec la chanson "Poupée de cire, poupée de son", remportant l'[[Eurovision]] en 1965 ?
+Quel auteur-compositeur écrit « Poupée de cire, poupée de son », avec laquelle [[France Gall]] remporte l'Eurovision 1965 pour le Luxembourg ?
 
-Quel artiste a provoqué un scandale lors d'une émission de [[Télévision Française]] en 1984 en déclarant "I want to fuck you" à [[Whitney Houston]] ? <!-- score: 5 -->
+Quel chanteur lance en avril 1986 une phrase grivoise en anglais à [[Whitney Houston]], sur le plateau de « Champs-Élysées » de [[Michel Drucker]] ?
 
-Quel musicien controversé a brûlé un billet de 500 francs en direct à la télévision française sur le plateau de l'émission "[[7 sur 7]]" en 1984 ?
+Quel chanteur brûle un billet de 500 francs le 11 mars 1984, en direct dans l'émission « [[7 sur 7]] » sur TF1 ?
 
 ###### Description
 

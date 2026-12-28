@@ -20,8 +20,12 @@ indice_5 :
   - La Madeleine à la veilleuse
 indice_6 : 
   - Saint Joseph charpentier
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Peintre classique des scènes nocturnes à la bougie, il se rattache à la peinture française, au clair-obscur et à la redécouverte des maîtres anciens."
+revue_claude: 2026-12-23
 ---
 ![Image de Georges de La Tour](https://upload.wikimedia.org/wikipedia/commons/f/f5/%28Albi%29_Saint_Jude_Thadd%C3%A9e_1620_-_Georges_de_La_Tour_Inv.166.jpg)
 
@@ -29,9 +33,9 @@ culture_g_justification: "Peintre classique des scènes nocturnes à la bougie, 
 
 Quel peintre [[français]] du XVIIe siècle, né en 1593, est connu pour ses jeux de lumière caractéristiques dans les scènes nocturnes, souvent éclairées à la bougie ?
 
-Quel artiste, souvent comparé à [[Le Caravage]], a souvent été redécouvert et réévalué à partir du XXe siècle, notamment grâce à l'exposition de ses œuvres en 1934 au [[Musée de l'Orangerie]] à Paris ?
+Quel peintre, redécouvert en 1915 par Hermann Voss, est révélé au public par l'exposition « Les Peintres de la Réalité » au [[musée de l'Orangerie]] en 1934-1935 ?
 
-Quel peintre lorrain, qui aurait influencé d'autres grands artistes tels que [[Jean Siméon Chardin]], est presque tombé dans l'oubli après sa mort en 1652 avant d'être redécouvert par les critiques d'art ?
+Quel peintre lorrain, né à Vic-sur-Seille en 1593, meurt à Lunéville en 1652 ?
 
 ###### Description
 

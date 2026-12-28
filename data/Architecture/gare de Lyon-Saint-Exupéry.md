@@ -40,11 +40,3 @@ Située à proximité de l'[[Aéroport de Lyon-Saint-Exupéry]], elle se disting
 Un fait étonnant peu connu est que la gare détient le record de l'une des seules gares françaises à être directement intégrée à un aéroport international, facilitant ainsi des correspondances rapides entre les voyages en train et en avion. 
 
 En 2010, l'édifice a été classé parmi les plus belles gares du monde par une étude commandée par le réseau de transport institutionnel [[UIC]].
-
-###### Archives questions
-
-Quel superbe bâtiment, conçu par [[Santiago Calatrava]], a été inauguré en 1994 pour relier la [[gare de Lyon-Part-Dieu]] et l'[[aéroport Saint-Exupéry]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel projet architectural emblématique en forme de [[oiseaux en vol]] a été achevé à proximité de [[Lyon]] pour faciliter l'essor des liaisons entre l'est de [[la France]] et le reste de l'Europe ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel exemple marquant de l'architecture contemporaine, implanté dans une zone intermodale près de Lyon, reflète l'innovation design de [[Santiago Calatrava]] ? <!-- cm003 archivée 2026-11-23 -->

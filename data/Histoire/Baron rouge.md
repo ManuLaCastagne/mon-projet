@@ -8,19 +8,20 @@ tags:
 debut: 1892
 fin: 1918
 indice_1:
-  - Manfred von Richthofen
-indice_2:
-  - Triplan Fokker Dr.I
-indice_3:
   - Première Guerre mondiale
-indice_4:
-  - As de l'aviation
-indice_5:
+indice_2:
   - Croix de fer
+indice_3:
+  - As de l'aviation
+indice_4:
+  - Triplan Fokker Dr.I
+indice_5:
+  - Manfred von Richthofen
 indice_6:
   - Red Baron
 culture_g_score: 72
 culture_g_justification: "Le surnom de Manfred von Richthofen est une référence classique de la Première Guerre mondiale et de l’histoire de l’aviation."
+revue_claude: 2026-12-25
 ---
 ![Image de Baron rouge](https://upload.wikimedia.org/wikipedia/commons/1/11/Manfred_von_Richthofen.jpg)
 
@@ -30,7 +31,7 @@ Quel surnom, faisant référence à un ancien as de l'aviation, a-t-on donné à
 
 Comment surnommait-on le célèbre aviateur allemand [[Manfred von Richthofen]], qui a marqué l'histoire de l'aviation pendant la [[Première Guerre mondiale]] en accumulant un total de 80 victoires aériennes avant sa mort en 1918 ?
 
-Qui a piloté le [[Fokker Dr.I]] pendant la [[Première Guerre mondiale]] ?
+Quel as allemand de la [[Première Guerre mondiale]] pilotait un triplan [[Fokker Dr.I]] peint en rouge ?
 
 ###### Description
 

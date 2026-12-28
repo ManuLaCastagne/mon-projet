@@ -1,2 +1,5 @@
-Question : Quel mot employé au pluriel  pour parler plaisamment d'un repas entre amis...
 
+
+###### Questions
+
+Quel mot, employé au pluriel, désigne plaisamment un repas entre amis ?

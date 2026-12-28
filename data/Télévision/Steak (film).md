@@ -21,6 +21,11 @@ indice_6 :
   - esthétique rétrofuturiste
 questions:
  - En 2007, dans quel film Eric et Ramzy évoluent-ils dans une société où la chirurgie esthétique est devenue la norme...
+realisateur:
+  - "[[Quentin Dupieux]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Comédie absurde de Quentin Dupieux appréciée des cinéphiles, mais trop spécialisée pour offrir un rendement généraliste élevé."
 revue_claude: 2026-12-22
@@ -44,7 +49,3 @@ Le film met en scène [[Eric Judor]] et [[Ramzy Bedia]], bien connus pour leur d
 Un fait étonnant concernant [[Steak]] est qu'il détient le record du film visionné par certaines critiques comme "ovni cinématographique" de par son ton et scénario atypiques, une perception qui contraste avec son accueil commercial plus réservé. 
 
 Malgré sa réception mitigée par le public lors de sa sortie, [[Steak]] a acquis au fil du temps le statut de film culte parmi les amateurs de cinéma indépendant et expérimental.
-
-###### Archives questions
-
-Dans quel long métrage humoristique les personnages principaux tentent-ils d'échapper à une vie morne en intégrant une bande de jeunes obsédés par le port de vêtements rouges et conduisant des [[Chevrolet Camaro]] rouges ? <!-- cm003 remplacée 2026-11-23 -->

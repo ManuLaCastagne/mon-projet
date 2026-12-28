@@ -25,6 +25,9 @@ indice_6 :
   - Campanie
 questions:
  - Ville d'Europe ayant inspiré un guide insolite à Véronique Bruez, j'aurais été fondé par les Grecs au 7ème siècle avant notre ère sous le nom de Parthénopnée.
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Ville majeure d'Italie, très rentable grâce à Pompéi, au Vésuve, à la pizza, à l'histoire antique et à la culture napolitaine."
 revue_claude: 2026-12-08
@@ -49,9 +52,3 @@ Elle est connue pour son magnifique [[golfe de Naples]] offrant des vues panoram
 Un fait étonnant sur Naples est que la [[pizza Margherita]], mondialement célèbre, y a été inventée en 1889 en l'honneur de la [[Reine Marguerite]], lors de sa visite dans la ville.
 
 En 1995, le centre historique de [[Naples]] a été inscrit au patrimoine mondial de l'[[UNESCO]] pour sa densité unique de monuments historiques et sa contribution significative à l'histoire européenne.
-
-###### Archives questions
-
-Quelle ville abrite le [[Vésuve]], un volcan célèbre pour son éruption en [[79]] après J.-C. qui a détruit [[Pompéi]] et [[Herculanum]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville italienne a été le berceau de la '''pizza''' margherita, créée en 1889 pour honorer la reine [[Marguerite de Savoie]] ? <!-- cm003 remplacée 2026-11-23 -->

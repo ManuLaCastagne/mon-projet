@@ -18,16 +18,17 @@ indice_6:
   - lune
 culture_g_score: 92
 culture_g_justification: "Grande déesse grecque, très fréquente grâce à ses attributs, ses mythes, sa famille divine, son équivalent romain et ses cultes."
+revue_claude: 2026-12-26
 ---
 ![Image de Artémis](https://upload.wikimedia.org/wikipedia/commons/9/9d/Marcantonio_Franceschini_002.jpg)
 
 ###### Questions
 
-Quelle déesse grecque ayant changé le Crétois Siproites en femme car il m'avait vue me baignant est entourée de 60 océanides et de 20 nymphes vierges, châtiant ceux qui m'ont offensée, tel Agamemnon qui doit sacrifier sa fille ?
+Quelle déesse grecque, offensée par les propos orgueilleux d'[[Agamemnon]] après une chasse au cerf, est à l'origine du sacrifice d'[[Iphigénie]] ?
 
-Quel personnage de la [[mythologie grecque]] est souvent représenté avec un arc et des flèches et est connu pour être la sœur jumelle d'[[Apollon]] ? <!-- score: 4 -->
+Quelle déesse grecque, fille de [[Zeus]] et de [[Léto]], est la sœur jumelle d'[[Apollon]] ?
 
-Quelle divinité fut honorée par le peuple grec lors des [[Brauronia]], des fêtes qui incluaient des rituels de transition pour les jeunes filles ?
+En l'honneur de quelle déesse les fillettes consacrées au sanctuaire de [[Brauron]], lors des Brauronies, portent-elles le nom d'« ourses » ?
 
 ###### Description
 

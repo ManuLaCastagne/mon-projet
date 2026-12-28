@@ -24,6 +24,7 @@ questions:
  - Célèbre pour la scène où de nombreux jeunes dansent dans la rue, j'ai révélé Irène Cara, qui interprète le tube de ma bande originale. Film musical d'Alan Parker... Sur le rêve de gloire d'apprentis artistes, je suis...
 culture_g_score: 60
 culture_g_justification: "Comédie musicale emblématique des années 1980, régulièrement mobilisable par son titre, sa chanson et son école artistique."
+revue_claude: 2026-12-27
 ---
 ![Image de Fame](https://upload.wikimedia.org/wikipedia/commons/7/77/Aankomst_popgroepsterren_TV_film_Fame_op_Schiphol%2C_1983_-_22.jpg)
 
@@ -33,7 +34,7 @@ Quel film musical sorti en 1980 a remporté l'Oscar de la meilleure chanson orig
 
 Quel film raconte l'histoire de jeunes étudiants talentueux à la [[High School of Performing Arts]] à New York et a lancé la carrière de [[Irene Cara]] ?
 
-Quel film a inspiré une série télévisée des années 1980, une comédie musicale en [[Londres]] en 1995, et un remake en 2009 ?
+Quel film a inspiré une série télévisée des années 1980, une comédie musicale jouée à [[Londres]] en 1995 et un remake en 2009 ?
 
 ###### Description
 

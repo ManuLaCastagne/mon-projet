@@ -45,7 +45,3 @@ Située dans le contexte de la [[Renaissance italienne]], l’intrigue se dérou
 Fait étonnant : la pièce a été adaptée en opéra par [[Henri Sauguet]] en 1954, ce qui est unique puisque Musset est généralement plus associé au théâtre qu'à l'opéra. 
 
 Malgré sa publication au début du XIXe siècle, [[Les Caprices de Marianne]] continue de susciter l'intérêt en raison de sa modernité et du traitement intemporel des relations humaines.
-
-###### Archives questions
-
-Dans quelle œuvre de 1833, signée par [[Alfred de Musset]], peut-on voir un triangle amoureux complexe impliquant Cœlio, Marianne, et Claudio ? <!-- cm003 remplacée 2026-11-23 -->

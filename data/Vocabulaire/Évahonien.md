@@ -14,6 +14,7 @@ indice_5 :
   - Univers alternatif
 indice_6 : 
   - Science-fiction
+revue_claude: 2026-12-27
 ---
 
 ![Image de Évahonien]()
@@ -23,8 +24,6 @@ indice_6 :
 Quel est le terme utilisé pour désigner les habitants de la ville d'[[Évaux-les-Bains]] en [[France]] ?
 
 Comment appelle-t-on les résidents de la commune thermale située dans le département de la [[Creuse]] ?
-
-Quel est le gentilé des personnes vivant à [[Évaux-les-Bains]], connue pour ses [[sources thermales]] ?
 
 ###### Description
 

@@ -21,16 +21,20 @@ indice_6 :
 questions:
  - Scientifique américaine née en 1932, je débute comme ergothérapeute pour enfants handicapés puis pars en Afrique après la lecture...
  - Quelle primatologue américaine étudia le gorille de montagnes au Rwanda ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "primatologue"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Figure majeure de la primatologie et de la protection des gorilles, fréquemment associée à Gorilles dans la brume et au braconnage."
+revue_claude: 2026-12-27
 ---
 ![Image de Dian Fossey](https://upload.wikimedia.org/wikipedia/commons/8/8c/Unterschrift_Dian_Fossey_amerikanische_Zoologin_und_Verhaltesforscherin.png)
 
 ###### Questions
 
 Quelle célèbre primatologue a écrit le livre "[[Gorilles dans la brume]]" en 1983 relatant ses études en [[Afrique]] ?
-
-Quelle scientifique a commencé à étudier les [[gorilles des montagnes]] en [[1960]] au [[Rwanda]] dans le cadre d'un programme de recherche à long terme sur ces animaux ?
 
 Quel est le nom de l'éthologue américaine assassinée en [[1985]], connue pour sa lutte contre le braconnage des gorilles ?
 

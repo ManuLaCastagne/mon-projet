@@ -7,31 +7,38 @@ tags:
 debut: 1970
 fin: 
 indice_1 : 
-  - Slovénie
+  - 2016
 indice_2 : 
   - Mannequin
 indice_3 : 
-  - Première Dame
+  - Maison-Blanche
 indice_4 : 
   - Donald Trump
 indice_5 : 
-  - 2016
+  - Première Dame
 indice_6 : 
-  - Maison-Blanche
+  - Slovénie
 questions:
  - Le 20 janvier 2017, quelle ancienne mannequin, née en Slovénie en 1970, devient la 47e Première Dame des Etats-Unis?
+nationalite:
+  - "Slovénie"
+  - "États-Unis"
+metier:
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Première dame contemporaine très connue, mais sa portée historique et son rendement culturel général restent limités."
+revue_claude: 2026-12-26
 ---
 ![Image de Melania Trump](https://upload.wikimedia.org/wikipedia/commons/4/4c/Melania_Trump_2011.jpg)
 
 ###### Questions
 
-Qui est devenue [[Première dame des États-Unis]] en [[2017]] en tant qu'épouse du [[45ème président]] des [[États-Unis]], [[Donald Trump]] ?
+Qui devient [[Première dame des États-Unis]] en [[2017]], comme épouse de [[Donald Trump]] ?
 
 Quelle [[Première dame des États-Unis]] est née en [[Slovénie]], anciennement partie de la [[Yougoslavie]], en [[1970]] ?
 
-Qui a été la [[Première dame américaine]] ayant été naturalisée citoyenne des [[États-Unis]] en [[2006]] avant de prendre ses fonctions ?
+Quelle Première dame des États-Unis a été naturalisée américaine en [[2006]] ?
 
 ###### Description
 

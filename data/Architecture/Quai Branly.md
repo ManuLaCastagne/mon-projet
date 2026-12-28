@@ -22,6 +22,9 @@ indice_6:
   - tour Eiffel à proximité
 questions:
   - Quel musée parisien, dédié aux arts et civilisations d'Afrique, d'Asie...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Quai parisien surtout connu par le musée homonyme, dont l’identification précise apporte peu de connaissances indépendantes."
 revue_claude: 2026-12-13
@@ -46,9 +49,3 @@ Ce musée est consacré aux arts et civilisations d'Afrique, d'Asie, d'Océanie 
 Fait peu connu, lors de son inauguration, ce musée était l'un des plus grands chantiers culturels en France dans les années 2000, attirant une couverture médiatique mondiale. 
 
 Le bâtiment lui-même, avec sa structure audacieuse conçue par l'architecte [[Jean Nouvel]], s'étend sur 39 000 mètres carrés, et abrite une façade végétalisée qui est devenue un modèle d'architecture écologique en milieu urbain.
-
-###### Archives questions
-
-Quel lieu parisien, situé près de la [[Architecture/Tour Eiffel]], longé par la [[Seine]] et dont le nom est inspiré d'un quai renommé, a été conçu par l'architecte [[Jean Nouvel]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel endroit, en 2016, a célébré son dixième anniversaire en accueillant une exposition consacrée à l'artiste [[Pablo Picasso]] ? <!-- cm003 remplacée 2026-11-23 -->

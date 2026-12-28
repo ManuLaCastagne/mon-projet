@@ -23,18 +23,18 @@ indice_6 :
   - collaboration avec des architectes célèbres
 questions:
  - En 1986, à quel artiste doit-on  "Les Deux Plateaux", une œuvre constituée de colonnes aménagées dans la cour du Palais-Royal à Paris?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Artiste français identifiable par ses rayures et les Colonnes de Buren, mais dont la portée reste surtout artistique et contemporaine."
+revue_claude: 2026-12-27
 ---
 ![Image de Daniel Buren](https://upload.wikimedia.org/wikipedia/commons/e/e7/Daniel_Buren_au_FILAF_%28cropped%29.jpg)
 
 ###### Questions
 
 Quel artiste a été chargé de créer l'installation [[Les Deux Plateaux]], souvent appelée "Les Colonnes de Buren", dans la cour du Palais Royal à [[Paris]] en 1986 ?
-
-Quel architecte et artiste contemporain français est connu pour sa collaboration sur le [[Stade Allianz Riviera]] à [[Nice]] en 2013, où il a intégré sa signature avec des rayures ?
-
-Quel artiste a conçu un projet architectural pour la [[Station de tramway Périgny – Île de France]] inaugurée en 2013, intégrant son style distinctif de rayures ?
 
 ###### Description
 

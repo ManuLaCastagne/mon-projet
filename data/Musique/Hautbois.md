@@ -24,16 +24,17 @@ questions:
  - Quel instrument à vent, dont le tuyau légèrement conique se termine par un pavillon peu évasé, donne le la ?
 culture_g_score: 60
 culture_g_justification: "Instrument classique identifiable grâce à son anche double et son timbre, utile pour quelques questions d’organologie et de musique."
+revue_claude: 2026-12-28
 ---
 ![Image de Hautbois](https://upload.wikimedia.org/wikipedia/commons/4/4f/Oboe_modern.jpg)
 
 ###### Questions
 
-Quel instrument de musique à vent a été utilisé pour imiter le cri des cygnes dans le ballet "[[Le Lac des cygnes]]" de [[Tchaïkovski]] en 1877?
+Quel instrument joue le thème de la « scène » lente du ballet « [[Le Lac des cygnes]] » de [[Tchaïkovski]] ?
 
-Quel instrument traditionnellement associé aux cérémonies militaires a été utilisé par [[Jean-Sébastien Bach]] dans sa cantate "BWV 209" en 1729?
+Dans « [[Pierre et le Loup]] » de [[Sergueï Prokofiev]], quel instrument représente le canard ?
 
-Quel instrument de musique à vent est le seul à avoir fait partie de l'équipage de l'astronaute américain [[Neil Armstrong]] lors de sa mission [[Apollo 11]] en 1969?
+Quel instrument à anche double fait sa première prestation dans un orchestre en 1657, dans le ballet « L'Amour malade » de [[Jean-Baptiste Lully]] ?
 
 ###### Description
 

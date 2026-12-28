@@ -20,6 +20,11 @@ indice_5:
   - histoire des mots
 indice_6:
   - amoureux de la langue française
+nationalite:
+  - "France"
+metier:
+  - "lexicographe"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Alain Rey est un repère utile pour la lexicographie et Le Robert, mais rarement interrogé au-delà de ce domaine."
 ---

@@ -20,16 +20,17 @@ indice_6 :
   - La Boum
 culture_g_score: 32
 culture_g_justification: "Film de Jacques Doillon relativement confidentiel, dont la place dans les quiz dépasse rarement la filmographie du réalisateur."
+revue_claude: 2026-12-27
 ---
 ![Image de La Fille de 15 ans]()
 
 ###### Questions
 
-Quel est le titre du film de [[Jacqueline Audry]] sorti en [[1958]] ?  
+Quel film de [[Jacques Doillon]], sorti en 1989, réunit [[Judith Godrèche]] et [[Melvil Poupaud]] ?
   
-Quel long-métrage met en scène une adolescente en pleine crise face à sa famille dans un scénario de [[François Truffaut]] ?  
+Dans quel film de 1989 un père, Willy, emmène-t-il son fils Thomas et la petite amie de celui-ci en vacances à [[Ibiza]] ?
   
-Quel film, basé sur un roman de [[Anne Frank]], a été adapté pour traiter de la maturité et des choix difficiles des jeunes adolescents ?
+Quel film de 1989 a eu pour scripte [[Jane Birkin]] et pour musique les « Davidsbündlertänze » de [[Robert Schumann]] ?
 
 ###### Description
 

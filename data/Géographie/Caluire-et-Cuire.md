@@ -41,9 +41,3 @@ Historiquement marquée, [[Caluire-et-Cuire]] est tristement célèbre pour l'ar
 Un fait étonnant souvent méconnu est que [[Caluire-et-Cuire]] est la ville de naissance de l'artiste [[Frank Bourdoncle]], qui détient le record du plus grand nombre de sculptures installées dans des parcs urbains avec une série impressionnante de 35 œuvres exposées depuis 1975. 
 
 Connue pour sa qualité de vie, elle a également été l'une des premières communes de la région à obtenir le label national [[Ville Internet]] en 2004, reflétant son engagement en faveur du numérique.
-
-###### Archives questions
-
-Quel est le nom de la commune située au confluent du [[Rhône]] et de la [[Saône]] qui regroupait les anciennes paroisses de [[Caluire]] et de [[Cuire-les-Bains]] en [[1796]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville de France se trouve le quartier du [[Montessuy]], connu pour ses bâtiments modernes construits dans les années [[1970]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -18,6 +18,9 @@ indice_5 :
   - Johnny Castle
 indice_6 : 
   - Time of My Life
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Film culte extrêmement populaire, avec chansons, répliques, chorégraphies, acteurs et scènes immédiatement reconnaissables."
 revue_claude: 2026-12-14
@@ -41,9 +44,3 @@ L'histoire se déroule en [[1963]] et suit [[Frances "Baby" Houseman]], le perso
 Un fait étonnant peu connu est que le film a été tourné principalement dans un mois d'automne dans l'État de [[Virginie]], alors même que l'histoire se déroule en été, ce qui a nécessité des ajustements créatifs pour les scènes extérieures. 
 
 Initialement conçu avec un budget modeste de 6 millions de dollars, "Dirty Dancing" a surpris l'industrie cinématographique en générant plus de 214 millions de dollars à l'échelle mondiale, transformant ainsi le film en un véritable phénomène culturel.
-
-###### Archives questions
-
-Quel film, avec [[Patrick Swayze]] et [[Jennifer Grey]], raconte l'histoire d'amour estivale entre [[Johnny]] et [[Bébé]] dans les [[Catskills]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 1987 [[The Ronettes]] chantent "[[Be my Baby]]" et a popularisé la réplique « On ne laisse pas bébé dans un coin » ? <!-- cm003 remplacée 2026-11-23 -->

@@ -11,27 +11,28 @@ indice_1 :
 indice_2 : 
   - titre honorifique
 indice_3 : 
-  - étoile de bâton
-indice_4 : 
   - Napoléon Ier
-indice_5 : 
+indice_4 : 
   - Philippe Pétain
-indice_6 : 
+indice_5 : 
   - Charles de Gaulle
+indice_6 : 
+  - étoile de bâton
 questions:
  - Dignité d'Etat instituée par Philippe II Auguste en 1185, j'étais occupé par un corps de 20 personnes sous Louis XIV.
 culture_g_score: 72
 culture_g_justification: "Grade majeur de l’histoire militaire française, utile pour de nombreux maréchaux et épisodes des guerres contemporaines."
+revue_claude: 2026-12-25
 ---
 ![Image de Maréchal de France](https://upload.wikimedia.org/wikipedia/commons/e/ec/Quai_Mar%C3%A9chal_de_Lattre_de_Tassigny%2C_S%C3%A8te_02.jpg)
 
 ###### Questions
 
-Quel est le grade prestigieux, établi dès le XIVe siècle, dans l'armée française et attribué à des chefs militaires exceptionnels, tel que [[Philippe Pétain]] en [[1918]] ?
+Quelle haute dignité militaire française est attribuée en [[1918]] à [[Philippe Pétain]] ?
 
 Comment appelle-t-on le titre donné au général [[Ferdinand Foch]] en [[1918]], après sa nomination comme commandant suprême des forces alliées pendant la [[Première Guerre mondiale]] ?
 
-Quel rang honorifique fut permis à [[Marie-Pierre Kœnig]] en [[1984]], plus de vingt ans après sa mort, symbolisant l'ultime reconnaissance militaire française ?
+Quelle dignité militaire est conférée à titre posthume à [[Marie-Pierre Kœnig]] en [[1984]] ?
 
 ###### Description
 

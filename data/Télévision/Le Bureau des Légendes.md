@@ -41,9 +41,3 @@ Elle suit les aventures d'agents secrets de la [[DGSE]], notamment le personnage
 Fait étonnant, la série est appréciée dans les milieux de l'espionnage, au point que l'ancien directeur de la [[CIA]], [[John O. Brennan]], a déclaré qu'il s'agissait de l'une de ses séries préférées en 2018. 
 
 En 2020, [[Le Bureau des Légendes]] a remporté le [[Globe de Cristal]] pour sa cinquième saison, démontrant son succès critique et populaire.
-
-###### Archives questions
-
-Quelle série, créée par [[Éric Rochant]], a été classée parmi les meilleures séries internationales de la décennie par le magazine [[Variety]] en [[2019]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme a révélé au grand public le talent de [[Mathieu Kassovitz]] avec [[Sara Giraudeau]] en tant qu'acteur dramatique, après sa renommée en tant que réalisateur ? <!-- cm003 remplacée 2026-11-23 -->

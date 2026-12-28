@@ -25,12 +25,13 @@ questions:
  - Quelle institution siège à Strasbourg dans un bâtiment dont la forme s'adapte à la courbe du canal de la Marne au Rhin ?
 culture_g_score: 72
 culture_g_justification: "Notion architecturale et politique vaste, permettant des questions sur de nombreux édifices parlementaires célèbres."
+revue_claude: 2026-12-27
 ---
 ![Image de Parlement](https://upload.wikimedia.org/wikipedia/commons/f/f4/Parlement_d%27Aix.svg)
 
 ###### Questions
 
-Quel bâtiment, construit sur [[Palais de Westminster]], abrite le [[Big Ben]] et est le siège historique du gouvernement britannique depuis sa reconstruction en 1876, après un incendie ?
+Quel édifice de Londres, reconstruit au XIXe siècle après l'incendie de 1834, abrite la cloche [[Big Ben]] ?
 
 Quel édifice de [[Budapest]], inauguré en 1902, est célèbre pour ses dimensions imposantes et ses caractéristiques de style néo-gothique qui l'ont fait classer parmi les monuments emblématiques de [[Hongrie]] ?
 

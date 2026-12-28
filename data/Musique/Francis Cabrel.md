@@ -22,6 +22,9 @@ indice_6 :
   - Toulouse
 questions:
  - A quel artiste doit-on la chanson "Octobre", extraite de l'album "Samedi soir sur la Terre" ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur-compositeur français très populaire, régulièrement interrogé par ses albums, ses chansons et ses influences folk."
 verifie_cm034: "2026-11-25"
@@ -46,16 +49,6 @@ Originaire d'[[Astaffort]], un petit village dans le sud-ouest de la France, Cab
 En 1994, son album *[[Samedi soir sur la Terre]]* a connu un succès phénoménal : certifié disque de diamant, il s'est vendu à plus de trois millions d'exemplaires, ce qui en fait l'un des albums les plus vendus de l'histoire de la musique française. 
 
 Un fait étonnant est que [[Francis Cabrel]], qui a appris l'anglais en traduisant les chansons de [[Bob Dylan]], n'a jamais enregistré de chanson en anglais ; il a reçu en 2010 la Grande médaille de la chanson française de l'[[Académie française]].
-
-###### Archives questions
-
-Quel chanteur français a sorti l'album "[[Samedi soir sur la Terre]]" en 1994, qui est devenu l'un des plus grands succès commerciaux de sa carrière avec plus de 4 millions d'exemplaires vendus ? <!-- cm034 corrigée 2026-11-25 -->
-
-Qui est l'artiste derrière la chanson [[Petite Marie]], premièrement sortie en 1977, qui a contribué à lancer sa carrière grâce à la victoire au concours de [[Sud Radio]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel chanteur français s'est inspiré du [[rock folk]] américain, notamment de [[Bob Dylan]], pour créer un style distinctif dès son premier album "[[Les Murs de Poussière]]" en 1977 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur français a sorti en 1994 l'album "[[Samedi soir sur la Terre]]", certifié disque de diamant et vendu à plus de 3 millions d'exemplaires ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

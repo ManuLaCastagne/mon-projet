@@ -22,6 +22,11 @@ indice_6 :
   - paysages somptueux
 questions:
  - En 1979, dans quel film de Terrence Malick Richard Gere incarne-t-il un ouvrier qui retourne au Texas pour récolter les blés? il revisite notamment la légende, enfin l'histoire de Pocahontas?
+realisateur:
+  - "[[Terrence Malick]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Film important de Terrence Malick, régulièrement mobilisable pour Cannes, la photographie, la Grande Dépression et le cinéma américain."
 revue_claude: 2026-12-15
@@ -45,9 +50,3 @@ Le film, qui a remporté l'Oscar de la meilleure photographie grâce au travail 
 Tourné principalement dans les vastes plaines de l'Alberta, au [[Canada]], et au [[Texas]], ce drame romantique met en scène [[Richard Gere]], [[Brooke Adams]] et [[Sam Shepard]]. 
 
 Avec sa narration poétique et son style visuel élaboré, [[Les Moissons du ciel]] reste un chef-d'œuvre emblématique du cinéma des années 1970.
-
-###### Archives questions
-
-Quel film est célèbre pour sa photographie utilisant principalement la lumière naturelle, lui valant un [[Oscar de la meilleure photographie]] en 1979 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de sorti en 1978, les personnages principaux travaillent dans les champs de [[blé du Midwest]] durant l'ère de la [[Grande Dépression]] ? <!-- cm003 remplacée 2026-11-23 -->

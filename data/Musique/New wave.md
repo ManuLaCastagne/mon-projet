@@ -35,13 +35,3 @@ revue_claude: 2026-12-09
 Le mouvement de la [[New wave]] émerge à la fin des années 1970, révolutionnant la scène musicale avec son mélange d'influences punk, rock et électroniques. Parmi les groupes emblématiques, [[Depeche Mode]] et [[The Cure]] se distinguent par leur son distinctif et leur succès international, marquant les années 1980 de leur empreinte musicale.
 
 Un fait peu connu est que le single "Blue Monday" de [[New Order]], sorti en 1983, détient le record du single 12 pouces le plus vendu de tous les temps. En 1981, la chaîne de télévision [[MTV]] contribue à l'essor de la New wave en diffusant massivement des clips vidéo novateurs, permettant à des artistes comme [[Duran Duran]] de conquérir un large public.
-
-###### Archives questions
-
-Quel mouvement musical, qui a émergé à la fin des années 1970, est connu pour son mélange de [[punk]], [[synthétiseurs]] et [[art populaire]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel courant musical a influencé des domaines variés tels que la mode, le cinéma et l'art visuel au début des années 1980 et est souvent associé à [[MTV]] et leurs premiers vidéoclips ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel mouvement musical a vu le tube, "Fade to Grey", sorti en 1980, interprété par le groupe londonien [[Visage]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel genre musical est représenté par des groupes emblématiques tels que [[Depeche Mode]] et [[The Cure]], ayant connu un pic de popularité dans les années 1980 ? <!-- cm003 remplacée 2026-11-23 -->

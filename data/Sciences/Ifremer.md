@@ -22,6 +22,7 @@ questions:
  - Mes propres engins et équipements de pointe pour explorer et observer le milieu marin. Institut chargé...
 culture_g_score: 47
 culture_g_justification: "Institut français identifiable dans les quiz sur l’océan et la recherche marine, mais peu fréquent dans la culture générale large."
+revue_claude: 2026-12-27
 ---
 ![Image de Ifremer](https://upload.wikimedia.org/wikipedia/commons/a/a6/Si%C3%A8ge_social_de_l%27Ifremer.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Institut français identifiable dans les quiz sur l’
 Quelle organisation française, fondée en [[1984]], est responsable de la recherche scientifique dans les domaines de l'exploration de l'océan et de l'étude des ressources marines ?
 
 Quel institut est à l'origine du développement du sous-marin habité [[Nautile]], célèbre pour ses missions de plongée en grande profondeur, y compris l'inspection de l'épave du [[Titanic]] ?
-
-Quelle entité a été impliquée dans la création du programme [[Tara Océans]], qui s'est déroulé entre [[2009]] et [[2013]], pour l'étude de la biodiversité des écosystèmes marins ?
 
 ###### Description
 

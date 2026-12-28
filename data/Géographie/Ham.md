@@ -48,11 +48,3 @@ Un fait peu connu à son sujet, c'est que [[Ham]] abrite une citadelle impressio
 En 1846, un événement marquant s’est produit lorsque [[Napoléon III]] s’est évadé de la forteresse de [[Ham]], où il était emprisonné, en se déguisant en maçon sous la fameuse identité de “[Badinguet]”. 
 
 Les célèbres écrivains français [[Victor Hugo]] et [[Paul Verlaine]] ont mentionné [[Ham]] dans leurs œuvres littéraires, ajoutant une touche de renommée culturelle à cette petite ville.
-
-###### Archives questions
-
-Dans quelle ville [[allemande]] se trouve l'une des gares ferroviaires les plus anciennes du pays, ouverte en 1846 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel village allemand affirme détenir l'[[arbre de Noël]] le plus ancien du monde, mentionné pour la première fois en 1521 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville abrite le [[Burghügel Ham]], une forteresse médiévale dont la construction a débuté au [[XIIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -41,11 +41,3 @@ Bien qu'il soit souvent associé à des personnages sombres ou intenses, [[Willi
 Un fait étonnant et peu connu à propos de [[William Dafoe]] est qu'il détient le record du nombre de films projetés au [[Festival de Cannes]] avec plus de 10 films en sélection officielle au cours de sa carrière. 
 
 Malgré une carrière diversifiée, il est resté fidèle à ses racines théâtrales en cofondant la troupe expérimentale [[The Wooster Group]] à [[New York]], ce qui souligne son engagement pour les arts de la scène.
-
-###### Archives questions
-
-Dans quel film de [[Martin Scorsese]] sorti en [[1988]] l'acteur [[Willem Dafoe]] incarne-t-il [[Jésus-Christ]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a joué le rôle de l'antagoniste principal, le [[Bouffon Vert]], dans le film [[Spider-Man]] de [[Sam Raimi]] sorti en [[2002]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, nommé deux fois aux [[Oscars]], était âgé de [[33]] ans lorsqu'il a joué dans le film [[Platoon]] de [[Oliver Stone]], sorti en [[1986]] ? <!-- cm003 remplacée 2026-11-23 -->

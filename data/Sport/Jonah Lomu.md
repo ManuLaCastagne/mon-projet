@@ -20,8 +20,12 @@ indice_6 :
   - Légende du rugby
 questions:
  - Quel rugbyman, star des All Blacks, inscrit 15 essais en deux finales de coupe du monde 1995 et 1999 ?
+nationalite:
+  - "Nouvelle-Zélande"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Icône mondiale du rugby, associée à la Coupe du monde 1995, aux All Blacks et à un parcours personnel marquant."
+revue_claude: 2026-12-26
 ---
 ![Image de Jonah Lomu](https://upload.wikimedia.org/wikipedia/commons/c/c6/Jonah_Lomu_%28cropped%29.jpg)
 
@@ -29,9 +33,9 @@ culture_g_justification: "Icône mondiale du rugby, associée à la Coupe du mon
 
 Quel joueur de rugby néo-zélandais a marqué les esprits avec son impressionnante performance lors de la [[Coupe du Monde de Rugby]] en [[1995]] ?
 
-Quel ailier des [[All Blacks]] est devenu l'un des premiers superstars mondiales du rugby malgré avoir été diagnostiqué avec une maladie rénale en [[1996]] ?
+Quel ailier des [[All Blacks]], révélé à la Coupe du monde 1995, souffre d'un syndrome néphrotique avant de subir une greffe de rein en 2003 ?
 
-Quel rugbyman a fait ses débuts pour les [[All Blacks]] à seulement 19 ans, devenant l'un des plus jeunes joueurs à représenter la Nouvelle-Zélande, en [[1994]] ?
+Quel ailier devient en 1994 le plus jeune joueur de l'histoire à porter le maillot des [[All Blacks]] ?
 
 ###### Description
 

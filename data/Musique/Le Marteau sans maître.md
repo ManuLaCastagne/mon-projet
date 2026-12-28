@@ -45,11 +45,3 @@ Cette pièce avant-gardiste incarne parfaitement le style sériel, explorant des
 Fait peu connu, lors de sa création en 1955, [[Le Marteau sans maître]] a surpris par son usage révolutionnaire des techniques étendues, permettant à l'œuvre de se positionner comme un jalon historique, influençant des générations de compositeurs.
 
 L'enregistrement historique des années 1960 a remporté le prestigieux prix Edison, soulignant son impact durable et son importance capitale dans le répertoire moderne.
-
-###### Archives questions
-
-Dans quel cycle de mélodies atonales, composé par [[Pierre Boulez]] en 1955, trouve-t-on une fusion innovante de [[dodecaphonisme]] et de techniques de [[musique sérielle]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage musical, tirant son titre d'un poème de [[René Char]], a été présenté pour la première fois au [[Domaine musical]] à [[Paris]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre de [[Pierre Boulez]] est reconnue pour sa complexité rythmique et formelle, intégrant des éléments de musique occidentale et de gamelan indonésien en 1955? <!-- cm003 remplacée 2026-11-23 -->

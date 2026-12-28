@@ -22,6 +22,12 @@ indice_6 :
   - bonheur simple
 questions:
  - Quel écrivain, affectionnant les textes courts sur les bonheurs du quotidien a publié "La Vie en relief" et "La Première Gorgée de bière" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Auteur d’un livre très connu sur les plaisirs quotidiens, souvent interrogé aussi via son lien familial avec Vincent Delerm."
 revue_claude: 2026-12-05
@@ -43,9 +49,3 @@ Son ouvrage le plus célèbre, [[La Première gorgée de bière et autres plaisi
 Un fait étonnant le concernant est qu’il est devenu, en 2007, le premier écrivain à initier une lecture publique en pleine lumière solaire lors du festival des Correspondances de [[Manosque]], une décision novatrice à contre-courant des traditionnelles lectures nocturnes. 
 
 Au-delà de son succès littéraire, [[Philippe Delerm]] est aussi passionné par l'athlétisme, un sport où son fils, [[Vincent Delerm]], bien qu'étant davantage connu comme chanteur, a excellé en javelot durant ses jeunes années.
-
-###### Archives questions
-
-Quel romancier contemporain est le père de l'auteur à succès [[Vincent Delerm]], célèbre chanteur et compositeur français ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel écrivain français, né en 1950 à [[Auvers-sur-Oise]], est connu pour ses descriptions poétiques de petits moments de la vie quotidienne ? <!-- cm003 remplacée 2026-11-23 -->

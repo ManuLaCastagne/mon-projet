@@ -22,6 +22,7 @@ questions:
  - Quel démon femelle mentionné une fois dans le livre d'Isaïe devint dans les légendes une séductrice plus soucieuse de plaisir que de procréation?
 culture_g_score: 67
 culture_g_justification: "Figure mythologique très présente dans la culture contemporaine, mais secondaire dans les textes juifs canoniques et d'une fréquence quiz modérée."
+revue_claude: 2026-12-27
 ---
 ![Image de Lilith](https://upload.wikimedia.org/wikipedia/commons/b/b6/Lilith_%28John_Collier_painting%29.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Figure mythologique très présente dans la culture co
 Selon certaines traditions juives, qui est considérée comme la première épouse d'[[Adam]] avant [[Ève]] ?
 
 Qui est souvent vue comme une figure associée au féminisme et à la rébellion contre l'autorité masculine dans la littérature mystique juive et les écrits kabbalistiques ?
-
-Quel personnage mythologique est mentionné dans les textes de la [[Kabbale]] et les écrits médiévaux comme étant lié aux démons et à la sorcellerie, mais n'apparaît pas dans le [[Tanakh]] hébraïque ?
 
 ###### Description
 

@@ -45,11 +45,3 @@ Ce double album marie poésie et musique avec une approche avant-gardiste qui a 
 Un fait étonnant à propos de cet album est qu'il a été l'un des premiers à inclure des paroles explicites sur la critique sociale et l'amour libre, traités à une époque où ces thèmes étaient rarement abordés aussi frontalement dans la chanson française. 
 
 Outre les morceaux célèbres comme "Avec le temps", l'album intègre des collaborations notables, notamment avec des musiciens de talent tels que [[Jean-Michel Defaye]], qui ont contribué à enrichir son impact sonore.
-
-###### Archives questions
-
-Quel album, sorti en 1970, est considéré comme l'un des chefs-d'œuvre de [[Léo Ferré]] et associe des thèmes d'amour et de contestation sociale sous forme de double disque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel disque de [[Léo Ferré]] a été réédité en 2018 sous la forme d'un coffret comprenant des versions inédites et des versions alternatives des chansons originales de l'album ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel album de [[Léo Ferré]], sorti durant la période mouvementée de la fin des années 60 et début des années 70, combine poésie et musique rock en un mélange unique de deux noms apparemment opposés ? <!-- cm003 remplacée 2026-11-23 -->

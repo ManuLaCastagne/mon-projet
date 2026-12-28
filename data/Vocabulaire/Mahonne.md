@@ -14,17 +14,14 @@ indice_5 :
   - Empire ottoman
 indice_6 : 
   - XVe siècle
+revue_claude: 2026-12-27
 ---
 
 ![Image de Mahonne](https://upload.wikimedia.org/wikipedia/commons/5/5b/Mahoana_Pontica.jpg)
 
 ###### Questions
 
-Quel est le nom donné aux bateaux utilisés par les [[Barbaresques]] pour leurs raids en [[Méditerranée]] au [[Moyen Âge]] ? 
-
 Comment appelle-t-on les bâtiments souvent confondus avec les galères mais qui étaient armés de canons et utilisés particulièrement par les corsaires nord-africains ?
-
-Quel type de vaisseau de guerre a été perfectionné par les [[Ottomans]] et a permis aux corsaires musulmans de sillonner les côtes européennes pour capturer des marchandises et des équipages ?
 
 ###### Description
 

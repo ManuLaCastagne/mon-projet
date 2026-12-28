@@ -20,9 +20,14 @@ indice_5 :
   - personnage de Valentine
 indice_6 : 
   - Claude Pinoteau
+realisateur:
+  - "[[Claude Pinoteau]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film très connu du public français grâce à Sophie Marceau et sa bande originale, mais d'importance artistique limitée."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20250323094142.png]]
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/5C0DeiR3ZSuLq2huvYr7Fg" width="100%" height="200" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -42,7 +47,3 @@ Elle y partage l'affiche avec [[Vincent Lindon]], qui interprète [[Ned]], un mu
 Un fait étonnant à propos de ce film est qu'il a été projeté au [[Festival de Venise]] la même année de sa sortie, ce qui est plutôt rare pour une comédie romantique française, bien que le film ne soit pas en compétition officielle. La musique a été composée par [[Vladimir Cosma]].
 
 [[Sophie Marceau]] remporte également grâce à ce rôle le [[César 1989]] de la meilleure actrice dans un second rôle, ce qui est une confusion fréquente dans les quiz, car elle n'a en réalité pas été nommée pour ce film mais pour [[Chouans !]].
-
-###### Archives questions
-
-Quel film de [[Luc Besson]], sorti en 1988, met en vedette [[Sophie Marceau]] dans le rôle de [[Valentine (Maurice Chevalier)]] qui jongle entre ses études en littérature et sa relation avec un musicien ? <!-- cm003 archivée 2026-11-23 -->

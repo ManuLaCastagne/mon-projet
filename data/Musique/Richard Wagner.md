@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 80
 culture_g_justification: "Compositeur majeur de l'opéra romantique, incontournable des quiz de musique classique."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

@@ -22,6 +22,11 @@ indice_6 :
   - 1967
 questions:
  - En 2006, à quel écrivain français doit-on "Dans la foule" qui met en scène des spectateurs présents lors de la tragédie du stade du Heysel en 85?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Romancier français contemporain reconnu par plusieurs prix, mais encore peu susceptible d’être une réponse récurrente dans un quiz généraliste."
 revue_claude: 2026-12-21
@@ -45,9 +50,3 @@ Il est notamment connu pour ses romans qui explorent des thématiques contempora
 Fait étonnant : Mauvignier a été co-scénariste du film ''[[Les Fragments d'Antonin]]'', réalisé par [[Gabriel Le Bomin]] en 2006, une œuvre qui retrace la vie d'un soldat traumatisé par la [[Première Guerre mondiale]].
 
 En 2022, il publie ''[[Histoires de la nuit]]'', un thriller littéraire qui témoigne de son habileté à jongler entre différents genres narratifs, marquant ainsi sa première incursion dans ce style.
-
-###### Archives questions
-
-Quel auteur a été finaliste du [[Prix Médicis]] en 2006 avec l'œuvre "[[Dans la foule]]" inspirée de la catastrophe du [[Heysel]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel romancier a publié "[[Les Années]]" en 2019, un livre qui lui a valu le [[Prix SGDL de la fiction]] la même année ? <!-- cm003 remplacée 2026-11-23 -->

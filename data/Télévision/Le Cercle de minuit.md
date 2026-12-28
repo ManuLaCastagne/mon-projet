@@ -41,11 +41,3 @@ Présentée par [[Michel Field]], elle avait pour particularité de traiter des 
 Un fait étonnant est que l'émission a été un espace de liberté permettant à certains artistes de se produire en direct et de manière expérimentale, un format assez unique pour les années 90. 
 
 En 1994, [[Le Cercle de minuit]] a accueilli le célèbre saxophoniste [[Wayne Shorter]], marquant ainsi la première apparition télévisée de cet artiste de jazz sur une chaîne de télévision française.
-
-###### Archives questions
-
-Quel talk-show nocturne, célèbre pour ses discussions intellectuelles et culturelles, a accueilli des invités prestigieux tels que [[Marguerite Duras]] et [[Bernard Pivot]] entre [[1992]] et [[1996]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé français, animé par [[Michel Field]], a été diffusé pour la première fois en [[1992]] sur [[France 2]] et a remplacé l'émission "L'Assiette anglaise" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme de fin de soirée, produit par [[Gilbert Rozon]], a été annulé en [[1997]] après avoir marqué le paysage audiovisuel avec ses débats animés et ses échanges passionnants sur [[France 2]] ? <!-- cm003 archivée 2026-11-23 -->

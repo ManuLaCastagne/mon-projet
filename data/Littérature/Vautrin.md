@@ -42,9 +42,3 @@ Véritable maître du déguisement et manipulateur hors pair, [[Vautrin]] est un
 Un fait étonnant et peu connu est que [[Vautrin]] a été inspiré par un célèbre criminel français, [[Eugène-François Vidocq]], qui devint plus tard un pionnier de la police moderne et contribua à la création de la Sûreté nationale en [[1812]].
 
 Balzac a souvent utilisé le personnage de [[Vautrin]] pour explorer les questions de moralité et de rédemption, notamment dans les ouvrages "[[Illusions perdues]]" et "[[Splendeurs et misères des courtisanes]]".
-
-###### Archives questions
-
-Quel surveillant général des [[Petites Maisons]], célèbre établissement pénitentiaire parisien, a inspiré [[Honoré de Balzac]] pour créer le personnage de [[Vautrin]], chef de file du crime dans plusieurs romans de [[La Comédie humaine]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage inventé par [[Honoré de Balzac]], figure centrale dans [[La Comédie humaine]], dissimule sa véritable identité sous le nom de [[Carlos Herrera]] ou Jacques Collin dans les romans publiés entre [[1834]] et [[1847]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

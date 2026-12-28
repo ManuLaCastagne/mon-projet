@@ -48,7 +48,3 @@ Cette station balnéaire, construite à partir de 1970 sous la direction du gouv
 Peu de gens savent que [[Cancun]] était quasiment inhabitée avant son développement, ne comptant que trois habitants permanents avant le début de la construction. 
 
 Un fait intriguant à propos de [[Cancun]] est qu’elle se trouve à proximité de l'aéroport international de [[Cancún]], ouvert en 1974, qui est devenu le deuxième aéroport le plus fréquenté du Mexique.
-
-###### Archives questions
-
-Quel site touristique majeur est situé dans l'État de [[Quintana Roo]] au [[Mexique]] et est souvent confondu avec l'ancienne cité maya de [[Chichen Itza]] ? <!-- cm003 remplacée 2026-11-23 -->

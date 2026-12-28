@@ -24,7 +24,8 @@ culture_g_score: 80
 culture_g_justification: "Dirigeant majeur de l’URSS, Brejnev est régulièrement associé à la guerre froide, à la stagnation et à l’Afghanistan."
 revue_claude: 2026-12-01
 ---
-![Image de Leonid Brejnev](https://upload.wikimedia.org/wikipedia/commons/9/96/Staatshoofden%2C_portretten%2C_Bestanddeelnr_925-6564.jpg)
+![Image de Leonid Brejnev](https://upload.wikimedia.org/wikipedia/commons/b/b9/Leonid_Brezjnev%2C_leider_van_de_Sovjet-Unie%2C_Bestanddeelnr_925-6564.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/96/Staatshoofden%2C_portretten%2C_Bestanddeelnr_925-6564.jpg -->
 
 ###### Questions
 
@@ -43,9 +44,3 @@ Il est remarquable pour avoir dirigé l'[[URSS]] pendant la période de la Stagn
 Un fait étonnant est que Brejnev a accumulé une quantité exceptionnelle de récompenses pour ses services, recevant notamment quatre [[Héros de l'Union soviétique]] et de nombreuses autres distinctions soviétiques et étrangères, un record rare pour un leader soviétique. 
 
 En 1979, il a pris une décision historique en intervenant militairement en [[Afghanistan]], marquant le début d'une guerre de près de dix ans qui a lourdement pesé sur le prestige international de l'[[URSS]].
-
-###### Archives questions
-
-Dans quelle année [[Leonid Brejnev]], dirigeant de l'Union soviétique, a-t-il reçu la [[Légion d'honneur]] de la part de la France ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1976, quel homme politique a été élu comme secrétaire général du [[Parti communiste de l'Union soviétique]], succédant ainsi à lui-même pour renforcer son contrôle sur le gouvernement soviétique ? <!-- cm003 remplacée 2026-11-23 -->

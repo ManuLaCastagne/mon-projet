@@ -19,6 +19,11 @@ indice_5 :
   - N'oubliez pas les paroles
 indice_6 : 
   - producteur
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Animateur majeur de la télévision française, associé à Taratata, aux jeux et à une longue carrière très présente dans les quiz."
 ---

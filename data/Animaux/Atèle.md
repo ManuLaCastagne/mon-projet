@@ -17,6 +17,7 @@ questions:
  - Quel singe arboricole végétarien est caractérisé par la longueur de ses membres, aussi appelé "singe-araignée" ?
 culture_g_score: 52
 culture_g_justification: "Primate connu pour sa queue préhensile et ses comportements sociaux, mais d'apparition modérée dans les quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Atèle](https://upload.wikimedia.org/wikipedia/commons/7/7a/Geoffroy%27s_spider_monkey_%28Ateles_geoffroyi_yucatanensis%29_Peten_2.jpg)
 
@@ -25,8 +26,6 @@ culture_g_justification: "Primate connu pour sa queue préhensile et ses comport
 Quel animal, utilisant souvent sa queue comme un cinquième membre, est reconnu pour son agilité dans les forêts denses de [[Amérique du Sud]] et [[Amérique centrale]] ?  
 
 Quel est le [[Primates|primate]], identifié en 1820 par le naturaliste allemand [[Heinrich Kuhl]], qui est connu pour sa vocalisation particulière et sa capacité à vivre dans des groupes sociaux complexes ?  
-
-Quel animal, qui tire son nom d'un mot [[Espagnol]] signifiant « araignée », fait partie de l'ordre des [[Primates]] et est étudié pour son intelligence et ses comportements sociaux avancés ?
 
 ###### Description
 

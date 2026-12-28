@@ -43,9 +43,3 @@ Quel roman de [[Raymond Radiguet]] paraît en 1923 chez Grasset, dans la collect
 Le roman, qui explore les complexités de l'amour adolescent durant la [[Première Guerre mondiale]], a remporté un succès à la fois critique et commercial, jetant les bases de la carrière prometteuse que [[Radiguet]] n'aura malheureusement pas le temps de développer, puisqu'il décède la même année de la grippe à l'âge de 20 ans.
 
 Un fait étonnant peu connu est que [[Le Diable au Corps]] a été adapté au cinéma à plusieurs reprises, dont une version notable sortie en 1947 réalisée par [[Claude Autant-Lara]], qui a valu à son actrice principale, [[Michèle Morgan]], une reconnaissance internationale, marquant ainsi l'impact durable de l'œuvre dans le domaine artistique.
-
-###### Archives questions
-
-Quel ouvrage écrit par [[Raymond Radiguet]], devenu un symbole de la littérature française des années 1920, décrit les relations complexes d'un jeune homme nommé [[François]] et une femme mariée, [[Marthe]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel célèbre roman, l'auteur [[Raymond Radiguet]], à seulement 17 ans lorsqu'il l'a écrit, explore-t-il les thématiques de la passion et de l'adultère en temps de guerre, provoquant la critique littéraire de son époque ? <!-- cm003 remplacée 2026-11-23 -->

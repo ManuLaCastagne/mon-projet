@@ -20,8 +20,12 @@ indice_6 :
   - Légende du rugby français
 questions:
  - Ailier virevoltant, j'ai inscrit 25 essais avec l'équipe  de France, dont l'un mémorable contre les All Blacks en Coupe du monde en 99. Figure du Stade français, avec lequel j'ai  remporté 5 Boucliers de Brennus. Disparu tristement en 2020.
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Son essai en demi-finale de la Coupe du monde 1999 en fait une figure classique du rugby français."
+revue_claude: 2026-12-27
 ---
 ![Image de Christophe Dominici](https://upload.wikimedia.org/wikipedia/commons/e/e7/Christophe_Dominici_%28cropped%29.JPG)
 
@@ -31,7 +35,7 @@ En 1999, quel joueur français a marqué un essai mémorable contre les [[All Bl
 
 Quel joueur de rugby français a été un élément clé du club [[Stade Français]] de 1997 à 2008 ?
 
-Quel ancien joueur de rugby est devenu une figure emblématique aux [[Barbarians français]] après sa carrière en équipe de [[France]] ?
+Quel ailier du [[Stade français Paris rugby|Stade français]], finaliste de la Coupe du monde 1999, est invité en 1997 avec les [[Barbarians français]] à [[Dublin]] ?
 
 ###### Description
 

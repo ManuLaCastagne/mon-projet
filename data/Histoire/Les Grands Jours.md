@@ -43,11 +43,3 @@ Instaurées au [[XVIe siècle]] par [[François Ier]], ces assises temporaires p
 Ces tribunaux itinérants prenaient souvent place pendant des périodes de troubles notoires et lorsque les autorités locales peinaient à maintenir le contrôle ou la justice. 
 
 [[Louis XIV]] ordonna l'organisation des derniers Grands Jours, appelés les [[Grands Jours d'Auvergne]], en [[1666]], soulignant l'importance des mesures pour renforcer le pouvoir royal à travers le pays.
-
-###### Archives questions
-
-Quel événement historique, qui s'est déroulé à [[Dijon]] en [[1529]], est connu pour avoir réuni la noblesse et la magistrature du [[Duché de Bourgogne]] pour juger des affaires en suspens ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom donne-t-on aux rassemblements historiques de notables et juristes ayant eu un impact sur la réorganisation judiciaire au sein du duché de [[Bourgogne]], principalement tenus en [[1520]] et [[1529]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle la célèbre session de tribunaux organisée sous l'égide de [[François Ier]] afin de résoudre les tensions entre les parlementaires et les représentants royaux en [[Bourgogne]] au XVIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,6 +24,9 @@ indice_6:
   - Pays de Caux
 questions:
   - Quelle variété de gypse a donné son nom à la côte bordée de falaises blanches longeant les ports de Fécamp et Saint-Valéry-en-Caux ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Littoral normand associé aux falaises d’Étretat et à la géographie côtière, mais moins fréquent que les sites précis qu’il englobe."
 revue_claude: 2026-12-18
@@ -48,9 +51,3 @@ Elle est réputée pour ses impressionnantes falaises de craie blanche, parmi le
 Un fait étonnant est que les falaises de la Côte d'Albâtre ont une hauteur maximale d'environ 120 mètres, ce qui en fait les plus hautes falaises naturelles de France.
 
 En 1942, durant la [[Seconde Guerre mondiale]], la côte fut le théâtre de l'[[Opération Jubilee]], un raid conduit par les forces alliées sur le port de [[Dieppe]], soulignant l'importance stratégique de cette région.
-
-###### Archives questions
-
-Quel est le nom de la région de [[Normandie]] connue pour ses falaises de craie blanche spectaculaires situées le long de la [[Manche]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle la côte du nord-ouest de la France, où les falaises atteignent des hauteurs impressionnantes, culminant à 110 mètres à [[Étretat]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -18,6 +18,11 @@ indice_5 :
   - Oscar du meilleur acteur
 indice_6 : 
   - Birdman of Alcatraz
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande star du cinéma américain et européen, utile pour l’Oscar, Le Guépard, le film noir, le western et l’histoire des studios."
 revue_claude: 2026-12-14
@@ -41,9 +46,3 @@ Avant de devenir une star d'[[Hollywood]], [[Lancaster]] a d'abord captivé le p
 En 1960, il a remporté l'[[Oscar]] du meilleur acteur pour son rôle dans le film "[[Elmer Gantry]]", solidifiant ainsi sa place parmi les plus grands noms du cinéma. 
 
 Un fait étonnant à propos de [[Burt Lancaster]] est qu'il est l'un des rares acteurs à avoir remporté non seulement l'[[Oscar]] mais aussi un [[Golden Globe]] et un [[BAFTA]] au cours de sa carrière, particulièrement en 1960.
-
-###### Archives questions
-
-Quel acteur a remporté l'[[Oscar du meilleur acteur]] en 1961 pour son rôle dans '"[[Elmer Gantry]]"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a cofondé la société de production [[Norma Productions]] dans les années [[1940]]? <!-- cm003 remplacée 2026-11-23 -->

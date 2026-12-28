@@ -17,16 +17,15 @@ questions:
  - Quel est ce grand phoque carnassier vivant dans l'Antarctique se nourrissant d'autres phoques ?
 culture_g_score: 51
 culture_g_justification: "Prédateur antarctique spectaculaire mais relativement spécialisé, principalement rencontré dans des questions de faune polaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Léopard de mer](https://upload.wikimedia.org/wikipedia/commons/4/48/Antarctic_Sound-2016-Brown_Bluff%E2%80%93Leopard_seal_%28Hydrurga_leptonyx%29_05.jpg)
 
 ###### Questions
 
-Quel animal a été observé en 2007 protégeant une caméra sous-marine laissée dans les eaux glacées de l'[[Antarctique]] par le photographe [[Paul Nicklen]] ?
+Quel phoque a tenté de nourrir de manchots le photographe Paul Nicklen lors d'une plongée en Antarctique ?
 
-Quel prédateur rare de l'[[Antarctique]], connu pour ses rencontres impressionnantes avec des plongeurs, est l'un des seuls animaux marins capables de battre les proies contre la surface de la glace pour les assommer ?
-
-Quel mammifère marin a été soupçonné en 2021 d'être responsable de la mort d'un scientifique britannique explorant les profondeurs glaciales dans la région polaire ?
+Quel phoque de l'Antarctique tue, pèle puis dépèce les manchots qu'il capture ?
 
 ###### Description
 

@@ -22,6 +22,13 @@ indice_6 :
   - Romancier et essayiste
 questions:
  - Qui se déroule dans un collège paramilitaire, qui me valut la notoriété.  Me racontant en partie dans "La Tante Julia et le scribrouillard", prix Nobel en 2010, je suis...
+nationalite:
+  - "Pérou"
+  - "Espagne"
+metier:
+  - "romancier"
+  - "essayiste"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Grand écrivain mondial, utile pour le prix Nobel, le boom latino-américain, la politique péruvienne, la francophonie et de nombreuses œuvres."
 revue_claude: 2026-12-20
@@ -45,9 +52,3 @@ Bien que célèbre pour ses récits captivants et sa critique sociale, il est é
 Un fait étonnant à propos de Vargas Llosa est qu'il a remporté le [[Prix Nobel de littérature]] en 2010, devenant ainsi le premier Péruvien à recevoir cette prestigieuse récompense après des décennies de contributions au monde littéraire. 
 
 Sa carrière a été largement influencée par son séjour à Paris dans les années 1950, où il s'est imprégné de la culture intellectuelle européenne et a établi des connexions durables avec d'autres figures littéraires telles que [[Jean-Paul Sartre]] et [[Simone de Beauvoir]].
-
-###### Archives questions
-
-Quel auteur célèbre pour des œuvres comme "La [[Ville et les Chiens]]" a été candidat aux élections présidentielles au [[Pérou]] en 1990? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel romancier a été élu en 2021 à l'[[Académie française]], devenant ainsi le premier auteur de nationalité péruvienne à y être accepté? <!-- cm003 remplacée 2026-11-23 -->

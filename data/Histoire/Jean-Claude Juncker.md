@@ -20,6 +20,11 @@ indice_6 :
   - dirigeant européen influent
 questions:
  - De 2014 à 2019, quel ancien Premier ministre du Luxembourg a été président de la Commission européenne?
+nationalite:
+  - "Luxembourg"
+metier:
+  - "ministre des Finances"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Ancien Premier ministre luxembourgeois et président de la Commission européenne, il est utile pour l’Union européenne mais demeure une figure récente spécialisée."
 revue_claude: 2026-12-11
@@ -41,7 +46,3 @@ Quel ancien [[Premier ministre]] a dirigé le [[Luxembourg]] de [[1995]] à [[20
 Un fait étonnant peu connu est que Juncker détient le record du plus long mandat jamais exercé en tant que président de l'[[Eurogroupe]], poste qu'il a occupé de 2005 à 2013, couvrant une période tumultueuse pour la zone euro.
 
 Né en décembre 1954 dans le village de [[Redange]], [[Jean-Claude Juncker]] a joué un rôle clé dans la gestion de la crise financière et a contribué à stabiliser l'économie européenne grâce à ses efforts de coordination.
-
-###### Archives questions
-
-Qui est la figure emblématique de l'[[Union européenne]] qui a également été le [[ministre des Finances]] du [[Luxembourg]] pendant près de vingt ans à partir de [[Culture générale/1989]] ? <!-- cm003 remplacée 2026-11-23 -->

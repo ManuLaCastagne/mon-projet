@@ -14,6 +14,7 @@ indice_5 :
   - moyen âge
 indice_6 : 
   - armer un soldat
+revue_claude: 2026-12-27
 ---
 
 ![Image de Guisarme](https://upload.wikimedia.org/wikipedia/commons/f/fd/Guisarme.jpg)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le type d'arme d'hast médiévale qui combine une lame et un crochet, souvent utilisé par les fantassins pendant le [[Moyen Âge]] ?
-
-Quel est l'outil, semblable à une [[hallebarde]], qui était parfois utilisé pour désarçonner les cavaliers en arrachant les chevalières en [[armure]] ?
-
-Comment se nomme l'arme qui fut populaire parmi les soldats suisses et certains mercenaires durant la période médiévale, connue pour sa polyvalence sur le champ de bataille ?
 
 ###### Description
 

@@ -45,7 +45,3 @@ Ce dernier a commercialisé le [[Moog Synthesizer]] en 1964, révolutionnant ain
 Un fait étonnant est que le plus grand [[synthétiseur]] modulaire au monde est baptisé le [[Giant Moog]], installé au [[Moogseum]] à [[Asheville]], aux États-Unis, et mesure près de 8 mètres de long, incarnant une pièce monumentale qui continue de fasciner les passionnés de musique électronique.  
 
 En 1970, [[Wendy Carlos]] a exploité le potentiel du [[synthétiseur]] Moog pour l'album "[[Switched-On Bach]]", ce qui lui a valu de remporter trois [[Grammy Awards]], suscitant un boom mondial pour cette technologie sonore innovante.
-
-###### Archives questions
-
-Comment appelle-t-on l'instrument souvent utilisé pour imiter le son de divers instruments traditionnels et qui a été essentiel à la musique électronique, notamment avec des artistes comme [[Jean-Michel Jarre]] et [[Kraftwerk]] ? <!-- cm003 remplacée 2026-11-23 -->

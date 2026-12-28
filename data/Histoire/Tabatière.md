@@ -22,14 +22,11 @@ questions:
  - Objet collectionné par un buxidanicophile, je reste associé à un usage répandu en Europe dès le 17e siècle. D'abord sculpté dans l'ivoire puis le buis, j'ai pris par la suite la forme d'une boîte en métal fermée par un couvercle.
 culture_g_score: 44
 culture_g_justification: "Objet historique et artistique intéressant, mais associé à un nombre limité de questions sur le tabac et les arts décoratifs."
+revue_claude: 2026-12-26
 ---
 ![Image de Tabatière](https://upload.wikimedia.org/wikipedia/commons/2/27/French_Tabatiere_carbine_1867.jpg)
 
 ###### Questions
-
-Quel objet, signifiant "petite boîte", était populaire au cours du [[XVIIe siècle]] en France et utilisé pour contenir du tabac à priser ?
-
-Quel accessoire, souvent richement décoré, a connu une vogue sous le règne du roi [[Louis XIV]] et est devenu un symbole de statut social parmi la noblesse française ?
 
 Comment appelle-t-on le contenant, souvent fabriqué en matériaux précieux comme l'or ou l'argent, qui a été collecté par des personnalités telles que [[Catherine II de Russie]] au [[XVIIIe siècle]] ?
 

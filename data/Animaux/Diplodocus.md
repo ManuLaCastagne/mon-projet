@@ -17,6 +17,7 @@ questions:
  - Quel dinosaure herbivore du jurassique, dont le cou et la queue était très allongés, porte un nom signifiant double poutre en grec ?
 culture_g_score: 64
 culture_g_justification: "Le diplodocus est un dinosaure très reconnaissable et classique, mais moins central et polyvalent que l'ensemble des dinosaures."
+revue_claude: 2026-12-27
 ---
 ![Image de Diplodocus](https://upload.wikimedia.org/wikipedia/commons/4/44/SeismosaurusDB.jpg)
 

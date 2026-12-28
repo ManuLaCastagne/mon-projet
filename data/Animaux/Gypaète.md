@@ -17,6 +17,7 @@ questions:
  - Quel grand vautour charognard des montagnes d'Europe, d'Asie et d'Afrique qualifie-t-on de barbu?
 culture_g_score: 40
 culture_g_justification: "Rapace remarquable et lié à des enjeux de conservation, mais sa présence dans les quiz reste occasionnelle."
+revue_claude: 2026-12-27
 ---
 ![Image de Gypaète](https://upload.wikimedia.org/wikipedia/commons/2/23/Bartgeier_Gypaetus_barbatus_front_Richard_Bartz.jpg)
 
@@ -25,8 +26,6 @@ culture_g_justification: "Rapace remarquable et lié à des enjeux de conservati
 Quel oiseau, connu sous le nom de "[[Casseur d'os]]", est le seul à se nourrir principalement des [[os]] de carcasses ?
 
 Quel rapace, réintroduit en [[Alpes]] en 1986 après avoir disparu de ces montagnes, est l'un des plus grands d'Europe avec une envergure pouvant atteindre 2,8 mètres ? <!-- score: 4 -->
-
-Quel oiseau, souvent associé aux légendes de [[Prométhée]] dans la [[mythologie grecque]], a été longtemps menacé à cause des superstitions et est désormais une espèce protégée ?
 
 ###### Description
 

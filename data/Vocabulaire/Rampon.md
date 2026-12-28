@@ -14,17 +14,14 @@ indice_5 :
   - Valerianella locusta
 indice_6 : 
   - Plante comestible
+revue_claude: 2026-12-27
 ---
 
 ![Image de Rampon](https://upload.wikimedia.org/wikipedia/commons/c/cc/Tombe_Rampon_%28cimeti%C3%A8re_de_Gilhoc%29.jpg)
 
 ###### Questions
 
-Quel architecte français est connu pour son rôle dans la conception de l'[[Arc de triomphe]] de [[Marseille]] ?  
-
-Quel botaniste français a donné son nom à une plante dont le nom scientifique est [[Valerianella locusta]] ?  
-
-Quel responsable de l'entreprise [[Xavier Remy]] a contribué à la restauration du patrimoine historique dans le [[Lyonnais]] ?
+Quel nom régional désigne la mâche, salade d'hiver appelée aussi doucette ?
 
 ###### Description
 

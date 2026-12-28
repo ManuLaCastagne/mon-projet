@@ -7,25 +7,26 @@ tags:
 debut: -69
 fin: -30
 indice_1 : 
-  - Égypte antique
+  - Césarion
 indice_2 : 
   - dernière reine de la dynastie ptolémaïque
 indice_3 : 
-  - Marc Antoine
+  - Égypte antique
 indice_4 : 
-  - Césarion
-indice_5 : 
   - aspic
-indice_6 : 
+indice_5 : 
   - Julius César
+indice_6 : 
+  - Marc Antoine
 culture_g_score: 100
 culture_g_justification: "Reine mondialement célèbre, au croisement de l’Égypte ptolémaïque, de Rome, de César, d’Antoine et de nombreuses œuvres culturelles."
+revue_claude: 2026-12-24
 ---
 ![Image de Cléopâtre](https://upload.wikimedia.org/wikipedia/commons/f/fa/Cleopatre-darleux.jpg)
 
 ###### Questions
 
-Quelle célèbre reine d'Égypte, décrite comme ayant inspiré des générations par son charisme et son intelligence, est née en [[-69 avant J.-C.]] ?
+Quelle reine d'Égypte de la dynastie lagide, née vers 69 av. J.-C. à [[Alexandrie]], y meurt le 12 août 30 av. J.-C. ?
 
 Quelle figure historique a eu une célèbre relation avec [[Jules César]] et plus tard avec [[Marc Antoine]], influençant le cours de l'histoire romaine avant de se suicider en [[-30 avant J.-C.]] ?
 

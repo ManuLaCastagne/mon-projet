@@ -20,6 +20,12 @@ indice_5:
   - Mort à 36 ans
 indice_6:
   - Journal intime Le Mausolée des amants
+nationalite:
+  - "France"
+metier:
+  - "photographe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Écrivain et photographe important pour la littérature autobiographique et la mémoire du sida, mais peu fréquent hors de ces angles."
 revue_claude: 2026-12-10
@@ -45,9 +51,3 @@ Proche de [[Michel Foucault]], il a publié en 1990 le livre "À l'ami qui ne m'
 Un fait étonnant et peu connu : [[Hervé Guibert]] passionné de photographie, a exposé ses œuvres au Centre Georges [[Pompidou]] à l'âge de seulement 23 ans, en 1978, ce qui témoigne de son talent précoce. 
 
 Il est également reconnu pour avoir influencé le journal intime littéraire, un genre qui devient essentiel pour comprendre les pensées et émotions complexes d'une époque marquée par l'épidémie du SIDA.
-
-###### Archives questions
-
-Quel auteur, né en 1955 et décédé en 1991, a travaillé comme photographe pour le journal [[Le Monde (journal)]], tout en étant reconnu pour sa contribution à la littérature française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a été à l'origine du documentaire controversé [[La Pudeur ou l'Impudeur]], diffusé en 1992, qui décrit ses derniers mois de vie avec une franchise rare sur la maladie ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->

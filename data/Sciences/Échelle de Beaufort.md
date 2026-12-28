@@ -39,11 +39,3 @@ Elle comporte 13 degrés, allant de 0, correspondant à un calme plat, jusqu'à 
 Un fait peu connu est que l'échelle fut adoptée officiellement par la [[Royal Navy]] en 1838, marquant un tournant dans la navigation maritime, mais ce système simple est toujours utilisé à ce jour.
 
 En 1850, cet outil a fait partie intégrante de la standardisation de la météo marine, longtemps avant l'apparition des technologies modernes de météorologie.
-
-###### Archives questions
-
-Quel système de notation créé au début du XIXe siècle par [[Sir Francis Beaufort]] permet de décrire la force des vents allant du calme plat à l'ouragan ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel outil météorologique, normalisé par l'[[Organisation météorologique mondiale]] en 1874, utilise une échelle de 0 à 12 pour qualifier les effets du vent sur la terre et la mer ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle échelle, utilisée historiquement par le [[Royaume-Uni]] dans l'évaluation de ses conditions maritimes à partir de 1805, est toujours en usage pour estimer la force du vent aujourd'hui ? <!-- cm003 archivée 2026-11-23 -->

@@ -24,14 +24,15 @@ questions:
  - En 2002, dans quelle comédie dramatique de Guillaume Canet François Berléand incarne-t-il Jean-Louis Broustal, un producteur de télévision ?
 culture_g_score: 31
 culture_g_justification: "Premier film de Guillaume Canet intéressant pour le cinéma français contemporain, mais rarement interrogé comme référence autonome."
+revue_claude: 2026-12-27
 ---
 ![Image de Mon Idole](https://upload.wikimedia.org/wikipedia/commons/6/63/Whatever_you_say_%28Andre_Wischnewski%29_02.jpg)
 
 ###### Questions
 
-Dans quel film de 2002, réalisé par [[Guillaume Canet]], voir-on [[François Berléand]] incarner un animateur télé manipulateur et sans scrupules ?
+Dans quel film [[Diane Kruger]] joue-t-elle Clara, la jeune épouse d'un puissant producteur de télévision ?
 
-Dans quel long-métrage de [[Guillaume Canet]], le personnage principal joué par [[Kowalski]] se retrouve-t-il entraîné dans les coulisses souvent sombres de l'exploitation télévisuelle ?
+Dans quel film Bastien, chauffeur de salle de l'émission « Envoyez les mouchoirs », est-il invité chez le producteur qu'il admire ?
 
 Quel premier film de [[Guillaume Canet]], sorti en 2002, explore-t-il la relation trouble entre un homme ordinaire et son idole télévisuelle ?
 

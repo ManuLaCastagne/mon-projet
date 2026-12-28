@@ -22,16 +22,15 @@ questions:
  - En 1977, dans quel stade de Rio les Bleus tiennent-ils en échec le Brésil 2 à 2 grâce à des buts de Didier Six et Marius Trésor?
 culture_g_score: 80
 culture_g_justification: "Stade emblématique du football mondial, associé à la Coupe du monde de 1950, au Brésil, à Rio et à des records d’affluence."
+revue_claude: 2026-12-26
 ---
 ![Image de Maracana](https://upload.wikimedia.org/wikipedia/commons/4/46/Maracana_Stadium.jpg)
 
 ###### Questions
 
-Quel est le nom du célèbre stade brésilien qui a accueilli la finale de la [[Coupe du Monde de football]] en [[1950]] ? <!-- score: 7 -->
+Quel stade brésilien accueille en 1950 le match décisif de la Coupe du monde entre le Brésil et l'Uruguay ?
 
 Quel stade, inauguré en [[1950]] à [[Rio de Janeiro]], possède un nom inspiré du quartier où il se situe ?
-
-Quel est le lieu emblématique qui a accueilli le concert des [[Rolling Stones]] en [[2006]] devant plus de 1,5 million de personnes ?
 
 ###### Description
 

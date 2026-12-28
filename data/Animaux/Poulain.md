@@ -17,6 +17,7 @@ questions:
  - Qui se fait généralement au printemps.  Tétant régulièrement ma mère tout en broutant progressivement, je dors beaucoup et joue avec mes congénères en décochant par exemple des ruades. Petit du cheval âgé de moins de 3 ans...
 culture_g_score: 44
 culture_g_justification: "Terme courant désignant le jeune cheval, mais généralement limité à des questions de vocabulaire animalier."
+revue_claude: 2026-12-27
 ---
 ![Image de Poulain](https://upload.wikimedia.org/wikipedia/commons/6/66/Martine_Poulain_-_L%C3%A9gion_d%27honneur_01.JPG)
 
@@ -26,7 +27,7 @@ Quel est le nom donné au bébé du [[cheval]], souvent associé à sa période 
 
 Comment appelle-t-on le jeune équidé, souvent vedette des concours et foires dès sa première année, considéré comme un symbole de dynamisme et de vitalité ?
 
-Comment désigne-t-on l'animal juvénile issu d'une jument, généralement sevré vers sa sixième ou septième semaine, en connexion étroite avec sa mère pour l'apprentissage du troupeau ?
+Comment appelle-t-on le petit de la jument, généralement sevré vers six mois ?
 
 ###### Description
 

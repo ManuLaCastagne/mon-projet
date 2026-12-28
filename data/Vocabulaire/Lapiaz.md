@@ -14,17 +14,14 @@ indice_5 :
   - Morphologie
 indice_6 : 
   - Formation géologique
+revue_claude: 2026-12-27
 ---
 
 ![Image de Lapiaz](https://upload.wikimedia.org/wikipedia/commons/f/fb/Lapiaz_in_Sulegg.jpg)
 
 ###### Questions
 
-Comment s'appelle la formation géologique caractérisée par des fissures et des crevasses, souvent observée dans des paysages karstiques comme le [[Vercors]] ou les [[Alpes]] ? 
-
-Quel terme désigne les surfaces calcaires érodées par les eaux acides qui forment des réseaux de rainures profondes, observables notamment dans le [[Massif central]] ? 
-
-Quel est le nom donné aux formations géologiques qui rappellent des sculptures naturelles et sont souvent étudiées lors des courses d'orientation en milieu montagneux ?
+Quel terme désigne une surface calcaire creusée de rainures et de fissures par la dissolution due aux eaux de pluie ?
 
 ###### Description
 

@@ -48,9 +48,3 @@ Cette ville, fondée au XIIIe siècle, est connue pour son architecture médiév
 Un fait surprenant est que [[Chambéry]] héberge [[Les Charmettes]], la maison où [[Jean-Jacques Rousseau]] a passé plusieurs années de sa vie et où il a développé une partie de sa pensée philosophique ; elle est désormais un musée dédié à l'écrivain. 
 
 En 1878, la ville a été pionnière en matière de transport en investissant dans un tramway urbain, l'un des premiers de France, reliant les quartiers entre eux et facilitant ainsi le développement économique et social de [[Chambéry]].
-
-###### Archives questions
-
-Dans quelle ville française se trouve le château des [[Ducs de Savoie]], construit au [[XIIIe siècle]], où résidaient autrefois les ducs de [[Savoie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville française se trouve la célèbre fontaine des [[Éléphants]], érigée en 1838 pour honorer [[Benoît de Boigne]] ? <!-- cm003 remplacée 2026-11-23 -->

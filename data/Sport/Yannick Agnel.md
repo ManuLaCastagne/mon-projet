@@ -20,18 +20,20 @@ indice_6 :
   - Team Lagardère
 questions:
  - En 2012, aux Jeux de Londres, quel nageur français a été médaillé d'or sur 200 m nage libre et avec le relais 4 x 100 m nage libre?
+nationalite:
+  - "France"
+metier:
+  - "nageur"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Champion olympique français facilement rattachable à Londres 2012, mais offrant peu d’angles indépendants hors natation."
+revue_claude: 2026-12-27
 ---
 ![Image de Yannick Agnel](https://upload.wikimedia.org/wikipedia/commons/3/33/YANNICK_AGNEL_a.jpg)
 
 ###### Questions
 
 Quel nageur français a remporté deux médailles d'or aux [[Jeux olympiques de Londres]] en [[2012]] ?
-
-Quel athlète a établi un record du monde lors des [[France Natation Open]] de [[2012]] ?
-
-Quel ancien champion de natation est connu pour son retrait de la compétition internationale en [[2016]] ?
 
 ###### Description
 

@@ -39,11 +39,3 @@ Cet événement est surtout connu grâce à une série de trois peintures comman
 Un fait étonnant est que ces peintures, bien que produites au 15ème siècle, sont considérées comme ayant beaucoup influencé l'art de la perspective en deux dimensions, une technique qui allait révolutionner la peinture occidentale. 
 
 Par ailleurs, la [[Bataille de San Romano]] n'a pas eu de véritable impact militaire, mais elle est restée gravée dans l'histoire en raison de son interprétation artistique plutôt que sa signification stratégique ou politique.
-
-###### Archives questions
-
-Quel affrontement historique a eu lieu près de la ville de [[San Romano]] et est considéré comme un exemple notable de l'art de la guerre à la [[Renaissance]], souvent étudié pour les détails de son déroulement et son influence sur l'art ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel événement militaire, survenu en [[1432]], est célèbre pour avoir été immortalisé par le peintre [[Paolo Uccello]] dans une série de trois tableaux exposés aujourd'hui dans des musées tels que le [[Louvre]] et la [[Galerie des Offices]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle bataille s'est déroulée entre les forces de [[Florence]] et de [[Sienne]] pendant les conflits italiens du [[XVe siècle]] et est souvent célébrée pour ses représentations artistiques plus que pour ses enjeux stratégiques ? <!-- cm003 remplacée 2026-11-23 -->

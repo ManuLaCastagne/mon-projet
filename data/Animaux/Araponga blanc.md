@@ -17,16 +17,15 @@ questions:
  - Quel est l'oiseau d'Amazonie le plus bruyant du monde, pouvant atteindre 113 décibels ?
 culture_g_score: 40
 culture_g_justification: "Oiseau remarquable par son cri record, mais encore trop spécialisé pour constituer une priorité."
+revue_claude: 2026-12-27
 ---
 ![Image de Araponga blanc](https://upload.wikimedia.org/wikipedia/commons/7/74/Procnias_albus_-_White_bellbird_%28male%29.JPG)
 
 ###### Questions
 
-Quel est l'oiseau dont le cri a été mesuré à 125 décibels, considéré comme le plus puissant du règne animal, selon une étude de [[Biological Conservation]] en [[2019]] ?
+Quel oiseau d'[[Amazonie]] possède le cri le plus puissant mesuré chez un oiseau, environ 125 décibels ?
 
 Quel est le nom de l'espèce d'oiseau originaire de la [[forêt amazonienne]] connu pour son plumage d'un blanc pur et son cri assourdissant ?
-
-Quel est l'oiseau, appartenant à la famille des [[Cotingidae]], dont le cri a été comparé au son d'une [[perceuse pneumatique]] selon les recherches menées en [[Guyane]] par des chercheurs de [[William Fenical]] ?
 
 ###### Description
 

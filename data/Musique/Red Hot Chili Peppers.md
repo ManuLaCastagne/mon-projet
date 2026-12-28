@@ -43,7 +43,3 @@ Les [[Red Hot Chili Peppers]], formés en 1983 à [[Los Angeles]], sont un group
 Un fait étonnant qui pourrait surprendre nombre de fans et constituer une bonne question de quiz est que leur album "Californication", sorti en 1999, est resté dans les charts américains pendant 101 semaines consécutives. 
 
 En 2012, les [[Red Hot Chili Peppers]] ont été intronisés au [[Rock and Roll Hall of Fame]], consacrant ainsi leur place dans l'histoire de la musique.
-
-###### Archives questions
-
-Quel groupe a remporté le [[Grammy Award]] de la "Meilleure performance rock d'un duo ou groupe avec chant" en 1993 pour la chanson "[[Give It Away]]" ? <!-- cm003 remplacée 2026-11-23 -->

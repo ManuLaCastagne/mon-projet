@@ -20,8 +20,14 @@ indice_6 :
   - règne de 843 à 877
 questions:
  - Par le France signé en 840 avec ses frères, quel fils de Louis Ier le Pieux et de Judith de Bavière devient roi de la Francia Occidentalis ?
+nationalite:
+  - "France"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Roi carolingien utile pour le traité de Verdun et la Francie occidentale, mais moins fréquent que Charlemagne ou les grands rois français."
+revue_claude: 2026-12-26
 ---
 ![Image de Charles II le Chauve](https://upload.wikimedia.org/wikipedia/commons/f/f8/Charles_II_le_Chauve_-_2.png)
 
@@ -31,7 +37,7 @@ Quel roi [[franc]] a été couronné empereur d'[[Occident]] par le pape [[Jean 
 
 Quel petit-fils de [[Charlemagne]] a hérité de la [[Francia occidentalis]] lors du partage de l'Empire carolingien par le traité de Verdun en [[843]] ?
 
-Quel monarque a régné sur l'[[Aquitaine]] avant de devenir roi des [[Francs occidentaux]] en [[843]], participant à l'unification des territoires carolingiens ?
+Quel roi d'[[Aquitaine]] devient roi des Francs occidentaux en [[843]] ?
 
 ###### Description
 

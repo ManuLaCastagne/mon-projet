@@ -27,7 +27,7 @@ culture_g_justification: "Épouse de Poséidon et mère de Triton, référence r
 
 Quel est le nom de la déesse qui était l'épouse de [[Poséidon]], le dieu de la mer, dans la [[mythologie grecque]] ? <!-- score: 4 -->
 
-Qui est la mère du dieu mythologique [[Triton]], souvent représenté avec une conque et un corps mi-humain mi-poisson ?
+Qui est la mère du dieu mythologique [[Triton (mythologie)|Triton]], souvent représenté avec une conque et un corps mi-humain mi-poisson ?
 
 Quel est le nom de la nymphe marine qui faisait partie des [[Néréides]] et qui a initialement refusé les avances de [[Poséidon]] avant de devenir sa reine ?
 

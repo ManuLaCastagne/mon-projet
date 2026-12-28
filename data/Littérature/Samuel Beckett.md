@@ -22,6 +22,13 @@ indice_6 :
   - existentialisme
 questions:
  - Quel dramaturge irlandais...
+nationalite:
+  - "Irlande"
+  - "France"
+metier:
+  - "dramaturge"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure du théâtre de l’absurde, associée à En attendant Godot, au Nobel et à la Résistance."
 revue_claude: 2026-12-10
@@ -45,9 +52,3 @@ Connu pour ses œuvres absurdes et minimalistes, il remporte le [[Prix Nobel de 
 Un fait étonnant peu connu est que [[Beckett]] a travaillé comme secrétaire pour le célèbre écrivain [[James Joyce]], une expérience qui a fortement influencé son style littéraire. 
 
 En 1953, il publie la pièce emblématique [[En attendant Godot]], qui devient un pilier du théâtre de l'absurde et est souvent décrite comme une œuvre révolutionnaire du XXe siècle.
-
-###### Archives questions
-
-Quel dramaturge, né en 1906 et mort en 1989, a travaillé comme secrétaire personnel pour le célèbre écrivain [[James Joyce]] à [[Paris]] dans les années 1920 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a participé à la [[Seconde Guerre mondiale]] dans la [[Résistance française]], tout en poursuivant une carrière littéraire prolifique ? <!-- cm003 remplacée 2026-11-23 -->

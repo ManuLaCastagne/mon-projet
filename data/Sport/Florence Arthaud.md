@@ -20,16 +20,22 @@ indice_6 :
   - Prix Henry Deutsch de la Meurthe
 questions:
  - Navigatrice surnommée "la petite fiancée de l'Atlantique", disparue en 2015  dans l'accident d'hélicoptère dont vous vous souvenez, je suis…
+nationalite:
+  - "France"
+metier:
+  - "navigatrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Navigatrice française emblématique, Arthaud est fréquemment associée à la Route du Rhum, à ses records et à son destin tragique."
+revue_claude: 2026-12-26
 ---
 ![Image de Florence Arthaud](https://upload.wikimedia.org/wikipedia/commons/6/62/Florence_Arthaud_d%C3%A9dicace.JPG)
 
 ###### Questions
 
-Quel marin a été la [[première femme]] à remporter la [[Route du Rhum]] en [[1990]] ?
+Quelle navigatrice devient en [[1990]] la [[première femme]] à remporter la [[Route du Rhum]] ?
 
-Quel navigateur est connu comme "la petite fiancée de l'[[Atlantique]]" suite à sa victoire historique en solitaire en [[1990]] ?
+Quelle navigatrice est surnommée « la petite fiancée de l'Atlantique » ?
 
 Quelle navigatrice a survécu à un grave accident de bateau en [[2011]] avant de décéder tragiquement dans un accident d'hélicoptère en [[2015]] ?
 
@@ -54,9 +60,3 @@ Née à [[Boulogne-Billancourt]] en 1957, elle a commencé à naviguer dès son 
 Un fait étonnant est qu'en 1986, après un accident de voiture qui l’a laissée dans le coma pendant plusieurs jours, elle a réussi à retrouver toute sa mobilité et à revivre sa passion pour la mer, prouvant une incroyable résilience.
 
 Florence Arthaud est également connue pour sa soudaine décision, prise à 17 ans, d'abandonner ses études pour se consacrer entièrement à la navigation, une démarche audacieuse qui a marqué le début de sa brillante carrière.
-
-###### Archives questions
-
-Quel est le nom de la navigatrice qui a participé au clip de la chanson "[[Capitaine abandonné]]" du groupe [[Gold]] en 1985 dans un hommage à la voile ? <!-- fusion 2026-12-22 : reprise de « Florence Arthaud », écartée à la main -->
-
-Comment s'appelle la navigatrice reconnue qui a inspiré [[Bernard Lavilliers]] pour sa chanson "[[La grande marée]]" sortie en 1994 ? <!-- fusion 2026-12-22 : reprise de « Florence Arthaud », écartée à la main -->

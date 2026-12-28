@@ -14,15 +14,12 @@ indice_5 :
   - Taïwan
 indice_6 : 
   - Céréale
+revue_claude: 2026-12-27
 ---
 
 ![Image de Kaoliang](https://upload.wikimedia.org/wikipedia/commons/c/c1/Sorghum_bicolor_noir_MHNT.BOT.2016.12.2.jpg)
 
 ###### Questions
-
-De quel alcool traditionnel chinois, souvent fabriqué à partir de [[sorgho]], provient le célèbre spiritueux connu sous le nom de [[baijiu]] ?
-
-Quel est le nom de la boisson spiritueuse qui est associée à la culture toast du [[Mondial de l'alcool]] de [[Taïwan]] ?
 
 Quelle liqueur forte est célèbre pour sa production dans les régions de [[Matsu]] et de [[Kinmen]] ?
 

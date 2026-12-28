@@ -20,14 +20,18 @@ indice_6 :
   - 1930s
 questions:
  - Parmi les 4 Mousquetaires du tennis français, lequel se prénommait Jacques?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Membre des Quatre Mousquetaires, Brugnon est historiquement intéressant mais reste une figure assez spécialisée du tennis ancien."
+revue_claude: 2026-12-27
 ---
 ![Image de Jacques Brugnon](https://upload.wikimedia.org/wikipedia/commons/0/02/Jacques_Brugnon_1920.jpg)
 
 ###### Questions
 
-Quel membre des « [[Quatre Mousquetaires]] » a remporté la médaille de bronze en double mixte aux [[Jeux Olympiques|Jeux olympiques]] de [[Paris]] en [[1924]] ?
+Quel membre des « [[Quatre Mousquetaires]] » a remporté la médaille d'argent du double aux [[Jeux Olympiques|Jeux olympiques]] de [[Paris]] en 1924, avec [[Henri Cochet]] ?
 
 Quel joueur français de tennis a remporté le [[tournoi de Wimbledon]] en double masculin quatre fois entre [[1926]] et [[1932]] ?
 

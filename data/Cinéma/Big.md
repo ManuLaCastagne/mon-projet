@@ -22,8 +22,12 @@ indice_6 :
   - réalisateur
 questions:
  - En 1988, dans quel film de Penny Marshall un enfant se métamorphose-t-il en un adulte incarné par Tom Hanks?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Comédie populaire portée par Tom Hanks, avec des angles sur l'enfance, Broadway, Zoltar et le cinéma américain."
+revue_claude: 2026-12-27
 ---
 ![Image de Big](https://upload.wikimedia.org/wikipedia/commons/9/9a/Big_Mac_hamburger.jpg)
 
@@ -33,7 +37,7 @@ Quel film réalisé par [[Penny Marshall]] en 1988, avec [[Tom Hanks]] dans le r
 
 Quelle comédie musicale de [[Broadway]], adaptée du film de 1988 et inaugurée en 1996, raconte l'histoire d'un enfant qui devient adulte du jour au lendemain après avoir souhaité devenir "grand" ?
 
-Quel objet enchanteur, connu sous le nom de [[Zoltar]], transforme un jeune garçon en adulte dans le film culte de 1988 ?
+Dans quel film de 1988 une machine de fête foraine nommée Zoltar transforme-t-elle un jeune garçon en adulte ?
 
 ###### Description
 

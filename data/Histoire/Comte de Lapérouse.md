@@ -7,13 +7,13 @@ tags:
 debut: 1741
 fin: 1788
 indice_1 : 
-  - Explorateur français du XVIIIe siècle
-indice_2 : 
   - navigateur
+indice_2 : 
+  - Explorateur français du XVIIIe siècle
 indice_3 : 
-  - expédition autour du monde
-indice_4 : 
   - disparu mystérieusement
+indice_4 : 
+  - expédition autour du monde
 indice_5 : 
   - envoyé par Louis XVI
 indice_6 : 
@@ -22,16 +22,13 @@ questions:
  - A quel navigateur français du XVIIIe siècle associe-t-on les frégates "la Boussole" et "L'Astrolabe (bateau)" ?
 culture_g_score: 72
 culture_g_justification: "Grand explorateur français associé à Louis XVI, aux expéditions autour du monde et à une disparition devenue célèbre."
+revue_claude: 2026-12-25
 ---
 ![Image de Comte de Lapérouse](https://upload.wikimedia.org/wikipedia/commons/c/c4/Lap%C3%A9rouse-IMG_8776-white.jpg)
 
 ###### Questions
 
 Quel explorateur français a disparu à bord de l'[[Astrolabe]] et de la [[Boussole]] en 1788 alors qu'il réalisait une expédition autour du monde commandée par le roi [[Louis XVI]] ? 
-
-Quel navigateur a été chargé par [[Charles-Claude de Flahaut de La Billarderie]], ministre de la Marine, d'une mission scientifique et d'exploration qui aurait pu rivaliser avec celle du capitaine [[James Cook]] ?
-
-Quel célèbre explorateur a donné son nom à un détroit séparant l'île de [[Sakhaline]] de la péninsule de [[Kamchatka]], dont la découverte a été rapportée par d'autres explorateurs après sa disparition en 1788 ? <!-- score: 6 -->
 
 ###### Description
 

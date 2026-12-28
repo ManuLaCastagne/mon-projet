@@ -14,15 +14,15 @@ indice_5 :
   - Milieux humides
 indice_6 : 
   - Reproduction aquatique
+revue_claude: 2026-12-27
 ---
 
 ![Image de Pélodyte](https://upload.wikimedia.org/wikipedia/commons/8/8c/Pelodytes_punctatus_side.jpg)
 
 ###### Questions
 
-Quel [[amphibien]], aussi appelé "[[Sonneur à ventre jaune]]" en raison de ses couleurs vives, est connu pour habiter dans les zones humides d'Europe de l'Ouest ?
+Quel petit amphibien d'Europe de l'Ouest, appelé aussi « grenouille persillée », porte des taches vertes sur le dos ?
 
-Quel est le nom du genre de petits amphibiens qui incluent l'espèce communément appelée "Rainette méridionale" et dont le chant ressemble à celui de certains [[Reptiles]] ?
 ###### Description
 
 Le mot "Pélodyte" désigne un genre de petits amphibiens appartenant à la famille des [[Pelodytidae]], principalement connus pour l'espèce [[Pelodytes punctatus]], aussi appelée le Pélodyte ponctué. 

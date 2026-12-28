@@ -25,16 +25,11 @@ questions:
  - Différente de la maison appelée "dar", je suis construite autour d'un patio orné de 4 parterres de jardin et au centre d'un bassin ou d'une fontaine. Habitation typique...
 culture_g_score: 60
 culture_g_justification: "Habitat traditionnel important de l'architecture islamique et marocaine, mais généralement interrogé sous quelques angles récurrents."
+revue_claude: 2026-12-27
 ---
 ![Image de Riad](https://upload.wikimedia.org/wikipedia/commons/8/80/Mosqu%C3%A9_Riad_d%27OUJDA.jpg)
 
 ###### Questions
-
-Quelle ville abrite le [[Riyadh Tower]], également connue sous le nom de [[Kingdom Center]], achevée en 2002 ?
-
-Quelle ville est le foyer du [[Masmak Fort]], une forteresse construite en 1865 qui a joué un rôle clé dans la réunification de [[l'Arabie saoudite]] par [[Abdulaziz Ibn Saoud]] ?
-
-Où se trouve le [[Centre de conférences King Abdulaziz]], un des principaux exemples d'architecture moderne en [[Arabie saoudite]], inauguré en 2016 ?
 
 ###### Description
 

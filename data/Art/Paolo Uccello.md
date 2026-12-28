@@ -19,20 +19,24 @@ indice_5:
   - Florence
 indice_6:
   - Véritable nom Paolo di Dono
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Uccello est un peintre classique de la Renaissance, particulièrement rentable pour la perspective, Florence et la Bataille de San Romano."
+revue_claude: 2026-12-23
 ---
 ![Image de Paolo Uccello](https://upload.wikimedia.org/wikipedia/commons/7/7d/Paolo_Uccello.jpg)
 
 ###### Questions
 
-A quel peintre italien, né en 1397, doit-on 3 panneaux représentant la [[Bataille de San Romano]], opposant Florence à Milan ? <!-- score: 4 -->
+Quel peintre florentin (1397-1475) a peint « La contre-attaque de Micheletto da Cotignola », conservée au musée du Louvre ?
 
-Quel peintre de la Renaissance, connu pour son usage pionnier de la perspective, a créé le triptyque de la [[Bataille de San Romano]] vers 1438 ?
+Quel peintre florentin réalise, sur une commande des Médicis, les trois panneaux de « [[La Bataille de San Romano]] », aujourd'hui dispersés ?
 
-Quel artiste florentin, reconnu pour son application innovante de la perspective dans l'art, est également célèbre pour son œuvre ''Saint Georges et le dragon'' créée vers 1455 ?
+Quel peintre florentin est l'auteur de « Saint Georges terrassant le dragon » (1450-1455), conservé à la [[National Gallery]] de Londres ?
 
-Lequel des peintres de la Renaissance italienne a travaillé sur l'horloge de la [[Cathédrale Santa Maria del Fiore]] à [[Florence (ville)]] en 1443 ?
+Quel peintre de la Renaissance italienne réalise en 1443 le panneau d'horloge avec prophètes et évangélistes du Duomo de Florence ?
 
 ###### Description
 

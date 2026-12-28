@@ -22,6 +22,12 @@ indice_6 :
   - exil
 questions:
  - Quelle chanteuse sud-africaine, disparue en 2008, s'est fait connaître dans le monde entier avec le tube "Pata Pata", à l'origine interprété en zoulou?
+nationalite:
+  - "Afrique du Sud"
+  - "Algérie"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "« Mama Africa » permet des questions sur la musique africaine, l’apartheid, les droits civiques et la world music."
 revue_claude: 2026-12-04
@@ -45,9 +51,3 @@ Elle est surtout connue pour sa chanson "Pata Pata", sortie en 1967, qui a connu
 Un fait étonnant est que [[Miriam Makeba]] a été la première artiste africaine à remporter un [[Grammy Award]] en 1966, en collaboration avec [[Harry Belafonte]], pour l'album "An Evening with Belafonte/Makeba". 
 
 Exilée de son pays natal pendant 31 ans, elle ne fut autorisée à revenir en Afrique du Sud qu'en 1990, après la libération de [[Nelson Mandela]].
-
-###### Archives questions
-
-Quel artiste a été la première personne à recevoir un [[Grammy Award]] pour la catégorie de musique du monde en 1966 avec son album "An Evening with Belafonte/Makeba", en collaboration avec [[Harry Belafonte]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle militante des droits civiques a été bannie de son pays, [[l'Afrique du Sud]], pendant plus de trois décennies, et a effectué son retour triomphal lors d'un concert à [[Johannesburg]] en 1990 ? <!-- cm003 remplacée 2026-11-23 -->

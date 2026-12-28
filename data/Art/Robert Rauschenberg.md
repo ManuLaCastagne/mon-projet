@@ -22,6 +22,12 @@ indice_6:
   - Prix de l'artiste vivant le plus important en 1993
 questions:
   - En 1952, quel artiste américain, célèbre pour ses "combine paintings", participe au 1er happening historique au Black Mountain College ?
+nationalite:
+  - "États-Unis"
+  - "Allemagne"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Rauschenberg est une figure majeure de l’art contemporain américain, utile pour le Pop art, les Combine paintings et les avant-gardes."
 revue_claude: 2026-12-01
@@ -45,7 +51,3 @@ Entre 1954 et 1964, il a créé sa célèbre série de "Combines", des œuvres q
 En 1959, [[Robert Rauschenberg]] est devenu le premier Américain à remporter le Grand Prix de la Biennale de Venise, ce qui a considérablement renforcé la réputation internationale de l'art américain. 
 
 Fait étonnant, son œuvre "Canyon" ne peut pas monter aux enchères car elle contient un aigle empaillé, une espèce protégée, ce qui démontrent les complexités légales inattendues pouvant exister dans le monde de l'art.
-
-###### Archives questions
-
-Quelle célèbre œuvre d'art interactif créée en 1964 par [[Robert Rauschenberg]] a permis aux visiteurs du [[Museum of Modern Art]] de New York de monter sur scène pour jouer avec des pneus inutilisés ? <!-- cm003 remplacée 2026-11-23 -->

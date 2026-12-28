@@ -14,17 +14,14 @@ indice_5 :
   - laxatif
 indice_6 : 
   - poudre résineuse
+revue_claude: 2026-12-27
 ---
 
 ![Image de Jalap](https://upload.wikimedia.org/wikipedia/commons/0/0c/R%C3%A9sine_de_Jalap_-_mus%C3%A9e_HCL_-_pot_pharmacie_-_St-Vincent_de_Paul.jpg)
 
 ###### Questions
 
-Quel est le mot utilisé pour faire référence à un [[poivre]] particulaire originaire de [[Mexique]], notamment reconnu pour son goût piquant et ses nombreuses utilisations en cuisine mexicaine ?
-
-Quel terme désigne communément une variété de [[Capsicum annuum]] souvent utilisée dans la préparation de [[nachos]] ou de [[salsa]] grâce à son goût prononcé ?
-
-Comment appelle-t-on un type de [[piment]] souvent représenté dans la cuisine [[tex-mex]] et utilisé pour relever la saveur des plats ?
+Quelle plante mexicaine, de la famille des liserons, fournit une racine purgative ?
 
 ###### Description
 

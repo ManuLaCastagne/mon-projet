@@ -38,9 +38,3 @@ Souvent associé à des idées fausses, dont le mythe selon lequel ils se suicid
 Un fait étonnant peu connu est que le lemming, bien qu'il soit une proie très courante, est en réalité capable de mener une vie indépendante et se reproduire à un rythme phénoménal : une femelle peut donner naissance à jusqu'à huit portées par an. 
 
 Par ailleurs, les lemmings furent au centre d'une controverse en 1958 lorsque le documentaire de [[Disney]], "White Wilderness", fut accusé de mettre en scène une fausse migration des lemmings, contribuant au mythe du suicide de masse.
-
-###### Archives questions
-
-Quel petit rongeur d'origine nord-européenne est connu pour ses fluctuations de population extrêmes, allant de pics massifs à des baisses dramatiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal a été étudié par [[Johan Löfving]] en [[1745]], menant à la compréhension des migrations massives en [[Scandinavie]] ? <!-- cm003 remplacée 2026-11-23 -->

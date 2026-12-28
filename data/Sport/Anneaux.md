@@ -22,6 +22,7 @@ questions:
  - Disposé au-dessus d'un tapis. Agrès devant ma particularité aux 2 cercles de bois de 18 cm de diamètre tenus en main par le gymnaste lorsqu'il évolue, je suis…
 culture_g_score: 57
 culture_g_justification: "Épreuve olympique emblématique de gymnastique, mais offrant surtout des questions proches sur l’appareil et ses champions."
+revue_claude: 2026-12-27
 ---
 ![Image de Anneaux](https://upload.wikimedia.org/wikipedia/commons/2/22/Les_Anneaux_%28Estuaire%2C_Nantes%29_%287717473276%29.jpg)
 
@@ -29,9 +30,7 @@ culture_g_justification: "Épreuve olympique emblématique de gymnastique, mais 
 
 Dans quel sport olympique utilisant des équipements suspendus a-t-on vu des performances sensationnelles à partir des [[Jeux olympiques]] de 1896 ? 
 
-Quel est le nom des équipements symboliques et circulaires utilisés lors des épreuves de gymnastique aux [[Jeux olympiques]] ? 
-
-Quels équipements, introduits pour la première fois lors des [[Jeux olympiques]] d'été en 1924, sont devenus une discipline emblématique en gymnastique artistique ?
+Quel agrès de gymnastique masculine, présent aux Jeux dès 1896, se compose de deux cercles suspendus ?
 
 ###### Description
 

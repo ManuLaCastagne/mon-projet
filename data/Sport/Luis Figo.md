@@ -7,21 +7,22 @@ tags:
 debut: 1972
 fin: 
 indice_1 : 
-  - Real Madrid
+  - Numéro 7
 indice_2 : 
-  - FC Barcelone
+  - Inter Milan
 indice_3 : 
   - Ballon d'or 2000
 indice_4 : 
-  - Inter Milan
-indice_5 : 
   - Portugal
+indice_5 : 
+  - FC Barcelone
 indice_6 : 
-  - Numéro 7
+  - Real Madrid
 questions:
  - 2000. Quel footballeur, étant passé du FC Barcelone au Real Madrid, est devenu le 2e Portugais lauréat du Ballon d'or ?
 culture_g_score: 80
 culture_g_justification: "Grand footballeur portugais associé au Ballon d’or, au Barça, au Real Madrid et à un transfert historique souvent évoqué."
+revue_claude: 2026-12-26
 ---
 ![Image de Luis Figo](https://upload.wikimedia.org/wikipedia/commons/8/82/L._Figo_2017_%28cropped%29.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Grand footballeur portugais associé au Ballon d’or,
 Quel joueur de football a effectué un transfert controversé de [[FC Barcelone]] au [[Real Madrid]] en [[2000]] ?
 
 Quel footballeur portugais a remporté le [[Ballon d'Or]] en [[2000]] ? <!-- score: 4 -->
-
-En [[2001]], qui est devenu le joueur le plus cher du monde lorsqu'il a été transféré au [[Real Madrid]] depuis le [[FC Barcelone]] ?
 
 ###### Description
 

@@ -25,16 +25,17 @@ questions:
  - Quel couturier, né en Tunisie, était connu pour ses modèles  réalisés dans  des tissus révolutionnaires comme la maille Relax ?
 culture_g_score: 51
 culture_g_justification: "Créateur important de la mode contemporaine, mais principalement utile pour quelques questions sur le stretch et l’avant-garde parisienne."
+revue_claude: 2026-12-23
 ---
 ![Image de Azzedine Alaïa](https://upload.wikimedia.org/wikipedia/commons/a/a7/AzzedineAlaia_Beaux_Arts_Tunis.jpg)
 
 ###### Questions
 
-Quel designer tunisien a ouvert sa propre maison de couture en 1980 à Paris, révolutionnant le monde de la mode par ses créations sculpturales ?
+Quel couturier né à Tunis présente en 1981, de façon intimiste, la première collection de sa marque ?
 
-Quel couturier, ayant travaillé avec des mannequins célèbres comme [[Naomi Campbell]], a été surnommé le "roi du stretch" pour son utilisation innovante de matériaux élastiques ?
+Quel couturier, révélé dans les années 1980 avec des mannequins comme Stephanie Seymour, Veronica Webb ou [[Naomi Campbell]], crée des vêtements « collés » au corps comme une seconde peau ?
 
-Quel créateur de mode a refusé de suivre les calendriers officiels de la mode parisienne, préférant présenter ses collections à sa propre convenance tout au long des [[années 1990]] ?
+Quel couturier décide de ne plus se soucier du calendrier officiel de la mode et de créer à son rythme ?
 
 ###### Description
 

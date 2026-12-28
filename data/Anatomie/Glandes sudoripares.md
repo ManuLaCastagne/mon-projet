@@ -7,7 +7,3 @@ revue_claude: 2026-12-07
 ###### Questions 
 
 Quels organes de la peau sécrètent la sueur ?
-
-###### Archives questions
-
-Quelles glandes situées sous l'épiderme absorbent l'eau des capillaires sanguins et l'élimine par les pores ? <!-- cm003 remplacée 2026-11-23 -->

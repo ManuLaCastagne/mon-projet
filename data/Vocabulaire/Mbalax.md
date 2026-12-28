@@ -14,6 +14,7 @@ indice_5 :
   - Sabar
 indice_6 : 
   - Afro-pop
+revue_claude: 2026-12-27
 ---
 
 ![Image de Mbalax](https://upload.wikimedia.org/wikipedia/commons/1/1b/LL-Q652_%28ita%29-XANA000-mbalax.wav)
@@ -23,8 +24,6 @@ indice_6 :
 Quel style musical sénégalais, popularisé par [[Youssou N'Dour]], est caractérisé par un mélange de musique traditionnelle wolof et d'influences latines, jazz et rock?
 
 Comment appelle-t-on la musique de danse sénégalaise qui a évolué à partir des danses rituelles traditionnelles comme le [[sabar]]?
-
-Quel genre musical est devenu un symbole national au Sénégal, souvent utilisé lors de célébrations et pour promouvoir des messages sociaux et politiques?
 
 ###### Description
 

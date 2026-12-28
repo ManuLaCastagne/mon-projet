@@ -39,11 +39,3 @@ Il a acquis une renommée internationale grâce à son cabaret transformiste "Ch
 Un fait étonnant sur [[Michou (artiste)]] est qu'il a tenu la barre de son cabaret pendant 63 ans, jusqu'à sa disparition en janvier 2020, établissant ainsi un record de longévité dans la gestion d'un établissement de ce type. 
 
 Très apprécié dans le milieu artistique, [[Michou (artiste)]] a contribué à la popularisation du transformisme en France, et il a été décoré de la [[Légion d'honneur]] en 2005 par le ministre de la Culture de l'époque, [[Renaud Donnedieu de Vabres]].
-
-###### Archives questions
-
-Quel célèbre directeur de cabaret a ouvert en 1956 le [[Cabaret Michou]] à [[Montmartre]], un lieu emblématique de la nuit parisienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage iconique du milieu de la nuit est connu pour ses lunettes bleues et a reçu la décoration de [[Chevalier de la Légion d'honneur]] en 2007 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a inspiré le personnage de [[Zaza]] dans la comédie musicale [[La Cage aux Folles]], mise en scène pour la première fois en 1973 ? <!-- cm003 archivée 2026-11-23 -->

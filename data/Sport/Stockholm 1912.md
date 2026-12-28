@@ -37,9 +37,3 @@ Quelle édition des [[Jeux Olympiques|Jeux olympiques]] a réuni un record de 28
 ###### Description
 
 Les [[Jeux olympiques]] de 1912 à [[Stockholm]] furent un événement marquant dans l'histoire du sport international, ayant lieu du 6 juillet au 22 juillet. Organisés par le [[Comité olympique suédois]], ces Jeux se distinguèrent par l’introduction du pentathlon moderne et du décathlon. Le roi [[Gustave V de Suède]] inaugura officiellement les compétitions, marquant la première participation de [[Jim Thorpe]], un athlète qui devint célèbre pour avoir remporté le pentathlon et le décathlon, avant d'être controversé pour des raisons liées à l'amateurisme. De plus, cette édition des Jeux fut la première à utiliser un système électronique pour chronométrer les épreuves, un progrès technologique significatif pour l'époque.
-
-###### Archives questions
-
-Quel événement international, organisé pour la première fois en dehors du continent américain, a marqué l'intégration du [[décathlon]] et du [[Pentathlon moderne]] aux [[Jeux olympiques]] en 1912 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle édition des [[Jeux olympiques]] a vu l'introduction du concept de village olympique pour la première fois, permettant aux athlètes de loger ensemble, facilitant ainsi une meilleure organisation en 1912 ? <!-- cm003 remplacée 2026-11-23 -->

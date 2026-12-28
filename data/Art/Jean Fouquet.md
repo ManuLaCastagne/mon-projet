@@ -23,18 +23,25 @@ indice_6 :
   - Illustrateur des Heures d'Étienne Chevalier
 questions:
  - En 1475, quel célèbre peintre et enlumineur devient peintre du roi Louis XI?
+nationalite:
+  - "France"
+metier:
+  - "enlumineur"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Fouquet est un peintre et enlumineur majeur de la Renaissance française, mais principalement mobilisé dans des questions d’histoire de l’art."
+revue_claude: 2026-12-23
 ---
 ![Image de Jean Fouquet](https://upload.wikimedia.org/wikipedia/commons/5/51/Jean_Fouquet.png)
 
 ###### Questions
 
-Quel peintre français du XVe siècle est connu pour avoir intégré un autoportrait sous forme de [[Saint Luc]] dans son [[diptique de Melun]] terminé en 1459 ?
+Quel peintre et enlumineur français du XVe siècle peint vers 1452-1458 le « [[Diptyque de Melun]] » pour le trésorier Étienne Chevalier ?
 
-Quel artiste de la [[Renaissance française]] a été le premier à représenter le roi [[Charles VII]] dans une peinture moderne, œuvre réalisée en 1445 ?
+Quel peintre, signalé en 1475 comme « peintre du roi » [[Louis XI]], avait peint dès les années 1450-1455 le portrait de [[Charles VII]] ?
 
-Quel peintre a réalisé une version innovante de la [[Vierge à l'Enfant]], également appelée [[Madone entourée de séraphins et de chérubins]], célèbre pour sa technique de panneau divisé et achevée vers 1452 ?
+Quel enlumineur réalise les miniatures des « Heures d'Étienne Chevalier », l'un de ses chefs-d'œuvre ?
 
 ###### Description
 

@@ -7,21 +7,22 @@ tags:
 debut: 1412
 fin: 
 indice_1 : 
-  - Jeanne d'Arc
-indice_2 : 
-  - Lorraine
-indice_3 : 
-  - village natal
-indice_4 : 
   - XVème siècle
-indice_5 : 
+indice_2 : 
   - Guerre de Cent Ans
-indice_6 : 
+indice_3 : 
+  - Lorraine
+indice_4 : 
+  - village natal
+indice_5 : 
   - héroïne française
+indice_6 : 
+  - Jeanne d'Arc
 questions:
  - Dans quel village lorrain Jeanne d'Arc...
 culture_g_score: 61
 culture_g_justification: "Lieu directement associé à la naissance de Jeanne d’Arc, avec une bonne rentabilité mais des angles d’interrogation assez limités."
+revue_claude: 2026-12-25
 ---
 ![Image de Domrémy](https://upload.wikimedia.org/wikipedia/commons/7/77/Domr%C3%A9my-la-Pucelle_%C3%89glise_Fonts_baptismaux.jpg)
 
@@ -29,9 +30,7 @@ culture_g_justification: "Lieu directement associé à la naissance de Jeanne d�
 
 Dans quelle localité française située dans la région de [[Lorraine]] est née [[Jeanne d'Arc]] en [[1412]] ? <!-- score: 6 -->
 
-Quel village, mentionné pour la première fois dans des documents écrits en [[1239]], est connu pour être le lieu de naissance d'une célèbre héroïne de la [[Guerre de Cent Ans]] ?
-
-Dans quel village situé en [[Vosges]], classé aux [[Monuments historiques]] depuis [[1840]], peut-on visiter la maison natale de [[Jeanne d'Arc]] ?
+Dans quel village des [[Vosges]] peut-on visiter la maison natale de [[Jeanne d'Arc]], classée [[monument historique]] en [[1840]] ?
 
 ###### Description
 

@@ -18,14 +18,21 @@ indice_5:
   - Descente
 indice_6:
   - Médaille d'Argent
+nationalite:
+  - "Autriche"
+  - "Luxembourg"
+metier:
+  - "skieur"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Champion majeur du ski alpin, mais connu surtout des amateurs et rarement indispensable dans un quiz généraliste."
+revue_claude: 2026-12-27
 ---
 ![Image de Marc Girardelli](https://upload.wikimedia.org/wikipedia/commons/b/b4/Marc_Girardelli.JPG)
 
 ###### Questions
 
-Quel sportif, né en 1963 au [[Liechtenstein]], a concouru pour l'[[Autriche]] et a remporté deux médailles d'argent aux [[Jeux olympiques d'hiver]] de 1992 à Albertville et a remporté cinq fois la [[Coupe du monde de ski alpin]] entre 1985 et 1993, sans jamais obtenir de médaille d'or olympique ? <!-- score: 3 -->
+Quel skieur né à [[Lustenau]], en Autriche, a représenté le [[Luxembourg]] et remporté cinq fois la [[Coupe du monde de ski alpin]] ?
 
 Qui est le seul skieur alpin à avoir remporté des courses de Coupe du monde dans cinq disciplines différentes à partir de 1988 ? <!-- score: 3 -->
 ###### Description

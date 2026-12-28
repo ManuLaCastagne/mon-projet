@@ -43,9 +43,3 @@ Couvrant aujourd'hui 44 hectares, il est le plus grand cimetière de la ville et
 Un fait étonnant est qu'au début, le cimetière peinait à attirer des sépultures de prestige : ce n'est qu'en [[1817]] que les dépouilles de [[Molière]] et de [[La Fontaine]] furent transférées au Père Lachaise pour rendre le lieu plus attrayant, une stratégie qui porta ses fruits et contribua à en faire un haut lieu de sépulture. 
 
 Aujourd'hui, il est le lieu de repos de nombreuses célébrités comme [[Édith Piaf]], [[Jim Morrison]] et [[Oscar Wilde]], attirant ainsi chaque année des millions de visiteurs du monde entier qui viennent rendre hommage à ces figures historiques et culturelles.
-
-###### Archives questions
-
-Dans quel cimetière bien connu de [[Paris]], a été inhumé l'emblématique écrivain français [[Molière]] en [[1817]], bien qu'il soit mort en [[1673]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu parisien, originellement un domaine jésuite acheté par la [[Ville de Paris]] en [[1804]], est devenu le plus grand cimetière de la capitale, accueillant plus de [[3,5 millions]] de visiteurs chaque année ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

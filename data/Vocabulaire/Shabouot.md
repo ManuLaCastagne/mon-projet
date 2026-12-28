@@ -14,6 +14,7 @@ indice_5 :
   - Tikkoun
 indice_6 : 
   - Lactéale
+revue_claude: 2026-12-27
 ---
 
 ![Image de Shabouot]()

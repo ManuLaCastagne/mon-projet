@@ -22,6 +22,7 @@ questions:
   - Durant la Seconde Guerre mondiale, quelle machine, comprenant 26 câbles électriques...
 culture_g_score: 100
 culture_g_justification: "Sujet emblématique reliant Seconde Guerre mondiale, cryptographie, Alan Turing, Bletchley Park et histoire des technologies."
+revue_claude: 2026-12-24
 ---
 ![Image de Enigma](https://upload.wikimedia.org/wikipedia/commons/f/f3/Enigma_rotor_exploded_view.png)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Sujet emblématique reliant Seconde Guerre mondiale, c
 
 Quel nom a été donné à la machine de cryptage utilisée par l'armée allemande pendant la [[Seconde Guerre mondiale]] ?
 
-Quel est le titre du film de [[2014]] réalisé par [[Morten Tyldum]], qui raconte l'histoire du mathématicien [[Alan Turing]] et ses efforts pour déchiffrer les codes nazis ?
+Quelle machine de chiffrement allemande est au cœur du film « Imitation Game » de [[Morten Tyldum]] (2014) ?
 
-Quel nom portait le projet britannique qui impliquait des cryptanalystes travaillant à [[Bletchley Park]] pendant la [[Deuxième Guerre mondiale]] pour casser des codes allemands ?
+Quelle machine allemande les cryptanalystes de [[Bletchley Park]] cherchaient-ils à percer en découvrant chaque jour sa clé d'encodage ?
 
 ###### Description
 

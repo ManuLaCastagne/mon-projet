@@ -22,18 +22,23 @@ indice_6 :
   - Université d'Assas
 questions:
  - La chanson, c'est "Facile", sortie en 2020, il n'y a pas très longtemps. En 2018, pour quel film d'Yvan Attal dans lequel Camélia Jordana incarne une étudiante en droit préparant un concours d'éloquence, Camélia Jordana a-t-elle reçu le César du meilleur espoir féminin?
+realisateur:
+  - "[[Yvan Attal]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Film français récent connu pour Camélia Jordana et son concours d’éloquence, mais aux possibilités de questions assez limitées."
+revue_claude: 2026-12-27
 ---
-![Image de Le Brio](https://upload.wikimedia.org/wikipedia/commons/d/df/From_the_trailer_of_the_film_%22Le_Brio%22_%28Y._Attal%2C_2017%29.jpg)
-
+![[Pasted image 20261227164320.png]]
 ###### Questions
 
 Quel film réalisé par [[Yvan Attal]] en 2017 explore la relation entre une étudiante en droit et un professeur controversé ?
 
 Dans quel long-métrage paru en 2017 l'actrice [[Camélia Jordana]] a-t-elle obtenu un César du meilleur espoir féminin ?
 
-Quel film de 2017 met en scène une joute oratoire captivante dans le cadre d'un concours d’éloquence à l’université entre [[Camélia Jordana]] et [[Daniel Auteuil]] ?
+Dans quel film de 2017 [[Daniel Auteuil]] joue-t-il Pierre Mazard, professeur à l'[[université Panthéon-Assas]] qui prépare une étudiante de Créteil à un concours d'éloquence ?
 
 ###### Description
 

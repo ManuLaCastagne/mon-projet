@@ -21,8 +21,15 @@ indice_6 :
 questions:
  - Quel physicien et chimiste britannique né à Nice en 1731 a identifié l'hydrogène ?
  - En 1783, quel physicien et chimiste britannique fait la 1re analyse précise de l'air?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chimiste"
+  - "physicien"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Cavendish est un scientifique majeur de l’histoire de la chimie et de la physique, quoique relativement peu transversal pour le grand public."
+revue_claude: 2026-12-27
 ---
 ![Image de Henry Cavendish](https://upload.wikimedia.org/wikipedia/commons/6/64/Cavendish_Henry_signature.jpg)
 
@@ -31,8 +38,6 @@ culture_g_justification: "Cavendish est un scientifique majeur de l’histoire d
 Quel scientifique britannique du XVIIIe siècle a déterminé la densité de la Terre en 1798 ?
 
 Quel chimiste et physicien, né en 1731 à Nice, a découvert l'hydrogène, alors appelé "air inflammable" ?
-
-Qui a expliqué en 1776 que l'eau est un composé, réfutant ainsi la théorie de l'eau comme un élément traditionnel ?
 
 ###### Description
 

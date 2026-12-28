@@ -9,7 +9,9 @@ date:
 debut: 1748
 fin: 1793
 indice_1 : 
-  - Déclaration des droits de la femme et de la citoyenne
+  - "Pièce Zamore et Mirza"
+indice_1_archive_cm102:
+  - "Déclaration des droits de la femme et de la citoyenne"
 indice_2 : 
   - révolutionnaire française
 indice_3 : 
@@ -19,11 +21,20 @@ indice_4 :
 indice_5 : 
   - écrivaine engagée
 indice_6 : 
-  - égalité des sexes
+  - "Déclaration des droits de la femme"
+indice_6_archive_cm102:
+  - "égalité des sexes"
 questions:
  - En 1792, quelle femme de lettres a écrit la "Déclaration  "des droits de la femme et de la citoyenne" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivaine"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure majeure de la Révolution française et de l’histoire du féminisme, fréquemment interrogée autour de sa Déclaration et de son exécution."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Olympe de Gouges](https://upload.wikimedia.org/wikipedia/commons/b/be/Montauban_-_Olympe_de_Gouges_theater.jpg)

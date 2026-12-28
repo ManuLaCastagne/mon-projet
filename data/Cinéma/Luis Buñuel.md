@@ -19,6 +19,12 @@ indice_5:
   - Exilé au Mexique pendant la guerre civile
 indice_6:
   - Maître du surréalisme au cinéma
+nationalite:
+  - "Mexique"
+  - "Espagne"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Maître du surréalisme et du cinéma mondial, ouvrant sur Dalí, l’Espagne, le Mexique, Deneuve et de nombreux films majeurs."
 revue_claude: 2026-12-14
@@ -43,7 +49,3 @@ Exilé au [[Mexique]] après la guerre civile espagnole, il y réalise de nombre
 En 1967, il retrouve une renommée internationale avec [[Belle de jour]], qui offre un rôle mythique à [[Catherine Deneuve]].  
 
 Son film [[Le Charme discret de la bourgeoisie]] (1972) remporte l’[[Oscar du meilleur film étranger]], confirmant son statut de réalisateur majeur du XXᵉ siècle.  
-
-###### Archives questions
-
-Quel réalisateur, exilé au [[Mexique]] dans les années 1940, a remporté l’[[Oscar du meilleur film étranger]] en 1973 pour [[Le Charme discret de la bourgeoisie]] ? <!-- cm003 remplacée 2026-11-23 -->

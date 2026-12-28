@@ -1,6 +1,7 @@
 ---
 culture_g_score: 68
 culture_g_justification: "Couche cutanée fondamentale, utile pour des questions sur la peau, la protection et certaines maladies."
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

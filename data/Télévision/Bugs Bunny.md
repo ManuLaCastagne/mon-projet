@@ -43,9 +43,3 @@ Quel personnage créé par [[Tex Avery]] et [[Bob Clampett]] a fait sa première
 Fait étonnant : en 2002, [[TV Guide]] a classé [[Bugs Bunny]] en tant que personnage animé numéro un de tous les temps, dépassant d'autres icônes comme [[Mickey Mouse]]. 
 
 Un autre fait notable est que la voix originale de [[Bugs Bunny]] a été réalisée par [[Mel Blanc]], qui a prêté sa voix au personnage pendant près de 50 ans jusqu'à 1989.
-
-###### Archives questions
-
-Quelle figure emblématique de la [[Warner Bros.]] a une étoile sur le [[Hollywood Walk of Fame]] depuis 1985 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de [[dessin animé]] a remporté un [[Oscar]] en 1959 pour le court métrage intitulé "Knighty Knight Bugs" ? <!-- cm003 remplacée 2026-11-23 -->

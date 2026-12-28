@@ -1,3 +1,48 @@
+---
+tiroir: oui
+type: catalogue
+migration: cm106
+---
+
+## Ludwig van Beethoven
+
+- [[Symphonie n°1]] : influence classique (Haydn)
+- [[Symphonie n°3]] : Héroïque : dédiée à Bonaparte (retirée)
+- [[Symphonie n°5]] : Du destin : motif célèbre (ta-ta-ta-taaa)
+- [[Symphonie n°6]] : Pastorale : évocation de la nature
+- [[Symphonie n°7]] : très rythmée, exaltée
+- [[Symphonie n°9]] : Chorale : inclusion de l’Ode à la Joie
+
+## Franz Schubert
+
+- [[Symphonie n°8]] : Inachevée : seulement deux mouvements
+
+## Anton Bruckner
+
+- [[Symphonie n°4]] : Romantique : paysages médiévaux idéalisés
+
+## Gustav Mahler
+
+- [[Symphonie n°2]] : Résurrection : méditation sur la mort
+
+## Wolfgang Amadeus Mozart
+
+- [[Symphonie n°25]] : style Sturm und Drang
+- [[Symphonie n°40]] : passion et mélancolie
+- [[Symphonie n°41]] : Jupiter : dernière et magistrale
+
+## Joseph Haydn
+
+- [[Symphonie n°45]] : Les Adieux : les musiciens quittent la scène un à un
+- [[Symphonie n°94]] : La Surprise : célèbre accord inattendu
+- [[Symphonie n°104]] : Londres : dernière symphonie
+
+## Hector Berlioz
+
+- [[Symphonie fantastique]] : autobiographie romantique hallucinée
+
+###### Notes
+
 ## [[Ludwig van Beethoven]]
 - [[Symphonie n°1]] : influence classique (Haydn)
 - [[Symphonie n°3]] [[Héroïque]] : dédiée à Bonaparte (retirée)

@@ -30,7 +30,7 @@ questions:
  - Quelle pièce de Camus s'achève par "je suis encore vivant", prononcée par un empereur romain ?
 culture_g_score: 60
 culture_g_justification: "La pièce de Camus est un classique du théâtre de l’absurde, associé à l’Empire romain, à la tyrannie et à la philosophie, mais demeure moins fréquente que ses œuvres les plus connues."
-revue_claude: 2026-12-21
+revue_claude: 2026-12-23
 ---
 ![Image de Caligula (pièce)](https://upload.wikimedia.org/wikipedia/commons/0/0e/Portrait_Head_of_Caligula_-_Getty_Museum_%2872.AA.155%29.jpg)
 
@@ -51,14 +51,6 @@ Camus s'inspire de la Vie des douze Césars de [[Suétone]], qu'il lit en 1938, 
 Entre la version de 1941 et la version définitive de 1944, Camus donne plus de poids au personnage de Cherea, qui comprend la logique de l'absurde de l'empereur mais refuse d'y adhérer. 
 
 La pièce se termine sur la réplique de Caligula poignardé à mort : « Je suis encore vivant ! ». À Paris, elle révèle [[Gérard Philipe]] au [[théâtre Hébertot]] en septembre 1945.
-
-###### Archives questions
-
-Dans quelle pièce de [[Albert Camus]], publiée en 1944, le tyran [[Caligula]] incarne-t-il des thèmes de l'absurde et de la folie du pouvoir ? <!-- score: 6 --> <!-- cm034 corrigée 2026-11-25 -->
-
-Quel empereur romain, connu pour sa cruauté, est le personnage principal d'une œuvre traitant des limites de la liberté humaine écrite par [[Albert Camus]] en 1944 ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quelle figure historique, sujet d'une analyse approfondie par [[Albert Camus]] dans une pièce de 1944, est utilisée comme symbole de la tyrannie et de la figure absurde ? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

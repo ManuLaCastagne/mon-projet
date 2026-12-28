@@ -24,16 +24,17 @@ questions:
  - Dès la fin des années 90, quel groupe californien s'est formé autour du chanteur Adam Levine et du guitariste James Valentine en se choisissant un nom anglais évoquant le chiffre 5?
 culture_g_score: 60
 culture_g_justification: "Groupe de pop très connu, mais surtout exploitable par quelques albums, récompenses et tubes de musique populaire récente."
+revue_claude: 2026-12-28
 ---
 ![Image de Maroon 5](https://upload.wikimedia.org/wikipedia/commons/5/53/Maroon_Bells_%2811553%29a.jpg)
 
 ###### Questions
 
-Quel groupe a sorti l'album [[Songs About Jane]], qui a connu un succès mondial en 2002 ? <!-- score: 4 -->
+Quel groupe publie en 2002 son premier album, « [[Songs About Jane]] », inspiré de la rupture de son chanteur [[Adam Levine]] avec une certaine Jane ?
 
 Quel groupe a remporté le [[Grammy Award]] du meilleur nouvel artiste en 2005 ?
 
-Quel groupe a été formé à [[Los Angeles]] sous le nom de [[Kara's Flowers]] en 1994 avant de changer de nom ?
+Quel groupe pop de [[Los Angeles]] s'appelait [[Kara's Flowers]] avant l'arrivée du guitariste James Valentine en 2001 ?
 
 ###### Description
 

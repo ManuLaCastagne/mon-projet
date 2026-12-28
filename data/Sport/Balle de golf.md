@@ -22,6 +22,7 @@ questions:
  - D'un noyau en caoutchouc recouvert d'une gaine laquée. Je pèse 45g, mesure 43mn de diamètre.
 culture_g_score: 52
 culture_g_justification: "Objet familier offrant quelques questions sportives, scientifiques et spatiales, mais rarement une priorité d’apprentissage."
+revue_claude: 2026-12-27
 ---
 ![Image de Balle de golf](https://upload.wikimedia.org/wikipedia/commons/b/b3/Nest_box_%E2%80%9CBirdies_Welcome%E2%80%9D%2C_Chico%2C_2024-03-12.jpg)
 
@@ -31,7 +32,7 @@ Quel objet a été laissé sur la [[Lune]] par l'astronaute [[Alan Shepard]] lor
 
 Quel objet a un design comportant généralement 336 alvéoles, rendant sa forme aérodynamique et optimisant sa trajectoire dans le jeu de [[golf]] ?
 
-Quel objet est composé d'un noyau en caoutchouc entouré d'une enveloppe rigide et doit peser 45,93 grammes selon les règles officielles de l'[[USGA]] depuis 1932 ?
+Quel objet sportif ne doit pas peser plus de 45,93 grammes selon une annexe des règles de son sport ?
 
 ###### Description
 

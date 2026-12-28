@@ -24,7 +24,7 @@ indice_6:
 culture_g_score: 30
 culture_g_justification: "Maître de la mélodie française, connu des mélomanes pour une œuvre très brève."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

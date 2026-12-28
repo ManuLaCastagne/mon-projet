@@ -14,6 +14,7 @@ indice_5 :
   - Agriculture
 indice_6 : 
   - Moyen-Orient
+revue_claude: 2026-12-27
 ---
 
 ![Image de Sakieh](https://upload.wikimedia.org/wikipedia/commons/0/09/Watercolour_painting_titled_%27Persian_wheel_near_Amritsar%27%2C_painted_in_1864%E2%80%9365_by_William_Simpson.jpg)

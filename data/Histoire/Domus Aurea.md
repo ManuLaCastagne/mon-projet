@@ -9,31 +9,28 @@ date:
 debut: 
 fin: 
 indice_1 : 
-  - Néron
-indice_2 : 
-  - palais
-indice_3 : 
-  - Rome
-indice_4 : 
-  - incendie de 64
-indice_5 : 
-  - faste
-indice_6 : 
   - architecture extravagante
+indice_2 : 
+  - faste
+indice_3 : 
+  - palais
+indice_4 : 
+  - Rome
+indice_5 : 
+  - incendie de 64
+indice_6 : 
+  - Néron
 questions:
  - Quel luxueux palais de Néron fut rasé…
 culture_g_score: 60
 culture_g_justification: "Palais célèbre de Néron, utile pour l’histoire de Rome et l’architecture antique, mais moins fréquent que les grands monuments romains."
+revue_claude: 2026-12-25
 ---
 ![Image de Domus Aurea](https://upload.wikimedia.org/wikipedia/commons/b/b2/Domus_Aurea_NEUTRA.png)
 
 ###### Questions
 
 Quel édifice spectaculaire [[Néron]] a-t-il construit après le grand incendie de [[Rome]] en [[64]] ap. J.-C. ?
-
-Quel palais extravagant recouvert de marbre et or a été décidé comme résidence impériale après avoir détruit une partie de Rome en [[68]] ap. J.-C. ?
-
-Quel monument célèbre du monde romain a été partiellement enterré sous une colline au cours du règne des [[Flaviens]] et redécouvert sous le règne du pape [[Clément VIII]] à la fin du [[XVIe]] siècle ?
 
 ###### Description
 

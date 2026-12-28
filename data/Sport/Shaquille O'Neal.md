@@ -7,21 +7,22 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Los Angeles Lakers
-indice_2 : 
-  - MVP
-indice_3 : 
   - Orlando Magic
-indice_4 : 
-  - Big Daddy
-indice_5 : 
+indice_2 : 
   - Hall of Fame
+indice_3 : 
+  - Big Daddy
+indice_4 : 
+  - MVP
+indice_5 : 
+  - Los Angeles Lakers
 indice_6 : 
   - Shaq
 questions:
  - Où je forme avec Kobe Bryant un des meilleurs duos de la NBA.  Pivot ayant fait une apparition dans le film "Scary Movie 4", j'arrête ma carrière en 2011 après une saison avec les Celtics de Boston.  Basketteur surnommé Shaq…
 culture_g_score: 88
 culture_g_justification: "Superstar mondiale de la NBA, facilement mobilisable grâce à ses titres, ses performances, sa carrière médiatique et son passage chez les Lakers."
+revue_claude: 2026-12-26
 ---
 ![Image de Shaquille O'Neal](https://upload.wikimedia.org/wikipedia/commons/f/f6/Shaquille_O%27Neal_October_2017_%28cropped%29.jpg)
 
@@ -54,11 +55,3 @@ En 1996, il a été nommé parmi les 50 plus grands joueurs de l'histoire de la 
 <!-- fusion 2026-12-22 : description de « Shaquille O'Neal » -->
 
 [[Shaquille O'Neal]], célèbre pour sa carrière en NBA, a également fait des apparitions notables au cinéma. En 1996, il a joué le rôle principal dans le film [[Kazaam]], où il incarne un génie excentrique sortant d'une boîte à musique pour exaucer des vœux. Plus tard, en 1997, il a interprété le personnage principal dans [[Steel]], un super-héros basé sur le personnage de BD [[John Henry Irons]] de la franchise [[DC Comics]]. En dehors de ces rôles majeurs, il a également fait des caméos dans des films comme [[Scary Movie 4]] en 2006, montrant ainsi sa flexibilité et son sens de l'humour à l'écran.
-
-###### Archives questions
-
-Quel ancien joueur de [[NBA]] a doublé le personnage de [[Diesel]] dans le film d'animation [[Zambezia]] en 2012 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sportif, connu pour sa carrière en [[NBA]], a fait une apparition dans le film [[Grown Ups 2]] en 2013 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre joueur de basket-ball a joué le rôle principal dans le film de super-héros [[Steel]] en 1997 ? <!-- cm003 remplacée 2026-11-23 -->

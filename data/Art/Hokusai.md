@@ -23,6 +23,12 @@ indice_6 :
   - Edo
 questions:
  - En 1831, dans l'estampe "La Grande Vague", quel artiste japonais représente une mer agitée ?
+nationalite:
+  - "Japon"
+metier:
+  - "peintre"
+  - "graveur"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Hokusai est universellement associé à La Grande Vague, aux estampes japonaises, au mont Fuji et à l’influence du japonisme."
 revue_claude: 2026-12-01
@@ -46,11 +52,3 @@ L'une de ses œuvres les plus célèbres, "La Grande Vague de [[Kanagawa]]", est
 Fait étonnant, [[Hokusai]] a adopté plus de 30 pseudonymes au cours de sa carrière, un record parmi les artistes japonais, signant son travail sous divers noms pour marquer les étapes de sa production artistique.
 
 Il a continué à produire des œuvres novatrices jusqu'à sa mort en 1849, laissant derrière lui un héritage immense qui a largement contribué à la reconnaissance mondiale de l'art japonais.
-
-###### Archives questions
-
-Dans quelle œuvre célèbre, créée en 1831, l'artiste [[Katsushika Hokusai]] illustre-t-il [[La Grande Vague de Kanagawa]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre japonais, né en 1760, est connu pour ses contributions à la série d'estampes, les "[[Trente-six vues du mont Fuji]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste japonais est réputé pour avoir changé de nom plus de [[30]] fois au cours de sa vie ? <!-- cm003 remplacée 2026-11-23 -->

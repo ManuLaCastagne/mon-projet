@@ -39,11 +39,3 @@ Selon la légende, [[Cléopâtre VII]] se serait suicidée en se faisant mordre 
 Un fait étonnant est que, selon les historiens comme [[Plutarque]], le suicide de Cléopâtre a eu lieu peu après la défaite de son amant [[Marc Antoine]] lors de la bataille d'[[Actium]] en [[31 av. J.-C.]], une bataille qui a également précipité sa propre mort.
 
 Ce drame funeste a inspiré de nombreuses œuvres littéraires et artistiques, et reste un sujet fascinant tant pour les historiens que pour le grand public.
-
-###### Archives questions
-
-Dans quelle ville légendaire située sur les rives du [[Nil]], la mort de [[Cléopâtre]] en 30 av. J.-C. a-t-elle eu lieu ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel événement tragique a marqué la fin de la [[déesse royale égyptienne]] en août 30 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acte désespéré de février 30 av. J.-C. a poussé [[Octave]] à réorganiser l'[[Égypte]] sous son contrôle direct peu après la défaite de [[Marc Antoine]] ? <!-- cm003 archivée 2026-11-23 -->

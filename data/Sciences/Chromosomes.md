@@ -22,12 +22,11 @@ questions:
  - En médecine, quels éléments du noyau des cellules, formés d'une longue molécule d'ADN, sont au nombre de 23 paires chez l'homme ?
 culture_g_score: 80
 culture_g_justification: "Les chromosomes sont une notion fondamentale de biologie, mobilisable en génétique, hérédité, médecine et évolution."
+revue_claude: 2026-12-27
 ---
 ![Image de Chromosomes](https://upload.wikimedia.org/wikipedia/commons/0/0b/Chromosome.svg)
 
 ###### Questions
-
-Qu'est-ce qui fut découvert en [[1888]] par [[Walther Flemming]] et est essentiel à la division cellulaire chez les êtres vivants ? 
 
 Quel terme désigne les structures portant l'information génétique, dont le nombre varie souvent entre espèces, ces structures furent nommées ainsi pour la première fois dans les années [[1880]] ? 
 

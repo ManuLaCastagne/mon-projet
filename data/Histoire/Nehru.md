@@ -22,6 +22,7 @@ questions:
  - Ayant étudié en Grande-Bretagne, je milite au sein du parti du Congrès dont je deviens dirigeant...
 culture_g_score: 84
 culture_g_justification: "Premier ministre fondateur de l’Inde indépendante, lié à Gandhi, à Bandung, au non-alignement et à la décolonisation."
+revue_claude: 2026-12-24
 ---
 
 ![Image de Nehru](https://upload.wikimedia.org/wikipedia/commons/5/5f/Jnehru.jpg)
@@ -30,7 +31,7 @@ culture_g_justification: "Premier ministre fondateur de l’Inde indépendante, 
 
 Quel leader a été la figure centrale du mouvement pour l'indépendance de l'[[Inde]] et est devenu le tout premier [[Premier ministre de l'Inde]] en [[1947]] ?
 
-Quel politicien indien a présidé à la conférence de [[Bandung]] en [[1955]], qui a jeté les bases du mouvement des [[Non-alignés]] ?
+Quel Premier ministre indien prend part en 1955 à la [[conférence de Bandung]], à l'origine du mouvement des non-alignés ?
 
 Quel auteur du livre "[[The Discovery of India]]", écrit pendant son emprisonnement en [[1944]], est une personnalité majeure de l'histoire moderne de l'[[Inde]] ? <!-- score: 3 -->
 

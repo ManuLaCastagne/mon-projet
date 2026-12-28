@@ -44,7 +44,3 @@ Ce tableau se distingue par le fait que la posture de [[Madame Récamier]], allo
 Un fait étonnant est que [[Jacques-Louis David]] n'a jamais achevé cette toile, la laissant dans un état inachevé qui n'a pourtant pas diminué son influence ni son prestige dans le monde de l'art. 
 
 En 1814, un autre artiste renommé, [[François Gérard]], a réalisé un second portrait de [[Madame Récamier]], qui, achevé cette fois, a également contribué à immortaliser sa beauté et son espèce d'élégance.
-
-###### Archives questions
-
-Quel chef-d'œuvre inachevé, commandé par [[Juliette Récamier]], a été interrompu en 1803 et montre l'épouse d'un banquier influent de la période napoléonienne ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

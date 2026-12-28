@@ -41,9 +41,3 @@ Ce jeune souverain est mondialement célèbre grâce à la découverte de sa tom
 Un fait étonnant concernant ce pharaon est que son tombeau contenait plus de 5 000 objets, dont le légendaire masque funéraire en or, et il est considéré comme le plus riche trésor connu d'un lieu de sépulture royal. 
 
 Il est également intéressant de savoir que son règne a vu le retour à l'orthodoxie religieuse après le monothéisme radical sous [[Akhenaton]], ce qui a joué un rôle crucial dans la restauration des dieux traditionnels égyptiens.
-
-###### Archives questions
-
-Quel pharaon de la [[18e dynastie]] a régné vers [[1332]] à [[1323 avant J.-C.]] et est célèbre pour son masque funéraire en or massif ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pharaon a été découvert presque intact dans sa tombe par l'archéologue [[Howard Carter]] en [[1922]], provoquant une fascination mondiale pour l'[[Égypte antique]] ? <!-- cm003 remplacée 2026-11-23 -->

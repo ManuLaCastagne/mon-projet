@@ -20,6 +20,12 @@ indice_5 :
   - acteur aux yeux globuleux
 indice_6 : 
   - Mr. Pink
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "pompier"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Acteur reconnaissable des films des frères Coen, de Monstres & Cie et des Soprano, avec une notoriété surtout cinéphile."
 revue_claude: 2026-12-08
@@ -43,11 +49,3 @@ Célèbre pour ses rôles dans des films de [[Quentin Tarantino]] et des frères
 Peu de gens savent que Steve a commencé sa carrière en tant que pompier à [[New York]] et a même repris son service auprès des pompiers de la ville après les attentats du 11 septembre 2001 pour aider à retrouver les survivants. 
 
 En 2010, il a remporté un [[Golden Globe]] pour son rôle dans la série télévisée "[[Boardwalk Empire]]".
-
-###### Archives questions
-
-Quel acteur américain ayant une carrière prolifique a commencé sa carrière en tant que [[pompier]] à [[New York]] dans les années 1980 avant de devenir célèbre pour ses rôles dans [[Reservoir Dogs]] et [[Fargo (film)]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, connu pour ses collaborations avec les [[frères Coen]], a également fait une apparition mémorable dans la série télévisée [[Les Soprano]] et a réalisé plusieurs épisodes de la série entre 2004 et 2006 ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur est né le 13 décembre 1957 à [[Brooklyn]] et a prêté sa voix au personnage de [[Randall Boggs]] dans le film d'animation [[Monstres & Cie]] en 2001 ? <!-- cm003 remplacée 2026-11-23 -->

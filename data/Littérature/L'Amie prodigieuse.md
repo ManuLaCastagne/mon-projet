@@ -22,6 +22,9 @@ indice_6 :
   - années 50
 questions:
  - J'évoque à différents âges de la ville l'amitié ambivalente de Rafaella et Elena, toutes 2 issues d'un quartier pauvre de Naples. Saga d'Elena Ferrante ayant fait l'objet d'une adaptation télévisée, je suis
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Premier tome d’une saga internationale et adaptée à la télévision, offrant plusieurs repères sur Elena Ferrante et Naples."
 revue_claude: 2026-12-20
@@ -45,9 +48,3 @@ Cette saga, dont le premier volume a été publié en 2011, a connu un succès i
 Un fait étonnant est que lorsque la série télévisée inspirée par ces romans a été diffusée, elle a été produite en langue napolitaine authentique, un choix que peu de séries internationales ont osé entreprendre. 
 
 Un autre élément notable est que [[Elena Ferrante]] est un pseudonyme, et la véritable identité de l'auteur reste l'un des mystères littéraires les plus fascinants et débattus de ce siècle.
-
-###### Archives questions
-
-[[Quel roman]] publié en 2011, qui a lancé une série de quatre volumes, raconte l'histoire de l'amitié entre deux femmes, [[Elena Greco]] et [[Raffaella Cerullo]], dans le quartier pauvre de [[Naples]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel livre]], écrit sous le pseudonyme de [[Elena Ferrante]], a connu un succès international et a été adapté en série télévisée par [[HBO]] en 2018 ? <!-- cm003 remplacée 2026-11-23 -->

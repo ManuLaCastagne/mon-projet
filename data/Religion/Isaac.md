@@ -22,6 +22,7 @@ questions:
  - Dans la Genèse, à quel fils unique d'Abraham, qui devait être sacrifié ?
 culture_g_score: 72
 culture_g_justification: "Patriarche biblique commun aux traditions abrahamiques, relié à Abraham, Jacob, Ésaü et au sacrifice évité."
+revue_claude: 2026-12-27
 ---
 ![Image de Isaac](https://upload.wikimedia.org/wikipedia/commons/4/49/Mus%C3%A9e_Unterlinden_-_chapiteau_de_l%27%C3%A9glise_abbatiale_d%27Alspach_-_les_Justes_dans_le_sein_d%27Abraham_%28XIIe_si%C3%A8cle%29.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Patriarche biblique commun aux traditions abrahamiques
 
 Quel fils a été presque sacrifié par [[Abraham]] selon la tradition biblique ?
 
-Quel personnage de la [[Bible]] a vu la naissance de ses fils [[Jacob]] et [[Ésaü]] en l'an -1764 ?
+Quel patriarche biblique est le père des jumeaux Jacob et Ésaü ?
 
 Quel patriarche a été soumis à une grande épreuve divine au [[Mont Moriah]] selon la [[Genèse]] ?
 

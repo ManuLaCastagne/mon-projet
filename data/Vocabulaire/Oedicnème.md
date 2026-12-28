@@ -16,14 +16,13 @@ indice_6 :
   - Milieux secs
 culture_g_score: 27
 culture_g_justification: "Oiseau européen caractéristique mais peu connu, limité à quelques questions de zoologie ou d'identification."
+revue_claude: 2026-12-27
 ---
 ![Image de Oedicnème](https://upload.wikimedia.org/wikipedia/commons/7/73/Burhinus_indicus%2C_central_India.jpg)
 
 ###### Questions
 
 Quel est le nom de l'oiseau de la famille des [[Burhinidae]] connu pour ses cris stridents la nuit ?
-
-Quel oiseau, souvent appelé [[oiseau-tétras]], évoque-t-on lorsqu'on mentionne un regard perçant et des pattes robustes résistant au sol aride ?
 
 ###### Description
 

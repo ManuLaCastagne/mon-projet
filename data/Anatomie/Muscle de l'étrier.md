@@ -5,7 +5,3 @@ revue_claude: 2026-12-07
 ---
 
 ###### Questions 
-
-###### Archives questions
-
-Quel muscle, relié à un osselet de l'oreille interne, est le plus petit du corps humain? <!-- cm003 archivée 2026-11-23 -->

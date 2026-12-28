@@ -20,6 +20,11 @@ indice_5 :
   - cinéaste canadien
 indice_6 : 
   - science-fiction
+nationalite:
+  - "Canada"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur contemporain majeur, particulièrement rentable grâce à Incendies, Arrival, Blade Runner 2049 et Dune."
 revue_claude: 2026-12-08
@@ -43,11 +48,3 @@ En 2010, il a été remarqué par le monde entier avec "[[Incendies]]", un film 
 Un fait étonnant et peu connu sur [[Denis Villeneuve]] est qu'il est l'un des rares réalisateurs à avoir été choisi pour diriger des adaptations de certains des plus grands classiques de science-fiction, notamment avec le film "[[Dune]]" en 2021.
 
 Il a remporté le [[César du meilleur réalisateur]] pour "[[Premier Contact]]" en 2017, un film qui a également connu un immense succès critique et public.
-
-###### Archives questions
-
-Quelle figure emblématique du cinéma québécois a réalisé le film [[Incendies]], qui a été nominé à l'[[Oscar]] du meilleur film en langue étrangère en 2011 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2016, quel réalisateur canadien a reçu une nomination à l'[[Oscar]] du meilleur réalisateur pour son travail sur le film de science-fiction [[Arrival]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel cinéaste a été choisi pour diriger l'adaptation de 2021 du célèbre roman de science-fiction [[Dune]] écrit par [[Frank Herbert]] ? <!-- cm003 remplacée 2026-11-23 -->

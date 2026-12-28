@@ -20,6 +20,9 @@ indice_6 :
   - équipe incluant Pierre Bonte
 questions:
  - En 1976, dans quelle émission Daniel Prévost propose-t-il un fameux reportage où il fait le "tour de Montcuq"?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Émission satirique culte, particulièrement rentable pour ses créateurs, ses humoristes, l’histoire de la télévision et ses séquences célèbres."
 revue_claude: 2026-12-10
@@ -41,7 +44,3 @@ Quel programme télévisé a présenté une équipe composée notamment de [[Pie
 Il est intéressant de noter que malgré son immense popularité, l'émission n'a été diffusée que jusqu'au 26 juin [[1976]], soit pour seulement 53 numéros, démontrant qu'un succès fulgurant ne dépend pas toujours de sa longévité à l'écran. 
 
 Un fait étonnant est que [[Pierre Desproges]], qui a débuté sa carrière télévisuelle grâce à [[Le Petit Rapporteur]], s'est vu propulsé au rang de star du petit écran, contribuant à son renom d'humoriste acerbe.
-
-###### Archives questions
-
-Quelle émission, dont la diffusion a été interrompue après seulement une saison, a marqué les téléspectateurs français par son ton irrévérencieux sur [[Antenne 2]] ? <!-- cm003 remplacée 2026-11-23 -->

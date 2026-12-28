@@ -41,9 +41,3 @@ C'est lors de cette bataille qu'il serait à l'origine de la "réponse de Cambro
 Fait étonnant : [[Cambronne]] est resté célèbre grâce à cette phrase controversée, au point que celle-ci a inspiré le fameux Prix littéraire "Prix Deck" pour récompenser le meilleur exemple d'esprit et de style dans la langue française. 
 
 Après avoir servi fidèlement [[Napoléon Bonaparte]], il a fini ses jours respecté et décoré, et a été élevé au rang de Pair de France sous la Restauration en 1821.
-
-###### Archives questions
-
-Quel mot est associé aux derniers mots glorieusement attribués au général [[Pierre Cambronne]] pendant la [[Bataille de Waterloo]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage historique est connu pour sa participation aux campagnes napoléoniennes et pour la fameuse expression rattachée à la [[Bataille de Waterloo]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -22,16 +22,13 @@ questions:
  - Ou népérien si ma base est le nombre e, je deviens décimal ou de Briggs  si j'ai pour base le nombre 10. Puissance à laquelle il faut...
 culture_g_score: 84
 culture_g_justification: "Concept mathématique classique reliant calcul, croissance, échelles, sciences et histoire des mathématiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Logarithme](https://upload.wikimedia.org/wikipedia/commons/c/c1/Ln%28x%29_ableiten_-_Logarithmusfunktionen_ableiten.webm)
 
 ###### Questions
 
 Quel outil mathématique, introduit par [[John Napier]] en [[1614]], a révolutionné le calcul scientifique en simplifiant les multiplications et les divisions en transformations d'additions et de soustractions ?
-
-Comment s'appelle la fonction mathématique essentielle en analyse, notation inventée par [[Leonhard Euler]] au 18ème siècle, qui est souvent associée à une base naturelle dénotée par la lettre [[e]] ? <!-- score: 6 -->
-
-Quel concept mathématique est fondamental pour mesurer la croissance exponentielle, comme dans l'équation de la loi de [[Moore]], en analysant le temps nécessaire au doublement des transistors dans un circuit intégré depuis les années [[1970]] ?
 
 ###### Description
 

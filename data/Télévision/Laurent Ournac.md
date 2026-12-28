@@ -18,6 +18,12 @@ indice_5 :
   - acteur français
 indice_6 : 
   - TF1
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "animateur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Acteur populaire associé à quelques programmes télévisés, mais encore peu rentable hors de ces références précises."
 revue_claude: 2026-12-22
@@ -41,9 +47,3 @@ Né le 26 avril 1980, il est surtout connu pour son rôle dans la série télév
 Un fait étonnant à son sujet est qu'il a subi une transformation physique spectaculaire en perdant plus de 45 kg en 2014 après avoir eu recours à une sleeve gastrectomie, un événement qui a attiré beaucoup d'attention médiatique. 
 
 En plus de sa carrière d'acteur, Laurent a pris les rênes de l'émission "[[Danse avec les stars]]" en tant que co-animateur de 2015 à 2018, succédant à [[Vincent Cerutti]].
-
-###### Archives questions
-
-Quel acteur français a remporté la première saison de l'émission de télé-réalité [[Mon incroyable fiancé]] en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur de la série [[Camping Paradis]] a subi une transformation physique spectaculaire en perdant plus de 50 kg en [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->

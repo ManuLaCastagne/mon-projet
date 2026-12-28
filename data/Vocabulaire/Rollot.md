@@ -14,6 +14,7 @@ indice_5 :
   - croûte lavée
 indice_6 : 
   - goût doux
+revue_claude: 2026-12-27
 ---
 
 ![Image de Rollot](https://upload.wikimedia.org/wikipedia/commons/f/fc/Rollot_base_statue_Antoine_Galland_1.jpg)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel [[fromage]] au lait de vache, originaire de [[Picardie]], doit son nom au village où il fut fabriqué pour la première fois ?
-
-Quel fromage à pâte molle est considéré comme le plus ancien des [[fromages]] de [[Picardie]] et se caractérise par une texture crémeuse à l'intérieur et une croûte rouge ?
-
-Quel fromage a été sauvé de l'oubli en 1991 grâce à la redécouverte de sa recette dans le village qui lui a donné son nom, en [[France]] ?
 
 ###### Description
 

@@ -45,9 +45,3 @@ Cette version cinématographique est en fait une adaptation du roman de 1932 éc
 Le film a reçu sept nominations aux Oscars et a remporté le [[Golden Globe]] du meilleur film dramatique en 1963, témoignant de son succès critique et populaire.
 
 Ce long métrage est notamment reconnu pour son tournage épique sur les îles de l'océan Pacifique, renforçant ainsi l'authenticité des paysages maritimes qu'il dépeint.
-
-###### Archives questions
-
-Quel film de 1984, mettant en scène [[Mel Gibson]], se concentre sur l'histoire de [[Fletcher Christian]] et de la mutinerie légendaire qu'il a menée contre le capitaine [[William Bligh]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage de 1962, remportant l'Oscar du meilleur film, est une adaptation cinématographique d'un livre co-écrit par [[Charles Nordhoff]] et [[James Norman Hall]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -14,6 +14,7 @@ indice_5 :
   - Territoire administratif
 indice_6 : 
   - Chef-lieu
+revue_claude: 2026-12-27
 ---
 
 ![Image de Wilaya](https://upload.wikimedia.org/wikipedia/commons/2/21/Ksar_Beni_Isguen_2.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Dans le système administratif de l'[[Algérie]], quel terme désigne une division territoriale équivalente à un département en [[France]] ?
-
-En [[Tunisie]], quel est le nom donné aux subdivisions administratives qui sont également un type de gouvernorat ?
 
 Quel nom est utilisé pour désigner les subdivisions de niveau provincial dans le système administratif en [[Algérie]], [[Tunisie]] et [[Maroc]] ?
 

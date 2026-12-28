@@ -22,12 +22,14 @@ indice_6 :
   - Marseille
 questions:
  - 2017, quel film tiré d'un roman de Maylis de Kerangal voit des ados plonger d'une falaise à Marseille ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Film français contemporain apprécié mais relativement confidentiel, dont les angles de quiz restent très limités."
 revue_claude: 2026-11-24
 ---
-![Image de Corniche Kennedy](https://upload.wikimedia.org/wikipedia/commons/c/cb/Corniche_Kennedy_006.jpg)
-
+![[Pasted image 20261227163343.png]]
 ###### Questions
 
 Quel film de [[Dominique Cabrera]] adapte le roman homonyme de [[Maylis de Kerangal]] paru en 2008 ?
@@ -45,11 +47,3 @@ L'histoire se déroule à [[Marseille]] et suit un groupe d'adolescents qui pren
 Le film est basé sur un roman écrit par [[Maylis de Kerangal]], publié initialement en 2008, qui porte le même titre. 
 
 [[Lola Creton]], [[Aïssa Maïga]] et [[Alain Demaria]] figurent parmi la distribution principale, offrant des performances qui soulignent les tensions et les rêves des jeunes marseillais.
-
-###### Archives questions
-
-Quel film français suit l'histoire de jeunes désœuvrés et met en vedette les acteurs [[Aïssa Maïga]] et [[Lola Creton]] lors de sa sortie en 2016 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage propose une plongée dans l'adolescence marseillaise où un groupe de jeunes se retrouve sur les falaises pour défier la gravité, et qui a été filmé dans le quartier de [[Corniche Kennedy]] à [[Marseille]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, réalisé par [[Dominique Cabrera]] en 2016, est une adaptation du roman éponyme de [[Maylis de Kerangal]] publié en 2008 ? <!-- cm003 remplacée 2026-11-23 -->

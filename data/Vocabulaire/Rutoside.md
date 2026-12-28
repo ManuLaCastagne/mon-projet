@@ -14,6 +14,7 @@ indice_5 :
   - Capillaroprotecteur
 indice_6 : 
   - Agrumes
+revue_claude: 2026-12-27
 ---
 
 ![Image de Rutoside](https://upload.wikimedia.org/wikipedia/commons/0/09/Rutin_structure.svg)
@@ -22,9 +23,7 @@ indice_6 :
 
 Quel est le flavonoïde présent dans de nombreux fruits qui est associé à des effets bénéfiques pour la santé cardiaque et les vaisseaux sanguins ?
 
-Quel composé antioxydant et anti-inflammatoire est souvent utilisé en complément alimentaire pour renforcer la paroi vasculaire et améliorer la circulation sanguine ?
-
-Quel est le nom de la substance étudiée pour ses propriétés potentiellement protectrices contre certaines maladies chroniques et qui est notamment présent dans le sarrasin et les agrumes ?
+Quel flavonoïde, appelé aussi rutine, abonde dans le sarrasin ?
 
 ###### Description
 

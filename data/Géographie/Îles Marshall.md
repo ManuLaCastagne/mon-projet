@@ -48,11 +48,3 @@ La capitale, [[Majuro]], se présente à la fois comme un centre administratif e
 Fait étonnant, [[Bikini Atoll]], l'une des îles, est tristement célèbre pour avoir été le site d'essais nucléaires américains massifs entre 1946 et 1958, qui ont conduit à l'éviction permanente de sa population. 
 
 En 1986, les [[Îles Marshall]] ont signé le traité de libre association avec les [[États-Unis]], acquérant ainsi leur indépendance après avoir été sous administration américaine depuis la fin de la [[Seconde Guerre mondiale]].
-
-###### Archives questions
-
-Quelle nation insulaire abrite le plus grand atoll du monde, le [[Kwajalein]], connu pour ses essais de missiles militaires ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a été le site de tests nucléaires américains, notamment l'essai [[Castle Bravo]] en 1954, le plus puissant test thermonucléaire jamais effectué par les États-Unis ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays, devenu indépendant en 1990, est formé de cinq îles principales et de 29 atolls dans l'océan [[Pacifique]] central ? <!-- cm003 remplacée 2026-11-23 -->

@@ -18,6 +18,9 @@ indice_5:
   - politique de la grosse bâton
 indice_6:
   - mont Rushmore
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Président américain très connu, associé au progressisme, au Nobel, à la diplomatie, à l’expédition scientifique et à l’attentat de 1912."
 revue_claude: 2026-12-06
@@ -43,11 +46,3 @@ Avant sa présidence, il s'illustre par son engagement dans la [[Guerre hispano-
 Un fait peu connu à propos de [[Theodore Roosevelt]] est qu'il a été le plus jeune président des [[États-Unis]] en prenant ses fonctions à l'âge de 42 ans, un record qu'il détient toujours en ce qui concerne quelqu'un devenant président par succession. 
 
 De plus, en 1906, il a reçu le [[Prix Nobel de la Paix]] pour son rôle de médiateur dans la fin de la [[guerre russo-japonaise]], devenant ainsi le premier Américain à recevoir cette prestigieuse récompense.
-
-###### Archives questions
-
-Quel ancien président américain a participé à une expédition scientifique en [[1914]] au [[Brésil]], où il a cartographié une rivière maintenant appelée [[Rio Roosevelt]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En janvier 1919, quel ancien Président des Etats-Unis, prix Nobel de la paix en 1906, disparaît à l'âge de 60 ans? <!-- cm003 remplacée 2026-11-23 -->
-
-En janvier 1919, quel ancien Président des Etats-Unis, [[prix Nobel de la paix]] en 1906, disparaît à l'âge de 60 ans ? <!-- cm003 archivée 2026-11-23 -->

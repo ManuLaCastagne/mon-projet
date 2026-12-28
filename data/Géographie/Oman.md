@@ -26,17 +26,14 @@ questions:
  - Quel sultanat, situé sur le 20e parallèle nord et occupant la corne orientale de la péninsule d'Arabie, a pour capitale Mascate ?
 culture_g_score: 68
 culture_g_justification: "Pays moyen-oriental important pour sa position stratégique, son histoire maritime, ses enclaves, ses paysages et le détroit d'Ormuz."
+revue_claude: 2026-12-28
 ---
 ![Image de Oman](https://upload.wikimedia.org/wikipedia/commons/0/02/Nizwa_Fort_Detail.JPG)
 
 ![[Carte_Oman.png]]
 ###### Questions
 
-Quel pays du Moyen-Orient possède la ville-état isolée de [[Madha]], entourée totalement par les Émirats arabes unis, un exemple unique d'enclave créée en 1958 ?
-
-Quel pays est bordé par la [[mer d'Arabie]] et possède depuis 2018 une oasis inscrite au patrimoine mondial de l'UNESCO, nommée [[Al-Ahsa]] ?
-
-Quel pays a adopté un modèle de développement centré sur l'écotourisme et la préservation de l'environnement avec des régions comme [[Salalah]] et les montagnes de [[Dhofar]] ?
+À quel pays appartient l'enclave de Madha, entièrement entourée par les [[Émirats arabes unis]] ?
 
 ###### Description
 

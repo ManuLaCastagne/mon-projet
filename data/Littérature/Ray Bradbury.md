@@ -22,6 +22,11 @@ indice_6 :
   - censure
 questions:
  - En 1950, à quel écrivain américain doit-on le recueil de nouvelles "Chroniques Martiennes" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 89
 culture_g_justification: "Auteur incontournable de la science-fiction grâce à Fahrenheit 451, avec de nombreux liens vers la dystopie, l’anticipation et le cinéma."
 revue_claude: 2026-12-20
@@ -43,9 +48,3 @@ Son livre le plus célèbre, "[[Fahrenheit 451]]", publié en 1953, explore un m
 Un fait étonnant à son sujet est que [[Ray Bradbury]] n'a jamais appris à conduire, bien qu'il ait vécu presque toute sa vie aux États-Unis, un pays largement orienté autour de l'automobile. 
 
 Né en 1920 et décédé en 2012, [[Bradbury]] a influencé de nombreux auteurs et a laissé un héritage dural dans la littérature contemporaine.
-
-###### Archives questions
-
-Quel célèbre écrivain, né en 1920 et auteur de la nouvelle « Un coup de tonnerre », est considéré comme un pionnier de l'usage du voyage dans le temps dans la littérature ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de science-fiction a brûlé son propre roman [[Fahrenheit 451]] dans un four à pizza pour tester sa résistance au feu en 1953 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

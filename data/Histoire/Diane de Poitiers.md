@@ -20,6 +20,9 @@ indice_6 :
   - possédait le château d'Anet
 questions:
  - De 19 ans mon cadet, au point d'éclipser sa femme, Catherine de Médicis.  Il s'en passait, des choses, à l'époque, quand même! Ayant poussé le roi à réprimer le protestantisme, je me retire dans mon Château d'Anet en 1559.
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure marquante de la Renaissance française, associée à Henri II, Diane de Poitiers, au château d'Anet et aux rivalités de cour."
 revue_claude: 2026-12-11
@@ -43,9 +46,3 @@ Un fait étonnant à son sujet est sa routine de beauté inhabituelle : pour mai
 [[Diane de Poitiers]] a joué un rôle crucial dans l'art et l'architecture de la Renaissance française, commandant notamment la transformation du célèbre Château de [[Chenonceau]].
 
 Sa stature et son influence furent telles qu'elle réussit à obtenir des terres et des privilèges généralement réservés à des personnes de sang royal, marquant ainsi son empreinte dans l'histoire au-delà de la simple relation amoureuse avec le roi.
-
-###### Archives questions
-
-À qui appartenait le célèbre château d'[[Anet]], construit au milieu du [[XVIe siècle]] et considéré comme un chef-d'œuvre de la [[Renaissance française]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle femme, connue pour sa grande beauté et ses talents politiques, a été une figure de premier plan à la cour de [[François Ier de France]] et a survécu à l'attaque de ses rivaux après sa mort ? <!-- cm003 remplacée 2026-11-23 -->

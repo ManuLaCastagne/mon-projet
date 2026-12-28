@@ -23,6 +23,12 @@ indice_6 :
   - musique et poésie dans ses créations
 questions:
  - Quel danseur et chorégraphe a été directeur de la danse à l'Opéra de Paris de 2014 à 2016?
+nationalite:
+  - "France"
+metier:
+  - "danseur"
+  - "chorégraphe"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Sa direction de la danse à l’Opéra de Paris et son lien avec Black Swan donnent quelques questions, sans importance générale majeure."
 ---

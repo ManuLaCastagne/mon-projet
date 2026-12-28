@@ -22,6 +22,9 @@ indice_6 :
   - La gazza ladra
 questions:
  - En 1817, dans quel opéra de Rossini une servante est-elle injustement accusée d'avoir dérobé un ustensile...
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Opéra de Rossini connu notamment pour son ouverture, avec des liens utiles entre opéra, musique instrumentale et culture italienne."
 revue_claude: 2026-12-19
@@ -45,9 +48,3 @@ Une anecdote fascinante est que cette ouverture est connue pour avoir été util
 L'opéra en lui-même est un opéra semi-sérieux, ce qui était quelque peu nouveau pour [[Rossini]], ce compositeur italien prolifique de la période romantique. 
 
 Un fait étonnant à propos de [[La Pie voleuse]] est que lors de sa première au [[Teatro alla Scala]] de [[Milan]] en 1817, l'œuvre a été accueillie avec un tel enthousiasme que des scènes ont dû être répétées plusieurs fois devant un public en délire, un exploit rare pour l'époque.
-
-###### Archives questions
-
-Quelle œuvre célèbre de [[Gioachino Rossini]], popularisée par son ouverture, partage son titre avec une espèce d'oiseau, bien qu'elle se concentre sur un vol domestique dans une maison française au XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel opéra humoristique de [[Gioachino Rossini]], créé pour la première fois à [[La Scala]] de Milan, explore un cas de vol mal interprété par une servante accusée à tort, tout en évoquant un oiseau dans son titre ? <!-- cm003 remplacée 2026-11-23 -->

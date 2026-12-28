@@ -14,6 +14,7 @@ indice_5 :
   - Ogive
 indice_6 : 
   - Contrebutement
+revue_claude: 2026-12-27
 ---
 
 ![Image de Voussure](https://upload.wikimedia.org/wikipedia/commons/d/dc/D%C3%BClmen%2C_St.-Viktor-Kirche%2C_Eingangsportal_--_2021_--_4504-10.jpg)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quelle est la partie architecturale d'une voûte qui désigne la courbure intérieure entre deux points porteurs dans un bâtiment [[gothique]] ?
-
-Comment appelle-t-on le terme architectural pour décrire le moulage qui relie l'[[intrados]] d'une arcade au sommet des voussures dans les églises [[romanes]] ?
-
-Quel est le nom de la section souvent décorée dans les portails des cathédrales qui est connue pour son relief sculpté sous un arc en plein cintre ?
 
 ###### Description
 

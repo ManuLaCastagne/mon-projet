@@ -17,16 +17,14 @@ questions:
  - Quel petit chien, descendant de l'ancien chien précolombien appelé téchichi, doit son nom à une région du Mexique?
 culture_g_score: 59
 culture_g_justification: "Race de chien très reconnaissable et parfois questionnée, mais d’importance culturelle et de rendement limités."
+revue_claude: 2026-12-27
 ---
-![Image de Chihuahua](https://upload.wikimedia.org/wikipedia/commons/b/be/Bandera_de_Chihuahua_M%C3%A9xico.png)
+![Image de Chihuahua](https://upload.wikimedia.org/wikipedia/commons/b/b4/Chihuahua_lala_caf%C3%A9_claro.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/be/Bandera_de_Chihuahua_M%C3%A9xico.png -->
 
 ###### Questions
 
-Quelle race de chien a été marquée par son ADN comme étant la plus ancienne canine d'[[Amérique]], vivant en [[Mexique]] bien avant la période coloniale ?
-
-Quel animal de compagnie a été favorisé par l'impératrice [[Charlotte]] de [[Mexique]], épouse de [[Maximilien Ier]], dans les années 1860 ?
-
-Quelle race de chien a été reconnue officiellement par l'[[American Kennel Club]] en 1904 comme étant la plus petite du monde ?
+Quelle race de chien d'origine mexicaine est la plus petite du monde ?
 
 ###### Description
 

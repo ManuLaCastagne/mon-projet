@@ -17,6 +17,7 @@ questions:
   - Quelle chauve-souris, pouvant atteindre 2 m, possédant un pelage roux, elle est considérée comme le plus gros mammifère volant ?
 culture_g_score: 40
 culture_g_justification: "Petit requin connu dans certains contextes culinaires et marins, mais largement secondaire en culture générale."
+revue_claude: 2026-12-27
 ---
 ![Image de Roussette](https://upload.wikimedia.org/wikipedia/commons/9/9d/Altesse_savoie.jpg)
 
@@ -25,8 +26,6 @@ culture_g_justification: "Petit requin connu dans certains contextes culinaires 
 Quel animal, connu pour être un mammifère volant trouvé dans les régions tropicales, appartient à la famille des [[Ptéropodidés]] et est souvent appelé "renard volant" ?
 
 Quel type de requin, dont certaines espèces peuvent être observées le long des côtes européennes et qui a une réputation d'inoffensivité envers l'homme, porte un nom commun avec une chauve-souris tropicale ?
-
-Quel genre de poisson, identifié pour la première fois au [[XIXe siècle]], souvent surnommé "requin chat" au [[Royaume-Uni]], est parfois utilisé dans la cuisine anglaise pour faire le "fish and chips" ?
 
 ###### Description
 

@@ -20,6 +20,11 @@ indice_6 :
   - personnalité des années 80 et 90
 questions:
  - Quel animateur, ayant fait ses débuts à la télévision en 1983 en présentant le jeu "Super défi", a ensuite animé "Ciel, mon mardi !"?
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Animateur emblématique des talk-shows français, régulièrement interrogé à travers ses émissions, ses formats et la télévision des années 1990."
 revue_claude: 2026-11-30
@@ -43,11 +48,3 @@ Il a marqué les esprits avec l'émission « Ciel, mon mardi ! » diffusée sur 
 Un fait peu connu est qu'il a aussi battu un record en août 1992, en réunissant environ 17 millions de téléspectateurs pour une émission spéciale de « [[Ciel, mon mardi !]] » consacrée au Capitaine [[Clemens August von Galen]], ce qui reste l'une des meilleures audiences pour un talk-show en France. 
 
 Dechavanne a également contribué au succès d'émissions populaires telles que « [[La Ferme Célébrités]] » et « [[Une famille en or]] ».
-
-###### Archives questions
-
-En quelle année [[Christophe Dechavanne]] a-t-il animé pour la première fois l'émission « [[Ciel, mon mardi !]] » sur [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animateur a créé en 2012 l'application « [[Appy]] », un guide pratique et interactif pour smartphone, qui a été développée par [[Christophe Dechavanne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a présenté en 1998 l'émission innovante « [[Tout le Toutim]] » sur [[France 2]] tout en étant également producteur ? <!-- cm003 remplacée 2026-11-23 -->

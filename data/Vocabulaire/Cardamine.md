@@ -14,17 +14,14 @@ indice_5 :
   - herbacée
 indice_6 : 
   - fleurs blanches
+revue_claude: 2026-12-27
 ---
 
 ![Image de Cardamine](https://upload.wikimedia.org/wikipedia/commons/0/0b/%28MHNT%29-_Cardamine_flexuosa_inflorescence.jpg)
 
 ###### Questions
 
-Quel est le nom générique des plantes de la famille des Brassicaceae, souvent rencontrées dans les milieux humides et utilisés en herbier par [[Jean-Jacques Rousseau]] ?
-
-Quel genre de plante était au cœur de la discorde entre [[Carl von Linné]] et [[Johan Frederik Gronovius]] à propos de sa classification ?
-
-Quelle plante, parfois surnommée "[[cresson des prés]]", est célèbre pour ses fleurs violettes ou blanches, et pousse fréquemment dans les prairies humides d[['Europe]] ?
+Quelle plante, parfois surnommée « cresson des prés », porte des fleurs mauves ou blanches dans les prairies humides d'Europe ?
 
 ###### Description
 

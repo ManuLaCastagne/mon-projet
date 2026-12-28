@@ -22,6 +22,12 @@ indice_6 :
   - chanteur britannique
 questions:
  - En 2015, quel chanteur britannique connaît le succès en interprétant en duo avec Mylène Farmer une nouvelle version du titre "Stolen car"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "bassiste"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Sting est une figure internationale incontournable, exploitable par The Police, sa carrière solo, ses tubes et ses engagements culturels."
 revue_claude: 2026-12-09
@@ -45,9 +51,3 @@ Il a acquis une renommée internationale en tant que chanteur et bassiste du gro
 En 1987, [[Sting]] devient le premier et le seul musicien à recevoir simultanément un Brit Award, un [[Grammy Award]], et un [[Golden Globe]] pour des projets distincts. 
 
 Fait étonnant, [[Sting]], également fervent défenseur de l'environnement, a créé la [[Rainforest Foundation]] en 1989 avec sa femme [[Trudie Styler]], pour protéger les forêts tropicales et leurs habitants autochtones.
-
-###### Archives questions
-
-Quel chanteur et compositeur a remporté un [[Grammy Award]] en 1987 pour la chanson «[[Bring On the Night]]», développant ainsi son image de figure emblématique de la fusion entre le rock et le jazz ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel artiste, né sous le nom de [[Gordon Matthew Thomas Sumner]] et titulaire d'un doctorat honorifique en musique de l’université de [[Northumbria]] en 1992, est devenu célèbre sous un autre pseudonyme inspiré par un pull à rayures qu'il portait souvent ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

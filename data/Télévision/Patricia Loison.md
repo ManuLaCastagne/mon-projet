@@ -20,6 +20,12 @@ indice_6 :
   - carrière internationale
 questions:
  - Quelle journaliste de télévision, ayant animé l'émission "Faut pas rêver" sur France 3, présente le journal du soir sur la chaîne France Info?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "présentatrice"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Journaliste ayant occupé plusieurs postes visibles sur France Télévisions, mais avec une notoriété et une fréquence de quiz limitées."
 revue_claude: 2026-12-22
@@ -41,11 +47,3 @@ Quelle journaliste présente « Un jour dans le monde » sur i>Télé de 2005 à
 Un fait étonnant à propos de [[Patricia Loison]] est qu'elle a effectué la première partie de sa carrière au Japon, travaillant pour [[NHK]], l'un des plus grands réseaux de télévision japonais, une expérience rare pour une journaliste française. 
 
 En 2020, elle intègre l'équipe de l'émission "[[Envoyé Spécial|Envoyé spécial]]" sur [[France 2]], continuant ainsi sa carrière dans le journalisme d'investigation.
-
-###### Archives questions
-
-Quel est le nom de la journaliste qui a animé l'émission "[[Le Soir 3]]" sur [[France 3]] de [[2011]] à [[2016]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été la correspondante en [[Asie du Sud-Est]] pour [[France Télévisions]] en [[2001]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la présentatrice qui a coanimé le magazine "[[Envoyé spécial]]" avec [[Guilaine Chenu]] et [[Françoise Joly]] en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->

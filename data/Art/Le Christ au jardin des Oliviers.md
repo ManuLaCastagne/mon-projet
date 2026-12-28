@@ -42,11 +42,3 @@ Le tableau de [[Paul Gauguin]], peint en 1889, est particulièrement remarquable
 Un fait étonnant est que la représentation de [[Giovanni Bellini]], réalisée entre 1459 et 1465, est l'une des premières œuvres de l'art occidental à inclure un paysage réaliste en arrière-plan, influençant ainsi les générations suivantes d'artistes de la Renaissance.
 
 Lors de divers quiz de culture générale, on pourrait demander quel peintre post-impressionniste a revisité "Le Christ au jardin des Oliviers" en 1889, ce qui constitue un rappel de la grande variété de styles à travers lesquels cette scène a été immortalisée.
-
-###### Archives questions
-
-Comment s'appelle la toile de [[Paul Gauguin]] qui réinterprète une scène du [[Nouveau Testament]] décrivant un moment crucial de la Passion du Christ, avec une combinaison de couleurs vibrantes et de simplicité stylisée, exposée pour la première fois en 1889 ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel célèbre tableau du peintre [[Paul Gauguin]], réalisé en 1889, représente [[Jésus]] en prière accompagné d'anges, illustrant une scène de la [[Bibel]] dans un style coloré et symboliste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre d'art, peinte par [[Paul Gauguin]] lors de son séjour en [[Bretagne]] à [[Pont-Aven]], présente une interprétation audacieuse et personnelle de la scène biblique où [[Jésus]] prie avant sa crucifixion ? <!-- cm003 remplacée 2026-11-23 -->

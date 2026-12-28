@@ -23,16 +23,14 @@ questions:
   - Quelle plante de bord d'étang, pourvue d'un épi de fleur terminal, est notamment représentée par le phragmite et la massette?
 culture_g_score: 63
 culture_g_justification: "Le roseau ouvre des liens avec les zones humides, les matériaux, l'Égypte ancienne et la Bible, malgré certaines confusions avec le papyrus."
+revue_claude: 2026-12-28
 ---
-![Image de Roseau](https://upload.wikimedia.org/wikipedia/commons/e/ec/Roseau%2C_Minnesota_%28circa_1900%29.jpg)
+![Image de Roseau](https://upload.wikimedia.org/wikipedia/commons/1/1e/D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Heubach_--_2019_--_3260.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ec/Roseau%2C_Minnesota_%28circa_1900%29.jpg -->
 
 ###### Questions
 
 Quelle plante de bord d'étang, pourvue d'un épi de fleur terminal, est notamment représentée par le [[phragmite]] et la massette ?
-
-Quelle plante aquatique, très commune dans les zones humides, est célèbre pour avoir été utilisée par [[Moïse]] selon le récit biblique lorsque sa mère l'a placé dans une corbeille pour l'éloigner de [[Pharaon]] vers 1400 avant J.-C. ?
-
-Quel végétal, également utilisé dans la fabrication du papier dans l'[[Égypte antique]] vers 3000 avant J.-C., est souvent associé aux images de paysages tropicaux et aux zones marécageuses ? <!-- score: 4 -->
 
 ###### Description
 

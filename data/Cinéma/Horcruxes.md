@@ -39,11 +39,3 @@ Quels objets magiques sont, selon les recherches d'[[Hermione Granger]], « l'ex
 ###### Description
 
 Les [[Horcruxes]] sont des éléments essentiels de l'univers cinématographique des [[Harry Potter]]. Introduits pour la première fois dans le film "[[Harry Potter et le Prince de Sang-Mêlé]]" sorti en 2009, ils renferment des fragments de l'âme du sorcier noir [[Lord Voldemort]], le rendant quasiment immortel. Au total, il existe sept horcruxes, chacun étant essentiel à l'histoire finale de [[Harry Potter et les Reliques de la Mort]] dont la première partie est sortie en 2010 et la deuxième en 2011. Ces objets se distinguent par leur variété, allant du journal intime de [[Tom Riddle]] à la coupe de [[Helga Poufsouffle]], chaque horcruxe étant particulièrement difficile à détruire.
-
-###### Archives questions
-
-Quels objets [[Lord Voldemort]] a-t-il utilisés pour obtenir l'immortalité dans l'univers cinématographique de [[Harry Potter]], tels que décrits pour la première fois en détail dans le film [[Harry Potter et le Prince de Sang-Mêlé]] sorti en 2009 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Selon l'adaptation cinématographique de [[Harry Potter et les Reliques de la Mort]], sortie en deux parties en 2010 et 2011, quelles créations permettent à un sorcier de dissimuler des parties de son âme, assurant ainsi son retour à la vie même après la mort apparente ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans la saga cinématographique [[Harry Potter]], quels artefacts maléfiques ont pour fonction de fragmenter l'âme de leur créateur, tel que révélé par [[J.K. Rowling]] lors d'une interview en 2007 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -17,6 +17,7 @@ questions:
  - Quel mammifère marsupial, ressemblant au renard ou à la sarigue est également appelé opossum d'Australie?
 culture_g_score: 32
 culture_g_justification: "Marsupial australien peu connu, surtout pertinent dans des questions spécialisées sur la faune d’Océanie."
+revue_claude: 2026-12-27
 ---
 ![Image de Phalanger](https://upload.wikimedia.org/wikipedia/commons/f/f6/Ground_Cuscus_cotswoldwildlifepark.jpg)
 
@@ -24,7 +25,7 @@ culture_g_justification: "Marsupial australien peu connu, surtout pertinent dans
 
 Quel animal, faisant partie des marsupiaux d'Australie et de Nouvelle-Guinée, est célèbre pour son mode de vie arboricole et son comportement nocturne, semblable à celui d'un [[opossum]]?
 
-Quel est le nom du marsupial qui a été introduit accidentellement dans certaines régions de [[Nouvelle-Zélande]] en 1837 et qui y est maintenant considéré comme une espèce invasive?
+Quel marsupial australien, introduit en Nouvelle-Zélande en 1837 pour sa fourrure, y est devenu une espèce invasive ?
 
 Quel animal, membre de la famille des [[Pseudocheiridae]], utilise sa queue préhensile pour s'agripper aux branches et assurer sa stabilité lors de ses déplacements dans les forêts d'[[Australie]] et de [[Nouvelle-Guinée]]?
 

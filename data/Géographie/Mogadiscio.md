@@ -22,19 +22,19 @@ indice_5 :
   - Climat tropical semi-aride
 indice_6 : 
   - Site historique de la Mosquée Fakr ad-Din
+pays:
+  - "Somalie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitale africaine surtout retenue pour la guerre civile somalienne et l’opération Restore Hope."
+revue_claude: 2026-12-28
 ---
 ![Image de Mogadiscio](https://upload.wikimedia.org/wikipedia/commons/c/c8/Mogadishu.png)
 
 ![[Carte_Mogadiscio.png]]
 ###### Questions
 
-Dans quelle ville [[somalienne]] se trouvait la plus grande base de l'[[Histoire/ONU]] en Afrique de l'Est jusqu'à son retrait en 1995 ?
-
-Quelle ville a vu naître l'auteur de l'hymne national somalien en 1959, connu sous le nom de "Soomaaliyeey toosoo" ? <!-- score: 7 -->
-
-Dans quelle capitale [[africaine]] a eu lieu l'opération militaire américaine [[Restaurer l'espoir]] en 1993 ?
+Quelle est la capitale de la [[Somalie]], port de l'océan Indien ?
 
 ###### Description
 

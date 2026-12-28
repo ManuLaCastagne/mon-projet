@@ -39,9 +39,3 @@ Quel groupe a remporté le [[Grammy Award]] de la meilleure performance pop par 
 Un fait étonnant est que leur single "[[Don't Speak]]" a passé 16 semaines consécutives à la première place du [[Billboard Hot 100 Airplay]] chart en 1996, établissant un record pour la période à l'époque.
 
 La chanteuse principale, [[Gwen Stefani]], a ensuite poursuivi une carrière solo couronnée de succès, tout en retournant souvent collaborer avec le groupe pour des tournées et des albums.
-
-###### Archives questions
-
-Quel est le nom du groupe formé en [[1986]] à [[Anaheim]], en [[Géographie/Californie]], connu pour ses hits comme "Don't Speak" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a sorti l'album Tragic Kingdom en [[1995]] qui a propulsé [[Gwen Stefani]] sur le devant de la scène musicale ? <!-- cm003 remplacée 2026-11-23 -->

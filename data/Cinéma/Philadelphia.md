@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 77
 culture_g_justification: "Film marquant sur le sida et les discriminations, porté par Tom Hanks et les Oscars, avec une forte portée historique et sociale."
 creation: cm033
-revue_claude: 2026-12-09
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

@@ -45,9 +45,3 @@ Il est particulièrement célèbre pour avoir remporté le [[Prix Goncourt]] en 
 Fait étonnant, Tahar Ben Jelloun a commencé sa carrière en tant que professeur de philosophie à [[Tétouan]] et [[Casablanca]] avant de se tourner vers la littérature. 
 
 En 1966, il a été contraint de quitter l'enseignement à cause de la politique marocaine de l'époque et s'est exilé à [[Paris]], où il s'est finalement imposé comme l'un des auteurs francophones les plus influents de sa génération.
-
-###### Archives questions
-
-Quel auteur, né en 1944 à [[Fès]], est notamment connu pour ses œuvres traitant de l'identité, de la culturalité et de l'immigration ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a été élu membre de l'[[Académie Goncourt]] en 2008, devenant ainsi le premier membre d'origine maghrébine à rejoindre cette institution ? <!-- cm003 remplacée 2026-11-23 -->

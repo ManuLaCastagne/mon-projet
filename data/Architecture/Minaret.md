@@ -25,16 +25,13 @@ questions:
  - Inspiré de constructions locales ayant précédé l'époque islamique et qui servait de tour de guet, désigné par un mot arabe.
 culture_g_score: 68
 culture_g_justification: "Le minaret est un repère architectural et religieux transversal, régulièrement utilisé pour interroger l’islam et les mosquées."
+revue_claude: 2026-12-27
 ---
 ![Image de Minaret](https://upload.wikimedia.org/wikipedia/commons/6/67/View_from_Mardin_to_the_Mesopotamian_plains.jpg)
 
 ###### Questions
 
-Quel élément architectural, typique des mosquées, a vu sa première apparition en [[Damas]] en [[705]] sous le règne du calife [[Al-Walid I]] ?  
-
 Quel symbole architectural est souvent associé à la diffusion de l'appel à la prière dans les sociétés musulmanes et a acquis son style distinctif avec le développement des mosquées pendant la période du [[califat abbasside]] ?  
-
-Quel type de tour fut construit pour la première fois en [[Istanbul]] en 1453, à la [[mosquée Ayasofya]], marquant un symbole de la transformation de l'architecture byzantine en architecture islamique ?
 
 ###### Description
 

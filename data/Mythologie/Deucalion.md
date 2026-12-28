@@ -20,6 +20,7 @@ questions:
  - Quel héros grec est, avec sa femme Pyrrha, le seul survivant d'un déluge déclenché par Zeus?
 culture_g_score: 60
 culture_g_justification: "Équivalent grec de Noé dans un mythe classique du déluge, mais moins souvent interrogé que les héros olympiens."
+revue_claude: 2026-12-27
 ---
 ![Image de Deucalion](https://upload.wikimedia.org/wikipedia/commons/d/d0/Peter_Paul_Rubens_-_Deucalion_and_Pyrrha%2C_1636.jpg)
 
@@ -28,8 +29,6 @@ culture_g_justification: "Équivalent grec de Noé dans un mythe classique du d�
 Dans la [[mythologie grecque]], quel personnage survécut au déluge, envoyé par [[Zeus]] pour punir l'humanité, en construisant une arche ? <!-- score: 4 -->
 
 Quel roi grec, époux de [[Pyrrha]], fut chargé avec elle de repeupler la Terre après la grande inondation mythique en jetant des pierres derrière eux ?
-
-Quel fils de [[Prométhée]], devenu roi des [[Grecs]], est associé à une légende analogue à celle de [[Noé]] selon les traditions anciennes de [[Thessalie]] datant de la période hellénistique ?
 
 ###### Description
 

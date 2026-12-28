@@ -15,16 +15,13 @@ indice_6 :
   - Symbole de la biodiversité amazonienne
 culture_g_score: 20
 culture_g_justification: "Genre de primate amazonien très spécialisé et difficilement mobilisable hors de questions zoologiques précises."
+revue_claude: 2026-12-27
 ---
 ![Image de Saki](https://upload.wikimedia.org/wikipedia/commons/3/3f/H%C3%A9ctor_Hugh_Munro.png)
 
 ###### Questions
 
-Quel genre de primate sud-américain a été découvert pour la première fois par le naturaliste français [[Alexander von Humboldt]] en [[1812]], connu pour son pelage épais et ses longs poils sur la queue? 
-
-Quel mammifère arboricole, découvert principalement dans les forêts tropicales d'[[Amazonie]] et de [[Guyane]], est célèbre pour ses vocalisations puissantes et sa capacité inhabituelle à se suspendre dans les arbres?
-
-Quel est le nom du primate qui a été étudié par le primatologue américain [[Russell Mittermeier]] au début des années [[1980]], notamment reconnu pour ses variations de couleurs et de tailles au sein de son espèce? <!-- score: 4 -->
+Quel singe d'Amérique du Sud au pelage épais et à la longue queue touffue appartient au genre ''Pithecia'' ?
 
 ###### Description
 

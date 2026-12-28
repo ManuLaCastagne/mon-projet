@@ -18,8 +18,14 @@ indice_5 :
   - séparation de l'Église catholique
 indice_6 : 
   - dynastie Tudor
+nationalite:
+  - "Angleterre"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Roi anglais incontournable, associé à ses six épouses, la Réforme anglicane, Thomas More, la dissolution des monastères et Élisabeth Ire."
+revue_claude: 2026-12-28
 ---
 ![Image de Henri VIII](https://upload.wikimedia.org/wikipedia/commons/c/c7/Hans_Holbein%2C_the_Younger%2C_Around_1497-1543_-_Portrait_of_Henry_VIII_of_England_-_Google_Art_Project.jpg)
 
@@ -40,3 +46,5 @@ Un fait étonnant est que [[Henri VIII]] avait un talent pour la musique et a co
 Il est né le 28 juin 1491 et est monté sur le trône à l'âge de 18 ans après la mort de son père, [[Henri VII]]. 
 
 Le règne de [[Henri VIII]] est marqué par des changements radicaux qui ont profondément transformé la structure religieuse, politique et sociale de l'Angleterre.
+
+Sa deuxième épouse, [[Anne Boleyn]], reine consort de 1533 à 1536, lui donne le 7 septembre 1533 une fille, la future [[Elisabeth Ire|Élisabeth Ire]]. Accusée d'adultère, d'inceste et de haute trahison, Anne Boleyn est décapitée à la [[tour de Londres]] le 19 mai 1536 ; Henri VIII fait exécuter une autre de ses épouses, [[Catherine Howard]]. <!-- cm043 enrichissement 2026-12-28 -->

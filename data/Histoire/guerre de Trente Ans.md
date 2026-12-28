@@ -7,19 +7,20 @@ tags:
 debut: 1618
 fin: 1648
 indice_1 : 
-  - 1618 à 1648
-indice_2 : 
   - conflit religieux et politique en Europe
+indice_2 : 
+  - implications pour la France et la Suède
 indice_3 : 
   - Saint Empire romain germanique
 indice_4 : 
-  - paix de Westphalie
-indice_5 : 
   - dévastation de l'Allemagne
+indice_5 : 
+  - paix de Westphalie
 indice_6 : 
-  - implications pour la France et la Suède
+  - 1618 à 1648
 culture_g_score: 87
 culture_g_justification: "Conflit européen majeur reliant religion, rivalités dynastiques, dévastation démographique et traités de Westphalie."
+revue_claude: 2026-12-24
 ---
 
 

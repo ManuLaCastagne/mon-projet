@@ -20,6 +20,11 @@ indice_5 :
   - acteur américain
 indice_6 : 
   - environnementaliste
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Star mondiale offrant de très nombreux angles sur Titanic, Scorsese, les Oscars, Hollywood, ses réalisateurs et sa filmographie."
 revue_claude: 2026-11-23
@@ -43,11 +48,3 @@ Acteur fétiche du réalisateur [[Martin Scorsese]], il a collaboré avec lui su
 Un fait étonnant à propos de [[DiCaprio]] est qu'il a été nommé six fois pour l'Oscar avant de finalement remporter sa première statuette en 2016 pour "[[The Revenant]]", un film où il a bravé des conditions de tournage extrêmes. 
 
 En plus d'être une star du cinéma, [[DiCaprio]] est également un ardent défenseur de l'environnement et a créé en 1998 la [[Leonardo DiCaprio Foundation]] pour soutenir divers projets écologiques.
-
-###### Archives questions
-
-Dans quel film de [[James Cameron]], sorti en 1997, [[Leonardo DiCaprio]] interprète-t-il le personnage de [[Jack Dawson]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2016, [[Leonardo DiCaprio]] a remporté son premier [[Oscar]] du meilleur acteur pour quel film dirigé par [[Alejandro González Iñárritu]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2013, quel film réalisé par [[Martin Scorsese]] met en vedette [[Leonardo DiCaprio]] dans le rôle de [[Jordan Belfort]], un courtier de la [[Bourse]] controversé ? <!-- cm003 remplacée 2026-11-23 -->

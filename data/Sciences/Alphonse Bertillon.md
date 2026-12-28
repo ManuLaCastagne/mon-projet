@@ -20,18 +20,21 @@ indice_6 :
   - Photographie judiciaire
 questions:
  - En 1879, quel scientifique français crée un système d'identification des criminels par leurs mensurations, connu sous le nom de bertillonnage?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pionnier de l’identification judiciaire, utile pour des questions sur la police scientifique, l’anthropométrie et les débuts de la criminalistique."
+revue_claude: 2026-12-27
 ---
-![Image de Alphonse Bertillon](https://upload.wikimedia.org/wikipedia/commons/4/40/Bertillon%2C_Alphonse%2C_fiche_anthropom%C3%A9trique_recto-verso.jpg)
+![Image de Alphonse Bertillon](https://upload.wikimedia.org/wikipedia/commons/f/f5/Alphonse_Bertillon2.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/40/Bertillon%2C_Alphonse%2C_fiche_anthropom%C3%A9trique_recto-verso.jpg -->
 
 ###### Questions
 
 Quel est le nom du criminologue français, né en [[1853]] à Paris, connu pour avoir inventé l'anthropométrie judiciaire, une méthode d'identification fondée sur des mesures corporelles précises ?
 
-Qui est l'innovateur à l'origine de l'introduction de la photographie du visage à des fins d'identification en [[1888]], technique appelée par la suite le portrait-robot ?
-
-Comment s'appelle l'expert scientifique qui a développé le système de classification des empreintes digitales pour l'identification des criminels, améliorant ainsi le travail de la police judiciaire à la fin du [[XIXe siècle]] ?
+Quel criminologue français a inventé le « portrait parlé », description codifiée des traits du visage ?
 
 ###### Description
 

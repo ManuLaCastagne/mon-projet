@@ -38,11 +38,3 @@ Originaire des régions de [[Frise]] aux [[Pays-Bas]], elle est réputée pour s
 Les vaches Frisonnes, avec leur robe noire et blanche, sont souvent associées à une image idyllique des paysages ruraux européens et ont même une renommée dans des dessins animés et ouvrages pour enfants.
 
 Fait étonnant : une vache [[Frisonne]] peut produire entre 6 000 et 10 000 litres de lait par an, soit plus que ce que toute autre race de vache ne peut produire annuellement, un sujet souvent abordé dans des quiz télévisés.
-
-###### Archives questions
-
-Quelle race de [[chevaux]] est notamment représentée dans le film de [[Disney]] "L'Etalon noir" sorti en [[1979]], célèbre pour ses performances impressionnantes et son pelage noir brillant? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel type de [[cheval]] de trait, originaire de la région de [[Frise]] aux [[Pays-Bas]], est réputé pour sa puissance et est souvent employé dans les cérémonies équestres et les spectacles? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la race de [[chevaux]] d'origine [[néerlandaise]] connue pour son allure majestueuse et son élégance, souvent utilisée dans les disciplines de dressage? <!-- cm003 remplacée 2026-11-23 -->

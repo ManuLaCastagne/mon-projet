@@ -35,11 +35,3 @@ Un fait étonnant concernant l'[[Église protestante]] est que c'est dans cette 
 Un autre aspect peu connu est que [[Jean Calvin]], une figure clé du protestantisme, bien que né à [[Noyon]], en [[France]], a eu un impact mondial en systématisant la théologie réformée à [[Genève]], surnommée plus tard la "Rome protestante". 
 
 Enfin, en 1559, l’[[Église protestante]] établit le tout premier synode national en [[France]], créant ainsi une structure et une organisation distinctes pour ce mouvement religieux qui allait influencer de nombreuses cultures et pays jusqu'à nos jours.
-
-###### Archives questions
-
-Quel mouvement religieux a été initié lors de la [[Réforme protestante]] entamée par [[Martin Luther]] en [[1517]]? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel courant chrétien est né d'une rupture avec l'[[Église catholique]] lors du [[XVIe siècle]]? <!-- cm003 archivée 2026-11-23 -->
-
-Quel groupe religieux a été l'un des principaux acteurs du développement de la musique classique en influençant des compositeurs comme [[Johann Sebastian Bach]]? <!-- cm003 archivée 2026-11-23 -->

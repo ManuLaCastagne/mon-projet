@@ -20,6 +20,7 @@ questions:
  - Dans la [[mythologie grecque]], de quel pelage merveilleux d'un bélier ailé Jason doit-il s'emparer en Colchide ?
 culture_g_score: 80
 culture_g_justification: "La Toison d'or est un objet mythique incontournable lié à Jason, aux Argonautes, à Médée, à la Colchide et à une grande quête héroïque."
+revue_claude: 2026-12-27
 ---
 ![Image de Toison d'or](https://upload.wikimedia.org/wikipedia/commons/b/be/Reynoutria_japonica_%E2%80%93_Luxembourg_City_Toison_d%27Or_2018.jpg)
 
@@ -27,9 +28,7 @@ culture_g_justification: "La Toison d'or est un objet mythique incontournable li
 
 Quel était l'objet mythique que [[Jason]] et les [[Argonautes]] recherchaient dans la [[mythologie grecque]]? 
 
-Quel était le trésor gardé par un dragon auquel toute une expédition menée par [[Jason]] était dédiée dans le mythe autour de 1300 avant notre ère?
-
-Comment appelle-t-on le bien largement convoité par le roi [[Aiétès]] de [[Colchide]], qui a joué un rôle central dans les aventures de [[Jason]] vers 1400 avant notre ère selon certaines traditions antiques?
+Quel trésor gardé par un dragon fut le but de l'expédition des Argonautes menée par Jason ?
 
 ###### Description
 

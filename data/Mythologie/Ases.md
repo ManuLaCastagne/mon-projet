@@ -20,12 +20,13 @@ questions:
  - Quel groupe de dieux de la mythologie scandinave séjournant dans l'Asgardr, constitue une communauté dont Odin est le chef ?
 culture_g_score: 60
 culture_g_justification: "Terme structurant de la mythologie nordique, utile pour distinguer les Ases des Vanes et identifier plusieurs dieux majeurs."
+revue_claude: 2026-12-27
 ---
 ![Image de Ases](https://upload.wikimedia.org/wikipedia/commons/8/81/Roman_Coin%2C_As_of_Hadrian_%28FindID_622052%29.jpg)
 
 ###### Questions
 
-Dans la mythologie nordique, quel est le terme utilisé pour désigner le groupe principal de divinités comprenant [[Odin]], [[Thor]] et [[Frigg]] ?
+Dans la [[Mythologie nordique|mythologie nordique]], quel est le terme utilisé pour désigner le groupe principal de divinités comprenant [[Odin]], [[Thor]] et [[Frigg]] ?
 
 Quel est le nom du panthéon de dieux nordiques opposé aux [[Vanir]] dans la mythologie scandinave ?
 
@@ -33,7 +34,7 @@ Comment appelle-t-on les divinités résidant à [[Asgard]], dont le destin est 
 
 ###### Description
 
-Les [[Ases]] sont un groupe de dieux issus de la mythologie nordique principalement associés à la guerre et au pouvoir. 
+Les [[Ases]] sont un groupe de dieux issus de la [[Mythologie nordique|mythologie nordique]] principalement associés à la guerre et au pouvoir. 
 
 L'un des faits remarquables à leur sujet est la création du premier homme, [[Ask]], et de la [[première femme]], [[Embla]], par les dieux [[Odin]], [[Vili]] et [[Ve]] à partir de deux troncs d’arbre. 
 

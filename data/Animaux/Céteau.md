@@ -17,16 +17,15 @@ questions:
  - Quelle petite sole allongée triangulaire de Gascogne est aussi appelée "langue d'avocat" ?
 culture_g_score: 23
 culture_g_justification: "Poisson plat régional et peu connu, essentiellement utile pour une question de gastronomie ou de faune du littoral atlantique."
+revue_claude: 2026-12-27
 ---
 ![Image de Céteau](https://upload.wikimedia.org/wikipedia/commons/4/48/Dicologlossa_cuneata.JPG)
 
 ###### Questions
 
-Quel poisson plat est connu pour sa capacité à se camoufler dans le sable et fait partie de la gastronomie locale de [[La Rochelle]] depuis 1850 ?
+Quel petit poisson plat, proche de la sole, est une spécialité de la côte charentaise ?
 
 Quel animal aquatique, souvent moins connu que la [[Sole]], est souvent pêché le long des côtes de l'[[Atlantique]] et particulièrement prisé en [[Charente-Maritime]] ? <!-- score: 4 -->
-
-Quel petit poisson marin, dont la présence est attestée depuis 1873 sur les marchés bretons, est souvent confondu avec le [[Plie]] en raison de sa morphologie similaire ?
 
 ###### Description
 

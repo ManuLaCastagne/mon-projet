@@ -16,17 +16,14 @@ indice_5:
   - influence arabe
 indice_6:
   - faïence émaillée
+revue_claude: 2026-12-27
 ---
 
 ![Image de Azulejo](https://upload.wikimedia.org/wikipedia/commons/5/54/Azulejos%2C_Palacio_da_Pena.jpg)
 
 ###### Questions
 
-Dans quel type particulier de [[céramique]] décorative, apparu au [[Portugal]] au [[XVe siècle]], utilise-t-on des carreaux de faïence qui ont contribué à l'identité visuelle architecturale du pays ?
-
-Quel élément de l'architecture portugaise, se caractérisant par des motifs bleus et blancs, est devenu emblématique dès son utilisation au [[Palais National de Sintra]] au début du [[XVIe siècle]] ?
-
-En 1755, lors de la reconstruction de [[Lisbonne]] après le tremblement de terre, quel art décoratif caractéristique fut massivement intégré dans l'architecture de la ville pour rehausser les façades et intérieurs ?
+Quel nom portent les carreaux de faïence décorés qui ornent de nombreux édifices du Portugal, comme le palais des marquis de Fronteira à [[Lisbonne]] ?
 
 ###### Description
 

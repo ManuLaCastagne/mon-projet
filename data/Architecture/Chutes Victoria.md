@@ -19,8 +19,13 @@ indice_5:
   - Patrimoine mondial de l'UNESCO
 indice_6:
   - Livingston
+pays:
+  - "Zambie"
+  - "Zimbabwe"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Merveille naturelle africaine fréquemment interrogée à travers la géographie, Livingstone, le Zambèze et les records de chutes."
+revue_claude: 2026-12-27
 ---
 ![[Carte_chutes Victoria.png]]
 
@@ -30,7 +35,7 @@ Quelle merveille naturelle, située à la frontière entre la [[Zambie]] et le [
 
 Quel site naturel est connu localement sous le nom de [[Mosi-oa-Tunya]], ce qui signifie "la fumée qui gronde", et mesure environ 1 708 mètres de large ?
 
-Quelle spectaculaire chute d'eau, considérée comme l'une des sept merveilles naturelles du monde et dont le débit moyen atteint 1,088 mètres cubes par seconde pendant la saison des crues, est alimentée par le fleuve [[Zambèze]] ? <!-- score: 6 -->
+Quelle chute d'eau du [[Zambèze]] marque la frontière entre la Zambie et le Zimbabwe ?
 
 ###### Description
 

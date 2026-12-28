@@ -41,9 +41,3 @@ Selon la légende, passer près de [[Charybde]] revenait à risquer d'être engl
 Un fait étonnant est que le passage maritime décrit dans le mythe pourrait être inspiré par le détroit de [[Messine]], situé entre la [[Sicile]] et la [[Calabre]], connu pour ses courants dangereux. 
 
 Bien qu'elles soient souvent mentionnées ensemble, la première référence connue à [[Charybde]] remonte au VIIIe siècle avant J.-C., alors que [[Scylla]] apparaît plus fréquemment dans les récits postérieurs de l'époque hellénistique.
-
-###### Archives questions
-
-Quels sont les dangers, situés de part et d'autre d'un passage maritime important, symbolisant un choix entre deux périls dans la culture gréco-romaine et notamment décrits au [[IVe siècle av. J.-C.]] par [[Apollonios de Rhodes]] dans les [[Argonautiques]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quels sont les deux monstres marins rencontrés par [[Ulysse]] lors de son voyage dans l'[[Odyssée]], œuvre écrite aux alentours du [[VIIIe siècle av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

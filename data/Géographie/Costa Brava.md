@@ -24,6 +24,9 @@ indice_6 :
   - criques
 questions:
  - Quel littoral espagnol s'étend de la frontière française à l'embouchure du Rio Tordera ?
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Littoral touristique espagnol assez connu, surtout interrogé par sa localisation, ses stations balnéaires et son patrimoine méditerranéen."
 revue_claude: 2026-12-18
@@ -48,9 +51,3 @@ Cette destination touristique, dont le nom signifie "Côte Sauvage," est célèb
 Un fait étonnant est que la plage de [[Sant Sebastià]], située dans la ville de [[Llafranc]], est réputée pour être l'une des plages les plus longues de la région avec près de 1,1 kilomètre de longueur, ce qui est rare sur cette côte généralement rocheuse. 
 
 En 1908, un écrivain et journaliste nommé [[Ferrán Agulló]] est crédité d'avoir inventé le terme "Costa Brava," popularisant ainsi cette région qui deviendra par la suite un des lieux de vacances prisés dès les années 1950.
-
-###### Archives questions
-
-Quel endroit, célèbre pour ses villages de pêcheurs et sa culture méditerranéenne, est devenu une destination prisée après la construction du premier hôtel moderne en 1908 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle région côtière, située au nord-est de la [[Catalogne]], a commencé à attirer les premiers touristes internationaux dès les années 1930 ? <!-- cm003 remplacée 2026-11-23 -->

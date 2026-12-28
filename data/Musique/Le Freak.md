@@ -45,11 +45,3 @@ Dans quelle chanson de [[Chic (groupe de musique)|Chic]] le refrain « Fuck Stud
 Incroyablement, [[Le Freak]] détient le record du plus grand nombre de fois où une chanson est revenue à la première place du classement du [[Billboard Hot 100]], ayant atteint cette position trois fois distinctes entre décembre 1978 et janvier 1979. 
 
 En 2004, [[Rolling Stone]] l'a incluse dans sa liste des "500 plus grandes chansons de tous les temps", consolidant ainsi son statut de pierre angulaire de l'ère disco.
-
-###### Archives questions
-
-Quelle chanson de [[Chic]] a été inspirée par une mauvaise expérience vécue par [[Nile Rodgers]] et [[Bernard Edwards]] lorsqu'ils ont été refoulés d'une club en [[Nouvel An]] 1977 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de [[Chic]] sorti en 1978 est devenu le single le plus vendu du groupe, atteignant la première place dans les classements américains ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel morceau de musique de [[Chic]] publié en 1978 a joué un rôle significatif dans la popularisation du mouvement disco et a été certifié disque de platine aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->

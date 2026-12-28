@@ -23,18 +23,24 @@ indice_6 :
   - sculpture impressionniste
 questions:
  - A quel célèbre artiste français doit-on la sculpture en bronze intitulée "Les bourgeois de Calais" ?
+nationalite:
+  - "France"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Sculpteur universellement célèbre, relié au Penseur, à Camille Claudel, à la sculpture moderne et à de nombreuses œuvres emblématiques."
+revue_claude: 2026-12-23
 ---
 ![Image de Auguste Rodin](https://upload.wikimedia.org/wikipedia/commons/a/a6/Eternal_Spring_1884_bronze_by_August_Rodin_%28IMGP2712a%29.jpg)
 
 ###### Questions
 
-Quel sculpteur français, né en 1840, est célèbre pour avoir créé "[[Le Penseur]]", une œuvre initialement conçue pour sa grande commande intitulée "[[La Porte de l'Enfer]]" ?
+Quel sculpteur français, né à Paris en 1840, réalise « [[Le Penseur]] » en 1882 ?
 
-Quel artiste a eu sa première exposition publique à l'âge de [[37 ans]] à [[Bruxelles]], après des années de rejet par l'[[École des Beaux-Arts de Paris]] ?
+Quel sculpteur expose en 1877, à 37 ans, « [[L'Âge d'airain]] », qu'on l'accuse d'avoir moulé sur le vif ?
 
-Quel sculpteur, souvent en partenariat avec [[Camille Claudel]], a été au centre d'une controverse en 1889 concernant l'authenticité de ses méthodes artistiques, notamment le recours au modèle vivant ?
+Quel sculpteur échoue trois fois de suite à l'épreuve de sculpture du concours d'entrée de l'[[École nationale supérieure des beaux-arts|École des beaux-arts]] ?
 
 ###### Description
 

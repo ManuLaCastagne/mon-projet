@@ -39,11 +39,3 @@ Inaugurée en 1248, cette somptueuse chapelle gothique était destinée à abrit
 Un fait étonnant peu connu est que la Sainte-Chapelle, avec ses 1 113 magnifiques vitraux, détient l'un des plus vastes ensembles de vitraux contemporains du monde, représentant 6 458 scènes bibliques et surtout, elle fut en six ans. 
 
 Saviez-vous que seule la Sainte-Chapelle a pu rivaliser en temps de construction rapide avec d'autres églises de cette envergure à cette époque ?
-
-###### Archives questions
-
-Quelle chapelle gothique située sur l'Île de la Cité à [[Paris]], édifiée en 1248, est célèbre pour ses vitraux exceptionnels représentant des scènes bibliques? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle construction ordonnée par le roi [[Louis IX]] pour abriter des reliques chrétiennes telles que la [[Couronne d'épines]] fut achevée au milieu du XIIIe siècle? <!-- cm003 archivée 2026-11-23 -->
-
-Quel monument architectural est un exemple parfait de l'architecture rayonnante caractéristique de la période gothique, construit pour conserver les reliques de la [[Passion du Christ]]? <!-- cm003 archivée 2026-11-23 -->

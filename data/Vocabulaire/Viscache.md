@@ -14,8 +14,8 @@ indice_5 :
   - Lagidium
 indice_6 : 
   - Chincha
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Viscache](https://upload.wikimedia.org/wikipedia/commons/4/42/Vizcacha_in_the_Atacama.jpg)
 
@@ -24,8 +24,6 @@ indice_6 :
 Quel est le nom du petit rongeur d'Amérique du Sud qui ressemble à un lapin avec une longue queue, souvent associé aux Andes et membre de la famille des [[Chinchillidae]] ? <!-- score: 4 -->
 
 Quel animal sud-américain, souvent confondu avec le [[Chinchilla]], est connu pour ses capacités à bondir sur les rochers des montagnes ?
-
-Comment s'appelle le rongeur andin qui joue un rôle important dans les écosystèmes de haute altitude, en servant de proie pour des prédateurs tels que le [[Condor]] ?
 
 ###### Description
 

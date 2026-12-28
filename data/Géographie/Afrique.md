@@ -26,17 +26,18 @@ questions:
  - En 1980, sur quel continent Bob Marley a-t-il accompli son rêve d'y donner un concert ?
 culture_g_score: 92
 culture_g_justification: "Continent incontournable ouvrant sur la géographie, l'histoire humaine, les civilisations, la politique, les ressources et la culture."
+revue_claude: 2026-12-27
 ---
 ![Image de Afrique](https://upload.wikimedia.org/wikipedia/commons/c/c5/Morocco_Africa_Flickr_Rosino_December_2005_84514010_edited_by_Buchling.jpg)
 
 ![[Carte_Afrique.png]]
 ###### Questions
 
-Quel est le continent qui abrite le désert le plus grand au monde, le [[Sahara]], qui s'étend sur environ 9.2 millions de kilomètres carrés?
+Sur quel continent s'étend le [[Sahara]], le plus grand désert chaud du monde ?
 
 Sur quel continent se trouve le [[mont Kilimandjaro]], le plus haut sommet isolé du monde, culminant à 5 895 mètres d'altitude?
 
-Quel est le continent où a été découvert en 1974 le plus ancien fossile d'[[Australopithecus afarensis]], connu sous le nom de [[Lucy]], datant d'environ 3,2 millions d'années?
+Sur quel continent a été découvert en 1974 le squelette d'[[Australopithecus afarensis]] surnommé [[Lucy]] ?
 
 ###### Description
 

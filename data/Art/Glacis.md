@@ -25,16 +25,17 @@ questions:
  - En art, quelle préparation peu chargée en pigments, destinée à harmoniser les teintes d'un tableau doit son nom à son aspect évoquant la glace?
 culture_g_score: 64
 culture_g_justification: "Le glacis est une technique picturale réutilisable dans des questions sur la Renaissance, l’huile, la lumière et des peintres célèbres."
+revue_claude: 2026-12-23
 ---
 ![Image de Glacis](https://upload.wikimedia.org/wikipedia/commons/c/c2/Glacis.png)
 
 ###### Questions
 
-Dans quelle technique artistique, popularisée au [[XVe siècle]], les artistes appliquaient-ils de fines couches transparentes de peinture pour créer des effets de luminosité et des transitions de couleurs subtiles? <!-- score: 8 -->
+Quelle technique de la peinture à l'huile consiste à poser, sur une couche déjà sèche, une fine couche colorée transparente et lisse ?
 
-Quel procédé est utilisé par des artistes comme [[Hans Holbein le Jeune]] pour donner de la profondeur et une texture douce aux portraits de la [[Renaissance]] en superposant des couches transparentes?
+Quelle technique picturale, à distinguer de la « vélature », superpose des couches transparentes qui agissent comme un filtre optique et produisent un effet de profondeur ?
 
-Quel terme désigne la méthode utilisée par [[Léonard de Vinci]], notamment dans la peinture ''[[La Cène]]'' de 1495-1498, pour obtenir une fusion délicate des tons et une transition sans couture dans les peintures à l'huile?
+Quelle technique [[Léonard de Vinci]] superpose-t-il aux vélatures pour en tirer son modelé et son sfumato ?
 
 ###### Description
 

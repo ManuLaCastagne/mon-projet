@@ -43,7 +43,3 @@ Les acteurs principaux, [[Leonardo DiCaprio]] et [[Kate Winslet]], ont vu leur c
 Un fait étonnant est que [[Titanic]] a détenu le record du box-office mondial pendant plus d'une décennie, rapportant environ 2,19 milliards de dollars avant d'être détrôné par un autre film de [[James Cameron]], [[Avatar]], en 2009. 
 
 De plus, [[Titanic]] a remporté 11 [[Oscars]] en 1998, égalant ainsi le record du plus grand nombre de récompenses remportées par un film, partagé avec [[Ben-Hur]] et plus tard, par [[Le Seigneur des Anneaux : Le Retour du Roi]].
-
-###### Archives questions
-
-Quel film a été à l'époque le plus cher jamais réalisé avec un budget de production de 200 millions de dollars et est devenu le plus grand succès mondial au box-office jusqu'à ce qu'il soit dépassé par [[Avatar]] en 2010 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

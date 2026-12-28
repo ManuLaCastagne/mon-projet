@@ -17,6 +17,7 @@ questions:
  - Quel oiseau échassier, voisin de la poule d'eau est également appelé judelle ou macroule?
 culture_g_score: 40
 culture_g_justification: "La foulque est un oiseau aquatique reconnaissable mais peu célèbre, généralement limité aux questions d'ornithologie."
+revue_claude: 2026-12-27
 ---
 ![Image de Foulque](https://upload.wikimedia.org/wikipedia/commons/a/a3/Fulko4Anjou.jpg)
 
@@ -24,9 +25,7 @@ culture_g_justification: "La foulque est un oiseau aquatique reconnaissable mais
 
 Quel est le nom de l'oiseau aquatique souvent confondu avec la [[poule d'eau]], mais qui est en réalité d'une espèce différente, vivant principalement en [[Europe]] et en [[Asie]]?  
 
-Quel oiseau, dont le nom semble inspiré des chevaliers médiévaux en raison de sa crête frontale, est connu pour sa capacité à nager et plonger, mais reste un piètre voilier?  
-
-Quel oiseau aquatique, souvent vu sur les plans d'eau douce continentaux, a été mentionné par [[Charles Darwin]] dans ses observations de la diversité des espèces en [[1859]]?
+Quel oiseau d'eau noir se reconnaît à la plaque frontale blanche qui surmonte son bec ?
 
 ###### Description
 

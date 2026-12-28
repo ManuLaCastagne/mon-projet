@@ -1,4 +1,7 @@
 ---
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Film très récent et encore peu installé dans la mémoire collective, dont les occasions de questionnement restent rares."
 ---

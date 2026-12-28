@@ -22,6 +22,13 @@ indice_6 :
   - Ada or Ardor
 questions:
  - Quel est cet écrivain américain décédé à Montreux en 1977 ? J'étais responsable dans les années 40 de la collection de lépidoptères du musée de zoologie comparative...
+nationalite:
+  - "Russie"
+  - "États-Unis"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur de Lolita, également lié à la littérature russe et américaine, à l’entomologie et aux échecs, ce qui multiplie les angles de question."
 revue_claude: 2026-11-30
@@ -45,11 +52,3 @@ En 1941, Nabokov s'installe aux [[États-Unis]], où il enseigne la littérature
 Un fait étonnant peu connu est que Nabokov a découvert une espèce inconnue de papillon, intitulée "[[Lycaenidae Nabokov]]".  
 
 Outre ses talents littéraires, il est également remarquable que Nabokov ait écrit ses œuvres à la fois en russe et en anglais, maîtrisant parfaitement les deux langues.
-
-###### Archives questions
-
-Dans quel roman de [[Vladimir Nabokov]], publié en 1955, le personnage principal est un professeur obsessionnel envers une jeune fille de 12 ans prénommée [[Dolores Haze]], aussi connue sous le surnom de [[Lolita]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain de nationalités [[russe]] et [[américaine]], né en 1899 à [[Saint-Pétersbourg]], est aussi connu pour être le créateur de l'échiquier tridimensionnel inspiré par le jeu d'échecs en 1954 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre écrivain et entomologiste écrivit en 1941 un ouvrage théorique sur les [[papillons]] intitulé "The [[Butterflies]] of North America, [[Nymphalidae]] Part 1" ? <!-- cm003 remplacée 2026-11-23 -->

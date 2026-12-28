@@ -20,8 +20,12 @@ indice_6 :
   - athlétisme
 questions:
  - Quel athlète français, disparu en 2011, remporte en 1984 à Los Angeles le titre olympique de saut à la perche ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Champion olympique français de la perche, surtout mobilisable pour quelques questions historiques d’athlétisme."
+revue_claude: 2026-12-27
 ---
 ![Image de Pierre Quinon](https://upload.wikimedia.org/wikipedia/commons/2/27/Pierre_Quinon_en_1986.jpg)
 
@@ -30,8 +34,6 @@ culture_g_justification: "Champion olympique français de la perche, surtout mob
 Quel athlète français a remporté la médaille d'or au saut à la perche lors des [[Jeux olympiques]] de [[Los Angeles]] en [[1984]] ?
 
 Quel sportif a établi un nouveau record du monde de saut à la perche avec 5,82 mètres en [[1983]] ?
-
-Quel champion de saut à la perche a été le premier à franchir la barre des 5,90 mètres lors du meeting de [[Cologne]] en [[1983]] ?
 
 ###### Description
 

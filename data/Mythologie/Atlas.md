@@ -21,6 +21,7 @@ questions:
  - Quel géant de la [[mythologie grecque]] est condamné  par Zeus à soutenir sur ses épaules la voûte du ciel ?
 culture_g_score: 92
 culture_g_justification: "Titan universellement reconnaissable par son supplice, régulièrement mobilisé en mythologie, en astronomie et dans le vocabulaire culturel."
+revue_claude: 2026-12-27
 ---
 ![Image de Atlas](https://upload.wikimedia.org/wikipedia/commons/6/6f/OrteliusWorldMap.jpeg)
 
@@ -28,9 +29,7 @@ culture_g_justification: "Titan universellement reconnaissable par son supplice,
 
 Quel [[Titan]], fils d'[[Iapetus]] et de [[Clymène]], a été condamné à porter la voûte céleste sur ses épaules selon la [[mythologie grecque]] ?
 
-Quel personnage a été transformé en montagne après avoir participé à la [[Titanomachie]] contre les [[Olympiens]] ?
-
-Dans quelle œuvre de [[Hésiode]], écrite vers 700 avant J.-C., peut-on lire l'histoire de ce Titan condamné à porter le monde sur ses épaules ?
+Quel Titan fut changé en montagne par Persée, qui lui montra la tête de Méduse ?
 
 ###### Description
 

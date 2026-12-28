@@ -45,11 +45,3 @@ Cet album, publié pour la première fois en 1932, suit le jeune reporter [[Tint
 Un fait étonnant à propos de cette bande dessinée est qu'elle avait déjà été publiée en noir et blanc avant de sortir dans sa version couleur en 1946, ce qui a permis à [[Hergé]] de retravailler certains dessins et de rendre les couleurs plus vivantes, améliorant ainsi l'expérience de lecture. 
 
 Un autre aspect intéressant est que [[Tintin en Amérique]] est l'un des rares albums où [[Tintin]] n'est pas accompagné d'autres personnages récurrents comme [[Capitaine Haddock]] ou [[Professeur Tournesol]], ce qui le rend unique dans la série.
-
-###### Archives questions
-
-Dans quel album de [[Tintin]] publié initialement en 1932 dans le supplément jeunesse du journal belge [[Le Petit Vingtième]], le jeune reporter se rend-il aux [[États-Unis]] pour y enquêter sur le [[gangstérisme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel album des aventures de [[Tintin]], dessiné par [[Hergé]], est l'un des trois albums d'origine qui ont été largement retravaillés et recolorisés pour une publication en couleur en 1945 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel récit de [[Hergé]] le personnage de [[Tintin]] croise-t-il le chemin d'[[Al Capone]], marquant l'une des rares apparitions de personnages historiques contemporains dans la série ? <!-- cm003 remplacée 2026-11-23 -->

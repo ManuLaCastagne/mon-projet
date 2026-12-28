@@ -20,18 +20,15 @@ indice_6 :
   - Buzz Aldrin
 culture_g_score: 97
 culture_g_justification: "Premier alunissage habité, événement universellement célèbre et extrêmement rentable pour les questions d’histoire, de technologie et d’espace."
+revue_claude: 2026-12-27
 ---
 ![Image de Apollo 11](https://upload.wikimedia.org/wikipedia/commons/7/7d/Apollo_11_Launch2.jpg)
 
 ###### Questions
 
-Dans quelle mission spatiale la visière des astronautes était-elle recouverte d'[[or]] ?
-
 Quel est le nom de la mission spatiale qui a permis aux astronautes [[Neil Armstrong]] et [[Buzz Aldrin]] de marcher sur la [[Lune]] pour la première fois en [[1969]] ?
 
 Quelle mission de la [[NASA]] a effectué le premier alunissage habité avec succès le [[20 juillet 1969]] ?
-
-Quel programme spatial a marqué l'histoire en réalisant le premier vol habité vers la [[Lune]], avec un atterrissage sur la mer de la Tranquillité ?
 
 ###### Description
 

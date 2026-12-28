@@ -14,6 +14,7 @@ indice_5 :
   - Plante parasite
 indice_6 : 
   - Relation hôte-parasite
+revue_claude: 2026-12-27
 ---
 
 ![Image de Orobanche]()
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel type de plante parasite, dont les espèces peuvent affecter les légumineuses et les crucifères en agriculture, tire tout son nécessaire depuis les racines de son hôte ?
-
-Quel nom est donné à une plante sans chlorophylle appartenant à la famille des [[Orobanchaceae]], connue pour sa capacité à étrangler des cultures comme les pois ?
 
 Quelle plante, souvent visible par ses tiges charnues et ses grappes de fleurs tubulaires, s'attache aux racines des solanacées pour s'alimenter ?
 

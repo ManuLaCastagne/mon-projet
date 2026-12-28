@@ -22,6 +22,11 @@ indice_6 :
   - Philosophie
 questions:
  - Série de Joann Sfar, j'ai pour héros un félin domestique vivant dans la maison d'un religieux et qui acquiert la parole après avoir dévoré un perroquet.
+auteur:
+  - "[[Joann Sfar]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Bande dessinée contemporaine très connue, ouvrant sur Joann Sfar, l’Algérie, le judaïsme séfarade et l’adaptation animée."
 revue_claude: 2026-12-04

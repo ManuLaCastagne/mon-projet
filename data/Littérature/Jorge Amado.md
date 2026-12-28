@@ -22,6 +22,12 @@ indice_6 :
   - Dona Flor et ses deux maris
 questions:
  - A quel écrivain brésilien, disparu en 2001, doit-on des romans comme "Bahia de tous les saints" et "Terre violente", mêlant critique sociale et folklore?
+nationalite:
+  - "Brésil"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Figure majeure de la littérature brésilienne, mais dont la présence dans les quiz généralistes reste relativement occasionnelle."
 revue_claude: 2026-12-21
@@ -45,11 +51,3 @@ Né en 1912 à [[Itabuna]], il a publié son premier roman, [[O País do Carnava
 Fait étonnant, en 1959, son livre [[Gabriela, Cravo e Canela]] est devenu si populaire qu'il a été traduit dans plus de 30 langues, un record à l'époque pour un auteur brésilien. 
 
 Amado est également connu pour avoir été élu à l'[[Académie brésilienne des lettres]] en 1961, où il a siégé jusqu'à sa mort en 2001.
-
-###### Archives questions
-
-Quel célèbre écrivain brésilien, auteur de l'œuvre emblématique publiée en 1958, "[[Gabriela, Clouves et Cannelle]]", a été traduit en 49 langues et a vendu plus de 20 millions de livres à travers le monde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, grand représentant du mouvement du roman régionaliste brésilien, a été élu à l'[[Académie brésilienne des lettres]] en 1961, devenant l'une des figures les plus influentes de la littérature brésilienne du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain et militant politique a eu ses œuvres interdites de publication dans son pays pendant l'ère de la dictature militaire brésilienne de 1964 à 1985 à cause de son affiliation au [[Parti communiste]], jusqu'à ce qu'il se distance de celui-ci en 1956 ? <!-- cm003 remplacée 2026-11-23 -->

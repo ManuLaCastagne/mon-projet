@@ -18,6 +18,12 @@ indice_5 :
   - Paul Éluard
 indice_6 : 
   - La Révolution surréaliste
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "poète"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Fondateur du surréalisme, il relie littérature, poésie, arts plastiques et histoire des avant-gardes, ce qui le rend très rentable."
 revue_claude: 2026-12-10
@@ -41,7 +47,3 @@ Son ouvrage emblématique, le "Manifeste du surréalisme", publié en 1924, a ma
 Un fait peu connu est qu'[[André Breton]] a été un grand collectionneur d'art, rassemblant une impressionnante collection d'objets d'art océanien et africain, ce qui l'a positionné comme un pionnier dans l'intérêt pour les arts non occidentaux en Europe.
 
 Il a également cofondé la revue littéraire "Littérature" en 1919 avec [[Louis Aragon]] et [[Philippe Soupault]], qui a contribué à poser les bases du surréalisme.
-
-###### Archives questions
-
-Quel figure emblématique du [[surréalisme]] a été co-auteur de l'exposition internationale du [[surréalisme]] à [[Paris]] en 1938, aux côtés de [[Paul Éluard]] et [[Salvador Dalí]] ? <!-- cm003 remplacée 2026-11-23 -->

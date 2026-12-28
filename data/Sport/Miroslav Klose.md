@@ -20,6 +20,13 @@ indice_6 :
   - Sélection nationale allemande
 questions:
  - En inscrivant son 16ème but en finale de Coupe du Monde 2014, quel attaquant allemand devient le recordman de l'épreuve ?
+nationalite:
+  - "Pologne"
+  - "Allemagne"
+metier:
+  - "footballeur"
+  - "charpentier"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Son record de buts en Coupe du monde et le titre allemand de 2014 en font une réponse fréquente du football international."
 revue_claude: 2026-12-12
@@ -43,7 +50,3 @@ Il détient le record du plus grand nombre de buts marqués en phase finale de [
 Un fait étonnant sur [[Klose]] est qu'avant de débuter sa carrière professionnelle, il a suivi une formation de charpentier, ce qui montre sa polyvalence et sa stabilité hors du terrain. 
 
 En club, il a notamment brillé avec le [[Bayern Munich]] et la [[Lazio Rome]], gagnant le respect et l'admiration sur les terrains européens jusqu'à sa retraite en 2016.
-
-###### Archives questions
-
-Qui a égalé puis dépassé le record de [[Gerd Müller]] de 14 buts en [[Coupe du Monde]] pour devenir le meilleur buteur de l'équipe [[d'Allemagne]] lors de la [[Coupe du Monde de la FIFA]] [[2014]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,18 +20,18 @@ indice_6 :
   - Olympiques de Tokyo 2020
 questions:
  - 3e champion du Championnat du monde avec les Bleus en 2014 et 2019, j'évolue au poste d'ailier ou d'arrière. Joueur de NBA transféré en mars aux Celtics.
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "International français et joueur NBA, il est utile pour des questions sur le basket français, la NBA et les Jeux olympiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Evan Fournier](https://upload.wikimedia.org/wikipedia/commons/1/1c/Evan_Fournier_1.JPG)
 
 ###### Questions
 
 Quel joueur français de [[NBA]] a été drafté par les [[Denver Nuggets]] en 2012?
-
-Quel joueur a représenté la France lors des [[Jeux Olympiques]] de [[Tokyo 2020]] et a remporté la médaille d'argent au basketball masculin? <!-- score: 4 -->
-
-Quel membre de l'équipe de [[l'Orlando Magic]] a marqué le plus de points durant un seul match de [[NBA]] le 28 février 2021?
 
 ###### Description
 

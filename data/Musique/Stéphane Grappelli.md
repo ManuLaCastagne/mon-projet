@@ -22,6 +22,13 @@ indice_6 :
   - cordes frottées
 questions:
  - Qu'est-ce qu'on attend pour être heureux?, Paul Misraki. ...  Tout le monde a reconnu cet air. C'est "Qu'est-ce qu'on attend pour être heureux?", composé par P.Misraki. Quel célèbre violoniste de jazz français...
+nationalite:
+  - "France"
+  - "Italie"
+metier:
+  - "violoniste"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grappelli est une référence majeure du jazz français, associée à Django Reinhardt, au Quintette du Hot Club de France et au violon jazz."
 revue_claude: 2026-12-19
@@ -45,9 +52,3 @@ En dehors de sa carrière en France, Grappelli a également collaboré avec de n
 Fait étonnant, il est à noter que Grappelli est resté actif sur scène jusqu'à l'âge avancé de [[89 ans]], une longévité exceptionnelle qui témoigne de sa passion indéfectible pour la musique. 
 
 De plus, il est souvent surnommé "le grand-père du violon jazz" car il a réussi à populariser ce style instrumental, autrefois marginalisé, au rang de courant incontournable dans le monde du jazz.
-
-###### Archives questions
-
-Quel musicien a collaboré avec des artistes tels que [[Yehudi Menuhin]] et a enregistré l'album « [[Duet]] » en 1972 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste français a vu sa carrière s'étendre sur sept décennies, de ses débuts dans les années 1920 jusqu'à son décès en 1997 ? <!-- cm003 remplacée 2026-11-23 -->

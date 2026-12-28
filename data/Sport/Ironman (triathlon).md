@@ -41,9 +41,3 @@ Ce défi titanesque a vu le jour en [[1978]] à [[Honolulu]], sur l'île d'[[Oah
 Le championnat du monde d'Ironman est notamment célèbre pour se dérouler à [[Kailua-Kona]], à [[Hawaï]], où les athlètes doivent affronter des conditions climatiques extrêmes, comprenant chaleur intense et vents violents. 
 
 Un fait étonnant et peu connu est qu'en [[2018]], l'athlète française [[Jeannie Longo]] a battu le record en étant la concurrente féminine la plus âgée à terminer un Ironman, à 59 ans.
-
-###### Archives questions
-
-Quel nom porte la série de compétitions organisées par la World Triathlon Corporation, constituant l'une des franchises les plus reconnues dans le domaine des sports d'endurance depuis plus de [[40 ans]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel événement se déroule pour la première fois en [[1978]] à [[Hawaï]], combinant natation, cyclisme et course à pied sur des distances extrêmes, et est considéré comme l'une des compétitions d'endurance les plus difficiles au monde ? <!-- cm003 remplacée 2026-11-23 -->

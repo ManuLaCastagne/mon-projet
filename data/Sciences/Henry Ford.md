@@ -20,6 +20,12 @@ indice_6 :
   - Dearborn
 questions:
  - En 1927, quel industriel américain, pionnier de la construction d'automobiles en série…
+nationalite:
+  - "États-Unis"
+metier:
+  - "industriel"
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Henry Ford est un classique des quiz sur l’automobile, l’industrie, le travail à la chaîne et le capitalisme américain."
 ---

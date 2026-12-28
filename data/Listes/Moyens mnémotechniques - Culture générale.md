@@ -1,3 +1,6 @@
+---
+tiroir: non
+---
 **Acompte et arrhes**  
 L'a**COMPT**e est un premier versement à la suite duquel un acheteur doit **CONT**inuer à payer, alors que les **ARR**hes désignent un versement à la suite duquel un acheteur peut **ARR**êter de payer.  
   

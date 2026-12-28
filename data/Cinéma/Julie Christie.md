@@ -20,18 +20,20 @@ indice_5:
   - Beauté classique
 indice_6:
   - Actrice britannique
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Julie Christie est une actrice majeure du cinéma britannique, surtout mobilisée autour de quelques classiques comme Le Docteur Jivago et Fahrenheit 451."
+revue_claude: 2026-12-27
 ---
 ![Image de Julie Christie](https://upload.wikimedia.org/wikipedia/commons/9/94/Julie_Christie_%281997%29_%282%29.jpg)
 
 ###### Questions
 
 En 1966, quelle actrice interprète les rôles de Clarisse et de Linda dans "[[Fahrenheit 451]]", issu du livre de [[Ray Bradbury]] ? <!-- score: 3 -->
-
-Quel rôle féminin du [[Docteur Jivago]] sorti en 1965 a remporté l'[[Oscar de la meilleure actrice]] pour son rôle révolutionnaire ?
-
-Quelle actrice jour un rôle principal aux côtés de la technologie rebelle nommée [[Colossus]] dans "Ne vous retournez pas" ?
 
 ###### Description
 

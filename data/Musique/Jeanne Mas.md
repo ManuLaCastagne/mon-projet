@@ -22,18 +22,26 @@ indice_6 :
   - Cheveux noirs et blonds
 questions:
  - En 1985, quelle chanteuse française connaît le succès avec le titre "Johnny Johnny"...
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "chanteuse"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 53
 culture_g_justification: "Ses tubes des années 1980 sont des repères efficaces de la variété française, même si sa portée culturelle reste limitée."
+revue_claude: 2026-12-28
 ---
 ![Image de Jeanne Mas](https://upload.wikimedia.org/wikipedia/commons/5/5e/Jeanne_Mas_en_concert_%C3%A0_Carquefou_le_14_mai_2022.jpg)
 
 ###### Questions
 
-Quel est le nom de l'artiste française qui a sorti un album intitulé [[Femmes d'Aujourd'hui]] en 1986 ?
+Quelle chanteuse publie au printemps 1986 l'album « [[Femmes d'Aujourd'hui]] », dont elle réalise elle-même le clip de « Sauvez-moi » ?
 
-Quel est le nom de la chanteuse qui a atteint la première place des ventes en France avec la chanson "[[En rouge et noir]]" en 1986 ?
+Quelle chanteuse est en juillet 1986 la première artiste en tête à la fois du [[Top 50]] et du Top Albums, avec « [[En rouge et noir]] » ?
 
-Quelle artiste a remporté le [[Victoires de la Musique]] en 1985 pour la révélation féminine de l'année ?
+Quelle chanteuse remporte en 1985, à la première cérémonie des [[Victoires de la musique]], les Victoires de la révélation variétés et de l'interprète féminine ?
 
 ###### Description
 

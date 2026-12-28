@@ -19,16 +19,20 @@ indice_5 :
   - Ligue des Champions
 indice_6 : 
   - Al-Ittihad
+nationalite:
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Star française du football mondial, présente dans de nombreuses questions sur le Real Madrid, les Bleus, le Ballon d’or et les controverses."
+revue_claude: 2026-12-26
 ---
 ![Image de Karim Benzema](https://upload.wikimedia.org/wikipedia/commons/e/ec/Karim_Benzema_wearing_Real_Madrid_home_kit_2021-2022.jpg)
 
 ###### Questions
 
 En 2022, quel joueur de [[Football]] français a remporté le prestigieux [[Ballon d'Or]] après une saison exceptionnelle avec le [[Real Madrid]] ?
-
-En 2021, qui a quitté l'[[Équipe de France]] après le [[Championnat d'Europe]] de [[Football]], mettant fin à une carrière internationale marquée par des hauts et des bas ?
 
 Quel joueur formé à l'[[Olympique Lyonnais]] a été impliqué dans une affaire judiciaire retentissante en 2015, connue sous le nom de l'affaire [[Valbuena]] ?
 

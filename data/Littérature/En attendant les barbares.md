@@ -20,8 +20,10 @@ indice_6 :
   - Empire et résistance
 culture_g_score: 71
 culture_g_justification: "Roman majeur de Coetzee, rentable pour le prix Nobel, la littérature postcoloniale et la critique de la violence d’État."
-revue_claude: 2026-12-20
+revue_claude: 2026-12-24
 ---
+![Image de En attendant les barbares](https://upload.wikimedia.org/wikipedia/commons/6/6e/J.M._Coetzee.JPG)
+
 ![Image de En attendant les barbares]()
 
 ###### Questions
@@ -41,7 +43,3 @@ Ce livre, publié en [[1980]], s'interroge sur les notions de barbarie et de civ
 Un fait marquant concernant [[En attendant les barbares]] est que le livre a permis à [[J.M. Coetzee]] de remporter son second [[Prix Femina étranger]] en 1982. 
 
 Le roman a été adapté en film en [[2019]], montrant ainsi son influence durable dans la culture contemporaine.
-
-###### Archives questions
-
-Quel ouvrage explore la confrontation entre une petite ville-frontière d'un [[empire anonyme]] et des populations déshumanisées, sous la plume d’un narrateur fonctionnaire local ? <!-- cm003 remplacée 2026-11-23 -->

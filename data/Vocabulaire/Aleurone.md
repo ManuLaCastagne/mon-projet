@@ -14,6 +14,7 @@ indice_5 :
   - Grain de blé
 indice_6 : 
   - Nutrition
+revue_claude: 2026-12-27
 ---
 
 ![Image de Aleurone](https://upload.wikimedia.org/wikipedia/commons/6/67/EB1911_Malt_-_Fig._7.%E2%80%94Section_showing_the_aleurone_layer.jpg)
@@ -24,8 +25,6 @@ Quelle couche de cellules, souvent riche en protéines, est située sous le [[t�
   
 Quel composant du grain de [[céréales]] contribue à la teneur en fibres et en [[Protéines|protéine]] de la farine complète ?  
   
-Quelle partie des graines est analysée pour ses implications nutritives et technologiques dans l'industrie agro-alimentaire ?
-
 ###### Description
 
 Le terme "aleurone" désigne une couche de cellules riches en protéines que l'on trouve dans les graines des plantes à fleurs, principalement autour de l'endosperme. 

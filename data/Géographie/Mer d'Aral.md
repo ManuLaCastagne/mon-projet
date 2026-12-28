@@ -23,6 +23,10 @@ indice_6 :
   - impact environnemental majeur
 questions:
  - Quelle mer intérieure d'Asie centrale, est partagée entre le Kazakhstan et l'Ouzbékistan ?
+pays:
+  - "Kazakhstan"
+  - "Ouzbékistan"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cas emblématique de catastrophe écologique, régulièrement interrogé avec l'Asie centrale, l'irrigation et la désertification."
 revue_claude: 2026-12-17
@@ -47,11 +51,3 @@ La [[Mer d'Aral]], autrefois l'une des plus grandes masses d'eau intérieure du 
 En 2007, le bassin oriental de la [[Mer d'Aral]] a atteint son point le plus bas en ne représentant plus qu'environ 10 % de sa superficie initiale.
 
 Fait étonnant, en 2014, une image satellite de la [[NASA]] a montré pour la première fois que la partie orientale avait complètement disparu, transformant ainsi ce qui était connu comme une mer époustouflante en désert connu sous le nom de [[Aralkum]].
-
-###### Archives questions
-
-Quel ancien quatrième plus grand lac du monde, situé entre le [[Kazakhstan]] et l'[[Ouzbékistan]], a commencé à se retirer de manière spectaculaire après la déviation des rivières [[Syr-Daria]] et [[Amou-Daria]] en 1960 pour l'irrigation agricole ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu est souvent cité comme l'un des pires désastres écologiques modernes, avec un effondrement de la pêche locale précipité par le retrait de l'eau et la hausse de la salinité à partir des années 1990 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel endroit situé en [[Asie centrale]] a-t-on observé une diminution de plus de 90% de sa superficie totale depuis les années 1960 en raison de la surexploitation des ressources en eau ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,11 +43,3 @@ Ce conflit diplomatique s'est concentré autour de la petite localité de [[Fach
 Un fait étonnant peu connu est que malgré la montée des tensions, aucun coup de feu ne fut échangé entre les deux expéditions militaires, faisant de cet incident une démonstration de l'importance du dialogue diplomatique à l'époque. 
 
 Cette affaire se résolut finalement en faveur du [[Royaume-Uni]] avec l'accord de [[Londres]] en [[1899]], marquant le début du rapprochement anglo-français qui conduira plus tard à l'[[Entente cordiale]] en [[1904]].
-
-###### Archives questions
-
-Comment se nomme la confrontation connue pour avoir été résolue pacifiquement et qui est souvent citée comme un exemple de diplomatie réussie entre [[impérialisme européen]] au tournant des [[XIXe]] et [[XXe siècles]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement a conduit à une rétrocession par la France de ses prétentions sur le bassin du [[Nil]], facilitant ainsi les accords de l'[[Entente cordiale]] de [[1904]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel incident diplomatique en [[1898]] a opposé la France et le [[Royaume-Uni]] sur le contrôle du [[Soudan]] actuel, menaçant d’entrer dans un conflit militaire majeur entre les deux puissances coloniales ? <!-- cm003 remplacée 2026-11-23 -->

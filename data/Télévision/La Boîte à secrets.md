@@ -18,6 +18,9 @@ indice_5:
   - France 3
 indice_6:
   - souvenirs secrets
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Émission de divertissement contemporaine identifiable par Faustine Bollaert, mais peu susceptible de produire des questions variées."
 ---

@@ -45,9 +45,3 @@ La chanson "Hello" est interprétée par la chanteuse britannique [[Adèle]] et 
 La chanson a été produite par [[Greg Kurstin]], qui a également coécrit le morceau avec [[Adèle]], marquant leur première collaboration ensemble. 
 
 À sa sortie, "Hello" a dominé les classements musicaux dans de nombreux pays, y compris les États-Unis, où elle a passé dix semaines consécutives en tête du Billboard Hot 100.
-
-###### Archives questions
-
-Quel single de 2015 de [[Adèle]] a atteint le numéro un dans plus de 30 pays et a marqué son retour après quatre ans d'absence ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel titre sorti en 2015 [[Adèle]] chante-t-elle une chanson de rupture ayant reçu un [[Grammy Award]] en 2017 ? <!-- cm003 remplacée 2026-11-23 -->

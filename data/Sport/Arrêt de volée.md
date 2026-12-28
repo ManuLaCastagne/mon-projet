@@ -22,16 +22,13 @@ questions:
  - Au rugby, quel type d'arrêt un joueur...
 culture_g_score: 40
 culture_g_justification: "Geste technique sportif identifiable mais soumis à une confusion terminologique et à peu d’angles de quiz indépendants."
+revue_claude: 2026-12-27
 ---
 ![Image de Arrêt de volée](https://upload.wikimedia.org/wikipedia/commons/6/6a/LL-Q150_%28fra%29-Fabricio_Cardenas_%28Culex%29-arr%C3%AAt_de_vol%C3%A9e.wav)
 
 ###### Questions
 
-Quel geste technique signature du football consiste à frapper le ballon avant qu'il ne touche le sol après une passe aérienne ?
-
-Pourquoi le [[gardien de but]] de [[l'équipe de France]] utilise-t-il une technique spéciale pour arrêter une balle aérienne lors d'un match particulièrement crucial en [[1998]] ?
-
-Comment nomme-t-on le type de tir spectaculaire ayant permis à [[Zinedine Zidane]] de marquer un but mémorable en finale de la [[Ligue des champions]] de [[2002]] ?
+Au rugby, comment appelle-t-on l'action de récupérer de volée, dans ses propres 22 mètres, un ballon tapé au pied par l'adversaire ?
 
 ###### Description
 

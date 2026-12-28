@@ -22,16 +22,11 @@ questions:
  - En 1984, quel ancien résistant ex-ministre sous la présidence de Charles de Gaulle, est chargé de gérer la crise en Nouvelle-Calédonie ?
 culture_g_score: 40
 culture_g_justification: "Homme politique français important dans certains dossiers agricoles et diplomatiques, mais peu connu et rarement interrogé par les généralistes."
+revue_claude: 2026-12-26
 ---
 ![Image de Edgar Pisani](https://upload.wikimedia.org/wikipedia/commons/1/13/Edgard_Pisani_1964.jpg)
 
 ###### Questions
-
-Quel homme politique, ancien ministre de [[l'Agriculture]] sous [[Charles de Gaulle]], a créé en [[1962]] le premier plan de modernisation agricole de la France ? <!-- score: 3 -->
-
-Quel ancien [[ministre]] a été nommé en [[1981]] par le président [[François Mitterrand]] à la tête de l'[[Institut du Monde arabe]] à [[Paris]] ?
-
-Qui a été appelé en [[1984]] par l'[[Organisation des Nations Unies]] pour occuper le poste de coordinateur à la [[FAO]], l'agence spécialisée en alimentation ?
 
 ###### Description
 

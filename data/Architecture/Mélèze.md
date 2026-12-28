@@ -25,16 +25,13 @@ questions:
  - De quel grand conifère, le seul des montagnes d'Europe à se dénuder en hiver, utilise-t-on le bois imputrescible pour la construction?
 culture_g_score: 36
 culture_g_justification: "Le mélèze est un matériau utile en architecture et en botanique, mais il constitue rarement une réponse de quiz généraliste."
+revue_claude: 2026-12-27
 ---
 ![Image de Mélèze](https://upload.wikimedia.org/wikipedia/commons/4/49/Zostera_marina_Shikoku_Aquarium.jpg)
 
 ###### Questions
 
-Dans quelle essence de bois, utilisée au [[Moyen Âge]], la cathédrale [[Notre-Dame de Paris]] intègre-t-elle des éléments de charpente pour sa résistance et sa durabilité?
-
-Quel bois provenant des régions montagneuses est employé dans la construction de plusieurs chalets et bâtiments en [[Europe]] pour sa capacité à résister aux intempéries depuis le [[XVIe]] siècle?
-
-Quel type de bois, choisi pour sa solidité, a été utilisé pour édifier des bâtiments en [[Suisse]] dès l'année 1560, notamment à [[Saas-Fee]] pour ses propriétés isolantes?
+Quel conifère, seul en Europe à perdre ses aiguilles en hiver, donne un bois très résistant aux intempéries, prisé pour les chalets ?
 
 Quel conifère de la famille des abiétacées à cime pyramidale et à branches pendantes a pour nom scientifique 'larix' ? <!-- score: 4 -->
 
@@ -59,9 +56,3 @@ Cette caractéristique unique en fait l'un des rares conifères caducs présents
 Un fait étonnant à son sujet est que le plus vieux spécimen connu, un mélèze européen, aurait été planté en [[Suisse]] en l'an 1475, soit il y a plus de 500 ans. 
 
 En outre, le bois de mélèze a été utilisé pour construire le célèbre [[Palais des Doges]] à [[Venise]], démontrant ainsi sa durabilité face à l'humidité.
-
-###### Archives questions
-
-Quel bois a été utilisé pour construire le célèbre [[Palais des Doges]] à [[Venise]], démontrant ainsi sa durabilité face à l'humidité ? <!-- fusion 2026-12-22 : reprise de « Mélèze », écartée à la main -->
-
-Quel arbre européen, aurait été planté en [[Suisse]] en l'an 1475, soit il y a plus de 500 ans ? <!-- fusion 2026-12-22 : reprise de « Mélèze », écartée à la main -->

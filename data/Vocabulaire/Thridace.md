@@ -14,17 +14,14 @@ indice_5 :
   - Cuisine méditerranéenne
 indice_6 : 
   - Croissance rapide
+revue_claude: 2026-12-27
 ---
 
 ![Image de Thridace](https://upload.wikimedia.org/wikipedia/commons/3/3c/LL-Q150_%28fra%29-AmauryPi-thridace.wav)
 
 ###### Questions
 
-Quel nom donne-t-on à la substance blanche laiteuse extraite de la laitue dans la Rome antique, connue pour ses supposées propriétés soporifiques, également appelée [[latex]] ?
-
-Comment appelle-t-on la substance issue de la laitue qui était utilisée dans l'Antiquité pour ses effets calmants, et qui était également considérée comme une forme primitive d'[[opium de laitue]]?
-
-Dans l'Antiquité, quel était le nom donné à cette substance recueillie à partir de la [[lactuca sativa]], censée avoir des propriétés apaisantes similaires à celles de l'opium ?
+Quel extrait du suc de laitue, autrefois employé en pharmacie comme léger calmant, tire son nom du mot grec désignant la laitue ?
 
 ###### Description
 

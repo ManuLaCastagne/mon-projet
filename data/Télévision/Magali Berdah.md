@@ -19,18 +19,22 @@ indice_5 :
   - chroniqueuse sur TPMP
 indice_6 : 
   - autobiographie Ma vie en réalité
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Personnalité récente de l'influence et de la téléréalité, dont la notoriété médiatique ne se traduit pas encore par une forte rentabilité quiz."
+revue_claude: 2026-12-23
 ---
 ![Image de Magali Berdah](https://upload.wikimedia.org/wikipedia/commons/c/c5/Magali_Berdah%2C_December_2019-3.jpg)
 
 ###### Questions
 
-Quel est le nom de la personnalité française, née en 1981, qui a fondé la société [[Shauna Events]] en 2016 ? 
+Quelle femme d'affaires, née en 1981 à [[Lyon]], crée l'entreprise Shauna Events, nommée d'après le prénom de sa fille aînée ?
 
-Quelle figure du monde des influenceurs est devenue chroniqueuse dans le programme [[Touche pas à mon poste]] en 2018 ?
+Quelle agent de personnalités de la téléréalité devient chroniqueuse sur C8, entre autres dans « [[Touche pas à mon poste !]] » ?
 
-Qui est l'auteur du livre autobiographique publié en 2020, intitulé "[[Ma vie en réalité]]" ?
+Quelle agent de personnalités de la téléréalité est l'autrice du livre « Ma vie en réalité » ?
 
 ###### Description
 

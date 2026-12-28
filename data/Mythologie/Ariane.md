@@ -20,16 +20,18 @@ questions:
  - Fille de Minos et de Pasiphaé, je suis…
 culture_g_score: 80
 culture_g_justification: "Figure centrale du mythe du Minotaure, reliée à Thésée, au labyrinthe, à Naxos et à une constellation."
+revue_claude: 2026-12-27
 ---
-![Image de Ariane](https://upload.wikimedia.org/wikipedia/commons/a/ae/Ariane_Sorriso.jpg)
+![Image de Ariane](https://upload.wikimedia.org/wikipedia/commons/b/b6/Ariane_-_Mus%C3%A9e_du_Louvre_AGER_S_5916.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/ae/Ariane_Sorriso.jpg -->
 
 ###### Questions
 
-Quel personnage de la [[mythologie grecque]] a offert à [[Thésée]] un fil pour l'aider à sortir du [[Labyrinthe de Crète]] en 1200 avant notre ère ?
+Quelle fille de Minos donne à Thésée un fil pour sortir du Labyrinthe ?
 
 Quel membre de la famille du roi [[Minos]] est impliqué dans une relation compliquée avec le dieu [[Dionysos]] qui l'épouse selon certaines versions du mythe datant du VIIIe siècle avant J.-C. ?
 
-Quelle figure mythologique est transformée en constellation par [[Dionysos]] après avoir été abandonnée à [[Naxos]] ?
+Quelle héroïne, abandonnée à Naxos, vit sa couronne changée en constellation par Dionysos ?
 
 ###### Description
 

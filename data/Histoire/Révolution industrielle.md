@@ -41,7 +41,3 @@ Cette période a vu l'essor des industries grâce à des innovations telles que 
 Un fait peu connu est que l'usine textile de [[Cromford]], fondée par [[Richard Arkwright]] en [[1771]], est souvent considérée comme la première usine moderne au monde, symbolisant une nouvelle ère de production mécanisée. 
 
 La [[Révolution industrielle]] a également entraîné une importante urbanisation, et l'année [[1801]] a vu pour la première fois dans l'histoire du [[Royaume-Uni]] une population urbaine dépasser celle des zones rurales, déclenchant ainsi des changements sociétaux profonds.
-
-###### Archives questions
-
-Quelle période a vu l'introduction massive des machines à vapeur et des usines dans les industries européennes entre 1760 et 1840 ? <!-- cm003 archivée 2026-11-23 -->

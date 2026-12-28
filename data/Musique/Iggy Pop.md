@@ -22,6 +22,12 @@ indice_6 :
   - Raw Power
 questions:
  - A quel chanteur américain, ancien leader des Stooges, surnommé l'iguane doit-on notamment le tube "The Passenger" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "musicien de rock"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure du punk et des Stooges, Iggy Pop ouvre de nombreux angles sur le rock, les collaborations et le cinéma."
 verifie_cm034: "2026-11-25"
@@ -46,14 +52,6 @@ Connu pour ses performances scéniques énergiques et parfois choquantes, il est
 En 1977, [[David Bowie]], qui admirait profondément [[Iggy Pop]], a produit ses deux premiers albums solo, ''[[The Idiot]]'' et ''[[Lust for Life]]'', aidant ainsi le musicien à relancer sa carrière après la séparation des [[Stooges]]. 
 
 Il est l'un des premiers chanteurs à avoir sauté de la scène dans le public, le « stage diving », une pratique qu'il a popularisée.
-
-###### Archives questions
-
-En quelle année [[Iggy Pop]] a-t-il commencé sa carrière solo après la séparation du groupe [[The Stooges]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Avec quel grand musicien de rock britannique [[Iggy Pop]] a-t-il collaboré pour produire son album "The Idiot" en 1977 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement en 1990 a vu la chanson "Lust for Life" d'[[Iggy Pop]] acquérir une notoriété renouvelée grâce à sa présence sur la bande-son du film [[Trainspotting]] ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

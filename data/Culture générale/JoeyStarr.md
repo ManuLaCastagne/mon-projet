@@ -4,6 +4,14 @@ tags:
   - Années_2020
   - Royauté
 date: 2020
+nationalite:
+  - "France"
+metier:
+  - "rappeur"
+  - "acteur"
+identite: a_verifier
 ---
-Question : En 2020, pour le documentaire "[[Le Roi bâtard]]", quel rappeur et acteur, de son vrai nom [[Didier Morville]]...
 
+###### Questions
+
+Quel rappeur et acteur, de son vrai nom [[Didier Morville]], est le sujet du documentaire « [[Le Roi bâtard]] » en 2020 ?

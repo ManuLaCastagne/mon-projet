@@ -23,8 +23,12 @@ indice_6:
   - voie maritime artificielle
 questions:
   - Vous cherchez cet ouvrage de génie civil dont la capacité a été doublée en 1887. J'ai célébré en 2019 les 150 ans de mon inauguration. Voie de communication concentrant 10% du commerce maritime international...
+pays:
+  - "Égypte"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Ouvrage majeur du commerce mondial, régulièrement mobilisé dans les quiz de géographie, d’histoire, d’ingénierie et d’actualité."
+revue_claude: 2026-12-27
 ---
 ![Image de Canal de Suez](https://upload.wikimedia.org/wikipedia/commons/8/8e/Suez_Canal_Bridge_%282008%29_04.jpg)
 
@@ -32,9 +36,9 @@ culture_g_justification: "Ouvrage majeur du commerce mondial, régulièrement mo
 
 Quel ouvrage d'ingénierie a été ouvert en 1869 pour relier la [[Méditerranée]] à la [[Mer Rouge]] et a transformé le commerce maritime mondial ?
 
-Quel projet pharaonique, initié par le [[vice-roi d'Égypte Saïd Pacha]], a nécessité dix ans de travaux et impliqué plus de 1,5 million de travailleurs pour voir le jour en 1869 ?
+Quel ouvrage, dont la concession fut accordée par le vice-roi d'Égypte Saïd Pacha à Ferdinand de Lesseps, est inauguré en 1869 ?
 
-Quel passage maritime artificiel, situé en [[Géographie/Égypte]], a été partiellement paralysé en 2021 lorsqu'un porte-conteneurs géant s'est échoué, attirant l'attention internationale ?
+Quel passage maritime artificiel d'Égypte a été bloqué en 2021 par l'échouement d'un porte-conteneurs géant ?
 
 ###### Description
 

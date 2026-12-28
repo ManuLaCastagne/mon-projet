@@ -22,6 +22,12 @@ indice_6 :
   - célèbre créateur Quino
 questions:
  - En septembre 2020, quel dessinateur argentin, créateur du personnage de Mafalda, s'est éteint à 88 ans ?
+nationalite:
+  - "Argentine"
+  - "Espagne"
+metier:
+  - "dessinateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Créateur de Mafalda, Quino relie bande dessinée, Argentine, satire politique et culture populaire internationale."
 revue_claude: 2026-11-30
@@ -45,11 +51,3 @@ Il est surtout connu pour avoir créé le personnage de [[Mafalda]], une fillett
 Il est intéressant de noter que Quino a remporté le premier Grand Prix de la Ville d'Angoulême jamais attribué à un auteur non-européen en 2014, une véritable reconnaissance internationale. 
 
 Les œuvres de [[Quino]] ont été traduites dans plus de 30 langues, faisant de lui l'un des auteurs de bande dessinée les plus traduits au monde.
-
-###### Archives questions
-
-Dans quel pays [[Quino]] a-t-il créé la célèbre bande dessinée [[Mafalda]] pour la première fois en 1964 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du dessinateur argentin, connu pour avoir remporté le prix [[Prince des Asturies]] de la Communication et des Humanités en 2014 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste argentin est reconnu pour avoir initialement publié sa bande dessinée phare dans le magazine [[Primera Plana]] ? <!-- cm003 remplacée 2026-11-23 -->

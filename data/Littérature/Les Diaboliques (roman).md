@@ -40,7 +40,3 @@ Ce livre est souvent cité pour son style flamboyant et provocateur, marquant un
 Un fait étonnant est que les histoires de [[Les Diaboliques]] ont provoqué une telle réaction de la Société des Gens de Lettres de l'époque que [[Barbey d'Aurevilly]] a été exclu des salons littéraires parisiens pendant un certain temps. 
 
 En dépit de cette controverse, le recueil a inspiré de nombreux écrivains et a même contribué à forger le style décadent, influençant ultérieurement des auteurs tels que [[Joris-Karl Huysmans]].
-
-###### Archives questions
-
-Quel film de 1952 provient d'un ouvrage littéraire coécrit par [[Pierre Boileau]] et [[Thomas Narcejac]] et a été réalisé par [[Henri-Georges Clouzot]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -20,6 +20,11 @@ indice_5 :
   - Upolu et Savai'i
 indice_6 : 
   - population polynésienne
+pays:
+  - "Samoa"
+  - "Samoa américaines"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Sujet de curiosités géographiques autour de la ligne de changement de date et de la conduite à gauche, mais peu fréquent."
 revue_claude: 2026-12-19
@@ -44,9 +49,3 @@ La capitale, [[Apia]], est située sur l'île d'Upolu, qui est souvent le point 
 Un fait étonnant est que le 29 décembre 2011, [[Samoa]] a officiellement sauté une journée entière pour passer de l'autre côté de la ligne de changement de date internationale, décidant de passer directement au 31 décembre pour mieux aligner son calendrier avec celui de ses principaux partenaires commerciaux comme l'[[Australie]] et la [[Nouvelle-Zélande]].
 
 Les [[Îles Samoa]] sont également célèbres pour leurs cascades spectaculaires, telles que la [[To Sua Ocean Trench]], un trou d'eau magnifique entouré de jardins luxuriants, qui est souvent considéré comme l'un des sites de baignade les plus uniques au monde.
-
-###### Archives questions
-
-Quel groupe d'îles de l'océan Pacifique a changé de côté de la ligne de changement de date dans le but de s'aligner économiquement avec l'[[Australie]] et la [[Nouvelle-Zélande]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel polynésien a surpris le monde en 2009 en décidant de changer la main de conduite des véhicules de droite à gauche, à l'inverse de la plupart de leurs voisins ? <!-- cm003 remplacée 2026-11-23 -->

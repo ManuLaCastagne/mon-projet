@@ -14,13 +14,12 @@ indice_5 :
   - Asie
 indice_6 : 
   - Structure en étages
+revue_claude: 2026-12-27
 ---
 
 ![Image de Pagodon](https://upload.wikimedia.org/wikipedia/commons/d/df/Do_Son_-_Plage_du_Pagodon_en_2007.jpg)
 
 ###### Questions
-
-Quel est le style architectural traditionnel de [[Corée du Sud]] qui ressemble à un mélange de pavillon et de [[pagode]], souvent associé au repos et à la détente dans les jardins ?
 
 ###### Description
 

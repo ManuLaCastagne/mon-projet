@@ -14,15 +14,12 @@ indice_5 :
   - Scierie
 indice_6 : 
   - Menuiserie
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20250629075042.png]]
 ###### Questions
 
-Quel est le nom donné à une grosse pièce de bois utilisée principalement dans la construction et qui est une sorte de [[poutre]] ?
-
-Comment appelle-t-on aussi une planche qui sert à soutenir les échafaudages et qui est originaire d'un terme du [[Sud-Ouest de la France]] ?
-
-Quel type de bois est souvent utilisé dans le cadre de travaux de gros œuvre et est connu pour sa résistance dans la [[menuiserie]] ?
+Quel madrier de section normalisée, d'environ 6 cm sur 17 cm, sert surtout de solive en charpente ?
 
 ###### Description
 

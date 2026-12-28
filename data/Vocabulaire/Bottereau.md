@@ -14,17 +14,12 @@ indice_5 :
   - Ruisseau du Bottereau
 indice_6 : 
   - Rue du Bottereau
+revue_claude: 2026-12-27
 ---
 
 ![Image de Bottereau](https://upload.wikimedia.org/wikipedia/commons/c/cf/Loroux-bottereau_01.jpg)
 
 ###### Questions
-
-Quel est le nom de famille du constructeur des écluses de [[Louis XIV]] sur le [[canal de Briare]] ?  
-  
-Quel est le nom du célèbre fort situé entre [[le Marais poitevin]] et [[La Rochelle]], ayant servi de défense maritime sous le règne de [[Louis XIII]] ?  
-  
-Quel est le nom du lieu dit sur lequel se trouvait un donjon médiéval dans la commune de [[Nantes]] ?
 
 ###### Description
 

@@ -22,6 +22,11 @@ indice_6 :
   - Film Stigmata
 questions:
  - Quelle comédienne américaine, prénommée Patricia, incarne le personnage...
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Actrice américaine liée à Lynch, Scorsese, Boyhood et aux Oscars, avec plusieurs repères utiles malgré une notoriété inférieure aux grandes stars."
 revue_claude: 2026-11-24
@@ -39,11 +44,3 @@ Quelle actrice joue Mary Burke face à [[Nicolas Cage]] dans « [[À tombeau ouv
 ###### Description
 
 [[Patricia Arquette]] est une actrice américaine née le 8 avril 1968 à [[Chicago]], connue pour ses rôles marquants au cinéma et à la télévision. Elle a remporté un [[Oscar de la meilleure actrice dans un second rôle]] en 2015 pour sa performance dans le film [[Boyhood]], dirigé par [[Richard Linklater]]. Avant cela, elle a acquis une reconnaissance importante grâce à son rôle dans le film culte [[True Romance]] de [[Tony Scott]], sorti en 1993. Elle est également célèbre pour sa participation à la série télévisée [[Medium]], qui lui a valu un [[Emmy Award]] en 2005.
-
-###### Archives questions
-
-Dans quel film de [[David Lynch]] sorti en 1997 [[Patricia Arquette]] joue-t-elle un double rôle en incarnant les personnages de [[Renée Madison]] et [[Alice Wakefield]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel prix a remporté [[Patricia Arquette]] pour son rôle dans la série [[Boyhood]] réalisé par [[Richard Linklater]], spécifiquement lors des Oscars de 2015 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Martin Scorsese]] sorti en 1999 [[Patricia Arquette]] partage-t-elle l'affiche avec [[Nicolas Cage]], jouant le rôle d'une femme appelée [[Mary Burke]] ? <!-- cm003 remplacée 2026-11-23 -->

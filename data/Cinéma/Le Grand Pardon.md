@@ -17,6 +17,9 @@ indice_5 :
   - réalisateur Alexandre Arcady
 indice_6 : 
   - règlement de comptes
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français marquant des années 1980, mais principalement mobilisé dans des questions de cinéma national et de gangster."
 revue_claude: 2026-11-24
@@ -40,9 +43,3 @@ Ce drame de gangsters met en scène [[Roger Hanin]] dans le rôle de [[Raymond B
 Le film a attiré environ 2,18 millions d’entrées en [[France]], témoignant de son succès au box-office. 
 
 Une suite, intitulée [[Le Grand Pardon 2]], a été réalisée par [[Alexandre Arcady]] et sortie en 1992.
-
-###### Archives questions
-
-Quel film, ayant une suite intitulée [[Le Grand Pardon 2]], a connu des menaces envers son réalisateur pendant le tournage à cause de l'inspiration de faits réels ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique de genre dramatique et gangster a été comparée à [[Le Parrain]] pour son intrigue familiale autour d'un clan mafieux de [[pieds-noirs]] ? <!-- cm003 remplacée 2026-11-23 -->

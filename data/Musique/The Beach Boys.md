@@ -44,11 +44,3 @@ Le groupe est principalement composé des frères Wilson : [[Brian Wilson]], [[D
 En 1966, [[The Beach Boys]] ont sorti « [[Pet Sounds]] », un album acclamé par les critiques et souvent considéré comme l'un des plus grands albums de l'histoire de la musique. 
 
 Un fait étonnant est que le titre « [[Good Vibrations]] », également sorti en 1966, était à l'époque l'un des morceaux les plus coûteux jamais produits, nécessitant plus de 90 heures d'enregistrement et un budget d'environ 50 000 dollars, ce qui était une somme exorbitante pour l'époque.
-
-###### Archives questions
-
-Quel groupe iconique a interprété la chanson "[[Good Vibrations]]", connue pour son usage innovant du [[Theremin]], et qui est sortie en 1966 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe légendaire a sorti l'album révolutionnaire "[[Pet Sounds]]" en 1966, influençant de nombreux artistes et reconnu comme un chef-d'œuvre de l'ère du rock ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du groupe américain formé par les frères [[Wilson]], qui a commencé à mêler des harmonies vocales complexes et des sons de surf rock dès 1961 ? <!-- cm003 remplacée 2026-11-23 -->

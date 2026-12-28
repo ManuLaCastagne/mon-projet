@@ -20,6 +20,9 @@ indice_6 :
   - création des États généraux
 questions:
  - Quel roi de France, décédé en 1314, connu pour avoir intenté un procès aux Templiers, eut pour unique épouse Jeanne de Navarre ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roi fréquemment évoqué pour les Templiers, Boniface VIII et le renforcement de l’État monarchique français."
 ---

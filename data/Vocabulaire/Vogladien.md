@@ -14,6 +14,7 @@ indice_5 :
   - Artefacts
 indice_6 : 
   - Magie
+revue_claude: 2026-12-27
 ---
 
 ![Image de Vogladien]()
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le nom utilisé pour désigner les habitants de [[Voglans]], une commune située dans le département de la [[Savoie]] en [[France]] ?
-
-Comment appelle-t-on les habitants du village proche du [[Lac du Bourget]] qui est connu pour ses paysages alpins et ses activités nautiques ?
-
-Quel gentilé est utilisé pour les résidents du lieu où se déroule le célèbre [[Rallye Mont-Blanc]] en [[Rhône-Alpes]] ?
 
 ###### Description
 

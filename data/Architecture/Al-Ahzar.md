@@ -25,6 +25,7 @@ questions:
  - Quelle mosquée du Caire a pris pour nom le qualificatif attribué à Fatima et signifiant la resplendissante?
 culture_g_score: 56
 culture_g_justification: "Al-Azhar est une référence importante de l’histoire islamique et de l’enseignement au Caire, mais peu récurrente dans les quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Al-Ahzar](https://upload.wikimedia.org/wikipedia/commons/2/2c/Mosqu%C3%A9e_El_%C3%82hzar%2C_au_Kaire_-_estampe_-_Girault_de_Prangey_pinx.t_%3B_Fichot_lith._-_btv1b53185167p.jpg)
 
@@ -33,8 +34,6 @@ culture_g_justification: "Al-Azhar est une référence importante de l’histoir
 Quelle ancienne mosquée égyptienne, fondée en [[970]], est considérée comme l'une des plus anciennes universités au monde ?
 
 Quel édifice religieux situé au Caire est réputé pour son architecture islamique et abrite une célèbre université depuis le [[10e siècle]] ?
-
-Lors de quel règne la mosquée [[Al-Azhar]] a-t-elle été fondée, devenant un centre d'enseignement et de prière sous le califat [[Fatimide]] ?
 
 ###### Description
 

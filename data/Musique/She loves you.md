@@ -45,9 +45,3 @@ Quelle chanson des [[Beatles]], souvent associée à l'explosion mondiale de la 
 Fait étonnant, la phrase emblématique "Yeah, yeah, yeah" a été adoptée par la culture populaire mondiale et est souvent citée comme une ligne pivot qui a contribué à leur succès outre-Atlantique. 
 
 En 1964, le succès de "She Loves You" aux États-Unis a pavé la voie pour la "British Invasion", un phénomène culturel où de nombreux groupes britanniques ont rapidement gagné en popularité sur le sol américain.
-
-###### Archives questions
-
-Quel titre des [[Beatles]], écrit par [[John Lennon]] et [[Paul McCartney]], est particulièrement notable pour avoir été l'une de leurs premières chansons à recevoir une intense couverture médiatique aux États-Unis après sa sortie en 1964 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson des [[Beatles]] sortie en 1963 a été reprise par de nombreux artistes et a atteint les sommets des charts britanniques avec son refrain accrocheur ? <!-- cm003 remplacée 2026-11-23 -->

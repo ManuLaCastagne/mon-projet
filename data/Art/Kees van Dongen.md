@@ -24,6 +24,12 @@ indice_6 :
 questions:
  - Quel portraitiste français d'origine néerlandaise, né en 1877 est l'auteur des tableaux "Femme au chapeau vert" et "Femme à l'éventail"?
  - Quel peintre français, d'origine néerlandaise, a contribué à rapprocher les fauves des expressionnistes allemands?
+nationalite:
+  - "Pays-Bas"
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 35
 culture_g_justification: "Kees van Dongen est utile pour le fauvisme et la peinture parisienne, mais demeure une connaissance de niche."
 revue_claude: 2026-12-11
@@ -47,11 +53,3 @@ Il s'installe à Paris en 1899 où il fréquente les cercles artistiques des [[M
 Fait étonnant, il a été l'un des premiers artistes à intégrer le jaune fluo, une couleur alors révolutionnaire, dans ses peintures dès les années 1910, propulsant ainsi la perception de la couleur pure dans le monde de l'art.
 
 [[Kees van Dongen]] est mort à [[Monaco]] le 28 mai 1968, laissant derrière lui une œuvre marquée par des tonalités vives et un style à la fois provocant et harmonieux.
-
-###### Archives questions
-
-Quel artiste néerlandais, connu pour son style vibrant et coloré, a exposé au [[Salon des Indépendants]] en [[Mutinerie de Potemkine]], introduisant le courant artistique des [[Fauves]] au grand public ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre, membre du groupe d'artistes connu sous le nom de [[Fauvisme]] fondé au début du XXe siècle, a réalisé le célèbre tableau "La [[Gitane]]" en 1910 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, ayant rejoint le mouvement du [[Salon d'Automne]] en 1904, est reconnu pour sa contribution à l'épanouissement de la peinture moderne grâce à ses portraits et scènes de la vie parisienne vibrants et expressifs ? <!-- cm003 remplacée 2026-11-23 -->

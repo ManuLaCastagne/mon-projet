@@ -26,17 +26,16 @@ questions:
  - Chef-lieu de la Seine-Saint-Denis, dont les habitants sont les Balbyniens.
 culture_g_score: 40
 culture_g_justification: "Bobigny est surtout connue comme préfecture de la Seine-Saint-Denis et pour quelques repères locaux ou judiciaires."
+revue_claude: 2026-12-28
 ---
 ![Image de Bobigny](https://upload.wikimedia.org/wikipedia/commons/5/52/Bobigny_-_L_Illustration_01.jpg)
 
 ![[Carte_Bobigny.png]]
 ###### Questions
 
-Dans quelle ville le [[tribunal de grande instance]] a-t-il été le premier à être inauguré sur ordre de [[Robert Badinter]] en 1986 ?
+Quelle commune est la préfecture de la [[Seine-Saint-Denis]] ?
 
-Quelle est la commune d'[[Île-de-France]] qui abrite la préfecture du département de la [[Seine-Saint-Denis]] depuis 1968 ?
-
-Dans quelle ville le [[métro parisien]] a-t-il élargi son réseau avec l'inauguration de la ligne 5 en 1985 ?
+Jusqu'à quelle ville la ligne 5 du [[métro de Paris]] est-elle prolongée en 1985 ?
 
 ###### Description
 

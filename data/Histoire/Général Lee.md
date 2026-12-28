@@ -41,7 +41,3 @@ Né en 1807 à [[Stratford Hall]], en [[Virginie]], [[Robert Lee]] s'est disting
 Un fait étonnant peu connu est que [[Général Lee]] est diplômé en 1829 de l'[[Académie militaire de West Point]] sans avoir reçu une seule punition tout au long de sa formation, un exploit rare et remarquable dans l'histoire de cette institution réputée pour sa rigueur. 
 
 Après avoir capitulé en avril 1865 à [[Appomattox Court House]], [[Lee]] est devenu président de [[Washington College]], aujourd'hui l'[[Université Washington et Lee]], consacrant les dernières années de sa vie à l'éducation jusqu'à sa mort en 1870.
-
-###### Archives questions
-
-Quel général légendaire a été proposé comme commandant de l'[[armée de l'Union]] par le président [[Abraham Lincoln]] avant de faire le choix de rejoindre les [[États confédérés d'Amérique]] ? <!-- cm003 remplacée 2026-11-23 -->

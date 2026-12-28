@@ -3,5 +3,7 @@ tags:
   - Religion
   - Grèce
 ---
-Question : Type de représentation  dont le nom vient du grec signifiant image, par l'intermédiaire...
 
+###### Questions
+
+Quelle image sainte peinte sur bois, dont le nom vient du grec signifiant « image », est vénérée dans l'Église orthodoxe ?

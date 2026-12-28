@@ -43,9 +43,3 @@ Ce personnage fictif est un journaliste kazakh qui parcourt les [[États-Unis]] 
 Un fait étonnant à propos de [[Borat]] est que le film a été banni au [[Kazakhstan]] pendant plusieurs années, mais a ensuite été salué pour avoir, paradoxalement, stimulé le tourisme dans le pays par curiosité internationale. 
 
 En [[2020]], une suite intitulée "[[Borat 2]]" a été diffusée et a significativement attiré l'attention pendant la période des élections américaines.
-
-###### Archives questions
-
-Quel personnage interprété par [[Sacha Baron Cohen]] est un journaliste kazakh excentrique introduit pour la première fois dans l'émission [[Da Ali G Show]] en [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel long-métrage le personnage principal a-t-il organisé une cérémonie ridicule mettant en scène l'hymne national kazakh dans un magasin de [[rodeo]] américain, provoquant des réactions controversées ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

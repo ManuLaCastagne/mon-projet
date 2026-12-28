@@ -22,11 +22,17 @@ indice_6:
   - Golden Globe
 questions:
   - Actrice principale de "Lola" de Jacques Demy, j'ai tourné dans 9 films de Claude Lelouch dont "Un homme et une femme" en 1966.
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Actrice française de premier plan liée à Fellini, Demy et Un homme et une femme, avec plusieurs références classiques."
 revue_claude: 2026-11-24
 ---
-![Image de Anouk Aimée](https://upload.wikimedia.org/wikipedia/commons/8/81/Anouk_Aim%C3%A9e_-_Otto.png)
+![Image de Anouk Aimée](https://upload.wikimedia.org/wikipedia/commons/4/41/Anouk_Aim%C3%A9e_Harcourt_1952.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/81/Anouk_Aim%C3%A9e_-_Otto.png -->
 
 ###### Questions
 
@@ -45,11 +51,3 @@ Elle a acquis une renommée internationale grâce à son rôle dans "La Dolce Vi
 En 1987, [[Anouk Aimée]] a été honorée par le prix de la meilleure actrice au [[Festival de Cannes]] pour son rôle dans "[[Le Wagon à vaches]]" de [[Robert Enrico]]. 
 
 Connue pour sa grâce et son talent intemporel, elle a laissé une empreinte indélébile dans le paysage cinématographique mondial.
-
-###### Archives questions
-
-Quel film réalisé par [[Jacques Demy]] en 1961 a permis à [[Anouk Aimée]] de décrocher le prix d'interprétation féminine à Cannes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rôle a joué [[Anouk Aimée]] dans le film classique de [[Federico Fellini]] sorti en 1963 intitulé "[[Huit et demi]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Pour quel film, sorti en 1966, [[Anouk Aimée]] a-t-elle été nominée à l'Oscar de la meilleure actrice ? <!-- cm003 remplacée 2026-11-23 -->

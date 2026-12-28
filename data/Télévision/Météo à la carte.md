@@ -43,11 +43,3 @@ Animée par [[Marine Vignes]] et [[Laurent Romejko]], l'émission ne traite pas 
 Un fait étonnant à son sujet est qu'elle détient le record du nombre de villages visités pour une émission météo, avec plus de 1 500 localités couvertes à travers la France métropolitaine et d'outre-mer. 
 
 Initialement lancée pour sensibiliser le public aux enjeux climatiques, [[Météo à la carte]] est devenue au fil des années un rendez-vous incontournable pour de nombreux passionnés de météo et de culture locale.
-
-###### Archives questions
-
-Quel programme de [[France 3]], diffusé pour la première fois le 8 avril [[2013]], est présenté par [[Laurent Romejko]] et s'intéresse aux phénomènes météorologiques et à leur influence sur la vie quotidienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle émission française, lancée en [[2013]], les téléspectateurs peuvent-ils découvrir des reportages sur les impacts de la météo sur notre quotidien et le patrimoine régional ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle émission de télévision, qui fêtera son dixième anniversaire en [[2023]], la cuisine et les traditions culinaires locales sont-elles abordées en lien avec les conditions climatiques ? <!-- cm003 remplacée 2026-11-23 -->

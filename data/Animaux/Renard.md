@@ -17,12 +17,13 @@ questions:
  - Quel animal, qualifié de roux et dont le nom scientifique est Vulpes vulpes, cherche à hypnotiser sa proie en tournoyant, la queue dans sa gueule?
 culture_g_score: 87
 culture_g_justification: "Animal très célèbre, riche en références littéraires, folkloriques, scientifiques et environnementales, et fréquent dans les quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Renard](https://upload.wikimedia.org/wikipedia/commons/1/17/Renard_mort.jpg)
 
 ###### Questions
 
-Quel animal est capable de faire face à un [[champ magnétique terrestre]] pour chasser efficacement ses proies, une capacité unique découverte en [[2009]] ?
+Quel animal utiliserait le champ magnétique terrestre comme un télémètre pour localiser ses proies avant de bondir dessus ?
 
 Quel mammifère, souvent confondu avec un chien, apparaît dans de nombreux contes et légendes, notamment dans [[Le Roman de Renart]] au cours du [[Moyen Âge]] ?
 

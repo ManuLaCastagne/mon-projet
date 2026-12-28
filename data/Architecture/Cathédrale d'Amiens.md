@@ -40,13 +40,3 @@ Avec ses voûtes atteignant une hauteur impressionnante de 42,30 mètres, elle d
 Ce monument a été reconnu par l'[[UNESCO]] comme patrimoine mondial en 1981, ce qui la met en avant parmi les réalisations architecturales exceptionnelles du Moyen Âge. 
 
 Fait peu connu, la cathédrale abrite un labyrinthe pavé datant de 1288, symbolisant le chemin de la foi, sur lequel chaque première lettre des noms des architectes, [[Robert de Luzarches]], [[Thomas de Cormont]] et [[Renaud de Cormont]], a été intégrée, ce qui est unique pour une cathédrale gothique de cette époque.
-
-###### Archives questions
-
-Quelle cathédrale [[gothique]] édifiée dès 1220 par [[Robert de Luzarches]], est avec une superficie de 7 700m2 la plus vaste de France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice religieux, inscrit au patrimoine mondial de l'[[UNESCO]] depuis 1981, est connu pour ses dimensions impressionnantes qui en font la plus grande cathédrale gothique de France ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle cathédrale peut-on admirer le célèbre labyrinthe construit au sol autour de l'année 1288, généralement emprunté par les pèlerins pour symboliser le chemin initiatique de la vie ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quelle structure architecturale, terminée en 1270, est réputée pour abriter la réplique de la relique de la tête de [[Saint Jean-Baptiste]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

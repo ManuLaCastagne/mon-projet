@@ -20,8 +20,14 @@ indice_6 :
   - Voile
 questions:
  - En janvier dernier, quel marin a remporté pour la 1re fois la course à la voile autour du monde en solitaire du Vendée Globe? Il a franchi la ligne en 3e position derrière Charlie Dalin et Louis Burton mais grâce à la bonification. Il s'était détourné pour secourir Kevin Escoffier, il a eu une bonification de 10h15 et il a gagné la course.
+nationalite:
+  - "France"
+metier:
+  - "skipper"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Vainqueur récent du Vendée Globe, régulièrement cité dans l’actualité sportive mais encore peu transversal."
+revue_claude: 2026-12-27
 ---
 ![Image de Yannick Bestaven](https://upload.wikimedia.org/wikipedia/commons/0/05/Yannick_Bestaven.jpg)
 
@@ -29,7 +35,7 @@ culture_g_justification: "Vainqueur récent du Vendée Globe, régulièrement ci
 
 Quel navigateur a remporté le [[Vendée Globe]] en [[2021]] après avoir bénéficié d'une compensation de temps ?
 
-Quel skipper français, natif de [[Saint-Nazaire]], est arrivé premier à l'édition [[2020-2021]] du [[Vendée Globe]] ?
+Quel skipper né à [[Saint-Nazaire]] a remporté la [[Transat 6.50]] en 2001, puis la [[Transat Jacques-Vabre]] en 2011 et en 2015 ?
 
 Quel marin a vu son temps de course réduit lors de l'édition [[2020-2021]] du [[Vendée Globe]] pour avoir participé au sauvetage de [[Kevin Escoffier]] ?
 

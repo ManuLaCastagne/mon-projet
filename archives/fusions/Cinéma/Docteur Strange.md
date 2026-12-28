@@ -42,9 +42,3 @@ Ce film américain met en vedette [[Benedict Cumberbatch]] dans le rôle princip
 L'histoire suit un neurochirurgien qui découvre les arts mystiques après un accident qui lui fait perdre l'usage de ses mains. 
 
 Reconnu pour ses effets visuels psychédéliques, il introduit la magie et les dimensions alternatives dans le [[Marvel Cinematic Universe]].
-
-###### Archives questions
-
-Quel personnage incarné par [[Benedict Cumberbatch]] a fait ses débuts dans l'univers cinématographique [[Marvel]] en 2016, sous la direction de [[Scott Derrickson]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film réalisé par [[Sam Raimi]] en 2022 explore les dimensions parallèles d'un univers connecté mettant en scène des super-héros ? <!-- cm003 remplacée 2026-11-23 -->

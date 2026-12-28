@@ -48,7 +48,3 @@ Né en 1914, à [[Varsovie]], il a commencé sa carrière de volcanologue après
 En 1973, il a dirigé l'équipe qui a exploré le cratère du [[volcan]] [[Nyiragongo]] en République démocratique du Congo, une mission périlleuse qui a dévoilé pour la première fois au monde un [[lac de lave actif]] atteignant des températures extrêmes. 
 
 Fait étonnant, sortant des sentiers battus de la volcanologie, Tazieff a été le premier à présenter au grand public le concept de "volcans froids", des structures atypiques produisant du gaz sans éruption de lave, comme celles observées sur la planète [[Mars]].
-
-###### Archives questions
-
-Quel volcanologue, connu pour ses explorations de volcans actifs, a étudié l'éruption du [[Nyiragongo]] en 1977 ? <!-- cm003 remplacée 2026-11-23 -->

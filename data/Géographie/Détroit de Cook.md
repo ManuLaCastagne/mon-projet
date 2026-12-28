@@ -24,6 +24,9 @@ indice_6 :
   - passage maritime
 questions:
  - Quel détroit sépare les deux îles de la Nouvelle-Zélande ?
+pays:
+  - "Nouvelle-Zélande"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Repère géographique classique de la Nouvelle-Zélande, mais moins fréquent et moins transversal que les grands détroits mondiaux."
 revue_claude: 2026-12-04
@@ -46,7 +49,3 @@ Il mesure environ 22 kilomètres de largeur à son point le plus étroit et reli
 Un fait étonnant est que, en 1962, un individu nommé [[Burt Munro]] a franchi le détroit avec un avion à réaction personnel appelé le [[Minijet]], réalisant ainsi un vol inédit pour l'époque.
 
 Les vents violents et les courants marins puissants qui caractérisent le [[détroit de Cook]] en font l'un des passages de mer les plus traîtres et les plus redoutés au monde pour les navigateurs.
-
-###### Archives questions
-
-Quel passage étroit et historique a vu sa première traversée documentée en kayak en 1960 par [[Paul Caffyn]] ? <!-- cm003 archivée 2026-11-23 -->

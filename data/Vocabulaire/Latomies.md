@@ -14,6 +14,7 @@ indice_5 :
   - Excavation
 indice_6 : 
   - Sicile
+revue_claude: 2026-12-27
 ---
 
 ![Image de Latomies](https://upload.wikimedia.org/wikipedia/commons/f/f7/Latomia_dell%27Epipoli.jpg)

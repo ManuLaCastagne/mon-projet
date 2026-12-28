@@ -48,9 +48,3 @@ Ce groupe de quatre îles, dont la principale est [[Mezzu Mare]], constitue une 
 Fait étonnant, les [[Îles Sanguinaires]] ont inspiré le célèbre écrivain [[Alphonse Daudet]], qui a séjourné dans l'ancien phare du lieu en 1862 et évoqué l'endroit dans plusieurs de ses œuvres. 
 
 De plus, elles détiennent le record de température la plus chaude enregistrée en France en 2016, avec un pic impressionnant de 45,9 °C.
-
-###### Archives questions
-
-Quelle est la chaîne d'[[îles]] située au large d'[[Ajaccio]] en [[Corse]], célèbre pour son [[phare]] datant de 1870 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est l'archipel méditerranéen connu pour ses couchers de soleil spectaculaires et ses visiteurs célèbres comme [[Alphonse Daudet]] et [[Napoléon Bonaparte]] ? <!-- cm003 remplacée 2026-11-23 -->

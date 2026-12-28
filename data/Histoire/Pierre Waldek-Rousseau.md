@@ -44,11 +44,3 @@ Il est surtout connu pour avoir été Président du Conseil des ministres de [[1
 Un fait étonnant à son sujet est qu'il a été le premier à former un gouvernement avec un ministre socialiste en [[1900]], à savoir [[Alexandre Millerand]], brisant ainsi une tradition de longue date et apportant une nouvelle dynamique à la politique française. 
 
 Waldeck-Rousseau a également promu des réformes significatives, telles que la loi de [[1901]] sur les associations, qui a profondément modifié le paysage juridique en matière de libertés associatives en France.
-
-###### Archives questions
-
-Quel homme politique français, connu pour avoir établi la [[Loi sur les associations]] en [[1901]], a été président du [[Conseil des ministres]] de [[1899]] à [[1902]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure politique a joué un rôle clé dans la mise en œuvre de la [[Loi relative au contrat d'association]] sous la [[Troisième République]] en [[1901]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel Premier ministre français a été avocat avant sa carrière politique et a contribué à renforcer la [[laïcité]] à travers la loi de [[1901]] sur les associations en France ? <!-- score: 1 --> <!-- cm003 remplacée 2026-11-23 -->

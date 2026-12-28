@@ -20,6 +20,9 @@ indice_6 :
   - éducation
 questions:
  - Dans quelle série française, créée en 1993, Gérard Klein...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Série française populaire et durable, associée à Gérard Klein, à Victor Novak et à des thèmes sociaux facilement interrogés."
 revue_claude: 2026-12-22
@@ -43,9 +46,3 @@ Le personnage de [[Victor Novak]] parcourt la France pour enseigner dans des éc
 Un fait étonnant est que la série a été l'une des premières en France à aborder des sujets de société tels que le handicap et la délinquance juvénile, sujet par sujet, à chaque épisode, tout en gardant une audience stable avec en moyenne 7 millions de téléspectateurs par épisode à ses débuts. 
 
 [[L'Instit]] a également bénéficié d’une adaptation en bande dessinée, illustrée par [[Claude Lacroix]], une rareté pour une série télévisée de ce genre à l'époque.
-
-###### Archives questions
-
-Dans quelle série télévisée, diffusée sur [[TF1]] jusqu'en [[2004]], peut-on suivre les aventures d'un instituteur nommé [[Victor Novak]] qui change fréquemment d'école ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télé s'est illustré en traitant de manière surprenante des sujets sociaux et familiaux touchant la société française durant ses onze saisons ? <!-- cm003 remplacée 2026-11-23 -->

@@ -18,6 +18,12 @@ indice_5 :
   - Thomas le photographe
 indice_6 : 
   - Mystère d'une photo
+realisateur:
+  - "[[Michelangelo Antonioni]]"
+pays:
+  - "Royaume-Uni"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Œuvre importante d’Antonioni et du cinéma moderne, mobilisable autour de la Palme d’or, du Swinging London et de son intrigue photographique."
 revue_claude: 2026-12-08
@@ -41,9 +47,3 @@ Le film a été tourné principalement à [[Londres]], la ville où de nombreux 
 Un fait étonnant est que c'est le premier film britannique à remporter la [[Palme d'or]] au Festival de [[Cannes]] en [[1967]], malgré sa production italienne et son réalisateur italien. 
 
 Basé partiellement sur une nouvelle de [[Julio Cortázar]], le film explore la frontière entre la réalité et l'illusion à travers l'enquête d'un photographe sur un possible meurtre qu'il aurait capturé par hasard.
-
-###### Archives questions
-
-Quel film emblématique du [[Swinging London]] des années [[1960]] a remporté la Palme d'or au [[Festival de Cannes]] en [[1967]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage, basé sur la nouvelle "Las babas del diablo" de [[Julio Cortázar]], a marqué une étape importante dans la carrière internationale de son réalisateur en [[1966]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,9 +42,3 @@ Fils d'[[Odin]], le tout-puissant, et de [[Jörd]], la déesse de la Terre, Thor
 Il est également le protecteur des hommes et des dieux, et sa présence est célébrée depuis des siècles dans de nombreux poèmes épiques tels que les [[Eddas]], compilés au XIIIe siècle. 
 
 Fait étonnant, Thor apparaît dans l'une des représentations les plus anciennes d'un calendrier constant en Scandinavie, marquant le jeudi comme étant "le jour de Thor", un fait qui établit un lien direct avec notre calendrier moderne.
-
-###### Archives questions
-
-Quel fils d'[[Odin]] et de [[Jörd]] a été représenté pour la première fois dans une pièce d'or du Ve siècle ap. J.-C. trouvée en [[Suède]], et est célèbre pour ses voyages en tant qu'ennemi des [[géants]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage célèbre pour son rôle dans le [[Ragnarök]], où il affronte le [[serpent de Midgard]], est l'objet d'une célébration annuelle datant du début des années 1800 en [[Islande]] pour honorer le passé mythologique ? <!-- cm003 remplacée 2026-11-23 -->

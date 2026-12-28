@@ -22,19 +22,19 @@ indice_5 :
   - Centre financier du Moyen-Orient
 indice_6 : 
   - Située dans le golfe Persique
+pays:
+  - "Bahreïn"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Capitale du Bahreïn surtout connue pour la Formule 1, le Golfe et la finance, avec une portée culturelle et historique assez limitée."
+revue_claude: 2026-12-28
 ---
 ![Image de Manama](https://upload.wikimedia.org/wikipedia/commons/f/f2/Bahrain_World_trade_Center_.jpg)
 
 ![[Carte_Manama.png]]
 ###### Questions
 
-Dans quelle ville, depuis l'année 2004, se trouve le Circuit automobile de [[Bahreïn]] qui accueille chaque année le Grand Prix de [[Formule 1]] du même nom ? <!-- score: 4 -->
-
-Quel est le nom de la capitale de [[Bahreïn]] qui a hébergé une conférence internationale sur le [[dialogue interreligieux]] en 2014 ?
-
-Dans quelle capitale du [[Moyen-Orient]] a été organisé le premier Salon international du livre en 2016, attirant des éditeurs de plus de 20 pays différents ?
+Quelle est la capitale de [[Bahreïn]] ?
 
 ###### Description
 

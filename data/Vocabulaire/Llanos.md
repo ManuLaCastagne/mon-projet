@@ -14,6 +14,7 @@ indice_5 :
   - Orénoque
 indice_6 : 
   - Amérique du Sud
+revue_claude: 2026-12-27
 ---
 
 ![Image de Llanos](https://upload.wikimedia.org/wikipedia/commons/7/7f/Benasque_-_Llanos_del_Hospital_01.jpg)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le nom donné aux vastes plaines herbeuses situées principalement en [[Colombie]] et au [[Venezuela]], connues pour leur biodiversité et leurs écosystèmes uniques ?
-
-Comment appelle-t-on les plaines qui ont inspiré de nombreuses œuvres littéraires et musiques folkloriques en [[Amérique du Sud]] ?
-
-Quel est le nom des plaines d'Amérique du Sud qui sont essentielles à l'[[estancia]] et à la gestion des inondations saisonnières ?
 
 ###### Description
 

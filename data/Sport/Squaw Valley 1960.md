@@ -22,6 +22,7 @@ indice_6:
   - Walter Siegenthaler
 culture_g_score: 44
 culture_g_justification: "Édition olympique d’hiver surtout retenue pour Walt Disney et quelques innovations, avec une rentabilité limitée hors histoire des Jeux."
+revue_claude: 2026-12-27
 ---
 ![Image de Squaw Valley 1960](https://upload.wikimedia.org/wikipedia/commons/3/36/Squaw_Valley_Gondola.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Édition olympique d’hiver surtout retenue pour Walt
 Quel lieu a accueilli les [[Jeux olympiques d'hiver]] en 1960 ? 
 
 À quel événement [[Jean Vuarnet]] a-t-il remporté la médaille d'or en [[descente]] en 1960 ?
-
-Dans quelle édition des [[Jeux olympiques]] d'hiver l'équipe féminine de [[Sport/Hockey sur glace]] du [[Canada]] a-t-elle remporté la médaille d'argent ?
 
 ###### Description
 

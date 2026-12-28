@@ -18,6 +18,9 @@ indice_5 :
   - guerre franco-prussienne
 indice_6 : 
   - chute après Sedan
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Régime central de l’histoire française, reliant Napoléon III, l’industrialisation, la politique extérieure et la transformation de Paris."
 ---

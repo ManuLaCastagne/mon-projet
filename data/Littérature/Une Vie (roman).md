@@ -45,9 +45,3 @@ Ce récit dépeint la vie de [[Jeanne Le Perthuis des Vauds]], une jeune noble n
 Fait étonnant : le roman a été écrit en seulement quelques mois, témoignant de l'incroyable productivité de [[Maupassant]], qui a également publié son célèbre recueil de nouvelles, [[Les Contes de la Bécasse]], la même année. 
 
 Bien que [[Une Vie]] ait été bien accueilli par la critique, c'est seulement au 20ᵉ siècle que l'œuvre a acquis sa place parmi les classiques de la littérature française.
-
-###### Archives questions
-
-Quel livre de [[Guy de Maupassant]], souvent considéré comme un précurseur des romans naturalistes, a été publié par l'éditeur [[Paul Ollendorff]] en 1883 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre du premier roman de [[Guy de Maupassant]] qui explore les thèmes de la désillusion et du passage du temps, publié avec succès en novembre 1883 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -9,26 +9,30 @@ date:
 debut: 2019
 fin:
 indice_1:
-  - espace
-indice_2:
-  - exploration spatiale
-indice_3:
-  - Brad Pitt
-indice_4:
-  - Roy McBride
-indice_5:
-  - voyage interstellaire
-indice_6:
   - mystérieux signal
+indice_2:
+  - voyage interstellaire
+indice_3:
+  - espace
+indice_4:
+  - exploration spatiale
+indice_5:
+  - Roy McBride
+indice_6:
+  - Brad Pitt
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Film de science-fiction récent identifiable par Brad Pitt et James Gray, mais encore peu classique dans les quiz."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20260804075041.png]]
 ###### Questions
 
 Quel film de [[science-fiction]] sorti en 2019 met en vedette [[Brad Pitt]] dans le rôle d'un astronaute parcourant le système solaire à la recherche de son père ?
 
-Quel film est réalisé par [[James Gray]] et explore les thèmes de la solitude et de la quête existentielle à travers l'histoire de l'astronaute [[Roy McBride]] ?
+Dans quel film de [[James Gray]] [[Tommy Lee Jones]] joue-t-il Clifford McBride, chef du projet Lima disparu près de Neptune ?
 
 ###### Description
 

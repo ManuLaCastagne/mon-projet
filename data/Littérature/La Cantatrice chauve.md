@@ -22,6 +22,11 @@ indice_6 :
   - Non-sens linguistique
 questions:
  - Quelle pièce de Ionesco représentée dès 1950, se termine par ces cris, "c'est pas par là, c'est par ici".
+auteur:
+  - "[[Eugène Ionesco]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pièce fondatrice du théâtre de l’absurde, elle est une référence fréquente par Ionesco, sa création et ses dialogues célèbres."
 revue_claude: 2026-12-10
@@ -45,11 +50,3 @@ Cette œuvre est un exemple emblématique du théâtre de l'absurde, un mouvemen
 Fait étonnant : La pièce détient le record de la plus longue période de temps jamais jouée dans un même théâtre à Paris, étant régulièrement à l'affiche du [[Théâtre de la Huchette]] depuis 1957, soit plus de 65 ans sans interruption.
 
 Elle poétise l'absurde de l'existence en racontant la vie ordinaire de deux couples britanniques, les [[Smith]] et les [[Martin]], dont les dialogues évoluent en un enchaînement de situations étranges et de conversations dénuées de sens.
-
-###### Archives questions
-
-Quel chef-d'œuvre littéraire, considéré comme un emblème du [[théâtre de l'absurde]], a été représenté pour la première fois à [[Paris]] en 1950 dans un petit théâtre des [[Champs-Élysées]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle pièce de [[théâtre]] absurde, écrite par [[Eugène Ionesco]] en 1950, est célèbre pour son absence de logique et ses dialogues non conventionnels ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage a été inspiré par l'apprentissage de l'[[anglais]] par [[Eugène Ionesco]], aboutissant à un texte expérimental publié pour la première fois dans le livre "[[Nouvelles Pièces Noires]]" en 1954 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

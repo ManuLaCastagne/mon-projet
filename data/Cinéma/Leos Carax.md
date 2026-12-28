@@ -22,6 +22,12 @@ indice_6 :
   - Annette avec Adam Driver et Marion Cotillard
 questions:
  - A quel réalisateur français  doit-on le film "Holly Motors", "Les Amants du Pont-Neuf" le film maudit avec des retards, "Mauvais Sang", et "Boy Meets Girl" avec Juliette Binoche ?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Réalisateur français reconnu des cinéphiles, mais sa filmographie expérimentale reste peu fréquente dans les quiz généralistes."
 revue_claude: 2026-11-24
@@ -39,11 +45,3 @@ Quel réalisateur reçoit le prix de la mise en scène au [[Festival de Cannes]]
 ###### Description
 
 [[Leos Carax]] est un réalisateur français reconnu pour son style visuel distinctif et poétique, né en 1960. Il a attiré l'attention du public avec son deuxième long-métrage, [[Mauvais Sang]], sorti en 1986, qui mettait en vedette [[Denis Lavant]], un acteur souvent associé à son œuvre. En 1991, Carax a renforcé sa réputation avec [[Les Amants du Pont-Neuf]], un film marquant pour ses scènes audacieuses tournées sur un pont reconstitué à coût exorbitant. En 2012, [[Holy Motors]] a été acclamé pour sa narration novatrice et a participé à la sélection officielle du [[Festival de Cannes]], confirmant Carax comme un pionnier du cinéma moderne.
-
-###### Archives questions
-
-Quel cinéaste a utilisé le pseudonyme [[Leos Carax]] pour créer un personnage fictif en combinant les anagrammes de son nom de naissance, [[Alex Dupont]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a remporté le [[Palme Dog Award]] pour le chien-acteur de son film [[Holy Motors]] lors du [[Festival de Cannes 2012]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur français a débuté sa carrière cinématographique avec le film [[Boy Meets Girl]] en 1984, ce qui lui a valu de se faire remarquer dès son premier long métrage ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,6 +20,12 @@ indice_5 :
   - Snowpiercer
 indice_6 : 
   - réalisateur coréen
+nationalite:
+  - "Corée du Sud"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur international désormais très présent dans les quiz grâce à Parasite, aux Oscars, au cinéma sud-coréen et à plusieurs films marquants."
 revue_claude: 2026-12-14
@@ -43,9 +49,3 @@ En 2019, son film [[Parasite]] a marqué l'histoire en devenant le premier long 
 Un fait étonnant est que Bong Joon-ho est le seul réalisateur à ce jour dont tous les films ont été diffusés au [[Festival de Cannes]], un exploit qui souligne son impact important dans l'industrie du cinéma. 
 
 En 2006, il a également dirigé le film [[The Host]], qui a battu des records en Corée du Sud en devenant le film le plus vu de l'année avec plus de 13 millions de spectateurs.
-
-###### Archives questions
-
-Quel cinéaste a vu son film "[[Snowpiercer]]" adapté en [[série télévisée]], diffusée pour la première fois en 2020 sur [[TNT]] et plus tard sur [[Netflix]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scénariste et réalisateur a réalisé le film "[[The Host]]" en 2006 qui est devenu un énorme succès critique et commercial en [[Corée du Sud]] ? <!-- cm003 remplacée 2026-11-23 -->

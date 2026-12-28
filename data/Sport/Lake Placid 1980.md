@@ -21,16 +21,15 @@ indice_6:
   - Lake Placid
 culture_g_score: 72
 culture_g_justification: "Les Jeux de Lake Placid sont très rentables grâce au Miracle on Ice, à Eric Heiden et à plusieurs repères olympiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Lake Placid 1980](https://upload.wikimedia.org/wikipedia/commons/d/db/Lake_Placid_1980_Winter_Olympics.jpg)
 
 ###### Questions
 
-Quel événement sportif international a été marqué par le célèbre « [[Miracle on Ice]] », où l'équipe de [[Sport/Hockey sur glace]] des [[États-Unis]] a battu l'[[Union soviétique]] ?  
+Quels [[Jeux olympiques d'hiver]] sont marqués par le « [[Miracle on Ice]] », victoire des hockeyeurs américains sur l'[[Union soviétique]] ?
 
 Dans quelle édition des [[Jeux olympiques d'hiver]] l'athlète [[Eric Heiden]] a-t-il remporté cinq médailles d'or en [[patinage de vitesse]] ?  
-
-À quelle compétition internationale a eu lieu le retour du [[bobsleigh]] dans les [[Jeux olympiques]] après une absence de 12 ans ?
 
 ###### Description
 

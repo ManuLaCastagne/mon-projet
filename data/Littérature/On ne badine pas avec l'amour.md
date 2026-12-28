@@ -22,6 +22,9 @@ indice_6 :
   - XIXe siècle
 questions:
  - En 1834, quel titre en forme de proverbe Alfred de Musset a-t-il donné à une pièce ?
+auteur:
+  - "[[Alfred de Musset]]"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pièce classique de Musset, souvent citée avec ses personnages et le romantisme, mais moins incontournable que les grands chefs-d’œuvre scolaires."
 revue_claude: 2026-12-04
@@ -44,7 +47,3 @@ Présentée pour la première fois au Théâtre-Français en 1861, cette œuvre 
 Un fait étonnant et peu connu est que [[Alfred de Musset]] a rédigé cette pièce en seulement huit jours, un exploit qui pourrait surprendre de nombreux amateurs de théâtre. 
 
 Parmi les pièces de Musset, elle est réputée pour contenir l'une des citations les plus célèbres de l'auteur sur l'amour : "Le bonheur est chose légère et charmante; on le brise en le touchant."
-
-###### Archives questions
-
-Quel est le nom de la comédie en trois actes, publiée en 1834, qui tourne autour du dilemme entre passion amoureuse et devoir social ? <!-- cm003 archivée 2026-11-23 -->

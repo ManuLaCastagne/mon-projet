@@ -34,9 +34,3 @@ Elle fut la capitale de plusieurs dynasties chinoises et abrite de nombreux site
 De plus, [[Nankin]] a été tristement célèbre pour le Massacre de [[Nankin]], un événement tragique survenu pendant la Seconde Guerre sino-japonaise en 1937. 
 
 Aujourd'hui, [[Nankin]] est une métropole moderne qui conjugue traditions anciennes et développement contemporain, attirant de nombreux touristes et chercheurs intéressés par son passé complexe.
-
-###### Archives questions
-
-Quelle ville chinoise a été le théâtre du tristement célèbre massacre perpétré par l'armée japonaise pendant la Seconde Guerre mondiale, connu sous le nom de [[Massacre de Nankin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le site de la tristement célèbre "Zone de sécurité" créée par des étrangers pour protéger les civils chinois pendant l'invasion japonaise de 1937 ? <!-- cm003 archivée 2026-11-23 -->

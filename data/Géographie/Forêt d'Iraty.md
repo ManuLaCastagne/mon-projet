@@ -24,6 +24,10 @@ indice_6 :
   - randonnée
 questions:
  - Quelle forêt du Pays basque, située entre la France et l'Espagne constitue la plus grande hêtraie d'Europe?
+pays:
+  - "France"
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Grande forêt basque présentant un intérêt naturel réel, mais rarement mobilisée dans les quiz généralistes."
 revue_claude: 2026-12-19
@@ -48,9 +52,3 @@ Elle s'élève dans les [[Pyrénées-Atlantiques]] et s'étend partiellement sur
 Un fait étonnant peu connu est que la forêt d'Iraty abrite des arbres remarquables qui peuvent atteindre 40 mètres de hauteur et vivre plus de 250 ans, ce qui en fait un site naturel d'importance exceptionnelle en Europe. 
 
 Chaque année, depuis sa première mention écrite en 1830, la forêt maintient sa réputation de lieu mystique et largement préservé, réservé aux randonneurs et aux amoureux de la nature.
-
-###### Archives questions
-
-Dans quelle forêt française, célèbre pour ses magnifiques paysages, peut-on découvrir des chalets datant de 1967 conçus pour accueillir les randonneurs? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la forêt qui abrite une station d'élevage de [[pottoks]] sauvages, petits chevaux basques, renommée pour sa biodiversité exceptionnelle? <!-- cm003 remplacée 2026-11-23 -->

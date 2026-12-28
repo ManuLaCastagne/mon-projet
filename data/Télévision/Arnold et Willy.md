@@ -20,6 +20,9 @@ indice_6 :
   - Série des années 80
 questions:
  - Quel feuilleton américain, dont l'un des personnages est Philip Drummond, a un générique dans lequel on entend "acceptons les différences"?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Sitcom américaine très reconnaissable en France, principalement interrogée sur son titre original, ses acteurs et ses thèmes sociaux."
 revue_claude: 2026-11-30
@@ -43,11 +46,3 @@ Elle met en scène les aventures de deux frères afro-américains, [[Arnold Jack
 Un fait étonnant concernant la série est que [[Gary Coleman]], malgré son rôle d'enfant, avait 10 ans de plus que l'âge de son personnage lors du tournage en 1986, en raison d'une condition médicale rare qui ralentissait sa croissance. 
 
 La série a également introduit des sujets de société délicats, comme le racisme et la toxicomanie, et était connue en France pour son célèbre générique chanté par [[Dorothée]].
-
-###### Archives questions
-
-Quel est le nom de la série où les personnages [[Arnold]] et [[Willy]] ont été interprétés par [[Gary Coleman]] et [[Todd Bridges]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre français de la série télévisée américaine [[Diff'rent Strokes]], diffusée pour la première fois en [[France]] sur [[TF1]] en [[1982]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la série télévisée qui a abordé des thèmes sociaux importants dans les années [[1980]] tout en mettant en scène une famille recomposée vivant à [[New York]] ? <!-- cm003 remplacée 2026-11-23 -->

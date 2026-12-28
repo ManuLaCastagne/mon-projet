@@ -20,6 +20,9 @@ indice_6 :
   - duchesse de Windsor
 questions:
  - En 1937, quelle Américaine le duc de Windsor épouse-t-il au château de Candé, après qu'il eut renoncé à la royauté ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Personnalité liée à l’abdication d’Édouard VIII, souvent utilisée dans les quiz britanniques, mais avec une portée historique assez spécialisée."
 revue_claude: 2026-12-06
@@ -43,9 +46,3 @@ Avant de devenir duchesse de [[Windsor]], elle avait été mariée successivemen
 Fait surprenant : [[Wallis Simpson]] et [[Édouard VIII]] sont devenus les premiers membres de la famille royale à apparaître lors d'une émission télévisée dans les années [[1930]], marquant une étape significative dans la médiatisation de la monarchie.
 
 Le couple a vécu en exil pendant la majeure partie de leur vie commune, s'installant principalement en France après l'abdication, et a entretenu des relations avec des figures notables de l'époque, comme le milliardaire [[Aristote Onassis]] et le chef d'État [[Adolf Hitler]].
-
-###### Archives questions
-
-Quel était le surnom de [[Bessie Wallis Warfield]], une mondaine américaine née en [[1896]], qui a épousé plus tard le duc de Windsor ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre du gratin mondain américain a été critiqué pour ses liens présumés avec le régime nazi dans les années [[1930]] et [[1940]] ? <!-- cm003 remplacée 2026-11-23 -->

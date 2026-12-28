@@ -36,9 +36,3 @@ On le reconnaît facilement grâce à ses motifs rouges et noirs distinctifs qui
 Contrairement à ce que l'on pourrait croire, le gendarme ne possède pas d'ailes fonctionnelles et se nourrit principalement de graines, favorisant souvent celles de [[Tilleul européen]], particulièrement à la fin de l'été. 
 
 Un fait étonnant est que le gendarme a été l'un des rares insectes étudiés par des entomologistes au cours du 18ème siècle, aux alentours de [[1775]], à être reconnu pour son rôle fascinant dans la recherche des mécanismes de communication chimique chez les insectes.
-
-###### Archives questions
-
-Quel insecte, souvent associé au printemps, est célèbre pour sa coloration rouge et noire et est aussi surnommé "soldat" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel insecte, parfois confondu avec une [[punaise]], est intriguant en raison de sa capacité à rester immobile sur les troncs des [[tilleuls]] ? <!-- cm003 remplacée 2026-11-23 -->

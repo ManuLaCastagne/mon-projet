@@ -20,8 +20,14 @@ indice_6 :
   - Consultant sportif
 questions:
  - En 1980 à Moscou, quel judoka français remporte la médaille d'or des super-légers ?
+nationalite:
+  - "France"
+metier:
+  - "judoka"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Champion olympique français de judo, mais référence ancienne et relativement secondaire dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Thierry Rey](https://upload.wikimedia.org/wikipedia/commons/6/69/Thierry_Rey%2C_french_judoka.jpg)
 
@@ -29,9 +35,7 @@ culture_g_justification: "Champion olympique français de judo, mais référence
 
 Quel judoka français a remporté la médaille d'or lors des [[Jeux olympiques]] de [[Moscou]] en [[1980]] dans la catégorie des poids super-légers ?
 
-Quel ancien judoka est devenu le directeur sportif de la [[Fédération française de judo]] après avoir pris sa retraite sportive ?
-
-Quel judoka est connu pour avoir été en couple avec [[Céline Dion]] dans les années [[1980]] ?
+Quel judoka, champion du monde en 1979, est devenu conseiller sport de [[François Hollande]] en 2012 ?
 
 ###### Description
 

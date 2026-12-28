@@ -22,12 +22,11 @@ questions:
  - Phénomène découvert pour un élément chimique particulier par Otto Hahn et Fritz Strassmann en 1938, je suis rarement spontané. Entraînant un dégagement d'énergie considérable, ce qui initie une réaction en chaîne, je peux être provoqué par le bombardement du noyau par des...
 culture_g_score: 84
 culture_g_justification: "Processus central pour comprendre l’arme nucléaire, les réacteurs, la physique atomique et l’histoire contemporaine."
+revue_claude: 2026-12-27
 ---
 ![Image de Fission](https://upload.wikimedia.org/wikipedia/commons/9/9e/Nuclear_fission_illustration.svg)
 
 ###### Questions
-
-Quel processus nucléaire, initié par [[Enrico Fermi]] en 1934 à travers l'utilisation de neutrons lents, a conduit au développement des premiers réacteurs nucléaires ?
 
 Quel phénomène a été découvert en 1938 par [[Otto Hahn]] et [[Fritz Strassmann]], démontré par [[Lise Meitner]] et [[Otto Frisch]], et décrit comme la division d'un noyau atomique en fragments plus petits ?
 

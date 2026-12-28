@@ -20,6 +20,7 @@ questions:
  - Quel dieu romain, protecteur des bergers, et parfois qualifié de Lupercus car il a le pouvoir d'éloigner les loups des troupeaux?
 culture_g_score: 40
 culture_g_justification: "Divinité romaine secondaire, principalement connue par son rapprochement avec Pan et les Lupercales."
+revue_claude: 2026-12-27
 ---
 ![Image de Faunus](https://upload.wikimedia.org/wikipedia/commons/1/11/Common_false_head_%28Oxylides_faunus_faunus%29_female.jpg)
 
@@ -28,8 +29,6 @@ culture_g_justification: "Divinité romaine secondaire, principalement connue pa
 Quel dieu romain, associé à la nature et à la fertilité, partage des caractéristiques avec le dieu grec [[Pan]] ?
 
 Quel dieu était célébré lors des [[Lupercales]], une fête qui se tenait chaque année le 15 février dans la Rome antique ?
-
-Quel dieu du panthéon romain a été considéré comme le petit-fils du roi légendaire [[Mythologie/Atlas]] et le fils de la nymphe [[Marica]] selon certains mythes ?
 
 ###### Description
 

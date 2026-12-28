@@ -18,16 +18,13 @@ indice_6:
   - mythe grec
 culture_g_score: 44
 culture_g_justification: "Thétys est une Titanide utile pour distinguer plusieurs figures homonymes, mais elle reste très spécialisée dans la mythologie grecque."
+revue_claude: 2026-12-27
 ---
 ![Image de Thétys](https://upload.wikimedia.org/wikipedia/commons/c/c3/Thetys_vagina_2709281.jpg)
 
 ###### Questions
 
-Quelle néréide a tenu son fils [[Achille]] par le talon lorsqu'elle l'a plongé dans le [[Styx]] pour le rendre insensible à toute blessure ? <!-- score: 5 -->
-
 Dans la [[mythologie grecque]], quelle Titanide, fille d'[[Ouranos]] et de [[Gaïa]], personnifie la fécondité de la mer ? <!-- score: 4 -->
-
-Quel personnage de la [[mythologie grecque]], une des [[Néréides]], a été mariée à [[Pélée]] au cours d'une union célébrée en grande pompe, occasion durant laquelle [[Éris]] a jeté la fameuse [[pomme de discorde]] ?
 
 Quelle [[Titane]] de la [[mythologie grecque]], épouse de l'[[Océan]] et mère des [[Océanides]], partage son nom avec une lune de [[Saturne]] découverte en 1684 ? <!-- score: 3 -->
 ###### Description

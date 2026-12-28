@@ -24,6 +24,7 @@ questions:
  - En 1985, quel groupe britannique est fondé par Mark et Davis Knopfler ?
 culture_g_score: 84
 culture_g_justification: "Groupe de rock mondialement connu, régulièrement interrogé via Mark Knopfler, «Brothers in Arms», «Money for Nothing» et ses succès."
+revue_claude: 2026-12-28
 ---
 ![Image de Dire Straits](https://upload.wikimedia.org/wikipedia/commons/a/a2/Dire_straits_22101985_23_800.jpg)
 
@@ -31,7 +32,7 @@ culture_g_justification: "Groupe de rock mondialement connu, régulièrement int
 
 Quel groupe de rock britannique formé en 1977 a connu un immense succès avec l'album "[[Brothers in Arms]]" sorti en 1985 ?
 
-Quel groupe a interprété la chanson "[[Money for Nothing]]", qui a été l'un des premiers clips diffusés sur [[MTV]] en format numérique en 1985 ?
+Quel groupe enregistre en 1985 « [[Money for Nothing]] », où [[Sting]] chante « I want my [[MTV]] » ?
 
 Quel groupe de rock a été fondé par [[Mark Knopfler]] et son frère [[David Knopfler]] ?
 

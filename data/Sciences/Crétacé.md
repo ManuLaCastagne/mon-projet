@@ -22,14 +22,13 @@ questions:
  - Comment appelle-t-on la dernière période de l'ère secondaire marquée par la disparition des dinosaures?
 culture_g_score: 80
 culture_g_justification: "Le Crétacé est une période géologique classique, fréquemment associée aux dinosaures, aux plantes à fleurs et à leur extinction."
+revue_claude: 2026-12-27
 ---
 ![Image de Crétacé](https://upload.wikimedia.org/wikipedia/commons/1/19/Reconstruction_of_Marsupites_testudinarius.png)
 
 ###### Questions
 
 Pendant quelle période géologique, ayant pris fin il y a environ [[66 millions d'années]], les [[dinosaures]] ont-ils dominé la terre avant leur extinction ?
-
-Quel est le nom de la période marquant la fin de l'ère [[Mésosoïque]], connue pour la grande prolifération d'espèces florales et animales aujourd'hui éteintes ? <!-- score: 5 -->
 
 Dans quelle période géologique la première apparition des [[plantes à fleurs]] a-t-elle eu lieu, transformant considérablement les écosystèmes terrestres ?
 

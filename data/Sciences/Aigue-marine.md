@@ -22,16 +22,13 @@ questions:
  - Pierre précieuse devant mon nom au latin "aqua marina", j'étais considérée autrefois comme protectrice des marins.
 culture_g_score: 44
 culture_g_justification: "Gemme identifiable par sa couleur et son appartenance au béryl, mais surtout limitée à des questions de minéralogie et de joaillerie."
+revue_claude: 2026-12-27
 ---
 ![Image de Aigue-marine](https://upload.wikimedia.org/wikipedia/commons/6/63/Aigue_Marine.jpg)
 
 ###### Questions
 
-Quel est le nom de la pierre précieuse qui est communément associée à la couleur bleu-vert et est utilisée pour célébrer les 19 ans de mariage ?
-
-Quelle gemme, connue pour ses propriétés de protection lors des voyages en mer, tient son nom du latin pour "eau de mer" et est une variété de [[béryl]] ?
-
-Quel minéral, découvert pour la première fois en [[1805]] dans les [[Montagnes d'Erongo]] en [[Namibie]], est typiquement utilisé dans la fabrication de bijoux en raison de sa teinte douce et apaisante ?
+Quelle variété bleu-vert de béryl, réputée protéger les marins, tient son nom du latin « eau de mer » ?
 
 ###### Description
 

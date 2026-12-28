@@ -14,18 +14,14 @@ indice_5 :
   - Abraham
 indice_6 : 
   - Mystère
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Sabéisme](https://upload.wikimedia.org/wikipedia/commons/d/d6/Zab_rivers_ku.png)
 
 ###### Questions
 
-Quelle ancienne religion était pratiquée par les [[Sabéens]] et se concentrait sur l'adoration des étoiles et des astres dans la région de l'[[Arabie du Sud]] antique ? 
-
 Comment appelle-t-on le courant religieux associé à l'adoration d'astres et mentionné dans plusieurs textes religieux et historiques, notamment dans le [[Coran]] ?
-
-Quel terme désigne la croyance ancienne liée à la vénération des corps célestes, souvent associée à la civilisation de [[Saba]] ? <!-- score: 4 -->
 
 ###### Description
 

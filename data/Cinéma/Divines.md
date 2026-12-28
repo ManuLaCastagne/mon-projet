@@ -22,9 +22,12 @@ indice_6 :
   - exploration des rêves
 questions:
  - En 2016, quel film d'Houda Benyamina, ayant pour cadre la banlieue parisienne, met en scène la jeune Dounia et son amie Maimouna?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français primé à Cannes et aux César, utile pour le cinéma social et Houda Benyamina, mais encore relativement récent."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-28
 ---
 ![Image de Divines](https://upload.wikimedia.org/wikipedia/commons/2/24/C%C3%A9sars_2017_9.jpg)
 
@@ -38,8 +41,10 @@ Quel film de 2016, présenté à la [[Quinzaine des réalisateurs]], reçoit en 
 
 ###### Description
 
-[[Divines]] est un film français réalisé par [[Houda Benyamina]], sorti en 2016. Le film a été récompensé par la [[Caméra d'or]] au [[Festival de Cannes]] la même année, soulignant l'originalité et la puissance de ce premier long métrage. [[Oulaya Amamra]], qui incarne le personnage principal, a remporté le [[César du Meilleur Espoir Féminin]] en 2017 pour son interprétation saisissante. Le scénario captivant met en lumière les aspirations et les défis de deux adolescentes vivant en banlieue parisienne, s'intéressant aux thèmes de l'amitié et de la quête de liberté.
+Divines est un film franco-qatari réalisé par [[Houda Benyamina]], présenté à la [[Quinzaine des réalisateurs]] du [[festival de Cannes 2016]] et sorti en salles le 31 août 2016. Le film a été récompensé par la [[Caméra d'or]] au [[Festival de Cannes]] la même année, soulignant l'originalité et la puissance de ce premier long métrage. [[Oulaya Amamra]], qui incarne Dounia, remporte en 2017 le [[César du meilleur espoir féminin]], et [[Déborah Lukumuena]], qui joue son amie Maimouna, celui de la [[César de la meilleure actrice dans un second rôle|meilleure actrice dans un second rôle]] ; le film reçoit aussi le [[César du meilleur premier film]]. Le scénario captivant met en lumière les aspirations et les défis de deux adolescentes vivant en banlieue parisienne, s'intéressant aux thèmes de l'amitié et de la quête de liberté.
 
-###### Archives questions
+###### Archives description
 
-Quel film a été diffusé sur [[Netflix]] après avoir remporté le [[Prix Lumière]] de l'espoir en 2016 ? <!-- cm003 remplacée 2026-11-23 -->
+[[Divines]] est un film français réalisé par [[Houda Benyamina]], sorti en 2016. <!-- cm034 corrigée 2026-12-28 -->
+
+[[Oulaya Amamra]], qui incarne le personnage principal, a remporté le [[César du Meilleur Espoir Féminin]] en 2017 pour son interprétation saisissante. <!-- cm034 corrigée 2026-12-28 -->

@@ -22,16 +22,13 @@ questions:
  - Lors des JO d'hiver 2002, dans quelle discipline l'Australien Steven Bradbury s'impose-t-il grâce à la chute de ses adversaires ?
 culture_g_score: 60
 culture_g_justification: "Discipline olympique d’hiver reconnaissable par ses courses en peloton, ses chutes spectaculaires et son anneau court, avec une fréquence modérée."
+revue_claude: 2026-12-27
 ---
 ![Image de Short-track](https://upload.wikimedia.org/wikipedia/commons/8/81/Patins_de_short-track_sur_un_aff%C3%BBteur.jpg)
 
 ###### Questions
 
 Dans quel sport olympique d'hiver, introduit en [[1992]] aux [[Jeux olympiques d'Albertville]], les compétiteurs effectuent plusieurs tours d'un anneau de glace très court à grande vitesse ?
-
-Quel sport de vitesse sur glace, originaire de [[Amérique du Nord]], est devenu célèbre pour ses chutes fréquentes et spectaculaires lors des compétitions internationales ?
-
-Dans quelle discipline sportive le titre de champion du monde a-t-il été décerné pour la première fois en [[1976]] lors des [[Championnats du Monde de Gothenburg]] ?
 
 ###### Description
 

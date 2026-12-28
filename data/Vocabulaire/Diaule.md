@@ -14,15 +14,12 @@ indice_5 :
   - Grèce antique
 indice_6 : 
   - Musiciens ambulants
+revue_claude: 2026-12-27
 ---
 
 ![Image de Diaule](https://upload.wikimedia.org/wikipedia/commons/4/43/Hexentanzplatz_-_Teufel.jpg)
 
 ###### Questions
-
-Quel nom spécifique donne-t-on à une [[flûte]] utilisée dans la [[Grèce antique]] pour accompagner les récitations poétiques et les rites religieux ?
-
-Quel est le terme grec désignant un ancien instrument de musique à vent, souvent confondu avec l'[[aulos]], joué par l'[[Aède]] et les prêtres dans l'[[Antiquité gréco-romaine]] ?
 
 ###### Description
 

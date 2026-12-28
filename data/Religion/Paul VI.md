@@ -20,6 +20,10 @@ indice_6 :
   - Canonisation 2018
 questions:
  - En 1965, quel pape a clos le 2e concile du Vatican ?
+nationalite:
+  - "Vatican"
+  - "Italie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pape important de l'après-Concile Vatican II, surtout interrogé sur Humanae Vitae, les voyages pontificaux et les transformations de l'Église."
 revue_claude: 2026-12-03
@@ -41,11 +45,3 @@ Avant de devenir pontife, il a eu une longue carrière au sein du service diplom
 Un fait peu connu est que [[Paul VI]] est le premier pape à avoir visité six continents au cours de son pontificat, illustrant son engagement envers l'universalité de l'Église. 
 
 Il a également été le premier pape à s'adresser aux Nations Unies, prononçant un discours mémorable en 1965 qui appelait à la paix mondiale.
-
-###### Archives questions
-
-En quelle année le pape [[Paul VI]] a-t-il publié l'encyclique [[Humanae Vitae]] abordant la régulation des naissances? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pape a fermé les portes de la [[Basilique Saint-Pierre]] pour la première fois depuis 1300 lors de l'[[Année Sainte]] de 1975? <!-- cm003 archivée 2026-11-23 -->
-
-Quel pape a été le premier à se rendre sur les cinq continents, inaugurant un style de papauté itinérante dans les années 1960 et 1970? <!-- cm003 remplacée 2026-11-23 -->

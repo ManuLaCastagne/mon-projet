@@ -22,6 +22,12 @@ indice_6 :
   - The Good the Bad & the Queen
 questions:
  - Leader notamment de Blur.
+nationalite:
+  - "Royaume-Uni"
+  - "Islande"
+metier:
+  - "musicien"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Artiste important de la pop britannique grâce à Blur et Gorillaz, mais ses activités parallèles restent moins classiques en quiz."
 revue_claude: 2026-12-19
@@ -45,9 +51,3 @@ En 1998, il a co-créé le groupe virtuel [[Gorillaz]] avec l'artiste [[Jamie He
 En plus de sa carrière dans le rock, Albarn s'est aventuré dans l'opéra avec des œuvres comme "Monkey: Journey to the West", présenté pour la première fois en 2007.
 
 Un fait étonnant est qu'il a obtenu un doctorat honorifique en musique de l'[[Université de Londres]] en 2006, bien qu'il n'ait jamais terminé ses études universitaires.
-
-###### Archives questions
-
-Quel musicien britannique, membre fondateur des groupes [[Blur]] et [[Gorillaz]], a également composé l'opéra contemporain [[Dr Dee]] en 2012 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a écrit la musique du film [[101 Reykjavík]] et a collaboré avec le compositeur [[Michael Nyman]] sur ce projet en 2000 ? <!-- cm003 remplacée 2026-11-23 -->

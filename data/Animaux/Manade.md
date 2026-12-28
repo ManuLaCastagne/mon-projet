@@ -17,6 +17,7 @@ questions:
  - Composée de chevaux,  de vaches ou de taureaux sauvages, j'évolue en liberté sous la surveillance de cavaliers appelés gardians.
 culture_g_score: 40
 culture_g_justification: "Terme régional lié à l’élevage camarguais, pertinent surtout dans des questions françaises ou locales."
+revue_claude: 2026-12-27
 ---
 ![Image de Manade](https://upload.wikimedia.org/wikipedia/commons/d/db/Manade_%C3%A0_Cong%C3%A9nies.jpg)
 
@@ -25,8 +26,6 @@ culture_g_justification: "Terme régional lié à l’élevage camarguais, perti
 Quel terme désigne un élevage de [[taureaux]] de [[Camargue]] depuis le XIXe siècle?
 
 Quel est le nom utilisé pour décrire une exploitation dédiée à l'élevage de [[taureaux]] et de [[chevaux]] en [[Provence]] et en [[Languedoc]]?
-
-Quel mot d'origine [[provençale]], officialisé par la [[Confrérie des gardians]] en [[1909]], désigne une ferme où l'on élève des [[bovins]] dans le delta du [[Rhône]]?
 
 ###### Description
 

@@ -3,5 +3,6 @@
   "alwaysUpdateLinks": true,
   "newFileLocation": "folder",
   "newFileFolderPath": "Culture générale",
-  "attachmentFolderPath": "attachments"
+  "attachmentFolderPath": "attachments",
+  "propertiesInDocument": "hidden"
 }

@@ -18,14 +18,19 @@ indice_5:
   - Paris-Dakar
 indice_6:
   - Vitesse
+nationalite:
+  - "France"
+metier:
+  - "skieur"
+  - "pilote"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Son double parcours en ski alpin et en rallye fournit plusieurs angles, mais il demeure une référence sportive secondaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Luc Alphand](https://upload.wikimedia.org/wikipedia/commons/8/81/Transat_Jacques_Vabre_-_20111029_Luc_Alphand_03_%28cropped%29.jpg)
 
 ###### Questions
-
-En 2015, quel ancien champion de ski a donné le départ des 24 Heures Vélo Shimano avant d'enfourcher son vélo ?
 
 Quel skieur alpin français a remporté la [[Coupe du monde de ski alpin]] en [[1997]] avant de devenir pilote automobile ? 
 

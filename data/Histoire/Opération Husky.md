@@ -38,9 +38,3 @@ Le général américain [[George S. Patton]], né à [[San Gabriel]], en [[Calif
 Avec environ 160 000 soldats débarqués durant les premiers jours, plus de 3 000 navires et près de 4 000 aéronefs, [[Opération Husky]] fut alors la plus grande invasion amphibie jamais organisée.
 
 La conquête de la [[Sicile]], achevée le 17 août 1943, précipita la chute de [[Benito Mussolini]] et contribua au retrait de l’[[Italie]] de l’[[Axe]].
-
-###### Archives questions
-
-Quelle opération militaire alliée de [[1943]] a marqué le début de la campagne pour sécuriser la [[Méditerranée centrale]] pendant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement militaire de [[1943]] a permis aux Alliés de préparer une avancée sur [[l’Italie continentale]] après le contrôle d'une île stratégique ? <!-- cm003 archivée 2026-11-23 -->

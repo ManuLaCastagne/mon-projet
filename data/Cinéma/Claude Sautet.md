@@ -22,6 +22,12 @@ indice_6:
   - maestro du cinéma collectif
 questions:
   - A quel cinéaste doit-on les films "Max et les ferrailleurs", "Nelly et monsieur Arnaud"...
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Cinéaste majeur du cinéma français, fréquemment associé aux Choses de la vie, aux acteurs français et à plusieurs classiques.
 revue_claude: 2026-12-14
@@ -47,7 +53,3 @@ Né le 23 février 1924, il a notamment dirigé l'inoubliable film "[[Les Choses
 En 1992, il obtient le César du meilleur réalisateur pour son film "[[Un cœur en hiver]]", qui montre encore une fois son talent à explorer les sentiments humains à travers le personnage interprété par [[Daniel Auteuil]]. 
 
 [[Claude Sautet]] nous a quittés le 22 juillet 2000, laissant derrière lui un héritage cinématographique qui continue d'inspirer de nombreux réalisateurs et cinéphiles.
-
-###### Archives questions
-
-Quel cinéaste est connu pour avoir coécrit le scénario du film d'[[horreur]] "Les Yeux sans visage" sorti en 1960 ? <!-- cm003 remplacée 2026-11-23 -->

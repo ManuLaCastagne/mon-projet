@@ -20,6 +20,12 @@ indice_5:
   - enseigne Ghost Writing
 indice_6:
   - Prix Médicis 2013
+nationalite:
+  - "France"
+metier:
+  - "écrivaine"
+  - "psychanalyste"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Autrice contemporaine connue pour Truismes et plusieurs prix littéraires, mais encore peu incontournable dans la culture générale large."
 revue_claude: 2026-12-21
@@ -45,11 +51,3 @@ Née le 3 janvier 1969 à [[Bayonne]], elle devient célèbre en 1996 avec la pu
 Un fait étonnant est que [[Marie Darrieussecq]] a été la [[première femme]] à recevoir à la fois le prix Médicis et le prix des Prix pour son roman "Il faut beaucoup aimer les hommes" en 2013. 
 
 Elle est également reconnue pour sa capacité à mêler thèmes sociaux et fiction dans ses écrits, abordant souvent les questions de l'identité et de la transformation.
-
-###### Archives questions
-
-Quel membre de l'[[Académie Goncourt]], élue en 2020, est également connue pour son engagement contre le plagiat dans le monde littéraire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain et psychanalyste française, née en 1969, a connu un succès fulgurant avec son premier roman "[[Truismes]]", publié en 1996 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Cette auteure a été la première à remporter le prix [[Médicis]] pour son livre "[[Il faut beaucoup aimer les hommes]]" en 2013 ; de qui s'agit-il ? <!-- cm003 remplacée 2026-11-23 -->

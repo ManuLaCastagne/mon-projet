@@ -16,6 +16,7 @@ indice_6 :
   - Scanneur
 culture_g_score: 68
 culture_g_justification: "Mot utile pour la reproduction des œuvres, l’édition et les anciennes communications, avec plusieurs emplois indépendants."
+revue_claude: 2026-12-27
 ---
 ![Image de Facsimilé](https://upload.wikimedia.org/wikipedia/commons/c/c3/SHARP_Fax_UX-D63CL.jpg)
 

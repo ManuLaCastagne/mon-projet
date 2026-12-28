@@ -6,5 +6,7 @@ tags:
   - France
 date: 1969
 ---
-Question : Quelle série américaine diffusée dès 1969 en France raconte l'amitié entre un ours et le jeune [[Mark]] ?
 
+###### Questions
+
+Quelle série américaine diffusée dès 1969 en France raconte l'amitié entre un ours et le jeune [[Mark]] ?

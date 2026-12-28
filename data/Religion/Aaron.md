@@ -20,6 +20,7 @@ indice_6 :
   - Veau d'or
 culture_g_score: 80
 culture_g_justification: "Aaron est une figure biblique majeure, rentable pour l'Exode, Moïse, le sacerdoce hébraïque et l'épisode du Veau d'or."
+revue_claude: 2026-12-27
 ---
 ![Image de Aaron](https://upload.wikimedia.org/wikipedia/commons/c/c5/The_Prophet_Harun_%28Aaron_In_Islam%29.png)
 
@@ -29,7 +30,7 @@ Quel frère aîné, selon la tradition biblique, a joué un rôle crucial en sou
 
 Qui, selon le livre de l'[[Exode]], a été choisi pour être le premier grand prêtre d'[[Israël]] et a dirigé les sacrifices dans le [[Tabernacle]] ?
 
-Quel personnage biblique a été impliqué dans la fabrication du [[Veau d'or]], un incident dramatique relaté autour de l'année [[1446 avant J.-C.]] selon certaines chronologies ?
+Quel frère de Moïse fabriqua le Veau d'or pendant que celui-ci se trouvait sur le Sinaï ?
 
 ###### Description
 

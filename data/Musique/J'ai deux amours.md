@@ -45,9 +45,3 @@ La chanson "J'ai deux amours" est interprétée pour la première fois par [[Jos
 Fait relativement méconnu, "J'ai deux amours" est l'une des rares chansons françaises à avoir été intégrée dans le répertoire officiel de la [[French Foreign Legion]], en dépit de son origine étrangère. 
 
 En 2006, [[Madeleine Peyroux]], une célèbre chanteuse de jazz, reprend "J'ai deux amours" en lui apportant une touche personnelle qui ravive l'intérêt pour cette chanson historique.
-
-###### Archives questions
-
-Quelle chanson emblématique de [[Josephine Baker]] est devenue un hymne pour les amoureux de [[Paris]], en mettant en avant son lien spécial avec la ville dès sa sortie en 1930 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel morceau, interprété par [[Josephine Baker]], exprime ses sentiments pour deux endroits distincts et a été enregistré pour la première fois au milieu des années 1930 ? <!-- cm003 remplacée 2026-11-23 -->

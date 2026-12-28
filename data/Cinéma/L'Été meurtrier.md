@@ -22,6 +22,9 @@ indice_6 :
   - adaptation de roman
 questions:
  - 1983, quel drame de Jean Becker réunit Adjani et Souchon dans un village provençal ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique français fréquemment mobilisable grâce à Jean Becker, Isabelle Adjani, Alain Souchon, Sébastien Japrisot et ses César."
 revue_claude: 2026-12-15
@@ -43,9 +46,3 @@ Dans quel film de [[Jean Becker]] (1983) [[Alain Souchon]] donne-t-il la répliq
 Le film met en vedette une performance remarquée d'[[Isabelle Adjani]], qui a remporté le [[César de la meilleure actrice]] pour son rôle d'[[Éliane]], une jeune femme en quête de vengeance. 
 
 [[Alain Souchon]] joue également un rôle clé dans le film, interprétant le personnage de [[Pin Pon]], avec lequel [[Éliane]] entretient une relation complexe.
-
-###### Archives questions
-
-Dans quel film [[Alain Souchon]] fait-il ses débuts au cinéma, jouant aux côtés d'[[Isabelle Adjani]] et de [[Michel Galabru]] dans une petite ville du sud de la France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[Jean Becker]] sorti en 1983 trouve-t-on [[Isabelle Adjani]] dans le rôle d'une jeune femme cherchant à se venger d'un passé trouble révélé par un secret de famille ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

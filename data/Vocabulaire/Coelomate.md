@@ -14,6 +14,7 @@ indice_5 :
   - Mollusques
 indice_6 : 
   - Évolution
+revue_claude: 2026-12-27
 ---
 
 ![Image de Coelomate](https://upload.wikimedia.org/wikipedia/commons/9/9b/Tripneustes_ventricosus_%28West_Indian_Sea_Egg-top%29_and_Echinometra_viridis_%28Reef_Urchin_-_bottom%29.jpg)
@@ -23,8 +24,6 @@ indice_6 :
 Quel type d'organisme possède une cavité corporelle complètement bordée de tissus dérivés du [[mésoderme]] ?  
 
 Quel terme désigne les animaux dont le [[cœlome]] est complètement entouré par le [[mésoderme]] ?  
-
-Quel est le nom du groupe auquel appartiennent des organismes comme les [[mollusques]], les [[annélides]] et les [[cordés]] en raison de leur structure corporelle ?
 
 ###### Description
 

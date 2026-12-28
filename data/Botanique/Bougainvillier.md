@@ -14,8 +14,10 @@ indice_6:
   - Plante ornementale
 culture_g_score: 64
 culture_g_justification: "Plante ornementale très reconnaissable dans les régions chaudes, avec des liens à l’horticulture, aux bractées et à l’exploration française."
+revue_claude: 2026-12-28
 ---
-![Image de Bougainvillier](https://upload.wikimedia.org/wikipedia/commons/b/b1/Santorin_%28GR%29%2C_Ia_--_2017_--_2698.jpg)
+![Image de Bougainvillier](https://upload.wikimedia.org/wikipedia/commons/b/ba/Bougainvillier_-_tha%C3%AFlande.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b1/Santorin_%28GR%29%2C_Ia_--_2017_--_2698.jpg -->
 
 ###### Questions
 

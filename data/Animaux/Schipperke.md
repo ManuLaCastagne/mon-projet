@@ -15,14 +15,13 @@ indice_6 :
   - Chien de garde
 culture_g_score: 31
 culture_g_justification: "Race canine belge distinctive mais peu célèbre et peu rentable comparée aux grandes races classiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Schipperke](https://upload.wikimedia.org/wikipedia/commons/5/58/Schipperke0001.jpg)
 
 ###### Questions
 
-[[Comment]] s'appelle la race de chien d'origine belge connue pour son absence de queue et souvent appelée "petit capitaine noir" ?
-
-Quel chien a été reconnu par le [[Kennel Club Américain]] en [[1904]] comme l'une des rares races à être totalement noire de naissance ?
+Quelle race de chien belge à robe noire doit son nom à un mot néerlandais signifiant « petit navigateur » ?
 
 Quel type de chien, souvent utilisé sur les péniches et dans les fermes, est surnommé le "diable noir de [[Belgique]]" grâce à son caractère alerte et énergique ?
 

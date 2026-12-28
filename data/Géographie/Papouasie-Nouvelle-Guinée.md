@@ -46,9 +46,3 @@ Elle est connue pour sa diversité linguistique étonnante, abritant environ 841
 Fait étonnant, en 1953, la découverte de la vallée de [[Baliem]], cachée dans la région montagneuse de [[Western Highlands]], a révélé l'existence d'une population autochtone vivant dans un isolement complet du monde extérieur. 
 
 Le pays a obtenu son indépendance de l'[[Australie]] en 1975, devenant ainsi une république au sein du [[Commonwealth]].
-
-###### Archives questions
-
-Quel pays est connu pour abriter l'une des plus grandes diversités linguistiques au monde, avec plus de [[841 langues]] distinctes recensées en 2021 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel pays a obtenu son indépendance de l'[[Australie]] en 1975 et compte parmi les nations les plus enclavées et les moins explorées du monde ? <!-- cm003 remplacée 2026-11-23 -->

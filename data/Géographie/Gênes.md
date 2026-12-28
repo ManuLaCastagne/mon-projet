@@ -24,8 +24,12 @@ indice_6 :
   - Palazzo Ducale
 questions:
  - Dans quelle ville d'Italie est né Christophe Colomb ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande cité portuaire italienne associée à Christophe Colomb, aux républiques maritimes, au commerce et à un patrimoine artistique majeur."
+revue_claude: 2026-12-28
 ---
 ![[Carte_Gênes.png]]
 
@@ -33,9 +37,7 @@ culture_g_justification: "Grande cité portuaire italienne associée à Christop
 
 Quelle ville d'[[Italie]] a vu naître le célèbre explorateur [[Christophe Colomb]] vers 1451 ?
 
-Quel port italien, fondé au IIe siècle avant J.-C., est aujourd'hui le plus grand port maritime du pays, avec une place essentielle dans le commerce méditerranéen ?
-
-Dans quelle ville italienne a été scellé l'accord en 2001 qui a donné naissance à l'[[Union mondiale pour la Nature]] lors du Forum mondial des [[OCDE]] ?
+Quel port est le plus important d'Italie et l'un des plus grands de la Méditerranée ?
 
 ###### Description
 

@@ -22,9 +22,15 @@ indice_6 :
   - Les Filles de l'aurore
 questions:
  - Qui chantait "Darjeeling", chanson qui figurait sur l'album "Univers", paru en 1987 ?
+nationalite:
+  - "France"
+metier:
+  - "pianiste"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteur français reconnu pour le croisement entre pop et classique, mais moins régulièrement mobilisé que les figures majeures."
-revue_claude: 2026-12-21
+revue_claude: 2026-12-28
 actualite: 2026
 ---
 ![Image de William Sheller](https://upload.wikimedia.org/wikipedia/commons/b/b3/Identite-WilliamSheller-1976-Sacem.png)
@@ -46,11 +52,3 @@ Il a étudié la musique au [[Conservatoire de Paris]] et a été fortement infl
 Fait étonnant, [[William Sheller]] a remporté en 1991 la Victoire de la musique de l'album de l'année avec "Sheller en solitaire", un concert exceptionnel donné uniquement avec un piano. 
 
 Son talent pour raconter des histoires émouvantes à travers ses chansons a fait de lui l'un des auteurs-compositeurs les plus appréciés en France.
-
-###### Archives questions
-
-Quelle personnalité musicale a remporté en 1991 le [[Victoires de la musique]] pour le meilleur album avec "[[Sheller en solitaire]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[compositeur]] et [[chanteur]] français, né en 1946, a été influencé par la musique classique et le rock psychédélique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a écrit une [[symphonie]] intitulée "[[Symphoman]]" en 1975, mêlant musique classique et pop ? <!-- cm003 archivée 2026-11-23 -->

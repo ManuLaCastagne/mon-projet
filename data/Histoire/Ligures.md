@@ -22,16 +22,11 @@ questions:
  - Quel peuple ancien de la côte méditerranéenne a donné son nom à une région de l'Italie dont le chef-lieu est Gênes?
 culture_g_score: 40
 culture_g_justification: "Peuple antique utile pour quelques questions sur l’Italie et la Gaule, mais peu fréquent dans les quiz généralistes."
+revue_claude: 2026-12-26
 ---
 ![Image de Ligures](https://upload.wikimedia.org/wikipedia/commons/f/fb/Popolazioni_preromane_del_Piemonte.jpg)
 
 ###### Questions
-
-Quel peuple antique est mentionné par [[Tite-Live]] comme habitant la région de [[Gênes]] au moment de sa fondation en [[218 av. J.-C.]] ?
-
-Quel groupe ethnique, selon [[Pline l'Ancien]], occupait la majeure partie de la côte méditerranéenne de [[la France]] et du [[nord de l'Italie]] avant l'arrivée des [[Romain]]s au [[IIIe siècle av. J.-C.]] ?
-
-Quel peuple est évoqué dans les récits de [[Strabon]] pour avoir vécu dans la région de l'actuelle [[Ligurie]] pendant l'époque pré-romaine, avant d'être progressivement assimilé par les [[Gaulois]] au [[IIe siècle av. J.-C.]] ?
 
 ###### Description
 

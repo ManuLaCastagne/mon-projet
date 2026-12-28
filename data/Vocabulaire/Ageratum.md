@@ -14,13 +14,14 @@ indice_5 :
   - Amérique centrale
 indice_6 : 
   - Jardin ornemental
+revue_claude: 2026-12-27
 ---
 
 ![Image de Ageratum](https://upload.wikimedia.org/wikipedia/commons/9/96/Ageratum_houstonianum0.jpg)
 
 ###### Questions
 
-Quelle plante annuelle, souvent utilisée pour ses fleurs duveteuses de couleur bleue, est connue pour sa capacité à repousser naturellement les moustiques ?
+Quelle plante annuelle d'ornement, originaire d'Amérique, porte des fleurs duveteuses le plus souvent bleues ?
 ###### Description
 
 L'[[Ageratum]] est un genre de plantes de la famille des [[Astéracées]], originaires principalement des régions tropicales et subtropicales d'[[Amérique]]. 

@@ -46,11 +46,3 @@ Leur album emblématique, "Viva Bertaga", sorti en 1989, a consolidé leur répu
 Un fait étonnant souvent méconnu est qu’en 1989, ils ont réussi à remplir le [[Zénith de Paris]] trois soirs de suite, un exploit rare pour un groupe de leur genre musical, établissant un nouveau record à l'époque. 
 
 Après leur dissolution en 1989, leur influence sur la scène punk française persiste, avec de nombreux groupes citant [[Bérurier Noir]] comme une source d'inspiration majeure.
-
-###### Archives questions
-
-Quel groupe de punk rock français, formé en 1983, est connu pour ses performances théâtrales et ses costumes excentriques, incarnant l'esprit anarchique de l'époque ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a marqué les années 1980 en France avec son album "Macadam Massacre" sorti en 1984, contribuant à populariser la scène alternative ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe, dans l'histoire du punk français, a décidé de se séparer en 1989, malgré une popularité persistante, pour rester fidèle à ses principes anti-commerciaux ? <!-- cm003 remplacée 2026-11-23 -->

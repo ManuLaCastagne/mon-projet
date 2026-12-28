@@ -14,6 +14,7 @@ indice_5 :
   - XVIIIe siècle
 indice_6 : 
   - Cannon Foundry
+revue_claude: 2026-12-27
 ---
 
 ![Image de Caronade](https://upload.wikimedia.org/wikipedia/commons/6/6d/Karronade_im_Marinemuseum_D%C3%A4nholm_2.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel type de canon de marine, inventé par les [[écossais]] au [[XVIIIe siècle]], est connu pour sa légèreté et sa capacité à tirer à courte portée ?
-
-Quel type de canon a été utilisé par [[Napoléon Bonaparte]] lors de la bataille d'[[Aboukir]] pour son efficacité à courte portée ?
 
 Comment appelle-t-on un canon de marine conçu à [[Falkirk]] en Écosse par la [[Carron Company]], réputé pour sa facilité de manipulation par rapport aux canons de son époque ?
 

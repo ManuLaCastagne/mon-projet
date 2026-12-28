@@ -17,16 +17,11 @@ questions:
  - Quel est cet oiseau  exotique, voisin du perroquet introduit en France par accident à partir des aéroports ?
 culture_g_score: 60
 culture_g_justification: "Oiseau domestique très reconnaissable, présent dans les anecdotes, les espèces invasives et la culture populaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Perruche](https://upload.wikimedia.org/wikipedia/commons/7/76/Melopsittacus_undulatus_-_Vogelpark_Steinen_01.jpg)
 
 ###### Questions
-
-Quel type d'animal a appris à parler et a témoigné dans une affaire de meurtre dans le Michigan en [[2015]] ? <!-- score: 4 -->
-
-Quel oiseau a été reconnu officiellement comme un problème écologique en [[Australie]] après avoir été introduit dans le pays au [[XIXe siècle]] ?
-
-Quel est le surnom de l'espèce d'oiseau qui a été impliquée dans la chute de [[Nicolas Sarkozy]] de son pied-à-terre de [[Cap Nègre]] en [[2016]] lorsqu'il a essayé d'échapper à sa volière ? <!-- score: 5 -->
 
 ###### Description
 

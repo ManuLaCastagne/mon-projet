@@ -22,16 +22,22 @@ indice_6 :
   - Tzigane à Paris
 questions:
  - Quel acteur français incarne le personnage d'Eddie Vuibert dans les 3 volets du film "La Vérité si je mens!"?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Acteur français associé à plusieurs succès populaires et à un César, mais présentant une importance culturelle et une transversalité modérées."
+revue_claude: 2026-12-27
 ---
 ![Image de Richard Anconina](https://upload.wikimedia.org/wikipedia/commons/3/36/ANCONINA_Richard-24x30-NCb.jpg)
 
 ###### Questions
 
-Quel acteur a remporté le [[César du meilleur acteur]] dans un second rôle en 1989 pour son rôle dans [[Itinéraire d'un enfant gâté]] ?
+Quel acteur reçoit en 1984 le César du meilleur second rôle et celui du meilleur espoir masculin pour « [[Tchao Pantin]] » ?
 
-Quel célèbre acteur franco-italien a débuté sa carrière dans le film [[Le Bar du téléphone]] en 1980 ?
+Quel acteur joue Albert Duvivier dans « [[Itinéraire d'un enfant gâté]] » de [[Claude Lelouch]], rôle primé au festival de Chicago en 1988 ?
 
 Qui a interprété le personnage d'[[Eddy Caplan]] dans le film [[La Vérité si je mens !]] sorti en 1997 ?
 

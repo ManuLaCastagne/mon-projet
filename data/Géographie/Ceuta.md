@@ -24,19 +24,21 @@ indice_6 :
   - diversité culturelle avec influence espagnole et marocaine
 questions:
  - Quelle ville sur une presqu'île située en face de Gibraltar...
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Enclave espagnole régulièrement interrogée pour sa situation africaine, le détroit de Gibraltar et les relations avec le Maroc."
+revue_claude: 2026-12-28
 ---
 ![Image de Ceuta](https://upload.wikimedia.org/wikipedia/commons/a/a8/Plaza_de_%C3%81frica%2C_Ceuta%2C_Espa%C3%B1a%2C_2015-12-10%2C_DD_02.JPG)
 
 ![[Carte_Ceuta.png]]
 ###### Questions
 
-Quelle ville a été reconnue comme possession permanente de l'Espagne dans le Traité de Lisbonne en 1668, bien qu'elle soit géographiquement située sur le continent africain ? 
+Quelle ville d'Afrique du Nord le Portugal reconnaît-il officiellement comme espagnole par le traité de [[Lisbonne]] de 1668 ?
 
-Quel est le nom de l'enclave espagnole jouxtant le [[Détroit de Gibraltar]] qui est séparée du reste de l'Espagne par le [[Détroit de Gibraltar]] mais faisant partie intégrante de l'Union européenne ?
-
-Quelle ville constituant une région autonome d'Espagne est stratégiquement située entre la [[mer Méditerranée]] et l'[[Océan Atlantique]], jouxtant le Maroc au nord de l'Afrique ?
+Quelle ville autonome espagnole d'Afrique du Nord, voisine du Maroc, fait face à [[Gibraltar]] de l'autre côté du détroit ?
 
 ###### Description
 

@@ -23,17 +23,18 @@ indice_6 :
   - 8ème arrondissement de Paris
 culture_g_score: 84
 culture_g_justification: "Place parisienne mondialement identifiable grâce à l’Arc de triomphe, aux Champs-Élysées et à son histoire urbaine."
+revue_claude: 2026-12-28
 ---
 
 ![[Carte_Place de l'Étoile.png]]
 
 ###### Questions
 
-Quelle place parisienne a été renommée [[Place Charles de Gaulle]] en 1970, mais est toujours couramment appelée par son ancien nom?
+Quelle place parisienne, rebaptisée [[place Charles-de-Gaulle]] en 1970, garde dans l'usage son ancien nom ?
 
-Quelle place célèbre de [[Paris]] compte douze avenues partant de son rond-point, dont l'avenue des [[Champs-Élysées]]? <!-- score: 8 -->
+De quelle place de [[Paris]] partent en rayons douze avenues, dont l'[[avenue des Champs-Élysées]] ?
 
-Quel lieu géographique de la capitale française a vu l'inauguration de l'[[Arc de Triomphe]] en 1836?
+Sur quelle place parisienne l'[[Arc de Triomphe]] est-il inauguré en 1836 ?
 
 ###### Description
 

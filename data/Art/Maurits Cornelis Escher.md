@@ -23,6 +23,12 @@ indice_6 :
   - pavages géométriques
 questions:
  - Quel graveur et peintre néerlandais, maître de l'illusion optique, est connu pour ses jeux de perspectives d'architectures truquées?
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "graveur"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Escher est une référence très rentable grâce à ses illusions d'optique, ses œuvres célèbres, les mathématiques, la géométrie et les arts graphiques."
 ---

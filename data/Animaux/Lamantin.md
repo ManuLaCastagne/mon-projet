@@ -17,14 +17,13 @@ questions:
  - Quel mammifère herbivore aquatique, placide et inoffensif est présent jusque dans les années 1920 en Guadeloupe, où une commune lui doit son nom ?
 culture_g_score: 60
 culture_g_justification: "Mammifère marin facilement identifiable, associé aux sirènes, à l'écologie tropicale et aux menaces liées aux bateaux."
+revue_claude: 2026-12-27
 ---
 ![Image de Lamantin](https://upload.wikimedia.org/wikipedia/commons/b/b1/Manatee_photo.jpg)
 
 ###### Questions
 
-Quel animal aquatique, souvent confondu avec une sirène par les navigateurs européens au XVIIe siècle, est connu pour sa nature pacifique et son apparence massive ?
-
-En 2021, quelle espèce a été classée comme vulnérable par l'[[Union internationale pour la conservation de la nature (UICN)]] en raison de la perte de son habitat et des collisions avec des bateaux ?
+Quel mammifère marin herbivore, que [[Christophe Colomb]] prit pour une sirène en 1493, vit dans les eaux chaudes de l'Atlantique ?
 
 Quel grand mammifère marin, également appelé "vache de mer", se nourrit principalement de la végétation aquatique dans les régions tropicales et subtropicales de la [[Floride]], du [[Brésil]] et de l'[[Ouest de l'Afrique]] ?
 

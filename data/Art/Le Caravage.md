@@ -20,18 +20,24 @@ indice_5:
   - Italie
 indice_6:
   - Michelangelo Merisi
+nationalite:
+  - "Italie"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Le Caravage est central pour le baroque et le clair-obscur, tout en ouvrant sur la peinture religieuse, la vie d’artiste et son influence européenne."
+revue_claude: 2026-12-23
 ---
 ![Image de Le Caravage](https://upload.wikimedia.org/wikipedia/commons/7/73/Bild-Ottavio_Leoni%2C_Caravaggio.jpg)
 
 ###### Questions
 
-A quel peintre italien, maître du clair-obscur, doit-on des tableaux comme "[[Le Garçon à la corbeille]]" et "[[La Décollation de saint Jean-Baptiste]]" ?
+À quel peintre italien doit-on la « [[Corbeille de fruits]] » et « [[La Décollation de saint Jean-Baptiste (Le Caravage)|La Décollation de saint Jean-Baptiste]] » ?
 
 Quel peintre italien, né en 1571 et mort en 1610, est connu pour avoir radicalement transformé l'usage de la lumière et du clair-obscur dans l'art [[baroque]] ?
 
-Quel artiste, célèbre pour ses scènes dramatiques et réalistes, a commencé sa carrière à Rome et a été recherché pour meurtre après une rixe mortelle en 1606 ?
+Quel peintre doit quitter Rome en 1606 après avoir blessé mortellement un adversaire au cours d'un duel ?
 
 Quel peintre, dont le vrai nom est [[Michelangelo Merisi]], a influencé de nombreux artistes européens avec ses compositions audacieuses et ses contrastes saisissants ? <!-- score: 4 -->
 

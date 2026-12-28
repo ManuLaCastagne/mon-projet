@@ -48,13 +48,3 @@ Le château de [[Fontainebleau]], ancienne résidence des [[Rois de France|rois 
 Fait peu connu, la forêt de [[Fontainebleau]] abrite une grande variété de biodiversité, dont 7 espèces endémiques qu’on ne trouve nulle part ailleurs en France, ce qui en fait un site naturel exceptionnel.  
 
 En 1981, le château de [[Fontainebleau]] a été inscrit au patrimoine mondial de l'[[UNESCO]], reconnaissant son importance historique et architecturale.
-
-###### Archives questions
-
-Quel château, inscrit au [[patrimoine mondial de l'UNESCO]], a été une résidence des souverains français du XIIe au XIXe siècle et a notamment vu la signature du [[Traité de Fontainebleau]] en 1814 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célèbre forêt française, associée à la chasse royale et s'étendant sur environ 25 000 hectares, est un site prisé des randonneurs et grimpeurs, située à proximité de [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu en [[Île-de-France]] abritait autrefois une école d'art qui a donné naissance à une école de peinture influente au milieu du XVIe siècle ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville d'Île-de-France possède une école d'[[équitation]] réputée ? <!-- cm003 archivée 2026-11-23 -->

@@ -1,2 +1,5 @@
-Question : Quel adjectif emploiera-t-on pour qualifier une qualification  comportant les lettres d'un alphabet et des chiffres? 
 
+
+###### Questions
+
+Quel adjectif qualifie un code ou un clavier qui comporte à la fois des lettres et des chiffres ?

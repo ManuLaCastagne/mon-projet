@@ -45,11 +45,3 @@ Inauguré en 1946 en tant qu'aéroport civil, Heathrow est devenu l'un des aéro
 Fait étonnant, en 1955, [[Queen Elizabeth II]] a ouvert le premier terminal de l'aéroport, le bâtiment Europa, marquant le début d'une ère moderne pour le transport aérien au Royaume-Uni.
 
 Heathrow détient également le record de la piste la plus courte utilisée par un [[Concorde]] commercial, avec seulement 3 902 mètres, ce qui représente un exploit en matière d'aviation.
-
-###### Archives questions
-
-Quel est l'aéroport londonien qui a ouvert sa toute première piste en 1946 pour devenir l'un des aéroports les plus fréquentés au monde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle plateforme aéronautique a adopté un cinquième terminal en 2008, un des projets de construction les plus notables au Royaume-Uni ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel aéroport a accueilli des vols du [[Concorde]] lors de ses opérations commerciales entre 1976 et 2003 ? <!-- cm003 remplacée 2026-11-23 -->

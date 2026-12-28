@@ -20,6 +20,9 @@ indice_6 :
   - Tom Brady
 questions:
  - Au football américain, quel anglicisme désigne le joueur qui effectue une passe à son receveur, après avoir reçu le ballon du joueur de centre? (kicker)
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Sport majeur aux États-Unis, le football américain permet des questions sur le Super Bowl, la NFL, les règles, les équipes et la culture américaine."
 revue_claude: 2026-12-06

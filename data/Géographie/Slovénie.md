@@ -26,17 +26,14 @@ questions:
  - Au handball masculin, de quel pays le club du RK Celje, champion d'Europe en 2004, a été 23 fois champion national?
 culture_g_score: 72
 culture_g_justification: "État européen classique des quiz, associé à l’ex-Yougoslavie, aux Alpes, à Ljubljana et à un patrimoine naturel notable."
+revue_claude: 2026-12-28
 ---
 ![Image de Slovénie](https://upload.wikimedia.org/wikipedia/commons/2/28/Fire_salamander_%28Salamandra_Salamandra%29.jpg)
 
 ![[Carte_Slovénie.png]]
 ###### Questions
 
-Quel est le pays d’Europe centrale qui a obtenu son indépendance de la [[Yougoslavie]] en 1991 ? 
-
-Quelle nation possède le plus grand lac souterrain navigable du monde, la grotte de [[Postojna]], située près de la ville de [[Postojna]] ? 
-
-Quel pays est le seul à posséder la route des [[Jardins de la Charte Européenne du Tourisme Durable]], reconnue en 2020 pour son engagement en matière de développement durable ?
+Quel pays, indépendant de la [[Yougoslavie]] le 25 juin 1991, a pour capitale [[Ljubljana]] ?
 
 ###### Description
 

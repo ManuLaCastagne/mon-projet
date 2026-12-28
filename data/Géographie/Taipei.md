@@ -22,6 +22,9 @@ indice_5 :
   - Musée national du Palais
 indice_6 : 
   - Chiang Kai-shek Memorial Hall
+pays:
+  - "Taïwan"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande capitale asiatique, utile pour Taïwan, Taipei 101, la technologie, la géopolitique et la culture chinoise."
 revue_claude: 2026-11-25
@@ -38,11 +41,3 @@ Quelle capitale asiatique a vu s'achever en [[2004]] une tour de 508 mètres, al
 ###### Description
 
 [[Taipei]], fondée en 1884, est la capitale dynamique de [[Taïwan]], située dans le nord de l'île. Avec sa célèbre tour [[Taipei 101]], inaugurée en 2004, elle a été le plus haut bâtiment du monde jusqu'en 2010, mesurant 508 mètres. L'architecture moderne de la ville se mêle harmonieusement aux richesses culturelles, notamment avec le [[National Palace Museum]], qui abrite des artefacts datant de plusieurs dynasties chinoises. Chaque année, le festival des lanternes, célébré après le [[Nouvel an|Nouvel An]] lunaire, illumine [[Taipei]], attirant des visiteurs du monde entier.
-
-###### Archives questions
-
-Quelle ville a enregistré en 2016 le gratte-ciel [[Taipei 101]] comme ayant l'un des ascenseurs les plus rapides au monde avec une vitesse de 60,6 km/h ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a accueilli les premiers [[Jeux Mondiaux des Transplantés]] en 1980 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le siège de l'entreprise produisant le scooter électrique le plus vendu au monde, [[Gogoro]], fondée en 2011 ? <!-- cm003 archivée 2026-11-23 -->

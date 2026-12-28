@@ -7,22 +7,22 @@ tags:
 debut: 1892
 fin: 
 indice_1 : 
-  - Anfield
-indice_2 : 
   - You'll Never Walk Alone
-indice_3 : 
-  - Premier League
-indice_4 : 
-  - Mohamed Salah
-indice_5 : 
-  - Jurgen Klopp
-indice_6 : 
+indice_2 : 
   - The Reds
+indice_3 : 
+  - Mohamed Salah
+indice_4 : 
+  - Jurgen Klopp
+indice_5 : 
+  - Premier League
+indice_6 : 
+  - Anfield
 questions:
  - Le 21 décembre 2019, quel club anglais de football remporte le Mondial des clubs en battant les Brésiliens du Flamengo en finale?
 culture_g_score: 97
 culture_g_justification: "Club mondialement emblématique, abondamment interrogé pour son histoire, Anfield, ses titres européens, ses joueurs et sa culture populaire."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-26
 ---
 ![Image de Liverpool FC](https://upload.wikimedia.org/wikipedia/commons/d/d1/Liverpool_FC_crest%2C_Main_Stand.jpg)
 
@@ -41,7 +41,3 @@ L'équipe est notamment reconnue pour avoir remporté six fois la [[Ligue des ch
 Fait étonnant, [[Liverpool FC]] détient le record du plus grand nombre de buts marqués lors d'une saison de [[Premier League]] par une équipe avec un total de 106 buts, établi lors de la saison [[2013-2014]].
 
 Par ailleurs, [[Liverpool FC]] a été le premier club anglais à afficher des numéros au dos des maillots de ses joueurs en [[1928]], lors d'une rencontre contre [[Chelsea FC]].
-
-###### Archives questions
-
-Quel équipe anglaise a joué son premier match en juillet 1892 au [[Anfield]] après sa fondation par [[John Houlding]] ? <!-- cm003 archivée 2026-11-23 -->

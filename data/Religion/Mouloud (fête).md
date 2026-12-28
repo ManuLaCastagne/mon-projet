@@ -20,14 +20,13 @@ indice_6 :
   - Mawlid
 culture_g_score: 48
 culture_g_justification: "Fête musulmane identifiable mais d'importance et de fréquence variables selon les pays, offrant peu d'angles indépendants."
+revue_claude: 2026-12-27
 ---
 ![Image de Mouloud (fête)](https://upload.wikimedia.org/wikipedia/commons/9/98/Grande_Mosqu%C3%A9e_de_Kiota.jpg)
 
 ###### Questions
 
 Dans quelle fête religieuse musulmane célèbre-t-on la naissance du prophète [[Mahomet]] chaque année depuis le XIIe siècle ?
-
-Quel événement, observé pour la première fois en [[Égypte]] à partir de [[1174]], implique souvent des rassemblements de prières et des récits sur la vie de [[Mahomet]] ?
 
 Comment appelle-t-on la célébration islamique qui, introduite par les dynasties [[fatimides]], met en lumière la vie et les enseignements du prophète [[Mahomet]] et a lieu le 12 [[Rabi' al-awwal]] selon le calendrier islamique ?
 

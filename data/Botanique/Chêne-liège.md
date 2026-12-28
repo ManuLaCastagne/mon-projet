@@ -15,8 +15,10 @@ indice_6:
   - Fabrication de bouchons
 culture_g_score: 64
 culture_g_justification: "Arbre emblématique du liège, intéressant pour la Méditerranée, l’industrie et l’écologie, avec une fréquence correcte sans être élevée."
+revue_claude: 2026-12-28
 ---
-![Image de Chêne-liège](https://upload.wikimedia.org/wikipedia/commons/6/61/Quercus_suber_foliage_illustration.jpg)
+![Image de Chêne-liège](https://upload.wikimedia.org/wikipedia/commons/b/bc/Ch%C3%AAne-li%C3%A8ge_-_Tabarka.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/61/Quercus_suber_foliage_illustration.jpg -->
 
 ###### Questions
 

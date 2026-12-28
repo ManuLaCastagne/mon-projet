@@ -45,11 +45,3 @@ Sa préfecture est [[Foix]], une ville qui a su conserver son riche patrimoine m
 Un fait étonnant concernant l'[[Ariège]] est qu'elle abrite la grotte du [[Mas-d’Azil]], accessible aux voitures par une route traversant sa cavité, une caractéristique unique en [[Europe]]. 
 
 Fondée en [[1790]], l'[[Ariège]] est réputée pour ses paysages naturels préservés, parfaits pour les activités de plein air, en particulier la randonnée et l'escalade, attirant chaque année de nombreux amateurs de nature et adeptes de sports extrêmes.
-
-###### Archives questions
-
-Quelle est le département français où la grotte de [[Niaux]], célèbre pour ses peintures préhistoriques datant d'environ 13 000 ans avant notre ère, se trouve ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département se situe le site de [[Bédeilhac-et-Aynat]], connu pour son abri préhistorique et ses dessins datant du [[Paléolithique supérieur]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle région trouve-t-on le [[Pic de Montcalm]], point culminant des Pyrénées françaises avec ses 3 077 mètres d'altitude, premier gravi en 1807 ? <!-- cm003 remplacée 2026-11-23 -->

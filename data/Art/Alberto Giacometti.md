@@ -21,6 +21,13 @@ indice_5 :
   - figures de bronze
 indice_6 : 
   - existentialisme
+nationalite:
+  - "Suisse"
+  - "France"
+metier:
+  - "sculpteur"
+  - "peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Sculpteur majeur du XXe siècle, régulièrement interrogé via ses silhouettes, L’Homme qui marche, le marché de l’art et l’art moderne."
 revue_claude: 2026-12-01
@@ -44,9 +51,3 @@ Il est surtout connu pour ses sculptures élancées en bronze, telles que "L'Hom
 Un fait étonnant est que sa sculpture "L'Homme qui marche I" est devenue en 2010 l'œuvre d'art la plus chère jamais vendue lors d'une enchère publique à Londres, atteignant un prix de 65 millions de livres sterling. 
 
 Giacometti a étudié à l'école des beaux-arts de [[Genève]] avant de s'installer à [[Paris]] en 1922, où il a côtoyé des artistes tels que [[Jean-Paul Sartre]] et [[Pablo Picasso]].
-
-###### Archives questions
-
-En quelle année [[Alberto Giacometti]] a-t-il remporté le grand prix de sculpture à la Biennale de Venise, marquant sa reconnaissance internationale ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année [[Alberto Giacometti]] a-t-il réalisé sa première exposition personnelle à la [[Pierre Matisse Gallery]] à [[New York]], établissant ainsi sa renommée aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -14,17 +14,14 @@ indice_5 :
   - Épicurisme
 indice_6 : 
   - Philosophie stoïcienne
+revue_claude: 2026-12-27
 ---
 
 ![Image de Hic Et Nunc](https://upload.wikimedia.org/wikipedia/commons/7/7e/Oblomov_%28Hic_et_nunc%29.jpg)
 
 ###### Questions
 
-Quel {{concept philosophique}} propose que certaines actions doivent être prises directement et immédiatement, souvent résumé par l'expression [[latin]] "ici et maintenant" ?
-
 Quelle est l'expression utilisée pour souligner l'importance de vivre dans le moment présent, souvent citée en [[mindfulness]] et autres pratiques de pleine conscience ?
-
-Comment appelle-t-on l'attitude prônée par le poète [[Horace]] dans la locution signifiant qu'il faut profiter de l'instant présent avant que les opportunités ne disparaissent ?
 
 ###### Description
 

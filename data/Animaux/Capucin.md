@@ -17,16 +17,13 @@ questions:
  - Quel singe d'Amérique à longue barbe, portant le même nom qu'un membre d'un ordre religieux, est également appelé saï?
 culture_g_score: 64
 culture_g_justification: "Singe connu pour son intelligence, ses outils et ses apparitions au cinéma, avec plusieurs angles mais une portée limitée."
+revue_claude: 2026-12-27
 ---
 ![Image de Capucin](https://upload.wikimedia.org/wikipedia/commons/2/29/Trebic_jejkov_order_of_friars_minor_capuchin_stamp.svg)
 
 ###### Questions
 
-Quel singe, nommé ainsi en référence à l'apparence d'un ordre religieux chrétien, a été observé utilisant des pierres comme outils depuis plus de 700 ans, bien avant [[Homo sapiens]] ?
-
-Quel animal, utilisé par des botanistes pour une expérience unique en 2009, a été entraîné à identifier et collecter des spores rares dans la forêt amazonienne pour aider à la préservation de la biodiversité ?
-
-Quel primate, apparu pour la première fois sous forme de personnage dans le célèbre film [[Ace Ventura]] de 1994, est souvent utilisé dans l'industrie du cinéma pour son intelligence et ses expressions faciales expressives ?
+Quel singe d'Amérique du Sud doit son nom à la ressemblance de son pelage avec l'habit d'un ordre religieux ?
 
 ###### Description
 

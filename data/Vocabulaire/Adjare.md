@@ -11,6 +11,7 @@ indice_3:
 indice_4: 
 indice_5: 
 indice_6:
+revue_claude: 2026-12-27
 ---
 
 ![Image de Adjare](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Adjara_in_Georgia_%28semi-secession%29.svg/langfr-960px-Adjara_in_Georgia_%28semi-secession%29.svg.png)

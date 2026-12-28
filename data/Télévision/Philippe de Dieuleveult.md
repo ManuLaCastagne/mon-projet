@@ -20,6 +20,12 @@ indice_6 :
   - 6. mystère non résolu
 questions:
  - Quel animateur de télévision, disparu en 1985 lors d'une expédition sur le fleuve Zaïre (fleuve), a présenté...
+nationalite:
+  - "France"
+metier:
+  - "animateur de télévision"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Animateur-aventurier marquant de La Chasse aux trésors, dont la disparition constitue un angle historique et médiatique notable."
 revue_claude: 2026-12-10
@@ -43,9 +49,3 @@ Son charisme et son goût pour l'aventure ont captivé le public, mais ce qui es
 En 1985, lors d'une mission privée sur le fleuve [[Zaïre]] en [[Afrique]], il a mystérieusement disparu, bien que certaines rumeurs affirment qu'il aurait été un agent secret pour le compte de la France. 
 
 Sa disparition a engendré de nombreuses théories et spéculations, et elle demeure l'un des grands mystères non élucidés de la télévision française.
-
-###### Archives questions
-
-Qui est l'animateur qui a marqué l'édition française de l'émission [[Treasure Hunt]], diffusée sur [[Antenne 2]] de [[1981]] à [[1984]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel aventurier a suscité une controverse après sa disparition sur le fleuve [[Zaïre]] lors d'une expédition [[Africa Raft]] en [[1985]] ? <!-- cm003 remplacée 2026-11-23 -->

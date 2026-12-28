@@ -38,7 +38,3 @@ Quel chanteur et humoriste né à Tourcoing a connu le succès avec ''[[La Queul
 Fait étonnant, peu de gens savent que Bézu a débuté sa carrière comme acteur avant de se lancer dans la musique ; il est apparu dans le film "Les Bidasses s'en vont en guerre" en 1974, aux côtés des [[Charlots]], avant de connaître la gloire musicale. 
 
 Tragiquement, Bézu est décédé le 3 février 2007, à l'âge de 63 ans, laissant derrière lui un héritage de joie et de bonne humeur à travers ses chansons intemporelles.
-
-###### Archives questions
-
-Quel chanteur français ayant fait partie du groupe [[Les Musclés]] et connu pour sa chanson "[[À la queue leu leu]]" de 1986, officiait également en tant que gendarme avant de se consacrer pleinement à la musique ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

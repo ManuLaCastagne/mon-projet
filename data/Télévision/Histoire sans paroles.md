@@ -41,7 +41,3 @@ Le programme a pour originalité d'être composé exclusivement d'extraits de fi
 Un fait étonnant sur [[Histoire sans paroles]] est qu'elle a été l'une des quelques émissions à atteindre régulièrement des records d'audience en fin d'après-midi, un créneau horaire généralement moins prisé, rassemblant jusqu'à 10 millions de téléspectateurs à son apogée.
 
 La série a également été rediffusée dans de nombreux pays francophones, contribuant à ressusciter l'intérêt pour le cinéma muet auprès d'un public moderne.
-
-###### Archives questions
-
-Quel spectacle télévisé de variétés a remporté un succès d’audience notable dans les années [[1970]] pour son approche novatrice consistant à raconter des histoires uniquement à travers la musique et l'image, sans texte ou narration ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

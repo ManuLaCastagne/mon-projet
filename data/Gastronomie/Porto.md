@@ -1,4 +1,7 @@
 ---
+pays:
+  - "Portugal"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Grand vin portugais fréquemment mobilisé par les questions sur les boissons, les appellations, le Portugal et la gastronomie."
 ---

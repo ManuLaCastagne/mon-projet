@@ -23,6 +23,9 @@ indice_6 :
   - Marianne
 questions:
  - Célèbre tableau ornant la pochette du 4e album studio du groupe Coldplay, je suis conservé au Louvre. Huile sur toile de 2,60 m sur 3,25 m présentée au salon de 1831, j'ai pour sujet un événement contemporain et mes personnages centraux, juchés sur une barricade...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Icône de la peinture française et de la Révolution de Juillet, l’œuvre est un marronnier reliant Delacroix, République, symboles et histoire de France."
 revue_claude: 2026-12-05
@@ -46,9 +49,3 @@ Cette œuvre emblématique, exposée pour la première fois au [[Salon de Paris]
 Un fait étonnant est que la toile a été achetée par le roi [[Louis-Philippe]], qui voyait en elle un symbole de réconciliation nationale malgré son contenu révolutionnaire.
 
 Pour une question de quiz, on peut noter que contrairement à l'idée reçue, le personnage féminin central n'est pas [[Marianne (journal)]], mais une allégorie de la Liberté, torse nu et armée, unissant les classes sociales dans leur lutte pour la liberté.
-
-###### Archives questions
-
-Quelle œuvre d'art, exposée pour la première fois au [[Salon]] de [[Paris]] en 1831, illustre l'allégorie de la liberté avec un mélange de réalisme et de romantisme, incarnée par plusieurs personnages, dont un garçon de la rue brandissant des pistolets ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre, comprenant des éléments symboliques tels que la [[Tour Notre-Dame]] en arrière-plan, est considéré comme une célébration des principes républicains après la chute de [[Charles X]] en 1830 ? <!-- cm003 remplacée 2026-11-23 -->

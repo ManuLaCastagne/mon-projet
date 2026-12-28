@@ -14,6 +14,7 @@ indice_5 :
   - Glucomannane
 indice_6 : 
   - Fibre alimentaire
+revue_claude: 2026-12-27
 ---
 
 ![Image de Konjac]()
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quelle plante asiatique est transformée en nouilles translucides très pauvres en calories, souvent utilisées comme substitut dans les régimes alimentaires?
-
-Quel ingrédient, souvent en forme de gelée ferme, est traditionnel dans la cuisine [[japonaise]] et porte un nom similaire à "konnyaku"?
 
 Quelle racine, connue pour produire une fibre soluble contribuant à la sensation de satiété, doit être bien hydratée et est entrée dans certaines alertes de sécurité alimentaire?
 

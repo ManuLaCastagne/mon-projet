@@ -20,6 +20,9 @@ indice_6 :
   - forêt célèbre pour ses événements historiques
 questions:
  - Quelle forêt, située près de la gare de Rethondes, abrite une clairière où, le 22 juin…
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Lieu mémoriel associé aux deux armistices de 1918 et 1940, mais dont les usages quiz restent assez circonscrits."
 revue_claude: 2026-12-11
@@ -43,9 +46,3 @@ Elle fut le théâtre de nombreux événements historiques, notamment l'armistic
 Un fait étonnant est que cette même forêt fut choisie pour signer un autre armistice, celui du 22 juin [[1940]], entre la France et l’[[Allemagne nazie]], créant ainsi une curieuse répétition historique dans le même clairière. 
 
 De plus, la forêt abrite l'[[Abbaye de Saint-Corneille]], fondée en [[876]], qui était célèbre pour sa collection de reliques, dont celles de Saint-Corneille, un pape du IIIe siècle, renforçant sa renommée religieuse.
-
-###### Archives questions
-
-Quel lieu a été choisi par [[Adolf Hitler]] en [[1940]] pour signer l'[[armistice]], humiliant ainsi les [[Français]] en utilisant le même site que celui de [[1918]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle [[forêt]] peut-on trouver la [[Clairière de Rethondes]], célèbre pour avoir été le théâtre de la signature des deux [[armistices]] en [[1918]] et [[1940]] ? <!-- cm003 remplacée 2026-11-23 -->

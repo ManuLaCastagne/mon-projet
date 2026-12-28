@@ -22,16 +22,15 @@ questions:
  - En alpinisme, quel type d'escalade de parois abruptes doit son nom à un couloir rocheux proche de...
 culture_g_score: 40
 culture_g_justification: "Ancien terme de l’escalade encore compréhensible, mais moins prioritaire que la notion générale d’escalade."
+revue_claude: 2026-12-27
 ---
 ![Image de Varappe](https://upload.wikimedia.org/wikipedia/commons/7/72/Flo_dans_Juvs%C3%B8yla_%C3%A0_Rjukan%2C_Norv%C3%A8ge-rotated.jpg)
 
 ###### Questions
 
-À quel type d'activité sportive, consistant à grimper des parois rocheuses, la [[FFME]] a-t-elle consacré une fédération en [[1987]] ?
+Quel nom, synonyme d'escalade et de grimpe, désigne l'activité qui consiste à gravir des parois rocheuses ?
 
-Quel sport alpin est en fait un mot issu d'un mélange des mots "[[varer]]" et "[[escalader]]", inventé dans les [[années 1930]] environ ?
-
-Quel sport, souvent pratiqué en extérieur sur des sites naturels, a connu des premières compétitions organisées officiellement dès [[1970]] dans l'hexagone ?
+Quel autre nom de l'escalade vient de couloirs rocheux du mont Salève, près de [[Genève]] ?
 
 ###### Description
 

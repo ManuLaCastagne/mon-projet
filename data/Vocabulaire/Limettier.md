@@ -14,17 +14,14 @@ indice_5 :
   - Arbre tropical
 indice_6 : 
   - Zestes aromatiques
+revue_claude: 2026-12-27
 ---
 
 ![Image de Limettier](https://upload.wikimedia.org/wikipedia/commons/4/44/Lime_01.jpg)
 
 ###### Questions
 
-Quel est l'arbre qui produit des fruits utilisés pour parfumer le [[ceviche]] au [[Mexique]] ?
-
 Quel arbre est connu pour ses fruits verts acides souvent utilisés dans les [[Cocktails|cocktails]] comme le [[mojito]] ?
-
-Quel arbre fruitier est apprécié pour les propriétés aromatiques de son fruit dans le [[sud-est asiatique]] ?
 
 ###### Description
 

@@ -20,8 +20,12 @@ indice_6 :
   - Time trial
 questions:
  - En 1983, quel cycliste devient le 1er américain champion du monde sur route ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Cycliste historique associé au Tour de France, à l'aérodynamisme et à un retour spectaculaire, mais moins connu du grand public que les champions les plus célèbres."
+revue_claude: 2026-12-27
 ---
 ![Image de Greg LeMond](https://upload.wikimedia.org/wikipedia/commons/9/93/Greg-LeMond-2010.jpg)
 
@@ -31,7 +35,7 @@ Quel cycliste américain est devenu le premier non-européen à remporter le [[T
 
 Quel athlète a remporté le [[Tour de France]] en [[1989]] après avoir survécu à un accident de chasse presque fatal deux ans plus tôt ?
 
-Quel champion cycliste a été le premier à gagner le [[Tour de France]] avec un guidon de triathlon, révolutionnant ainsi l'aérodynamisme du vélo pendant la course de [[1989]] ? <!-- score: 3 -->
+Quel coureur américain, voûté sur son guidon de triathlète, prend le maillot jaune en 1989 en gagnant le contre-la-montre entre Dinard et Rennes ?
 
 ###### Description
 

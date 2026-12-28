@@ -21,6 +21,9 @@ indice_6 :
 questions:
  - Le 8 janvier 1959 en France, quel homme politique prend officiellement ses fonctions de président de la République?
  - En finale de la Coupe de France de football 1967, dans les bras de quel Président..
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de la France libre, de la Résistance, de la Ve République, de la décolonisation et de la politique internationale."
 revue_claude: 2026-12-01
@@ -44,11 +47,3 @@ Né le 22 novembre [[1890]], il devient chef de la France libre après l'armisti
 En tant que président, une de ses réalisations inattendues fut la création du fameux Plan de Développement du Concorde en [[1962]], projet ambitieux de l'aviation supersonique mené conjointement par la France et le Royaume-Uni, démontrant sa vision stratégique des avancées technologiques. 
 
 Fait étonnant, peu connu, [[Charles de Gaulle]] détient le record du plus long discours prononcé devant l'[[Assemblée Générale|Assemblée générale]] des Nations unies par un chef d'État français, discours qui a duré plus d'une heure et demie en [[1945]].
-
-###### Archives questions
-
-[[Quels]] [[événements]] [[historiques]] d'importance ont conduit à la nomination de [[Charles de Gaulle]] à la tête du [[Gouvernement provisoire de la République française]] en [[1944]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[président]] de la [[République française]] a marqué le retour de la participation active de la France sur la scène internationale après avoir retiré le pays de la structure militaire intégrée de l'[[OTAN]] en [[1966]] ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[général]] français est célèbre pour son appel du [[18 juin 1940]] incitant à la poursuite de la lutte contre [[l'Allemagne nazie]] malgré l'[[armistice]] signé par le [[gouvernement de Vichy]] ? <!-- cm003 remplacée 2026-11-23 -->

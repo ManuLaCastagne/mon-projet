@@ -3,7 +3,7 @@ tags:
   - Cinéma
 debut: 
 fin: 
-fin: 
+
 indice_1:
   - Bob Dylan
 indice_2:
@@ -16,11 +16,14 @@ indice_5:
   - Richard Gere
 indice_6:
   - Folk rock
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Biopic récent de Bob Dylan utile par son sujet musical et son casting, mais encore moins installé dans les classiques des quiz."
+revue_claude: 2026-12-27
 ---
-![Image de A Complete Unknown](https://upload.wikimedia.org/wikipedia/commons/8/8b/Un_parfait_inconnu_avant-premi%C3%A8re.jpg)
-
+![[Pasted image 20261227161627.png]]
 ###### Questions
 
 En 2024, quel film de James Mangold retrace la vie d'un chanteur contestataire incarné par [[Timothée Chalamet]] ?

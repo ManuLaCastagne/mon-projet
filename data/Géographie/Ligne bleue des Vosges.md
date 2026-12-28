@@ -27,17 +27,14 @@ questions:
  - Quelle expression faisant allusion au massif vosgien, est employée par Histoire/Jules Ferry pour parler de la frontière franco-allemande ?
 culture_g_score: 40
 culture_g_justification: "Expression patriotique liée à l’Alsace-Lorraine, intéressante en histoire française mais rarement demandée hors de quelques questions spécialisées."
+revue_claude: 2026-12-28
 ---
 ![Image de Ligne bleue des Vosges](https://upload.wikimedia.org/wikipedia/commons/6/6c/Ligne_bleue_des_Vosges.jpg)
 
 ![[Carte_Ligne bleue des Vosges.png]]
 ###### Questions
 
-Quel terme a été popularisé par [[Jules Ferry]] en 1899 pour désigner la frontière mentale séparant la France et l'[[Allemagne]] après la défaite de 1870 ?
-
-Quelle expression symbolique a illustré la renaissance de l'identité française après la perte de l'[[Alsace-Lorraine]] lors de la signature du [[Traité de Francfort]] en 1871 ?
-
-Quel élément symbolique du paysage français a été évoqué pour la première fois dans les discours lors du développement patriotique après la défaite face à l'[[Allemagne]] au XIXe siècle ?
+Quelle expression du testament de [[Jules Ferry]] désigne l'horizon de l'Alsace-Lorraine perdue en 1871 ?
 
 ###### Description
 

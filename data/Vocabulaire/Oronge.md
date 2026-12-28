@@ -14,15 +14,14 @@ indice_5 :
   - Forêts méditerranéennes
 indice_6 : 
   - Comestible
+revue_claude: 2026-12-27
 ---
 
 ![Image de Oronge](https://upload.wikimedia.org/wikipedia/commons/f/f7/Amanita_caesarea.JPG)
 
 ###### Questions
 
-Quel est le nom commun donné au champignon [[Amanita caesarea]], également connu sous le nom de [[César]] ou [[Césarienne]]?
-
-Quel est le terme utilisé dans certaines régions pour désigner un champignon de la famille des [[Amanites]], apprécié pour sa chair délicieuse?
+Quel nom courant porte l'amanite des Césars, champignon comestible au chapeau orangé ?
 
 Quel mot désigne un champignon, autrefois réservé à la table des [[empereurs romains]], reconnaissable à son chapeau orangé?
 

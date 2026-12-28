@@ -41,9 +41,3 @@ Son règne, qui a duré jusqu'en 1598, est principalement marqué par l'absence 
 Un fait étonnant à propos de [[Fiodor Ier]] est qu'il est parfois considéré comme le dernier tsar de la dynastie des [[Riourikides]], car il est mort sans descendance directe, ce qui a conduit à un interrègne politique connu sous le nom de "Temps des Troubles". 
 
 Il est aussi noté pour avoir encouragé la construction de la cloche la plus grande du monde à l'époque, installée à la [[Cathédrale de la Dormition]] à [[Kremlin]], bien que son règne soit généralement perçu comme une période de déclin.
-
-###### Archives questions
-
-Quel monarque russe a ordonné en [[1589]] la création du [[patriarcat]] de [[Moscou]], élevant ainsi le statut de l'Église orthodoxe russe au rang de patriarcat ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tsar de [[Russie]], fils de [[Ivan le Terrible]], a régné de [[1584]] à [[1598]] et était surnommé "l'Innocent" en raison de ses capacités mentales limitées ? <!-- cm003 remplacée 2026-11-23 -->

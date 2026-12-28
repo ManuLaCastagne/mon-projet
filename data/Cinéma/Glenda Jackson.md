@@ -22,8 +22,14 @@ indice_6 :
   - A travaillé avec Ken Russell
 questions:
  - Quelle comédienne britannique née en 1936, 2 fois lauréate de l'Oscar de la meilleure actrice, s'est également engagée en politique?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice oscarisée et ancienne parlementaire britannique, mais relativement peu présente dans les quiz généralistes francophones."
+revue_claude: 2026-12-27
 ---
 ![Image de Glenda Jackson](https://upload.wikimedia.org/wikipedia/commons/2/2c/Glenda_Jackson.JPG)
 
@@ -31,9 +37,7 @@ culture_g_justification: "Actrice oscarisée et ancienne parlementaire britanniq
 
 Quel est le nom de l'actrice britannique qui a remporté l'[[Oscar de la meilleure actrice]] pour le film [[Les Amours d'une femme anglaise]] en 1971 ?
 
-Qui a joué le rôle principal dans le film [[Un dimanche comme les autres]], pour lequel elle a remporté un [[Oscar de la meilleure actrice]] en 1974 ?
-
-Quelle célèbre actrice est devenue membre du [[Parlement britannique]] pendant la période de 1992 à 2010 tout en ayant une carrière oscarisée ? <!-- score: 4 -->
+Quelle actrice doublement oscarisée a siégé à la [[Chambre des communes]] de 1992 à 2015 ?
 
 ###### Description
 

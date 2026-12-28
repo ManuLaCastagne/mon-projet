@@ -19,7 +19,7 @@ indice_6:
 culture_g_score: 45
 culture_g_justification: "Comédie d'action à succès, premier volet d'une trilogie connue du grand public."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-27
 ---
 
 ###### Questions

@@ -23,18 +23,22 @@ indice_6 :
   - Choupette
 questions:
  - Styliste assistant chez Balmain…
+nationalite:
+  - "Allemagne"
+metier:
+  - "couturier"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Lagerfeld est une figure très rentable pour les questions sur Chanel, Fendi, la mode contemporaine, la photographie et la culture médiatique."
+revue_claude: 2026-12-23
 ---
 ![Image de Karl Lagerfeld](https://upload.wikimedia.org/wikipedia/commons/a/a0/Karl_Lagerfeld_2014.jpg)
 
 ###### Questions
 
-Quelle célèbre figure de la mode née en 1933 a dessiné la bouteille en édition limitée de [[Coca-Cola Light]] en 2010 ?
+Quel couturier, né à Hambourg en 1933, rhabille en 2010 une bouteille de Coca-Cola Light à son effigie ?
 
-Quel directeur artistique de [[Chanel]] a publié une édition limitée de son propre [[journal de régime]] en 2002, après avoir perdu 42 kg ?
-
-Quelle icône de la mode a réalisé un court-métrage en 2014 pour célébrer les 100 ans de [[Chanel]] lors de la [[Semaine de la mode de Paris]] ?
+Quel couturier perd 43 kilos en treize mois grâce au régime du docteur Jean-Claude Houdret, qui en tire en 2002 le livre « Le Meilleur des régimes » ?
 
 ###### Description
 

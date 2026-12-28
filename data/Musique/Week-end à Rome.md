@@ -22,14 +22,18 @@ indice_6 :
   - Dolce Vita
 questions:
  - Qui apparaît en serveuse dans mon clip.  Evoquant "la douceur de vivre" et l'envie de "coincer la bulle dans ta bulle", je figure...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 53
 culture_g_justification: "Chanson importante d’Étienne Daho et de la pop française, mais limitée à quelques repères musicaux et générationnels."
+revue_claude: 2026-12-28
 ---
 ![Image de Week-end à Rome](https://upload.wikimedia.org/wikipedia/commons/e/e7/The_comic_history_of_Rome_%28IA_comichistoryofro00berich%29.pdf)
 
 ###### Questions
 
-Quel est le titre de la chanson interprétée par [[Etienne Daho]] sortie en 1984 qui évoque une escapade amoureuse dans la capitale italienne ? <!-- score: 9 -->
+Quelle chanson d'[[Étienne Daho]], sortie en 1984, fait entendre [[Lio]] dans ses passages en italien ?
 ###### Description
 
 [[Week-end à Rome]], une célèbre chanson interprétée par [[Étienne Daho]], a été un grand succès en 1984. 

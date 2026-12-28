@@ -55,9 +55,3 @@ Quel film de 2011 voit [[Ryan Gosling]] incarner un cascadeur le jour et chauffe
 ###### Archives description
 
 Le concept de [[Drive Cinéma]] a émergé aux [[États-Unis]] dans les années 1930, offrant une expérience de visionnage de films en plein air depuis le confort de sa voiture. Le premier [[drive-in]] officiel a ouvert en 1933 à [[Camden]], dans le [[New Jersey]], grâce à [[Richard Hollingshead]], qui a eu l'idée innovante de projeter des films sur un écran géant. Leur popularité a culminé dans les années 1950 et 1960, où plus de 4 000 drive-ins opéraient à travers le pays. Bien que leur nombre ait décliné avec l'avènement des multiplex, les drive-in conservent une place nostalgique et emblématique dans la culture cinématographique américaine. <!-- cm043 corrigée 2026-12-09 -->
-
-###### Archives questions
-
-Quel film réalisé par [[Nicolas Winding Refn]] a remporté le prix de la mise en scène au [[Festival de Cannes]] en 2011 ? <!-- score: 4 --> <!-- cm043 corrigée 2026-12-09 -->
-
-Quel film sorti en 2011 a vu [[Ryan Gosling]] incarner un mystérieux conducteur cascadeur devenu célèbre pour sa veste ornée d'un scorpion doré ? <!-- cm003 remplacée 2026-11-23 -->

@@ -18,6 +18,9 @@ indice_5 :
   - Billabong XXL
 indice_6 : 
   - Nazaré
+nationalite:
+  - "Brésil"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Surfeuse connue pour ses records à Nazaré et un accident spectaculaire, mais sujet peu présent hors des quiz de sports extrêmes."
 ---

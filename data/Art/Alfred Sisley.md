@@ -23,18 +23,26 @@ indice_6 :
   - d'origine anglaise
 questions:
  - A quel peintre impressionniste britannique mort en 1899 doit-on "La Neige à Louveciennes" ?
+nationalite:
+  - "Royaume-Uni"
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Impressionniste classique surtout connu pour ses paysages, mais moins célèbre et moins transversal que Monet, Renoir ou Degas."
+revue_claude: 2026-12-23
 ---
-![Image de Alfred Sisley](https://upload.wikimedia.org/wikipedia/commons/4/48/Bemberg_Fondation_Toulouse_-_Le_canal_du_Loing_-_Alfred_Sisley_1884_Inv.2086_38x55.jpg)
+![Image de Alfred Sisley](https://upload.wikimedia.org/wikipedia/commons/7/7f/Renoir_-_Alfred_Sisley%2C_1864.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/48/Bemberg_Fondation_Toulouse_-_Le_canal_du_Loing_-_Alfred_Sisley_1884_Inv.2086_38x55.jpg -->
 
 ###### Questions
 
 Quel peintre impressionniste, bien que souvent éclipsé par [[Claude Monet]] et [[Auguste Renoir]], est né à [[Paris]] en 1839 mais est de nationalité britannique ?
 
-Quel artiste, principalement connu pour ses paysages, a peint "Le Pont de [[Moret-sur-Loing]]" en 1893, démontrant son usage caractéristique de la lumière et de la couleur ?
+Quel peintre impressionniste peint en 1887 « Le Pont de Moret, effet d'orage », conservé au musée d'art moderne André-Malraux du Havre ?
 
-Quel peintre impressionniste, connu pour ses représentations de la [[Seine]] et ses paysages fluviaux, a vu sa première exposition personnelle organisée à [[Paris]] en 1876 ?
+Quel peintre impressionniste accepte sa première exposition personnelle en 1881, à la revue « La Vie moderne », avec 14 tableaux ?
 
 ###### Description
 

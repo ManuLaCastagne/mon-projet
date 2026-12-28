@@ -20,14 +20,21 @@ indice_6 :
   - Maracanã
 questions:
  - Doté d'un excellent sens du placement et d'une détente remarquable, très fort dans les duels, ce qui m'a valu le surnom de "O Monstro",  j'ai porté plus de 90 fois le maillot du Brésil. Septuple...
+nationalite:
+  - "Brésil"
+  - "France"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Défenseur international et ancien capitaine du Brésil, régulièrement cité en football, mais sans transversalité exceptionnelle."
+revue_claude: 2026-12-27
 ---
 ![Image de Thiago Silva](https://upload.wikimedia.org/wikipedia/commons/e/ea/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Gruppenfoto_Brasilien_850_0016.jpg)
 
 ###### Questions
 
-Quel joueur brésilien [[Paris Saint-Germain]] a été capitaine lors de la victoire en [[Coupe de la Ligue]] en [[2014]] ?
+Quel défenseur brésilien est le capitaine du [[Paris Saint-Germain]] vainqueur de la [[Coupe de la Ligue]] face à Bastia en 2015 ?
 
 Quel défenseur central a rejoint le [[Chelsea FC]] en [[2020]] après huit saisons au [[Paris Saint-Germain]] ? <!-- score: 8 -->
 

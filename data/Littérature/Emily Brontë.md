@@ -22,6 +22,12 @@ indice_6 :
   - Auteur unique
 questions:
  - A quelle femme de lettres doit-on le roman "Les Hauts de Hurlevent" dont l'action se déroule dans les landes du Yorkshire ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "romancière"
+  - "poétesse"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Emily Brontë est une grande figure de la littérature anglaise grâce aux Hauts de Hurlevent, malgré une œuvre personnelle très limitée."
 revue_claude: 2026-11-30
@@ -45,11 +51,3 @@ Malgré le succès posthume de son œuvre, Emily Brontë mena une vie relativeme
 Un fait étonnant à propos d'Emily est qu'elle parlait couramment plusieurs langues, dont le français, qu'elle perfectionna lors de son séjour en 1838 à [[Bruxelles]] avec sa sœur [[Charlotte Brontë]].
 
 Il est peu connu qu'Emily était également passionnée par les animaux, particulièrement les oiseaux, et elle avait dressé un aigle qui vivait avec elle dans la maison familiale, ce qui est souvent perçu comme un reflet de son esprit libre et indomptable.
-
-###### Archives questions
-
-Dans quel pays [[Emily Brontë]] est-elle née en 1818, contribuant ainsi à l'influence des paysages locaux dans sa célèbre œuvre littéraire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre du roman unique publié par [[Emily Brontë]] en 1847 sous le pseudonyme de [[Ellis Bell]], qui est devenu un classique de la littérature anglaise ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle année [[Emily Brontë]], sœur des célèbres écrivaines [[Anne Brontë]] et [[Charlotte Brontë]], est-elle décédée prématurément en 1848 ? <!-- cm003 remplacée 2026-11-23 -->

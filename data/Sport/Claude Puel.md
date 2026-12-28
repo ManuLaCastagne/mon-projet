@@ -20,16 +20,21 @@ indice_6 :
   - Manager de football
 questions:
  - Ce footballeur, né à Castres en 1961, milieu de terrain récupérateur, ayant joué 601 matchs...
+nationalite:
+  - "France"
+metier:
+  - "footballeur"
+  - "entraîneur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Entraîneur français ayant dirigé plusieurs clubs majeurs, avec des questions possibles sur Monaco, Lyon, Saint-Étienne et Leicester."
+revue_claude: 2026-12-27
 ---
 ![Image de Claude Puel](https://upload.wikimedia.org/wikipedia/commons/4/47/Claude_Puel_%28cropped%29.jpg)
 
 ###### Questions
 
 Quel ancien entraîneur de clubs français tels que l'[[Olympique Lyonnais]], l'[[AS Monaco]], et l'[[AS Saint-Étienne]] a remporté le [[Championnat de France de football]] en [[2000]] avec le [[Monaco]] ?
-
-Quel joueur formé à l'[[OGC Nice]] a débuté sa carrière d'entraîneur avec le même club en [[1999]] avant de passer à l'[[AS Monaco]] ?
 
 Quel entraîneur a conduit le [[Leicester City FC]] à une 9e place en [[Premier League]] lors de la saison [[2017-2018]] ?
 

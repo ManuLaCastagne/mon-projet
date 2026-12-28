@@ -41,9 +41,3 @@ Il est particulièrement célèbre pour avoir publié en [[1898]] le célèbre a
 Un fait étonnant est que [[L'Aurore]] a été l'un des premiers journaux à utiliser intensivement la photographie dans ses reportages, marquant ainsi un tournant dans le journalisme visuel de l'époque. 
 
 Ce quotidien a cessé de paraître en [[1985]], absorbé par le journal [[Le Figaro (journal)|Le Figaro]], mettant fin à une publication qui avait duré plus de 40 ans sous ce nom.
-
-###### Archives questions
-
-Quel périodique français a attiré l'attention en [[1903]] grâce à son alliance avec le célèbre journal américain [[The New York Times]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle publication a été fondée en [[1876]] par [[Victor Hugo]], soutenant notamment les causes républicaines et progressistes en France ? <!-- cm003 remplacée 2026-11-23 -->

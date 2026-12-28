@@ -44,7 +44,3 @@ Cette œuvre est devenue historique en étant le premier film non anglophone à 
 Un fait étonnant est que [[Parasite]] a également remporté la [[Palme d'or]] au [[Festival de Cannes]] en 2019, marquant la première fois qu'un film coréen recevait cette distinction prestigieuse. 
 
 En battant des records de recettes dans plusieurs pays, [[Parasite]] a également suscité l'intérêt pour une adaptation télévisée produite par [[HBO]].
-
-###### Archives questions
-
-Quel film sud-coréen réalisé par [[Bong Joon-ho]] a remporté l'[[Oscar du meilleur film]] en 2020, devenant ainsi le premier film non anglophone à recevoir cette distinction ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -14,6 +14,7 @@ indice_5 :
   - style classique
 indice_6 : 
   - années 1950
+revue_claude: 2026-12-27
 ---
 
 ![Image de Twinset](https://upload.wikimedia.org/wikipedia/commons/1/16/Bride_and_groom_at_the_ruins_of_Sutro_Bath_1.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel terme de mode désigne un ensemble assorti composé d'un pull et d'un cardigan, souvent fabriqué dans le même tissu ?
-
-Quel mot décrit une marque italienne de vêtements et accessoires fondée en 1987 et réputée pour ses designs féminins et élégants ?
 
 Quel nom est utilisé pour désigner un ensemble coordonné très populaire dans les années 1950, souvent porté par [[Grace Kelly]] et [[Audrey Hepburn]] ?
 

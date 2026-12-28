@@ -20,6 +20,7 @@ indice_6 :
   - Baptême
 culture_g_score: 100
 culture_g_justification: "Religion mondiale structurante pour l’histoire, l’art, la politique, la philosophie et la civilisation occidentale."
+revue_claude: 2026-12-27
 ---
 ![Image de Christianisme](https://upload.wikimedia.org/wikipedia/commons/c/cd/G%C3%A9nie_du_christianisme%2C_tome_1_%281802%29_TP_-_HathiTrust.jpg)
 
@@ -27,9 +28,7 @@ culture_g_justification: "Religion mondiale structurante pour l’histoire, l’
 
 Quel mouvement religieux a commencé au Ier siècle après J.-C. au sein de [[l'Empire romain]] et est devenu l'une des plus grandes religions du monde ? 
 
-Quelle religion a été adoptée par [[l'Empire byzantin]] après que l'empereur [[Constantin Ier]] a signé l'édit de [[Milan]] en 313 après J.-C. ? 
-
-Quel système de croyances a joué un rôle central dans la division de [[l'Empire romain]] en [[Empire d'Occident]] et [[Empire d'Orient]] en 395 après J.-C. ?
+Quelle religion l'empereur Constantin Ier a-t-il autorisée par l'édit de Milan en 313 ?
 
 ###### Description
 

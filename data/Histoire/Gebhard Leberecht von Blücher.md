@@ -7,27 +7,35 @@ tags:
 debut: 1742
 fin: 1819
 indice_1 : 
-  - Général prussien
-indice_2 : 
-  - bataille de Waterloo
-indice_3 : 
-  - surnommé Marschall Vorwärts
-indice_4 : 
-  - allié de Wellington
-indice_5 : 
-  - guerres napoléoniennes
-indice_6 : 
   - né en 1742
+indice_2 : 
+  - allié de Wellington
+indice_3 : 
+  - guerres napoléoniennes
+indice_4 : 
+  - bataille de Waterloo
+indice_5 : 
+  - Général prussien
+indice_6 : 
+  - surnommé Marschall Vorwärts
 questions:
  - Quel feld-maréchal prussien intervint de façon décisive à Bataille de Waterloo ?
+nationalite:
+  - "Suède"
+  - "Allemagne"
+metier:
+  - "commandant"
+  - "militaire"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Général prussien incontournable pour Waterloo, Leipzig et les guerres napoléoniennes, malgré des angles surtout militaires."
+revue_claude: 2026-12-25
 ---
 ![Image de Gebhard Leberecht von Blücher](https://upload.wikimedia.org/wikipedia/commons/0/0e/Bl%C3%BCcher-Denkmal_Bebelplatz_1961.jpg)
 
 ###### Questions
 
-Quel célèbre général prussien, ayant reçu le surnom de "Maréchal [[Vorwärts]]" pour sa ténacité et son agressivité, a joué un rôle décisif lors de la défaite de [[Napoléon Bonaparte]] à la bataille de [[Waterloo]] en [[1815]] ?
+Quel général prussien, surnommé « Maréchal Vorwärts » (« En avant »), joue un rôle décisif dans la défaite de [[Napoléon Bonaparte]] à [[Bataille de Waterloo|Waterloo]] ?
 
 Quel commandant a dirigé les troupes prussiennes lors de la bataille des [[Nations]] à [[Leipzig]] en [[1813]], une victoire décisive contre les forces napoléoniennes ?
 

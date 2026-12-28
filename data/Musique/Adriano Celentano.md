@@ -20,20 +20,27 @@ indice_5:
   - mélange de rock et musique italienne
 indice_6:
   - star du Sanremo Festival
+nationalite:
+  - "Italie"
+metier:
+  - "chanteur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Celentano est une figure majeure de la culture populaire italienne, mais ses apparitions dans les quiz francophones restent occasionnelles."
+revue_claude: 2026-12-28
 ---
 ![Image de Adriano Celentano](https://upload.wikimedia.org/wikipedia/commons/c/c1/Adriano_Celentano_1970.png)
 
 ###### Questions
 
-Quel chanteur a également été acteur dans les films de Sergio Corbucci, et animateur à la Rai où je bats des records d'audience ?
+Quel chanteur italien tient le rôle principal de « [[Bluff (film, 1976)|Bluff]] » et de « [[Sing Sing (film, 1983)|Sing Sing]] », deux films de [[Sergio Corbucci]] ?
 
-A qui doit-on les tubes "I want to know" ou "Il raggazzo della Via Gluck" ? <!-- score: 2 -->
+Quel chanteur italien présente « Il ragazzo della via Gluck » au [[Festival de Sanremo]] 1966, sans y être primé ?
 
-Quel chanteur italien est interprète de "Svalutation" ?
+Quel chanteur italien interprète « [[Svalutation (chanson)|Svalutation]] », titre qu'il reprend pour une émission qu'il présente sur la RAI en 1992 ?
 
-En 1972, quel chanteur utilise un langage inventé pour donner l'illusion de l'anglais, intitulée "Prisencolinensinainciusol"?
+Quel chanteur italien publie en 1972 « [[Prisencolinensinainciusol]] », chanté dans un charabia imitant l'anglais américain ?
 ###### Description
 
 [[Adriano Celentano]] est un artiste italien polyvalent, né en 1938, qui a marqué l'histoire de la musique et du divertissement en [[Italie]]. 

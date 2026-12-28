@@ -14,13 +14,14 @@ indice_5 :
   - Sites archéologiques
 indice_6 : 
   - Monuments mégalithiques
+revue_claude: 2026-12-27
 ---
 
 ![Image de Cromlech](https://upload.wikimedia.org/wikipedia/commons/c/c8/Tella_-_Dolmen_de_Tella_06.jpg)
 
 ###### Questions
 
-Quel est le terme qui désigne un alignement de pierres dressées datant de la préhistoire, souvent associé à des lieux rituels ou funéraires, observable dans des sites comme [[Stonehenge]]?
+Quel terme désigne un ensemble de pierres dressées disposées en cercle, comme à Stonehenge ?
 
 Comment appelle-t-on les structures mégalithiques en forme de cercle qui peuvent être trouvées dans divers sites archéologiques, notamment en [[Grande-Bretagne]] et en [[Bretagne]]?
 

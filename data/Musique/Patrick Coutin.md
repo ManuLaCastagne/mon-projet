@@ -22,18 +22,25 @@ indice_6 :
   - Influence new wave
 questions:
  - En 1981, quel chanteur évoque le plaisir qu'il prend à observer les filles ?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Artiste surtout connu pour « J’aime regarder les filles », ce qui limite fortement le nombre de questions réutilisables."
+revue_claude: 2026-12-28
 ---
 ![Image de Patrick Coutin](https://upload.wikimedia.org/wikipedia/commons/3/3b/History_of_Washington_County_-_from_its_first_settlement_to_the_present_time_..._%28IA_historyofwashing00creig%29.pdf)
 
 ###### Questions
 
-Quel artiste a sorti la chanson intitulée "[[J'aime regarder les filles]]" en 1981 ?
+Quel chanteur a enregistré au [[château d'Hérouville]] son tube de 1981 « [[J'aime regarder les filles]] » ?
 
-Quel chanteur français a enregistré un album intitulé "[[L'homme invisible (à Respire...)]]," avec des influences rock et new wave en 1990 ?
+Quel chanteur publie en 2020 chez [[Éditions Gallimard|Gallimard]] le livre « [[Jim Morrison]] et les Doors » ?
 
-Quel musicien a écrit plusieurs morceaux pour la bande originale du film "[[Ready to Wear (Prêt-à-Porter)]]" de [[Robert Altman]] en 1994 ?
+Quel chanteur, né à [[Sfax]] en 1952, fonde en 1977 le groupe de rock Reporter ?
 
 ###### Description
 

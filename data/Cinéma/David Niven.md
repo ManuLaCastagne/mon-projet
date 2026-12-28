@@ -20,6 +20,11 @@ indice_5 :
   - Le Cerveau
 indice_6 : 
   - Autant en emporte le vent
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur britannique classique identifiable par La Panthère rose, Le Tour du monde en 80 jours et son Oscar, mais moins central aujourd'hui."
 revue_claude: 2026-11-24
@@ -43,11 +48,3 @@ Il est également célèbre pour ses apparitions dans des films tels que "Le Tou
 Fait étonnant, David Niven a servi comme lieutenant-colonel dans l'armée britannique pendant la [[Seconde Guerre mondiale]], une expérience peu commune pour un acteur de son envergure à cette époque. 
 
 David Niven est aussi connu pour avoir été présentateur de la cérémonie des [[Oscars]] en 1974, où son professionnalisme a brillé alors qu'il a géré avec humour une interruption impromptue causée par un streaker qui a traversé la scène.
-
-###### Archives questions
-
-Dans quel film de 1958 David Niven a-t-il remporté l'[[Oscar du meilleur acteur]] pour sa performance en tant que [[Major Pollock]] dans l'auberge du [[Beauregard Hotel]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-David Niven a présenté la prestigieuse cérémonie des [[Oscars]] à une occasion unique où une interruption impromptue par un streaker a eu lieu. En quelle année cet événement mémorable s'est-il produit ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur britannique, connu pour son rôle dans [[La Panthère rose]], a joué sous la direction de [[Michael Anderson]] dans le film de 1956, [[Le Tour du monde en quatre-vingts jours]] ? <!-- cm003 remplacée 2026-11-23 -->

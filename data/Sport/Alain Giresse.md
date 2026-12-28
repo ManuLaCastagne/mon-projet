@@ -20,8 +20,15 @@ indice_6 :
   - SJPF Meilleur entraîneur
 questions:
  - Milieu de terrain ayant été l'un des membres du carré magique des Bleus dans les années 80. Il formait le carré magique, avec Platini, Jean Tigana et Fernandez.
+nationalite:
+  - "France"
+metier:
+  - "entraîneur"
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Figure classique du football français, liée aux Girondins, au carré magique et à plusieurs compétitions internationales."
+revue_claude: 2026-12-26
 ---
 ![Image de Alain Giresse](https://upload.wikimedia.org/wikipedia/commons/7/76/Morocco_vs_Gabon%2C_Alain_Giresse%2C_March_28_2009.jpg)
 
@@ -29,9 +36,9 @@ culture_g_justification: "Figure classique du football français, liée aux Giro
 
 Quel ancien milieu de terrain français, membre légendaire du [[Football Club des Girondins de Bordeaux]], a brillé aux côtés de [[Michel Platini]] lors du championnat d'Europe 1984 ? 
 
-Quel célèbre joueur, devenu l'un des membres emblématiques du "carré magique", a aidé l'équipe de [[France]] à remporter la troisième place lors de la [[Coupe du Monde 1982]] ?
+Quel milieu de terrain, membre du « carré magique » de [[Michel Hidalgo]] avec [[Michel Platini]] et [[Jean Tigana]], termine quatrième de la [[Coupe du monde de football 1982|Coupe du monde 1982]] avec la France ?
 
-Quel entraîneur, ancien international français, a dirigé l'équipe nationale du [[Sénégal]] de 2013 à 2015, contribuant ainsi à leur succès en qualifications pour la [[Coupe d'Afrique des Nations]] ?
+Quel ancien international français est nommé sélectionneur du [[Équipe du Sénégal de football|Sénégal]] en novembre 2013 ?
 
 ###### Description
 

@@ -22,6 +22,11 @@ indice_6 :
   - comtesse d'une grande excentricité
 questions:
  - A quelle pièce de Jean Giraudoux en 1945 associe-t-on le monologue d'Irma Lambert ?
+auteur:
+  - "[[Jean Giraudoux]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pièce connue de Giraudoux, utile pour le théâtre français et la satire politique, sans être aussi incontournable que ses œuvres les plus étudiées."
 ---

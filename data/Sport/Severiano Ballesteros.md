@@ -20,6 +20,11 @@ indice_6 :
   - Années 1980
 questions:
  - Golfeur espagnol comptant 94 victoires chez les professionnels, surnommé Seve, disparu en 2011...
+nationalite:
+  - "Espagne"
+metier:
+  - "golfeur"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Légende du golf européen, associée aux Majeurs et à la Ryder Cup, mais moins fréquente dans les quiz généralistes que les figures anglo-américaines."
 revue_claude: 2026-12-12

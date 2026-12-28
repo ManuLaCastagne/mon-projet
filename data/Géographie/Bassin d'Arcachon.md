@@ -24,6 +24,9 @@ indice_6 :
   - Ville d'Arcachon
 questions:
  - 170km2 à marée haute et 60km2 à marée basse. Abritant l'Ile aux Oiseaux, je suis partiellement fermé par la flèche sableuse...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Site naturel et touristique français connu pour ses paysages et ses cabanes, mais d’importance quiz modérée."
 revue_claude: 2026-11-25
@@ -46,11 +49,3 @@ Cette baie, qui couvre une superficie de 155 kilomètres carrés à marée haute
 Un fait étonnant à propos du [[Bassin d'Arcachon]] est qu'il est le seul bassin en [[Europe]] où se produit le phénomène de la marée d'amplitude zéro, qui a été observé pour la première fois en 1862. 
 
 En plus de ses beautés naturelles, la région est également renommée pour la culture des huîtres, avec la tradition ostréicole datant de 1849, ce qui en fait une destination culinaire incontournable.
-
-###### Archives questions
-
-Quel est l'endroit où le {{Parc naturel marin du [[Bassin d'Arcachon]]}}, créé en 2014, protège les écosystèmes marins et terrestres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du [[bassin]] en [[Nouvelle-Aquitaine]] où une célèbre course de [[pinnaces]] se déroule depuis 1980 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel site naturel abrite l'[[île aux Oiseaux]] et les fameuses cabanes tchanquées, très populaires depuis les cartes postales du [[XXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

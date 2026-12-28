@@ -7,29 +7,31 @@ tags:
 debut: 1947
 fin: 1991
 indice_1 : 
-  - Bloc de l'Est
-indice_2 : 
-  - course aux armements
-indice_3 : 
-  - rideau de fer
-indice_4 : 
-  - crise des missiles de Cuba
-indice_5 : 
   - plan Marshall
+indice_2 : 
+  - crise des missiles de Cuba
+indice_3 : 
+  - course aux armements
+indice_4 : 
+  - Bloc de l'Est
+indice_5 : 
+  - rideau de fer
 indice_6 : 
   - tension USA-URSS
 questions:
  - Quelle est cette période de l'histoire dont le nom a été popularisé en 1947 par un livre du journaliste Walter Lippmann et marquée par un recours à la propagande médiatique ? Voyant s'opposer des valeurs idéologiques incompatibles...
 culture_g_score: 100
 culture_g_justification: "Période incontournable des quiz, reliant géopolitique, idéologies, crises, conquête spatiale, espionnage et histoire contemporaine."
+revue_claude: 2026-12-24
 ---
-![Image de Guerre froide](https://upload.wikimedia.org/wikipedia/commons/9/9e/Guerre_froide_band_klub_1.jpg)
+![Image de Guerre froide](https://upload.wikimedia.org/wikipedia/commons/d/dc/Carte_guerre_froide_europe.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/9/9e/Guerre_froide_band_klub_1.jpg -->
 
 ###### Questions
 
 Quel événement historique a conduit à la construction du [[Mur de Berlin]] en [[1961]] ?  
 
-Quel était le contexte de l'épreuve mondiale qui a vu le lancement du premier satellite artificiel, [[Spoutnik]], par l'[[Union soviétique]] en [[1957]] ?
+Dans quel affrontement entre les deux Grands la fusée R-7, premier lanceur de satellites ([[Spoutnik]]), est-elle aussi le premier missile balistique intercontinental ?
 
 Quel conflit historique a impliqué des tensions majeures sans affrontement direct entre les [[États-Unis]] et l'[[URSS]] de [[1947]] à [[1991]] ?
 

@@ -22,19 +22,23 @@ indice_6 :
   - Station de ski de Park City
 questions:
  - Regardez.  C'est Delicate Arch,  que l'on peut admirer dans le parc national américain des Arches. Quel Etat de l'ouest...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "L’Utah est rentable grâce à ses parcs nationaux, au Grand Lac Salé, aux Jeux olympiques et à la géographie de l’Ouest américain."
+revue_claude: 2026-12-28
 ---
 ![Image de Utah](https://upload.wikimedia.org/wikipedia/commons/f/f6/Flag_of_Utah.svg)
 
 ![[Carte_Utah.png]]
 ###### Questions
 
-Quel est l'État où se trouve le [[Great Salt Lake]], un lac salé qui couvre environ 4400 km² et change de taille au fil des saisons ? 
+Dans quel État se trouve le [[Grand Lac Salé]], dont la superficie varie au fil des saisons ?
 
-Dans quel État se trouve la [[Delicate Arch]], une célèbre arche de grès située dans le [[Parc national des Arches]], qui attire des millions de touristes chaque année ? <!-- score: 4 -->
+Dans quel État se trouve la [[Delicate Arch]], arche de grès du [[parc national des Arches]] ?
 
-Quel État a été le premier à accueillir les [[Jeux olympiques d'hiver]] en 2002 dans la ville de [[Salt Lake City]] ?
+Dans quel État se trouve [[Salt Lake City]], ville hôte des [[Jeux olympiques d'hiver de 2002]] ?
 
 ###### Description
 

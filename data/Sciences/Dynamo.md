@@ -22,12 +22,14 @@ questions:
  - En 1871, de quelle génératrice à courant continu fut créée par l'inventeur belge Zénobe Gramme ?
 culture_g_score: 68
 culture_g_justification: "Notion reliant électromagnétisme, production électrique et géophysique, avec plusieurs angles classiques de culture scientifique."
+revue_claude: 2026-12-27
 ---
-![Image de Dynamo](https://upload.wikimedia.org/wikipedia/commons/5/59/Steven_Frayne.jpg)
+![Image de Dynamo](https://upload.wikimedia.org/wikipedia/commons/f/f5/130_Kilowatt_Dynamo%2C_System_Thury.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/59/Steven_Frayne.jpg -->
 
 ###### Questions
 
-Quel dispositif inventé par [[Michael Faraday]] en [[1831]] convertit l'énergie mécanique en énergie électrique par le biais d'un champ magnétique ?
+Quelle machine électrique à courant continu le Belge [[Zénobe Gramme]] perfectionna-t-il en 1871 ?
 
 Quelle célèbre théorie explique la génération du champ magnétique terrestre grâce aux mouvements de convection dans le noyau externe de la Terre ?
 

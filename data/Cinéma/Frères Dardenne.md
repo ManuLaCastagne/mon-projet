@@ -41,7 +41,3 @@ Connus pour leur approche réaliste et humaniste du cinéma social, ils ont remp
 De manière étonnante, ils ont débuté leur carrière dans les années 1970 en réalisant des documentaires sur la région industrielle de [[Seraing]], où ils ont grandi. 
 
 Par ailleurs, un fait peu connu est que leur film "Le Gamin au vélo" a été le premier film en langue française à recevoir le [[Grand Prix du Festival de Cannes]] en 2011, signe de leur influence persistante dans le monde du cinéma.
-
-###### Archives questions
-
-Quels cinéastes sont connus pour leur style réaliste et social, ayant également gagné le [[Grand Prix]] du [[Festival de Cannes]] en 2011 avec le film [[Le Gamin au vélo]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,6 +20,12 @@ indice_5:
   - Mystic River
 indice_6:
   - réalisateur et acteur
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Acteur-réalisateur oscarisé, associé à des films majeurs, à l'engagement humanitaire et à plusieurs faits cinématographiques exploitables.
 revue_claude: 2026-12-15
@@ -43,13 +49,3 @@ Il reçoit deux [[Oscar du meilleur acteur]] pour "[[Mystic River]]" en 2004 et 
 En tant que réalisateur, il signe des films remarqués comme "[[Into the Wild]]" en 2007, qui explore les thèmes de la liberté et de la recherche de soi. 
 
 Tout au long de sa carrière, [[Sean Penn]] a collaboré avec des réalisateurs de renom tels que [[Clint Eastwood]] et [[Gus Van Sant]], consolidant sa place parmi les figures incontournables du cinéma contemporain.
-
-###### Archives questions
-
-Dans quel film de 1995, [[Sean Penn]] incarne-t-il un ancien sourd-muet devenu gangster, distribuant une performance si convaincante qu'il reçoit des éloges de la part des véritables membres du monde du crime ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2012, [[Sean Penn]] a reçu un prix humanitaire prestigieux de la part du comité de Nobel pour ses efforts remarquables dans quel pays ravagé par le tremblement de terre en 2010 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre du film de 2007 réalisé par [[Sean Penn]], inspiré de l'histoire vraie de [[Christopher McCandless]], qui part à l'aventure à travers l'Amérique du Nord ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2007, à quel acteur américain doit-on le film "[[Into the Wild|Into the wild]]" racontant l'histoire vraie d'un brillant diplômé qui quitte tout pour partir en [[Alaska]] d'après l'histoire de [[Christopher McCandless]] ? <!-- cm003 remplacée 2026-11-23 -->

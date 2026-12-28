@@ -18,6 +18,12 @@ indice_5 :
   - Style décontracté et humoristique
 indice_6 : 
   - Influence marquante sur la télévision française
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Figure centrale de Canal+ et de Nulle part ailleurs, liée à l’histoire de la télévision, de la radio et de l’humour."
 revue_claude: 2026-12-10
@@ -39,9 +45,3 @@ Avant de devenir un visage familier de la télévision, [[Philippe Gildas]] a co
 Fait étonnant, peu connu, il a également reçu en 1989 le prestigieux [[7 d'or]] du meilleur animateur de télévision, une distinction qui souligne sa contribution exceptionnelle au paysage audiovisuel de l'époque. 
 
 En plus de ses talents d'animateur, [[Philippe Gildas]] est également reconnu pour sa contribution à l'essor des programmes innovants sur [[Canal+]], ayant influencé de nombreux jeunes talents de l'industrie télévisuelle.
-
-###### Archives questions
-
-Quelle personnalité a été la voix off de l'[[Escargot Gnafron]] dans l'émission [[Les Guignols de l'info]] en [[1990]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel journaliste a créé et présenté le talk-show intitulé [[Vie privée, vie publique]] sur [[France 3]] avant de le céder à [[Mireille Dumas]] en [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->

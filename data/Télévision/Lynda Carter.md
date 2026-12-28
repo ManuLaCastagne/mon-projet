@@ -18,6 +18,12 @@ indice_5 :
   - série télévisée
 indice_6 : 
   - tenue étoilée
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice durablement associée à Wonder Woman, référence de la culture super-héroïque et de la télévision américaine classique."
 revue_claude: 2026-12-10
@@ -41,9 +47,3 @@ Avant sa carrière d'actrice, elle a été couronnée [[Miss World USA]] en 1972
 Un fait étonnant est que Lynda Carter a enregistré en 1978 un album intitulé «[[Portrait]]», où elle a non seulement chanté mais également co-écrit certains morceaux, montrant ainsi une facette musicale moins connue d'elle. 
 
 En 1985, elle a été honorée d'une étoile sur le [[Walk of Fame]], soulignant son impact durable sur l'industrie du divertissement et immortalisant son héritage à Hollywood.
-
-###### Archives questions
-
-[[Qui]] a incarné le personnage emblématique de [[Wonder Woman]] dans la série télévisée diffusée de [[1975]] à [[1979]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice a chanté dans plusieurs épisodes de la série [[Wonder Woman]], montrant son talent musical aux côtés de ses compétences d'actrice ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,11 +45,3 @@ Ils ont connu un succès mondial retentissant avec leur single "[[Take On Me]]" 
 Un fait étonnant concernant [[A-ha]] est qu'ils ont inscrit leur nom dans le [[Livre Guinness des records]] en 1991, en attirant un impressionnant public de 198 000 personnes lors d'un concert à [[Rio de Janeiro]], établissant alors le record du plus grand concert payant pour un groupe. 
 
 Bien qu'ils aient été souvent associés aux années 80, [[A-ha]] a continué de produire de la musique au fil des décennies, prouvant leur durabilité dans l'industrie musicale.
-
-###### Archives questions
-
-Quel groupe norvégien a révolutionné le vidéoclip musical avec [[Take on Me]], sorti en 1985 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du groupe qui a interprété la chanson de [[James Bond]] pour le film [[The Living Daylights]] en 1987 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a battu des records avec leur premier album, [[Hunting High and Low]], qui a été publié en 1985 ? <!-- cm003 remplacée 2026-11-23 -->

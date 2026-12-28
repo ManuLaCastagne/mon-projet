@@ -20,6 +20,12 @@ indice_5:
   - Née en Indochine française
 indice_6:
   - Nouveau Roman
+nationalite:
+  - "France"
+metier:
+  - "écrivaine"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 83
 culture_g_justification: "Écrivaine très rentable grâce à L’Amant, au prix Goncourt, à l’Indochine, au théâtre et au scénario d’Hiroshima mon amour."
 revue_claude: 2026-12-20
@@ -45,7 +51,3 @@ Elle est notamment connue pour son œuvre emblématique, "[[L'Amant]]", publiée
 Duras a également collaboré avec le réalisateur [[Alain Resnais]] en 1959 pour écrire le scénario du film "[[Hiroshima mon amour]]", une œuvre qui a marqué le cinéma avec sa narration innovante.
 
 Un fait peu connu est que [[Marguerite Duras]] détenait le record du nombre de romans envoyés au [[Prix Goncourt]], avec 15 candidatures avant de finalement gagner ce prestigieux prix, un vrai parcours du combattant pour une figure si emblématique de la littérature française.
-
-###### Archives questions
-
-Quel auteur, né en 1914, à [[Saigon]], a écrit le roman [[L'Amant]] qui a remporté le [[Prix Goncourt]] en 1984 ? <!-- cm003 remplacée 2026-11-23 -->

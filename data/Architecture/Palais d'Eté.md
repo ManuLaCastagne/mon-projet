@@ -46,11 +46,3 @@ Construit en 1750 sous la dynastie [[Qing]], il a été presque entièrement dé
 Fait étonnant, le Palais d'Été abrite la plus longue galerie peinte du monde, mesurant environ 728 mètres, comportant plus de 14 000 peintures représentant des scènes de paysages chinois et des récits historiques.
 
 Inscrit au patrimoine mondial de l'[[UNESCO]] en 1998, il demeure l'un des chefs-d'œuvre de l'art des jardins paysagers chinois et sert de précieuse source d'inspiration pour l'architecture et l'aménagement paysager dans le monde entier.
-
-###### Archives questions
-
-Quel site, célèbre pour son jardin impérial, situé dans le district de [[Haidian]] à [[Pékin]], a été amorcé par l'empereur [[Qianlong]] en 1750 avant de subir de nombreuses restaurations ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ancienne résidence impériale chinoise, inscrite au [[Patrimoine mondial de l'UNESCO]] depuis 1998, a été reconstruite sous l'empereur [[Guangxu]] après avoir été saccagée par les [[forces alliées]] en 1860 et à nouveau en 1900 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument historique, souvent associé au magnifique [[lac Kunming]], est renommé pour sa Longue Galerie de 728 mètres décorée de milliers de peintures représentant des scènes chinoises célèbres ? <!-- cm003 remplacée 2026-11-23 -->

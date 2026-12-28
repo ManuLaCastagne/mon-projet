@@ -22,6 +22,11 @@ indice_6 :
   - années 1990
 questions:
  - Film américain sorti en 2013, je suis adapté d'une autobiographie homonyme écrite par Jordan Belfort à sa sortie de prison. Donnant à Jean Dujardin le rôle d'un banquier genevois...
+realisateur:
+  - "[[Martin Scorsese]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Film très populaire permettant des questions sur Scorsese, DiCaprio, Wall Street, la finance et les excès des années 1990."
 revue_claude: 2026-12-03
@@ -41,9 +46,3 @@ Le rôle principal est brillamment interprété par [[Leonardo DiCaprio]], qui l
 Le scénario est basé sur l'autobiographie de [[Jordan Belfort]] publiée en 2007, détaillant ses excès insouciants, sa fraude financière massive et sa vie de débauche.
 
 Ce long-métrage a également été le cinquième projet réunissant [[Martin Scorsese]] et [[Leonardo DiCaprio]], renforçant leur collaboration prolifique dans le monde du cinéma.
-
-###### Archives questions
-
-Quelle œuvre cinématographique a nécessité l'utilisation de plus de 500 000 faux billets pour recréer les scènes de fête extravagantes au sein de la bourse de [[Wall Street]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel film les acteurs devaient-ils prononcer le mot "fuck" un nombre record de fois, atteignant près de 569 occurrences, selon le [[Livre Guinness des records]] ? <!-- cm003 archivée 2026-11-23 -->

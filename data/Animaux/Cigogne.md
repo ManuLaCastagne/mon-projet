@@ -17,16 +17,13 @@ questions:
  - Au printemps, quel grand échassier au plumage noir et blanc...
 culture_g_score: 71
 culture_g_justification: "Oiseau emblématique associé à l’Alsace, à la migration et à la légende des nouveau-nés, avec plusieurs angles classiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Cigogne](https://upload.wikimedia.org/wikipedia/commons/2/29/%C3%89glise_paroissiale_Notre-Dame_de_Cigogn%C3%A9.JPG)
 
 ###### Questions
 
 Quel animal est traditionnellement chargé de livrer les bébés dans les contes et légendes, particulièrement en [[Alsace]] et dans certains pays européens ?
-
-Quel oiseau migrateur emblématique a été observé en train d'abandonner les nids en [[France]] en grand nombre en 1974, laissant les chercheurs préoccupés par l'impact des pesticides sur sa population ?
-
-Quel oiseau figure sur le blason de la ville de [[Sélestat]], une ville fondée officiellement en [[1217]] dans la région du [[Grand Est]] en [[France]] ?
 
 ###### Description
 

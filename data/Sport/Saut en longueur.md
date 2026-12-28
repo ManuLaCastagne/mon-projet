@@ -43,9 +43,3 @@ L'une des performances les plus étonnantes de l'histoire du saut en longueur es
 Le saut en longueur est également célèbre pour l'exploit de [[Ralph Boston]], né à [[Laurel]], qui fut le premier athlète à sauter plus de 8 mètres lors d'une compétition officielle en [[1960]].  
 
 Un fait peu connu est que lors de certaines compétitions, des ajustements de distance peuvent être faits derrière la ligne de saut pour optimiser la performance des athlètes en fonction de leur course d'élan.
-
-###### Archives questions
-
-Lors de sa carrière sportive, dans quelle épreuve [[Jackie Joyner-Kersee]] a-t-elle excédé les 7 mètres, devenant ainsi une légende des [[Jeux olympiques]] et des [[Championnats du monde d'athlétisme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle discipline [[Jesse Owens]] a-t-il remporté la médaille d'or aux [[Jeux Olympiques|Jeux olympiques]] de [[Berlin]] en [[1936]] avec un saut de 8,06 mètres, établissant un record olympique ? <!-- cm003 remplacée 2026-11-23 -->

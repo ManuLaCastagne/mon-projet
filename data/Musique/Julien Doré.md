@@ -22,6 +22,11 @@ indice_6 :
   - « Gagnant Nouvelle Star »
 questions:
  - Chanteur français né en 1982, je m'accompagne parfois à la guitare ou au piano, comme je l'ai fait pour la reprise d'"Aline" de Christophe et "Africa" de Rose Laurens...
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Artiste populaire de la chanson française contemporaine, mais principalement pertinent pour quelques repères de télévision et de discographie."
 revue_claude: 2026-11-25
@@ -45,9 +50,3 @@ Avec son style unique mêlant pop, rock et variété française, il a sorti plus
 Un fait étonnant le concernant est qu'en 2017, Julien Doré a établi un record en étant le premier artiste masculin à remporter deux fois le prix de l'Artiste interprète masculin aux [[Victoires de la Musique]], après l'avoir déjà gagné en 2015. 
 
 Passionné par les arts visuels, [[Julien Doré]] est également diplômé des [[Beaux-Arts de Nîmes]], où il a obtenu son diplôme en 2002, avant de se lancer pleinement dans la musique.
-
-###### Archives questions
-
-Dans quelle émission de télé-réalité musicale diffusée en 2007 a-t-on découvert [[Julien Doré]], qui allait ensuite remporter la saison ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a été élu "[[Artiste masculin de l'année]]" lors des [[Victoires de la musique]] en 2015 grâce à son album "[[Løve]]" ? <!-- cm003 remplacée 2026-11-23 -->

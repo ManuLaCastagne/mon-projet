@@ -14,6 +14,7 @@ indice_5 :
   - Interaction génique
 indice_6 : 
   - Hérédité
+revue_claude: 2026-12-27
 ---
 
 ![Image de Épistasie](https://upload.wikimedia.org/wikipedia/commons/6/69/Epistasis_bars.png)

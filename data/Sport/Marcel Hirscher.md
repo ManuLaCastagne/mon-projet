@@ -18,14 +18,20 @@ indice_5:
   - Record de victoires
 indice_6:
   - Retraite en 2019
+nationalite:
+  - "Autriche"
+metier:
+  - "skieur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: Champion autrichien exceptionnel, utile pour le ski alpin et ses records, mais encore moins transversal que les grandes figures olympiques.
+revue_claude: 2026-12-27
 ---
 ![Image de Marcel Hirscher](https://upload.wikimedia.org/wikipedia/commons/8/83/Marcel_Hirscher_Gala_Nacht_des_Sports_%C3%96sterreich_2015_1.jpg)
 
 ###### Questions
 
-Quel skieur alpin autrichien a dominé les épreuves de [[slalom]] et de [[slalom géant]] aux [[Jeux olympiques d'hiver]] de [[Pyeongchang 2018]] en remportant deux médailles d'or ?
+Quel skieur autrichien remporte le combiné et le slalom géant aux Jeux de [[Pyeongchang 2018]] ?
 
 ###### Description
 

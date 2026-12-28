@@ -20,6 +20,11 @@ indice_5:
   - Alex Owens
 indice_6:
   - concours de danse
+realisateur:
+  - "[[Adrian Lyne]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film musical emblématique des années 1980, retenu pour sa chanson et son esthétique, mais d'importance cinématographique modérée."
 revue_claude: 2026-11-24
@@ -43,11 +48,3 @@ Il met en vedette [[Jennifer Beals]], qui incarne [[Alex Owens]], une jeune femm
 La bande originale du film, avec des titres phares comme "[[Flashdance... What a Feeling]]" interprété par [[Irene Cara]], a remporté l'[[Oscar de la meilleure chanson originale]] en 1984 ou encore [[Maniac]] interprété par [[Michael Senbello]].
 
 Dans le cadre des jeux télévisés, il est intéressant de noter que le succès colossal du film a contribué à populariser le style de danse "street dance" à travers le monde, se classant comme le troisième film le plus lucratif aux États-Unis en 1983.
-
-###### Archives questions
-
-Dans quelle scène du film [[Flashdance]], sorti en 1983, le personnage principal [[Alex Owens]] prend-elle son pied lorsqu'elle soulève un seau d'eau lors d'une audition devant le jury, moment culte souvent parodié? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film emblématique des années 80, se déroulant à [[Pittsburgh]], met en vedette [[Jennifer Beals]] et est reconnu pour la bande sonore composée par [[Giorgio Moroder]], ayant propulsé le titre "Flashdance... What a Feeling" en tête des ventes? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage réalisé par [[Adrian Lyne]] a popularisé le style vestimentaire des manches déchirées et les collants, influençant ainsi considérablement la mode dans le milieu des années 80? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

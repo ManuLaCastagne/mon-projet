@@ -20,6 +20,12 @@ indice_5 :
   - science-fiction
 indice_6 : 
   - American Graffiti
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Créateur de Star Wars et acteur central de la production hollywoodienne moderne, avec d'innombrables liens vers cinéma, science-fiction et industrie culturelle."
 revue_claude: 2026-12-14
@@ -43,7 +49,3 @@ Avant sa carrière de cinéaste, il a étudié à l'[[University of Southern Cal
 En 1971, il fonde sa propre maison de production, [[Lucasfilm]], qui deviendra ensuite une des entreprises les plus influentes de l'industrie du cinéma. 
 
 Un fait étonnant est que, pour le film [[Star Wars: Episode IV - A New Hope]], George Lucas a renoncé à un salaire élevé pour conserver les droits des marchandises, ce qui lui a permis de faire fortune et de devenir l'un des réalisateurs les plus prospères au monde.
-
-###### Archives questions
-
-Qui est le producteur exécutif de [[Indiana Jones et les Aventuriers de l'arche perdue]], sorti en 1981, réalisé par [[Steven Spielberg]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -7,21 +7,22 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Gaulois de l'Auvergne
+  - Clermontois
 indice_2 : 
-  - Vercingétorix
+  - conquêtes romaines
 indice_3 : 
   - Gergovie
 indice_4 : 
-  - Clermontois
-indice_5 : 
   - Julius César
+indice_5 : 
+  - Vercingétorix
 indice_6 : 
-  - conquêtes romaines
+  - Gaulois de l'Auvergne
 questions:
  - A quel peuple de la Gaule (pays), ayant Gergovie pour capitale, l'Auvergne doit-elle son nom?
 culture_g_score: 60
 culture_g_justification: "Les Arvernes sont surtout connus par Vercingétorix, Gergovie et Alésia, ce qui leur assure une utilité réelle mais limitée."
+revue_claude: 2026-12-25
 ---
 ![Image de Arvernes](https://upload.wikimedia.org/wikipedia/commons/e/ef/From_the_A_Train_td_%282018-12-13%29_096_-_Arverne_by_the_Sea.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Les Arvernes sont surtout connus par Vercingétorix, G
 Quel peuple a été mené par [[Vercingétorix]] lors de la célèbre bataille de [[Gergovie]] en [[52 av. J.-C.]] face aux [[Romains]] ? 
 
 Quel groupe de [[Gaulois]] a formé une confédération qui a dominé une grande partie du [[Massif central]] au [[IIe siècle av. J.-C.]] sous le règne du roi [[Luernios]] ? 
-
-Quel peuple a été vaincu par les forces de [[Jules César]] lors de la bataille d'[[Alésia]] en [[52 av. J.-C.]], marquant une étape clé dans la [[Guerre des Gaules]] ?
 
 ###### Description
 

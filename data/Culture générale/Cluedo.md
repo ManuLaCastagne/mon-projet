@@ -19,8 +19,8 @@ indice_5 :
   - revolver
 indice_6 : 
   - Miss Scarlett
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Cluedo](https://upload.wikimedia.org/wikipedia/commons/3/36/Cluedo_board.svg)
 
@@ -30,7 +30,7 @@ Quel jeu de société, créé en 1943, a pour but de découvrir le meurtrier par
 
 Dans quel jeu de société, popularisé à partir de 1949 en Grande-Bretagne, les joueurs enquêtent dans un manoir pour résoudre un meurtre fictif ? <!-- score: 9 -->
 
-Quel jeu, aussi connu sous le nom de [[Clue]] en [[Amérique du Nord]], a été inventé par [[Anthony E. Pratt]] pendant la [[Seconde Guerre mondiale]] pour divertir les gens durant les blitz à [[Birmingham]] ?
+Quel jeu de société, appelé ''Clue'' en Amérique du Nord, a été imaginé par [[Anthony E. Pratt]] pendant les raids aériens sur [[Birmingham]] ?
 
 ###### Description
 

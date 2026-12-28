@@ -21,6 +21,9 @@ indice_5:
   - Tour Baltia
 indice_6:
   - Ardenne
+pays:
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Point culminant de la Belgique, utile pour une question de géographie nationale mais peu transversal."
 revue_claude: 2026-12-19
@@ -42,9 +45,3 @@ Le [[Signal de Botrange]], situé dans les Hautes Fagnes, est le point culminant
 Un fait étonnant à propos du [[Signal de Botrange]] est qu'en 1923, un monticule artificiel appelé la "butte Baltia" a été construit au sommet pour porter le point culminant à 700 mètres. 
 
 Ce site fait partie de la commune de [[Waimes]], connue pour sa proximité avec le célèbre parc naturel des Hautes Fagnes, une zone prisée pour la randonnée et la préservation de la nature sauvage.
-
-###### Archives questions
-
-Quel lieu, mesuré pour la première fois avec précision en [[1919]], est reconnu comme étant le sommet le plus élevé du pays belge ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle élévation, située à proximité de la commune de [[Waimes]], est distinguée par une structure appelée la "Tour de la Fagnolle" pour atteindre symboliquement une hauteur de 700 mètres ? <!-- cm003 remplacée 2026-11-23 -->

@@ -23,6 +23,11 @@ indice_6 :
 questions:
  - Intelligent mais velléitaire, mon long règne a connu les guerres de succession, la guerre de Sept Ans, l'opposition des parlements. Décédé en 1774, surnommé "le bien-aimé". Mon règne a débuté par la régence de Philippe d'Orléans.
  - En 1733, quel roi de France appuie son beau-père, Stanislas Leszczynski, lorsque la diète de Le Pianiste de Varsovie élit celui-ci roi de Pologne?
+nationalite:
+  - "France"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Louis XV relie Ancien Régime, guerre de Sept Ans, Damiens, monarchie et histoire de Paris, avec une présence régulière en quiz."
 revue_claude: 2026-12-01
@@ -47,11 +52,3 @@ Durant son règne, [[Louis XV]] a connu plusieurs guerres, dont la guerre de Sep
 Un fait étonnant concernant [[Louis XV]] est qu'il est le grand-père de trois rois, à savoir [[Louis XVI]], [[Louis XVIII]] et [[Charles X]], ce qui est unique dans l'histoire française. 
 
 Il est aussi connu pour avoir survécu à la variole en [[1728]], une maladie qui était souvent mortelle à cette époque, et cela grâce à l'inoculation, une forme ancienne de vaccination.
-
-###### Archives questions
-
-En quelle année le roi [[Louis XV]] a-t-il survécu à la tentative d'assassinat perpétrée par [[Robert-François Damiens]] à [[Versailles]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monarque français a donné son nom à une des plus célèbres places de Paris, initialement appelée [[Place Louis XV]], avant d'être renommée [[Place de la Concorde]] en [[1795]] ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été le roi de France pendant la [[Guerre de Sept Ans]], conflit majeur qui s'est déroulé entre [[1756]] et [[1763]] et qui a profondément influencé l'équilibre des puissances européennes ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -48,11 +48,3 @@ Un fait étonnant est que [[Trinité-et-Tobago]] est devenue en 1962 la premièr
 Le pays est aussi connu pour son [[carnaval]] coloré qui attire des milliers de visiteurs chaque année, particulièrement célèbre pour la musique [[calypso]], et l'invention du [[steelpan]], un instrument de musique fait de bidons de pétrole recyclés. 
 
 En 2006, [[Trinité-et-Tobago]] a marqué l'histoire sportive en devenant le plus petit pays, par population, à se qualifier pour la [[Coupe du Monde de la FIFA]] en Allemagne, une réalisation inédite pour les amateurs de football de cette nation insulaire.
-
-###### Archives questions
-
-Quel pays des [[Caraïbes]] possède une partie du [[Nariva Swamp]] qui abrite le préservé [[Bush Bush Wildlife Sanctuary]], renommé pour sa biodiversité exceptionnelle depuis 1968 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays le [[Pasea Road Mangrove Swamp]], une aire protégée de mangroves, est-il situé à proximité de la ville de [[Port-d'Espagne]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays se trouve la célèbre [[Pitch Lake]], l'un des plus grands lacs naturels d'asphalte au monde, découvert par [[Sir Walter Raleigh]] en 1595 ? <!-- cm003 remplacée 2026-11-23 -->

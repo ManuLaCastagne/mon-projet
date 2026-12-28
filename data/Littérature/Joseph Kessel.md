@@ -17,6 +17,12 @@ indice_5:
   - L'Armée des ombres
 indice_6:
   - paroles du Chant des partisans
+nationalite:
+  - "France"
+metier:
+  - "romancier"
+  - "aviateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Écrivain, journaliste, aventurier et résistant français, Kessel permet plusieurs entrées classiques en littérature et en histoire."
 creation: cm033

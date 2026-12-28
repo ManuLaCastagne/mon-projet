@@ -9,27 +9,26 @@ fin: 1940
 indice_1 : 
   - Période de calme relatif
 indice_2 : 
-  - Seconde Guerre mondiale
-indice_3 : 
-  - Entre l'invasion de la Pologne et celle de la France
-indice_4 : 
-  - 1939-1940
-indice_5 : 
   - Conflit territorial limité
-indice_6 : 
+indice_3 : 
   - Frontières fortifiées
+indice_4 : 
+  - Entre l'invasion de la Pologne et celle de la France
+indice_5 : 
+  - Seconde Guerre mondiale
+indice_6 : 
+  - 1939-1940
 questions:
  - De septembre 1939 à mai 1940, quel nom a-t-on donné à la guerre d'escarmouches entre la France...
 culture_g_score: 77
 culture_g_justification: "Expression très classique de la Seconde Guerre mondiale, régulièrement reliée à 1939-1940, la ligne Maginot et la défaite française."
+revue_claude: 2026-12-25
 ---
 ![Image de Drôle de guerre](https://upload.wikimedia.org/wikipedia/commons/c/c3/8inchHowitzerCamouflagedLaquielle20October1939.jpg)
 
 ###### Questions
 
 Quel est le nom de la période initiale de la [[Seconde Guerre mondiale]], entre septembre [[1939]] et mai [[1940]], marquée par un manque d'importantes opérations militaires sur le [[front ouest]] ?
-
-Comment appelle-t-on la période pendant laquelle le [[Maréchal Pétain]] et le gouvernement français attendent sans mener de grandes offensives contre l'Allemagne après l'invasion de la [[Pologne]] ?
 
 Quel terme utilise-t-on pour décrire la phase de la guerre durant laquelle la [[ligne Maginot]] reste inactive en raison d'une absence de combats majeurs entre la France et l'[[Allemagne]] ?
 

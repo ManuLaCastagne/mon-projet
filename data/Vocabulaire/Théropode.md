@@ -14,6 +14,7 @@ indice_5 :
   - Prédateur
 indice_6 : 
   - Jurassique
+revue_claude: 2026-12-27
 ---
 
 ![Image de Théropode](https://upload.wikimedia.org/wikipedia/commons/5/5d/Tyrannosauroidea_Infobox_Panoply.png)
@@ -24,8 +25,8 @@ Quel groupe de dinosaures carnivores comprend des espèces célèbres comme le [
 
 À quelle sous-division des [[Saurischiens]] appartiennent les plus grands prédateurs terrestres, connus pour avoir prospéré durant l'ère mésozoïque?
 
-Quel type de dinosaure, principalement bipède, a vu certains de ses membres évoluer en oiseaux, illustrant une transition fascinante dans l'évolution des [[vertébrés]]?
+Quel type de dinosaure, principalement bipède, a vu certains de ses membres évoluer en [[Oiseaux|oiseaux]], illustrant une transition fascinante dans l'évolution des [[vertébrés]]?
 
 ###### Description
 
-Les [[Théropodes]] sont un sous-groupe de dinosaures principalement carnivores qui ont habité la terre durant le Mésozoïque, une ère géologique marquée par la dominance des dinosaures. Ce groupe inclut des espèces célèbres telles que le [[Tyrannosaurus rex]] et le [[Velociraptor]], souvent mis en lumière par des films et des documentaires. En fait, les oiseaux modernes sont les descendants directs de certains petits théropodes, liant ainsi ces créatures préhistoriques aux volatiles actuels. Découvert pour la première fois par le paléontologue allemand [[Christian Erich Hermann von Meyer]], le terme « théropode » signifie littéralement « pieds de bête », soulignant les caractéristiques uniques de leur morphologie.
+Les [[Théropodes]] sont un sous-groupe de dinosaures principalement carnivores qui ont habité la terre durant le Mésozoïque, une ère géologique marquée par la dominance des dinosaures. Ce groupe inclut des espèces célèbres telles que le [[Tyrannosaurus rex]] et le [[Velociraptor]], souvent mis en lumière par des films et des documentaires. En fait, les [[Oiseaux|oiseaux]] modernes sont les descendants directs de certains petits théropodes, liant ainsi ces créatures préhistoriques aux volatiles actuels. Découvert pour la première fois par le paléontologue allemand [[Christian Erich Hermann von Meyer]], le terme « théropode » signifie littéralement « pieds de bête », soulignant les caractéristiques uniques de leur morphologie.

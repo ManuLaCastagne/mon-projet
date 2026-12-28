@@ -7,15 +7,16 @@ aliases:
 date: 1967
 culture_g_score: 80
 culture_g_justification: "Groupe fondateur du rock alternatif, associé à Andy Warhol, au Velvet Underground et à une influence artistique durable."
+revue_claude: 2026-12-28
 ---
-Question : Pour quel groupe de rock [[Andy Warhol]] a-t-il réalisé la pochette de son 1er album, sorti en 1967, sur laquelle est représentée une banane?
-
 
 ###### Questions
 
 Quel groupe de rock new-yorkais a sorti en 1968 l'album ''[[White Light/White Heat]]'' ?
 
 Dans quel groupe de rock new-yorkais [[John Cale]] jouait-il de l'alto aux côtés de [[Lou Reed]] ?
+
+Pour quel groupe de rock [[Andy Warhol]] a-t-il réalisé la pochette de son 1er album, sorti en 1967, sur laquelle est représentée une banane?
 
 ###### Description
 
@@ -26,11 +27,3 @@ Sous la direction du chanteur et guitariste [[Lou Reed]] et de l'altiste [[John 
 Fait surprenant, l'album "The Velvet Underground & Nico", sorti en 1967, bien qu'initialement un échec commercial, est aujourd'hui considéré comme l'un des albums les plus influents de tous les temps et a été ajouté à la Bibliothèque du Congrès américain pour sa signification culturelle.
 
 Le groupe a été étroitement associé à l'artiste [[Andy Warhol]], qui a produit leur premier album et a conçu sa fameuse pochette avec une banane amovible.
-
-###### Archives questions
-
-Quel groupe est connu pour avoir influencé divers mouvements musicaux bien qu'ayant enregistré peu de succès commerciaux à sa formation initiale avec [[Lou Reed]] comme membre principal ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe de rock expérimental américain a contribué à populariser l'usage de l'alto électrique dans la musique pop lors de leurs performances dans les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a été produit par [[Andy Warhol]] et a vu son premier album sorti en 1967 avec une pochette iconique représentant une banane ? <!-- fusion 2026-12-22 : reprise de « Velvet Underground », doublon -->

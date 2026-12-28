@@ -22,17 +22,18 @@ indice_6 :
   - micro-État en Europe
 culture_g_score: 80
 culture_g_justification: "Saint-Marin est un sujet très rentable de micro-État, associé à son ancienneté, son enclavement, ses institutions et sa relation avec l’Italie."
+revue_claude: 2026-12-28
 ---
 ![Image de Saint-Marin](https://upload.wikimedia.org/wikipedia/commons/e/ef/Carte_Saint-Marin_FR.png)
 
 ![[Carte_Saint-Marin.png]]
 ###### Questions
 
-Quel est l'un des plus anciens [[États]] souverains du monde, ayant été fondé officiellement en [[301]] apr. J.-C. ?
+Quel État, l'un des plus anciens du monde, aurait été fondé en 301 ?
 
-Lequel des plus petits [[pays]] du monde, avec une superficie d'environ 61,2 km², est complètement enclavé à l'intérieur de l'[[Italie]] ? <!-- score: 4 -->
+Quel pays d'environ 61 km² est entièrement enclavé dans l'[[Italie]] avec le Vatican ?
 
-Quel pays a une constitution datant de 1600, ce qui en fait l'une des plus anciennes constitutions toujours en vigueur ?
+Quel pays a des statuts de 1600, l'une des plus anciennes constitutions encore en vigueur ?
 
 ###### Description
 

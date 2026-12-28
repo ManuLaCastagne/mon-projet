@@ -17,6 +17,7 @@ questions:
  - Insectes aux antennes coudées, pouvant être dites rouges ou noires...
 culture_g_score: 84
 culture_g_justification: "Les fourmis sont une référence zoologique et culturelle majeure, mobilisable sur la vie sociale, la communication, l'écologie et les records physiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Fourmis](https://upload.wikimedia.org/wikipedia/commons/1/1e/An_Ant_in_Colombian_amber.jpg)
 
@@ -30,7 +31,7 @@ Quel insecte a développé un système de communication chimique sophistiqué pa
 
 ###### Description
 
-Les [[Fourmis]], regroupées sous la famille des [[Formicidae]], sont des insectes eusociaux qui ont évolué il y a environ 140 millions d'années, peu après l'apparition des premières plantes à fleurs. 
+Les [[Fourmis]], regroupées sous la famille des [[Formicidae]], sont des [[Insectes|insectes]] eusociaux qui ont évolué il y a environ 140 millions d'années, peu après l'apparition des premières plantes à fleurs. 
 
 Une colonie de fourmis peut compter de quelques dizaines à plusieurs millions d'individus et est souvent dirigée par une ou plusieurs [[reines]]. 
 

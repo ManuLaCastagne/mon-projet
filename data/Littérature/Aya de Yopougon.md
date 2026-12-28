@@ -45,9 +45,3 @@ L'histoire se déroule dans le quartier populaire de [[Yopougon]] à [[Abidjan]]
 Peu connu du grand public, un fait étonnant est que la collection a été adaptée en un film d'animation du même nom en 2013, abordant des thématiques sociales tout en gardant une touche humoristique, ce qui est relativement rare pour une bande dessinée franco-ivoirienne. 
 
 La série a remporté le prestigieux [[Prix du premier album]] au Festival international de la bande dessinée d'[[Angoulême]] en 2006, un record notable qui a contribué à la reconnaissance internationale de l'œuvre.
-
-###### Archives questions
-
-Dans quel roman graphique publié en 2005 retrouve-t-on le personnage principal vivant dans le quartier de [[Yopougon]] à [[Abidjan]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série de bandes dessinées l'histoire se déroule-t-elle en [[Côte d'Ivoire]] à la fin des années 1970 et dépeint-elle la vie quotidienne des habitants de [[Yopougon]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

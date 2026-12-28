@@ -22,16 +22,15 @@ questions:
  - En 1815, quel chimiste et physicien britannique invente une lampe de sûreté dédiée aux mineurs ?
 culture_g_score: 60
 culture_g_justification: "Chimiste important et associé à plusieurs découvertes célèbres, mais moins fréquent et moins transversal que les grandes figures scientifiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Sir Humphrey Davy](https://upload.wikimedia.org/wikipedia/commons/d/d5/Anonymous_-_Sir_Humphrey_Davy_-_B1977.14.9883_-_Yale_Center_for_British_Art.jpg)
 
 ###### Questions
 
-Quel scientifique britannique a découvert huit [[Éléments chimiques|éléments chimiques]], dont le [[sodium]] et le [[potassium]], au début du XIXe siècle ?
+Quel chimiste britannique isola le sodium et le potassium par électrolyse en 1807 ?
 
 Quel pionnier de la chimie a inventé la lampe de sécurité pour mineurs, connue sous le nom de [[lampe de Davy]], en [[1815]] ?
-
-Quel chimiste a démontré le pouvoir anesthésiant du [[protoxyde d'azote]] dans une conférence en [[1799]] ?
 
 ###### Description
 

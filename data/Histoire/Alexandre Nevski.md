@@ -44,13 +44,3 @@ Son triomphe le plus célèbre est la bataille de la Neva en [[1240]], pour laqu
 Un fait peu connu est qu'il a servi de personnage clé dans les relations diplomatiques avec les Mongols, en allant personnellement à la cour de la Horde d'Or à [[Saraï]] en [[1249]], obtenant ainsi une meilleure autonomie pour la région de Novgorod.  
 
 Canonisé en [[1547]] par l'Église orthodoxe russe, [[Alexandre Nevski]] reste l'une des figures emblématiques de la Russie médiévale, vénéré à la fois en tant que saint et en tant que stratège militaire exceptionnel.
-
-###### Archives questions
-
-Quel prince russe, devenu grand-duc de [[Vladimir]] en [[1252]], est connu pour avoir battu les chevaliers [[Teutoniques]] lors de la bataille du [[Lac Peïpous]] en [[1242]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage historique, vénéré comme saint dans l'[[Église orthodoxe russe]], a été immortalisé par le compositeur [[Sergueï Prokofiev]] dans une cantate en [[1939]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a donné son nom à un célèbre film de propagande réalisé en [[1938]] par [[Sergueï Eisenstein]], illustrant sa défense de [[Novgorod]] contre les envahisseurs étrangers ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1242, quel prince de Novgorod bat les chevaliers Porte-Glaive sur les glaces du lac des Tchoudes ? <!-- cm003 remplacée 2026-11-23 -->

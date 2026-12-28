@@ -22,16 +22,13 @@ questions:
  - Par quelle locution a-t-on désigné le chef de la municipalité de Paris à partir du 14e ?
 culture_g_score: 48
 culture_g_justification: "Ancienne fonction municipale parisienne intéressante pour l’histoire de la capitale, mais rarement interrogée au niveau généraliste."
+revue_claude: 2026-12-26
 ---
 ![Image de Prévôt des marchands](https://upload.wikimedia.org/wikipedia/commons/5/5f/BOYER_281_-_Armand_J%C3%A9r%C3%B4me_Bignon_Pr%C3%A9v%C3%B4t_des_Marchands_%281764-1771%29.jpg)
 
 ###### Questions
 
-Quel poste administra-tif, équivalent au rang de maire de [[Paris]], a été aboli lors de la [[Révolution française]] en [[1789]] ?
-
-Quel titre officiel, instauré en [[1263]] par le roi [[Saint Louis]], désignait le responsable de la police et de la justice à [[Paris]] avant d'être remplacé par la fonction de maire en [[1848]] ?
-
-Quell'appellation désignait le chef de l'ensemb-le des [[corporations de métiers]] de [[Paris]] avant la création de la fonction de préfet de la [[Seine]] en [[1800]] ?
+Quelle fonction, équivalente à celle de maire de [[Paris]], disparaît au début de la [[Révolution française]] en [[1789]] ?
 
 ###### Description
 

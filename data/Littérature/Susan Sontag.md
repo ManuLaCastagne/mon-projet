@@ -22,6 +22,12 @@ indice_6 :
   - Écrivaine américaine
 questions:
  - En 2005, quelle écrivaine américaine, décédée à New York, auteur du roman "Dernier recours", est inhumée à Paris ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivaine"
+  - "essayiste"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Intellectuelle américaine majeure, utile pour les essais, la critique culturelle, la photographie et les débats sur l’art."
 revue_claude: 2026-11-30
@@ -45,11 +51,3 @@ Elle a acquis une renommée internationale avec son essai « [[Against Interpret
 Un fait étonnant et peu connu concernant [[Susan Sontag]] est qu'elle a remporté le prestigieux [[National Book Award]] en 2000 pour son roman « [[In America]] », faisant d'elle une figure notable parmi les écrivaines de son époque. 
 
 Décédée le 28 décembre 2004, [[Sontag]] a marqué la littérature du XXe siècle non seulement par ses écrits, mais aussi par son engagement pour l'activisme politique et social.
-
-###### Archives questions
-
-[[Susan Sontag]] a écrit un essai intitulé "[[Notes on 'Camp']]" qui a influencé l'esthétique du [[Met Gala]] en quelle année ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la célèbre compagne de [[Susan Sontag]], une photographe américaine renommée avec laquelle elle a été en couple de 1989 à 2004 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel prix littéraire renommé a été attribué à [[Susan Sontag]] en 2000 pour son œuvre [[In America]] ? <!-- cm003 remplacée 2026-11-23 -->

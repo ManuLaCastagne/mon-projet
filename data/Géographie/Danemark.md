@@ -23,6 +23,9 @@ indice_6 :
 questions:
  - Je suis une monarchie constitutionnelle dont la dynastie royale est la plus ancienne d'Europe.  Bordé par la mer du Nord et la mer Baltique et formé principalement de la péninsule du Jutland, mon drapeau national est le Danebrog.
  - En 2021, quelle nation a remporté pour la 2e fois de suite le championnat du monde de handball en battant son voisin suédois ?
+pays:
+  - "royaume de Danemark"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Pays européen classique des quiz, le Danemark ouvre sur la géographie nordique, les monarchies, l’Union européenne, l’histoire et les particularités culturelles."
 revue_claude: 2026-12-17
@@ -47,11 +50,3 @@ Avec une superficie de 2 166 hectares, l'île de [[Bornholm]] est située dans l
 Un fait surprenant concernant le Danemark est qu'il est le pays le plus anciennement constitué en monarchie en Europe, sa maison royale, les [[Oldenbourg]], ayant été fondée en 1448. 
 
 En 1999, avec l'ouverture du [[Pont de l'Øresund]], reliant [[Copenhague]] à [[Malmö]] en [[Suède]], le Danemark a facilité les connexions entre les deux pays et renforcé sa position de plaque tournante entre [[Europe]] continentale et [[Scandinavie]].
-
-###### Archives questions
-
-Dans quel pays trouve-t-on l'île de [[Bornholm]], souvent appelée "la perle de la [[Baltique]]", connue pour ses églises rondes et ses paysages pittoresques? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a inauguré le [[pont de l'Øresund]] en l'an 2000, reliant sa capitale à la ville de [[Malmö]] en [[Suède]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays se trouve [[Samso]], une île entièrement autosuffisante en énergie renouvelable depuis 2007? <!-- cm003 remplacée 2026-11-23 -->

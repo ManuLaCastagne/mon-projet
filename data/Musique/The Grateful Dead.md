@@ -44,9 +44,3 @@ Leur musique, reconnaissable par ses longues improvisations et ses influences va
 Un fait étonnant est que le groupe a battu un record en 1985 pour le plus grand nombre de spectateurs lors d'un concert gratuit, attirant plus de 500 000 personnes dans le parc Golden Gate de [[San Francisco]]. 
 
 Composé de membres iconiques comme [[Phil Lesh]] et [[Bob Weir]], le groupe a continué à se produire jusqu'en 1995, maintenant ainsi une base de fans dévoués, souvent appelés les "Deadheads".
-
-###### Archives questions
-
-Quel groupe formé en 1965 à [[Palo Alto]] a été immortalisé dans l'astéroïde [[Asteroid 24192]], découvert en 1998, qui a été nommé en leur honneur par l'astronome [[Bryant Tuckerman]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a obtenu un volant pour la [[NASA]] dans la navette spatiale [[Discovery]] en 1995, symbolisant leur influence culturelle, avec leur logo de [[Steal Your Face]] ? <!-- cm003 remplacée 2026-11-23 -->

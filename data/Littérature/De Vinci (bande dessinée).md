@@ -39,11 +39,3 @@ Elle fait partie de la collection "Les Grands Peintres" et s'attache à représe
 Un fait étonnant à propos de cette bande dessinée est qu'elle s'est rapidement distinguée pour sa représentation innovante et riche en détails historiques, ce qui en fait l'une des rares BD à avoir reçu une réédition seulement trois ans après sa publication initiale, en 1998. 
 
 Ce succès critique et commercial permet d'ailleurs à [[De Vinci]] de figurer parmi les bandes dessinées les plus en vue de cette série, un record notable pour une œuvre biographique en BD à l'époque.
-
-###### Archives questions
-
-En quelle année la bande dessinée [[De Vinci (bande dessinée)]] a-t-elle été publiée pour la première fois par les Éditions [[Glénat]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le titre de la bande dessinée créée par [[Didier Convard]] et [[Gisela Colón]] en 2008 qui explore l'imaginaire autour du légendaire artiste [[Léonard de Vinci]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel ouvrage de bande dessinée, publié en 2008, a été élaboré par le scénariste [[Didier Convard]] dans le but d'explorer les mystères entourant l'œuvre et la vie de [[Léonard de Vinci]] ? <!-- cm003 archivée 2026-11-23 -->

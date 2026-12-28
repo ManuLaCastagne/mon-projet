@@ -22,11 +22,14 @@ indice_6 :
   - rôle politique des relations amoureuses
 questions:
  - J'ai pour héroïne une jeune femme qui séduit des hommes pour les faire changer d'idées politiques jusqu'à sa rencontre avec un quadragénaire discret. Film avec Jacques Gamblin et Sara Forestier, je suis...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français apprécié et lié aux César, à la politique et à Sara Forestier, mais rarement prioritaire face aux grands classiques."
+revue_claude: 2026-12-27
 ---
-![Image de Le Nom des gens](https://upload.wikimedia.org/wikipedia/commons/d/db/Sara_Forestier_2010.jpg)
-
+![[Pasted image 20261227161746.png]]
 ###### Questions
 
 Quel film, réalisé par [[Michel Leclerc]] en 2010, aborde le thème des identités culturelles et a remporté le [[César du meilleur scénario original]] ?

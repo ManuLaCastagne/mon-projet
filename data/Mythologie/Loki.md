@@ -41,7 +41,3 @@ Fils des géants [[Fárbauti]] et [[Laufey]], il est également le frère de san
 Un fait étonnant est que [[Loki]] est la mère du cheval à huit jambes [[Sleipnir]], qu'il a engendré après avoir pris la forme d'une jument ; un détail souvent oublié dans les récits simplifiés. 
 
 [[Loki]] joue un rôle central dans la prévision du [[Ragnarök]], la fin apocalyptique du monde selon la mythologie nordique, prévue dans les textes autour de 1200 après J.-C. où il est prophétisé qu'il combattra contre les dieux aux côtés des forces du chaos.
-
-###### Archives questions
-
-Quel dieu de la mythologie nordique est connu pour sa capacité à changer de forme, notamment en prenant celle d'une jument, d'un saumon, et d'une vieille femme ? <!-- cm003 remplacée 2026-11-23 -->

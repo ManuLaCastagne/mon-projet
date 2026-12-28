@@ -21,6 +21,9 @@ indice_6:
   - canal de la Marne au Rhin
 questions:
   - Dans quel feuilleton télévisé de la fin des années 60 Christian Barbier interprétait-il le rôle d'un batelier...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Feuilleton français ancien associé à Christian Barbier et aux voies navigables, avec une présence limitée dans les quiz."
 ---

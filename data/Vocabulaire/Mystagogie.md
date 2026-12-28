@@ -2,5 +2,7 @@
 tags:
  - Religion
 ---
-Question : Quel terme didactique initie au mystère de la religion ou de la magie ?
 
+###### Questions
+
+Quel terme didactique initie au mystère de la religion ou de la magie ?

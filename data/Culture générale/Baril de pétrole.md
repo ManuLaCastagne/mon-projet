@@ -4,5 +4,7 @@ tags:
   - Années_2000
 date: 2008
 ---
-Question : Qu'est-ce qui a franchi en janvier 2008 le seuil historique de 100 dollars à la [[Bourse de New York]] ?
 
+###### Questions
+
+Qu'est-ce qui a franchi en janvier 2008 le seuil historique de 100 dollars à la [[Bourse de New York]] ?

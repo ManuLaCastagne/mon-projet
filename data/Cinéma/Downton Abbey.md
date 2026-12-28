@@ -43,11 +43,3 @@ Le passage de la série au cinéma a eu lieu en 2019 avec la sortie du film épo
 Un deuxième film, intitulé [[Downton Abbey: A New Era]], est sorti en 2022, ouvrant de nouvelles perspectives en explorant l'impact de l'arrivée du cinéma parlant tout en emmenant une partie de la famille [[Crawley]] pour un voyage sur la [[Côte d'Azur]]. 
 
 Ces films ont connu un grand succès, prolongeant l'héritage de la série qui avait originellement été diffusée de 2010 à 2015, et ont continué à renforcer l'attrait indéniable de l'univers créé par [[Fellowes]].
-
-###### Archives questions
-
-Quel film de 2019 met en scène une visite royale à [[Downton]] qui bouleverse la vie des habitants de cette demeure emblématique? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film sorti en 2019 est basé sur la série télévisée britannique acclamée qui se déroule au début du [[XXe siècle]]? <!-- cm003 archivée 2026-11-23 -->
-
-Quel long métrage reprend l'intrigue de la série diffusée de 2010 à 2015 centrée sur la famille [[Crawley]] et ses domestiques? <!-- cm003 remplacée 2026-11-23 -->

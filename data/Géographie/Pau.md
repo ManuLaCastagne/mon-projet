@@ -48,11 +48,3 @@ La ville, établie autour d'un château qui fut la résidence des rois de [[Nava
 En 1970, [[Pau]] est devenue la première ville européenne à installer un réseau de téléphériques urbains, aujourd'hui une attraction incontournable pour les visiteurs.  
 
 En 1928, elle a accueilli l'installation de l'une des premières bases de saut en parachute, contribuant à sa renommée en tant que centre pionnier dans l'aéronautique sportive.
-
-###### Archives questions
-
-Quelle ville du sud-ouest de la France est connue pour être le berceau du roi [[Henri IV]], né au [[Château de Pau]] en 1553 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville française, située dans le département des [[Pyrénées-Atlantiques]], accueille le [[Grand Prix automobile]] chaque année depuis 1933 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a vu l'inauguration de l'un des premiers [[funiculaires]] de France en 1908, reliant la [[gare de Pau]] à la ville haute ? <!-- cm003 remplacée 2026-11-23 -->

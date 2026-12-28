@@ -46,11 +46,3 @@ Cette localité pittoresque est réputée pour ses paysages bucoliques et ses be
 Peu connaissent cependant le fait que [[Châtre]] est le lieu de naissance de [[Jacques Roirand]], un peintre du XVIIIe siècle dont une des œuvres fut exposée au célèbre [[Salon de Paris]] en 1763, une reconnaissance prestigieuse pour l'époque. 
 
 De plus, en 2007, elle a été le théâtre d'une des plus remarquables restaurations d'un puits médiéval en France, mettant en lumière son riche patrimoine historique.
-
-###### Archives questions
-
-Dans quel bourg, connu pour son château du [[XVIIe siècle]] et ses anciennes halles, se tient tous les semestres la [[Foire aux Châvres]] attirant de nombreux visiteurs et exposants ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu, inscrit au [[Patrimoine national]], abrite une église romane dédiée à [[Saint-Martin]], caractéristique des édifices religieux de l'époque médiévale dans la vallée de l’[[Indre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle commune, située dans le département de l'Indre abrite le [[musée George Sand]] et de la Vallée noire"? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

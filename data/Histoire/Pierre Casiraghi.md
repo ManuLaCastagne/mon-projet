@@ -19,6 +19,9 @@ indice_5 :
   - régate
 indice_6 : 
   - Andrea Casiraghi
+nationalite:
+  - "Monaco"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Membre contemporain de la famille monégasque peu central pour la culture générale et rarement susceptible d’être une réponse de quiz."
 ---

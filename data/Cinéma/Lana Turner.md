@@ -20,9 +20,14 @@ indice_5:
   - scandale avec Johnny Stompanato
 indice_6:
   - Le facteur sonne toujours deux fois
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Grande actrice hollywoodienne liée au film noir, à Bogart et à un fait divers célèbre, mais moins centrale que les icônes absolues du cinéma."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-27
 ---
 ![Image de Lana Turner](https://upload.wikimedia.org/wikipedia/commons/7/76/Lana_Turner_1940s_portrait.jpg)
 
@@ -33,8 +38,6 @@ Quelle actrice américaine incarne [[Cora Smith]] dans le film de 1946  "Le Fact
 Quel future actrice hollywoodienne [[Billy Wilkerson]] a-t-il découvert en 1936 alors qu'elle buvait un soda dans un snack-bar à [[Los Angeles]] ? <!-- score: 5 -->
 
 En 1946, qui devint une icône du film noir avec sa performance aux côtés de [[John Garfield]] ?
-
-Dans quel scandale de meurtre en 1958, quelle actrice amante de [[Johnny Stompanato]], a-t-il été poignardé par sa fille [[Cheryl Crane]] ?
 
 De quelle actrice célèbre est la fille [[Cheryl Crane]] qui a poignardé [[Johnny Stompanato]], l'amant de sa mère, en 1958 ?
 

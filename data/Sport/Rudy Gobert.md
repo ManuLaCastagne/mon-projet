@@ -20,18 +20,20 @@ indice_6 :
   - Basket-ball
 questions:
  - En 2020, quel joueur de basket-ball des Utah Jazz, est devenu le 3e Français de l'histoire, après Joakim Noah et Tony Parker, à participer au All-Star Game ?
+nationalite:
+  - "France"
+metier:
+  - "joueur de basket-ball"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Basketteur français reconnu en NBA et en équipe nationale, mais dont les occurrences restent surtout liées à ses récompenses défensives et aux Jeux olympiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Rudy Gobert](https://upload.wikimedia.org/wikipedia/commons/3/31/Rudy_Gobert.jpg)
 
 ###### Questions
 
-Quel joueur français de [[NBA]], nommé [[Meilleur Défenseur de l'Année]] à trois reprises, a été échangé aux [[Minnesota Timberwolves]] en 2022 ?
-
-Quel basketteur a remporté la médaille d'argent avec l'équipe de [[France]] lors des [[Jeux Olympiques de Tokyo]] en 2021 ?
-
-Quel pivot de basket-ball détient le record du plus grand nombre de rebonds lors d'un match des [[Jazz de Utah]] avec 28 prises en 2021 ?
+Quel pivot français, quatre fois élu meilleur défenseur de la NBA, rejoint les Minnesota Timberwolves en 2022 ?
 
 ###### Description
 

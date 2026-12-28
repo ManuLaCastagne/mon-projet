@@ -14,8 +14,8 @@ indice_5 :
   - Anches doubles
 indice_6 : 
   - Instrument à anche
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Zourna](https://upload.wikimedia.org/wikipedia/commons/f/f4/Zournas.jpg)
 
@@ -24,8 +24,6 @@ indice_6 :
 Quel instrument à vent traditionnel du Moyen-Orient, souvent comparé à une sorte de [[hautbois]], est utilisé dans les musiques festives en [[Anatolie]] et dans les [[Balkans]] ?
 
 Quel est le nom de cet instrument de musique à vent qui joue un rôle essentiel dans les cérémonies de mariage en [[Turquie]] et qui est connu pour sa sonorité perçante et vibrante?
-
-Comment appelle-t-on cet instrument de musique à vent en bois, souvent utilisé dans les musiques traditionnelles lors des fêtes et célébrations populaires dans les régions de [[Caucase]]? <!-- score: 4 -->
 
 ###### Description
 

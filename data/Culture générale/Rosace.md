@@ -20,6 +20,7 @@ indice_6:
   - art religieux
 questions:
   - Quel ornement en forme de fleur épanouie, composé d'un bouton autour duquel se groupent des feuilles, embellit les portails des cathédrales?
+revue_claude: 2026-12-27
 ---
 
 ![Image de Rosace](https://upload.wikimedia.org/wikipedia/commons/f/f5/Amiens_Cathedral_Organ_and_Rose_Window%2C_Picardy%2C_France_-_Diliff.jpg)
@@ -30,8 +31,6 @@ Quel est le nom donné à l'élément architectural circulaire orné de vitraux 
   
 Quel élément décoratif, présent sur la façade de la [[Cathédrale de Chartres]], a été créé pour permettre l’entrée de la lumière et est souvent associé aux styles gothique et roman ?  
   
-Quel terme désigne la grande fenêtre circulaire ornée souvent d'une structure radiale, célèbre notamment dans la [[Basilique Saint-Denis]] depuis son ajout en 1231 ?
-
 ###### Description
 
 La [[Rosace]] est un élément architectural emblématique, emblément utilisé principalement dans les cathédrales gothiques, qui consiste en une grande fenêtre circulaire ornée de vitraux colorés.

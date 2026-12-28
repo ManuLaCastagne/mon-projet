@@ -43,9 +43,3 @@ Quel roman, traduit en français chez [[Éditions Gallimard|Gallimard]] en 1938,
 Un fait étonnant est que [[Le Bruit et la fureur]] a été initialement tiré à seulement 1 789 exemplaires, un chiffre surprenamment bas considérant sa renommée actuelle comme l'un des piliers de la littérature moderne.
 
 Notamment, le roman est connu pour sa première section, racontée du point de vue de [[Benjy Compson]], un personnage mentalement handicapé, ce qui confère à l'œuvre un caractère déroutant et avant-gardiste pour son époque.
-
-###### Archives questions
-
-Quel livre incarne la structure narrative innovante de la littérature américaine du XXe siècle, notamment par son utilisation du style de flux de conscience ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage est souvent associé à l'impact du déclin de la société du Sud des États-Unis après la [[Guerre de Sécession]], malgré sa parution bien des décennies plus tard ? <!-- cm003 remplacée 2026-11-23 -->

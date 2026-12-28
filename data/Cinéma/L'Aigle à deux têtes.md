@@ -22,18 +22,24 @@ indice_6 :
   - Reine
 questions:
  - 1948. Film de J. Cocteau où une reine veuve jouée par E. Feuillère aime un anarchiste ?
+realisateur:
+  - "[[Jean Cocteau]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Œuvre de Jean Cocteau utile pour le cinéma français, mais nettement moins fréquente que ses références les plus célèbres."
+revue_claude: 2026-12-27
 ---
-![Image de L'Aigle à deux têtes](https://upload.wikimedia.org/wikipedia/commons/b/bb/Recueil._%22L%27aigle_%C3%A0_deux_t%C3%AAtes%22_de_Jean_Cocteau_-_btv1b10521387k_%28004_of_161%29.jpg)
+![Image de L'Aigle à deux têtes](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Recueil._L%27aigle_%C3%A0_deux_t%C3%AAtes_de_Jean_Cocteau_-_btv1b10521387k_%28088_of_161%29_recadr%C3%A9%2C_exposition_corrig%C3%A9e.jpg/960px-Recueil._L%27aigle_%C3%A0_deux_t%C3%AAtes_de_Jean_Cocteau_-_btv1b10521387k_%28088_of_161%29_recadr%C3%A9%2C_exposition_corrig%C3%A9e.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ###### Questions
 
 Dans quel film de [[Jean Cocteau]], sorti en 1948, l'intrigue se développe-t-elle autour d'une rencontre entre une reine et un anarchiste ?
 
-Quel film de [[Jean Marais]] partage-t-il l'affiche en tant que protagoniste avec [[Edwige Feuillère]] dans une œuvre cinématographique de la fin des années 1940 ?
+Dans quel film [[Jean Marais]] joue-t-il Stanislas, sosie du roi défunt, face à la reine incarnée par [[Edwige Feuillère]] ?
 
-Dans quel long métrage l'histoire se déroule-t-elle principalement dans le cadre étouffant d'un château fictif d'Europe centrale, sous la direction de [[Jean Cocteau]] en 1948 ?
+Quel film de 1948 a eu pour décor extérieur le [[château de Vizille]], devenu pour l'occasion une résidence impériale autrichienne ?
 
 ###### Description
 

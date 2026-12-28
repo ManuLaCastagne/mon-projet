@@ -23,6 +23,11 @@ indice_6 :
   - œuvres au musée d'Orsay
 questions:
  - A quel peintre français du XIXe siècle, entré dès l'âge de 11 ans dans l'atelier d'Jean-Auguste-Dominique Ingres, doit-on la grande toile "Le Christ au jardin des Oliviers"?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Chassériau présente un intérêt réel pour le romantisme et l’orientalisme, mais reste une figure assez secondaire du quiz généraliste."
 revue_claude: 2026-12-11
@@ -46,11 +51,3 @@ Quel peintre romantique, né en 1819 à Samaná, dans l'actuelle [[République d
 Un fait étonnant, souvent méconnu, est la manière dont [[Théodore Chassériau]] fut l'un des premiers artistes à exposer ses œuvres à la [[National Gallery]] de [[Londres]], bien avant qu'elle ne devienne un site emblématique pour les œuvres étrangères. 
 
 Il laisse derrière lui une impressionnante collection d'œuvres, malgré sa courte vie de 37 ans, marquée par une santé fragile mais un esprit artistique vivace.
-
-###### Archives questions
-
-Quel peintre [[franco-dominicain]], élève de [[Jean-Auguste-Dominique Ingres]], est connu pour avoir exposé au [[Salon]] de [[Paris]] dès l'âge de [[16 ans]] en 1836 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre du [[XIXe siècle]] a été fortement influencé par le style [[orientaliste]], notamment visible dans son œuvre "[[Les Deux Sœurs]]" réalisée en 1843 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a réalisé l'œuvre monumentale représentant l'[[escalier d'honneur]] du [[Palais de la Légion d'honneur]] entre 1844 et 1848 à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,14 +20,20 @@ indice_6 :
   - destituée en 2016
 questions:
  - Quelle économiste engagée contre la dictature militaire de son pays dans les années 1960, devient présidente du Brésil en 2011 ?
+nationalite:
+  - "Brésil"
+metier:
+  - "économiste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Première présidente du Brésil et figure de l’impeachment, mais principalement pertinente dans l’histoire politique récente de ce pays."
+revue_claude: 2026-12-25
 ---
 ![Image de Dilma Rousseff](https://upload.wikimedia.org/wikipedia/commons/3/39/Dilma_Rousseff_-_foto_oficial_2011-01-09_2_%28cropped%29.jpg)
 
 ###### Questions
 
-Quelle [[première femme]] présidente brésilienne a été destituée en [[2016]] après un procès en destitution controversé concernant des manipulations budgétaires, alors qu'elle avait succédé à [[Lula]] en 2011 ? <!-- score: 4 -->
+Quelle présidente brésilienne, [[première femme]] à ce poste, est destituée en [[2016]] à l'issue d'un procès pour manipulations budgétaires ?
 ###### Description
 
 [[Dilma Rousseff]] est née le 14 décembre 1947 à [[Belo Horizonte]], au [[Brésil]], et est devenue la [[première femme]] présidente de son pays, exerçant son mandat de 2011 à 2016. 

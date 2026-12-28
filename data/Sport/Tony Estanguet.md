@@ -20,8 +20,12 @@ indice_6 :
   - Sportif de haut niveau
 questions:
  - Entre 2000 et 2012, en 4 participations aux JO, quel Français a remporté 3 titres olympiques dans l'épreuve de slalom du canoë monoplace?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Triple champion olympique devenu responsable de Paris 2024, il relie résultats sportifs, olympisme et actualité française."
+revue_claude: 2026-12-26
 ---
 ![Image de Tony Estanguet](https://upload.wikimedia.org/wikipedia/commons/c/c6/Tony_Estanguet.jpg)
 
@@ -31,7 +35,7 @@ Quel athlète français a remporté trois médailles d'or en [[canoë slalom]] a
 
 Quel sportif a été nommé à la tête du [[Comité d'organisation des Jeux olympiques et paralympiques de Paris 2024]], après avoir participé activement dans le processus de candidature de la ville ?
 
-Qui est le premier athlète français à avoir été élu membre du [[Comité international olympique]] (CIO) à seulement 23 ans, lors des [[Jeux olympiques d'été de 2000]] ?
+Quel céiste français est élu en août 2012 à la commission des athlètes du [[Comité international olympique]], peu après son troisième titre olympique ?
 
 ###### Description
 

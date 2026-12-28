@@ -22,18 +22,21 @@ indice_6 :
   - famille Serreau
 questions:
  - En 1996, 4 ans après "La Crise", à quel réalisatrice doit-on "La Belle Verte"?
+nationalite:
+  - "France"
+metier:
+  - "réalisatrice"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Réalisatrice française connue pour Trois hommes et un couffin et La Belle Verte, avec des liens au théâtre et à l’écologie."
+revue_claude: 2026-12-27
 ---
 ![Image de Coline Serreau](https://upload.wikimedia.org/wikipedia/commons/8/8f/Coline_Serreau_on_Mouvement_Colibris.jpg)
 
 ###### Questions
 
 Quel est le nom de la réalisatrice du film français [[Trois hommes et un couffin]], acclamé en 1985 pour avoir attiré plus de 10 millions de spectateurs en France ?
-
-Quelle cinéaste française a utilisé sa formation en théâtre et en musique pour réaliser en 2005 le film engagé ecologico-politique [[Saint-Jacques... La Mecque]] ?
-
-Quelle réalisatrice a remporté le César du meilleur scénario original en 1997 pour le film [[La Belle Verte]] ?
 
 ###### Description
 

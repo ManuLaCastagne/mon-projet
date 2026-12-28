@@ -22,16 +22,13 @@ questions:
  - Dans quelle discipline les chercheuses Emmanuelle Charpentier et Jennifer Doudna ont-elles reçu le prix Nobel pour leurs travaux sur les ciseaux moléculaires ?
 culture_g_score: 92
 culture_g_justification: "La chimie est une discipline centrale de culture scientifique, ouvrant sur la matière, les éléments, les réactions, l’industrie et de nombreuses découvertes."
+revue_claude: 2026-12-27
 ---
 ![Image de Chimie](https://upload.wikimedia.org/wikipedia/commons/1/17/Chimie_Organique.jpg)
 
 ###### Questions
 
 Quel domaine scientifique a été révolutionné par la publication du concept de tableau périodique des éléments par [[Dmitri Mendeleïev]] en [[1869]] ?
-
-Quelle science a permis la découverte des [[électrons]] par [[J.J. Thomson]] en [[1897]], bouleversant notre compréhension des atomes ?
-
-Quelle discipline étude la composition, la structure et les propriétés de la matière, et a valu à [[Marie Curie]] ses prix [[Nobel]] en [[1903]] et [[1911]] ?
 
 ###### Description
 

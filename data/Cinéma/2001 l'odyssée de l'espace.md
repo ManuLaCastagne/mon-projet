@@ -42,7 +42,3 @@ Quel film présente le personnage de [[HAL 9000]], une intelligence artificielle
 [[2001 l'odyssée de l'espace]] est un film de science-fiction réalisé par [[Stanley Kubrick]], sorti en 1968. 
 
 Le scénario, co-écrit avec l'auteur britannique [[Arthur C. Clarke]], se base librement sur sa nouvelle intitulée "La Sentinelle". Ce chef-d'œuvre est surtout célèbre pour ses effets spéciaux révolutionnaires pour l'époque et sa bande-son composée de morceaux de musique classique, notamment le célèbre "[[Ainsi parlait Zarathoustra]]" de [[Richard Strauss]]. Le film explore des thèmes profonds sur l'évolution de l'humanité, l'intelligence artificielle et l'inconnu de l'espace, captivant ainsi les spectateurs et influençant le cinéma moderne.
-
-###### Archives questions
-
-Quel film de 1968 débute dans le désert, à l'aube de l'humanité, lorsque des primates découvrent un monolithe noir sur fond de [[Richard Strauss]] ? <!-- cm003 remplacée 2026-11-23 -->

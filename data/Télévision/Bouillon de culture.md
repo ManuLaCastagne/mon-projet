@@ -41,9 +41,3 @@ Succédant à l'émission culte [[Apostrophes]], elle a continué à rassembler 
 Fait étonnant, Bouillon de culture a détenu le record de l'émission littéraire ayant accueilli le plus grand nombre d'invités internationaux, incluant des figures emblématiques comme [[Salman Rushdie]] et [[Paul Auster]], tout en diffusant certaines émissions en direct de lieux prestigieux tels que le [[Musée du Louvre]] en 1993. 
 
 En 1995, un épisode a été diffusé en direct de [[New York]], marquant l'une des rares fois où une émission littéraire française s'est exportée avec succès outre-Atlantique.
-
-###### Archives questions
-
-Quel programme télévisé a marqué son époque en combinant discussions littéraires et culturelles et a cessé sa diffusion en [[2001]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission française de télévision diffusée pour la première fois le 17 janvier [[1991]] s'intéressait principalement aux livres et aux débats littéraires sous la direction de [[Bernard Pivot]] ? <!-- cm003 remplacée 2026-11-23 -->

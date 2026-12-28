@@ -22,18 +22,22 @@ indice_6 :
   - professeur d'histoire loufoque
 questions:
  - En 2013, dans quelle comédie de Pierre-François Martin-Laval, un lycée fait-il appel aux pires professeurs pour faire progresser...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 53
 culture_g_justification: "Comédie populaire adaptée d’une bande dessinée, mais d’importance limitée et principalement utile pour ses acteurs et son univers scolaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Les Profs](https://upload.wikimedia.org/wikipedia/commons/d/de/Andr%C3%A9_Milan_-_Nos_bons_profs%E2%80%A6.jpg)
 
 ###### Questions
 
-Quel film français sorti en 2013 raconte les aventures de professeurs atypiques dans un lycée en difficulté et est inspiré d'une célèbre bande dessinée ? <!-- score: 8 -->
+Quel film de 2013, adapté de la bande dessinée de [[Pica (auteur)|Pica]] et [[Erroc]], envoie des enseignants atypiques dans un lycée qui n'affiche que 12 % de réussite au baccalauréat ?
 
 Quel long métrage humoristique réalisé par [[Pierre-François Martin-Laval]] met en scène un personnage appelé [[Boulard]], un élève plus désireux de se distraire que d'étudier ?
 
-Dans quelle réalisation cinématographique, l'acteur [[Christian Clavier]] joue-t-il le rôle d'un professeur de mathématiques nommé [[Cutiro]] dans un lycée en difficulté ?
+Dans quel film de 2013 [[Christian Clavier]] incarne-t-il Serge Cutiro, professeur de mathématiques surnommé « Tirocu » ?
 
 ###### Description
 

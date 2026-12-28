@@ -23,16 +23,11 @@ questions:
   - Quelle épice constituée d'un mélange de plantes diverses doit son nom à une ville du Sri Lanka ?
 culture_g_score: 48
 culture_g_justification: "Mélange d’épices associé à la cuisine antillaise, intéressant en gastronomie et en histoire culturelle mais peu fréquent."
+revue_claude: 2026-12-27
 ---
 ![Image de Colombo](https://upload.wikimedia.org/wikipedia/commons/3/30/Colombo2.jpg)
 
 ###### Questions
-
-Quelle entreprise française, fondée en 1970, est spécialisée dans la fabrication de produits à base de [[truffes]] et est réputée pour sa contribution à l'exportation de la gastronomie française à l'étranger ? 
-
-Quel fournisseur officiel du [[Palais de l'Élysée]] depuis 1985, est connu pour sa vaste gamme de produits gastronomiques de haute qualité appréciés par les chefs étoilés ? 
-
-Quelle entreprise a remporté le prix de l'innovation gastronomique en 2010 pour sa création d'un nouveau procédé permettant de préserver l'arôme naturel de la truffe en conserve ?
 
 ###### Description
 

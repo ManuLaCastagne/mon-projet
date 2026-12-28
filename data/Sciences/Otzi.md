@@ -22,6 +22,7 @@ questions:
  - Quel surnom, faisant référence au massif où il a longtemps séjourné dans la glace, a-t-on donné à l'homme de la protohistoire, dont le corps…
 culture_g_score: 77
 culture_g_justification: "Momie préhistorique emblématique, régulièrement interrogée par son lieu, son âge, sa conservation et les circonstances de sa découverte."
+revue_claude: 2026-12-27
 ---
 ![Image de Otzi](https://upload.wikimedia.org/wikipedia/commons/e/ee/Otzi-Quinson.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Momie préhistorique emblématique, régulièrement in
 Quel est le nom du corps humain naturellement conservé retrouvé en [[1991]] dans les [[Alpes de l'Ötztal]] ?
 
 Comment s'appelle l'[[homme des glaces]] vieux de plus de [[5 300 ans]] découvert à la frontière entre l'[[Autriche]] et l'[[Italie]] ?
-
-Quel est le surnom de l'humanoïde préhistorique découvert par chance par deux randonneurs, en [[septembre 1991]], connu pour être la momie la plus ancienne retrouvée en [[Europe]] ?
 
 ###### Description
 

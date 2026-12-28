@@ -18,11 +18,15 @@ indice_5 :
   - neveu de Napoléon Ier
 indice_6 : 
   - Louis-Napoléon Bonaparte
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Empereur du Second Empire associé à Sedan, à Haussmann, à la modernisation économique et à la politique française du XIXe siècle."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-27
 ---
-![Image de Napoléon III](https://upload.wikimedia.org/wikipedia/commons/c/c0/Napoleon_III_by_Mayer_%26_Pierson_c1860_%28cropped%29.png)
+![Image de Napoléon III](https://upload.wikimedia.org/wikipedia/commons/9/99/Franz_Xaver_Winterhalter_Napoleon_III.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/c0/Napoleon_III_by_Mayer_%26_Pierson_c1860_%28cropped%29.png -->
 
 ###### Questions
 

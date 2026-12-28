@@ -22,6 +22,7 @@ questions:
  - Quelle roche sédimentaire rougeâtre, exploitée comme minerai d'aluminium doit son nom à la commune des Baux-de-Provence ?
 culture_g_score: 61
 culture_g_justification: "Minerai essentiel de l’aluminium, la bauxite apparaît régulièrement dans les questions de géologie, de chimie et d’industrie."
+revue_claude: 2026-12-27
 ---
 ![Image de Bauxite](https://upload.wikimedia.org/wikipedia/commons/1/11/Bauxite_h%C3%A9rault.JPG)
 

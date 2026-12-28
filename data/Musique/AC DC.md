@@ -45,9 +45,3 @@ Le groupe est connu pour son énergie brute, ses riffs puissants et le look icon
 Un fait peu connu est que l'album "[[Back in Black]]", sorti en 1980, est l'un des albums les plus vendus de tous les temps avec plus de 50 millions d'exemplaires vendus dans le monde, le classant parmi les plus grands succès de l'histoire de la musique. 
 
 En 1981, [[AC DC]] a remporté le tout premier [[Grammy Award]] pour la meilleure performance hard rock, consacrant ainsi leur style unique et influent dans le monde du rock.
-
-###### Archives questions
-
-Quel groupe de rock a réalisé un album intitulé "[[Back in Black]]" en 1980 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe de hard rock a interprété la chanson "[[Highway to Hell]]" sortie en 1979 ? <!-- cm003 remplacée 2026-11-23 -->

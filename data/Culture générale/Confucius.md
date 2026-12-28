@@ -2,5 +2,7 @@
 tags:
   - Chine
 ---
-Question : En [[Occident]], sous quel nom, issu du chinois signifiant maître Kong connaît-on le penseur dont la doctrine repose sur une infinie sagesse ?
 
+###### Questions
+
+En [[Occident]], sous quel nom, issu du chinois signifiant maître Kong connaît-on le penseur dont la doctrine repose sur une infinie sagesse ?

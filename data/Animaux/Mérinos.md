@@ -38,11 +38,3 @@ Introduits en [[Australie]] au début du [[XIXe siècle]], entre 1804 et 1807, l
 Un fait étonnant concernant le [[Animaux/Mérinos]] est l'histoire du mouton nommé [[Shrek]], découvert en [[Nouvelle-Zélande]] en 2004 après avoir vécu six ans dans les montagnes sans être tondu ; il a alors produit 27 kg de laine, soit de quoi fabriquer 20 grands costumes pour homme. 
 
 Aujourd'hui, le [[Animaux/Mérinos]] est largement élevé dans le monde entier, de l'[[Amérique du Sud]] à l'[[Afrique du Sud]], en raison de la qualité exceptionnelle de sa laine et de sa capacité à s'adapter à des climats très variés.
-
-###### Archives questions
-
-Quelle race ovine, originaire d'[[Espagne]], est connue pour la finesse exceptionnelle de sa laine, notamment introduite en [[Australie]] au début du [[XIXe siècle]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel type de mouton a été utilisé dans les expériences scientifiques de [[Nobel]] en 1930 pour l'amélioration génétique des fibres textiles ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle race de mouton a été centrale dans le développement économique de l'[[Uruguay]] grâce à l'importation de ses spécimens en 1810 pour la production de laine ? <!-- cm003 remplacée 2026-11-23 -->

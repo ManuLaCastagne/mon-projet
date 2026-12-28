@@ -22,6 +22,9 @@ indice_6 :
   - restaurateur
 questions:
  - En 1963, dans quel film de Gilles Grangier Fernandel et Bourvil incarnent-ils 2 cuisiniers?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Duo Fernandel-Bourvil très identifiable dans une comédie populaire française, mais avec peu d'angles indépendants de questionnement."
 revue_claude: 2026-12-16
@@ -39,11 +42,3 @@ Quel film de 1963 a pour décor le restaurant « La Sole Normande », dans le qu
 ###### Description
 
 [[La Cuisine au beurre]] est un film français sorti en 1963, qui mêle comédie et satire sociale. Réalisé par [[Gilles Grangier]], le long-métrage met en scène [[Fernandel]] et [[Bourvil]] dans les rôles principaux, apportant une alchimie comique indéniable grâce à leurs styles d'humour distincts. L'intrigue tourne autour de [[Fernand Jouvin]], interprété par [[Fernandel]], qui découvre à son retour de prison que sa femme, jouée par [[Claire Maurier]], est remariée à un autre homme, André (joué par [[Bourvil]]), cuisinier normand. Le film aborde avec humour les conflits et les quiproquos entre différents styles de cuisine, reflétant une France d'après-guerre en mutation et attirant plus de 4 millions de spectateurs à sa sortie.
-
-###### Archives questions
-
-Dans quel film de [[Gilles Grangier]], retrouve-t-on une scène célèbre de préparation de [[soupe au pistou]] par [[Fernandel]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, tourné à Paris et [[Vence]], marque le premier partenariat cinématographique entre [[Fernandel]] et [[Bourvil]] après la fin de leur collaboration précédente en 1956 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de 1963 permet de retrouver sur grand écran la célèbre rivalité entre [[Fernandel]] et [[Bourvil]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,6 +22,13 @@ indice_6 :
   - acteur et réalisateur français
 questions:
  - En 2006, quel acteur réalise son 1er film intitulé "Mauvaise Foi", dans lequel il incarne le compagnon de Cécile de France?
+nationalite:
+  - "France"
+  - "Maroc"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Acteur et réalisateur français récompensé, mais dont les repères restent surtout utiles dans le cadre du cinéma français contemporain."
 revue_claude: 2026-11-24
@@ -39,7 +46,3 @@ Quel acteur a réalisé le film "[[Mauvaise foi]]", sorti en 2006, dans lequel i
 ###### Description
 
 [[Roschdy Zem]] est un acteur et réalisateur français né le 27 septembre 1965 à [[Gennevilliers]]. Il a débuté sa carrière cinématographique dans les années 1990, mais c'est grâce à son rôle dans le film [[Mauvaise foi]] sorti en 2006, qu'il s'est véritablement imposé sur la scène du cinéma français. En 2019, sa performance exceptionnelle dans [[Roubaix, une lumière]] lui a valu le [[César du meilleur acteur]] lors de la 45e cérémonie des César, renforçant ainsi sa notoriété. En tant que réalisateur, il a également dirigé des films acclamés comme [[Chocolat]] en 2016, démontrant ainsi son talent polyvalent dans l'industrie cinématographique.
-
-###### Archives questions
-
-Dans quel film de [[Rachid Bouchareb]] sorti en 2006, Roschdy Zem a-t-il joué aux côtés de [[Jamel Debbouze]] et [[Sami Bouajila]] ? <!-- cm003 remplacée 2026-11-23 -->

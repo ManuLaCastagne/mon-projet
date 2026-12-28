@@ -24,6 +24,9 @@ indice_6:
   - Paysage désertique
 questions:
   - Quel site naturel du nord de l'Arizona, visible dans "La Charge héroïque" de John Ford, est un territoire sacré pour les Indiens...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Site naturel et cinématographique iconique, Monument Valley apparaît dans des questions de géographie, de paysages et de cinéma."
 revue_claude: 2026-12-13
@@ -47,7 +50,3 @@ Fait étonnant : ce site a servi de toile de fond à de nombreux films hollywood
 Bien que [[Monument Valley]] soit souvent associée à [[John Wayne]] et aux films, peu de gens savent qu'elle est intimement liée à la culture des [[Navajos|Navajo]], qui vivent dans la région depuis des siècles. 
 
 Pour les amateurs de records, [[Monument Valley]] est le lieu où se trouve l'un des plus longs plateaux de grès du monde, formé il y a environ 190 millions d'années !
-
-###### Archives questions
-
-Quel endroit géré par la [[Navajo Nation]] est reconnu pour ses paysages grandioses et ses caractéristiques rocheuses qui ont inspiré de nombreux artistes et réalisateurs depuis sa première description publiée en [[1931]] ? <!-- cm003 remplacée 2026-11-23 -->

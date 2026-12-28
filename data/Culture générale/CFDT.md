@@ -5,5 +5,7 @@ tags:
   - France
 date: 1964
 ---
-Question : Quelle organisation syndicale est issue, en 1964, de la majorité de la Confédération française des travailleurs chrétiens…
 
+###### Questions
+
+Quelle organisation syndicale est née en 1964 de la majorité de la Confédération française des travailleurs chrétiens ?

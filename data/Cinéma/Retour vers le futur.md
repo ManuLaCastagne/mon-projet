@@ -22,6 +22,11 @@ indice_6:
   - flux capacitor
 questions:
   - En 1985, dans quel film de Robert Zemeckis un inventeur met-il au point…
+realisateur:
+  - "[[Robert Zemeckis]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Trilogie et film cultes mondialement connus, offrant une exceptionnelle variété de questions sur le voyage temporel, les personnages, les objets et le cinéma."
 revue_claude: 2026-12-14
@@ -43,7 +48,3 @@ Le film culte [[Retour vers le futur]] est sorti en 1985 et a été réalisé pa
 Il met en vedette [[Michael J. Fox]] dans le rôle de [[Marty McFly]], un adolescent propulsé dans le passé grâce à une [[DeLorean]] DMC-12 modifiée par le scientifique excentrique [[Doc Emmett Brown]], incarné par [[Christopher Lloyd]]. 
 
 Le film est le premier d'une trilogie, dont les deux autres volets sont sortis en 1989 et 1990, poursuivant les aventures temporelles de Marty et Doc. La musique emblématique du film, composée par [[Alan Silvestri]], contribue à son statut de classique intemporel du cinéma.
-
-###### Archives questions
-
-Quel long-métrage a introduit le concept de modification du passé grâce à l'utilisation d'un almanach sportif voyageant à bord d'une voiture emblématique ? <!-- cm003 remplacée 2026-11-23 -->

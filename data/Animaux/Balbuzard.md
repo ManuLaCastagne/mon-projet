@@ -38,11 +38,3 @@ Il se rencontre sur presque tous les continents, notamment autour des zones côt
 Symbole de puissance et de vision, le [[Balbuzard]] est souvent associé à la perspicacité dans de nombreuses cultures. 
 
 Fait étonnant : le Balbuzard pêcheur est capable de plonger jusqu'à 1 mètre sous l'eau pour attraper ses proies, une prouesse rare pour un rapace aquatique.
-
-###### Archives questions
-
-Quel oiseau a été choisi comme symbole emblématique du [[Loch Lomond]] en [[Écosse]] lors de sa réintroduction en [[2001]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rapace migrateur peut parcourir jusqu'à [[260]] kilomètres par jour lors de son voyage annuel de [[Scandinavie]] jusqu'à son habitat hivernal en [[Afrique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de cet oiseau de proie qui se spécialise dans la capture de poissons, souvent aperçu survolant le bassin du [[Wörthersee]] en [[Autriche]] ? <!-- cm003 remplacée 2026-11-23 -->

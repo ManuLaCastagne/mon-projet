@@ -35,7 +35,3 @@ Quel magazine d'investigation de [[M6]], créé par [[Patrick de Carolis]], est 
 ###### Description
 
 [[Zone interdite]] est une émission de télévision française diffusée depuis 1993 sur la chaîne [[M6]], se distinguant par ses enquêtes approfondies sur des sujets de société. Le programme a été initialement présenté par [[Patrick de Carolis]] qui a passé le flambeau à Mélissa Theuriau.
-
-###### Archives questions
-
-Quel programme de [[M6]], lancé en 1993, est connu pour ses enquêtes et reportages d'investigation sur des sujets de société variés ? <!-- cm003 remplacée 2026-11-23 -->

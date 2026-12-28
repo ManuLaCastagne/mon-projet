@@ -25,16 +25,17 @@ questions:
  - En art, quel style pictural baptisé par Louis Vosselle, exalte les couleurs vives et rejette le réalisme ?
 culture_g_score: 80
 culture_g_justification: "Le fauvisme est un mouvement classique, facile à relier à Matisse, Derain, la couleur pure et le Salon d'Automne."
+revue_claude: 2026-12-23
 ---
 ![Image de Fauvisme](https://upload.wikimedia.org/wikipedia/commons/d/df/LL-Q150_%28fra%29-WikiLucas00-fauvisme.wav)
 
 ###### Questions
 
-Quel mouvement artistique caractérisé par l'utilisation audacieuse de couleurs pures et le rejet des représentations réalistes a été fondé en [[Mutinerie de Potemkine]] par des artistes comme [[Henri Matisse]] et [[André Derain]] ? 
+Quel mouvement pictural, né en France au début du XXe siècle avec [[Henri Matisse]] et [[André Derain]], prône l'utilisation de la couleur plutôt que du dessin ?
 
-Dans quel courant artistique exposé pour la première fois au [[Salon d'Automne]] de [[Mutinerie de Potemkine]], les critiques ont comparé les œuvres présentées à des "cages aux fauves" en raison de leur approche radicale de la couleur ?
+Quel mouvement doit son nom au critique [[Louis Vauxcelles]], qui écrit « Donatello chez les fauves » au Salon d'automne de 1905 ?
 
-Quelle période de l'histoire de l'art, caractérisée par des compositions dynamiques et des couleurs éclatantes influencées par l'impressionnisme, a eu une exposition marquante à Paris intitulée « Les Fauves »?
+À quel mouvement pictural appartient « La Raie verte », peinte par [[Henri Matisse]] en 1905 ?
 
 ###### Description
 

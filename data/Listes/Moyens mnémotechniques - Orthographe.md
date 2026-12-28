@@ -1,3 +1,6 @@
+---
+tiroir: non
+---
 
 Accents
 - Chalon-sur-Saône : seule la Saône comporte un S et un accent circonflexe.

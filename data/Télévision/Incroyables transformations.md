@@ -40,7 +40,3 @@ Parmi les personnalités qui ont animé ou pris part à l'émission, on trouve d
 Un fait étonnant est que [[Nicolas Waldorf]] détient le record de la plus rapide transformation effectuée dans l'émission avec un relooking complet en seulement 45 minutes.
 
 En dépit de sa popularité en France, l'émission est une adaptation du concept britannique "10 Years Younger", prouvant ainsi l'impact international des idées de transformations visuelles.
-
-###### Archives questions
-
-Quel programme télévisé, sous la direction de [[Présentateur]] [[Nicolas Waldorf]], propose des métamorphoses esthétiques et a été imaginé par [[Studio 89 Productions]] ? <!-- cm003 archivée 2026-11-23 -->

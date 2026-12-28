@@ -14,6 +14,7 @@ indice_5 :
   - syndrome pieds-mains-bouche
 indice_6 : 
   - maladie de Kawasaki
+revue_claude: 2026-12-27
 ---
 
 ![Image de Énanthème](https://upload.wikimedia.org/wikipedia/commons/7/76/De-Enanthem.ogg)
@@ -23,8 +24,6 @@ indice_6 :
 Quel terme médical désigne une éruption cutanée se produisant sur les muqueuses, souvent associée à des maladies infectieuses comme la [[rougeole]] ?
 
 Quel est le terme utilisé en médecine pour décrire les petites taches rouges qui apparaissent à l'intérieur de la bouche et peuvent être un signe précurseur de maladies virales comme la [[rubéole]] ?
-
-Comment appelle-t-on les éruptions cutanées qui peuvent apparaître dans la bouche lors d'affections spécifiquement mentionnées dans le domaine de la [[dermatologie]] ?
 
 ###### Description
 

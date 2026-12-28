@@ -22,6 +22,12 @@ indice_6 :
   - Passion pour le violiste Marin Marais
 questions:
  - Quel écrivain auteur de "Tous les matins du monde" a dit   "Le silence est pour les oreilles ce que la nuit est pour les yeux" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Écrivain français reconnu et lauréat du Goncourt, mais sa présence dans les questionnaires reste relativement occasionnelle."
 revue_claude: 2026-12-10
@@ -43,9 +49,3 @@ Il a remporté le prestigieux [[Prix Goncourt]] en 2002 pour son livre "Les Ombr
 Un fait étonnant à son sujet est qu'il a fondé le festival d'opéra [[baroque]] de [[Versailles]] en 1990, démontrant son intérêt profond et peu connu pour la musique, en particulier celle du XVIIe siècle. 
 
 Peu de gens savent que [[Pascal Quignard]] a également travaillé chez [[Gallimard]], une maison d'édition de renom, ce qui a renforcé son influence littéraire dès ses débuts.
-
-###### Archives questions
-
-Quel romancier est connu pour avoir collaboré avec le célèbre compositeur [[Nicolas Frize]] et pour ses liens étroits avec la musique [[baroque]], notamment en fondant le [[Festival d'Opéra et de Théâtre Baroque]] de [[Versailles]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a démissionné de toutes ses fonctions dans le milieu de l'édition en 1994, notamment des [[Éditions Gallimard]], pour se consacrer entièrement à l'écriture? <!-- cm003 archivée 2026-11-23 -->

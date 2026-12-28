@@ -7,19 +7,25 @@ tags:
 debut: 1483
 fin: 1546
 indice_1 : 
-  - Réforme protestante
-indice_2 : 
-  - 95 thèses
-indice_3 : 
   - moine augustin
+indice_2 : 
+  - excommunication par l'Église catholique
+indice_3 : 
+  - traduction de la Bible en allemand
 indice_4 : 
   - critique des indulgences
 indice_5 : 
-  - traduction de la Bible en allemand
+  - Réforme protestante
 indice_6 : 
-  - excommunication par l'Église catholique
+  - 95 thèses
+nationalite:
+  - "Allemagne"
+metier:
+  - "théologien"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Père de la Réforme protestante, il est incontournable pour l’histoire religieuse, politique, européenne, linguistique et intellectuelle."
+revue_claude: 2026-12-24
 ---
 
 ![Image de Martin Luther](https://upload.wikimedia.org/wikipedia/commons/9/90/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg)
@@ -28,7 +34,7 @@ culture_g_justification: "Père de la Réforme protestante, il est incontournabl
 
 Quel moine [[allemand]] a affiché ses [[95 thèses]] sur la porte de l'église de [[Wittenberg]] en [[1517]] ?
 
-Qui est le réformateur protestant né en [[1483]] qui a traduit la [[Bible]] en [[allemand]] pour la première fois ?
+Quel réformateur né à [[Eisleben]] en 1483 entreprend, réfugié sous le pseudonyme de « chevalier Georges », une traduction de la Bible en allemand ?
 
 Quel théologien a été excommunié par le pape [[Léon X]] en [[1521]] après avoir défié l'autorité de l'Église [[catholique]] ? <!-- score: 4 -->
 

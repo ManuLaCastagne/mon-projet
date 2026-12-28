@@ -20,8 +20,12 @@ indice_6 :
   - championne d'Europe
 questions:
  - Quelle athlète née à Bondy et ayant grandi en Seine-Saint-Denis, a été championne d'Europe du 200 m, en 2002?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Sprinteuse française médaillée, surtout pertinente pour quelques questions sur l’athlétisme national et les relais."
+revue_claude: 2026-12-27
 ---
 ![Image de Muriel Hurtis](https://upload.wikimedia.org/wikipedia/commons/6/60/Muriel_Hurtis_French_Athletics_Championships_2013_n02.jpg)
 
@@ -30,8 +34,6 @@ culture_g_justification: "Sprinteuse française médaillée, surtout pertinente 
 Quelle athlète française a remporté la médaille d'or au 200 mètres lors des Championnats d'Europe d'[[Athlétisme]] de [[2002]] à [[Munich]] ?
 
 Qui a fait partie de l'équipe féminine de [[relais]] 4 × 100 mètres qui a décroché la médaille d'or aux [[Championnats du monde d'athlétisme]] en [[2003]] à [[Paris]] ?
-
-Quel membre de l'équipe de [[France]] a remporté sa dernière médaille d'or en [[2013]] aux [[Championnats d'Europe en salle]] dans l'épreuve du relais 4 × 400 mètres ?
 
 ###### Description
 

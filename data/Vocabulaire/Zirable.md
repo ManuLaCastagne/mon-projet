@@ -14,17 +14,12 @@ indice_5 :
   - Homework help
 indice_6 : 
   - Aide aux devoirs
+revue_claude: 2026-12-27
 ---
 
 ![Image de Zirable](https://upload.wikimedia.org/wikipedia/commons/b/ba/The_locomotive_catechism_%28IA_locomotivecatec00grim%29.pdf)
 
 ###### Questions
-
-Quel est le surnom attribué aux animateurs [[Laurent Baffie]] et [[Ary Abittan]] pendant l'émission [[Burger Quiz]] ?
-
-Quel mot est utilisé pour désigner les candidats à l'émission "Le [[Maillon Faible]]" qui ne réussissent pas à se montrer utiles ?
-
-Quel est le terme humoristique inventé pour qualifier une situation ou une personne particulièrement décevante ou inutile ?
 
 ###### Description
 

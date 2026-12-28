@@ -21,6 +21,11 @@ indice_5:
   - Charles Gounod
 indice_6:
   - Nu couché
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure incontournable de l’impressionnisme, associée à de nombreuses œuvres, artistes, courants, techniques et repères historiques."
 revue_claude: 2026-12-05
@@ -52,13 +57,3 @@ Un fait surprenant sur [[Renoir]] est qu'en dépit de son succès en tant que pe
 Parmi ses chefs-d'œuvre les plus célèbres figure "Bal du moulin de la Galette", peint en 1876, une toile qui illustre la vie parisienne et qui est souvent citée dans les quiz pour sa vente record de 78,1 millions de dollars en 1990, un prix exorbitant pour l'époque.
 
 Il est le père de l'acteur [[Pierre Renoir]], du cinéaste [[Jean Renoir]], né en 1894, et de Claude, né en 1901. Blessé pendant la [[Première Guerre mondiale]], Jean recueille ensuite les souvenirs de son père, qu'il raconte dans un livre paru en 1962 sous le titre « Renoir », réédité sous le titre « Pierre-Auguste Renoir, mon père ». <!-- cm043 enrichissement 2026-12-08 -->
-
-###### Archives questions
-
-Quel artiste célèbre pour ses portraits a vu l'un de ses fils, [[Jean Renoir]], devenir un réalisateur renommé du cinéma français au [[XXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre fut l'élève du compositeur [[Charles Gounod]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a réalisé en 1868 la toile "Lise à l'ombrelle" ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre a collaboré avec [[Frédéric Bazille]] et [[Claude Monet]] sur des projets dont l'œuvre célèbre "La Grenouillère" en 1869 ? <!-- cm003 remplacée 2026-11-23 -->

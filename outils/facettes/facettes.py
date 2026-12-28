@@ -445,6 +445,45 @@ def incrementer(fiches: list[dict], existant: dict[str, dict], maximum: int | No
     return {**garde, **calculer(a_faire, connus, journal)}, len(a_faire), reporte
 
 
+# --- CM-078 : lieu de naissance des personnes, région des lieux ------------------------------------------------
+
+def requete_lieux(qids: list[str]) -> str:
+    valeurs = " ".join(f"wd:{q}" for q in qids)
+    return f"""SELECT ?item ?naissanceLieuLabel ?regionLabel WHERE {{
+  VALUES ?item {{ {valeurs} }}
+  OPTIONAL {{ ?item wdt:P19 ?naissanceLieu . ?naissanceLieu rdfs:label ?naissanceLieuLabel . FILTER(LANG(?naissanceLieuLabel) = "fr") }}
+  OPTIONAL {{ ?item wdt:P131 ?region . ?region rdfs:label ?regionLabel . FILTER(LANG(?regionLabel) = "fr") }}
+}}"""
+
+
+def completer_lieux(res: dict[str, dict], interroger_brut, maximum: int | None = None, journal=lambda m: None) -> int:
+    """Ajoute `lieu_naissance` (personnes, P19) et `region` (lieux, P131) aux fiches rattachées qui ne les ont pas encore
+    cherchés. Une seule valeur gardée : la seule connue, sinon aucune (deux lieux de naissance = on ne devine pas).
+    Rend le nombre de fiches traitées ; `lieux_cherches` évite de les redemander."""
+    a_faire = [x for x in res.values() if x.get("statut") == "rattachée" and x.get("nature") in ("personne", "lieu")
+               and not x.get("lieux_cherches")]
+    if maximum is not None:
+        a_faire = a_faire[:maximum]
+    par_qid = defaultdict(list)
+    for x in a_faire:
+        par_qid[x["wikidata"]].append(x)
+    qids = sorted(par_qid)
+    vus: dict[str, dict[str, set]] = defaultdict(lambda: {"naissance": set(), "region": set()})
+    for i in range(0, len(qids), PAQUET):
+        for b in interroger_brut(requete_lieux(qids[i:i + PAQUET])):
+            q = b["item"]["value"].rsplit("/", 1)[-1]
+            for champ, cle in (("naissanceLieuLabel", "naissance"), ("regionLabel", "region")):
+                if champ in b and not re.match(r"^(Q\d+|https?://)", b[champ]["value"]):
+                    vus[q][cle].add(b[champ]["value"])
+        journal(f"lieux : {min(i + PAQUET, len(qids))}/{len(qids)}")
+    for q, xs in par_qid.items():
+        for x in xs:
+            v = vus[q]["naissance" if x["nature"] == "personne" else "region"]
+            x["lieu_naissance" if x["nature"] == "personne" else "region"] = next(iter(v)) if len(v) == 1 else None
+            x["lieux_cherches"] = True
+    return len(a_faire)
+
+
 def charger(chemin: Path) -> dict[str, dict]:
     """Fichier de facettes ; l'ancien format (clé = nom seul) est converti en « thème/nom »."""
     if not chemin.exists():
@@ -460,6 +499,8 @@ def principal() -> None:
     p.add_argument("--increment", help="fichier de facettes existant : seules les fiches nouvelles ou renommées sont calculées")
     p.add_argument("--sortie", default=str(RESULTATS / "facettes_coffre.json"))
     p.add_argument("--maximum", type=int, help="au plus N fiches calculées (construction Cloudflare : durée bornée)")
+    p.add_argument("--lieux", type=int, metavar="N", help="CM-078 : avec --increment, cherche aussi le lieu de naissance "
+                   "(personnes) et la région (lieux) de N fiches au plus qui ne l'ont pas encore")
     a = p.parse_args()
     coffre = Path(a.coffre)
     themes = a.themes or tous_les_themes(coffre)
@@ -470,6 +511,8 @@ def principal() -> None:
         res, n, reporte = incrementer(fiches, charger(Path(a.increment)), a.maximum, journal)
         print(f"Facettes : {n} fiche(s) nouvelle(s) ou renommée(s) calculée(s), {reporte} reportée(s), "
               f"{sum(1 for x in res.values() if x['statut'] == 'rattachée')} rattachées au total", file=sys.stderr)
+        if a.lieux:
+            print(f"Lieux : {completer_lieux(res, interroger_brut, a.lieux, journal)} fiche(s) complétée(s)", file=sys.stderr)
     else:
         res = calculer(fiches, journal=journal)
     sortie = Path(a.sortie)

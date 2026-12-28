@@ -21,12 +21,13 @@ indice_6:
   - mélodie
 culture_g_score: 24
 culture_g_justification: "Chanson d'Étienne Daho identifiable dans quelques questions sur la pop française des années 1980, mais à faible portée générale."
+revue_claude: 2026-12-28
 ---
 ![Image de Epaule tattoo](https://upload.wikimedia.org/wikipedia/commons/b/bf/EtienneDaho-StudioHarcourt-1987.png)
 
 ###### Questions
 
-En 1986, quel titre d'[[Étienne Daho]] fait référence à une partie du corps humain ?
+Quel single d'[[Étienne Daho]], paru le 1er mars 1986, est le second extrait de l'album « [[Pop Satori]] » ?
 
 ###### Description
 

@@ -13,16 +13,25 @@ indice_1:
 indice_2:
   - né en 1976 à Chambéry
 indice_3:
-  - frère de Gautier Capuçon
+  - "Guarneri Vicomte de Panette"
+indice_3_archive_cm102:
+  - "frère de Gautier Capuçon"
 indice_4:
-  - a joué avec l'Orchestre philharmonique de Berlin
+  - "Orchestre de chambre de Lausanne"
+indice_4_archive_cm102:
+  - "a joué avec l'Orchestre philharmonique de Berlin"
 indice_5:
   - directeur artistique du Festival de Pâques d'Aix-en-Provence
 indice_6:
   - marié à Laurence Ferrari
+nationalite:
+  - "France"
+metier:
+  - "violoniste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Violoniste français médiatique et reconnu, mais encore relativement spécialisé malgré ses liens avec l'opéra, les orchestres et la vie culturelle."
-revue_claude: 2026-12-19
+revue_claude: 2026-12-27
 ---
 ![Image de Renaud Capuçon](https://upload.wikimedia.org/wikipedia/commons/f/f1/Renaud_Capu%C3%A7on_2013.jpg)
 
@@ -45,11 +54,3 @@ Il a débuté sa formation musicale au Conservatoire de Paris, où il est entré
 Fait étonnant, [[Renaud Capuçon]] a eu l'honneur de jouer sur un violon exceptionnel, le "Guarneri del Gesù" de 1737, un instrument estimé à plusieurs millions d'euros, ce qui pourrait constituer la question d’un quiz demandant quel violoniste français a joué sur cet instrument rare. 
 
 Son influence dans le monde de la musique classique est telle qu’en 2011, il a été nommé "[[Chevalier de la Légion d'honneur]]", une des plus hautes distinctions françaises.
-
-###### Archives questions
-
-Quel célèbre musicien, connu pour jouer un violon [[Guarnerius]] datant de 1737, a été nommé directeur artistique de l'[[Orchestre de chambre de Lausanne]] en 2016 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel frère d'un violoncelliste prénommé Gautier, époux de la journaliste [[Laurence Ferrari]], a animé la chronique radio "Laissez-vous tenter" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel violoniste français, né en 1976, a été nommé Chevalier de l'Ordre national du Mérite en 2011 ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

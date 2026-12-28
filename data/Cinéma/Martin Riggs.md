@@ -44,11 +44,3 @@ Ancien soldat des [[forces spéciales]], il devient détective à la division ho
 Peu de gens savent que, dans la préparation du premier film, le personnage de [[Martin Riggs]] devait initialement être interprété par [[Bruce Willis]], qui a finalement refusé le rôle. 
 
 La popularité du personnage a conduit à la création de trois suites, toutes sorties avant 1999, et a installé [[L'Arme fatale]] comme l'une des franchises d'action les plus marquantes des années 80 et 90.
-
-###### Archives questions
-
-Dans quel film de 1987, Martin Riggs est-il un détective vétéran au tempérament explosif? <!-- cm003 remplacée 2026-11-23 -->
-
-Martin Riggs est l'un des personnages principaux de quel film réalisé par [[Richard Donner]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage joué par [[Mel Gibson]] est connu pour sa collaboration avec [[Roger Murtaugh]] dans une série de films policiers? <!-- cm003 remplacée 2026-11-23 -->

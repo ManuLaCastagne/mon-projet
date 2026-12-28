@@ -18,8 +18,15 @@ indice_5:
   - Championnats du monde
 indice_6:
   - Patinage artistique
+nationalite:
+  - "France"
+metier:
+  - "danseur sur glace"
+  - "entraîneur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Danseur sur glace récompensé avec Nathalie Péchalat, il reste principalement une réponse de quiz sportif spécialisé."
+revue_claude: 2026-12-27
 ---
 ![Image de Fabian Bourzat](https://upload.wikimedia.org/wikipedia/commons/2/2a/Jielbeaumadier_Joubert_Pechalat_Bourzat_Amodio_WFSC_Nice_2012.jpg)
 

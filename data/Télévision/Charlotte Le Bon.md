@@ -20,6 +20,12 @@ indice_6 :
   - animatrice télévision française
 questions:
  - En 2013, dans le film "La Stratégie de la poussette", quel ex-miss météo incarne une jeune femme que Raphaël Personnaz tente de reconquérir ?
+nationalite:
+  - "Canada"
+metier:
+  - "actrice"
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Actrice québécoise connue en France par la télévision et plusieurs films, offrant quelques repères cinématographiques rentables."
 revue_claude: 2026-12-22
@@ -43,11 +49,3 @@ Avant de se faire connaître à la télévision, elle a commencé sa carrière e
 Un fait étonnant à propos de [[Charlotte Le Bon]] est qu'elle est une illustratrice talentueuse; elle a même publié un livre illustré intitulé "La jeune fille et son aigle", ce qui est assez rare pour une personnalité de télévision. 
 
 En parallèle de sa carrière télévisuelle, elle a joué dans des films internationaux tels que "[[The Hundred-Foot Journey]]" en 2014, affirmant ainsi sa place dans le cinéma mondial.
-
-###### Archives questions
-
-Qui a incarné le rôle d'une professeure d'art dans le film [[L'écume des jours]] aux côtés de [[Romain Duris]] et [[Audrey Tautou]] en [[2013]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ancienne présentatrice du [[Grand Journal]] sur [[Canal+]] a débuté sa carrière télévisée en tant que Miss [[Météo]] en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'actrice et animatrice québécoise qui a remporté le prix [[Out d'or]] de la personnalité de l'année en [[2017]] pour son engagement contre l'homophobie ? <!-- cm003 remplacée 2026-11-23 -->

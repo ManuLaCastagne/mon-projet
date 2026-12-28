@@ -34,9 +34,3 @@ Ces petits reptiles sont généralement autonomes dès leur naissance, une carac
 Un fait étonnant, révélé par une étude de [[Charlotte Hansen]] en [[2018]], est que certains serpenteaux, comme ceux de la couleuvre d’eau, peuvent survivre jusqu'à une semaine sans nourriture immédiatement après leur éclosion. 
 
 L'intérêt pour ces jeunes serpents a inspiré plusieurs documentaires diffusés sur [[France 5]] dès [[2009]], soulignant leur rôle crucial dans les écosystèmes.
-
-###### Archives questions
-
-Quel est le nom donné au petit d'un serpent, d'après [[Pierre Perret]] dans sa chanson pour enfants "Le Serpenteau" sortie en [[1982]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Selon le dictionnaire [[Larousse]], quel terme désigne le petit des serpents depuis [[1985]] dans l'édition des noms d'animaux ? <!-- cm003 archivée 2026-11-23 -->

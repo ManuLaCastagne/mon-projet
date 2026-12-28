@@ -41,11 +41,3 @@ Son règne est marqué par la victoire décisive contre l'[[Armada espagnole]] e
 Peu connu du grand public, elle était une polyglotte accomplie, maîtrisant couramment le latin, le grec, le français, l'espagnol et le gallois, ce qui n'était pas courant pour une souveraine de son époque. 
 
 Son testament, rédigé en 1603, est un document fascinant puisqu'il démontre sa volonté de garantir la stabilité de la succession royale en nommant pour la première fois un héritier en dehors de son lignage direct, le roi écossais [[Jacques VI]], connu sous le nom de [[Jacques Ier d'Angleterre]].
-
-###### Archives questions
-
-Qui a survécu à l'[[Armada espagnole]] de 1588, renforçant alors son prestige et celui du royaume contre le [[roi Philippe II d'Espagne|Philippe II]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle souveraine a établi le premier [[théâtre permanent]] d'[[Angleterre]] appelé le [[Theatre]] en 1576, fondant ainsi l'ère d'[[Elizabethan Theatre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monarque anglais, ayant régné de 1558 à 1603, était surnommé la [[Reine Vierge]] et a supervisé l'[[âge d'or]] du [[Royaume d'Angleterre]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

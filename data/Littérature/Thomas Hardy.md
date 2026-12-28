@@ -20,6 +20,11 @@ indice_5:
   - naturalisme
 indice_6:
   - Far from the Madding Crowd
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand écrivain victorien, régulièrement rencontré grâce à Tess, Jude l'Obscur, la poésie et les adaptations, avec des liens historiques et sociaux."
 revue_claude: 2026-12-04
@@ -43,9 +48,3 @@ Bien qu'il soit principalement reconnu pour sa prose, il a également écrit une
 Un fait étonnant est que [[Hardy]] a connu un tel succès posthume qu'il est l'une des rares personnes à avoir eu son cœur enterré dans sa ville natale de [[Stinsford]], tandis que le reste de son corps repose à l'[[Abbaye de Westminster]], une distinction généralement réservée à l'élite des écrivains britanniques. 
 
 Il a également contribué à l'architecture en travaillant pour [[John Hicks]], un architecte de [[Dorchester]], ce qui lui a permis de développer un regard aiguisé pour les paysages et les bâtiments, reflété dans ses œuvres.
-
-###### Archives questions
-
-En 2015, de quel écrivain britannique, auteur de "Tess d'Urberville", Thomas Vinterberg... <!-- cm003 archivée 2026-11-23 -->
-
-Quel écrivain reconnu pour ses contributions à la poésie a vu l'un de ses poèmes, "[[The Darkling Thrush]]", publié pour la première fois peu avant le début de la nouvelle année, le [[29 décembre 1900]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -17,14 +17,11 @@ questions:
  - Quel mustélidé, question animaux, représenté par l'espèce Meles meles, est reconnaissable aux 2 bandes noires longitudinales qu'il porte sur le...
 culture_g_score: 64
 culture_g_justification: "Animal bien identifiable et présent dans la littérature ainsi que dans quelques références culturelles, mais pas incontournable."
+revue_claude: 2026-12-27
 ---
 ![Image de Blaireau](https://upload.wikimedia.org/wikipedia/commons/d/da/European_Badger_-_Meles_meles_%2852261502699%29.jpg)
 
 ###### Questions
-
-Quel animal est le héros de l'œuvre de [[Kenneth Grahame]], [[Le Vent dans les saules]], publiée en [[1908]] ?
-
-Quel animal figure sur le logo de la célèbre brosse à dents française [[Jordan Produits Hygiène]] célèbre dans les années [[1970]] pour son efficacité ?
 
 Quel animal construit de véritables réseaux souterrains pouvant mesurer jusqu'à 30 mètres de long pour se protéger des prédateurs et abriter sa famille ?
 

@@ -22,6 +22,12 @@ indice_6 :
   - Renaissance française
 questions:
  - Vers 1550, quel poète compose les vers du texte "Mignonne allons voir si la rose" ?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Poète central de la Renaissance française, associé à la Pléiade, à la Défense de la langue française et à ses sonnets célèbres."
 ---

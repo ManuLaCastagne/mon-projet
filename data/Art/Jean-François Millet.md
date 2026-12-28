@@ -23,6 +23,11 @@ indice_6 :
   - 19ème siècle
 questions:
  - Quel peintre auteur du "Semeur" en 1851 s'est inspiré de son Cotentin natal ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Millet est fréquemment associé au réalisme rural, à Barbizon, aux Glaneuses, à L’Angélus et à son influence sur Van Gogh."
 revue_claude: 2026-12-06
@@ -47,11 +52,3 @@ Réputé pour ses scènes réalistes de la vie paysanne, Millet devient une figu
 Un fait étonnant concernant Millet est qu'il a été initialement rejeté par le [[Salon de Paris]] en 1850 pour son tableau "Les Glaneuses", qui est aujourd'hui considéré comme l'une de ses œuvres les plus emblématiques. 
 
 [[Vincent van Gogh]], fervent admirateur de Millet, a étudié ses œuvres avec passion, affirmant que Millet lui avait appris à voir la vie ordinaire d'une manière extraordinaire.
-
-###### Archives questions
-
-Dans quel tableau de [[Jean-François Millet]] peint en 1857, les figures de [[paysans]] sont-elles représentées en train de recueillir des épis de blé après la moisson, symbolisant ainsi la dureté de la vie paysanne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre a influencé [[Vincent van Gogh]] par son approche du réalisme et sa conception de la dignité du travail, notamment à travers des œuvres comme "Les Glaneuses" et "[[L'Angélus]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, né en 1814 dans le village français de [[Gréville-Hague]], est connu pour ses représentations réalistes de la vie paysanne et a été un précurseur du mouvement artistique de l'[[École de Barbizon]] ? <!-- cm003 remplacée 2026-11-23 -->

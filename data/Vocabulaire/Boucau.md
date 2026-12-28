@@ -16,14 +16,13 @@ indice_6 :
   - Côte basque
 culture_g_score: 23
 culture_g_justification: "Commune française secondaire, principalement pertinente pour une question de géographie locale ou de toponymie."
+revue_claude: 2026-12-27
 ---
 ![Image de Boucau](https://upload.wikimedia.org/wikipedia/commons/3/3c/France_Boucau_Bois.jpg)
 
 ###### Questions
 
 Quelle commune des [[Pyrénées-Atlantiques]] est située aux portes du [[Pays basque]], sur les rives de l'[[Adour]], donne son nom à l'entrée d'un port ?
-
-Quel est le nom d'un port éponyme qui, au XIXe siècle, était un lieu de transit pour le commerce maritime entre [[Bayonne]] et le reste de l'[[Europe]] ?
 
 ###### Description
 

@@ -20,6 +20,11 @@ indice_6 :
   - Thermochimie
 questions:
  - En 1907, quel chimiste français, pionnier de la chimie organique et créateur de la thermochimie, est inhumé au Panthéon aux côtés de son épouse, Sophie ?
+nationalite:
+  - "France"
+metier:
+  - "chimiste"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Chimiste français important dans l’histoire de la synthèse organique, mais moins fréquent et transversal que les grandes figures scientifiques."
 ---

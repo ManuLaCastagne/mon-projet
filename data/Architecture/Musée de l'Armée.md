@@ -25,14 +25,15 @@ questions:
  - Situé dans l'hôtel des Invalides, je suis ?
 culture_g_score: 72
 culture_g_justification: "Le Musée de l’Armée permet des questions sur l’histoire militaire française, les Invalides, Napoléon et les conflits mondiaux."
+revue_claude: 2026-12-27
 ---
 ![Image de Musée de l'Armée](https://upload.wikimedia.org/wikipedia/commons/c/c4/Mus%C3%A9e_de_l%27Arm%C3%A9e%2C_Paris_4_May_2019.jpg)
 
 ###### Questions
 
-Dans quel lieu emblématique de [[Paris]], fondé en [[Mutinerie de Potemkine]], peut-on trouver des collections couvrant toute l'histoire militaire de la France, y compris les deux guerres mondiales ?
+Quel musée parisien, installé à l'hôtel des Invalides, retrace l'histoire militaire de la France ?
 
-Quel site patrimonial, situé dans l'ancien hôtel des [[Architecture/Invalides]], a été inauguré sous la présidence de [[Émile Loubet]] pour abriter des objets militaires historiques ?
+Quel musée, installé dans l'hôtel des Invalides, a été créé en 1905 sous la présidence d'Émile Loubet ?
 
 Dans quel musée, dont la façade est caractéristique de l'architecture du XVIIe siècle, se trouve le tombeau de [[Napoléon Bonaparte]] depuis 1861 ?
 

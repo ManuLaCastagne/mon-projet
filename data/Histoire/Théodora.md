@@ -43,11 +43,3 @@ Son influence politique était telle qu'elle a joué un rôle crucial lors de la
 Un fait étonnant à propos de [[Théodora]] est qu'elle est parvenue à s'élever des quartiers pauvres de [[Constantinople]] jusqu'à la cour impériale, malgré ses débuts obscurs en tant qu'actrice et courtisane, funestes occupations souvent méprisées à l'époque. 
 
 Elle est décédée en 548, mais son impact fut si durable que [[Théodora]] fut nommée co-sainte avec [[Justinien I]] par l'Église orthodoxe, une distinction rare pour une impératrice.
-
-###### Archives questions
-
-Qui est montée sur le trône de l'[[Empire byzantin]] aux côtés de son mari avec l'appui de l'Église et du peuple, devenant ainsi l'une des femmes les plus puissantes de son temps ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle impératrice byzantine du VIème siècle, connue pour sa remarquable intelligence et influence politique, est née à [[Chypre]] en 500 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le prénom de l'épouse de l'empereur byzantin [[Justinien Ier]], qui a joué un rôle crucial dans la révolte de [[Nika]] de 532 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -21,6 +21,11 @@ indice_5:
   - Je t'aime
 indice_6:
   - je t'aime
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Réalisateur majeur de la modernité cinématographique, associé à plusieurs œuvres classiques mais moins fréquent que les cinéastes les plus populaires."
 revue_claude: 2026-11-24
@@ -47,13 +52,3 @@ En 1961, il continue de se faire un nom avec "[[L'Année dernière à Marienbad]
 Plus tard, il réalise "[[Mon oncle d'Amérique]]" en 1980, un film qui mêle fiction et théorie scientifique, incorporant notamment les travaux du neurobiologiste [[Henri Laborit]]. 
 
 Resnais a également reçu le César du meilleur réalisateur en 1994 pour "[[Smoking / No Smoking]]", illustrant sa capacité à repousser les limites narratives et esthétiques du cinéma.
-
-###### Archives questions
-
-En quelle année le film « [[L'année dernière à Marienbad]] » réalisé par [[Alain Resnais]] a-t-il remporté le [[Lion d'or]] à la [[Mostra de Venise]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur, connu pour ses collaborations avec [[Alain Robbe-Grillet]], a dirigé le film « [[Providence]] », primé à quatre reprises aux César en 1978, dont celui du meilleur film et du meilleur réalisateur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur français, né en 1922, a révolutionné le cinéma avec son utilisation inventive des techniques narratives dans des films comme « [[Hiroshima mon amour]] » en 1959 et « [[Mon oncle d'Amérique]] » en 1980 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur est disparu peu de temps avant la sortie de son film "Aimer, boire et chanter" dans lequel jouait sa femme [[Sabine Azéma]] ? <!-- cm003 remplacée 2026-11-23 -->

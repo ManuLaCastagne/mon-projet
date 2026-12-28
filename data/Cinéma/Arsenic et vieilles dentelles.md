@@ -43,7 +43,3 @@ Le film met en scène [[Cary Grant]] dans le rôle de [[Mortimer Brewster]], un 
 Un fait étonnant à propos de ce film est que [[Boris Karloff]], célèbre pour ses rôles dans les films d'horreur, jouait dans la version théâtrale mais n’a pas pu reprendre son rôle pour le film car il était engagé à Broadway, un choix qui est souvent mentionné dans des anecdotes cinématographiques.
 
 Ce film est devenu un classique du cinéma en mélangeant habilement les genres et reste une référence pour son humour noir, faisant écho à l'époque où Hollywood mêlait souvent théâtre et cinéma pour créer des œuvres populaires.
-
-###### Archives questions
-
-Quelle œuvre cinématographique est une adaptation de la pièce de théâtre écrite par [[Joseph Kesselring]] et sortie sur grand écran en 1944 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

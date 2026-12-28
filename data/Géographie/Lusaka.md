@@ -18,19 +18,19 @@ indice_5:
   - commerce de cuivre
 indice_6:
   - Kenneth Kaunda
+pays:
+  - "Zambie"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Capitale d’un pays d’Afrique australe régulièrement associée à l’indépendance et à la géographie régionale, avec peu d’angles autonomes."
+revue_claude: 2026-12-28
 ---
 ![Image de Lusaka](https://upload.wikimedia.org/wikipedia/commons/1/15/Downtown_Lusaka.JPG)
 
 ![[Carte_Lusaka.png]]
 ###### Questions
 
-Quelle est la capitale de la [[Zambie]] depuis son indépendance du [[Royaume-Uni]] en 1964 ? 
-
-Dans quelle ville le sommet africain sur les [[changements climatiques]] s'est-il tenu en 2016 ? 
-
-Quel est le nom de la ville où se trouve le [[Parliament House]], un des points focaux de l'architecture moderne en [[Zambie]] ? <!-- score: 4 -->
+Quelle est la capitale de la [[Zambie]] ?
 
 ###### Description
 

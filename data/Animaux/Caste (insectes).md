@@ -17,16 +17,13 @@ questions:
  - Dans une société d'insectes, quel mot, issu du portugais, désigne les individus exerçant les mêmes fonctions?
 culture_g_score: 44
 culture_g_justification: "Notion utile pour comprendre les sociétés d’insectes, mais peu fréquente et assez spécialisée en quiz généralistes."
+revue_claude: 2026-12-23
 ---
 ![Image de Caste (insectes)](https://upload.wikimedia.org/wikipedia/commons/1/13/Basor_Dalit_caste.jpg)
 
 ###### Questions
 
 Quel terme est utilisé pour décrire l'organisation sociale des [[insectes]], tels que chez certaines espèces de [[fourmis]] et d'[[abeilles]], où des groupes spécialisés remplissent différentes fonctions dans la société animale ?
-
-Quel est le système de division du travail basé sur des rôles spécifiques et prédéfinis dans une colonie d'insectes sociaux étudié pour la première fois en détail au début du [[XXe siècle]] par des éthologues comme [[William Morton Wheeler]] ?
-
-Quel mot désigne les différents groupes hiérarchisés d'individus au sein d'une société d'insectes sociaux, concept qui a été formalisé à la fin du XIXe siècle avec les études sur les [[termites]] par l'entomologiste [[John Lubbock]] ?
 
 ###### Description
 

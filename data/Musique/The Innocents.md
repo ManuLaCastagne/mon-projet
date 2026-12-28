@@ -45,9 +45,3 @@ Le groupe a marqué les esprits avec des titres comme "L'Autre Finistère" et a 
 Un fait étonnant peu connu à leur sujet est qu'ils détiennent le record du groupe français ayant le plus grand nombre de nominations aux Victoires de la Musique sans en avoir remporté une dans la catégorie meilleur album. 
 
 Après leur séparation en 2000, [[Jean-Philippe Nataf]] et [[Jean-Christophe Urbain]], membres fondateurs, se sont retrouvés en 2013 pour reformer le groupe et continuer à produire de nouvelles musiques.
-
-###### Archives questions
-
-Quel groupe s'est formé en 1982 et est connu pour leur chanson à succès [["L'Autre Finistère"]] sortie en 1991 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe pop-rock français a remporté la Victoire de la Musique dans la catégorie "Groupe de l'année" en 1994 ? <!-- cm003 remplacée 2026-11-23 -->

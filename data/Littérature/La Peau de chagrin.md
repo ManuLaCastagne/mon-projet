@@ -22,6 +22,11 @@ indice_6 :
   - roman de La Comédie humaine
 questions:
  - Dans quel roman de Balzac, le héros Raphaël de Valentin reçoit d'un antiquaire un objet magique qui exauce ses voeux tout en raccourcissant sa vie?
+auteur:
+  - "[[Honoré de Balzac]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roman majeur de Balzac, facilement mobilisable par son objet fantastique, ses thèmes et son rattachement à La Comédie humaine."
 revue_claude: 2026-12-20

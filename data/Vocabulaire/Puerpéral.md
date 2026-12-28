@@ -14,6 +14,7 @@ indice_5 :
   - Complications
 indice_6 : 
   - Utérus
+revue_claude: 2026-12-27
 ---
 
 ![Image de Puerpéral](https://upload.wikimedia.org/wikipedia/commons/7/7a/Is_Puerperal_Fever_Contagious%3F_%28IA_tju_Thesis-1868_Lewis%29.pdf)
@@ -23,8 +24,6 @@ indice_6 :
 Quel adjectif est utilisé en médecine pour décrire un phénomène se produisant après l'accouchement chez une femme en période [[post-partum]] ?
 
 Quel est le terme médical qui qualifie des complications pouvant survenir après une [[naissance]] chez la mère, telles que la fièvre ou une infection ?
-
-Comment appelle-t-on l'état ou la période suivant un [[accouchement]], souvent associé à des changements physiologiques et émotionnels chez la nouvelle mère ?
 
 ###### Description
 

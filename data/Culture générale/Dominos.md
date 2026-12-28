@@ -1,2 +1,5 @@
-Question : Quel jeu consiste à poser côte à côte de petites plaques noires et blanches, en fonction du nombre...
 
+
+###### Questions
+
+Quel jeu consiste à poser côte à côte de petites plaques dont les moitiés qui se touchent portent le même nombre de points ?

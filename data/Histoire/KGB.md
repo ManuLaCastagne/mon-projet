@@ -7,21 +7,22 @@ tags:
 debut: 1954
 fin: 1991
 indice_1 : 
-  - service de renseignement soviétique
-indice_2 : 
   - fondé en 1954
+indice_2 : 
+  - succède au NKVD
 indice_3 : 
-  - espionnage et contre-espionnage
-indice_4 : 
   - dissous en 1991
+indice_4 : 
+  - espionnage et contre-espionnage
 indice_5 : 
   - Union soviétique
 indice_6 : 
-  - succède au NKVD
+  - service de renseignement soviétique
 questions:
  - Organisme étranger créé  en mars 1954, j'avais les troupes frontalières sous ma responsabilité et contrôlais les autorisations d'emplois et de voyages.  Luttant également contre ceux qui étaient considérés comme des dissidents, j'étais chargé du renseignement et du contre-espionnage...
 culture_g_score: 100
 culture_g_justification: "Le KGB est une référence incontournable de la guerre froide, de l’espionnage, de l’URSS, de la sécurité d’État et des relations internationales."
+revue_claude: 2026-12-24
 ---
 ![Image de KGB](https://upload.wikimedia.org/wikipedia/commons/5/5e/KGB_Espionage_Museum_logo.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Le KGB est une référence incontournable de la guerre
 
 Quel service de renseignement soviétique, fondé en [[1954]], était responsable de la sécurité de l'État et de la surveillance tant interne qu'externe pendant la [[Guerre froide]] ?
 
-Quel organisme a succédé au [[NKVD]] en [[URSS]] et avait pour mission d'assurer la défense nationale par des moyens d'espionnage jusqu’à sa dissolution en [[1991]] ?
+Quelle police politique soviétique, héritière de la Tchéka, du GPU et du NKVD, est créée le 13 mars 1954 et fonctionne jusqu'en novembre 1991 ?
 
 Quel est le nom du célèbre service de sécurité utilisé par l'[[Union soviétique]] pour orchestrer des opérations d'espionnage et de contre-espionnage à travers le monde, de [[1954]] jusqu'à la chute de l'URSS ?
 

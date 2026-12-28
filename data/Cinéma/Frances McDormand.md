@@ -22,8 +22,14 @@ indice_6 :
   - Frances Louise McDormand
 questions:
  - Actrice fétiche  des frères Cohen à l'affiche de "Three billboards" en 2017…
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Actrice américaine majeure, connue pour plusieurs Oscars et films importants, avec de nombreux repères facilement réutilisables."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Frances McDormand](https://upload.wikimedia.org/wikipedia/commons/e/ed/Frances_McDormand_2015_%28cropped%29.jpg)
@@ -31,11 +37,9 @@ culture_g_justification: "Actrice américaine majeure, connue pour plusieurs Osc
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3YgkhUApzoeBzu5dEl24Bt" width="100%" height="200" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 ###### Questions
 
-Quel acteur a remporté l'Oscar de la meilleure actrice en 1997 pour son rôle dans [[Fargo (film)]] ? <!-- score: 2 -->
+Quelle actrice a remporté l'Oscar de la meilleure actrice en 1997 pour son rôle dans « Fargo » ?
 
-Qui a été l'une des rares personnes à recevoir une [[Concha de Plata]] pour la meilleure actrice au [[Festival international du film de San Sebastián]] en 2014 ?
-
-Quelle actrice a rejoint les [[Trois Billboards]], remportant l'Oscar de la meilleure actrice en 2018 ?
+Quelle actrice a remporté l'Oscar de la meilleure actrice en 2018 pour « 3 Billboards : Les Panneaux de la vengeance » ?
 
 ###### Description
 

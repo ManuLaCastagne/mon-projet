@@ -45,9 +45,3 @@ Le groupe a été cofondé par les frères [[Duane Allman]] et [[Gregg Allman]],
 Un fait étonnant est que leur album intitulé ''[[At Fillmore East]]'', enregistré en 1971, est souvent considéré comme l'un des plus grands albums live de tous les temps, et il a été certifié disque d'or la même année, seulement quelques mois après sa sortie. 
 
 Après la mort tragique de [[Duane Allman]] en 1971, le groupe réussit toutefois à maintenir sa popularité et a remporté un [[Grammy Award]] pour la meilleure performance instrumentale rock avec "Jessica" en 1996.
-
-###### Archives questions
-
-Quel groupe est connu pour avoir popularisé le sous-genre musical du [[Southern rock]] grâce à leur mélange unique de rock, de blues et de jazz, notamment avec la sortie de leur premier album en 1969 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe a enregistré quatre albums en public au [[Fillmore East]] entre 1971 et 1974, consolidant leur présence dans le monde du rock ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,8 +22,14 @@ indice_6 :
   - rock symphonique
 questions:
  - En 2009, de quel spectacle musical, racontant la vie d'un célèbre compositeur né à Salzbourg, donne-t-on la 1re représentation à Paris?
+realisateur:
+  - "[[Olivier Dahan]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Spectacle musical français très populaire, utile pour la variété contemporaine et Mozart, mais d’importance culturelle moins durable."
+revue_claude: 2026-12-28
 ---
 ![Image de Mozart, l'opéra rock](https://upload.wikimedia.org/wikipedia/commons/2/27/Mozart_l%27Op%C3%A9ra_Rock_-_Salieri.jpg)
 
@@ -31,9 +37,9 @@ culture_g_justification: "Spectacle musical français très populaire, utile pou
 
 Dans quel spectacle musical de 2009, [[Florent Mothe]] incarne-t-il le personnage d'[[Antonio Salieri]] ?
 
-Quel opéra pop-rock a été créé par [[Dove Attia]] et [[Albert Cohen]], comprenant des morceaux comme "Tatoue-moi" et "L'assasymphonie" ?
+Quel spectacle musical, mis en scène par [[Olivier Dahan]] et produit par [[Dove Attia]] et [[Albert Cohen (producteur)|Albert Cohen]], comprend « Tatoue-moi » et « L'Assasymphonie » ?
 
-Quel spectacle a remporté le trophée de "Spectacle musical" aux [[NRJ Music Awards]] en 2010 ?
+Quel spectacle musical remporte aux [[NRJ Music Awards]] 2010 le prix de la troupe française de l'année ?
 
 ###### Description
 

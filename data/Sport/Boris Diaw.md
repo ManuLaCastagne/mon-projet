@@ -20,14 +20,20 @@ indice_6 :
   - MVP EuroBasket 2005
 questions:
  - Quel joueur français, ayant mis un terme à sa carrière sportive en 2018, est le fils de l'ancienne internationale de basket Elisabeth Riffiod ?
+nationalite:
+  - "France"
+metier:
+  - "joueur de basket-ball"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Joueur français passé par la NBA et champion d'Europe, assez rentable dans les quiz sportifs francophones sans être incontournable."
+revue_claude: 2026-12-27
 ---
 ![Image de Boris Diaw](https://upload.wikimedia.org/wikipedia/commons/6/69/Boris_Diaw%2C_France_-_Canada_July_2011.jpg)
 
 ###### Questions
 
-Quel joueur de basket-ball, nommé MVP lors de l'[[EuroLigue des Junior 2000]], a commencé sa carrière professionnelle au [[Pau-Orthez]] avant de rejoindre la [[NBA]], et a été capitaine de l'équipe nationale lors de son triomphe à l'[[EuroBasket 2013]] ? <!-- score: 4 -->
+Quel basketteur, champion d'Europe junior en 2000 avec [[Tony Parker]], est capitaine de l'équipe de France championne d'Europe en 2013 ?
 ###### Description
 
 [[Boris Diaw]], né le 16 avril 1982 à [[Cormeilles-en-Parisis]], est un ancien joueur professionnel de basketball reconnu pour sa polyvalence sur le terrain. Il a débuté sa carrière en [[NBA]] en 2003 avec les [[Atlanta Hawks]] et a rapidement été remarqué pour ses compétences exceptionnelles en tant que passeur, finisseur et défenseur.

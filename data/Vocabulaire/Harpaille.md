@@ -14,17 +14,14 @@ indice_5 :
   - Football gaélique
 indice_6 : 
   - Chasse aux sangliers
+revue_claude: 2026-12-27
 ---
 
 ![Image de Harpaille](https://upload.wikimedia.org/wikipedia/commons/c/c2/La_soeur_du_Maugrabin_-_histoire_du_temps_d%27Henri_IV%2C_1606_%28IA_lasoeurdumaugrab02jaco%29.pdf)
 
 ###### Questions
 
-Quel est le terme utilisé pour désigner un groupe de faons dans le langage cynégétique, souvent associé à l'écrivain [[Jean de La Fontaine]] dans ses fables ?
-
-Comment s'appelle le collectif de jeunes cerfs dans le conte [[Les Amours de Psyché et de Cupidon]] par [[La Fontaine]] ?
-
-Quel nom donne-t-on à une assemblée de jeunes biches dans le contexte de la vénerie, un mot évoqué dans certains des ouvrages de [[La Fontaine]] ?
+Par quel terme rare de vénerie, distinct de la harde, désigne-t-on une troupe de biches et de jeunes cerfs ?
 
 ###### Description
 

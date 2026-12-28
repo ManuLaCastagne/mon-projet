@@ -1,3 +1,6 @@
+---
+tiroir: non
+---
 **Dieux romains**  
 "[[Juvénile Veuve Joyeuse Cherche Vulgaire Barbon, Même Malade, Afin De Vivre Mieux]]" : **J**unon, **V**énus, **J**upiter, **C**érès, **V**ulcain, **B**acchus, **M**ercure, **M**ars, **A**pollon,  **D**iane,  **V**esta, **M**inerve.  
 

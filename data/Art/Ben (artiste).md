@@ -23,6 +23,10 @@ indice_6 :
   - s'intéresse à l'ego et l'identité
 questions:
  - Marqué par Marcel Duchamp, adepte de la performance et du graffiti, je fonde mon oeuvre sur les mots et le slogan… onnu pour mes messages manuscrits en blanc sur fond noir que j'appose sur toutes sortes de supports, du mur au timbre-poste, mon nom de naissance est Benjamin Vautier
+nationalite:
+  - "Suisse"
+  - "France"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Artiste français immédiatement associé aux inscriptions manuscrites, à Fluxus et à l’art conceptuel, avec plusieurs angles mais une portée limitée."
 revue_claude: 2026-12-05
@@ -44,11 +48,3 @@ Influencé par le mouvement [[Fluxus]], il s'installe à [[Nice]] dans les anné
 Un fait étonnant qui caractérise [[Ben]] est son projet de signature universelle : depuis 1960, il cherche à "signer" la planète entière en inscrivant son prénom sur des objets du quotidien et des œuvres d'art, soulignant l'importance de la personnalisation dans l'art. 
 
 Participant à de nombreuses expositions internationales, [[Ben]] est aujourd'hui une figure incontournable de l'art contemporain en France, mêlant humour et réflexion philosophique dans chacune de ses créations.
-
-###### Archives questions
-
-Quel artiste français, connu pour ses inscriptions manuscrites, est né à [[Naples]] en 1935 et a créé le célèbre slogan "[[L'art est inutile]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste célèbre pour ses oeuvres manuscrites a été l'un des principaux membres du mouvement artistique [[Fluxus]] dans les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a transformé sa boutique en galerie d'art à [[Nice]] dans les années 1970, affirmant ainsi que "[[Tout est art]]" ? <!-- cm003 archivée 2026-11-23 -->

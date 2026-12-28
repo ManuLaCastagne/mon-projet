@@ -20,6 +20,11 @@ indice_5:
   - cathédrale des idées
 indice_6:
   - membre du clergé révolutionnaire
+nationalite:
+  - "France"
+metier:
+  - "prêtre"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure significative de la Révolution française, de l’abolition des discriminations et de la protection du patrimoine, mais moins incontournable que les grands révolutionnaires."
 ---

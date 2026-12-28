@@ -45,9 +45,3 @@ Il met en vedette [[Audrey Tautou]] dans le rôle de [[Nathalie Kerr]], une jeun
 L'interprétation subtile de [[François Damiens]], dans le rôle de [[Markus Lundell]], un collègue de travail à l'allure débonnaire, ajoute une profondeur inattendue au film.
 
 La bande originale, composée par [[Émilie Simon]], a reçu un accueil chaleureux, contribuant ainsi au charme et à l'impact émotionnel du long-métrage.
-
-###### Archives questions
-
-Quel est le titre du film inspiré du roman éponyme de [[David Foenkinos]], publié en 2009, qui explore le thème du deuil et de la renaissance amoureuse ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre cinématographique [[François Damiens]] joue-t-il le rôle de [[Markus Lundell]], un collègue suédois dont la rencontre avec le personnage principal bouleverse sa vie ? <!-- cm003 remplacée 2026-11-23 -->

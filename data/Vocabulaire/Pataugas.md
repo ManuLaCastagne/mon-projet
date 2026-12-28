@@ -14,6 +14,7 @@ indice_5 :
   - militaire
 indice_6 : 
   - 1950
+revue_claude: 2026-12-27
 ---
 
 ![Image de Pataugas](https://upload.wikimedia.org/wikipedia/commons/d/d8/Boutique.Pataugas.jpg)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le nom de la marque française de chaussures créée par [[René Elissabide]] en 1950, célèbre pour sa semelle en caoutchouc vulcanisé ?
-
-Comment s'appelle la chaussure qui a été initialement conçue pour être portée en milieu rural et est devenue populaire auprès des randonneurs et aventuriers dans les [[années 1950]] ?
-
-Quel type de chaussure iconique a été utilisé par l'[[armée française]] et popularisé lors des activités de plein air et d'exploration dans les [[années 1960]] ?
 
 ###### Description
 

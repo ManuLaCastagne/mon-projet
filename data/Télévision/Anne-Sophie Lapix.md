@@ -20,6 +20,12 @@ indice_5 :
 indice_6 : 
   - interview politique
 questions:
+nationalite:
+  - "France"
+metier:
+  - "présentatrice"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Journaliste très visible de la télévision française, avec plusieurs émissions repérables, mais une portée surtout médiatique contemporaine."
 questions_tv_archivees:
@@ -45,11 +51,3 @@ Elle a commencé sa carrière sur [[LCI]] en 1996, avant de devenir l'une des fi
 Un fait étonnant à propos d'[[Anne-Sophie Lapix]] est qu’elle a remplacé [[David Pujadas]] à la présentation du "[[20 heures]]" de [[France 2]] en 2017, devenant ainsi la deuxième femme à occuper cette position dans l'histoire de la chaîne.
 
 En 2012, elle a également reçu le [[prix Philippe Caloni]] récompensant le meilleur intervieweur de l'année, soulignant son talent unique dans l'art de l'interview.
-
-###### Archives questions
-
-En quelle année [[Anne-Sophie Lapix]] succède-t-elle à [[David Pujadas]] pour présenter le [[20 Heures de France 2]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme [[Anne-Sophie Lapix]] a-t-elle animé pour la première fois en 2017 lors de son lancement sur [[France Télévisions]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel magazine dominical emblématique [[Anne-Sophie Lapix]] a-t-elle présenté sur [[Canal+]] avant de rejoindre [[France Télévisions]] ? <!-- cm003 archivée 2026-11-23 -->

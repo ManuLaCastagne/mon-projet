@@ -14,6 +14,7 @@ indice_5 :
   - Chélifères
 indice_6 : 
   - Soies
+revue_claude: 2026-12-27
 ---
 
 ![Image de Aranéide](https://upload.wikimedia.org/wikipedia/commons/4/49/Wasp_and_spider_02.jpg)
@@ -23,8 +24,6 @@ indice_6 :
 Quel est le terme scientifique utilisé pour désigner l'ensemble des animaux regroupés sous le nom commun d'araignées ?
 
 Sous quel nom regroupe-t-on les membres de la classe des [[Arachnides]] spécifiquement connus pour tisser des toiles ?
-
-Comment appelle-t-on les créatures appartenant à l'ordre des [[Araneae]], qui diffèrent des [[scorpions]] et des [[acariens]] ?
 
 ###### Description
 

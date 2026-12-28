@@ -9,21 +9,27 @@ date:
 debut: 1982
 fin: 
 indice_1 : 
-  - Blake Edwards
+  - transformation
 indice_2 : 
-  - Julie Andrews
-indice_3 : 
   - déguisements
+indice_3 : 
+  - cabaret
 indice_4 : 
   - Paris
 indice_5 : 
-  - cabaret
+  - Blake Edwards
 indice_6 : 
-  - transformation
+  - Julie Andrews
 questions:
  - En 1982, dans quel film de Blake Edwards Julie Andrews se fait-elle passer pour un comte polonais  pour trouver le succès  au music-hall ?
+realisateur:
+  - "[[Blake Edwards]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie musicale reconnue de Blake Edwards, intéressante par Julie Andrews, les thèmes du genre et les Oscars, sans être incontournable."
+revue_claude: 2026-12-27
 ---
 ![Image de Victor Victoria](https://upload.wikimedia.org/wikipedia/commons/d/d0/Victor-Victoria_%283640665919%29.jpg)
 
@@ -31,9 +37,9 @@ culture_g_justification: "Comédie musicale reconnue de Blake Edwards, intéress
 
 Quel film musical de [[Blake Edwards]], sorti en 1982, raconte l'histoire d'une chanteuse qui se fait passer pour un homme travesti en femme pour percer dans le milieu du cabaret parisien ?
 
-Quel long métrage mettant en vedette [[Julie Andrews]] et [[James Garner]] se déroule à Paris dans les années 1930 et explore des thématiques de genre et d'identité ? <!-- score: 3 -->
+Dans quel film [[James Garner]] joue-t-il King Marchand, producteur de Chicago troublé par un artiste de cabaret qu'il croit être un homme ?
 
-Dans quel film primé aux Oscars la chanson "Le Jazz Hot" devient-elle célèbre grâce à une interprétation mémorable par l'une des icônes du cinéma hollywoodien, [[Julie Andrews]] ?
+Quel film de 1982 vaut à [[Henry Mancini]] et [[Leslie Bricusse]] l'Oscar de la meilleure adaptation musicale en 1983 ?
 
 ###### Description
 

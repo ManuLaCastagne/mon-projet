@@ -18,6 +18,9 @@ indice_5 :
   - guerre d'indépendance
 indice_6 : 
   - modernisation
+nationalite:
+  - "Turquie"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Fondateur de la Turquie moderne, lié à la guerre, aux réformes institutionnelles, à la laïcité et à l’alphabet latin."
 revue_claude: 2026-12-21
@@ -41,9 +44,3 @@ Avant cela, il s'est illustré en tant que commandant militaire lors de la batai
 En tant que président, [[Atatürk]] a lancé une série de réformes radicales visant à moderniser et laïciser la [[Turquie]], notamment l'adoption de l'alphabet latin en 1928 pour remplacer l'alphabet arabe traditionnel. 
 
 Fait étonnant : en 1934, la nouvelle loi turque sur les noms de famille a conduit à l'adoption du nom de famille "Atatürk", qui signifie "Père des Turcs," un titre unique accordé exclusivement à [[Mustafa Kemal]] et qui ne peut être porté par personne d'autre.
-
-###### Archives questions
-
-Qui a initié une série de réformes radicales au début des années [[1920]], notamment l'abandon de l'alphabet arabe pour l'alphabet latin en [[1928]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage historique a été le principal architecte de la [[modernisation de la Turquie]] et a adopté un nouveau nom de famille signifiant "Père des Turcs" en [[1934]] ? <!-- cm003 remplacée 2026-11-23 -->

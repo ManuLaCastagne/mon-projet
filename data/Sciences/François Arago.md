@@ -20,18 +20,21 @@ indice_6 :
   - Célérité de la lumière
 questions:
  - Propageant en optique la théorie ondulatoire, je dirige l'Observatoire, où je donne des cours d'astronomie ouverts à tous.  Membre du gouvernement provisoire en 1848, je fais abolir l'esclavage dans les colonies françaises. Ayant découvert l'aimantation du fer par le courant électrique...
+nationalite:
+  - "France"
+metier:
+  - "physicien"
+  - "astronome"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Scientifique et homme politique français aux contributions variées, mais moins central dans les quiz que les grandes figures de la physique."
+revue_claude: 2026-12-27
 ---
 ![Image de François Arago](https://upload.wikimedia.org/wikipedia/commons/4/49/Fran%C3%A7ois_Arago_par_Ary_Scheffer.jpg)
 
 ###### Questions
 
-Quel scientifique français a démontré en [[1818]] que la lumière est une onde avec l'expérience du disque de lumière polarisée ? 
-
-Quel savant, devenu directeur de l'[[Observatoire de Paris]] en [[1830]], est connu pour son rôle dans la vulgarisation scientifique et ses contributions à l'astronomie ?
-
-Quel physicien et homme politique français a introduit le pendule à courte période, permettant des mesures précises de la pesanteur terrestre en [[1821]] ?
+Quel astronome et homme politique français, ministre en 1848, signa le décret d'abolition de l'esclavage ?
 
 ###### Description
 

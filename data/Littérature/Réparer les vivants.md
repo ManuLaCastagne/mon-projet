@@ -22,6 +22,9 @@ indice_6 :
   - vie et mort
 questions:
  - Je raconte les étapes aboutissant à la transplantation d'un coeur. Roman de M. de Kerangal adapté au ciné...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman contemporain récompensé et adapté au cinéma, mais dont les occasions d’interrogation restent modérées."
 ---

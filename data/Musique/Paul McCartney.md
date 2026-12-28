@@ -23,6 +23,12 @@ indice_6 :
 questions:
  - Sortant 7 disques jusqu'en 1979, dont "Band on the run" avec les Wings, je suis aussi l'auteur d'albums de musique expérimentale et classique.  Ayant signé 200 chanson avec John Lennon au sein des The Beatles...
  - En 2000, dans l'album "La Machination Voronov", de la série "Blake et Mortimer", quel futur membre des The Beatles fait la connaissance de John Lennon?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "bassiste"
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Membre des Beatles et auteur de nombreux classiques, il ouvre des questions sur la musique, l’histoire culturelle, les collaborations et la société britannique."
 revue_claude: 2026-11-25
@@ -46,11 +52,3 @@ En 1980, il a été arrêté et emprisonné en [[Japon]] pour possession de mari
 En dehors de sa carrière avec les [[The Beatles]], il a fondé le groupe [[Wings]] en 1971 avec lequel il a remporté de nombreux succès tout au long des années 1970. 
 
 Un fait étonnant est que [[Paul McCartney]] détient le record mondial du plus grand nombre de disques vendus par un artiste solo, avec plus de 100 millions d'albums à son actif.
-
-###### Archives questions
-
-En quelle année [[Paul McCartney]] a-t-il été anobli par la [[Reine Elizabeth II]], devenant ainsi « Sir » ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre des [[Beatles]] a écrit et interprété la chanson « [[Yesterday]] », souvent citée comme l'une des plus reprises de l'histoire de la musique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste légendaire a été le principal compositeur de la chanson « [[Hey Jude]] », un des plus grands succès des [[Beatles]], sorti en 1968 ? <!-- cm003 remplacée 2026-11-23 -->

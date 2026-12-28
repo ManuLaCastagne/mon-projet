@@ -14,6 +14,7 @@ indice_5 :
   - The Shining
 indice_6 : 
   - Rocky
+revue_claude: 2026-12-27
 ---
 
 ![Image de Steadicam](https://upload.wikimedia.org/wikipedia/commons/a/a6/Steadicam_and_operator_in_front_of_crowd.jpg)
@@ -23,8 +24,6 @@ indice_6 :
 Quel est l'équipement inventé par [[Garrett Brown]] en 1975 qui permet de stabiliser les prises de vue en mouvement sans à-coups ?
 
 Comment se nomme l'appareil souvent utilisé au cinéma pour obtenir des plans fluides lors de scènes d'action ou de déplacements complexes ?
-
-Quel est le nom du système qui a été utilisé pour la première fois dans le film [[Rocky]] pour filmer les scènes où [[Sylvester Stallone]] court dans les rues de [[Philadelphie]] ?
 
 ###### Description
 

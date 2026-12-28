@@ -18,6 +18,9 @@ indice_5 :
   - Course de fond
 indice_6 : 
   - Records du monde
+nationalite:
+  - "Afrique du Sud"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Athlète importante dans l’histoire sportive sud-africaine, mais rarement interrogée hors de quelques questions sur l’apartheid et les Jeux de 1992."
 ---

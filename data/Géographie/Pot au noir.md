@@ -26,17 +26,14 @@ questions:
  - Des masses d'air chaudes et humides portées par les alizés des tropiques, je suis parsemée de foyers orageux et abordée avec...
 culture_g_score: 56
 culture_g_justification: "Terme géographique et maritime assez classique, permettant quelques questions sur les vents, la navigation et la météorologie tropicale."
+revue_claude: 2026-12-28
 ---
 ![Image de Pot au noir](https://upload.wikimedia.org/wikipedia/commons/1/12/IntertropicalConvergenceZone-EO.jpg)
 
 ![[Carte_Pot au noir.png]]
 ###### Questions
 
-Quel est le terme utilisé pour désigner la zone de convergence intertropicale, souvent redoutée pour ses calmes et tempêtes imprévisibles, que les navigateurs rencontrent en traversant l'équateur ?
-
-Comment appelle-t-on la région maritime du globe, connue des marins depuis des siècles, où se rencontrent les alizés des hémisphères nord et sud et qui fut décrite dès 1520 par les explorateurs de [[Magellan]] ? <!-- score: 4 -->
-
-Quel nom est donné à la latitude fluctuante, située approximativement autour de [[5]] degrés nord et sud, notoire pour ses conditions météorologiques incertaines, qui ont posé problème aux expéditions maritimes, comme celle du [[Beagle]] dans les années 1830 ?
+Quel nom les marins donnent-ils à la zone de convergence intertropicale, redoutée pour ses calmes et ses grains ?
 
 ###### Description
 

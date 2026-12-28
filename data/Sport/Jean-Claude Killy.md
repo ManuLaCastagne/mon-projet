@@ -20,16 +20,21 @@ indice_6 :
   - Slalom géant
 questions:
  - En 1968 quel skieur français a remporté 3 médailles d'or à Grenoble ?
+nationalite:
+  - "France"
+metier:
+  - "skieur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Triple champion olympique à Grenoble puis responsable d’Albertville 1992, Killy est une figure majeure et très exploitable du sport français."
+revue_claude: 2026-12-26
 ---
-![Image de Jean-Claude Killy](https://upload.wikimedia.org/wikipedia/commons/0/08/1968_Killy%2C_Jean-Claude%2C_Porsche_911_Vortraining.jpg)
+![Image de Jean-Claude Killy](https://upload.wikimedia.org/wikipedia/commons/d/d4/Jean-Claude_Killy.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/08/1968_Killy%2C_Jean-Claude%2C_Porsche_911_Vortraining.jpg -->
 
 ###### Questions
 
 Quel skieur français a remporté trois médailles d'or aux [[Jeux olympiques d'hiver]] de [[1968]] à [[Grenoble]] ?
-
-Quel champion de ski français a été largement considéré comme l'un des meilleurs de sa discipline après sa retraite en [[1968]] à l'âge de 25 ans ? <!-- score: 4 -->
 
 Quel athlète et homme d'affaires français a été à la tête de l'organisation des [[Jeux olympiques d'hiver]] de [[1992]] à [[Albertville]] ?
 

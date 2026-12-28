@@ -20,6 +20,12 @@ indice_6 :
   - animateur de radio
 questions:
  - Quel animateur au prénom composé rare a présenté l'émission On ne peut pas plaire à tout le monde?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "animateur de radio"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Animateur et producteur important du paysage audiovisuel français, associé à plusieurs émissions d'interview et de débat."
 revue_claude: 2026-12-22
@@ -43,9 +49,3 @@ Connu pour avoir animé l'émission à succès [[On ne peut pas plaire à tout l
 Un fait étonnant à propos de [[Marc-Olivier Fogiel]] est qu'il a commencé sa carrière à la radio à seulement 16 ans sur [[Radio Beur]], un record de précocité dans le milieu. 
 
 Depuis 2019, il occupe le poste de directeur général de [[BFMTV]], se consacrant davantage à la gestion qu'à l'animation de programmes télévisés.
-
-###### Archives questions
-
-Quel animateur a été le producteur exécutif de l'émission "[[Le Divan]]" relancée sur [[France 3]] en [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel journaliste a animé l'émission "TV+" sur [[France 2]] à partir de [[1998]] ? <!-- cm003 remplacée 2026-11-23 -->

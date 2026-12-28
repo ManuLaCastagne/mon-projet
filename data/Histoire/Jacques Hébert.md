@@ -43,9 +43,3 @@ Il fonda en 1790 le journal satirique [[Le Père Duchesne]], qui devint extrême
 Fait étonnant, peu connu : [[Jacques Hébert]] a été l'un des premiers à utiliser l'imprimerie mobile pour distribuer ses pamphlets de manière rapide et efficace, une innovation qui lui permit de toucher un large public, un fait qui peut surprendre même les amateurs d'histoire. 
 
 Malheureusement, soupçonné de contre-révolution, il fut guillotiné en 1794, lors de la période de la [[Terreur]], marquant ainsi un tournant dans l'évolution de la révolution qui conduit à l'élimination de nombreux de ses propres partisans.
-
-###### Archives questions
-
-Quel éditeur célèbre pour ses idées radicales et son opposition à la [[Terreur]] a stimulé l'opinion publique par ses écrits entre [[1791]] et [[1794]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel homme politique influent de la Révolution française a dirigé le club des [[Cordeliers]] et plaidé pour l'égalité sociale avant d'être guillotiné ? <!-- cm003 remplacée 2026-11-23 -->

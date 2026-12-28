@@ -20,8 +20,14 @@ indice_6 :
   - Record olympique
 questions:
  - Aux JO de 1980 à Lake Placid, quel champion américain remporte 5 médailles d'or en short-trail ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "patineur de vitesse"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Exploit olympique exceptionnel et reconversion sportive intéressants, mais sujet moins fréquent que les grandes figures mondiales du sport."
+revue_claude: 2026-12-27
 ---
 ![Image de Eric Heiden](https://upload.wikimedia.org/wikipedia/commons/7/7e/Eric_Heiden2.jpg)
 
@@ -31,7 +37,7 @@ Quel athlète américain a remporté une médaille d'or dans chaque épreuve de 
 
 Quel patineur de vitesse a établi [[quatre records olympiques]] et un [[record du monde]] lors d'un même événement organisé en [[1980]] ? 
 
-Quel sportif a fait la transition du patinage de vitesse professionnel au cyclisme, participant aux [[Jeux olympiques d'été]] de [[1984]] ?
+Quel champion olympique de patinage de vitesse a ensuite couru le [[Tour de France]] avec l'équipe 7-Eleven ?
 
 ###### Description
 

@@ -40,9 +40,3 @@ Ce programme est un élément clé de la démocratie parlementaire française, a
 Un fait étonnant est que c'est l'une des rares émissions télévisées à se dérouler intégralement dans l'enceinte de l'[[Assemblée Nationale|Assemblée nationale]], offrant ainsi aux téléspectateurs un accès direct aux débats au cœur de la politique française.
 
 À noter que le format actuel de "Questions au gouvernement" a été instauré en [[1995]], et cette émission est complétée par une diffusion en direct sur d'autres chaînes, comme [[LCP]] et [[France Info]].
-
-###### Archives questions
-
-Quel programme, diffusé pour la première fois en [[1981]], permet aux députés français de questionner directement le gouvernement à l'Assemblée nationale ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rendez-vous télévisé, introduit en [[France]] par [[Pierre Desgraupes]] sur [[Antenne 2]], offre un espace pour le débat démocratique entre parlementaires et membres du [[gouvernement français]] ? <!-- cm003 archivée 2026-11-23 -->

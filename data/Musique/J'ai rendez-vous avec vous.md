@@ -22,6 +22,7 @@ indice_6:
   - 1952
 culture_g_score: 48
 culture_g_justification: "Chanson classique de Brassens, mais nettement moins souvent questionnée que ses titres les plus célèbres."
+revue_claude: 2026-12-28
 ---
 ![Image de J'ai rendez-vous avec vous](https://upload.wikimedia.org/wikipedia/commons/9/92/Rendez-vous_avec_le_navire_d%27Hurtigruten.jpg)
 

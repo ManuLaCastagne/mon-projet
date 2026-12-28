@@ -20,6 +20,10 @@ indice_6 :
   - Pape émérite
 questions:
  - En 2005, sous quel nom le cardinal Joseph Ratzinger devient-il pape?
+nationalite:
+  - "Allemagne"
+  - "Vatican"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pape contemporain très connu, associé à sa démission exceptionnelle, à Jean-Paul II et à plusieurs enjeux de l’Église moderne."
 revue_claude: 2026-12-03
@@ -42,9 +46,3 @@ Avant de devenir pape en 2005, il a été le préfet de la Congrégation pour la
 Un fait peu connu sur [[Benoît XVI]] est qu'il est devenu en 2013 le premier pape à démissionner de son poste volontairement depuis [[Célestin V]] en 1294, marquant l'histoire récente du [[Vatican]]. 
 
 Après sa démission, il a pris le titre de "pape émérite" et a passé ses années de retraite au monastère Mater Ecclesiae au [[Vatican]].
-
-###### Archives questions
-
-Quel pape a succédé à [[Jean-Paul II]] et a pris le nom de [[Benoît XVI]] après sa nomination ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été le premier pape allemand en près de 500 ans, élu en [[2005]] après le décès de [[Jean-Paul II]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -20,6 +20,12 @@ indice_6 :
   - Mode
 questions:
  - En 1999, quelle jeune femme issu d'une famille palsetinienne monte sur le trône de Jordanie auprès de son époux Abdallah II ?
+nationalite:
+  - "Jordanie"
+  - "État de Palestine"
+metier:
+  - "reine consort"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Reine contemporaine connue pour ses engagements, mais encore peu incontournable dans les quiz généralistes."
 ---

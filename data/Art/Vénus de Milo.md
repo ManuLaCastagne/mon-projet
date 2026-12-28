@@ -23,18 +23,21 @@ indice_6 :
   - art hellénistique
 questions:
  - Quelle statue grecque en marbre, découverte en 1820 dans une île des Cyclades, représente une déesse à demi dévêtue, privée de ses bras ?
+pays:
+  - "Grèce"
+  - "France"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Sculpture mondialement célèbre, fréquemment interrogée avec la Grèce antique, le Louvre, sa découverte et ses bras manquants."
+revue_claude: 2026-12-23
 ---
 ![Image de Vénus de Milo](https://upload.wikimedia.org/wikipedia/commons/2/28/Venus_de_Milo.JPG)
 
 ###### Questions
 
-Quelle sculpture de [[l'Antiquité grecque]], célèbre pour ses bras manquants, a été découverte en 1820 sur l'île de [[Milos]] ?
+Quelle statue de l'époque hellénistique, privée de ses bras, est découverte en 1820 sur l'île de [[Milos]] ?
 
 Quel chef-d'œuvre, aujourd'hui exposé au [[Musée du Louvre]] à [[Paris]], a été offert à [[Louis XVIII]] par le [[marquis de Rivière]] en 1821 ?
-
-Quelle statue en marbre, créée durant la période [[hellénistique]] vers la fin du [[IIe siècle av. J.-C.]], est attribuée au sculpteur [[Alexandros d'Antioche]] ?
 
 ###### Description
 

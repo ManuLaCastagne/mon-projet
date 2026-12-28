@@ -26,17 +26,17 @@ questions:
  - Département côtier arrosé par l'Arguenon et le Leger, je suis constitué de bocages et de landes.
 culture_g_score: 60
 culture_g_justification: "Département breton identifiable par Saint-Brieuc, son littoral, la Rance et plusieurs sites historiques, sans être prioritaire."
+revue_claude: 2026-12-28
 ---
-![Image de Côtes-d'Armor](https://upload.wikimedia.org/wikipedia/commons/8/84/Pr%C3%A9fecture_des_C%C3%B4tes-d%27Armor_%C3%A0_Saint-Brieuc.jpg)
+![Image de Côtes-d'Armor](https://upload.wikimedia.org/wikipedia/commons/6/6d/C%C3%B4tes_d%27Armor_-_carte_des_communes.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/84/Pr%C3%A9fecture_des_C%C3%B4tes-d%27Armor_%C3%A0_Saint-Brieuc.jpg -->
 
-![[Carte_Côtes-d'Armor.png]]
+<!-- image remplacée (cm058, choix du PO) : ![[Carte_Côtes-d'Armor.png]] -->
 ###### Questions
 
-Quel département français, créé en 1790 lors de la Révolution française, se trouve dans la région [[Bretagne]] et est bordé par la [[Manche]] au nord?
+Quel département breton s'appelle Côtes-du-Nord de 1790 à 1990 ?
 
-Dans quel département se trouve l'abbaye de [[Beauport]], monument historique fondé en 1202 près de la ville de [[Paimpol]]?
-
-Quel département est traversé par la [[Rance]], rivière qui alimente un célèbre estuaire transformé en [[Rance]] est utilisé pour une station marémotrice inaugurée en 1966?
+Dans quel département se trouve l'abbaye de [[Beauport]], fondée en 1202 près de [[Paimpol]] ?
 
 ###### Description
 

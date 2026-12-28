@@ -23,6 +23,9 @@ indice_6 :
   - Dolce Vita
 questions:
  - A Rome, dans quelle fontaine monumentale, adossée au palais Poli, les touristes jettent-ils une pièce en faisant un voeu?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "La fontaine de Trevi est un marronnier mondial des quiz grâce à Rome, au baroque, à la tradition des pièces et à La Dolce Vita."
 revue_claude: 2026-12-07
@@ -47,11 +50,3 @@ L'édifice est célèbre pour sa sculpture centrale représentant [[Neptune]], D
 Un fait surprenant est que la tradition de jeter une pièce dans la fontaine provient du film "[[Three Coins in the Fountain]]" de 1954, et il est estimé que près de 3 000 euros sont collectés chaque jour. 
 
 Les fonds ainsi récoltés sont utilisés pour des œuvres de charité, ce qui en fait également un monument au service d'une cause sociale.
-
-###### Archives questions
-
-Dans quelle célèbre fontaine romaine restaurée en 2015 les visiteurs jettent-ils des pièces de monnaie, espérant ainsi assurer leur retour à [[Rome]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle fontaine iconique, située dans le quartier de [[Trevi]] à [[Rome]], a accueilli une scène mémorable du film [[La Dolce Vita]] de 1960 dirigé par [[Federico Fellini]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre de l'[[architecture baroque]] construit sous la direction de [[Nicola Salvi]] entre 1732 et 1762 est considéré comme l'une des fontaines les plus emblématiques du monde ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

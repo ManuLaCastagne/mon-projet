@@ -23,8 +23,12 @@ indice_6 :
   - patrimoine mondial de l'UNESCO
 questions:
  - Je suis doté d'une ornementation dans le style manuélin. Monument de Lisbonne...
+pays:
+  - "Portugal"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Monument emblématique de Lisbonne et des Grandes Découvertes, associé au style manuélin, à Manuel Ier et à Vasco de Gama."
+revue_claude: 2026-12-27
 ---
 ![Image de Tour de Belém](https://upload.wikimedia.org/wikipedia/commons/6/65/Torre_Bel%C3%A9m_April_2009-4a.jpg)
 
@@ -32,7 +36,7 @@ culture_g_justification: "Monument emblématique de Lisbonne et des Grandes Déc
 
 Dans quelle structure historique, construite entre 1514 et 1519, peut-on observer l'exemple typique du style architectural [[Manuélin]] au [[Portugal]] ?
 
-Quel monument, situé à l'entrée du port de [[Lisbonne]], a initialement été érigé pour célébrer l'expédition victorieuse de [[Vasco da Gama]] ?
+Quelle tour fortifiée de style manuélin garde l'embouchure du Tage à [[Lisbonne]] ?
 
 Sur quelle célèbre construction peut-on trouver des représentations sculptées uniques, telles que des motifs de [[cordes]], des [[sphères armillaires]] et des [[croix de l'Ordre du Christ]] ?
 

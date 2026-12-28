@@ -22,16 +22,13 @@ indice_6 :
   - médaille d'or en surf pour la France
 culture_g_score: 84
 culture_g_justification: "Édition olympique exceptionnelle par son report lié au Covid-19 et l’introduction de nouvelles disciplines, donc très exploitable en quiz."
+revue_claude: 2026-12-26
 ---
 ![Image de Tokyo 2020](https://upload.wikimedia.org/wikipedia/commons/6/6d/2020_Summer_Olympics_text_logo.svg)
 
 ###### Questions
 
-Dans quelles [[Jeux Olympiques]] a eu lieu la première épreuve de [[skateboard]] en tant que discipline officielle ?  
-
-Les [[Jeux Olympiques]] auxquels le [[Kazakhstan]] a remporté sa première [[médaille]] en [[boxe féminine]] ont-ils eu lieu au [[Japon]] ?  
-
-Quel événement sportif a introduit la mode des [[masques]] de protection personnalisés en pleine pandémie de [[COVID-19]] en 2021 ?
+Lors de quels [[Jeux olympiques]] le [[skateboard]] fait-il son entrée comme discipline officielle ?
 
 ###### Description
 

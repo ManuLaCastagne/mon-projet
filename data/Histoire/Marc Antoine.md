@@ -18,6 +18,9 @@ indice_5 :
   - bataille d'Actium
 indice_6 : 
   - suicide
+nationalite:
+  - "Rome antique"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Acteur central de la fin de la République romaine, relié à César, Cléopâtre, au triumvirat et à Actium."
 revue_claude: 2026-12-11
@@ -39,7 +42,3 @@ Après l'assassinat de [[César]] en 44 av. J.-C., [[Marc Antoine]] forme le sec
 Fait étonnant : lors de la célèbre bataille d'Actium en 31 av. J.-C., la flotte de [[Marc Antoine]] comptait parmi les plus grandes jamais réunies de cette époque, mais fut défaite en grande partie à cause de la stratégie ingénieuse d'[[Agrippa]], allié d'[[Octavien]].
 
 Sa relation avec [[Cléopâtre]], la reine d'Égypte, a non seulement influencé ses décisions politiques, mais a également mené à sa chute en 30 av. J.-C., mettant fin à l'époque républicaine de [[Rome]].
-
-###### Archives questions
-
-Quel personnage historique fut nommé [[Consul]] et membre du [[Second Triumvirat]] en [[43 av. J.-C.]] aux côtés de [[Octave]] et [[Lépide]], et a ensuite été défait lors de la bataille d'[[Actium]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

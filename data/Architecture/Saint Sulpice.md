@@ -24,6 +24,7 @@ indice_6 :
   - Delacroix chapelle des Saints-Anges
 culture_g_score: 60
 culture_g_justification: "Église parisienne connue pour Delacroix, son gnomon et sa présence dans Le Da Vinci Code, mais d'importance plus secondaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Saint Sulpice](https://upload.wikimedia.org/wikipedia/commons/f/f6/Saint-Sulpice%2C_Nave%2C_Paris_20140515_1.jpg)
 
@@ -32,8 +33,6 @@ culture_g_justification: "Église parisienne connue pour Delacroix, son gnomon e
 Dans quelle église parisienne se trouve une œuvre célèbre du peintre [[Eugène Delacroix]], achevée en [[1861]], illustrant la lutte de [[Jacob]] avec l'ange?
 
 Quelle église possède une méridienne, installée en [[1727]], devenue célèbre par le roman [[Da Vinci Code]] de [[Dan Brown]]?
-
-Où peut-on admirer un gnomon astronomique remarquable, utilisé historiquement pour prévoir les dates de [[Pâques]], installé lors de la construction de cette église au XVIIème siècle?
 
 ###### Description
 

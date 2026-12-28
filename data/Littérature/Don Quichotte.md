@@ -21,6 +21,11 @@ indice_5:
   - Dulcinée
 indice_6:
   - La Mancha
+auteur:
+  - "[[Miguel de Cervantes]]"
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Chef-d’œuvre universel associé au premier roman moderne, à Cervantès, aux moulins à vent et à l’histoire de la littérature.
 ---

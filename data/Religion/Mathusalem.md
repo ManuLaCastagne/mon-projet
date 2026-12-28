@@ -22,6 +22,7 @@ questions:
  - Quel est ce personnage dans la Bible a qui on attribue 969 ans ?
 culture_g_score: 57
 culture_g_justification: "La longévité de 969 ans en fait une réponse classique, mais le personnage offre peu d'autres angles de culture générale."
+revue_claude: 2026-12-27
 ---
 ![Image de Mathusalem](https://upload.wikimedia.org/wikipedia/commons/7/71/Methuselah_Tree.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "La longévité de 969 ans en fait une réponse classiq
 Quel personnage biblique, mentionné dans le [[Livre de la Genèse]], est connu pour avoir vécu 969 ans?
 
 Qui est le grand-père de [[Noé]], célèbre pour sa longévité exceptionnelle dans la [[Bible]]? <!-- score: 4 -->
-
-Quel patriarche antédiluvien, souvent associé à une longévité mythique, figure parmi les descendants d'[[Adam]] dans les textes sacrés?
 
 ###### Description
 

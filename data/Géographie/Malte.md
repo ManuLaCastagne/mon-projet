@@ -46,11 +46,3 @@ L'archipel se compose principalement de trois îles : [[Malte]], [[Gozo]] et [[C
 La capitale, [[La Valette]], a été fondée par les [[Chevaliers de l'Ordre de Saint-Jean de Jérusalem]] en 1566 et est célèbre pour son architecture fortifiée remarquable inscrite au patrimoine mondial de l'UNESCO. 
 
 Un fait étonnant : [[Mdina]], l'ancienne capitale de Malte, est souvent appelée "la ville silencieuse" et ne compte actuellement qu'environ 300 habitants, bien qu'elle ait été la ville principale à l'époque médiévale.
-
-###### Archives questions
-
-Quel pays méditerranéen a fait de la croix à huit pointes un symbole emblématique, cette croix étant souvent associée aux hospitaliers depuis le [[XIIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays insulaire d'Europe a rejoint l'Union européenne en 2004, devenant ainsi l'un des plus petits États membres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Logeant la plus ancienne structure mégalithique indépendante au monde, quel pays possède le site de [[Ġgantija]] sur l'île de [[Gozo]], daté d'environ 3600 av. J.-C. ? <!-- cm003 remplacée 2026-11-23 -->

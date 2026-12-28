@@ -19,14 +19,14 @@ indice_5 :
   - Communication avec un agent de police compréhensif
 indice_6 : 
   - Terroristes recherchant des coffres-forts
-revue_claude: 2026-12-08
+revue_claude: 2026-12-23
 ---
 
 ![Image de Piège de cristal]()
 
 ###### Questions
 
-Quelle œuvre cinématographique de [[1988]] a pour cadre principal une prise d’otages dans un bâtiment nommé [[Nakatomi Plaza]] à [[Los Angeles]] ?
+Quel film de 1988 a pour cadre une prise d'otages dans la tour de la Nakatomi Corporation, à [[Los Angeles]] ?
 
 Dans quel film de [[John McTiernan]] (1988) le policier John McClane affronte-t-il Hans Gruber, joué par [[Alan Rickman]] ?
 
@@ -41,7 +41,3 @@ Le film met en scène [[John McClane]], un policier de [[New York]] qui doit aff
 Parmi les acteurs, on retrouve également [[Bonnie Bedelia]] et [[Reginald VelJohnson]].
 
 Le film, considéré comme un classique, a reçu quatre nominations aux [[Oscars]] et a été inscrit en 2017 au [[National Film Registry]] pour son importance culturelle.
-
-###### Archives questions
-
-Quel film réalisé par [[John McTiernan]] en [[1988]] est célèbre pour sa réplique emblématique du protagoniste, souvent citée en raison de son ton provocateur ? <!-- cm003 remplacée 2026-11-23 -->

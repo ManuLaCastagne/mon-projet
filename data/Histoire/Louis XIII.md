@@ -21,6 +21,10 @@ indice_6 :
 questions:
  - Durant la 1re moitié du XVIIe siècle, quel roi de France, fils de Marie de Médicis, a gouverné le pays avec Cardinal de Richelieu, son principal...
  - En 1622, quel roi de France crée la 1re compagnie de mousquetaires, afin d'assurer sa protection?
+nationalite:
+  - "France"
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Louis XIII est fréquemment associé à Richelieu, la monarchie absolue, les guerres de religion et la prise de La Rochelle."
 revue_claude: 2026-12-06
@@ -45,7 +49,3 @@ Il est connu pour avoir consolidé le pouvoir royal en collaborant étroitement 
 Peu connu, [[Louis XIII]] a été un compositeur talentueux et a même écrit quelques pièces de musique, ce qui fait de lui le seul roi de France ayant composé de la musique. 
 
 Décédé en 1643, [[Louis XIII]] a laissé le trône à son jeune fils, [[Louis XIV]], qui deviendra l'un des monarques les plus emblématiques de France.
-
-###### Archives questions
-
-En quelle année [[Louis XIII]] a-t-il fondé la [[Manufacture des Gobelins]], célèbre pour ses tapisseries ? <!-- cm003 remplacée 2026-11-23 -->

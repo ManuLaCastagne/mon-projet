@@ -22,6 +22,11 @@ indice_6 :
   - Minimalisme littéraire
 questions:
  - Dans son roman "Les Emotions", paru en 2020, quel écrivain belge retrouve le héros de "La Clé USB" un expert en prospective à la Commission européenne?
+nationalite:
+  - "Belgique"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Écrivain belge reconnu par les prix littéraires, Toussaint reste une référence contemporaine relativement étroite dans les quiz généralistes."
 ---

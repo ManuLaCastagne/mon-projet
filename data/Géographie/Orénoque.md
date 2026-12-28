@@ -24,6 +24,10 @@ indice_6 :
   - Llanos
 questions:
  - Quel fleuve du Venezuela se jette dans l'Atlantique par un immense delta ?
+pays:
+  - "Colombie"
+  - "Venezuela"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Grand fleuve sud-américain associé au Venezuela, à l’exploration et à l’Amazonie, avec plusieurs angles mais une fréquence modérée."
 revue_claude: 2026-11-25
@@ -48,9 +52,3 @@ Il prend sa source dans la [[Sierra Parima]], située aux frontières méridiona
 Un fait étonnant à propos de l'Orénoque est qu'il abrite le célèbre [[Cañón del Orinoco]], qui, avec ses 300 kilomètres de longueur, est l'un des plus longs canyons fluviaux du monde. 
 
 En 1951, une expédition dirigée par l'explorateur [[Jacques Cousteau]] a révélé que l'embouchure de l'Orénoque formait un immense delta, complexe et en constante évolution, unique par sa taille en Amérique du Sud.
-
-###### Archives questions
-
-Quel cours d'eau, atteignant son débit maximal pendant la saison des pluies et alimentant le vaste [[delta de l'Orénoque]] en [[Venezuela]], se déverse dans l'[[Océan Atlantique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du fleuve traversant la [[Forêt amazonienne]] qui a une longueur d'environ 2 150 kilomètres et prend sa source dans les [[Andes]] vénézuéliennes ? <!-- cm003 remplacée 2026-11-23 -->

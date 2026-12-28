@@ -22,6 +22,12 @@ indice_6 :
   - Midnight's Children
 questions:
  - En 1988, quel écrivain britannique d'origine indienne publie l'ouvrage "Les Versets sataniques" ?
+nationalite:
+  - "Inde"
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Écrivain mondialement repéré par Les Versets sataniques, la fatwa et le Booker Prize, offrant plusieurs angles de quiz."
 revue_claude: 2026-12-20

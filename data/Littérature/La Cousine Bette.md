@@ -22,6 +22,11 @@ indice_6 :
   - Houssiaux
 questions:
  - Quel roman de Balzac doit son nom à Lizbeth Fischer, cousine de la famille Hulot ?
+auteur:
+  - "[[Honoré de Balzac]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Roman important de Balzac et de La Comédie humaine, mais moins connu et moins transversal que les œuvres balzaciennes les plus célèbres."
 revue_claude: 2026-12-20
@@ -43,9 +48,3 @@ Dans quel roman de Balzac [[Valérie Marneffe]] séduit-elle le baron Hector Hul
 Un fait étonnant est que [[La Cousine Bette]] a été publiée originellement en feuilleton dans le journal [[Le Constitutionnel]] entre octobre et décembre 1846, une pratique courante à l'époque mais qui a considérablement accru l’impatience et l’engouement des lecteurs de l'époque.
 
 Le personnage de [[Valérie Marneffe]] dans le roman est un exemple frappant de l'archétype de la femme fatale, un rôle souvent mis en lumière par [[Balzac]] pour critiquer les mœurs de la société parisienne du XIXe siècle.
-
-###### Archives questions
-
-Quelle œuvre littéraire explore les thèmes de la jalousie et de la vengeance à travers le personnage de [[Élisabeth Fischer]], parue l'année précédant [[Honoré de Balzac]] prend pour épouse [[Ewelina Hańska]] en 1847 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel roman, dont l'action se déroule principalement dans le quartier du [[Marais]] à [[Paris]], trouve-t-on une représentation détaillée des intrigues sociales et familiales de la France du XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

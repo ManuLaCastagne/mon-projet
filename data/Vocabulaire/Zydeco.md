@@ -14,6 +14,7 @@ indice_5 :
   - Danses créoles
 indice_6 : 
   - Washboard
+revue_claude: 2026-12-27
 ---
 
 ![Image de Zydeco](https://upload.wikimedia.org/wikipedia/commons/e/e9/Buckwheat_Zydeco_and_band_performing_at_the_Kitchener_Blues_Festival.jpg)
@@ -23,8 +24,6 @@ indice_6 :
 Quel genre musical est souvent associé à la culture franco-créole de la [[Louisiane]], mêlant des influences de la musique cajun, du blues et du rhythm and blues ?
 
 Quel style de musique utilise couramment l'accordéon et le frottement du frottoir, et est primordial dans les festivals comme le [[Festival International de Louisiane]] ?
-
-Quelle forme musicale joue un rôle central dans les danses et fêtes traditionnelles des communautés créoles et cajuns du [[sud des États-Unis]] ?
 
 ###### Description
 

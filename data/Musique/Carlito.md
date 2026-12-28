@@ -24,7 +24,8 @@ culture_g_score: 40
 culture_g_justification: "Personnalité connue du paysage YouTube français, mais principalement cantonnée à quelques questions sur McFly et Carlito et la culture web récente."
 revue_claude: 2026-11-26
 ---
-![Image de Carlito](https://upload.wikimedia.org/wikipedia/commons/6/68/Carlito_Colon_with_Fans.jpg)
+![Image de Carlito](https://upload.wikimedia.org/wikipedia/commons/9/99/McFly_Carlito_studio_2019_%28cropped%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/68/Carlito_Colon_with_Fans.jpg -->
 
 ###### Questions
 
@@ -43,11 +44,3 @@ Le duo s'est fait connaître grâce à leur chaîne YouTube, où ils ont début�
 Un fait étonnant sur [[Carlito]] est qu'il a participé à un événement de records en 2021, où avec [[McFly]], ils ont réussi à réaliser le "plus grand rétrospective vidéo suivie en direct sur YouTube", réunissant des millions de spectateurs. 
 
 En dehors de leur travail en ligne, [[Carlito]] et [[McFly]] ont collaboré avec de nombreuses célébrités françaises, renforçant leur présence médiatique dans l'Hexagone.
-
-###### Archives questions
-
-Quel humoriste et vidéaste français a créé le duo [[McFly et Carlito]] avec [[David Coscas]] en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel Youtubeur célèbre pour ses vidéos humoristiques a réalisé un court-métrage en 2020 intitulé "[[Le Crétin des Alpes]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel créateur de contenu a participé à une vidéo avec le Président [[Emmanuel Macron]] sur la promotion des gestes barrières en 2021 ? <!-- cm003 remplacée 2026-11-23 -->

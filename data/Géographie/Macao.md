@@ -24,6 +24,9 @@ indice_6 :
   - mer de Chine méridionale
 questions:
  - Territoire asiatique célèbre pour mes nombreux casinos, j'ai été rétrocédé à la Chine en 1999.
+pays:
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Territoire très identifiable par les casinos, l’héritage portugais, la rétrocession de 1999, la Chine et sa forte densité urbaine."
 revue_claude: 2026-12-17
@@ -48,11 +51,3 @@ Ancienne colonie portugaise, [[Macao]] a été rétrocédée à la Chine en 1999
 Ce territoire est particulièrement célèbre pour son industrie du jeu, et détient le record incroyable de générer plus de revenus de jeu que [[Las Vegas]], ce qui en fait la capitale mondiale des casinos.
 
 En 2015, [[Macao]] a été inscrite au patrimoine mondial de l'UNESCO pour son centre historique, qui témoigne de plus de 400 ans de rencontres entre l'Occident et l'Orient.
-
-###### Archives questions
-
-Quelle destination touristique célèbre pour ses casinos a un [[PIB]] par habitant parmi les plus élevés du monde, plus du double de celui de Hong Kong en 2020 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle région administrative spéciale de [[Chine]], surnommée le "Las Vegas de l'Orient", a été le dernier territoire européen en Asie avant son retour à la souveraineté chinoise en 1999 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel territoire densément peuplé, reconnu pour sa cuisine mélangeant influences portugaise et chinoise, était administré par le [[Portugal]] pendant plus de 400 ans jusqu'à son transfert à la [[Chine]] en 1999 ? <!-- cm003 remplacée 2026-11-23 -->

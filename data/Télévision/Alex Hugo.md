@@ -20,6 +20,9 @@ indice_6 :
   - village de Lusagne
 questions:
  - Série avec Lionnel Astier et Samuel le Bihan.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Série policière française durable et populaire, offrant quelques repères sur la fiction télévisée contemporaine."
 revue_claude: 2026-12-22
@@ -43,9 +46,3 @@ Créé par les scénaristes [[Nicolas Tackian]] et [[Franck Thilliez]], le perso
 Un fait étonnant concernant la série est qu'elle a été partiellement inspirée par les romans policiers se déroulant en montagne, un cadre encore rare pour ce genre télévisuel en France, permettant à [[Alex Hugo]] de se démarquer fortement. 
 
 En [[2015]], dès sa deuxième saison, la série a réalisé des audiences impressionnantes, rassemblant régulièrement plus de 5 millions de téléspectateurs, un chiffre remarquable pour une série diffusée en semaine sur la télévision publique française.
-
-###### Archives questions
-
-Quel personnage de fiction, joué par [[Samuel Le Bihan]], a été créé par l'écrivain [[Nicolas Tackian]] pour une enquête dans un cadre montagnard en [[Provence-Alpes-Côte d'Azur]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel programme télévisé français, adapté d'une série de romans de [[Richard Hugo]], un ancien policier de [[Marseille]] enquête-t-il dans les Alpes ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,11 +42,3 @@ Depuis sa création, "Envoyé spécial" s'est illustrée par son engagement à t
 Un fait étonnant à son propos est que l'émission a remporté le 7 d'or de la meilleure émission de reportages à plusieurs reprises, ce qui est un record dans cette catégorie spécifique pour une production française. 
 
 À partir de 2001, [[Guilaine Chenu]] et [[Françoise Joly]] ont pris la direction éditoriale, marquant une nouvelle ère pour l'émission avec un focus renouvelé sur les enquêtes approfondies.
-
-###### Archives questions
-
-Quel programme télévisé de [[France Télévisions]] est reconnu pour ses reportages d'investigation de qualité et qui a démarré avec des présentateurs tels que [[Paul Nahon]] et [[Bernard Benyamin]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission culte diffusée depuis 1989 explore des sujets d'enquête approfondis en France et à l'international ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission a été la première à diffuser un reportage sur le scandale du [[Médiator]] en 2010, éveillant l'attention nationale en France ? <!-- cm003 remplacée 2026-11-23 -->

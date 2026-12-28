@@ -8,19 +8,27 @@ date:
   - 2016/11/07
 annee: 2016
 indice_1 : 
-  - émission de télé-réalité
+  - "Maire de Grans, Yves Vidal"
+indice_1_archive_cm102:
+  - "émission de télé-réalité"
 indice_2 : 
   - compatibilité amoureuse
 indice_3 : 
   - couples formés scientifiquement
 indice_4 : 
-  - mariage à première vue
+  - "Cérémonies à Gibraltar, sur M6"
+indice_4_archive_cm102:
+  - "mariage à première vue"
 indice_5 : 
   - expérience sociale
 indice_6 : 
   - experts en relations
+pays:
+  - "Danemark"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Programme de téléréalité bien identifié du paysage audiovisuel français, mais offrant peu d'angles de culture générale indépendants."
+revue_claude: 2026-12-27
 ---
 ![Image de Mariés au premier regard](https://upload.wikimedia.org/wikipedia/commons/a/a1/Married_at_First_sight%2C_Jules_Robinson%2C_Cam_Chant_%2846881824094%29.jpg)
 

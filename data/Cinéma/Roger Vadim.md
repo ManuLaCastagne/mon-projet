@@ -22,6 +22,12 @@ indice_6 :
   - cinéaste français
 questions:
  - Des années 50 à sa disparition en 2000, quel cinéaste français a fait tourner ses différentes compagnes  Catherine Deneuve, Jane Fonda ou encore Marie-Christine Barrault ?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Réalisateur associé à Et Dieu… créa la femme et à Brigitte Bardot, avec une présence quiz réelle mais assez limitée."
 revue_claude: 2026-12-08
@@ -45,11 +51,3 @@ En 1956, il réalise "[[Et Dieu... créa la femme]]", film qui propulse [[Brigit
 Plus tard, en 1960, Vadim dirige [[Jeanne Moreau]] dans "Les liaisons dangereuses", adaptant librement le roman épistolaire du XVIIIe siècle. 
 
 Sa capacité à travailler avec de grandes stars se poursuit en 1968 lorsqu'il réalise "Barbarella" avec [[Jane Fonda]], qui à l'époque était aussi sa femme.
-
-###### Archives questions
-
-Quel cinéaste a été marié cinq fois, notamment avec [[Jane Fonda]] en 1965 et [[Catherine Deneuve]] en 1961, devenant ainsi célèbre pour ses relations avec des actrices iconiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre réalisateur français, connu pour avoir lancé la carrière de [[Brigitte Bardot]], a réalisé le film "Et Dieu… créa la femme" en 1956 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a innové dans le cinéma français en adaptant un roman d'[[Émile Zola]], "La Curée", en 1966, tout en étant reconnu pour son style de vie extravagant ? <!-- cm003 remplacée 2026-11-23 -->

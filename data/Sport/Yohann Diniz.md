@@ -20,6 +20,11 @@ indice_6 :
   - médaille d'or
 questions:
  - Sportif de haut niveau également employé de La Poste, je suis l'actuel détenteur du record du monde du 50 km marche.
+nationalite:
+  - "France"
+metier:
+  - "athlète"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Marcheur français champion d’Europe et détenteur d’un record mondial, sujet classique mais assez étroit."
 revue_claude: 2026-12-12

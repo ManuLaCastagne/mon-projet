@@ -24,6 +24,11 @@ indice_6 :
   - mesure environ 1 600 km du nord au sud
 questions:
  - Je suis une mer semi-fermée et très fréquentée, qui fait l'objet d'une surexploitation de ses ressources halieutiques. Mer d'Europe septentrionale à la faible...
+pays:
+  - "Suède"
+  - "Pologne"
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Mer bien identifiée d'Europe du Nord, liée à de nombreux pays, à la géopolitique, à l'environnement et à l'histoire."
 revue_claude: 2026-12-17
@@ -46,11 +51,3 @@ Elle est connue pour sa faible salinité, rendant ses eaux comparables à celles
 Fait peu connu, la Mer Baltique abrite le plus grand dépôt de pétrole immergé du monde, découvert en 1966, dont l'exploitation est controversée en raison des préoccupations environnementales. 
 
 En 1561, la [[Ligue hanséatique]], une puissante alliance commerciale, a établi son influence sur la Baltique, ce qui a profondément marqué l'histoire et le développement économique de cette région.
-
-###### Archives questions
-
-Quelle mer est bordée par neuf pays et est célèbre pour ses faibles marées ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle mer a eu lieu la célèbre catastrophe écologique de 1979 due au naufrage du pétrolier [[Amoco Cadiz]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle mer se trouve l'énigmatique [[cercle de pierre sous-marine]], une structure souvent comparée au [[Stonehenge]] et découverte en 2011 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -23,6 +23,11 @@ indice_6 :
   - Cimetière du Père-Lachaise
 questions:
  - A quel artiste français doit-on le groupe sculpté "Le Triomphe de la République", qui figure au centre de la place de la Nation, à Paris?
+nationalite:
+  - "France"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Sculpteur significatif de la Troisième République, Dalou est surtout utile pour quelques œuvres monumentales et l’histoire de la sculpture française."
 revue_claude: 2026-12-01
@@ -46,9 +51,3 @@ Il est notamment célèbre pour son œuvre monumentale, le « Triomphe de la Ré
 Fait étonnant, [[Dalou]] fut exilé en [[Angleterre]] après sa participation à la [[Commune de Paris]] en 1871, ce qui influença fortement sa carrière artistique. 
 
 En 1890, il fut nommé [[Chevalier de la Légion d'honneur|chevalier de la Légion d'honneur]], récompensant ainsi son immense contribution à la sculpture française.
-
-###### Archives questions
-
-Dans quelle année [[Jules Dalou]] a-t-il été décoré de la [[Légion d'honneur]] pour ses contributions artistiques remarquables ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, exilé à [[Londres]] après la [[Commune de Paris]], a fortement influencé le mouvement réaliste dans la sculpture française au XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

@@ -9,19 +9,20 @@ fin: 1350
 indice_1 : 
   - France
 indice_2 : 
-  - Bataille de Crécy
+  - 1328-1350
 indice_3 : 
   - début de la guerre de Cent Ans
 indice_4 : 
-  - première maison royale des Valois
-indice_5 : 
-  - 1328-1350
-indice_6 : 
   - successeur de Charles IV
+indice_5 : 
+  - première maison royale des Valois
+indice_6 : 
+  - Bataille de Crécy
 questions:
  - Quel Roi de la dynastie des Valois a dit   "qui m'aime me suive ?"
 culture_g_score: 64
 culture_g_justification: "Roi de France utile pour la succession capétienne, Crécy, la guerre de Cent Ans et la Grande Peste, sans être une figure très célèbre."
+revue_claude: 2026-12-25
 ---
 ![Image de Philippe VI](https://upload.wikimedia.org/wikipedia/commons/9/93/Phil6france.jpg)
 

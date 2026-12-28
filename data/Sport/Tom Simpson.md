@@ -20,8 +20,12 @@ indice_6 :
   - Team Sky
 questions:
  - En 1965, deux ans avant de trouver la mort à la suite d'une défaillance sur le Ventoux, est sacré champion du Tour ?
+nationalite:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Sa mort au mont Ventoux constitue un classique du cyclisme, mais limite principalement le sujet à quelques repères sportifs et historiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Tom Simpson](https://upload.wikimedia.org/wikipedia/commons/c/ca/Tom_Simpson_c1966.jpg)
 
@@ -29,9 +33,7 @@ culture_g_justification: "Sa mort au mont Ventoux constitue un classique du cycl
 
 Quel cycliste britannique est décédé lors de l'ascension du [[Mont Ventoux]] pendant le [[Tour de France]] de [[1967]] ?
 
-Quel athlète a remporté la médaille de bronze en [[course sur route]] aux [[Jeux Olympiques]] de [[1960]] à Rome ?
-
-Quel sportif est le premier Britannique à être devenu champion du monde de [[cyclisme sur route]] en [[1965]] ?
+Quel cycliste, champion du monde sur route en 1965, est le premier Britannique à porter le maillot jaune ?
 
 ###### Description
 

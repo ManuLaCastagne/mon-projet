@@ -14,15 +14,12 @@ indice_5 :
   - Pluvian fluviatile
 indice_6 : 
   - Protégé par les crocodiles
+revue_claude: 2026-12-27
 ---
 
 ![Image de Pluvian](https://upload.wikimedia.org/wikipedia/commons/3/3f/Pristimantis_pluvian_%2810.1371-journal.pone.0229971%29_Figure_5_%28cropped%29.tiff)
 
 ###### Questions
-
-Quel oiseau, connu pour sa relation symbiotique avec le [[crocodile]], est aussi appelé "oiseaux pique-bœufs"?
-
-Quel est le nom de l'oiseau souvent accompagné du nom de [[Guano]] et qui est parfois désigné par le surnom de "docteur des crocodiles"?
 
 Quel petit échassier africain est célèbre pour entrer dans la gueule des [[crocodiles]] pour y enlever les débris alimentaires?
 

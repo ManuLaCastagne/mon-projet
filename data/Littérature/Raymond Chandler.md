@@ -22,6 +22,11 @@ indice_6 :
   - L.A. Confidential
 questions:
  - Quel écrivain américain a créé le personnage appelé Philip Marlowe, qu'il a notamment mis en scène...
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure essentielle du roman noir américain, facilement exploitable grâce à Philip Marlowe, The Big Sleep et l’esthétique hard-boiled."
 revue_claude: 2026-12-20

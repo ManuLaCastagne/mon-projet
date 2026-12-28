@@ -20,6 +20,11 @@ indice_6 :
   - Simple dames
 questions:
  - En 2013, quelle joueuse de tennis remporte le tournoi de Wimbledon?
+nationalite:
+  - "France"
+metier:
+  - "joueuse de tennis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Joueuse française connue grâce à Wimbledon 2013 et à sa retraite précoce, mais son importance reste principalement tennistique."
 ---

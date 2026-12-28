@@ -11,29 +11,37 @@ fin:
 indice_1 : 
   - Film de Gustave Kervern et Benoît Delépine
 indice_2 : 
+  - "Prix spécial à la Berlinale"
+indice_2_archive_cm102:
   - 2020
 indice_3 : 
   - satire des géants du numérique
 indice_4 : 
-  - comédie
+  - "Blanche Gardin et Denis Podalydès"
+indice_4_archive_cm102:
+  - "comédie"
 indice_5 : 
   - trois protagonistes en lutte
 indice_6 : 
   - addiction aux réseaux sociaux
 questions:
  - En 2020, dans quel film de Benoît Delépine et Gustave Kervern, avec Blanche Gardin, des voisins partent-ils en guerre contre les géants d'Internet?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Comédie satirique française pertinente sur le numérique, mais trop récente et relativement peu connue pour être prioritaire."
+revue_claude: 2026-12-27
 ---
-![Image de Effacer l'historique](https://upload.wikimedia.org/wikipedia/commons/7/79/Del%26Undel_vs._RevDel-_RevDelete_History.png)
+![[Pasted image 20261227161247.png]]
 
 ###### Questions
 
-Quel film, co-réalisé par [[Benoît Delépine]] et [[Gustave Kervern]] en 2020, traite des déboires contemporains liés à la technologie et à la vie numérique ?
+Dans quel film de [[Benoît Delépine]] et [[Gustave Kervern]], sorti en 2020, trois voisins d'un lotissement des Hauts-de-France partent-ils en guerre contre les géants d'internet ?
 
-Dans quel film trois voisins décident-ils de lutter contre l'intrusion de la technologie dans leur vie privée avec une approche hilarante et satirique, projet présenté au [[Festival de Berlin]] en 2020 ?
+Quel film avec [[Blanche Gardin]], [[Denis Podalydès]] et [[Corinne Masiero]] reçoit à la [[Berlinale 2020]] un Ours d'argent spécial pour le 70e anniversaire du festival ?
 
-Quel film, dont le titre évoque une action informatique, a remporté le [[Prix du public]] à l'[[Alpe d'Huez]] en 2020 et critique la société moderne à travers des personnages hauts en couleur et excentriques ?
+Dans quel film de 2020 le [[Louvre-Lens]] sert-il de décor aux scènes censées se dérouler dans un centre de données ?
 
 ###### Description
 

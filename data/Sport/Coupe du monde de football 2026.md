@@ -25,7 +25,7 @@ culture_g_score: 85
 culture_g_justification: "Événement sportif le plus suivi de 2026 : vainqueur, pays hôtes et meilleur buteur sont des classiques des jeux télévisés."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-21
+revue_claude: 2026-12-26
 ---
 
 ###### Questions

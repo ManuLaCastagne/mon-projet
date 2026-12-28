@@ -9,33 +9,35 @@ tags:
   - Hambourg
   - Allemagne
   - Aucun
-
-indice_1 : 
+indice_1:
   - Elbe
-indice_2 : 
+indice_2:
   - port majeur
-indice_3 : 
+indice_3:
   - Speicherstadt
-indice_4 : 
+indice_4:
   - Hanse
-indice_5 : 
+indice_5:
   - Alster
-indice_6 : 
+indice_6:
   - Reeperbahn
-questions:
- - Quelle grande ville allemande est surnommée la reine de la Hanse ?
+pays:
+  - Allemagne
+identite: a_verifier
 culture_g_score: 80
-culture_g_justification: "Métropole allemande majeure, rentable pour son port, l’Elbe, la Hanse, l’histoire contemporaine et son architecture culturelle."
-revue_claude: 2026-12-07
+culture_g_justification: Métropole allemande majeure, rentable pour son port, l’Elbe, la Hanse, l’histoire contemporaine et son architecture culturelle.
+revue_claude: 2026-12-28
 ---
 ![Image de Hambourg](https://upload.wikimedia.org/wikipedia/commons/5/54/Landungsbr%C3%BCcken_Hamburg.jpg)
 
 ![[Carte_Hambourg.png]]
 ###### Questions
 
-Quelle ville allemande est surnommée la "porte du monde" en raison de son port, le troisième plus grand en Europe, ayant favorisé les échanges depuis le XIIe siècle ?
+Quelle ville allemande conclut en 1241 avec [[Lübeck]] le traité de coopération commerciale regardé comme l'acte fondateur de la [[Hanse]] ?
 
-Dans quelle ville allemande la célèbre salle de concert [[Elbphilharmonie]], reconnaissable par sa structure en forme de vagues, a-t-elle ouvert ses portes au public en 2017 ?
+Quelle ville allemande possède le premier port du pays, troisième d'Europe pour les marchandises derrière [[Rotterdam]] et [[Anvers]] ?
+
+Dans quelle ville allemande la salle de concert de l'[[Elbphilharmonie]], aux toits en forme de vagues, ouvre-t-elle au public en 2017 ?
 
 ###### Description
 
@@ -46,7 +48,3 @@ Elle abrite également le [[Lac de l'Alster]], un plan d'eau artificiel en plein
 Un fait étonnant est que [[Hambourg]] est souvent appelée la "Venise du Nord" avec plus de 2 300 ponts, ce qui en fait la ville avec le plus de ponts en [[Europe]], surclassant [[Amsterdam]] et [[Venise]].
 
 Fondée en [[808]] par [[Charlemagne]], la ville a une longue histoire commerciale florissante, notamment en tant que membre de la ligue hanséatique.
-
-###### Archives questions
-
-Dans quelle ville d'[[Allemagne]] s'est tenue l'[[Exposition Universelle de 1863]], marquant la première participation officielle des [[États-Unis]] avec un pavillon dédié ? <!-- cm003 archivée 2026-11-23 -->

@@ -43,9 +43,3 @@ Bien qu'il soit célèbre pour sa rivalité avec le [[Real Madrid]], l'Atletico 
 Un fait peu connu est que l'Atletico a établi le record du plus grand nombre de finales perdues en Ligue des Champions sans jamais avoir remporté le trophée, avec trois finales perdues en 1974, 2014 et 2016. 
 
 Le club évoluait autrefois au mythique stade Vicente Calderón avant de déménager en 2017 au [[Wanda Metropolitano]], qui est situé dans la partie est de Madrid.
-
-###### Archives questions
-
-Quel club de football a été fondé en [[1903]] par trois étudiants basques vivant à [[Madrid]], pour être une filiale de l'[[Athletic Club de Bilbao]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel club a remporté la [[Ligue Europa]] en [[2010]], [[2012]] et [[2018]], devenant l'une des équipes les plus performantes de la compétition au 21e siècle ? <!-- cm003 remplacée 2026-11-23 -->

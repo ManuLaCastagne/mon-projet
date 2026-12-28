@@ -14,15 +14,12 @@ indice_5 :
   - Translucide
 indice_6 : 
   - Clivage parfait
+revue_claude: 2026-12-27
 ---
 
 ![Image de Spathique](https://upload.wikimedia.org/wikipedia/commons/f/fc/Stilbite-Ca-pb34a.jpg)
 
 ###### Questions
-
-Quel est le nom du minéral qui est souvent associé à la composition de la [[calcite]] et de la [[dolomite]] utilisée en gemmologie ?
-
-Comment appelle-t-on une sorte de minéral qui tire son nom d'un mot allemand signifiant "pointe de lame" et est souvent retrouvé sous forme de cristaux allongés ?
 
 ###### Description
 

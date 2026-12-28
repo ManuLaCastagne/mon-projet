@@ -21,6 +21,12 @@ indice_5 :
 indice_6 : 
   - écrivain français
 questions:
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grand romancier du XIXe siècle, associé au Rouge et le Noir, à La Chartreuse de Parme et au syndrome portant son nom."
 questions_tv_archivees:
@@ -48,11 +54,3 @@ Auteur du célèbre roman [[Le Rouge et le Noir]], publié en 1830, il est égal
 Un fait étonnant à propos de [[Stendhal]] est qu'il souffrait de ce que l'on appelle aujourd'hui le "syndrome de Stendhal", un état de trouble dépressif temporaire en réaction à l'excès de beauté artistique, qu'il a décrit lors de sa visite à [[Florence (ville)]] en 1817.
 
 Il décède à [[Paris]] en 1842, laissant derrière lui un héritage littéraire qui continue d'inspirer les lecteurs et les écrivains du monde entier.
-
-###### Archives questions
-
-Quel auteur a souffert du syndrome qui porte désormais son nom, le [[syndrome de Stendhal]], après avoir ressenti une émotion intense lors de sa visite de [[Florence (ville)]] en 1817 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain français, connu pour son roman [[Le Rouge et le Noir]] en 1830, est véritablement nommé [[Marie-Henri Beyle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain du XIXe siècle, célèbre pour son introspection psychologique, a subi un échec cuisant avec son roman [[Lamiel]], publié à titre posthume en 1889 ? <!-- cm003 remplacée 2026-11-23 -->

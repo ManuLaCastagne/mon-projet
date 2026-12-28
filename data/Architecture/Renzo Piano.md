@@ -21,6 +21,12 @@ indice_5:
   - utilisation de la lumière naturelle
 indice_6:
   - influence italienne
+nationalite:
+  - "Italie"
+  - "France"
+metier:
+  - "architecte"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Architecte contemporain très identifiable par le Centre Pompidou, The Shard, le Pritzker et de nombreux projets internationaux."
 ---

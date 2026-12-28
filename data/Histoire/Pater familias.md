@@ -7,31 +7,26 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Rome antique
+  - responsabilités familiales
 indice_2 : 
-  - autorité paternelle
-indice_3 : 
-  - chef de la famille
-indice_4 : 
   - pouvoir absolu
+indice_3 : 
+  - autorité paternelle
+indice_4 : 
+  - chef de la famille
 indice_5 : 
   - droit romain
 indice_6 : 
-  - responsabilités familiales
+  - Rome antique
 questions:
  - Dans la Rome antique, quelle expression latine désignait le père de famille qui avait toute autorité...
 culture_g_score: 60
 culture_g_justification: "Notion classique de la société romaine, utile pour le droit, la famille et l’Antiquité, avec toutefois des possibilités d’interrogation limitées."
+revue_claude: 2026-12-26
 ---
 ![Image de Pater familias](https://upload.wikimedia.org/wikipedia/commons/6/6a/The_Pater_Familias_-_Vanderbilt_Fine_Arts_Gallery_-_1979.0858P.tif)
 
 ###### Questions
-
-Quel est le terme utilisé dans la [[Rome antique]] pour désigner le chef de famille qui avait autorité légale et morale sur la maison, en place notamment à partir de [[753 av. J.-C.]] ?
-
-Quel titre portait celui qui possédait le pouvoir de vie et de mort sur les membres de sa famille sous la [[Rome républicaine]], un concept légal aboli tardivement à partir du [[IIIe siècle]] après [[Jésus]] ?
-
-Sous l'[[Empire romain]], quel était le statut juridique du père de famille qui avait la responsabilité d'assurer la continuité de la lignée familiale, une pratique qui s'est développée dès l'an [[1]] jusqu'au déclin de l'empire ?
 
 ###### Description
 

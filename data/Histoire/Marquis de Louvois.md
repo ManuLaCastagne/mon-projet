@@ -7,21 +7,22 @@ tags:
 debut: 1641
 fin: 1691
 indice_1 : 
-  - Ministre de la Guerre de Louis XIV
-indice_2 : 
   - Successeur de Colbert
+indice_2 : 
+  - Politique militaire centralisée
 indice_3 : 
   - Construction des Invalides
 indice_4 : 
-  - Politique militaire centralisée
-indice_5 : 
   - Révocation de l'Édit de Nantes
+indice_5 : 
+  - Ministre de la Guerre de Louis XIV
 indice_6 : 
   - Création des manufactures royales
 questions:
  - A quel ministre de Louis XIV, organisateur de l'armée française, associe-t-on les dragonnades?
 culture_g_score: 64
 culture_g_justification: "Ministre essentiel de la centralisation militaire de Louis XIV, mais moins connu et transversal que le roi lui-même."
+revue_claude: 2026-12-25
 ---
 ![Image de Marquis de Louvois](https://upload.wikimedia.org/wikipedia/commons/b/b9/Portrait_of_Fran%C3%A7ois-Michel_le_Tellier%2C_Marquis_de_Louvois_%281641%E2%80%931691%29%2C_by_After_Jacob_Ferdinand_Voet_-_Ch%C3%A2teau_de_Versailles.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Ministre essentiel de la centralisation militaire de L
 Quel ministre de la Guerre sous le règne de [[Louis XIV]] a contribué à la modernisation de l'armée française à la fin du XVIIe siècle, notamment en 1677 ?
 
 Quel personnage historique est connu pour avoir supervisé les dragonnades de 1681, une série de persécutions contre les [[protestants]] en France ?
-
-Qui a été nommé secrétaire d'État à la Guerre en 1668 et a joué un rôle clé dans la centralisation de l'administration militaire de la France ?
 
 ###### Description
 

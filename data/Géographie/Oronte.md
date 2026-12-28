@@ -24,6 +24,11 @@ indice_6 :
   - Antioche
 questions:
  - Quel fleuve du Proche-Orient nait au Liban dans la Bekaa, au nord du seuil de Baalbek, et se jette dans la Méditerranée en arrosant Antakya ?
+pays:
+  - "Syrie"
+  - "Liban"
+  - "Turquie"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Fleuve historique du Proche-Orient, utile pour quelques questions régionales mais rarement central dans les quiz généralistes."
 revue_claude: 2026-12-19
@@ -48,9 +53,3 @@ Son cours fait environ 571 km de long, et il prend sa source dans la plaine de l
 Un fait étonnant à propos de l'Oronte est qu'il s'appelait initialement le [[Drakon]] dans l'Antiquité, un nom qui signifie "serpent", en raison de son parcours sinueux à travers les paysages. 
 
 En 2014, un projet de coopération entre la Turquie et la Syrie a été lancé pour restaurer les écosystèmes riverains des deux côtés de la frontière, soulignant ainsi l'importance environnementale du fleuve pour les deux nations.
-
-###### Archives questions
-
-Quel cours d'eau, qui prend sa source au sein des montagnes du [[Liban]] en [[Syrie]], a été un enjeu stratégique durant la Guerre des [[Six Jours]] en 1967 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fleuve, long de 571 kilomètres et traversant les pays du [[Liban]], de la [[Syrie]] et de la [[Turquie]], s'appelait autrefois le [[Drakon]] dans l'antiquité gréco-romaine ? <!-- cm003 remplacée 2026-11-23 -->

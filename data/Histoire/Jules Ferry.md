@@ -7,28 +7,34 @@ tags:
 debut: 1832
 fin: 1893
 indice_1 : 
-  - Ministre de l'Instruction publique
+  - république opportuniste
 indice_2 : 
-  - lois scolaires de 1881-1882
+  - promoteur du colonialisme
 indice_3 : 
-  - école gratuite et obligatoire
+  - Ministre de l'Instruction publique
 indice_4 : 
   - laïcité à l'école
 indice_5 : 
-  - république opportuniste
+  - école gratuite et obligatoire
 indice_6 : 
-  - promoteur du colonialisme
+  - lois scolaires de 1881-1882
 questions:
  - Lors du siège de Paris, en 1870, quel maire de la capitale, chargé de son ravitaillement, s'est rendu impopulaire en imposant des restrictions alimentaires?
  - Dans le testament de quel homme politique français, mort en 1893, trouve-t-on pour la 1re fois l'expression "la ligne bleue des Vosges"?
+nationalite:
+  - "France"
+metier:
+  - "personnalité politique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Jules Ferry est une référence récurrente sur l’école républicaine, la laïcité, la Troisième République et la colonisation française."
+revue_claude: 2026-12-24
 ---
 ![Image de Jules Ferry](https://upload.wikimedia.org/wikipedia/commons/c/c5/Jules_Ferry_signature.jpg)
 
 ###### Questions
 
-Dans quelle personnalité politique française, né en [[1832]] et mort en [[1893]], était un fervent défenseur de l'expansion coloniale de la France sous la [[Troisième République]] ?
+Quel homme politique français, né en [[1832]] et mort en [[1893]], fut un fervent défenseur de l'expansion coloniale sous la [[Troisième République]] ?
 
 Quel ministre de l'Instruction publique a été responsable de l'introduction de l'école primaire gratuite, obligatoire et laïque en [[1881]] et [[1882]] en France ?
 

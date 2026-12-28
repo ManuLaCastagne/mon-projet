@@ -15,8 +15,10 @@ indice_6:
   - Utilisée en médecine traditionnelle pour traiter la toux et les infections respiratoires
 culture_g_score: 52
 culture_g_justification: "Plante carnivore assez mémorable, offrant des liens avec la botanique et l'écologie, mais peu fréquente hors de ces thèmes."
+revue_claude: 2026-12-28
 ---
-![Image de Droséra](https://upload.wikimedia.org/wikipedia/commons/0/06/Drosera_rotundifolia_leaf1.jpg)
+![Image de Droséra](https://upload.wikimedia.org/wikipedia/commons/c/c3/Drosera_spatulata_KansaiHabit.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/06/Drosera_rotundifolia_leaf1.jpg -->
 
 ###### Questions
 

@@ -38,11 +38,3 @@ Un fait étonnant à propos de ce majestueux animal est qu'il peut sauter jusqu'
 Depuis 1986, la [[Panthère des neiges]] est classée sur la liste des espèces menacées de l'[[Union Internationale pour la Conservation de la Nature]].
 
 L'animal est connu pour son incroyable capacité à survivre dans des conditions extrêmes, vivant à des altitudes allant de 3 000 à 4 500 mètres, et peut même atteindre 5 800 mètres dans certaines zones de l'[[Himalaya]].
-
-###### Archives questions
-
-Dans quel livre publié en [[1971]] par [[Peter Matthiessen]] peut-on suivre une quête spirituelle et l'observation d'un animal majestueux connu pour sa discrétion en [[Himalaya]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel félin, connu pour être le sujet principal du programme de conservation "[[Global Snow Leopard & Ecosystem Protection Program]]" lancé en [[2013]], est reconnu pour vivre dans les régions montagneuses d'[[Asie centrale]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal rare, symbolisant la beauté cachée et l'élusivité, est devenu le centre d'intérêt d'un célèbre documentaire de [[David Attenborough]] diffusé pour la première fois en [[2016]]? <!-- cm003 remplacée 2026-11-23 -->

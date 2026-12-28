@@ -7,21 +7,26 @@ tags:
 debut: 1931
 fin: 2022
 indice_1 : 
-  - perestroïka
-indice_2 : 
-  - glasnost
-indice_3 : 
-  - dernier dirigeant de l'URSS
-indice_4 : 
-  - Prix Nobel de la paix 1990
-indice_5 : 
   - chute du mur de Berlin
-indice_6 : 
+indice_2 : 
+  - Prix Nobel de la paix 1990
+indice_3 : 
   - fin de la Guerre Froide
+indice_4 : 
+  - dernier dirigeant de l'URSS
+indice_5 : 
+  - glasnost
+indice_6 : 
+  - perestroïka
 questions:
  - En 1991, quel dirigeant soviétique a reçu les membres du groupe Scorpions au Kremlin ?
+nationalite:
+  - "Union soviétique"
+  - "Russie"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Dernier dirigeant soviétique, central pour la perestroïka, la glasnost et la fin de la guerre froide, avec de nombreux angles de questions."
+revue_claude: 2026-12-24
 ---
 
 ![Image de Mikhaïl Gorbatchev](https://upload.wikimedia.org/wikipedia/commons/2/28/Mikha%C3%AFl_Gorbatchev_place_de_la_Bastille_1985.tif)
@@ -32,7 +37,7 @@ Quel dirigeant soviétique a reçu le prix Nobel de la paix en [[1990]] pour ses
 
 Quel homme politique a introduit les réformes de [[glasnost]] et [[perestroïka]] en [[1985]] pour moderniser l'[[Union soviétique]] ? <!-- score: 2 -->
 
-Quel dernier dirigeant de l'[[URSS]] a assisté à la chute du [[mur de Berlin]] en [[Culture générale/1989]] ?
+Quel dernier dirigeant de l'[[URSS]] a assisté à la chute du [[mur de Berlin]] en [[1989]] ?
 
 ###### Description
 

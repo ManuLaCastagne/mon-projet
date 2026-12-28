@@ -20,12 +20,13 @@ questions:
  - Lors de son mariage avec Thétis, à quel roi Poséidon offre-t-il 2 chevaux immortels, nommés Balios et Xanthos?
 culture_g_score: 64
 culture_g_justification: "Père d’Achille et participant à l’expédition des Argonautes, Pélée est significatif mais moins fréquent et moins transversal que son fils."
+revue_claude: 2026-12-27
 ---
 ![Image de Pélée](https://upload.wikimedia.org/wikipedia/commons/5/54/Wedding_of_Thetis_et_Pel%C3%A9e_1689_Illustration.jpg)
 
 ###### Questions
 
-Quel roi de [[Phthie]], père d'[[Achille]], a épousé la nymphe marine [[Thétys]], selon la [[mythologie grecque]] et a découvert qu'il devait éviter de tuer ses proches à la suite d'une prophétie donnée par l'oracle de [[Delphes]] ? <!-- score: 5 -->
+Quel roi de Phthie, père d'Achille, épousa la néréide Thétis ?
 ###### Description
 
 [[Pélée]], roi des Myrmidons en [[Thessalie]], est une figure centrale de la [[mythologie grecque]], notamment en tant que père d'[[Achille]], conçu avec la nymphe [[Thétis]]. 

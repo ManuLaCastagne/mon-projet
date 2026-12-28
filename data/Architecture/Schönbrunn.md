@@ -26,6 +26,7 @@ questions:
   - Près de Vienne, quelle résidence d'été des Habsbourg abrite dans son parc la fontaine de Neptune ?
 culture_g_score: 80
 culture_g_justification: "Palais impérial viennois très classique des quiz, ouvrant sur les Habsbourg, Marie-Thérèse, le baroque, Vienne et le Congrès de Vienne."
+revue_claude: 2026-12-27
 ---
 ![Image de Schönbrunn](https://upload.wikimedia.org/wikipedia/commons/1/1b/Palacio_de_Sch%C3%B6nbrunn%2C_Viena%2C_Austria%2C_2020-02-02%2C_DD_10.jpg)
 
@@ -36,8 +37,6 @@ culture_g_justification: "Palais impérial viennois très classique des quiz, ou
 Quel palais autrichien, célèbre pour ses magnifiques jardins baroques, est devenu un site du patrimoine mondial de l'[[UNESCO]] en 1996 ?
 
 Quel ancien pavillon de chasse impérial, situé à [[Vienne]], a été transformé en résidence d'été sous l'impératrice [[Marie-Thérèse]] à partir de 1743 ?
-
-Quel lieu a accueilli le célèbre [[Congrès de Vienne]] en 1814-1815, marquant un tournant diplomatique majeur dans l'histoire de l'Europe ?
 
 ###### Description
 

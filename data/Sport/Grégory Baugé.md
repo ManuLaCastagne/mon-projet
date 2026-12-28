@@ -18,8 +18,12 @@ indice_5:
   - Équipe de France
 indice_6:
   - Médaille d'or
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: Champion français important du sprint sur piste, mais principalement mobilisé dans des questions spécialisées sur le cyclisme et ses palmarès.
+revue_claude: 2026-12-27
 ---
 ![Image de Grégory Baugé](https://upload.wikimedia.org/wikipedia/commons/b/ba/Gr%C3%A9gory_Baug%C3%A9.jpg)
 
@@ -27,7 +31,7 @@ culture_g_justification: Champion français important du sprint sur piste, mais 
 
 Quel cycliste français a remporté le championnat du monde de [[cyclisme sur piste]] en [[sprint individuel]] en [[2015]] ?
 
-Quel sportif a été sept fois champion du monde avec l'équipe de [[France de cyclisme sur piste]] dans la discipline de la [[vitesse par équipes]] entre [[2006]] et [[2015]] ?
+Quel pistard a été champion du monde de vitesse par équipes de 2006 à 2009, puis en 2015 ?
 
 ###### Description
 

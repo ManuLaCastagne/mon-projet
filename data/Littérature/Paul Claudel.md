@@ -22,6 +22,12 @@ indice_6 :
   - Diplomate et écrivain du XIXe et XXe siècle
 questions:
  - Le bonheur n'est pas le but, mais le moyen de la vie" dans "Le soulier de satin" ?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Auteur, dramaturge, diplomate et académicien, souvent relié à Camille Claudel, au catholicisme et au théâtre français."
 revue_claude: 2026-12-04
@@ -45,7 +51,3 @@ Frère de la célèbre sculptrice [[Camille Claudel]], il est surtout reconnu po
 Fait étonnant, passionné et influencé par les voyages, [[Paul Claudel]] a été nommé ambassadeur de France au [[Japon]] en 1921, ce qui a profondément influencé son œuvre par l’esthétique et la philosophie orientales. 
 
 Claudel, fervent catholique, s'est converti à l'âge de 18 ans lors d'une célèbre révélation à [[Notre-Dame de Paris]], événement central de sa vie.
-
-###### Archives questions
-
-Quel poète et dramaturge français, nommé ambassadeur de France au Japon en 1921, est également le frère de la célèbre sculptrice [[Camille Claudel]] ? <!-- cm003 remplacée 2026-11-23 -->

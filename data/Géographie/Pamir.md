@@ -24,6 +24,11 @@ indice_6 :
   - Climat extrême et glacial
 questions:
  - On cherche ce massif montagneux partagé entre le Tadjikistan et la Chine...
+pays:
+  - "Tadjikistan"
+  - "Afghanistan"
+  - "Pakistan"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Région montagneuse importante pour la géographie de l’Asie centrale et le « toit du monde », mais peu fréquente comme réponse précise."
 revue_claude: 2026-12-09
@@ -47,11 +52,3 @@ Souvent surnommées le "toit du monde," ces montagnes comprennent plusieurs des 
 En 1928, une expédition germano-soviétique a découvert que la région abrite la plus grande glace fossilisée au monde, vieille de plus de 10 000 ans. 
 
 Étonnamment, le [[Pamir]] est aussi l'une des zones séismiques les plus actives du globe, avec des tremblements de terre notables enregistrés dès 1885.
-
-###### Archives questions
-
-Quel est le nom du [[plateau]] situé à la jonction de plusieurs importantes chaînes de [[montagnes]] d'[[Asie centrale]], souvent considéré comme le "Toit du monde" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la région montagneuse d'[[Asie]] où furent conduites des explorations par l'[[Empire britannique]] à la fin du [[19e siècle]], notamment par [[George Nathaniel Curzon]] en 1896 ? <!-- score: 3 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de la région qui abrite le nœud orographique central reliée aux systèmes des [[Himalaya]], du [[Karakoram]], et du [[Kunlun]], célèbre pour ses conditions climatiques extrêmes et ses altitudes élevées ? <!-- cm003 remplacée 2026-11-23 -->

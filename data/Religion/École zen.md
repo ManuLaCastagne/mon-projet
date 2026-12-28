@@ -22,6 +22,7 @@ questions:
  - Quelle importante école bouddhiste introduite dès le 12e au Japon...
 culture_g_score: 60
 culture_g_justification: "Courant bouddhique assez connu, surtout interrogé à travers le zazen, le Japon, le chan et quelques figures fondatrices."
+revue_claude: 2026-12-27
 ---
 ![Image de École zen](https://upload.wikimedia.org/wikipedia/commons/3/3a/Obaku_monks_and_priests.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Courant bouddhique assez connu, surtout interrogé à 
 
 Quel courant de [[bouddhisme]] a été introduit au [[Japon]] au 12ème siècle grâce au moine [[Eisai]] ?
 
-Quel type d'établissement spirituel promeut la pratique de la [[méditation assise]] appelée [[zazen]] ?
+Comment appelle-t-on chacune des lignées du bouddhisme zen, comme le Rinzai ou le Sōtō ?
 
 Dans quelle institution les enseignements du [[moine Bodhidharma]] ont-ils été transmis depuis son arrivée en [[Chine]] en 527 ?
 

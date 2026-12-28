@@ -20,6 +20,12 @@ indice_5 :
   - Oscar du meilleur réalisateur
 indice_6 : 
   - Novecento
+nationalite:
+  - "Italie"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cinéaste italien important, relié à plusieurs œuvres célèbres, aux Oscars, au cinéma d'auteur et à la controverse."
 revue_claude: 2026-12-14
@@ -43,9 +49,3 @@ Il est acclamé pour son film "Le Dernier Empereur", qui a remporté neuf [[Osca
 Un fait étonnant à propos de Bertolucci est qu'il est devenu le premier réalisateur non-américain à remporter l'Oscar du meilleur réalisateur pour un film américain. 
 
 Parmi ses autres œuvres marquantes figurent [[Le Conformiste]] (1970) et [[Dernier Tango à Paris]] (1972), ce dernier ayant suscité de vives controverses et débats internationaux.
-
-###### Archives questions
-
-Quel réalisateur italien est connu pour le film controversé [[Le Dernier Tango à Paris]], sorti en 1972 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a remporté l'[[Oscar]] du meilleur réalisateur en 1988 pour son film "[[Le Dernier Empereur]]" ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

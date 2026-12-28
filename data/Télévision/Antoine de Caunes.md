@@ -18,6 +18,12 @@ indice_5 :
   - humour
 indice_6 : 
   - Les Guignols de l'info
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Animateur emblématique de Canal+, exploitable via plusieurs émissions, la radio, le cinéma et la culture télévisuelle française."
 ---

@@ -18,12 +18,13 @@ indice_6:
   - enchantements
 culture_g_score: 80
 culture_g_justification: "Figure majeure du cycle arthurien, associée à Merlin, Avalon, Arthur et aux récits de magie médiévaux."
+revue_claude: 2026-12-27
 ---
 ![Image de Fée Morgane](https://upload.wikimedia.org/wikipedia/commons/d/df/Dora_Curtis_-_Queen_Morgan_le_Fay%2C_1905.png)
 
 ###### Questions
 
-Quelle soeur et rivale du roi Arthur Apparaît dans les chansons de Merlin comme une fée bienveillante et guérisseuse ?
+Quelle demi-sœur du roi Arthur, initiée à la magie, est tour à tour sa rivale et sa guérisseuse ?
 
 Quel personnage mythologique, souvent associée à [[Avalon]], utilise ses pouvoirs magiques pour tenter de guérir [[Arthur Pendragon]] après sa dernière bataille en 537 ?
 

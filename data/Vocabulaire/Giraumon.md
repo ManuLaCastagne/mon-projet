@@ -14,6 +14,7 @@ indice_5:
   - Taiwan
 indice_6:
   - Halloween
+revue_claude: 2026-12-27
 ---
 
 ![Image de Giraumon](https://upload.wikimedia.org/wikipedia/commons/4/44/Cucurbita_2018_G1.jpg)
@@ -21,10 +22,6 @@ indice_6:
 ###### Questions
 
 Quel légume, souvent utilisé dans la cuisine antillaise, appartient à la famille des [[cucurbitacées]] et est connu pour sa forme de turban coloré ?
-
-Quel type de [[courge]], parfois appelé "[[potiron turban]]", est particulièrement apprécié pour préparer des soupes et des gratins en [[Martinique]] et en [[Guadeloupe]] ?
-
-Quel est le nom de la variété de courge qui est souvent utilisée comme décoration en raison de ses formes originales et qui est très prisée lors de la fête d'Halloween dans les [[Amériques]] ?
 
 ###### Description
 

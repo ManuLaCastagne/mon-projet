@@ -18,6 +18,9 @@ indice_5:
   - NFL
 indice_6:
   - Gisele Bündchen
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Légende du football américain, fréquemment associée aux Patriots, aux Super Bowls et à sa carrière exceptionnelle."
 verifie_cm034: "2026-11-25"

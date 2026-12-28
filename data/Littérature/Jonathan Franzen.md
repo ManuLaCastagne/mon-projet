@@ -22,6 +22,12 @@ indice_6 :
   - oeuvres traitant de la famille et de la société américaine
 questions:
  - En 2020, dans l'ouvrage "Et si on arrêtait de faire semblant?", quel écrivain américain, auteur des "Corrections", mêle récit personnel et réflexion sur la littérature et la société?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Romancier américain reconnu, mais encore relativement spécialisé dans les quiz généralistes malgré quelques œuvres célèbres."
 revue_claude: 2026-11-30
@@ -45,11 +51,3 @@ En 2010, il devient le premier écrivain vivant depuis plus de dix ans à faire 
 Un fait étonnant à propos de [[Franzen]] est sa passion aviaire : il est un fervent observateur d'oiseaux, au point qu'il a financé un programme de conservation des oiseaux en [[Amérique du Sud]]. 
 
 Malgré son succès littéraire, [[Jonathan Franzen]] a décliné l'installation d'un ordinateur connecté à Internet, préférant travailler sur une machine désuète qui n'a pas accès au réseau mondial.
-
-###### Archives questions
-
-Dans quel roman de [[Jonathan Franzen]], publié en 2001, explore-t-on les dysfonctionnements de la famille Lambert, ce qui a conduit à remporter le [[National Book Award]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, connu pour ses œuvres mêlant tensions familiales et critiques de la société américaine, a publié le roman "[[Purity]]" en 2015 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur américain, né en 1959, a refusé que son livre soit sélectionné pour le [[Oprah's Book Club]] en 2001, avant finalement d'accepter l'honneur ? <!-- cm003 remplacée 2026-11-23 -->

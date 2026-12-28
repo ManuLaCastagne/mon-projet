@@ -45,7 +45,3 @@ Le groupe est initialement composé des musiciens [[Peter Gabriel]], [[Tony Bank
 Un fait étonnant concernant [[Genesis]] est que le groupe a vendu plus de 100 millions d'albums dans le monde entier, ce qui en fait l'un des artistes musicaux les plus vendeurs de tous les temps.
 
 En 1986, leur album "[[Invisible Touch]]" a marqué l'histoire du groupe en devenant leur plus grand succès commercial, atteignant la première place des charts américains, une première pour le groupe.
-
-###### Archives questions
-
-Quel groupe britannique a vu son album intitulé [[Invisible Touch]] atteindre pour la première fois la première place des charts américains en 1986 ? <!-- cm003 remplacée 2026-11-23 -->

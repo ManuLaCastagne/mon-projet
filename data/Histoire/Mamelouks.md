@@ -7,21 +7,22 @@ tags:
 debut: 1250
 fin: 1517
 indice_1 : 
-  - Guerriers esclaves
+  - Chevaux arabes
 indice_2 : 
-  - Égypte médiévale
-indice_3 : 
-  - Saladin
-indice_4 : 
   - Sultanat
+indice_3 : 
+  - Égypte médiévale
+indice_4 : 
+  - Saladin
 indice_5 : 
   - Baibars
 indice_6 : 
-  - Chevaux arabes
+  - Guerriers esclaves
 questions:
  - A quelle milice d'élite, ayant joué un grand rôle en Égypte, appartenaient les cavaliers vaincus aux Pyramides ?
 culture_g_score: 68
 culture_g_justification: "Sujet utile pour relier esclavage militaire, Égypte, monde islamique, Mongols et expansion ottomane."
+revue_claude: 2026-12-25
 ---
 ![Image de Mamelouks](https://upload.wikimedia.org/wikipedia/commons/1/19/Carle-vernet-retraite-de-mameluck-%28engraved-by-debucourt%29.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Sujet utile pour relier esclavage militaire, Égypte, 
 
 Quel groupe militaire a renversé le [[sultanat ayyoubide]] en [[Égypte]] en [[1250]] pour établir leur propre dynastie qui a duré jusqu'en [[1517]] ?
 
-Quel corps de soldats d'élite, composé principalement d'esclaves soldats d'origine turque et caucasienne, a défendu avec succès [[Le Caire]] contre l'invasion des [[Mongols]] à la bataille d'[[Aïn Djalout]] en [[1260]] ?
+Quel corps de soldats d'élite, composé d'esclaves affranchis d'origine turque et caucasienne, arrête la progression mongole à la bataille d'Aïn Djalout en 1260 ?
 
 Quel groupe militaire a gouverné l'[[Égypte]] et le [[Levant]] avant de céder le pouvoir à l'empire [[Ottoman]] après la conquête menée par le sultan [[Selim Ier]] en [[1517]] ?
 

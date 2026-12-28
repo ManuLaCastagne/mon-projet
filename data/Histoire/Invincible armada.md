@@ -7,21 +7,22 @@ tags:
 debut: 1588
 fin: 1588
 indice_1 : 
-  - 1588
-indice_2 : 
-  - Philippe II d'Espagne
-indice_3 : 
-  - Grande-Bretagne
-indice_4 : 
-  - bataille navale
-indice_5 : 
   - vent protestant
-indice_6 : 
+indice_2 : 
+  - Grande-Bretagne
+indice_3 : 
+  - bataille navale
+indice_4 : 
   - défaite espagnole
+indice_5 : 
+  - 1588
+indice_6 : 
+  - Philippe II d'Espagne
 questions:
  - Sous quel nom connaît-on la flotte de guerre espagnole ?
 culture_g_score: 84
 culture_g_justification: "Épisode classique de l’affrontement anglo-espagnol, reliant Philippe II, Élisabeth Ire, stratégie navale et expansion maritime."
+revue_claude: 2026-12-24
 ---
 ![Image de Invincible armada](https://upload.wikimedia.org/wikipedia/commons/1/17/Invincible_Armada.jpg)
 

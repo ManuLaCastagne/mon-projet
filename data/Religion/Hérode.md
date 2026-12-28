@@ -20,16 +20,17 @@ indice_6 :
   - Bethléem
 culture_g_score: 80
 culture_g_justification: "Roi de Judée lié à Jésus, au massacre des Innocents, au Temple de Jérusalem et à la domination romaine."
+revue_claude: 2026-12-27
 ---
 ![Image de Hérode](https://upload.wikimedia.org/wikipedia/commons/1/1c/Hairan-Herodes.jpg)
 
 ###### Questions
 
-Quel roi de [[Jude]] a ordonné le massacre des Innocents, selon l'Évangile selon [[Matthieu]], en l'an 4 av. J.-C. pour éliminer toute menace à son trône ?
+Quel roi de Judée ordonna le massacre des Innocents, selon l'Évangile de Matthieu ?
 
-Quel dirigeant a reconstruit et agrandi le [[Second Temple de Jérusalem]], projet achevé en 20 av. J.-C., pour magnifier sa réputation et gagner la faveur de ses sujets ?
+Quel roi fit agrandir le Second [[Temple de Jérusalem]], à partir de 20 av. J.-C. environ ?
 
-Quel roi de [[Jude]] est connu pour son règne sous le protectorat romain, marqué par des projets architecturaux ambitieux, ayant débuté en 37 av. J.-C. ?
+Quel roi de Judée, placé sous protectorat romain, régna à partir de 37 av. J.-C. et lança de grands chantiers ?
 
 ###### Description
 

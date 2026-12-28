@@ -17,9 +17,10 @@ questions:
  - En Pologne, quel poisson d'étang pouvant atteindre 1 m de long, fait partie du menu traditionnel de Noël ?
 culture_g_score: 68
 culture_g_justification: "Poisson important pour la pêche, l’aquaculture et la culture japonaise, avec plusieurs repères facilement réutilisables."
-revue_claude: 2026-12-12
+revue_claude: 2026-12-28
 ---
-![Image de Carpe](https://upload.wikimedia.org/wikipedia/commons/f/fd/Carpe_in_2019.jpg)
+![Image de Carpe](https://upload.wikimedia.org/wikipedia/commons/4/49/Plongeur_d%27argent_Tirage_papier_FMISM_2014_-_Fresh_water_-_Nicolas_Barraqu%C3%A9_-_Aout_2014_-_Chamagnieu-carpe_koi_Cyprinus_carpio-3F1.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/fd/Carpe_in_2019.jpg -->
 
 ###### Questions
 
@@ -36,11 +37,3 @@ Originaire d'[[Eurasie]], elle est aujourd'hui présente dans le monde entier en
 Traditionnellement vénérée en [[Asie]], notamment au [[Japon]], la carpe revêt une forte symbolique de persévérance et de réussite, notamment lors des fêtes de [[Kodomo no hi]] où les "koinobori" sont hissés pour célébrer les enfants.
 
 Un fait étonnant à son sujet, souvent présenté dans les quiz, est que la carpe peut vivre jusqu'à 50 ans, voire plus, certaines atteignant même un âge canonique de 70 ans ou plus.
-
-###### Archives questions
-
-Quel poisson d'eau douce peut vivre plus de 20 ans et est souvent associé aux compétitions de pêche sportive, notamment dans de nombreux pays d'Europe depuis les [[années 1950]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel poisson est souvent considéré comme un symbole de chance et de longévité dans la culture [[japonaise]], particulièrement dans les jardins aquatiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel type de poisson a été introduit pour la première fois dans les foyers européens en tant qu'animal de compagnie au cours du [[XIXe siècle]], notamment apprécié pour ses variétés ornementales comme le [[koi]] ? <!-- cm003 remplacée 2026-11-23 -->

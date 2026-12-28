@@ -2,5 +2,7 @@
 tags:
   - France
 ---
-Question : Quelle locution familière issue de l'ancien français "[[gogue]]" signifie en abondance? 
 
+###### Questions
+
+Quelle locution familière issue de l'ancien français "[[gogue]]" signifie en abondance?

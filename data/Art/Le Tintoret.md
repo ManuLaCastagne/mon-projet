@@ -23,6 +23,11 @@ indice_6 :
   - La Dernière Cène
 questions:
  - J'ai peint de nombreuses oeuvres religieuses dont "Le Martyre de sainte Catherine" et "Le Paradis", réalisées pour le Palais des Doges. Peintre vénitien devant mon surnom à la profession de teinturier...
+nationalite:
+  - "Italie"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Peintre important de l’école vénitienne, utile pour la Renaissance, la Scuola di San Rocco et les innovations de composition et de lumière."
 revue_claude: 2026-12-01
@@ -46,11 +51,3 @@ Il est célèbre pour son utilisation dramatique de la lumière et de la perspec
 Un fait étonnant concernant [[Le Tintoret]] est qu'il a réalisé le gigantesque tableau "Le Paradis" pour le [[Palais des Doges]], mesurant environ 22 mètres de large, ce qui en fait l'une des plus grandes peintures sur toile jamais réalisées. 
 
 Une anecdote pour les amateurs de quiz : on raconte que le sage-femme surnommerait [[Le Tintoret]] “Robusti” en raison de la robustesse de sa constitution à sa naissance, influençant sa future énergie créative.
-
-###### Archives questions
-
-Quel artiste, dont le vrai nom est [[Jacopo Robusti]], est surnommé [[Le Tintoret]] en raison du métier de teinturier de son père ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre de la Renaissance, connu pour son utilisation spectaculaire et novatrice de la couleur et de la lumière, est né à [[Venise]] en 1518 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre peintre, dont l'atelier a produit la monumentale série de toiles pour la [[Scuola Grande di San Rocco]] entre 1564 et 1588, est un maître de l'école vénitienne ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

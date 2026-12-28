@@ -20,6 +20,13 @@ indice_5:
   - L'Œuvre au noir
 indice_6:
   - Mishima ou la Vision du vide
+nationalite:
+  - "France"
+  - "Belgique"
+metier:
+  - "écrivaine"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Autrice majeure du XXe siècle, particulièrement utile pour Mémoires d’Hadrien, l’Académie française et la littérature historique."
 revue_claude: 2026-12-20
@@ -43,9 +50,3 @@ Elle est notamment célèbre pour son roman historique "[[Mémoires d'Hadrien]]"
 Fait étonnant, peu de gens savent que Yourcenar a été parmi les premières à utiliser l'anagramme pour ses pseudonymes littéraires, transformant son nom de naissance Marguerite de Crayencour en un nom de plume à la sonorité plus accessible.  
 
 En plus de son impact littéraire, [[Marguerite Yourcenar]] a passé une grande partie de sa vie aux [[États-Unis]], où elle vivait avec sa compagne [[Grace Frick]] dans leur maison située sur [[Mount Desert Island]], dans le [[Maine]].
-
-###### Archives questions
-
-Quel écrivain est connu pour être la première à être entrée à l'[[Académie royale de langue et de littérature françaises de Belgique]] en 1971 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur du roman historique "[[Mémoires d'Hadrien]]", publié pour la première fois en 1951, et qui a joué un rôle clé dans la littérature du XXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

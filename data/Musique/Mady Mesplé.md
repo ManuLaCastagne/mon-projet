@@ -22,6 +22,11 @@ indice_6 :
   - années 1960-1970
 questions:
  - Quelle cantatrice française, disparue en 2020, qui a étudié le chant au conservatoire de Toulouse...
+nationalite:
+  - "France"
+metier:
+  - "lyrique"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Soprano française estimée du répertoire lyrique, mais sujet relativement spécialisé et peu transversal pour un joueur généraliste."
 revue_claude: 2026-12-19
@@ -45,11 +50,3 @@ Elle a débuté sa carrière à l'[[Opéra de Liège]] en 1953, devenant rapidem
 Un fait étonnant sur [[Mady Mesplé]] est qu'elle a détenu le record du nombre d'interprétations du rôle de [[La Fille du régiment]] de [[Donizetti]], avec plus de 230 représentations à travers le monde. 
 
 Elle a terminé sa carrière dans les années 1980, se consacrant ensuite à l'enseignement et à la transmission de son savoir aux générations futures.
-
-###### Archives questions
-
-Quel talent rare a interprété le rôle de [[Lakmé]] dans le film d'opéra de [[Delibes]] réalisé par [[Franco Zeffirelli]] en 1970 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle soprano française, née en 1931 à [[Toulouse]], a été nommée [[Chevalier de la Légion d'honneur]] en 1982 pour sa contribution à l'opéra ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanteuse d'opéra, surnommée la "Rossignol toulousain", a enregistré l'intégralité des [[Mélodies de Poulenc]] en 1976 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -18,19 +18,22 @@ indice_5:
   - musée dans le 16e arrondissement
 indice_6:
   - a voyagé en Asie
+nationalite:
+  - "France"
+metier:
+  - "industriel"
+  - "collectionneur"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Fondateur du musée Guimet, Émile Guimet est utile pour l'histoire des collections et de l'art asiatique mais demeure spécialisé."
+revue_claude: 2026-12-26
 ---
 
 ![Image de Emile Guimet ](https://upload.wikimedia.org/wikipedia/commons/c/c8/%C3%89mile_Guimet_1910.jpg)
 
 ###### Questions
 
-Quel industriel lyonnais, collectionneur d'objets d'art a donné son nom à un musée d'art asiatique transféré à Paris en 1885 ? <!-- score: 1 -->
-
-Quel industriel lyonnais a fondé en 1879 le [[musée]] portant son nom à Paris, consacré aux [[arts asiatiques]] ?
-
-Qui a conçu un [[panorama]] spectaculaire de l'[[Histoire]] des [[religions]] orientales présenté lors de l'[[Exposition universelle]] de 1878 à [[Paris]] ? <!-- score: 4 -->
+Quel industriel lyonnais donne son nom à un musée d'arts asiatiques ouvert à Lyon en 1879, puis à Paris en 1889 ?
 
 Quel voyageur du XIXe siècle a écrit en 1880 le livre "[[Promenades japonaises]]" après avoir exploré le [[Japon]] et d'autres régions d'[[Asie]] ?
 

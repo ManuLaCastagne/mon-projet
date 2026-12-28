@@ -24,6 +24,9 @@ indice_6 :
   - séismes fréquents
 questions:
  - Bordée au nord et au sud par la Turquie, sur laquelle se trouve une partie  de la ville d'Istanbul, je suis…
+pays:
+  - "Turquie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Mer intérieure stratégique de Turquie, utile pour les détroits, Istanbul et la géopolitique, mais de portée moyenne."
 revue_claude: 2026-12-18
@@ -48,9 +51,3 @@ Son importance géopolitique et économique est cruciale, car elle permet le tra
 L'un des faits étonnants est que la mer de Marmara est l'une des plus petites mers du monde, avec une superficie d'environ 11 350 km², ce qui représente à peu près la taille du [[Jamaïque]], mais elle accueille également l'archipel des [[Îles des Princes]], une destination prisée des touristes et historiquement importante depuis l'époque byzantine. 
 
 En 1999, un tremblement de terre dévastateur dans la région de [[Izmit]], le long de la côte nord de la [[Mer de Marmara]], a attiré l'attention mondiale sur la sismicité de la région, soulignant les risques pour les millions de personnes vivant autour de ses rives.
-
-###### Archives questions
-
-Quelle est la mer bordée par les deux plus grandes villes de [[Turquie]], [[Istanbul]] et [[Bursa]], et qui fut l'épicentre du tremblement de terre dévastateur en 1999 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle mer intérieure située en [[Turquie]] est la plus petite mer du monde par sa surface et a été observée pour l'accumulation inhabituelle de mucilage marin, surnommée "morve de mer", en 2021 ? <!-- cm003 remplacée 2026-11-23 -->

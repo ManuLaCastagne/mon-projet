@@ -39,9 +39,3 @@ Quel réalisateur reçoit avec [[Gustave Kervern]] un Ours d'argent spécial à 
 ###### Description
 
 [[Benoît Delépine]] est un scénariste, réalisateur et acteur français né en 1958. Il est connu pour son style satirique et absurde, en particulier à travers ses collaborations avec [[Gustave Kervern]], avec qui il a coréalisé plusieurs films notables. Leur film [[Mammuth]], sorti en 2010, a été présenté au [[Festival de Cannes]] et a valu à [[Gérard Depardieu]] une nomination au César du meilleur acteur. Un autre de leurs films, [[Le Grand Soir]], a remporté le [[Prix spécial du jury]] au Festival de Cannes en 2012, consolidant leur réputation dans le cinéma d'auteur français.
-
-###### Archives questions
-
-Quel réalisateur et scénariste français, connu pour son travail avec [[Gustave Kervern]], a co-créé la série télévisée satirique [[Groland]] en 1992 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur et réalisateur a remporté le prix spécial du jury à la [[Berlinale]] en 2016 pour le film [[Saint Amour]] ? <!-- cm003 remplacée 2026-11-23 -->

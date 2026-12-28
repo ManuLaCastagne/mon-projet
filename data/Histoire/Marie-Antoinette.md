@@ -45,13 +45,3 @@ Elle est devenue reine de France en épousant [[Louis XVI]] le 16 mai [[1770]] e
 Fait étonnant, peu connu : [[Marie-Antoinette]] était passionnée par la mode et a popularisé le style de la "[[pouf]]" avec des coiffures extravagantes, atteignant parfois jusqu'à un mètre de hauteur, qui nécessitaient des heures de préparation et de nombreux accessoires. 
 
 De nombreux mythes ont entouré sa vie, mais l'une des légendes les plus persistantes est qu'elle aurait dit "Qu'ils mangent de la brioche" à propos des paysans affamés, bien qu'il n'existe aucune preuve crédible qu'elle l'ait réellement dit.
-
-###### Archives questions
-
-Quel personnage historique, connu pour sa célèbre citation "Qu'ils mangent de la brioche", bien que sans preuve de l'avoir réellement prononcée, était [[Reine de France]] au début de la [[Révolution française]] et a été exécutée en [[1793]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a épousé le futur [[Louis XVI]] en [[1770]], devenant ainsi [[Dauphine de France]] et plus tard [[Reine de France]], avant d'être une figure controversée et souvent critiquée dans le contexte de la chute de la monarchie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de la famille [[Habsbourg-Lorraine]], née en [[1755]] à [[Vienne, Autriche]], est devenue célèbre pour sa vie fastueuse à la cour de [[Versailles]] et a joué un rôle notable dans la culture française pré-révolutionnaire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sous le règne de quelle reine de France la coiffure "[[à la Belle Poule]]" a-t-elle été créée ? <!-- cm003 remplacée 2026-11-23 -->

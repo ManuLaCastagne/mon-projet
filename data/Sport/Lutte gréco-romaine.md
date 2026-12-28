@@ -22,16 +22,15 @@ questions:
  - 1912, dans quel style de lutte Martin Clerc bat-il le Finlandais ?
 culture_g_score: 64
 culture_g_justification: "Discipline olympique ancienne et identifiable, permettant des questions sur les Jeux, les règles et l’histoire de la lutte."
+revue_claude: 2026-12-27
 ---
 ![Image de Lutte gréco-romaine](https://upload.wikimedia.org/wikipedia/commons/8/8e/Wrestling_match_in_greco-roman_at_the_University_International_Sports_Festival.jpg)
 
 ###### Questions
 
-Quel sport est réapparu aux [[Jeux Olympiques]] modernes en [[1896]] sous l'impulsion de [[Pierre de Coubertin]] ?
+Quel style de lutte figure aux premiers [[Jeux Olympiques|Jeux olympiques]] modernes en 1896, avec une seule épreuve remportée par l'Allemand [[Carl Schuhmann]] ?
      
-Quel sport est directement dérivé d'une pratique martiale très populaire dans l'[[Empire romain]] et qui a été codifié en [[Europe]] au [[XIXe siècle]] ?
-
-Quelle discipline d'origine antique fait partie intégrante des [[Jeux Olympiques]] d'été depuis leur édition de 1908 à [[Londres]], sauf pendant les jeux de [[1900]] à [[Paris]] ? <!-- score: 4 -->
+Quel style de lutte, malgré son nom évoquant l'Antiquité, se serait inspiré d'un style pratiqué en France ?
 
 ###### Description
 

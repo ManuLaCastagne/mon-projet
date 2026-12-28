@@ -17,9 +17,10 @@ indice_6:
   - géants de la mythologie grecque
 culture_g_score: 80
 culture_g_justification: "Créatures très classiques, reliées à l'Odyssée, aux forges divines et à de nombreuses représentations artistiques."
-revue_claude: 2026-12-13
+revue_claude: 2026-12-24
 ---
-![Image de Cyclopes](https://upload.wikimedia.org/wikipedia/commons/b/b4/Cyclopes_dorsalis_Gray_1865.png)
+![Image de Cyclopes](https://upload.wikimedia.org/wikipedia/commons/4/47/Polyphemus.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b4/Cyclopes_dorsalis_Gray_1865.png -->
 
 ###### Questions
 
@@ -40,9 +41,3 @@ Selon [[Hésiode]], dans sa [[Théogonie]] composée vers le VIIIe siècle av. J
 Un fait étonnant à propos des Cyclopes est leur réputation d’artisans talentueux ; en effet, dans l'[[Iliade]], [[Homère]] relate qu'ils fabriquèrent les éclairs de [[Zeus]] en échange de leur libération de l'[[Érèbe]], l’obscurité souterraine. 
 
 Cette versatilité et intelligence technique leur permet de figurer parmi les personnages mythologiques marquants, au-delà de leur apparence monstrueuse.
-
-###### Archives questions
-
-Quel peuple mythologique figure dans le poème épique "[[L'Odyssée]]" attribué à [[Homère]] qui fut écrit vers [[-800 av. J.-C.]] et qui menace [[Ulysse]] et ses hommes en les emprisonnant dans sa caverne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel être légendaire a été vaincu par [[Ulysse]], qui parvint à le tromper et à lui donner le faux nom de "[[Personne]]" pour échapper à sa vengeance, selon les récits datant de la Grèce antique ? <!-- cm003 remplacée 2026-11-23 -->

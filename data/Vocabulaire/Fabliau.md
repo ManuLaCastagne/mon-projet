@@ -14,6 +14,7 @@ indice_5 :
   - Moralité
 indice_6 : 
   - France
+revue_claude: 2026-12-27
 ---
 
 ![Image de Fabliau](https://upload.wikimedia.org/wikipedia/commons/8/87/Bern%2C_Burgerbibliothek%2C_Cod._354%2C_f._268v_%E2%80%93_Composite_Manuscript_Dits_et_fabliaux%2C_Sept_sages_de_Rome%2C_Perceval%2C_French.JPG)

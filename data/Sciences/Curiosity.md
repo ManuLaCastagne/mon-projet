@@ -22,6 +22,7 @@ questions:
  - En 2013, quel robot lancé par la NASA a démontré que le sol martien a autrefois constitué un milieu habitable pour les micro-organismes ?
 culture_g_score: 77
 culture_g_justification: "Rover martien très connu, régulièrement mobilisé dans les quiz sur l’espace, la NASA et l’exploration planétaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Curiosity](https://upload.wikimedia.org/wikipedia/commons/d/de/Curiosity_-_Robot_Geologist_and_Chemist_in_One%21.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Rover martien très connu, régulièrement mobilisé d
 Quel est le nom du rover de la [[NASA]] qui a atterri sur [[Mars]] le 6 août [[2012]] dans le cadre de la mission [[Mars Science Laboratory]] ?
 
 Quel véhicule a découvert des preuves de l'existence d'un ancien lac rempli d'eau liquide dans le cratère [[Gale]] sur [[Mars]] ?
-
-Quel rover a fêté son 3 000ème jour martien d'activité sur [[Mars]] en janvier [[2021]] ?
 
 ###### Description
 

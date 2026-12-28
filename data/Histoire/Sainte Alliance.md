@@ -7,21 +7,22 @@ tags:
 debut: 1815
 fin: 1848
 indice_1 : 
-  - 1815
-indice_2 : 
-  - congrès de Vienne
-indice_3 : 
-  - coalition monarchique
-indice_4 : 
-  - Alexandre Ier de Russie
-indice_5 : 
   - alliance anti-révolutionnaire
-indice_6 : 
+indice_2 : 
+  - coalition monarchique
+indice_3 : 
+  - Alexandre Ier de Russie
+indice_4 : 
   - Royaume de Prusse
+indice_5 : 
+  - congrès de Vienne
+indice_6 : 
+  - 1815
 questions:
  - Sous quel nom connaît-on le pacte de fraternité et d'assistance mutuelle entre les souverains de Russie, Autriche et Prusse ?
 culture_g_score: 64
 culture_g_justification: "Alliance importante de l’Europe postnapoléonienne, utile pour le Congrès de Vienne et la restauration monarchique, mais moins incontournable."
+revue_claude: 2026-12-25
 ---
 
 ![Image de Sainte Alliance](https://upload.wikimedia.org/wikipedia/commons/c/c9/Accession_de_la_France_%C3%A0_la_Sainte_Alliance%2C_novembre_1815%2C_ND4211%281%29.jpg)

@@ -24,19 +24,23 @@ indice_6 :
   - située entre Europe et Asie
 questions:
  - Quelle mer à l'est du Géographie/Caucase, plus grande étendue d'eau continentale, est bordée au sud par l'Iran ?
+pays:
+  - "Russie"
+  - "Iran"
+  - "Kazakhstan"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Étendue d'eau exceptionnelle par sa taille et son statut de lac, utile en géographie, géopolitique, économie et environnement."
+revue_claude: 2026-12-28
 ---
 ![Image de Mer Caspienne](https://upload.wikimedia.org/wikipedia/commons/8/85/Seismes._Mer_Caspienne_orientale_%28dossier_95%29_-_btv1b10870524j_%2801_of_14%29.jpg)
 
 ![[Carte_Mer Caspienne.png]]
 ###### Questions
 
-Quel est le plus grand lac salé intérieur au monde par surface, situé entre [[Europe]] et [[Asie]] ?
+Quelle étendue d'eau fermée, bordée par cinq pays entre l'Europe et l'Asie, est la plus vaste du monde ?
 
-Quelle étendue d'eau, qui a perdu environ 40 % de ses eaux depuis les années 1990, est bordée par cinq pays, dont la [[Russie]] et l'[[Iran]] ?
-
-Quelle [[mer]] est le sujet de disputes territoriales concernant ses ressources en hydrocarbures depuis la découverte d'importants gisements de pétrole en 2000 ?
+Dans quelle étendue d'eau fermée la [[Volga]] se jette-t-elle, au terme de son cours ?
 
 ###### Description
 

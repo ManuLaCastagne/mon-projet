@@ -20,6 +20,11 @@ indice_5:
   - Independence Day
 indice_6:
   - La poursuite du bonheur
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Star mondiale abondamment interrogée à travers ses films, sa carrière télévisuelle, ses récompenses et plusieurs rôles emblématiques."
 revue_claude: 2026-11-23
@@ -47,15 +52,3 @@ Avant cela, il avait déjà fait sensation avec [[Bad Boys]] en 1995, où il jou
 En 2001, sa performance magistrale dans le film biographique [[Ali]], où il incarnait le légendaire boxeur [[Mohamed Ali]], lui a valu une nomination aux Oscars. 
 
 Plus récemment, en 2022, il a remporté l'Oscar du meilleur acteur pour son rôle dans [[King Richard]], où il incarne le père des célèbres joueuses de tennis [[Serena]] et [[Venus Williams]].
-
-###### Archives questions
-
-Dans quel film de 2007 [[Will Smith]] joue-t-il le rôle du dernier survivant d'une pandémie mondiale qui transforme les humains en créatures hostiles ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a refusé le rôle principal dans le film de science-fiction emblématique de 1999, Matrix, acceptant à la place de jouer dans [[Wild Wild West]] la même année ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été révélé par une série télé se déroulant à Los Angeles dans laquelle il incarne un jeune de Philadelphie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a tourné dans de nombreux films d'action comme "[[Independence Day]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle star hollywoodienne a remporté le [[Oscar du meilleur acteur]] en 2002 pour son interprétation du légendaire boxeur [[Mohamed Ali]] dans le film biographique du même nom ? <!-- cm003 remplacée 2026-11-23 -->

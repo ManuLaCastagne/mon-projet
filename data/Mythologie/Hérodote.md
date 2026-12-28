@@ -18,6 +18,9 @@ indice_6 :
   - Influence sur l'historiographie
 questions:
  - Ainsi que l'Egypte pour rédiger mes histoires. Qui constituent le plus ancien texte complet en prose. Considéré comme le père de l'Histoire, je suis…
+metier:
+  - "historien"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Considéré comme le père de l’histoire, Hérodote est fréquent dans les questions sur l’Antiquité grecque, les guerres médiques et les peuples anciens."
 revue_claude: 2026-12-02
@@ -41,11 +44,3 @@ Il a parcouru de vastes territoires, de l'Égypte à la [[Sicile]], en passant p
 Fait étonnant : Hérodote a été l'un des premiers à noter les noms des dieux égyptiens, mais il les a souvent comparés et associés à ses propres dieux tels que [[Zeus]] à [[Amon]], cela montre sa tentative de créer des ponts entre les cultures à une époque où l'ethnocentrisme était courant. 
 
 Hérodote est décédé en [[425 av. J.-C.]], et ses travaux continuent d'être une référence incontournable pour comprendre les mythologies et les civilisations des temps anciens, marquant le début d'une historiographie qui allie rigueur et passion narrative.
-
-###### Archives questions
-
-Dans quel ouvrage d'[[Hérodote]] trouve-t-on des récits détaillés sur la géographie et la culture des [[Hyperboréens]], un peuple légendaire situé au-delà du vent du nord ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur grec, né en [[484 av. J.-C.]], est connu pour avoir intégré des éléments de mythologie dans ses récits de la [[Guerre des Grecs contre les Perses]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel historien a écrit sur les [[Phoenix]], décrivant leur mythologie dans son ouvrage vers [[450 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -23,18 +23,24 @@ indice_6 :
   - squelettes
 questions:
  - A quel peintre belge, né en 1897, dont un musée lui est consacré à Saint-Idesbald, doit-on la toile "La Robe de mariée"?
+nationalite:
+  - "Belgique"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Delvaux est un peintre surréaliste belge important, mais moins fréquent que les grandes figures du mouvement comme Dalí ou Magritte."
+revue_claude: 2026-12-23
 ---
 ![Image de Paul Delvaux](https://upload.wikimedia.org/wikipedia/commons/8/82/Monument_Paul_Delvaux.jpg)
 
 ###### Questions
 
-Quel peintre belge, associé à des thèmes tels que les trains et les femmes, a vu son œuvre influencée par le mouvement surréaliste même s'il n'a jamais été officiellement lié au groupe dans les années 1940 ?
+Quel peintre belge a en 1934 la « révélation » du surréalisme, sans jamais adhérer au mouvement ?
 
-Quel artiste a consacré une partie de sa carrière à enseigner à l'[[Académie Royale des Beaux-Arts de Bruxelles]] à partir de 1950, où il a influencé de nombreux jeunes peintres en Belgique ? <!-- score: 4 -->
+Quel peintre belge, étudiant à l'Académie royale des beaux-arts de Bruxelles de 1916 à 1920, devient membre de l'Académie royale de Belgique en 1958 ?
 
-Quel créateur a vu sa peinture "La Ville Inquiète" exposée en 1934, marquant un tournant surréaliste dans son style artistique ?
+Quel peintre belge réalise en 1941 « La Ville inquiète », grande toile de 200 × 247 cm ?
 
 ###### Description
 

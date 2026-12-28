@@ -43,9 +43,3 @@ Nommé en 1624 comme principal ministre d'État, il resta en fonction jusqu'à s
 Un fait étonnant concernant [[Richelieu]] est qu'il fut l'un des principaux mécènes des arts et de la culture, fondant en 1635 l'[[Académie française]], institution encore active aujourd'hui, dédiée à la préservation et au perfectionnement de la langue française. 
 
 Il est par ailleurs surnommé "l'Éminence rouge" en raison de la couleur de sa tenue cardinalice et de son influence politique secrète mais extrêmement puissante, un surnom qui attire souvent la curiosité lors de quiz de culture générale.
-
-###### Archives questions
-
-Quel [[cardinal]] a renforcé le pouvoir central en France au début du XVIIe siècle, notamment pendant la [[guerre de Trente Ans]] à partir de [[1618]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a inventé le [[couteau à bout rond]] alors qu'il ne supportait pas voir ses convives se curer les dents ? <!-- cm003 archivée 2026-11-23 -->

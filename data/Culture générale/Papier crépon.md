@@ -1,2 +1,5 @@
-Question : Je suis souvent vendu en rouleaux de 50 cm de large.  [[Décliné]] dans de nombreuses couleurs vives...
 
+
+###### Questions
+
+Quelle feuille fine, rugueuse et colorée, au rendu froissé, sert aux décorations et aux activités manuelles ?

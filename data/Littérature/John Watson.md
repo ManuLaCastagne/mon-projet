@@ -45,11 +45,3 @@ Cet ancien médecin militaire a servi durant la seconde guerre anglo-afghane, o�
 Un fait étonnant sur [[John Watson]] est que, dans certains récits, il mentionne avoir été marié à une certaine [[Mary Morstan]], introduite dans "The Sign of the Four" en 1890, mais il est rare que les adaptations cinématographiques s'attardent sur cet aspect de sa vie personnelle. 
 
 Dans la chronologie des récits de [[Conan Doyle]], Watson est souvent présenté comme le narrateur des aventures de [[Sherlock Holmes]], offrant ainsi un point de vue externe conditionné par son admiration et sa fidélité envers Holmes.
-
-###### Archives questions
-
-Dans quel roman publié en 1887 par [[Arthur Conan Doyle]], [[John Watson]] fait-il ses débuts en tant que narrateur et ami du célèbre détective [[Sherlock Holmes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de [[John Watson]], ancien médecin militaire, devient le colocataire d'un détective dans le célèbre récit de [[Arthur Conan Doyle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rôle joue [[John Watson]] dans la série de romans et nouvelles publiés entre 1887 et 1927 par [[Arthur Conan Doyle]] aux côtés de [[Sherlock Holmes]] ? <!-- cm003 remplacée 2026-11-23 -->

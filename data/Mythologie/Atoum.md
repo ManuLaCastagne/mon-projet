@@ -41,9 +41,3 @@ Il est typiquement représenté sous la forme d'un homme barbu portant une doubl
 Un fait étonnant peu connu est qu'[[Atoum]] était parfois associé à la boussole cardinale nord, servant ainsi de guide spirituel aux anciens Égyptiens lors de leurs voyages nocturnes à partir de l'an -2686, pendant l'[[Ancien Empire d'Égypte]]. 
 
 Selon certains récits, Atoum aurait créé les premiers dieux, [[Shou]] et [[Tefnout]], de sa propre salive, un concept singulier qui illustre la croyance égyptienne en une création à partir de soi-même.
-
-###### Archives questions
-
-Quel dieu égyptien, mentionné dans les textes des pyramides datant d'environ [[XXVe siècle av. J.-C.]], était représenté en train de se créer lui-même à partir du [[Nun]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le dieu qui, selon la [[mythologie égyptienne]], a été considéré comme l'entité divine à l'origine du premier monticule de terre émergée du chaos aquatique primordial ? <!-- cm003 remplacée 2026-11-23 -->

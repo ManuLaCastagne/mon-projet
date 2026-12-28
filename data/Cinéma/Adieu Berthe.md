@@ -23,6 +23,7 @@ indice_6:
   - Comédie
 culture_g_score: 31
 culture_g_justification: "Comédie française appréciée mais relativement confidentielle, offrant peu de repères réutilisables."
+revue_claude: 2026-12-27
 ---
 ###### Questions
 

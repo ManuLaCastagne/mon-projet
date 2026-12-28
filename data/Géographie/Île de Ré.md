@@ -24,6 +24,9 @@ indice_6 :
   - villages pittoresques
 questions:
  - Quelle île française est reliée au continent par un pont de 3 km de long ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Île touristique française fréquemment reliée à La Rochelle, à son pont, à l’ornithologie et à la pomme de terre primeur."
 revue_claude: 2026-12-18
@@ -48,9 +51,3 @@ Ce pont, qui mesure 2 926 mètres, a longtemps été le plus long de France jusq
 L'île est divisée en dix villages dont [[Saint-Martin-de-Ré]], connu pour son ensemble fortifié inscrit au patrimoine mondial de l'[[UNESCO]] depuis 2008 en tant que partie des fortifications de [[Vauban]].
 
 Un fait étonnant est que l'île abrite la [[Maison du Fier]], un centre de découverte de la nature qui met en avant la biodiversité locale, ce qui en fait un site d'intérêt majeur pour les ornithologues amateurs et professionnels.
-
-###### Archives questions
-
-Quel territoire, rendu célèbre par la culture de la [[pomme de terre]] "primeur" AOP, est une destination gastronomique populaire entre [[mars]] et [[juillet]] chaque année ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu, qui abrite l'une des plus grandes réserves naturelles d'oiseaux de France créée en 1958, attire les ornithologues sur la [[côte atlantique]] ? <!-- cm003 remplacée 2026-11-23 -->

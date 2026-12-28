@@ -38,9 +38,3 @@ Quel long métrage réunit en 1970 [[Catherine Deneuve]] et [[Jean Marais]], int
 ###### Description
 
 Le film "[[Peau d'Âne]]", réalisé par [[Jacques Demy]], est sorti en 1970 et est devenu un classique du cinéma français. Il est adapté du conte de [[Charles Perrault]] et met en vedette [[Catherine Deneuve]] dans le rôle principal, accompagnée de [[Jean Marais]] et [[Delphine Seyrig]]. La musique du film, composée par [[Michel Legrand]], a également contribué à son succès, notamment avec des chansons restées célèbres comme "Amour, Amour". Le film a été tourné principalement dans le [[Château de Chambord]], offrant un cadre enchanteur en harmonie avec l'univers féerique de [[Demy]].
-
-###### Archives questions
-
-Quel film réalisé par [[Jacques Demy]] en 1970 est célèbre pour ses costumes flamboyants créés par [[Yves Saint Laurent]] et sa bande originale composée par [[Michel Legrand]] se basant sur le conte de [[Charles Perrault]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 1970, produit avec la participation de [[Claude Berri]], peut-on retrouver une scène mémorable où le personnage principal s'enfuit avec l'aide d'une [[cape magique]] fabriquée à partir de peaux d'animaux ? <!-- cm003 archivée 2026-11-23 -->

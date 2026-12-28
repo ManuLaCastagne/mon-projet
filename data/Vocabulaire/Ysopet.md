@@ -14,13 +14,12 @@ indice_5 :
   - Morale
 indice_6 : 
   - Littérature allégorique
+revue_claude: 2026-12-27
 ---
 
 ![Image de Ysopet](https://upload.wikimedia.org/wikipedia/commons/b/b1/Ysopet-Avionnet-_%28IA_ysopetavionnet00aesorich%29.pdf)
 
 ###### Questions
-
-Comment s'intitule un recueil qui comprend des récits allégoriques visant à transmettre des leçons morales et est lié à la tradition littéraire du [[fabliau]] au [[Moyen Âge]] ?
 
 Quel terme désigne une série de fables destinées à l'éducation morale au [[XIIe siècle]], compilée par [[Marie de France]] et influencée par [[Ésope]] ?
 

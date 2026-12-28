@@ -23,12 +23,16 @@ indice_6 :
   - identité culturelle
 questions:
  - Dans les années 90, quelle artiste stéphanoise fit de son corps le matériau de son travail à travers différentes opérations de chirurgie esthétique?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Orlan est une artiste contemporaine marquante pour l'art corporel et la performance, mais demeure une référence spécialisée."
 ---
 
 
-![Image de Orlan](https://upload.wikimedia.org/wikipedia/commons/a/a8/Portrait_ORLAN.jpg)
+![Image de Orlan](https://upload.wikimedia.org/wikipedia/commons/5/59/ORLAN_par_Claude_Truong-Ngoc_2013.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a8/Portrait_ORLAN.jpg -->
 
 ###### Questions
 

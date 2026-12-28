@@ -14,6 +14,7 @@ indice_5 :
   - Éducation spirituelle
 indice_6 : 
   - Lieu de prière
+revue_claude: 2026-12-27
 ---
 
 ![Image de Zaouïa](https://upload.wikimedia.org/wikipedia/commons/e/e3/Zawiya_al-jazuli_DSCF1477.jpg)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le terme qui désigne un lieu de culte et d'enseignement dans la tradition soufie souvent associé à une confrérie et construit autour de la tombe d'un saint musulman ?
-
-Comment appelle-t-on les structures qui ont joué un rôle important dans la préservation et la transmission des savoirs islamiques traditionnels, notamment dans les régions du Maghreb et de l'Afrique de l'Ouest ?
-
-Quel mot désigne une institution religieuse islamique qui servait souvent de centre social, culturel et éducatif dans les sociétés musulmanes, célèbre dans l'histoire pour ses rôles éducatifs et spirituels ?
 
 ###### Description
 

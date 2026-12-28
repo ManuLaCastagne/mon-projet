@@ -21,6 +21,11 @@ indice_5 :
   - Rouen
 indice_6 : 
   - Plages du Débarquement
+pays:
+  - "France"
+  - "Guernesey"
+  - "Jersey"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Région incontournable grâce au Débarquement, au Mont-Saint-Michel, à l'impressionnisme, à l'histoire médiévale et au patrimoine français."
 revue_claude: 2026-12-17
@@ -44,9 +49,3 @@ Elle est composée de deux parties principales : la [[Haute-Normandie]] et la [[
 Un fait étonnant sur [[Le Havre]], l'une des grandes villes de la région, est qu'elle abrite le deuxième plus grand port de conteneurs de France, un élément clé pour le commerce européen.  
 
 En [[2012]], [[Étratat]], une des communes côtières, a été classée parmi les sites les plus visités de France grâce à ses falaises spectaculaires qui ont inspiré de nombreux artistes comme [[Claude Monet]].
-
-###### Archives questions
-
-Quelle région est célèbre pour le [[Mont-Saint-Michel]], une île avec une abbaye médiévale qui devient accessible à marée basse ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle région française l'[[Impressionnisme]] a-t-il été particulièrement influencé, surtout grâce à des artistes comme [[Claude Monet]] ? <!-- cm003 remplacée 2026-11-23 -->

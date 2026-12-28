@@ -18,6 +18,11 @@ indice_5 :
   - Louis Pasteur
 indice_6 : 
   - BCG
+nationalite:
+  - "France"
+metier:
+  - "médecin"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Médecin important par le BCG et le sérum antivenimeux, mais principalement mobilisé dans quelques questions d’histoire médicale."
 ---

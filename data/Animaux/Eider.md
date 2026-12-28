@@ -17,16 +17,13 @@ questions:
  - De quel canard marin, au nom d'origine islandaise...
 culture_g_score: 32
 culture_g_justification: "L'eider est surtout connu des amateurs d'oiseaux ou par son duvet, ce qui le rend peu fréquent dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Eider](https://upload.wikimedia.org/wikipedia/commons/7/79/Somateria_mollissima_MHNT.ZOO.2010.11.26.1.jpg)
 
 ###### Questions
 
-Quel est le canard de mer dont le duvet a été utilisé pour fabriquer les oreillers les plus luxueux depuis le [[IXe siècle]] ?
-
-Quel oiseau porte le même nom qu'un célèbre modèle de la collection de meubles [[Ikea]] introduit en [[1958]] ?
-
-Quel canard marin est connu pour sa migration en grands groupes et a des populations importantes dans les régions arctiques depuis au moins [[1858]] ? <!-- score: 4 -->
+Quel canard marin des régions arctiques fournit un duvet très recherché ?
 
 ###### Description
 

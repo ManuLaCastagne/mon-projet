@@ -43,9 +43,3 @@ Il est surtout connu pour avoir été l'architecte de la [[pyramide à degrés d
 Outre ses talents d'architecte, [[Imhotep]] était également un éminent médecin, si bien qu'il fut divinisé plusieurs siècles après sa mort et vénéré comme le dieu de la médecine et de la sagesse dans l'[[Égypte pharaonique]].
 
 Un fait étonnant et rarement mentionné est que [[Imhotep]] est l'un des rares non-pharaons de l'époque à avoir été honoré avec des statues à son effigie, un privilège généralement réservé aux rois et aux dieux.
-
-###### Archives questions
-
-Qui est l'une des figures les plus emblématiques de l'[[Égypte antique]], souvent considéré comme le premier architecte et médecin de l'histoire, ayant vécu sous le règne du pharaon [[Djéser]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel architecte célèbre de l'[[Égypte antique]] a conçu la [[pyramide à degrés de Djéser]] à [[Saqqara]] autour de [[2630 av. J.-C.]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

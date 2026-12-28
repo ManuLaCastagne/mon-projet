@@ -20,18 +20,22 @@ indice_6 :
   - Mer
 questions:
  - En mai 1989, quel navigateur français, surnommé l'Amiral qui bat le record du monde en solitaire, à bord du trimaran "Un autre regard" ?
+nationalite:
+  - "France"
+metier:
+  - "skipper"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Navigateur français médiatique et détenteur de records, pertinent pour la voile, les grandes courses et la culture radiophonique."
+revue_claude: 2026-12-27
 ---
 ![Image de Olivier de Kersauson](https://upload.wikimedia.org/wikipedia/commons/5/5a/Olivier_de_Kersauson.jpg)
 
 ###### Questions
 
-Quel célèbre navigateur français, membre de l'équipage de [[Éric Tabarly]], a remporté en 1989 le trophée [[Jules Verne]] en battant le record du tour du monde à la voile ?
+Quel navigateur bat en 1989, à bord du ''Poulain'', le record du tour du monde en solitaire ?
 
-Quel skipper, connu pour ses exploits sur multicoques et ses participations à de nombreuses courses, a été chroniqué régulièrement sur [[Europe 1]] depuis 1980 ?
-
-Quel marin breton a marqué l'histoire de la navigation en participant à la [[Coupe de l'America]] dès 1974 avec l'équipe de France ?
+Quel navigateur est le second d'[[Éric Tabarly]] de 1966 à 1974 ?
 
 ###### Description
 

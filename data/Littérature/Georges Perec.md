@@ -48,10 +48,6 @@ Un fait peu connu est que Pérec détient le record pour le plus long palindrome
 
 Il a également remporté le [[Prix Renaudot]] en 1965 avec son premier roman "Les Choses", ce qui a marqué le début de sa reconnaissance dans le monde littéraire.
 
-###### Archives questions
-
-Quel écrivain expérimental, connu pour son amour des contraintes littéraires, a publié en 1978 le roman [[La Vie mode d'emploi]], considéré comme un chef-d'œuvre du courant oulipien ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 [[Georges Perec]] est un écrivain français incontournable né à Paris en 1936, connu pour ses œuvres où le jeu avec les contraintes formelles occupe une place centrale. <!-- cm043 corrigée 2026-12-10 -->

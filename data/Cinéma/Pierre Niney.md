@@ -22,8 +22,14 @@ indice_6 :
   - Société de la Comédie-Française
 questions:
  - Acteur né le 13 mars 1989. J'ai débuté au théâtre à 11 ans avant d'entrer en 2010 à la Comédie-Française. Jouant dans le film "Les émotifs anonymes", j'obtiens mon 1er grand rôle au cinéma dans "J'aime regarder les filles" avant d'incarner Yves Saint-Laurent...
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Acteur français contemporain régulièrement associé à Yves Saint Laurent, OSS 117, la Comédie-Française et aux César."
+revue_claude: 2026-12-23
 ---
 ![Image de Pierre Niney](https://upload.wikimedia.org/wikipedia/commons/f/f8/Pierre_Niney_Cannes_2013.jpg)
 
@@ -31,11 +37,11 @@ culture_g_justification: "Acteur français contemporain régulièrement associé
 
 Quel acteur français a obtenu le César du meilleur acteur en 2015 pour son rôle dans le film [[Yves Saint Laurent]] réalisé par [[Jalil Lespert]] ?
 
-Qui a étudié au [[Conservatoire national supérieur d'art dramatique]] de Paris avant de devenir le plus jeune membre de la [[Comédie-Française]] en 2010 ?
+Quel acteur, entré au Conservatoire national supérieur d'art dramatique en 2009, devient en 2010, à 21 ans, le plus jeune pensionnaire masculin de la [[Comédie-Française]] ?
 
-Quel acteur interprète le personnage principal dans le film [[OSS 117 : Alerte rouge en Afrique noire]] sorti en 2021, succédant à [[Jean Dujardin]] dans ce rôle ?
+Quel acteur rejoint [[Jean Dujardin]] dans « [[OSS 117 : Alerte rouge en Afrique noire]] » de [[Nicolas Bedos]], sorti en 2021 ?
 
-En 2019, quel acteur, lauréat  d'un [[César]] en 2015, incarne un membre d'une formation anti-sexiste dans le clip de "[[Balance ton quoi]]" d'[[Angèle|Angèle (chanteuse)]]?
+Quel acteur, césarisé en 2015, apparaît en 2019 dans le clip de « [[Balance ton quoi]] » d'[[Angèle (chanteuse)|Angèle]] ?
 
 ###### Description
 

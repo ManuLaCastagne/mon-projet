@@ -29,6 +29,12 @@ questions:
   - De quel écrivain, auteur de "Mort à crédit", Lucette Destouches, disparue en 2019 à l'âge de 107 ans, était-elle l'épouse?
   - Quel écrivain, ayant en 1912 devancé d'un an l'appel sous les drapeaux, raconte son expérience de la vie militaire dans le livre "Casse-pipe"?
   - A la fin des années 50, quel écrivain condamné à l'indignité nationale est interviewé par Francine Bloch...
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "militaire"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Auteur incontournable de la littérature française du XXe siècle, à la fois pour son style, ses romans majeurs et sa controverse politique."
 revue_claude: 2026-11-26
@@ -68,11 +74,3 @@ Connu pour son style littéraire innovant et percutant, il est l'auteur de l'un 
 Un fait étonnant à son sujet est qu'il a failli recevoir le [[Prix Goncourt]] en 1932, mais la distinction lui a échappé pour un seul vote, ce qui avait suscité une controverse à l'époque parmi ses partisans. 
 
 En dehors de la littérature, [[Céline]] était également médecin et a exercé cette profession, y compris pendant la [[Première Guerre mondiale]], où il a servi comme médecin militaire, ce qui a grandement influencé ses écrits.
-
-###### Archives questions
-
-Quel médecin de formation, ayant exercé au [[Cameroun]] dans les années [[1916-1917]], est surtout célèbre sous son nom de plume, [[Louis-Ferdinand Céline]], et connu pour son style unique et ses descriptions brutales de la société ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain controversé, auteur du roman "[[Voyage au bout de la nuit]]" publié en 1932, a provoqué une rupture dans le style littéraire français par son langage oral et son cynisme mordant ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de [[Mort à crédit]], livre sorti en 1936, a vu son œuvre partiellement occultée par ses pamphlets antisémites publiés avant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

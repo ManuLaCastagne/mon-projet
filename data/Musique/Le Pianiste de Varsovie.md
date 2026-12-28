@@ -45,7 +45,3 @@ Ce chef-d'œuvre s'inspire de l'autobiographie de [[Władysław Szpilman]], un p
 Un fait étonnant à propos de ce film est qu'il a remporté la [[Palme d'or]] au [[Festival de Cannes]] en 2002, et a également valu à [[Adrien Brody]] l'[[Oscar]] du meilleur acteur, le rendant ainsi à 29 ans le plus jeune acteur à obtenir ce prix. 
 
 La musique, notamment le [[Nocturne en do dièse mineur de Chopin]], joue un rôle central, soulignant la tragédie et la résilience de Szpilman au sein de la [[Varsovie]] occupée.
-
-###### Archives questions
-
-En quelle année le film qui a remporté la [[Palme d'or]] au [[Festival de Cannes]] et qui raconte l'histoire du compositeur et pianiste [[Władysław Szpilman]] a-t-il été diffusé pour la première fois ? <!-- cm003 remplacée 2026-11-23 -->

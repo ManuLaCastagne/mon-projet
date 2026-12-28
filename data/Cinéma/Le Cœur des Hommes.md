@@ -39,7 +39,3 @@ Quel film, où [[Bernard Campan]], [[Gérard Darmon]], [[Jean-Pierre Darroussin]
 ###### Description
 
 [[Le Cœur des Hommes]] est un film français réalisé par [[Marc Esposito]], sorti en 2003. Ce drame-comédie suit les vies et les amitiés de quatre hommes, incarnés par [[Bernard Campan]], [[Gérard Darmon]], [[Jean-Pierre Darroussin]] et [[Marc Lavoine]]. Le film explore les thèmes de l'amitié masculine, de l'amour et des relations, mêlant humour et moments émouvants. Fort de son succès en salles, [[Le Cœur des Hommes]] a engendré deux suites, sorties respectivement en 2007 et 2013.
-
-###### Archives questions
-
-Quel film a pour bande originale la chanson "I Got You (I Feel Good)" de [[James Brown]] et sort le même mois que l'invasion de l'[[Irak]] en mars 2003 ? <!-- cm003 remplacée 2026-11-23 -->

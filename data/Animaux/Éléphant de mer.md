@@ -17,6 +17,7 @@ questions:
  - Quel est ce phoque  des mers australes et antarctiques dont l'appendice nasal rappelle celui d'un gros animal terrestre ?
 culture_g_score: 48
 culture_g_justification: "L’éléphant de mer constitue une curiosité de zoologie marine, avec quelques questions sur la plongée et les régions polaires."
+revue_claude: 2026-12-27
 ---
 ![Image de Éléphant de mer](https://upload.wikimedia.org/wikipedia/commons/6/68/Mirounga_leonina.jpg)
 
@@ -24,9 +25,7 @@ culture_g_justification: "L’éléphant de mer constitue une curiosité de zool
 
 Quel animal marin à large corps et appartenant au genre [[Mirounga]] est connu pour sa capacité à plonger à des profondeurs de plus de 1 500 mètres pour capturer sa proie ? 
 
-Quel habitant des régions côtières et subpolaires peut atteindre jusqu'à 4 000 kg et est souvent vu en grandes colonies lors de sa période de reproduction sur l'île de [[South Georgia]] ?
-
-Quel mammifère marin est associé à une découverte scientifique majeure en 1960 concernant l'adaptation physiologique à la plongée, influençant les recherches sur la capacité de rétention d'oxygène ?
+Quel grand phoque du genre Mirounga, dont le mâle peut peser jusqu'à 2 tonnes, se reproduit en grandes colonies ?
 
 ###### Description
 

@@ -22,6 +22,12 @@ indice_6 :
   - philosophie de l'anticipation
 questions:
  - En 1969, quel écrivain français raconte le voyage d'une bande de hippies au Népal dans "Les Chemins de Katmandou"?
+nationalite:
+  - "France"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur français d’anticipation très rentable grâce à Ravage, La Nuit des temps et ses réflexions sur la technologie et le temps."
 verifie_cm034: "2026-11-25"
@@ -46,10 +52,6 @@ Il est célèbre pour son roman "[[La Nuit des temps]]", publié en 1968, qui ex
 Fait étonnant : Barjavel a été l'un des premiers auteurs à théoriser le concept de paradoxe temporel avec son récit "[[Le Voyageur imprudent]]", publié en 1944, bien avant que cette idée ne soit popularisée au cinéma et dans d'autres œuvres littéraires.
 
 En plus de sa carrière littéraire, il a été scénariste et dialoguiste de cinéma, notamment pour la série des films de [[Don Camillo]] avec Fernandel.
-
-###### Archives questions
-
-Quel auteur français de science-fiction a publié le roman [[Ravage]] en 1943, qui imagine une société paralysée par la panne de toutes les technologies modernes ? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

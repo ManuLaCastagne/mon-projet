@@ -23,6 +23,12 @@ indice_6 :
   - Veyron
 questions:
  - Remportant de nombreuses compétitions, tous les indices dont Germain n'a pas eu besoin du tout, avec la Type 35, je fabrique également à Molsheim des modèles de prestige dont le bouchon de radiateur est orné d'un éléphant créé par mon frère sculpteur, prénommé Rembrandt. Constructeur d'origine italienne auquel on doit la mythique Royale, je suis...
+nationalite:
+  - "Italie"
+  - "France"
+metier:
+  - "ingénieur"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Ettore Bugatti relie automobile, ingénierie, design et famille d'artistes, mais les questions portent souvent davantage sur la marque que sur sa personne."
 revue_claude: 2026-12-05
@@ -44,9 +50,3 @@ Il a fondé sa propre société, [[Automobiles Ettore Bugatti]], en 1909 à Mols
 Un fait étonnant à propos de [[Ettore Bugatti]] est qu'il a également conçu un "Train Bleu" en 1933, un autorail révolutionnaire pour l'époque qui a atteint des records de vitesse, soulignant sa capacité à innover au-delà des voitures.
 
 En 1947, l'année de sa mort, [[Ettore Bugatti]] avait accumulé environ 1 000 brevets, témoignant de sa prolificité et de son impact durable sur l'industrie automobile.
-
-###### Archives questions
-
-Quel membre de la célèbre famille [[Bugatti]], impliqué dans de nombreuses collaborations artistiques, a notamment conçu des meubles et des objets d'art avant de se consacrer entièrement à l'automobile ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel constructeur automobile, connu pour ses voitures de luxe telles que la [[Bugatti Type 35]], avait un père, [[Carlo Bugatti]], reconnu pour ses créations artistiques dans le domaine du mobilier et s'inspirait souvent des œuvres de sa famille ? <!-- cm003 remplacée 2026-11-23 -->

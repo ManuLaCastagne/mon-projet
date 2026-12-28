@@ -22,6 +22,7 @@ indice_6:
   - bière belge
 culture_g_score: 77
 culture_g_justification: "Grand classique de Brel, particulièrement utile pour relier chanson française, Belgique, poésie et adaptations internationales."
+revue_claude: 2026-12-28
 ---
 ![Image de Plat Pays](https://upload.wikimedia.org/wikipedia/commons/c/c1/Jacques_Brel_%281962%29.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Grand classique de Brel, particulièrement utile pour 
 
 Quelle chanson sortie en 1962 a été adaptée en néerlandais sous le titre "Mijn Vlakke Land" ? 
 
-Quelle chanson de [[Jacques Brel]], évoquant les paysages de [[Belgique]], fut enregistrée en 1962 ?
+Quelle chanson de [[Jacques Brel]], parue en 1962, décrit la plaine de [[Flandre-Occidentale]], ses « chemins de pluie » et son « ciel si bas » ?
 
 ###### Description
 

@@ -20,6 +20,11 @@ indice_5:
   - Golfe d'Aqaba
 indice_6:
   - biodiversité marine
+pays:
+  - "Érythrée"
+  - "Arabie saoudite"
+  - "Soudan"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Mer incontournable reliant Afrique et Arabie, associée à la Bible, au canal de Suez, au commerce et à la géopolitique."
 revue_claude: 2026-11-24
@@ -44,13 +49,3 @@ Avec des températures pouvant atteindre jusqu'à 30°C, elle est l'une des mers
 Un fait peu connu est que la [[Mer Rouge]] possède la source de sueurs des océans la plus salée au monde, connue sous le nom de [[Hot Brine Pool]], qui a une salinité de plus de 270 grammes par litre, bien plus élevée que la moyenne des océans qui est de 35 grammes par litre.
 
 Ces caractéristiques exceptionnelles contribuent à faire de la [[Mer Rouge]] un lieu prisé pour la plongée sous-marine et elle offre une visibilité exceptionnelle, souvent supérieure à 30 mètres sous l'eau.
-
-###### Archives questions
-
-Quel est le plan d'eau dans lequel en 1972 le [[ferry Egée I]] a sombré, marquant l'un des pires accidents maritimes de l'histoire de la [[Mer Rouge]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le plan d'eau qui, selon l'[[histoire de l'humanité]], a été le passage critique pour de nombreux [[jours de commerce historique]] entre [[l'Europe]] et l'[[Asie]] par le biais du [[canal de Suez]] depuis son ouverture en 1869 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle mer du Proche-Orient, séparant les côtes africaines de celles d'Arabie, devrait son nom, de selon certaines théories, aux algues qui la colorent ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la mer traversée par [[Moïse]] selon la tradition, lors de la fuite des [[Hébreux]] d'Égypte, événement qui est souvent discuté dans les débats historiques et archéologiques ? <!-- cm003 remplacée 2026-11-23 -->

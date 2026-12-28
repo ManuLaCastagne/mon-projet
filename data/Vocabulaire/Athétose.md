@@ -15,6 +15,7 @@ indice_5 :
 indice_6 : 
   - Dyskinésie
 culture_g_score: 24
+revue_claude: 2026-12-27
 ---
 ![Image de Athétose](https://upload.wikimedia.org/wikipedia/commons/d/d5/Medical_diseases_of_infancy_and_childhood_%281900%29_%2814580019148%29.jpg)
 
@@ -24,7 +25,7 @@ Quel terme médical désigne un mouvement involontaire, lent et sinueux qui affe
 
 Quel est le nom du trouble du mouvement qui est fréquemment lié à des problèmes dans la région [[ganglions de la base]] du cerveau?
 
-Comment appelle-t-on la condition neurologique décrite pour la première fois par [[William Gowers]], impliquant des mouvements incontrôlés et se distinguant de la [[chorée]] par son caractère moins brusque et plus ondulant ?
+Quel trouble neurologique, décrit par William Hammond en 1871, se distingue de la chorée par des mouvements plus lents ?
 
 ###### Description
 

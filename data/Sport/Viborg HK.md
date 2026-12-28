@@ -39,9 +39,3 @@ Fondé en 1936, ce club féminin a connu de nombreux succès, notamment en rempo
 Un fait étonnant sur [[Viborg HK]] est qu'elles ont été la première équipe danoise à remporter ce prestigieux titre de champions européens. 
 
 Avec des performances remarquables, le club est devenu une véritable institution dans le handball féminin, attirant des joueuses de renommée internationale.
-
-###### Archives questions
-
-Quel club de handball féminin de [[Viborg]] a été fondé en [[1936]] et a gagné plusieurs championnats nationaux et internationaux ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle équipe de handball est connue pour avoir formé des joueuses de renommée mondiale, comme [[Anja Andersen]], au cours des années [[1990]] et [[2000]] ? <!-- cm003 archivée 2026-11-23 -->

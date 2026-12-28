@@ -24,6 +24,7 @@ questions:
  - En 1998, dans quel film catastrophe, avec B.Willis, un énorme astéroïde menace-t-il de s'écraser sur la Terre?
 culture_g_score: 69
 culture_g_justification: "Blockbuster très connu, associé à Michael Bay, Bruce Willis, l’astéroïde et sa bande originale, mais d’importance culturelle limitée."
+revue_claude: 2026-12-27
 ---
 ![Image de Armageddon](https://upload.wikimedia.org/wikipedia/commons/0/06/Michael_Bay_%26_Jerry_Bruckheimer_-_Armageddon_%281998_film%29.jpg)
 
@@ -33,8 +34,6 @@ culture_g_justification: "Blockbuster très connu, associé à Michael Bay, Bruc
 Dans quel film de 1998 un groupe de foreurs pétroliers est envoyé dans l'espace pour détruire un astéroïde menaçant la Terre ?
 
 Quel film, réalisé par [[Michael Bay]] et mettant en vedette [[Bruce Willis]], a été critiqué pour ses incohérences scientifiques malgré son succès commercial ?
-
-Quel film a été présenté comme le premier à sortir simultanément en salles et en DVD lors de sa sortie en 1998 ?
 
 ###### Description
 

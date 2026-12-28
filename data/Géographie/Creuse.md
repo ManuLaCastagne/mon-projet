@@ -42,11 +42,3 @@ La ville de [[Guéret]], chef-lieu du département, abrite le [[Parc animalier d
 Un fait étonnant à propos de la Creuse est qu'en 1905, ce département a vu la naissance de [[André Masson]], célèbre peintre et sculpteur surréaliste, soulignant ainsi l'héritage culturel discret mais significatif de la région. 
 
 Enfin, la Creuse est traversée par la [[route départementale 941]], qui relie [[Bordeaux]] à [[Clermont-Ferrand]], offrant un passage pittoresque à travers le cœur de la France.
-
-###### Archives questions
-
-Quel département français fut le lieu de résidence d'[[Arsène d'Arsonval]], physicien et médecin, connu pour ses travaux sur l'électrothérapie, né à [[La Porcherie]] en 1851 et mort à [[Château-d'Oex]] en 1940 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle département français est célèbre pour la tapisserie d'[[Aubusson]], une tradition classée au patrimoine culturel immatériel de l'humanité par l'[[UNESCO]] en 2009 ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quel département français se trouve le [[Lac de Vassivière]], l'un des plus grands lacs artificiels de France, dont la mise en eau fut achevée en 1950 ? <!-- cm003 archivée 2026-11-23 -->

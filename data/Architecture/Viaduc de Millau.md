@@ -23,18 +23,20 @@ indice_6 :
   - ouvrage d'art moderne
 questions:
  - Ouvrage d'art mis en service en décembre 2004 après 14 ans d'études et 3 ans de travaux. Je décris une légère courbe dans un magnifique site naturel. Dessiné par Norman Foster, je suis constitué d'un tablier en acier...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Pont français spectaculaire et souvent questionné pour ses records, ses concepteurs, sa localisation et l’ingénierie contemporaine."
+revue_claude: 2026-12-27
 ---
 ![Image de Viaduc de Millau](https://upload.wikimedia.org/wikipedia/commons/0/0a/Panorama_de_la_vall%C3%A9e_de_Millau.jpg)
 
 ###### Questions
 
-Quel ouvrage spectaculaire inauguré en 2004 en France est le plus haut pont routier du monde avec le plus haut pilier atteignant [[343 mètres]] ?
+Quel ouvrage routier inauguré en 2004 en France possède le pylône le plus haut du monde, culminant à 343 mètres ?
 
 Quel pont autoroutier traversant la [[vallée du Tarn]] a été conçu par l'architecte britannique [[Norman Foster]] et l'ingénieur français [[Michel Virlogeux]] ?
-
-Quel pont célèbre, achevé en 2004, détient le record de la plus longue pile pour un pont haubané, mesurant [[2460 mètres]] de long ?
 
 ###### Description
 

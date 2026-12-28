@@ -20,8 +20,14 @@ indice_6 :
   - Chorégraphie
 questions:
  - Quel patineur artistique né à Poitiers en 1984 a été sacré trois fois champion d'Europe et une fois champion du monde ?
+nationalite:
+  - "France"
+metier:
+  - "patineur artistique"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Champion français de patinage artistique identifiable par son titre mondial, mais à la portée surtout nationale et spécialisée."
+revue_claude: 2026-12-27
 ---
 ![Image de Brian Joubert](https://upload.wikimedia.org/wikipedia/commons/2/2a/Jielbeaumadier_Joubert_Pechalat_Bourzat_Amodio_WFSC_Nice_2012.jpg)
 
@@ -29,9 +35,7 @@ culture_g_justification: "Champion français de patinage artistique identifiable
 
 Quel patineur artistique français a remporté le championnat du monde en [[Tokyo]] en [[2007]] ? <!-- score: 4 -->
 
-Quel sportif a été surnommé le "Gladiateur" en raison de son style dynamique sur la glace et qui a remporté trois fois le championnat d'Europe, dont la première en [[2004]] à [[Budapest]] ?
-
-Quel athlète a popularisé un programme de [[patinage artistique]] incluant un quadruple Lutz lors des compétitions internationales, notamment au début des années [[2000]] ?
+Quel patineur français est trois fois champion d'Europe, en 2004, 2007 et 2009 ?
 
 ###### Description
 

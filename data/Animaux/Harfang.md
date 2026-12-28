@@ -38,7 +38,3 @@ Cet impressionnant hibou est natif des régions arctiques, principalement prése
 Avec son plumage blanc immaculé, il est souvent associé à la pureté et à la sagesse dans les traditions culturelles nordiques, et il joue également un rôle emblématique en tant que mascotte de [[Poudlard]] dans la saga [[Harry Potter]].
 
 Fait étonnant : le harfang est capable de réguler son métabolisme pour survivre aux températures glaciales, une adaptation fascinante qui lui permet de maintenir sa vélocité de chasseur même par temps extrême.
-
-###### Archives questions
-
-Quel oiseau, se distinguant par sa plumage blanc immaculé, est devenu l'emblème officiel du [[Québec]] en [[1987]]? <!-- cm003 remplacée 2026-11-23 -->

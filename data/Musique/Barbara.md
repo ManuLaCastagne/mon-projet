@@ -22,8 +22,14 @@ indice_6 :
   - Nantes
 questions:
  - C'est un extrait d'une chanson écrite par Georges Moustaki en 1967.  Mais quelle chanteuse est la "longue dame brune" pour qui G.Moustaki a "inventé une chanson au clair de la lune" ?
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure de la chanson française, régulièrement interrogée à travers ses chansons, sa vie et son rapport à la scène."
+revue_claude: 2026-12-28
 ---
 ![Image de Barbara](https://upload.wikimedia.org/wikipedia/commons/1/14/Barbara_McClintock_%281902-1992%29_shown_in_her_laboratory_in_1947.jpg)
 
@@ -31,9 +37,9 @@ culture_g_justification: "Grande figure de la chanson française, régulièremen
 
 Quel est le nom de scène de la chanteuse dont le véritable nom est [[Monique Serf]], née en 1930 à [[Paris]] ?
 
-Quelle interprète a enregistré la chanson «[[L'Aigle noir]]» en 1970, qui est devenue l'un de ses plus grands succès ?
+Quelle chanteuse a écrit et enregistré «[[L'Aigle noir]]», sortie en 1970 ?
 
-Quelle artiste a été la [[première femme]] à se produire à l'[[Olympia (salle)]] en 1969 pendant trois semaines, remportant un triomphe ?
+Quelle chanteuse a écrit « [[Göttingen (chanson)|Göttingen]] » en juillet 1964, à l'issue d'une semaine de concerts dans cette ville universitaire allemande ?
 
 ###### Description
 

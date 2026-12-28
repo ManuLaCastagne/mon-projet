@@ -16,12 +16,11 @@ indice_6 :
   - Cage moléculaire
 culture_g_score: 24
 culture_g_justification: "Composé de chimie très spécialisé, susceptible d’une question scientifique exceptionnelle mais peu rentable à apprendre en priorité."
+revue_claude: 2026-12-27
 ---
 ![Image de Carborane](https://upload.wikimedia.org/wikipedia/commons/7/73/Carborane_figure.png)
 
 ###### Questions
-
-Quel composé chimique, connu pour être l'[[acide]] le plus fort, est utilisé dans les recherches de [[chimie organique]] en raison de sa stabilité unique ?
 
 Quel type de composé, développé principalement au [[XXe]] siècle, est particulièrement remarquable dans le domaine des [[superacides]] et possède une structure moléculaire composée de [[bore]], [[carbone]], et [[hydrogène]] ? <!-- score: 4 -->
 

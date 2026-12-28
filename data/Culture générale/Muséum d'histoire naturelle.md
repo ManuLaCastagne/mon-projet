@@ -1,2 +1,5 @@
-Question : Pouvant être issu des cabinets de curiosités de passionnés ayant accumulé des objets tels que des herbiers...
 
+
+###### Questions
+
+Quel type d'établissement, héritier des cabinets de curiosités, conserve herbiers, fossiles et animaux naturalisés ?

@@ -38,11 +38,3 @@ Une espèce notable, l'[[Albatros hurleur]], détient le record de la plus grand
 Ces oiseaux peuvent rester en mer pendant plusieurs années sans toucher terre, exploitant les vents océaniques pour couvrir des milliers de kilomètres par an. 
 
 En 2015, une étude a révélé qu'un [[Albatros à sourcils noirs]] avait parcouru plus de 18 000 kilomètres lors de sa migration annuelle, un exemple fascinant d'endurance et de résilience dans le règne animal.
-
-###### Archives questions
-
-Quel oiseau marin, possédant la plus grande envergure au monde pouvant atteindre 3,5 mètres, est souvent associé à la malchance dans le poème "[[The Rime of the Ancient Mariner]]" de [[Samuel Taylor Coleridge]], publié en [[1798]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel oiseau, dont plusieurs espèces ont développé la capacité de voler en utilisant les trajectoires des vents grâce à un phénomène appelé "vol dynamique", est connu pour parcourir de grandes distances sans se poser ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, mentionné dans le film d'animation "[[Finding Nemo]]" produit par [[Pixar]] en [[2003]], est symboliquement vu comme un messager apportant de bonnes nouvelles à certains marins ? <!-- cm003 remplacée 2026-11-23 -->

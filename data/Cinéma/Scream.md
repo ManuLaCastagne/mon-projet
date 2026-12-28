@@ -22,13 +22,14 @@ indice_6:
   - Couteau
 culture_g_score: 76
 culture_g_justification: Film culte du cinéma d'horreur, régulièrement interrogé grâce à Ghostface, Wes Craven, ses acteurs et son renouvellement du slasher.
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261206173312.png]]
 ###### Questions
 
 Quel film d'horreur réalisé en 1996 par [[Wes Craven]] a revitalisé le genre du slasher avec ses références métatextuelles ?
 
-Dans quel film retrouve-t-on le célèbre tueur en série masqué nommé [[Ghostface]], inspiré par les histoires vraies de [[Gainesville Ripper]] ?
+Dans quel film de Wes Craven apparaît le tueur masqué Ghostface, dont le scénario s'inspire des meurtres de l'Éventreur de Gainesville ?
 
 Quel long métrage a donné un rôle iconique à [[Neve Campbell]] en tant que [[Sidney Prescott]], devenant un succès inattendu au box-office en 1996 ?
 

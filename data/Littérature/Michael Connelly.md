@@ -22,6 +22,12 @@ indice_6 :
   - Romans à suspense
 questions:
  - En publiant, en 1992, "Les Egouts de Los Angeles", quel écrivain américain a inauguré les enquêtes mettant en scène le policier Harry Bosch?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Auteur policier reconnu pouvant servir pour quelques questions sur le roman noir américain, mais restant secondaire dans une culture générale large."
 revue_claude: 2026-12-10
@@ -49,20 +55,6 @@ Né en 1956, Connelly a grandi en [[Floride]] et a développé une passion pour 
 Fait étonnant, avant de devenir écrivain à plein temps, Michael Connelly a travaillé comme journaliste et a été finaliste pour le [[Prix Pulitzer]] en 1995 pour sa couverture des émeutes de [[Los Angeles]] en 1992. 
 
 Ses romans ont été traduits en 40 langues, et ils se vendent à des millions d'exemplaires à travers le monde, confirmant ainsi son statut d'auteur incontournable du genre policier.
-
-###### Archives questions
-
-[[Quel auteur]], connu pour ses romans policiers, a vu son premier livre, "[[Les Égouts de Los Angeles]]", publié en 1992 et introduisant le personnage emblématique de [[Harry Bosch]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel écrivain américain]], célèbre pour ses intrigues judiciaires et policières, a travaillé pour le [[Los Angeles Times]] comme journaliste avant de se consacrer pleinement à l'écriture de romans ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 2005, quel auteur de bestseller a reçu le prix [[Gumshoe Award]] pour [[The Narrows]], un roman mettant en scène à la fois [[Harry Bosch]] et [[Terry McCaleb]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur célèbre, connu pour sa série de romans policiers mettant en scène l'inspecteur [[Harry Bosch]], a commencé sa carrière comme journaliste dans les années 1970 avant de se consacrer pleinement à l'écriture à partir de 1992 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a remporté le prix [[Anthony Award]] du meilleur premier roman en 1993 pour son livre [[The Black Echo]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien chroniqueur judiciaire du [[Los Angeles Times]] crée en 1992 l'inspecteur [[Harry Bosch]] ? <!-- fusion 2026-12-22 : reprise de « Michael Connely », doublon -->
 
 ###### Archives description
 

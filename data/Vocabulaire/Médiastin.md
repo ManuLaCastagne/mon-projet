@@ -14,6 +14,7 @@ indice_5 :
   - Ganglions lymphatiques
 indice_6 : 
   - Aorte thoracique
+revue_claude: 2026-12-27
 ---
 
 ![Image de Médiastin](https://upload.wikimedia.org/wikipedia/commons/a/ab/Mediastinum.png)

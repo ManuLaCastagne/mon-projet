@@ -48,12 +48,6 @@ Son œuvre autobiographique, "[[Mémoires d'outre-tombe]]", publiée à titre po
 
 Enfin, Chateaubriand a aussi mené une carrière politique fascinante, ayant servi comme ambassadeur et ministre sous [[Napoléon]], puis sous la [[Restauration]], ce qui témoigne de sa capacité unique à naviguer parmi les régimes changeants de la France du XIXe siècle.
 
-###### Archives questions
-
-Quel écrivain français, né en 1768, est considéré comme le précurseur du romantisme en France, notamment grâce à son ouvrage intitulé "[[Génie du Christianisme]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur fut nommé ministre d'[[Affaires étrangères]] sous le règne de [[Louis XVIII]] et joue un rôle diplomatique clé durant la [[Restauration]] ? <!-- cm003 remplacée 2026-11-23 -->
-
 ###### Archives description
 
 [[Chateaubriand]] né en [[Bretagne]] en 1768 et mort en 1848 à [[Saint-Malo]], est une figure emblématique du romantisme en France, souvent crédité pour avoir introduit ce mouvement littéraire par son œuvre magistrale "[[Atala]]" publiée en 1801. <!-- cm043 corrigée 2026-12-09 -->

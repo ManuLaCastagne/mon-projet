@@ -26,17 +26,18 @@ questions:
  - Quelle commune de la Charente-Maritime abrite l'arc de triomphe dit de Germanicus et un amphithéâtre romain?
 culture_g_score: 40
 culture_g_justification: "Ville française connue surtout pour quelques vestiges romains et son patrimoine local."
+revue_claude: 2026-12-28
 ---
 ![Image de Saintes](https://upload.wikimedia.org/wikipedia/commons/e/e7/Saint_Peter%27s_Cathedral_of_Saintes_-_2.jpg)
 
 ![[Carte_Saintes.png]]
 ###### Questions
 
-Dans quelle ville française peut-on visiter l'arc de Germanicus, un monument romain érigé en [[18 après J.-C.]] sous le règne de [[Tibère]] ? <!-- score: 4 -->
+Dans quelle ville se dresse l'arc de Germanicus, monument romain élevé en 18-19 sous [[Tibère]] ?
 
-Dans quelle commune de [[Charente-Maritime]] trouve-t-on un amphithéâtre romain construit au Ier siècle, utilisé pour des jeux et spectacles publics durant l'Antiquité ?
+Quelle ville de [[Charente-Maritime]] conserve un amphithéâtre romain du Ier siècle ?
 
-Quelle ville française est traversée par le fleuve [[Charente]] et possède une riche histoire remontant à l'occupation par les [[Santons]], une tribu gauloise ?
+Quelle ville traversée par la [[Charente]] tire son nom des [[Santons (peuple)|Santons]], peuple gaulois ?
 
 ###### Description
 

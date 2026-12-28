@@ -42,7 +42,3 @@ Se déroulant à [[New York]], elle raconte les aventures de [[Ted Mosby]] et se
 Un fait étonnant : l'actrice [[Lyndsy Fonseca]], qui incarne la fille de [[Ted Mosby]], a dû tourner toutes ses scènes pour toutes les saisons dès le début, afin d'éviter qu'elle ne vieillisse au fil du temps des tournages, la rendant l'une des révélations les mieux gardées. 
 
 La série est connue pour ses répliques mémorables, telles que celle de [[Barney Stinson]], célèbre pour son "It's gonna be legen—wait for it—dary!", contribuant à son statut culte auprès des fans.
-
-###### Archives questions
-
-Quelle série a popularisé la phrase "It's going to be legen... wait for it... dary!", souvent utilisée par le personnage [[Barney Stinson]] depuis sa diffusion en 2005 ? <!-- cm003 remplacée 2026-11-23 -->

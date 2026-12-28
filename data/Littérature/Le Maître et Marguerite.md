@@ -45,11 +45,3 @@ L'histoire, caractérisée par une satire sociale tranchante et un style fantast
 [[Moscou]] et Jérusalem servent de cadre principal, fusionnant divinement le réalisme et le fantastique avec l'apparition mystérieuse de [[Satan]], sous les traits de [[Woland]], un des personnages-clés du récit.
 
 Fait étonnant, peu connu, la première édition intégrale du roman n'est parue qu'en 1973, en France, grâce à la traduction de [[Claude Ligny]], après avoir été amendée et censurée par les autorités soviétiques pendant plusieurs années.
-
-###### Archives questions
-
-Quel roman de [[Mikhaïl Boulgakov]], publié à titre posthume en 1966, mêle des éléments de [[fantastique]], de [[société soviétique]] et de [[satanisme]] à [[Moscou]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre littéraire raconte une rencontre entre le [[Diable]], sous la forme de [[Woland]], et une ville moderne et dissidente, en affichant une critique voilée du régime stalinien des [[années 1930]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre, adapté en plusieurs versions théâtrales et musicales depuis sa publication, explore le thème de la rédemption à travers un auteur désespéré rencontrant des personnages bibliques et sataniques ? <!-- cm003 remplacée 2026-11-23 -->

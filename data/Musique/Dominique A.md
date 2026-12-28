@@ -23,6 +23,12 @@ indice_6 :
 questions:
  - En 2015, quel chanteur interprète le titre "L'Océan", extrait de l'album "Eléor"?
  - En 2020, quel artiste, dont le nom de scène est formé de son prénom suivi d'une lettre, sort 4 chansons réunies sous le titre "Le Silence ou tout comme" ?
+nationalite:
+  - "France"
+metier:
+  - "auteur-compositeur-interprète"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Artiste important de la nouvelle chanson française, mais principalement connu des amateurs du genre et peu fréquent dans les quiz généralistes."
 revue_claude: 2026-12-19
@@ -46,11 +52,3 @@ Il est considéré comme une figure majeure de la nouvelle scène française, no
 Un fait étonnant sur Dominique A est qu'il a reçu la prestigieuse distinction de Chevalier de l'Ordre des Arts et des Lettres en 2015 pour sa contribution à la musique française. 
 
 En 2012, pour célébrer ses vingt ans de carrière, il a sorti l'album "[[Vers les lueurs]]", qui a obtenu le prix de l'Album de l'année lors des [[Victoires de la musique]] 2013, confirmant ainsi sa place influente dans le paysage musical français.
-
-###### Archives questions
-
-Quel chanteur a composé la chanson "[[Le Twenty-Two Bar]]" en 1992, un titre qui a marqué le mouvement de la [[nouvelle scène française]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste français a remporté le [[Victoires de la Musique]] de l'album de chansons de l'année en 2013 avec "[[Vers les lueurs]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a contribué à redéfinir la [[chanson française]] avec son premier album [[La Fossette]] sorti en 1992 ? <!-- cm003 remplacée 2026-11-23 -->

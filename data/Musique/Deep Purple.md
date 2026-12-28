@@ -40,7 +40,3 @@ L'un de leurs morceaux les plus célèbres, "[[Smoke on the Water]]", a été in
 Un fait étonnant à propos de [[Deep Purple]] est que le groupe a été inscrit dans le [[Livre Guinness des records]] en 1972 pour réaliser le concert le plus bruyant jamais enregistré à l'époque, atteignant 117 décibels à l'intérieur du [[Rainbow Theatre]] de [[Londres]].
 
 Malgré de nombreux changements de formation au fil des années, [[Deep Purple]] a vendu plus de 100 millions d'albums à travers le monde, continuant d'exercer une grande influence sur des générations de musiciens et d'amateurs de rock.
-
-###### Archives questions
-
-Quel groupe a été fondé par [[Ian Paice]], connu pour son jeu de guitare innovant, a quitté le groupe en 1975 pour former [[Rainbow]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

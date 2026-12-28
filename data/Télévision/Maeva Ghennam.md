@@ -19,6 +19,11 @@ indice_5 :
   - réseaux sociaux
 indice_6 : 
   - chirurgie esthétique
+nationalite:
+  - "France"
+metier:
+  - "influenceuse"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Personnalité de téléréalité connue dans un public ciblé, offrant surtout des questions biographiques ou liées aux Marseillais."
 revue_claude: 2026-12-01
@@ -38,11 +43,3 @@ En 2020, elle crée sa propre marque de cosmétiques, prénommée [[Maeva Ghenna
 Fait étonnant : elle détient le record du plus rapide gain d'abonnés sur son compte [[Instagram]] lors de la diffusion d'un épisode où elle célébrait ses fiançailles fictives, atteignant près de 200 000 nouvelles personnes en seulement 24 heures. 
 
 Elle est également connue pour ses amitiés avec d'autres stars de la télé-réalité, comme [[Carla Moreau]] et [[Nabilla Benattia]].
-
-###### Archives questions
-
-En quelle année [[Maeva Ghennam]] a-t-elle lancé sa marque de cosmétiques nommée [[Maeva Ghennam Beauty]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel étonnant record [[Maeva Ghennam]] a-t-elle battu en 2020 en atteignant plus de [[3 millions]] de [[followers]] sur [[Instagram]] en seulement [[deux ans]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle émission de [[téléréalité]], diffusée en 2019, [[Maeva Ghennam]] a-t-elle failli se marier avec son compagnon d'alors, surprenant ainsi les téléspectateurs ? <!-- cm003 archivée 2026-11-23 -->

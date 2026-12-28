@@ -45,11 +45,3 @@ Au fil des années, de nombreux auteurs renommés, comme [[André Franquin]] et 
 Un fait étonnant concernant Spirou est qu'il a été l'un des rares personnages de bande dessinée à être apparu en même temps sous diverses formes médiatiques, incluant aussi bien des aventures en bande dessinée que des albums illustrés et même des versions en animations. 
 
 Saviez-vous que l'album "Spirou et les héritiers", publié en 1952 par [[André Franquin]], contient la toute première apparition de [[Gaston Lagaffe]], qui deviendra lui-même un personnage iconique?
-
-###### Archives questions
-
-Quel personnage a été créé en 1938 par le dessinateur [[Rob-Vel]] pour le magazine de bande dessinée belge [[Le Journal de Spirou]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série voit-on le personnage principal travailler comme [[groom]] à l'hôtel du [[Moustic]], ce qui lui donne son nom dérivé d'un mot signifiant « écureuil » en [[wallon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel héros a été adapté en série télévisée d'animation pour la première fois en 1992, qui porte le même titre que la bande dessinée d'origine ? <!-- cm003 remplacée 2026-11-23 -->

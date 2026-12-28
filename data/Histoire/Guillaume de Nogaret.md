@@ -20,8 +20,14 @@ indice_6 :
   - juriste et homme politique influent
 questions:
  - Quel légiste de Philippe IV le Bel, mort en 1313, a joué un rôle actif dans la disparition de l'ordre des Templiers?
+nationalite:
+  - "France"
+metier:
+  - "juriste"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Conseiller important de Philippe le Bel, mais principalement utile pour quelques questions spécialisées sur Boniface VIII et les Templiers."
+revue_claude: 2026-12-26
 ---
 ![Image de Guillaume de Nogaret](https://upload.wikimedia.org/wikipedia/commons/5/5f/Capitole_Toulouse_-_Grand_escalier_-_Guillaume_de_Nogaret.jpg)
 
@@ -30,8 +36,6 @@ culture_g_justification: "Conseiller important de Philippe le Bel, mais principa
 Quel conseiller de [[Philippe IV le Bel]] a organisé l'arrestation du Pape [[Boniface VIII]] à [[Anagni]] en [[1303]] ?
 
 Quel personnage historique est connu pour avoir joué un rôle clé dans la suppression des [[Templiers]] en [[1307]] ?
-
-Qui fut nommé [[chancelier]] du royaume de France en [[1306]], sous le règne de [[Philippe IV le Bel]] ?
 
 ###### Description
 

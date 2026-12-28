@@ -20,6 +20,9 @@ indice_6 :
   - IIe République
 questions:
  - Quel nom porte la loi de 1850 libérant les professeurs dans leur exercice ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Loi classique de l’histoire scolaire et religieuse française, mais moins incontournable que les grandes lois républicaines."
 ---

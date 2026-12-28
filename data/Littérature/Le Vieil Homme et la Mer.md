@@ -22,6 +22,11 @@ indice_6 :
   - combat acharné
 questions:
  - Quel roman d'Ernest Hemingway évoque un pêcheur cubain…
+auteur:
+  - "[[Ernest Hemingway]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Le Vieil Homme et la Mer est un classique mondial, régulièrement interrogé à travers Hemingway, les prix littéraires, Cuba et son intrigue."
 ---

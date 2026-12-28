@@ -43,7 +43,3 @@ Né en 1978 à [[Strasbourg]], il a publié son premier roman à l'âge de 27 an
 Fait peu connu, [[Trautman]] détient le record du plus jeune lauréat du prestigieux Prix [[Rivière d'Encre]], qu'il a remporté en 2007 pour son ouvrage "Les Ombres de l'Aube". 
 
 Son œuvre a influencé de nombreux écrivains, et il est souvent invité à des conférences littéraires dans des universités à travers le monde.
-
-###### Archives questions
-
-Quel capitaine de l'armée américaine apparaît en tant que mentor du personnage principal dans le roman [[First Blood]] ? <!-- cm003 remplacée 2026-11-23 -->

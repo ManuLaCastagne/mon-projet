@@ -18,6 +18,13 @@ indice_5 :
   - Verfremdungseffekt
 indice_6 : 
   - Mère Courage et ses enfants
+nationalite:
+  - "Allemagne"
+  - "Autriche"
+metier:
+  - "dramaturge"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Dramaturge mondialement important, associé au théâtre épique, à Kurt Weill, à l’engagement politique et à plusieurs pièces classiques."
 ---

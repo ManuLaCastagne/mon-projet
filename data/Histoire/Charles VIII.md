@@ -7,27 +7,27 @@ tags:
 debut: 1470
 fin: 1498
 indice_1 : 
-  - Roi de France
+  - époque de la Renaissance
 indice_2 : 
   - Valois
 indice_3 : 
-  - époque de la Renaissance
+  - fils de Louis XI
 indice_4 : 
   - Guerres d'Italie
 indice_5 : 
-  - fils de Louis XI
-indice_6 : 
   - mort accidentelle à Amboise
+indice_6 : 
+  - Roi de France
 culture_g_score: 60
 culture_g_justification: "Roi associé au déclenchement des guerres d’Italie et à une mort insolite, mais moins incontournable que d’autres Valois."
+revue_claude: 2026-12-27
 ---
-![Image de Charles VIII](https://upload.wikimedia.org/wikipedia/commons/3/33/Tomb_of_the_children_of_Charles_VIII_Tours_2.jpg)
+![Image de Charles VIII](https://upload.wikimedia.org/wikipedia/commons/b/b4/Charles_VIII_Ecole_Francaise_16th_century_Musee_de_Conde_Chantilly.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/33/Tomb_of_the_children_of_Charles_VIII_Tours_2.jpg -->
 
 ###### Questions
 
 Quel roi de France, né en [[1470]], a initié les guerres d’Italie en envahissant la péninsule et pris possession de [[Naples]] en [[1495]] ?
-
-Quel monarque établi au château d'[[Amboise]] a révoqué l'[[édit de Montils-lès-Tours]] en mettant fin à la réforme de la codification des lois en [[1498]] ?
 
 Quel souverain français est décédé accidentellement en [[1498]] après s'être cogné la tête sur un linteau de porte, laissant le trône à [[Louis XII]] ?
 

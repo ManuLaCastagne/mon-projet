@@ -7,28 +7,27 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Turin
+  - Andrea Agnelli
 indice_2 : 
-  - Serie A
+  - Allianz Stadium
 indice_3 : 
   - Cristiano Ronaldo
 indice_4 : 
-  - Allianz Stadium
-indice_5 : 
   - Bianconeri
+indice_5 : 
+  - Serie A
 indice_6 : 
-  - Andrea Agnelli
+  - Turin
 questions:
  - Depuis 2012, quel club de football a remporté les 9 derniers titres de champion d'Italie?
 culture_g_score: 80
 culture_g_justification: "Club emblématique du football italien, exploitable par son histoire, ses titres, ses joueurs, ses compétitions et le scandale Calciopoli."
+revue_claude: 2026-12-26
 ---
 ![Image de Juventus](https://upload.wikimedia.org/wikipedia/commons/f/f8/Juventus_Football_Club_1962-1963.jpg)
 
 ###### Questions
 
-Quel club a remporté la [[Serie A]] pour la première fois en [[1950]] en Italie ?  
-  
 Quel club fondateur du [[G-14]], un groupe d'équipes européennes influentes, a vu le jour en [[1897]] ?  
   
 Quel club italien a été rétrogradé en [[Serie B]] en [[2006]] à la suite des scandales de [[Calciopoli]] ?

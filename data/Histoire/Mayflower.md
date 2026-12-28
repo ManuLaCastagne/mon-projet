@@ -7,21 +7,22 @@ tags:
 debut: 1620
 fin: 
 indice_1 : 
-  - pèlerinage vers le Nouveau Monde
-indice_2 : 
-  - 1620
-indice_3 : 
-  - Pilgrim Fathers
-indice_4 : 
-  - colonie de Plymouth
-indice_5 : 
   - traversée de l'Atlantique
-indice_6 : 
+indice_2 : 
   - Angleterre vers Amérique
+indice_3 : 
+  - pèlerinage vers le Nouveau Monde
+indice_4 : 
+  - 1620
+indice_5 : 
+  - colonie de Plymouth
+indice_6 : 
+  - Pilgrim Fathers
 questions:
  - Navire marchand de 180 tonneaux  commandé par le maître d'équipage Christopher Jones. J'ai récupéré les passagers du Speedwell, contraint d'abandonner son voyage. Ayant quitté Plymouth avec 102 passagers à bord, j'ai traversé l'Atlantique et atteint l'Amérique...
 culture_g_score: 77
 culture_g_justification: "Navire emblématique de la colonisation anglaise de l’Amérique, associé aux Pères pèlerins et au Mayflower Compact."
+revue_claude: 2026-12-25
 ---
 ![Image de Mayflower](https://upload.wikimedia.org/wikipedia/commons/7/71/Mortagne-sur-Gironde_Civellier_Mayflowers_2013.jpg)
 

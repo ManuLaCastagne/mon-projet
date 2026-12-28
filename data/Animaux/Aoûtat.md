@@ -17,16 +17,13 @@ questions:
  - Larve d'un arthropode de la famille des Trombididae dont un des noms est associé à l'été, je suis difficile à voir malgré...
 culture_g_score: 27
 culture_g_justification: "Acarien responsable de démangeaisons, très peu rentable en dehors de questions médicales spécialisées."
+revue_claude: 2026-12-27
 ---
 ![Image de Aoûtat](https://upload.wikimedia.org/wikipedia/commons/f/fa/Ao%C3%BBtat.jpg)
 
 ###### Questions
 
-Quel petit mammifère possédant des épines [[venimeuses]] est découvert sur l'île de [[Sumatra]] en 2004 dans la réserve de [[Batang Gadis]] ?
-
-Comment se nomme le papillon de nuit découvert en 2005 dans la région de [[Madagascar]] au sein de la forêt primaire de [[Betampona]] ?
-
-En 2015, quel poisson aux couleurs vives et aux motifs distinctifs est découvert dans les récifs coralliens de [[Papouasie-Nouvelle-Guinée]] ?
+Quelle larve d'acarien, active en fin d'été, provoque de vives démangeaisons en piquant la peau ?
 
 ###### Description
 

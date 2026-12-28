@@ -22,6 +22,11 @@ indice_6 :
   - Firework
 questions:
  - Chanteuse américaine qui apparaît à côté du Pokémon Pikachu dans un clip sorti en mai dernier,  fille d'un couple de pasteurs pentecôtistes, je débute en chantant du gospel.
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Star mondiale de la pop, régulièrement associée à Firework, Teenage Dream et ses records, mais moins structurante que les très grands monuments de la musique."
 revue_claude: 2026-11-25
@@ -45,9 +50,3 @@ Elle a marqué l'histoire de la musique avec son album "Teenage Dream", sorti en
 Un fait étonnant concernant [[Katy Perry]] est qu'elle détient un record mondial pour être la première artiste féminine à avoir cinq titres issus du même album à atteindre le sommet du [[Billboard Hot 100]]. 
 
 En 2015, [[Katy Perry]] a également livré une performance spectaculaire pendant le [[Super Bowl XLIX]] avec une audience estimée à plus de 118 millions de téléspectateurs, faisant de cette prestation la plus regardée de l'histoire du Super Bowl à l'époque.
-
-###### Archives questions
-
-En quelle année l'album "[[Teenage Dream]]" de [[Katy Perry]] a-t-il été initialement publié ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été la première artiste féminine à avoir cinq singles d'un même album au numéro un du [[Billboard Hot 100]] avec l'album "[[Teenage Dream]]" ? <!-- cm003 remplacée 2026-11-23 -->

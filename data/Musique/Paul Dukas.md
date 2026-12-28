@@ -18,10 +18,16 @@ indice_5:
   - Ariane et Barbe-Bleue
 indice_6:
   - L'Apprenti sorcier
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+  - "critique"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Compositeur français principalement retenu pour « L’Apprenti sorcier », référence classique fréquente mais relativement concentrée."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-28
 ---
 
 ###### Questions

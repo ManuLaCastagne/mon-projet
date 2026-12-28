@@ -22,6 +22,11 @@ indice_6 :
   - modernisation du commerce
 questions:
  - D'Emile Zola. Racontant l'extraordinaire développement d'un grand magasin qui fait péricliter les petites boutiques du quartier….
+auteur:
+  - "[[Émile Zola]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roman majeur de Zola, très rentable pour la littérature, le naturalisme, la société industrielle et l’histoire des grands magasins."
 revue_claude: 2026-11-26
@@ -45,9 +50,3 @@ Ce roman s'inspire de la révolution du commerce moderne à [[Paris]], mettant e
 Un fait étonnant mais peu connu sur [[Au Bonheur des Dames]] est que [[Émile Zola]] a minutieusement effectué une enquête sur le fonctionnement des grands magasins parisiens, passant des heures à observer et à prendre des notes au [[Bon Marché]], ce qui fait de ce roman une source précieuse d'informations sur la société parisienne de la fin du XIXe siècle. 
 
 Par ailleurs, ce roman est reconnu pour avoir, peu de temps après sa publication, influencé l'architecture et l'organisation des grands centres commerciaux à travers le monde, en autant de répliques de l'empire commercial fictif qu'est le magasin [[Au Bonheur des Dames]].
-
-###### Archives questions
-
-Quel ouvrage de [[Émile Zola]] explore la mutation du commerce sous l'effet de la révolution industrielle, notamment à travers le personnage de [[Octave Mouret]] et son établissement commercial intitulé [[Au Bonheur des Dames]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre met en scène le succès phénoménal d'un magasin dédié aux [[dames]] à Paris, tout en intégrant une analyse sociale du rôle des femmes au sein de la société française du XIXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

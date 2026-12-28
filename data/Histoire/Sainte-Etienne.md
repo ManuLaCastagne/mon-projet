@@ -41,11 +41,3 @@ En 1820, la création de la première ligne de chemin de fer continentale qui re
 Fait peu connu, [[Sainte-Etienne]] est également appelée la "ville aux sept collines", partageant cette caractéristique avec des villes comme [[Rome]], soulignant son relief particulier bien que cela soit souvent négligé par rapport à son passé industriel. 
 
 Enfin, la ville a été reconnue par l'[[UNESCO]] en 2010 comme "Ville créative de design", illustrant sa capacité à renaître et s'adapter aux changements économiques et culturels récents.
-
-###### Archives questions
-
-Dans quelle ville française a été fondée en [[1823]] la première manufacture d'armes moderne qui deviendra plus tard l'[[École Nationale Supérieure des Mines de Saint-Étienne]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel site a vu l'introduction de la première ligne de chemin de fer de France en 1827, permettant le transport du charbon jusqu'à [[Andrézieux-Bouthéon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a été l'un des premiers centres de production industrielle de la passementerie au [[XVIIIe siècle]], un savoir-faire qui atteindra son apogée au [[XIXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

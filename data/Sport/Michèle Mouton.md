@@ -20,16 +20,22 @@ indice_6 :
   - Pikes Peak International Hill Climb
 questions:
  - Quelle ancienne femme pilote automobile, née en juin 1951, célèbre pour avoir remporté 4 rallyes de Championnat...
+nationalite:
+  - "France"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Figure importante du rallye féminin, mais principalement mobilisée dans quelques questions spécialisées sur le sport automobile."
+revue_claude: 2026-12-27
 ---
 ![Image de Michèle Mouton](https://upload.wikimedia.org/wikipedia/commons/a/a4/Mich%C3%A8le_Mouton_in_2011.jpg)
 
 ###### Questions
 
-Qui est devenue en [[1982]] la [[première femme]] à remporter une manche de [[Championnat du monde des rallyes]] lors du [[Rallye de Sanremo]] ? <!-- score: 4 -->
+Qui est devenue en 1981 la [[première femme]] à remporter une manche du [[Championnat du monde des rallyes]], lors du Rallye Sanremo ?
 
-Qui a cofondé en [[1988]] la course de côtes [[Race of Champions]] pour célébrer les pilotes de rallye à travers le monde ?
+Quelle pilote organise depuis 1988 la [[Race of Champions]], en fin de saison automobile ?
 
 Quelle pilote française a terminé deuxième au classement général du [[Championnat du monde des rallyes]] en [[1982]], marquant ainsi l’histoire du sport automobile ?
 

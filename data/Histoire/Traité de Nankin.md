@@ -20,6 +20,10 @@ indice_6 :
   - Traité de paix signé en 1842
 questions:
  - En 1842, par quel traité la Chine cède-t-elle Hong Kong aux britanniques ?
+pays:
+  - "Chine impériale"
+  - "HMS Cornwallis (1813)"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Traité clé de l’histoire de la Chine moderne, reliant guerre de l’Opium, Hong Kong et système des traités inégaux."
 revue_claude: 2026-12-06
@@ -43,9 +47,3 @@ Ce traité a contraint la Chine à céder [[Hong Kong]] au Royaume-Uni, inaugura
 Un fait étonnant est qu’il est considéré comme le premier des "traités inégaux" imposés à la Chine, établissant un précédent pour d'autres accords similaires dans les années suivantes. 
 
 En outre, le traité a abouti à l’ouverture de cinq ports chinois au commerce britannique, dont le célèbre port de [[Shanghai]], changeant radicalement la dynamique commerciale en Asie.
-
-###### Archives questions
-
-Quel est le [[traité]] signé en [[1842]] marquant la fin de la première [[guerre de l'opium]] entre le [[Royaume-Uni]] et la [[Chine]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel document historique a ouvert plusieurs [[ports chinois]] au [[commerce extérieur]] pour la première fois au XIXème siècle ? <!-- cm003 remplacée 2026-11-23 -->

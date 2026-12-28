@@ -47,9 +47,3 @@ Le jeûne du mois de ramadan (saoum ou siyam), qui dure de l'aube au coucher du 
 Le pèlerinage à La Mecque (hajj), qui doit s'effectuer au moins une fois dans sa vie, si le croyant en a les moyens physiques et matériels.
 
 Un fait étonnant est que la ville de [[Samarra]], située de nos jours en Irak, a été un important centre de savoir sunnite au IXe siècle, contenant notamment la célèbre mosquée d'Al-Askari. Le mouvement sunnite se distingue par son adhésion aux quatre écoles de jurisprudence, dont l'école hanafite est la plus suivie. Le sunnisme reconnait la succession des califes commencée avec [[Abou Bakr]] en 632, peu après la mort du prophète [[Mahomet]] à [[Médine]].
-
-###### Archives questions
-
-Quel courant de l'[[islam]] est connu pour avoir majoritairement suivi les enseignements des [[califes]] bien guidés après la mort du prophète [[Mahomet]] en 632 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle branche religieuse représente environ 85 à 90 % des musulmans dans le monde et est étroitement associée aux quatre [[schools]] de jurisprudence établies au VIIIe et IXe siècle ? <!-- cm003 remplacée 2026-11-23 -->

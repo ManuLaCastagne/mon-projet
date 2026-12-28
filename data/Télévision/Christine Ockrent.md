@@ -20,6 +20,13 @@ indice_6 :
   - 20 heures
 questions:
  - Au début des années 80,  quelle journaliste belge, surnommée la reine Christine...
+nationalite:
+  - "Belgique"
+  - "France"
+metier:
+  - "journaliste"
+  - "présentatrice"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pionnière majeure du journal télévisé français, intéressante pour l’histoire des médias et la place des femmes à la télévision."
 revue_claude: 2026-12-05
@@ -41,11 +48,3 @@ Elle est surtout connue pour avoir été la [[première femme]] à présenter le
 [[Christine Ockrent]] a également dirigé la rédaction de plusieurs magazines d'actualité, tels que "L'Express" et "Le Nouvel Observateur", et a été l'une des premières femmes à diriger un groupe audiovisuel public en France en travaillant pour [[France 24]] et [[RFI]] à partir de 2008. 
 
 Un fait étonnant la concernant est qu'elle a été, en 1982, la présentatrice de journal télévisé la mieux payée de France, ce qui peut surprendre considérant le contexte de l'époque où peu de femmes occupaient des postes aussi prestigieux.
-
-###### Archives questions
-
-Qui a été surnommée la [[reine Christine]] en raison de son influence sur le paysage audiovisuel des années 1980 en [[France]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle pionnière est devenue la première femme à présenter le [[journal télévisé]] en 1981 sur [[Antenne 2]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle journaliste a présenté le magazine d'actualité "[[Apostrophes]]" en l'absence de [[Bernard Pivot]] en 1985 ? <!-- cm003 archivée 2026-11-23 -->

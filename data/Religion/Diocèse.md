@@ -22,6 +22,7 @@ questions:
  - Le Code de droit canonique comme étant une portion du peuple de Dieu. Regroupé en provinces ecclésiastiques, je peux être associé...
 culture_g_score: 52
 culture_g_justification: "Terme institutionnel courant dans l’histoire religieuse, mais peu souvent réponse centrale d’un quiz généraliste."
+revue_claude: 2026-12-27
 ---
 ![Image de Diocèse](https://upload.wikimedia.org/wikipedia/commons/e/e8/Dioc%C3%A8se_Ypres_1789.svg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Terme institutionnel courant dans l’histoire religie
 Quel est le terme employé pour désigner une circonscription territoriale sous la juridiction d'un [[évêque]] dans l'[[Église catholique]] depuis le [[IVe siècle]] ?
 
 Comment nomme-t-on une entité administrative qui, lors du [[Concordat de 1801]], a été réorganisée en France pour aligner les frontières ecclésiastiques sur les frontières départementales ?
-
-Quel mot est utilisé pour qualifier une subdivision de l'[[Église anglicane]], où un [[évêque]] exerce son autorité, et qui a été officiellement établie au [[XVIe siècle]] ?
 
 ###### Description
 

@@ -7,21 +7,27 @@ tags:
 debut: 1932
 fin: 1978
 indice_1 : 
-  - Algérie
-indice_2 : 
-  - Président de 1965 à 1978
-indice_3 : 
-  - Révolution algérienne
-indice_4 : 
-  - Successeur d'Ahmed Ben Bella
-indice_5 : 
   - Réformes socialistes
-indice_6 : 
+indice_2 : 
+  - Révolution algérienne
+indice_3 : 
+  - Successeur d'Ahmed Ben Bella
+indice_4 : 
+  - Président de 1965 à 1978
+indice_5 : 
   - Non-alignement
+indice_6 : 
+  - Algérie
 questions:
  - En 1965, quel général et homme politique mène un coup d'Etat en Algérie et a été par la suite président de la République de son pays ?
+nationalite:
+  - "Algérie"
+metier:
+  - "militaire"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Dirigeant important de l’Algérie postcoloniale, mais surtout mobilisé dans des questions spécialisées sur l’histoire politique et énergétique du pays."
+revue_claude: 2026-12-26
 ---
 ![Image de Houari Boumédiène](https://upload.wikimedia.org/wikipedia/commons/3/3b/Houari_Boumediene%27s_Portrait.jpg)
 

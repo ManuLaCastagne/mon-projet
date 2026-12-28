@@ -39,11 +39,3 @@ Quel basketteur joue l'officier Fluzoo dans ''[[Copains pour toujours 2]]'' (201
 ###### Description
 
 [[Shaquille O'Neal]], célèbre pour sa carrière en NBA, a également fait des apparitions notables au cinéma. En 1996, il a joué le rôle principal dans le film [[Kazaam]], où il incarne un génie excentrique sortant d'une boîte à musique pour exaucer des vœux. Plus tard, en 1997, il a interprété le personnage principal dans [[Steel]], un super-héros basé sur le personnage de BD [[John Henry Irons]] de la franchise [[DC Comics]]. En dehors de ces rôles majeurs, il a également fait des caméos dans des films comme [[Scary Movie 4]] en 2006, montrant ainsi sa flexibilité et son sens de l'humour à l'écran.
-
-###### Archives questions
-
-Quel ancien joueur de [[NBA]] a doublé le personnage de [[Diesel]] dans le film d'animation [[Zambezia]] en 2012 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sportif, connu pour sa carrière en [[NBA]], a fait une apparition dans le film [[Grown Ups 2]] en 2013 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre joueur de basket-ball a joué le rôle principal dans le film de super-héros [[Steel]] en 1997 ? <!-- cm003 remplacée 2026-11-23 -->

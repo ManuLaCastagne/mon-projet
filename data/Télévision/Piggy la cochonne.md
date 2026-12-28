@@ -42,11 +42,3 @@ Reconnue pour sa passion dévorante pour [[Kermit la grenouille]], Piggy est aus
 Fait étonnant : [[Piggy la Cochonne]] est devenue si iconique qu'en 1979, elle a été sur la couverture du magazine [[People]], un privilège qui, à l'époque, était rare pour un personnage de fiction. 
 
 Bien qu'elle soit une marionnette, [[Piggy la Cochonne]] a été interprétée comme une véritable diva hollywoodienne, avec des aspirations à un Oscar et des performances mémorables qui l'ont installée dans la culture populaire mondiale.
-
-###### Archives questions
-
-Quel personnage emblématique du [[Muppet Show]], apparu pour la première fois en [[1976]], est connu pour son amour envers [[Kermit la grenouille]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage est interprété par [[Frank Oz]] et a même publié un album disco intitulé "Miss Piggy's Aerobique Exercise Workout Album" en [[1982]]? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage a joué aux côtés de [[Michael Caine]] dans le film "The Muppet Christmas Carol" sorti en [[1992]]? <!-- cm003 archivée 2026-11-23 -->

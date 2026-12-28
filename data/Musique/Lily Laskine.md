@@ -22,6 +22,12 @@ indice_6 :
   - enregistrement avec Jean-Pierre Rampal
 questions:
  - En 1909, dans l'orchestre de l'opéra de la ville de Paris, quelle fut la 1re femme admise ?
+nationalite:
+  - "France"
+metier:
+  - "harpiste"
+  - "musicienne"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Harpiste française reconnue historiquement, mais sujet spécialisé et rarement attendu hors des quiz consacrés à la musique classique."
 revue_claude: 2026-11-26
@@ -45,11 +51,3 @@ En 1934, elle devient la [[première femme]] harpiste à intégrer l'Orchestre n
 Fait étonnant, peu connu : [[Lily Laskine]] a enregistré plus de 100 œuvres pour la radio dans les années 1930 et 1940, faisant d'elle l'une des harpistes les plus prolifiques de son époque. 
 
 Elle a également contribué au rayonnement de la musique française à travers le monde en collaborant avec de nombreux compositeurs célèbres tels que [[Francis Poulenc]] et [[Darius Milhaud]].
-
-###### Archives questions
-
-Dans quel orchestre prestigieux [[Lily Laskine]] a-t-elle commencé sa carrière professionnelle en 1930 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle musicienne a été la première à être nommée Officier de la [[Légion d'honneur]] en 1958 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été la première harpiste à enregistrer une musique pour un film du célèbre réalisateur [[Sacha Guitry]] en 1935 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -17,16 +17,13 @@ questions:
  - Dans les déserts de Mongolie, quel petit rongeur de la famille des muridés et de la taille d'une souris peut se contenter de 4 ml d'eau par jour?
 culture_g_score: 28
 culture_g_justification: "La gerbille est surtout connue comme animal de compagnie ou modèle de laboratoire, ce qui limite son intérêt généraliste."
+revue_claude: 2026-12-27
 ---
 ![Image de Gerbille](https://upload.wikimedia.org/wikipedia/commons/5/53/Meriones_unguiculatus_-_Wilhelma.jpg)
 
 ###### Questions
 
-Cet animal, associé souvent aux enfants en tant qu'animal de compagnie, a été introduit initialement aux [[États-Unis]] dans les années [[1950]] depuis la [[Mongolie]]. 
-
-Quel rongeur au pelage soyeux a été impliqué dans des expériences spatiales par la [[NASA]] dans les années [[1980]] ? <!-- score: 4 -->
-
-En 1969, cet animal a été officiellement utilisé dans le cadre de recherches au [[Université de New York]], devenant un modèle de rongeur populaire pour les études comportementales.
+Quel petit rongeur de Mongolie, importé aux États-Unis dans les années 1950, est devenu un animal de compagnie courant ?
 
 ###### Description
 

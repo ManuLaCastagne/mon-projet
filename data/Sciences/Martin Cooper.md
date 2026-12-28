@@ -20,8 +20,15 @@ indice_6 :
   - Ingénieur américain
 questions:
  - Quel est cet ingénieur, posant avec le 1er téléphone mobile de l'histoire à avoir émis un appel, hors téléphones de voiture. Cet appareil pesait plus de 1 kg.
+nationalite:
+  - "États-Unis"
+metier:
+  - "ingénieur"
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Inventeur du premier téléphone portable et du premier appel mobile, sujet classique mais centré sur une innovation précise."
+revue_claude: 2026-12-27
 ---
 ![Image de Martin Cooper](https://upload.wikimedia.org/wikipedia/commons/1/1f/2007Computex_e21Forum-MartinCooper.jpg)
 
@@ -30,8 +37,6 @@ culture_g_justification: "Inventeur du premier téléphone portable et du premie
 En [[1973]], quel ingénieur a réalisé le tout premier appel téléphonique à partir d'un téléphone mobile portable, révolutionnant ainsi la téléphonie mobile ?
 
 Quel est le nom de l'inventeur américain qui a dirigé l'équipe de recherche chez [[Motorola]] pour développer le premier téléphone portable, rendu public en [[1973]] ? <!-- score: 6 -->
-
-Qui est crédité de l'invention du premier téléphone cellulaire et a effectué le premier appel public sur un téléphone mobile le 3 avril [[1973]] ? <!-- score: 6 -->
 
 ###### Description
 

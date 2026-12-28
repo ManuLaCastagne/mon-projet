@@ -41,11 +41,3 @@ Sous quel nom est restée célèbre [[Jeanne Bécu]], dernière favorite de [[Lo
 Un fait étonnant est que la Comtesse du Barry fut exécutée lors de la [[Révolution française]], le 8 décembre 1793, marquant ainsi une fin tragique pour celle qui avait été l'une des femmes les plus influentes de son temps.
 
 Particularité moins connue, elle fut l'une des rares favorites royales à avoir été issue de milieu modeste, étant la fille illégitime d'une couturière, ce qui ne l'empêcha pas de jouer un rôle significatif dans la vie politique et culturelle de la cour de [[Versailles]].
-
-###### Archives questions
-
-Quelle personnalité historique, née en [[1743]] et célèbre pour sa beauté, fut impliquée dans des intrigues de cour à [[Versailles]] sous le règne de [[Louis XV]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fut le nom de l'une des dernières favorites du roi [[Louis XV]], guillotinée en [[1793]] pendant la [[Révolution française]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel était le pseudonyme sous lequel [[Jeanne Bécu]] est devenue une figure influente de la cour royale française au XVIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->

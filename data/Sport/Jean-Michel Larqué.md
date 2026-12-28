@@ -20,6 +20,12 @@ indice_6 :
   - Football
 questions:
  - Ayant formé avec Thierry Roland un célèbre...
+nationalite:
+  - "France"
+metier:
+  - "commentateur sportif"
+  - "entraîneur"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Ancien capitaine des Verts et commentateur de Téléfoot, Larqué relie football historique, télévision et culture populaire française."
 revue_claude: 2026-12-12
@@ -43,11 +49,3 @@ Il a été capitaine de l'équipe de [[AS Saint-Étienne]] avec laquelle il a re
 Après sa carrière de joueur, il est devenu célèbre en tant que commentateur sportif, notamment en duo avec [[Thierry Roland]] sur [[TF1]]. 
 
 Fait étonnant, [[Jean-Michel Larqué]] est reconnu pour avoir lancé la célèbre expression "coup du sombrero" lors de ses commentaires, une terminologie qui n'existait pas auparavant dans le paysage sportif français.
-
-###### Archives questions
-
-Quel ancien joueur de football né en [[1947]] à [[Nouvelle Vague]], est également connu pour sa carrière de journaliste sportif et de consultant à [[TF1]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel footballeur français a remporté sept titres de champion de [[France]] avec l'[[AS Saint-Étienne]] dans les années [[1970]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien capitaine de l'[[AS Saint-Étienne]] a co-présenté l'émission télévisée culte [[Téléfoot]] à partir de [[1984]] ? <!-- cm003 remplacée 2026-11-23 -->

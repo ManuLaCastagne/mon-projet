@@ -26,17 +26,14 @@ questions:
  - Quelle station balnéaire de Vendée abrite un boulevard de mer long de 2 km appelé le Remblai?
 culture_g_score: 60
 culture_g_justification: "Les Sables-d’Olonne sont fortement associés au Vendée Globe et à la façade atlantique, mais leurs autres angles restent limités."
+revue_claude: 2026-12-28
 ---
 ![Image de Sables-d'Olonne](https://upload.wikimedia.org/wikipedia/commons/f/fe/Les_Sables-d%27Olonne-01.JPG)
 
 ![[Carte_Sables-d'Olonne.png]]
 ###### Questions
 
-Quel est le point de départ du célèbre [[Vendée Globe]], une course à la voile en solitaire, sans escale et sans assistance, créée en 1989 ?
-
-Dans quelle ville située sur la côte ouest de la France peut-on trouver la [[Tour d'Arundel]], un élément notable du patrimoine historique local datant du [[15ème siècle]] ?
-
-Quel est le lieu accueillant chaque été le festival de jazz connu sous le nom de [[Festival Jazz au Pays des Olonnes]] depuis 1994 ?
+De quel port vendéen part le [[Vendée Globe]], tour du monde à la voile en solitaire, sans escale et sans assistance, créé en 1989 ?
 
 ###### Description
 

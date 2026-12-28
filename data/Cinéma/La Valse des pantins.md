@@ -20,6 +20,11 @@ indice_5 :
   - Jerry Lewis
 indice_6 : 
   - satire sociale
+realisateur:
+  - "[[Martin Scorsese]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film important de Scorsese et de la filmographie de De Niro, offrant plusieurs repères cinématographiques mais restant relativement spécialisé."
 revue_claude: 2026-12-08
@@ -41,9 +46,3 @@ Ce film explore les thèmes de la célébrité et de l'obsession dans une socié
 Un fait étonnant est que [[La Valse des pantins]] a été un échec commercial à sa sortie, contrairement à beaucoup des autres films de [[Scorsese]], mais il a depuis gagné un statut culte et est souvent cité comme l'une de ses œuvres les plus sous-estimées. 
 
 Le film a également été présenté au [Festival de Cannes] de 1983, bien qu'il n'ait pas obtenu de prix à cette occasion.
-
-###### Archives questions
-
-Quelle production, souvent considérée comme une satire mordante sur la célébrité, a été projetée lors du [[Festival de Cannes]] en 1983 mais n'a pas été retenue en compétition officielle ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel film de [[Martin Scorsese]], sorti en 1983, met en scène [[Robert De Niro]] dans le rôle d'un comédien obsessionnel et désillusionné ? <!-- cm003 remplacée 2026-11-23 -->

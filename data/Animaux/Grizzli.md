@@ -38,9 +38,3 @@ Ils possèdent une bosse caractéristique sur le dos, qui est en réalité un am
 Un fait étonnant concernant les grizzlis est la découverte de [[Clyde]], un grizzli du [[Zoo national de Washington D.C.]] qui pesait plus de 816 kg, l'un des poids les plus lourds enregistrés pour cette espèce en captivité, démontrant ainsi leur capacité à accumuler de la masse. 
 
 Les efforts pour leur préservation sont en partie menés à travers des initiatives établies depuis [[1975]], date à laquelle ils furent mis sous protection en vertu de la Loi sur les espèces en voie de disparition des États-Unis.
-
-###### Archives questions
-
-Quel animal filmé pour le documentaire célèbre "[[Grizzly Man]]" de [[Werner Herzog]] en [[2005]] est connu pour sa puissance et son intelligence ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal a été désigné comme l'un des symboles officiels de l'État du [[Montana]] en [[1983]] ? <!-- cm003 remplacée 2026-11-23 -->

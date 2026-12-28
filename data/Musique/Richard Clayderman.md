@@ -23,18 +23,25 @@ indice_6 :
   - Albums multiples
 questions:
  - Depuis 1977, quel pianiste français a vendu plus de 22 millions  d'exemplaires de sa "Ballade pour Adeline" ?
+nationalite:
+  - "France"
+metier:
+  - "pianiste"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Pianiste connu internationalement pour Ballade pour Adeline, mais dont les usages en quiz restent concentrés sur ce succès."
+revue_claude: 2026-12-28
 ---
 ![Image de Richard Clayderman](https://upload.wikimedia.org/wikipedia/commons/c/c9/Richard_Clayderman.jpg)
 
 ###### Questions
 
-Quel pianiste surnommé le « [[Prince du romantique]] » a enregistré en 1976 l'album qui contient la célèbre [[Ballade pour Adeline]] ?
+Quel pianiste publie en 1976 le 45 tours « [[Ballade pour Adeline]] », composé par [[Paul de Senneville]] ?
 
-Quel artiste né sous le nom de [[Philippe Pagès]] est devenu une star internationale après avoir vendu plus de 90 millions d'albums à travers le monde ?
+Quel pianiste, né Philippe Pagès en 1953 à Paris, a vendu plus de 90 millions de disques ?
 
-Quel musicien a commencé sa carrière par des études de piano au [[Conservatoire de Paris]] à l'âge de 12 ans en 1965 ?
+Quel pianiste, fils d'un professeur d'accordéon de [[Romainville]], est admis au [[Conservatoire de Paris]] à 12 ans ?
 
 ###### Description
 

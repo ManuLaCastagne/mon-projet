@@ -20,6 +20,12 @@ indice_6 :
   - participation à On n'est pas couché
 questions:
  - Quel ancien étudiant de Sciences Po a fait une carrière dans la fiscalité internationale ?
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "humoriste"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Acteur et humoriste français identifiable par quelques rôles et émissions, mais peu incontournable dans les quiz généralistes."
 revue_claude: 2026-12-05
@@ -41,11 +47,3 @@ Né à [[Paris]] en [[1973]], il a d'abord poursuivi une carrière dans la finan
 Un fait étonnant à propos de [[François-Xavier Demaison]] : il a remporté le [[Globe de Cristal]] en [[2008]] pour son rôle dans le film "[[Coluche, l'histoire d'un mec]]", une performance qui lui a valu d'être largement reconnu comme l'un des talents les plus polyvalents de sa génération. 
 
 Dans le domaine de la télévision, il a participé à de nombreuses émissions, y compris le rôle de chroniqueur ou invité, témoignant de sa capacité à s'adapter à divers registres et formats.
-
-###### Archives questions
-
-Quel acteur a interprété enfant le personnage de [[François Pignon]] dans le téléfilm [[Le Dîner de cons]] adapté pour [[TF1]] en [[1998]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur incarnait le rôle principal dans la série télévisée [[Hard]] diffusée en [[France]] sur [[Canal+]] en [[2008]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel humoriste a co-animé l'émission [[On n'est pas que des cobayes]] sur [[France 5]] en [[2014]] ? <!-- cm003 archivée 2026-11-23 -->

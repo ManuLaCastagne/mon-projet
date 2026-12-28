@@ -43,7 +43,3 @@ Ce conflit a résulté en un traité inégal, le [[Traité de Nankin]], signé e
 Un fait étonnant est que la destruction par les autorités chinoises de plus de [[1 000]] tonnes d'opium à [[Humen]] en [[1839]] est souvent citée comme le déclencheur immédiat du conflit, marquant l'une des plus grandes destructions de drogue de l'histoire. 
 
 Moins connu est que ces événements ont aussi stimulé les débats en [[Grande-Bretagne]] sur la moralité du commerce de l'opium et les implications éthiques de l'expansion coloniale, conduisant à des divisions politiques internes.
-
-###### Archives questions
-
-Quel événement historique a été provoqué par l'interdiction de l'importation de [[l'opium]] en [[Chine]] par l'empereur [[Daoguang]] en 1839? <!-- cm003 remplacée 2026-11-23 -->

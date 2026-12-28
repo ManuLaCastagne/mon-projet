@@ -14,13 +14,12 @@ indice_5 :
   - Thalidomide
 indice_6 : 
   - Malformation congénitale
+revue_claude: 2026-12-27
 ---
 
 ![Image de Dysmélie]()
 
 ###### Questions
-
-Quelle anomalie congénitale affecte le développement normal des membres et est souvent abordée en [[pédiatrie]], [[orthopédie]] et [[génétique clinique]] ? 
 
 Quel terme médical grec combine les mots signifiant « difficile » et « membre » pour décrire une malformation des bras ou des jambes ? 
 

@@ -20,6 +20,12 @@ indice_5:
   - Goncourt du théâtre
 indice_6:
   - Humour et société
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Autrice de la pièce internationale Art et de plusieurs œuvres primées, permettant des questions sur le théâtre, le cinéma et la littérature contemporaine."
 ---

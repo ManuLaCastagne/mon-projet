@@ -18,8 +18,12 @@ indice_5:
   - Maillot rose
 indice_6:
   - Royaume-Uni
+nationalite:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Vainqueur ponctuel d’un Grand Tour, il demeure une référence récente et assez étroite du cyclisme britannique."
+revue_claude: 2026-12-27
 ---
 ![Image de Tao Geoghegan Hart](https://upload.wikimedia.org/wikipedia/commons/e/eb/Tao_Geoghegan_Hart.jpg)
 

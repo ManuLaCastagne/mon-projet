@@ -20,8 +20,14 @@ indice_6 :
   - Ferrari
 questions:
  - En 1955, quel pilote automobile surnommé Pétoulet et oncle d'un acteur célèbre a été le 1er Français à remporter un Grand prix de formule 1?
+nationalite:
+  - "France"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Pilote français historique aux succès à Monaco, au Mans et en Formule 1, mais référence désormais assez spécialisée."
+revue_claude: 2026-12-27
 ---
 ![Image de Maurice Trintignant](https://upload.wikimedia.org/wikipedia/commons/3/35/Maurice_Trintignant_-_El_Gr%C3%A1fico_1801.jpg)
 
@@ -29,9 +35,9 @@ culture_g_justification: "Pilote français historique aux succès à Monaco, au 
 
 Quel pilote de [[Formule 1]], surnommé "Le Vieux Renard", a remporté le [[Grand Prix de Monaco]] en [[1955]] ?
 
-Quel Français a été le premier à gagner une course de [[Formule 1]] au [[Grand Prix de France]] en [[1954]] ? <!-- score: 4 -->
+Quel pilote français a remporté le [[Grand Prix de Monaco]] 1955 au volant d'une Ferrari 625, sa première victoire en championnat du monde ?
 
-Quel pilote a remporté les [[24 Heures du Mans]] en [[1954]] et a aussi gagné un [[Grand Prix de Monaco]], illustrant sa polyvalence en sport automobile ?
+Quel pilote a remporté les [[24 Heures du Mans]] 1954 sur Ferrari, associé à José Froilán González ?
 
 ###### Description
 

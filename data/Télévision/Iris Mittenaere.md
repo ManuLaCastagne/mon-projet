@@ -20,6 +20,12 @@ indice_5 :
   - Chroniqueuse sur TF1
 indice_6 : 
   - reine de beauté
+nationalite:
+  - "France"
+metier:
+  - "mannequin"
+  - "animatrice de télévision"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Personnalité médiatique connue pour Miss France, Miss Univers et la télévision, mais dont l'importance culturelle demeure limitée."
 ---

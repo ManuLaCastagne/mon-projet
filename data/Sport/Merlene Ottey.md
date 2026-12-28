@@ -18,6 +18,10 @@ indice_5:
   - Record de longévité
 indice_6:
   - Championnats du monde
+nationalite:
+  - "Jamaïque"
+  - "Slovénie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Sprinteuse très décorée et durablement performante, utile pour l’athlétisme, la Jamaïque, la Slovénie et les Jeux olympiques."
 revue_claude: 2026-12-12
@@ -43,9 +47,3 @@ Au cours de sa carrière, elle a participé à sept [[Jeux Olympiques|Jeux olymp
 Un fait peu connu est qu'elle est devenue la plus vieille sprinteuse à participer à une finale olympique lorsqu'elle a pris part à la finale du relais [[4 × 100 mètres]] en 2000 à l'âge de 40 ans.
 
 Elle a remporté un total de neuf médailles olympiques, bien qu'aucune ne soit en or, ce qui en fait l'athlète avec le plus de médailles sans jamais avoir remporté l'or.
-
-###### Archives questions
-
-Quelle athlète a remporté une médaille pour la [[Slovénie]] lors des [[Jeux Olympiques]] de [[Sydney 2000]] à l'âge de 40 ans ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle athlète est surnommée la "Queen of the Track" et a réussi à concourir à sept éditions des [[Jeux Olympiques]], la première étant en [[Moscou 1980]] et la dernière en [[Athènes 2004]] ? <!-- cm003 remplacée 2026-11-23 -->

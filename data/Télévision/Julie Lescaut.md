@@ -20,6 +20,9 @@ indice_6 :
   - adaptions de romans de policiers
 questions:
  - Dans quelle série télévisée française diffusée dès 1992 Véronique Genest interprète-t-elle un commissaire de police?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Série policière française extrêmement durable et populaire, fournissant des questions récurrentes sur la fiction télévisée."
 ---

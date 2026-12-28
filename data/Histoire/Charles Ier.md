@@ -7,31 +7,28 @@ tags:
 debut: 1600
 fin: 1649
 indice_1 : 
-  - Angleterre
+  - monarchie absolue
 indice_2 : 
-  - décapitation
+  - Stuart
 indice_3 : 
   - Révolution anglaise
 indice_4 : 
-  - monarchie absolue
-indice_5 : 
   - guerre civile
+indice_5 : 
+  - Angleterre
 indice_6 : 
-  - Stuart
+  - décapitation
 questions:
  - En janvier 1649, près de 4 ans après avoir été battu par les troupes de Oliver Cromwell, à Naseby, quel roi d'Angleterre, d'Ecosse et d'Irlande est exécuté?
 culture_g_score: 71
 culture_g_justification: "Roi anglais exécuté pendant la guerre civile, utile pour l’histoire britannique, la monarchie Stuart et les débuts de la science moderne."
+revue_claude: 2026-12-25
 ---
 ![Image de Charles Ier](https://upload.wikimedia.org/wikipedia/commons/d/d8/Charles_Ier_et_d%27Agn%C3%A8s.png)
 
 ###### Questions
 
 Quel roi d'[[Angleterre]] a été exécuté en [[1649]] après avoir été condamné pour haute trahison pendant la [[guerre civile anglaise]] ?
-
-Quel monarque de la [[Maison Stuart]] a été le dernier à être couronné dans la cathédrale de [[Holyrood]] à [[Édimbourg]] en [[1633]] ?
-
-Quel souverain d'[[Angleterre]] a autorisé la publication en [[1637]] du livre de [[William Harvey]] sur la circulation du sang ?
 
 ###### Description
 

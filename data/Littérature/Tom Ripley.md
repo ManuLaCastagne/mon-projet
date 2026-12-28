@@ -43,9 +43,3 @@ Quel personnage de [[Patricia Highsmith]] est le héros de cinq romans parus de 
 Un fait étonnant sur Ripley est qu'il est l'un des rares personnages de fiction à avoir survécu à cinq romans, toujours sans être arrêté pour ses crimes, le dernier livre étant paru en 1991 sous le titre [[Ripley Under Water]].
 
 Son histoire a été adaptée à plusieurs reprises au cinéma, notamment dans le film de 1999, où [[Matt Damon]] interprète son rôle avec brio, contribuant à l'immortalité du personnage dans la culture populaire.
-
-###### Archives questions
-
-Quel personnage littéraire est au centre de cinq romans, débute avec [[L'Inconnu du Nord-Express]] en 1955 et se poursuit jusqu'en 1991 avec "Ripley entre deux eaux" ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de [[Patricia Highsmith]], introduit en 1955, devient célèbre pour ses talents de caméléon social et d'usurpateur d'identité dans le roman "L'Inconnu du Nord-Express" ? <!-- cm003 remplacée 2026-11-23 -->

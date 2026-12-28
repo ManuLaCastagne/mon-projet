@@ -43,9 +43,3 @@ Quel écrivain d'origine sud-africaine, végétarien et défenseur des droits de
 Malgré sa notoriété, un fait étonnant sur Coetzee est qu'il est le premier écrivain à avoir remporté deux fois le [[Booker Prize]], en 1983 pour "[[Life & Times of Michael K]]" et en 1999 pour "[[Disgrace]]". 
 
 En 2003, [[John Maxwell Coetzee]] a reçu le [[prix Nobel de littérature]], solidifiant sa place parmi les grands noms de la littérature mondiale et lui apportant une reconnaissance universelle.
-
-###### Archives questions
-
-Quel auteur, la première personne à avoir reçu deux fois le [[Booker Prize]], l'a remporté pour les livres [[Disgrace]] (1999) et [[Life & Times of Michael K]] (1983) ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain sud-africain, à qui l'Université d'[[Adélaïde]] a décerné le titre de professeur émérite en 2002, est également célèbre pour son engagement pour les droits des animaux et le végétarisme ? <!-- cm003 remplacée 2026-11-23 -->

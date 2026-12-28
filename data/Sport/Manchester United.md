@@ -7,21 +7,22 @@ tags:
 debut: 1878
 fin: 
 indice_1 : 
-  - Old Trafford
+  - Cristiano Ronaldo
 indice_2 : 
-  - Sir Alex Ferguson
+  - Ryan Giggs
 indice_3 : 
   - Red Devils
 indice_4 : 
   - Premier League
 indice_5 : 
-  - Ryan Giggs
+  - Sir Alex Ferguson
 indice_6 : 
-  - Cristiano Ronaldo
+  - Old Trafford
 questions:
  - Dans quel club évoluait Éric Cantona ?
 culture_g_score: 97
 culture_g_justification: "Club mondialement célèbre, véritable marronnier sportif grâce à son histoire, ses titres, ses joueurs, Ferguson et la Premier League."
+revue_claude: 2026-12-26
 ---
 ![Image de Manchester United](https://upload.wikimedia.org/wikipedia/commons/3/3e/Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg)
 

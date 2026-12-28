@@ -22,16 +22,17 @@ questions:
  - Doté d'un cadre rigide ou suspendu en fonction des terrains accidentés parcourus, je suis plus ou moins lourd selon que je suis destiné à pratiquer la randonnée, l'enduro ou la descente. Vélo à roues épaisses et...
 culture_g_score: 80
 culture_g_justification: "Pratique sportive très répandue et discipline olympique, permettant des questions historiques, techniques, géographiques et compétitives."
+revue_claude: 2026-12-26
 ---
 ![Image de VTT](https://upload.wikimedia.org/wikipedia/commons/f/f9/Vtt_headquarters_espoo_finland.jpg)
 
 ###### Questions
 
-Quel sport, né dans les années [[1970]] en [[Géographie/Californie]], combine la pratique du vélo avec des terrains variés et accidentés en pleine nature ? 
+Quel type de vélo, apparu au milieu des années 1970 aux États-Unis, sert d'abord à organiser des épreuves de descente en montagne ?
 
-Comment appelle-t-on le sport qui est devenu discipline olympique aux [[Jeux Olympiques]] de [[Sydney]] en [[2000]] et qui se pratique principalement sur des chemins de terre et des sentiers de montagne ?
+Quel sport cycliste fait son entrée aux [[Jeux olympiques d'été de 1996|Jeux olympiques d'Atlanta]] en 1996, avec l'épreuve de cross-country ?
 
-Quel sport a vu le jour grâce à des passionnés qui ont modifié leurs vélos à [[Marin County]] pour des descentes dans les années [[1970]] ? <!-- score: 8 -->
+Quel sport naît de vélos modifiés par des passionnés pour dévaler les montagnes du [[comté de Marin]], en Californie ?
 
 ###### Description
 

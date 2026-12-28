@@ -7,21 +7,28 @@ tags:
 debut: 1820
 fin: 1878
 indice_1 : 
-  - Premier roi de l'Italie unifiée
-indice_2 : 
   - Maison de Savoie
-indice_3 : 
-  - Proclamation en 1861
-indice_4 : 
+indice_2 : 
   - Garibaldi
-indice_5 : 
+indice_3 : 
   - Risorgimento
-indice_6 : 
+indice_4 : 
   - Monument à Rome
+indice_5 : 
+  - Proclamation en 1861
+indice_6 : 
+  - Premier roi de l'Italie unifiée
 questions:
  - Roi de Sardaigne considéré avec son ministre Cavour comme le créateur de l'unité italienne…
+nationalite:
+  - "Italie"
+metier:
+  - "monarque"
+  - "souverain"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Premier roi de l’Italie unifiée, utile pour le Risorgimento, la monarchie italienne et les figures de l’unification."
+revue_claude: 2026-12-25
 ---
 ![Image de Victor-Emmanuel II](https://upload.wikimedia.org/wikipedia/commons/9/9e/Monument_to_Victor_Emmanuel_II_%28Venice%29.jpg)
 
@@ -30,8 +37,6 @@ culture_g_justification: "Premier roi de l’Italie unifiée, utile pour le Riso
 Quel monarque est devenu le premier roi de [[l'Italie]] unifiée en [[1861]] ?
 
 Qui a gouverné le [[royaume de Sardaigne]] avant de devenir le roi d'[[Italie]] ?
-
-Quel roi a inauguré le [[monument national de Rome]], connu sous le nom de [[Vittoriano]], dont la construction a commencé en [[1885]] ?
 
 ###### Description
 

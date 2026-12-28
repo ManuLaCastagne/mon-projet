@@ -26,6 +26,7 @@ questions:
  - Jusqu'en 1980, date de son indépendance, quel nom la République du Vanuatu portait-elle?
 culture_g_score: 36
 culture_g_justification: "Ancien nom du Vanuatu utile pour une question de décolonisation et de condominium franco-britannique, mais peu transversal."
+revue_claude: 2026-12-28
 ---
 ![Image de Nouvelles-Hébrides](https://upload.wikimedia.org/wikipedia/commons/7/72/The_Landing_at_Tana_one_of_the_New_Hebrides%2C_by_William_Hodges.jpg)
 
@@ -33,11 +34,7 @@ culture_g_justification: "Ancien nom du Vanuatu utile pour une question de déco
 ![[Carte_Nouvelles-Hébrides.png]]
 ###### Questions
 
-Quel était le nom collectif des [[îles Vanuatu]] avant leur indépendance en 1980 ?
-
-Quel était le territoire sous condominium anglo-français à partir de 1906 avant de devenir [[Vanuatu]] ?
-
-Comment s'appelait la région mélanésienne qui a été connue sous sa forme européenne jusqu'à l'indépendance de [[Vanuatu]] en 1980 ?
+Quel condominium franco-britannique, créé en 1906, devient [[Vanuatu]] en 1980 ?
 
 ###### Description
 

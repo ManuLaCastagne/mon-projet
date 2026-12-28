@@ -24,6 +24,7 @@ questions:
  - Chanson française de 4 mn 20 sortie en 1985, j'ai fait l'objet d'un clip dans lequel joue la comédienne et réalisatrice Fejria Deliba. Hommage d'un chanteur à son épouse.
 culture_g_score: 77
 culture_g_justification: "Chanson majeure de Balavoine, fréquemment mobilisée pour ses thèmes de tolérance, son album et la chanson française des années 1980."
+revue_claude: 2026-12-28
 ---
 ![Image de L'Aziza]()
 
@@ -31,9 +32,9 @@ culture_g_justification: "Chanson majeure de Balavoine, fréquemment mobilisée 
 
 Quel titre de chanson de [[Daniel Balavoine]], sortie en 1985, rend hommage à sa femme d'origine juive-marocaine ?
 
-Quelle chanson, récompensée par une [[Victoire de la Musique]] en 1986, est souvent interprétée comme une célébration de la diversité et un appel à la tolérance ?
+Quelle chanson prend la tête du [[Top 50]] le 1er février 1986, une quinzaine de jours après la mort de son interprète ?
 
-Quel hit, figurant sur l'album [[Sauver l'amour]] de 1985, traite des thèmes de l'amour et de l'acceptation des différences culturelles ? <!-- score: 4 -->
+Quel premier extrait de l'album « [[Sauver l'amour]] » sort en single le 14 octobre 1985 ?
 
 ###### Description
 

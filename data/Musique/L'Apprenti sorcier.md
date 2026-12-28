@@ -44,9 +44,3 @@ Ce poème et cette composition musicale ont acquis une notoriété mondiale grâ
 Fait étonnant, [[L'Apprenti sorcier]] a été l'une des premières œuvres musicales à voir sa partition orchestrale publiée par la prestigieuse maison d'édition [[Durand]], un an après sa création en 1898. 
 
 Un record fascinant est que cette composition de [[Dukas]] a été enregistrée pour la première fois par un orchestre symphonique complet en 1929, marquant l'une des premières utilisations du processus de son stéréophonique en musique classique.
-
-###### Archives questions
-
-Quel est le titre de la composition symphonique créée par [[Paul Dukas]] en 1897, inspirée par le poème de [[Johann Wolfgang von Goethe]], qui est aussi connue pour avoir été reprise dans le film [[Cinéma/Fantasia]] de [[Disney]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle composition de [[Paul Dukas]], terminée en 1897, un jeune magicien subit les conséquences de ses actes après avoir donné vie à des objets inanimés, une pièce mondialement connue grâce à [[Cinéma/Fantasia]] ? <!-- cm003 archivée 2026-11-23 -->

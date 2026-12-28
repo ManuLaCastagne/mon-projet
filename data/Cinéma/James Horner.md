@@ -19,6 +19,11 @@ indice_5:
   - Avatar
 indice_6:
   - Apollo 13
+nationalite:
+  - "États-Unis"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 69
 culture_g_justification: "Compositeur de Titanic et de plusieurs grandes bandes originales, régulièrement mobilisable dans les questions de cinéma musical."
 revue_claude: 2026-12-08
@@ -39,7 +44,3 @@ Il a marqué l'histoire du cinéma avec sa bande originale de [[Titanic]], qui l
 Fait étonnant, peu de gens savent que [[James Horner]] a intégré des effets sonores particuliers d'un lion dans la musique du film [[Aliens]], sorti en 1986. 
 
 Il a collaboré avec [[James Cameron]] à plusieurs reprises, notamment pour les films [[Avatar]] en 2009 et [[Titanic]] en 1997, renforçant ainsi son statut de compositeur emblématique d'[[Hollywood]].
-
-###### Archives questions
-
-Quel compositeur, né en 1953, est connu pour ses collaborations fréquentes avec le réalisateur [[James Cameron]] a composé notamment la bande originale du film [[Braveheart]] sorti en 1995 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

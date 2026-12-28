@@ -20,8 +20,14 @@ indice_6 :
   - Mental Health
 questions:
  - En 2020, quelle joueuse de tennis japonaise a remporté l'US Open pour la 2e fois de sa carrière ?
+nationalite:
+  - "Japon"
+metier:
+  - "joueuse de tennis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Championne de tennis contemporaine associée à Serena Williams, aux tournois du Grand Chelem et à des enjeux médiatiques et sociaux."
+revue_claude: 2026-12-27
 ---
 ![Image de Naomi Osaka](https://upload.wikimedia.org/wikipedia/commons/f/f2/Naomi_Osaka_2017_Wimbledon.jpg)
 
@@ -29,9 +35,9 @@ culture_g_justification: "Championne de tennis contemporaine associée à Serena
 
 Quelle joueuse de tennis a battu [[Serena Williams]] lors de la finale controversée de l'[[US Open]] en [[2018]] ?
 
-Qui a remporté son premier titre du [[Grand Chelem]] à l'[[Open d'Australie]] en [[2019]] ?
+Quelle joueuse japonaise remporte l'[[Open d'Australie]] en 2019, quelques mois après l'[[US Open]] 2018 ?
 
-Quelle athlète est devenue la première joueuse de tennis à allumer le flambeau olympique lors des [[Jeux Olympiques de Tokyo]] en [[2021]] ?
+Quelle joueuse de tennis, dernière relayeuse de la flamme, allume la vasque olympique lors de la cérémonie d'ouverture des Jeux de Tokyo en 2021 ?
 
 ###### Description
 

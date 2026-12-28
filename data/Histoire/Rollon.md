@@ -7,21 +7,22 @@ tags:
 debut: 860
 fin: 932
 indice_1 : 
-  - Viking
-indice_2 : 
-  - Normandie
-indice_3 : 
   - chef
-indice_4 : 
-  - traité de Saint-Clair-sur-Epte
-indice_5 : 
-  - 911
-indice_6 : 
+indice_2 : 
+  - Viking
+indice_3 : 
   - premier duc
+indice_4 : 
+  - 911
+indice_5 : 
+  - traité de Saint-Clair-sur-Epte
+indice_6 : 
+  - Normandie
 questions:
  - En 911, à Saint-Clair-sur-Epte, à quel chef viking Charles le Simple abandonne-t-il la région de Rouen, Evreux et Lisieux?
 culture_g_score: 76
 culture_g_justification: "Fondateur traditionnel de la Normandie, il relie histoire viking, monarchie capétienne, traité de Saint-Clair-sur-Epte et histoire régionale."
+revue_claude: 2026-12-25
 ---
 ![Image de Rollon](https://upload.wikimedia.org/wikipedia/commons/4/49/Croix_Rollon_Heuland.JPG)
 

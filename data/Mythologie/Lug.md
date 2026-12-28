@@ -19,6 +19,7 @@ indice_6:
   - Relié au soleil et à la lumière
 culture_g_score: 48
 culture_g_justification: "Lug est une divinité celtique intéressante pour la mythologie irlandaise et Lughnasadh, mais peu fréquente dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Lug](https://upload.wikimedia.org/wikipedia/commons/9/9b/2012_Pf%C3%A4lzerwald_298_H%C3%BChnerstein_Panorama_Lug.JPG)
 
@@ -29,8 +30,6 @@ Quel dieu celtique des Arts et des Techniques a dirigé les Irlandais lors de le
 Quel dieu aux multiples compétences, associé à l'intelligence et à l'artisanat, est souvent considéré comme l'équivalent gaulois de [[Hermès]] et [[Mercure (mythologie)]] ?
 
 Quel personnage de la [[mythologie celtique]], célébré lors de la fête de [[Lughnasadh]] le 1er août, était considéré comme le souverain des dieux et le maître de toutes les compétences ?
-
-Quel dieu issu de la mythologie irlandaise, dont le nom signifie "lumineux", est souvent reconnu pour avoir dirigé les [[Tuatha Dé Danann]] pendant la bataille de [[Mag Tuired]] en 1897 avant notre ère ?
 
 ###### Description
 

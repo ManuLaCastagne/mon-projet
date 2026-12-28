@@ -26,10 +26,15 @@ indice_6_archive_cm034:
   - "Sibérie de l'Ouest"
 questions:
  - Communiquant avec la Méditerranée à travers la mer de Marmara par les détroits du Bosphore et des Dardanelles.
+pays:
+  - "Russie"
+  - "Ukraine"
+  - "Turquie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Mer stratégique fréquemment liée à la géographie européenne, à la Russie, à la Crimée et à plusieurs conflits."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 ---
 ![Image de Mer Noire](https://upload.wikimedia.org/wikipedia/commons/f/fb/Black_Sea_Nasa_May_25_2004.jpg)
 
@@ -38,9 +43,7 @@ revue_claude: 2026-11-25
 
 Quelle mer a donné son ancien nom, le Pont-Euxin, au terme d'« euxinisme », qui désigne l'absence d'oxygène dans ses eaux profondes ?
 
-Quelle mer, située entre l'Europe de l'Est et l'Asie occidentale, a été le théâtre de la guerre de [[Crimée]] de 1853 à 1856 ?
-
-Dans quelle mer le sulfure d'hydrogène s'accumule-t-il à des niveaux toxiques en profondeur, parce que ses eaux profondes, plus salées, ne se mélangent pas avec les eaux de surface ?
+Quelle mer baigne [[Sébastopol]], base navale assiégée pendant la [[guerre de Crimée]] (1853-1856) ?
 
 ###### Description
 
@@ -51,12 +54,6 @@ Elle est alimentée par plusieurs grands fleuves, dont le [[Danube]], ce qui en 
 Un fait étonnant concernant la [[Mer Noire]] est qu'elle possède la plus grande zone anoxique (sans oxygène) d'eau stratifiée dans le monde, couvrant environ 90% de sa profondeur totale, ce qui rend la plupart de ses eaux profondes pratiquement dépourvues de vie marine. 
 
 Dans les années 1960, des analyses au carbone 14 de sédiments ont révélé que la mer Noire était, il y a près de 8 000 ans, un lac d'eau douce, avant que des eaux salées venues de la Méditerranée ne s'y déversent par le [[Bosphore]], bouleversant son écosystème.
-
-###### Archives questions
-
-Quel est le nom de la mer où se trouve le plus grand lac anoxique du monde, dépourvu d'oxygène en profondeur depuis plus de 7 000 ans ? <!-- cm034 corrigée 2026-11-25 -->
-
-Dans quelle mer le phénomène de "sulfure d'hydrogène" persiste-t-il à des niveaux toxiques en profondeur, en grande partie en raison de l'absence de courants majeurs ? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

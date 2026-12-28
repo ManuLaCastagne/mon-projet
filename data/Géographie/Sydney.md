@@ -22,6 +22,9 @@ indice_5 :
   - Jardin botanique royal de Sydney
 indice_6 : 
   - The Rocks
+pays:
+  - "Australie"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Métropole mondialement célèbre, associée à son opéra, aux Jeux de 2000, à l'Australie, au sport et à de nombreux repères géographiques."
 revue_claude: 2026-11-25
@@ -46,11 +49,3 @@ Bien que [[Sydney]] ne soit pas la capitale de l'[[Australie]], elle est fréque
 Un fait étonnant : [[Sydney]] abrite le pont [[Harbour Bridge]], qui permet aux visiteurs aventuriers de grimper jusqu'au sommet, offrant une vue panoramique à 134 mètres au-dessus de l'eau. 
 
 En 2000, [[Sydney]] a accueilli les [[Jeux olympiques d'été]], qui ont été décrits par le président du Comité olympique international de l'époque, [[Juan Antonio Samaranch]], comme étant "les meilleurs Jeux olympiques jamais organisés".
-
-###### Archives questions
-
-En quelle ville a été inauguré en [[1973]] le célèbre [[Opéra de Sydney]], un des bâtiments les plus emblématiques au monde ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville se trouve le port naturel connu sous le nom de [[Port Jackson]], qui est considéré comme l'un des plus grands et plus beaux ports du monde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville australienne a accueilli les [[Jeux Olympiques d'été]] en [[2000]], marquant la cérémonie d'ouverture avec un spectacle époustouflant ? <!-- cm003 remplacée 2026-11-23 -->

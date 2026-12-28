@@ -14,6 +14,7 @@ indice_5 :
   - Féminin sacré
 indice_6 : 
   - Kundalini
+revue_claude: 2026-12-27
 ---
 
 ![Image de Shakti](https://upload.wikimedia.org/wikipedia/commons/e/eb/Shakti_microcontroller.png)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel terme désigne l'énergie divine féminine dans l'hindouisme, souvent associée à la création et à la préservation de l'univers ?
-
-Quel est le nom de la danseuse, chorégraphe et actrice indienne, fille de [[Henry Chapier]], qui a marqué le cinéma indien par sa polyvalence en danse classique et moderne ?
-
-Quel mot désigne l'une des principales figures du [[yoga]] en Inde, personnifiée comme la consort de [[Shiva]] et représentant l'essence de la puissance créatrice ?
 
 ###### Description
 

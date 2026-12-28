@@ -20,6 +20,11 @@ indice_6:
   - France
 questions:
   - En France, à quelle famille associe-t-on Louis, ancien champion d'Europe dans les années 80 et Michel, promoteur de combats?
+nationalite:
+  - "France"
+metier:
+  - "boxeur"
+identite: a_verifier
 culture_g_score: 28
 culture_g_justification: "Ancien boxeur français aux titres européens, mais sa présence dans les quiz généralistes reste très limitée."
 ---

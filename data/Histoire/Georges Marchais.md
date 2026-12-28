@@ -7,31 +7,33 @@ tags:
 debut: 1920
 fin: 1997
 indice_1 : 
-  - Parti communiste français
+  - programme commun
 indice_2 : 
-  - secrétaire général
+  - controverses
 indice_3 : 
   - élection présidentielle 1981
 indice_4 : 
-  - programme commun
+  - secrétaire général
 indice_5 : 
-  - controverses
+  - Parti communiste français
 indice_6 : 
   - rôle pendant la Guerre froide
 questions:
  - Lors d'un débat télévisé du début des années 80, quel homme politique a répondu à Alain Duhamel   "C'était p't'être pas vot' question mais c'est ma réponse!" ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Dirigeant emblématique du PCF, retenu pour son franc-parler, les débats télévisés et la vie politique française de la seconde moitié du XXe siècle."
+revue_claude: 2026-12-26
 ---
 ![Image de Georges Marchais](https://upload.wikimedia.org/wikipedia/commons/3/3e/Georges_Marchais.JPG)
 
 ###### Questions
 
-Quel secrétaire général emblématique du [[Parti communiste français]] a déclaré en 1980 : "Il vaut mieux être chômeur ici qu'ouvrier là-bas" à propos des travailleurs immigrés ?
+De quel secrétaire général du [[Parti communiste français]] les imitateurs [[Thierry Le Luron]] et Pierre Douglas ont-ils popularisé le « Taisez-vous, Elkabbach ! », phrase qu'il n'a en réalité jamais prononcée ?
 
-Quel homme politique notoirement connu pour son franc-parler a été la cible d'une imitation célèbre de [[Thierry Le Luron]] en 1980 reprenant sa phrase "Taisez-vous, [[Elkabbach]] !" ?
-
-Quel leader politique a marqué l'histoire du [[PCF]] de 1970 à 1994 en tant que secrétaire général et a été candidat à l'élection présidentielle de [[1981]] ?
+Quel homme politique est secrétaire général du [[Parti communiste français|PCF]] de 1972 à 1994 et candidat à l'élection présidentielle de [[1981]] ?
 
 ###### Description
 

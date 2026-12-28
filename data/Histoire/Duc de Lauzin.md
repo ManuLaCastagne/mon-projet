@@ -43,9 +43,3 @@ Bien qu'il ait été fiancé à [[Mademoiselle de Montpensier]], l'une des plus 
 En [[1671]], il fut emprisonné à la Bastille, puis au château de Pignerol, sur la base de soupçons politiques, et y resta incarcéré pendant dix longues années, jusque [[1681]]. 
 
 Un fait étonnant est que le [[Duc de Lauzin]] fut finalement élevé au rang de duc seulement après sa libération, en [[1692]], bien après le début de sa chute en disgrâce.
-
-###### Archives questions
-
-Quel titre fut porté par [[Antoine Nompar de Caumont]], connu pour être un favori du [[roi Louis XIV]] et ayant été nommé gouverneur du [[Béarn]] en 1663 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel noble français, ayant été emprisonné pendant dix ans à la [[Bastille]], fut libéré en 1681 grâce à l'intervention de sa cousine, la [[comtesse de Montespan]] ? <!-- cm003 remplacée 2026-11-23 -->

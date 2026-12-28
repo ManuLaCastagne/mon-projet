@@ -22,16 +22,23 @@ indice_6 :
   - César de la meilleure actrice
 questions:
  - En 2001, quelle comédienne reçoit le césar du meilleur jeune espoir féminin pour son rôle de Christine Papin dans "Les Blessures assassines" de Jean-Pierre Denis?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Actrice française récompensée et associée à quelques rôles marquants, mais de portée plus secondaire dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Sylvie Testud](https://upload.wikimedia.org/wikipedia/commons/2/2b/Sylvie_Testud_2011.jpg)
 
 ###### Questions
 
-Quelle actrice française a remporté le César de la meilleure actrice dans un second rôle en 2004 pour sa performance dans le film [[Les Blessures assassines]] ?
+Quelle actrice a reçu le [[César de la meilleure actrice]] en 2004 pour son rôle d'Amélie dans « [[Stupeur et Tremblements (film)|Stupeur et Tremblements]] » d'[[Alain Corneau]] ?
 
-Quel auteur a écrit le livre autobiographique [[Il n'y a pas beaucoup d'étoiles ce soir]], publié en 2008, relatant son expérience en tant que jeune actrice cherchant à percer dans l'industrie du cinéma ?
+Quelle actrice a publié en 2003, chez Pauvert, le récit autobiographique « [[Il n'y a pas beaucoup d'étoiles ce soir]] » sur sa vie de comédienne ?
 
 Quelle actrice a incarné [[Christine Papin]] dans le film [[Les Blessures assassines]], réalisé par [[Jean-Pierre Denis]] ?
 

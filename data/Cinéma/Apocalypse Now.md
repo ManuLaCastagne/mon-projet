@@ -18,6 +18,11 @@ indice_5 :
   - Guerre du Vietnam
 indice_6 : 
   - Colonel Kurtz
+realisateur:
+  - "[[Francis Ford Coppola]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Chef-d’œuvre incontournable sur la guerre du Vietnam, régulièrement interrogé par Coppola, Conrad, ses acteurs, sa musique et ses répliques."
 revue_claude: 2026-12-14
@@ -41,7 +46,3 @@ Ce film épique s'inspire librement de la nouvelle "Heart of Darkness" de [[Jose
 Le tournage a été marqué par de nombreux défis, notamment un ouragan qui a détruit une majorité des décors, laissant la production suspendue durant des semaines aux Philippines. 
 
 Fait étonnant, la bande originale du film reconnaissable dès les premières notes, a notamment contribué à populariser la célèbre chanson "The End" des [[The Doors]].
-
-###### Archives questions
-
-Quel long-métrage célèbre comptant la célèbre réplique "J'aime l'odeur du napalm au petit matin" a remporté la [[Palme d'or]] au [[Festival de Cannes]] en [[1979]] ? <!-- cm003 remplacée 2026-11-23 -->

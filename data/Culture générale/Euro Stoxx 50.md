@@ -3,6 +3,11 @@ tags:
   - XXe
   - Années_1990
 date: 1999
+pays:
+  - "Allemagne"
+identite: a_verifier
 ---
-Question : Quel indice boursier a été créé en 1999 du cours des 50 valeurs européennes…
 
+###### Questions
+
+Quel indice boursier suit le cours des 50 plus grandes valeurs de la zone euro ?

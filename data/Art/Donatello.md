@@ -23,18 +23,24 @@ indice_6 :
   - Saint Georges
 questions:
  - A quel sculpteur italien, protégé de Cosme de Médicis, doit-on cette statue équestre représentant le condottiere Gattamelata ?
+nationalite:
+  - "Italie"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Donatello est un grand sculpteur de la Renaissance, associé à David, au relief et aux débuts de la sculpture moderne."
+revue_claude: 2026-12-23
 ---
 ![Image de Donatello](https://upload.wikimedia.org/wikipedia/commons/9/95/Cinq_ma%C3%AEtres_de_la_Renaissance_florentine_Mus%C3%A9e_du_Louvre_Peintures_INV_267_-_Donatello.jpg)
 
 ###### Questions
 
-Quel sculpteur de la Renaissance a créé la première statue en bronze de [[David]] en taille réelle autour de 1440 ?
+Quel sculpteur de la Renaissance réalise vers 1440 un « [[David (Donatello)|David]] » en bronze, aujourd'hui au [[Bargello]] ?
 
-Quel artiste est reconnu pour avoir innové l'usage du [[schiacciato]], une technique de bas-relief, dans ses œuvres au début du [[XVe siècle]] ?
+Quel sculpteur emploie le « relievo schiacciato », bas-relief très aplati, sur le socle de son « Saint Georges », vers 1417 ?
 
-Quel sculpteur florentin, né en 1386, est considéré comme un pionnier dans l'utilisation de la perspective en sculpture, influençant grandement l'art de la [[Renaissance]] ?
+Quel sculpteur florentin, né vers 1386 et mort en 1466, est le fils d'un cardeur de laine ?
 
 ###### Description
 

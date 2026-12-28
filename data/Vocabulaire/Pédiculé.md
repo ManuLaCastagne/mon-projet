@@ -14,6 +14,7 @@ indice_5 :
   - Gobie
 indice_6 : 
   - Chevesne
+revue_claude: 2026-12-27
 ---
 
 ![Image de Pédiculé](https://upload.wikimedia.org/wikipedia/commons/4/48/Abbatiale_Saint-Riquier_reliquaire_p%C3%A9dicul%C3%A9_cropped.jpg)
@@ -23,8 +24,6 @@ indice_6 :
 Dans le monde des [[plantes]], quel terme utilise-t-on pour décrire des fruits ou des feuilles rattachés à la tige par un [[pédoncule]]?
 
 Quel adjectif emploie-t-on en [[botanique]] pour qualifier un organe qui est porté par une sorte de pédoncule, par opposition à [[sessile]]?
-
-Dans le domaine de la [[biologie]], comment appelle-t-on une structure qui présente un allongement, ou un support, parfois rencontré chez certaines espèces de [[plantes]] et même chez certains [[animaux]]?
 
 ###### Description
 

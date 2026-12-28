@@ -18,6 +18,11 @@ indice_5 :
   - longtemps aux côtés de Léon Zitrone
 indice_6 : 
   - a débuté à Télé Monte Carlo
+nationalite:
+  - "France"
+metier:
+  - "animatrice"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Figure marquante des speakerines françaises, surtout susceptible d’apparaître dans des questions historiques sur la télévision."
 revue_claude: 2026-12-10
@@ -40,11 +45,3 @@ Elle est notamment connue pour avoir été l'une des voix emblématiques de [[TF
 Un fait étonnant à propos de [[Denise Fabre]] est qu'elle a longtemps détenu le record pour avoir été l'une des rares speakerines à s'évanouir en direct, un événement inhabituel survenu alors qu'elle annonçait le programme "Cette soirée-là" en [[1981]]. 
 
 En parallèle de sa carrière télévisuelle, [[Denise Fabre]] s'est engagée en politique, devenant adjointe au maire de [[Nice]] aux côtés de [[Christian Estrosi]] en [[2008]].
-
-###### Archives questions
-
-Quelle ancienne speakerine, élue [[adjointe au maire]] de [[Nice]] en [[2008]], a marqué le monde de la télévision française avec une carrière emblématique ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la célèbre speakerine qui a travaillé à [[TF1]] pendant plus de vingt ans et qui fut reconnue pour ses incroyables fous rires à l'antenne dans les années [[1970]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est la personnalité de la télévision française ayant reçu la médaille de [[l'Ordre national du Mérite]] en [[1994]], honorée pour sa contribution au paysage audiovisuel français ? <!-- cm003 archivée 2026-11-23 -->

@@ -21,6 +21,7 @@ indice_6 :
   - Sud de la France
 culture_g_score: 24
 culture_g_justification: "Candidat de téléréalité principalement connu des amateurs du genre, sans réelle portée dans les quiz généralistes."
+revue_claude: 2026-12-23
 ---
 ![Image de Kevin Guedj]()
 
@@ -29,8 +30,6 @@ culture_g_justification: "Candidat de téléréalité principalement connu des a
 Quel candidat a été révélé par l'émission [[Les Marseillais]] en 2015 avant de devenir une personnalité incontournable de la télé-réalité française ?
 
 Quel membre emblématique de [[Les Guedj]], couple iconique de la télé-réalité, s'est marié avec [[Carla Moreau]] en 2020 ?
-
-Quel ancien participant des [[Marseillais]] a publié sa propre émission intitulée [[La Mif]] en 2022 pour partager sa vie de famille avec le public ?
 
 ###### Description
 

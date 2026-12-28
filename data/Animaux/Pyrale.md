@@ -17,6 +17,7 @@ questions:
  - Quel papillon crépusculaire  est représenté par une espèce dite "du maïs", dont les larves font des dégâts  dans les cultures ?
 culture_g_score: 27
 culture_g_justification: "Insecte ravageur connu surtout dans des contextes agricoles ou environnementaux précis, avec peu de présence dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Pyrale](https://upload.wikimedia.org/wikipedia/commons/9/9e/Invasion_pyrale_2016_02.jpg)
 
@@ -24,9 +25,7 @@ culture_g_justification: "Insecte ravageur connu surtout dans des contextes agri
 
 Quel type de papillon nocturne a dévasté des hectares de buis en [[France]] en [[2017]] ?
 
-Quelle créature de la famille des [[Crambidae]] a été observée pour la première fois en [[Allemagne]] en [[2006]] avant de se propager en [[Europe]] ?
-
-Quel insecte ravageur, connu pour ses chenilles défoliantes, a été introduit par accident en [[Europe]] à la suite de l'importation de végétaux asiatiques dans les années [[2000]] ?
+Quel papillon venu d'Asie, détecté en Allemagne en 2006, ravage aujourd'hui les buis d'Europe ?
 
 ###### Description
 

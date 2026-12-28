@@ -7,25 +7,26 @@ tags:
 debut: 1459
 fin: 1519
 indice_1 : 
-  - Empereur du Saint-Empire
-indice_2 : 
   - membre de la maison de Habsbourg
-indice_3 : 
-  - régna de 1493 à 1519
-indice_4 : 
-  - père de Philippe le Beau
-indice_5 : 
+indice_2 : 
   - marié à Marie de Bourgogne
+indice_3 : 
+  - père de Philippe le Beau
+indice_4 : 
+  - régna de 1493 à 1519
+indice_5 : 
+  - Empereur du Saint-Empire
 indice_6 : 
   - surnommé le dernier chevalier
 culture_g_score: 67
 culture_g_justification: "Empereur des Habsbourg utile pour les mariages dynastiques, la Renaissance et la formation de la puissance habsbourgeoise."
+revue_claude: 2026-12-25
 ---
 ![Image de Maximilien Ier](https://upload.wikimedia.org/wikipedia/commons/9/94/Maximilien_Ier_Bernhard_Strigel.jpg)
 
 ###### Questions
 
-Quel empereur [[romain germanique]], couronné en [[1508]], a été le premier à utiliser le titre de « [[Empereur élu des Romains]] » sans couronnement papal ?
+Quel empereur [[Saint-Empire romain germanique|romain germanique]] est proclamé en [[1508]] « empereur élu des Romains » sans couronnement par le pape ?
 
 Quel souverain du [[Saint-Empire romain germanique]] a initié les [[Mariages bourguignons]], dont l'une des conséquences a été la future domination des [[Habsbourg]] sur une grande partie de l'[[Europe]] au début du [[XVIe siècle]] ?
 

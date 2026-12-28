@@ -43,9 +43,3 @@ Créée par [[Brenda Hampton]], cette série a marqué les esprits par sa longé
 Le personnage de [[Reverend Eric Camden]] est interprété par [[Stephen Collins]], tandis que [[Catherine Hicks]] joue le rôle de [[Annie Camden]], sa femme, présentant des défis et des leçons de vie à leurs cinq enfants. 
 
 Fait étonnant, la série a établi un record pour avoir diffusé plus de 200 épisodes avec la même distribution principale intacte, une rareté dans les séries familiales de l'époque.
-
-###### Archives questions
-
-Quel programme télévisé diffusé sur [[The WB]] jusqu'en [[2006]], puis sur [[CW]], se concentre sur les défis quotidiens et les dilemmes moraux d'une famille nombreuse? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel feuilleton éducatif des années [[90]] et début [[2000]], les enfants d’une large famille évoluent sous l’œil vigilant du révérend [[Eric Camden]] et de sa femme [[Annie]]? <!-- cm003 remplacée 2026-11-23 -->

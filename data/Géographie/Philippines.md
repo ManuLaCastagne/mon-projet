@@ -48,11 +48,3 @@ Sa capitale, [[Manille]], est située sur l'île de [[Luzon]] qui est la plus gr
 Un fait étonnant à propos des Philippines est qu'elles sont le deuxième plus grand producteur mondial de noix de coco, un secteur économique crucial depuis les années 1870. 
 
 Le [[Mont Apo]], situé sur l'île de [[Mindanao]], détient le record du sommet le plus élevé du pays, culminant à 2 954 mètres.
-
-###### Archives questions
-
-Quel pays est connu pour avoir la capitale la plus densément peuplée du monde, [[Manille]], avec une densité de population de plus de 42 000 habitants par kilomètre carré en 2023 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays, composé de plus de [[7 000 îles]], est situé dans l'océan Pacifique occidental et a une population dépassant les 100 millions d'habitants ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel archipel asiatique, anciennement colonisé par [[l'Espagne]], a été nommé en l'honneur du roi [[Philippe II d'Espagne]] ? <!-- cm003 remplacée 2026-11-23 -->

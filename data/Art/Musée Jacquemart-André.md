@@ -23,6 +23,9 @@ indice_6 :
   - salon des peintres
 questions:
  - Quel musée parisien installé, depuis 1913, dans un hôtel particulier du boulevard Haussmann, doit son nom au couple d'amateurs d'art à l'origine de ses collections ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Le musée Jacquemart-André est un établissement artistique parisien notable, toutefois moins incontournable que les grands musées nationaux."
 revue_claude: 2026-12-05
@@ -44,9 +47,3 @@ Une caractéristique fascinante de ce musée est qu'il abrite le seul ensemble d
 [[Nélie Jacquemart]] a légué l'intégralité de sa collection et de l'immobilier à l'[[Institut de France]] en 1912, transformant ainsi leur résidence en un musée public en 1913.
 
 Parmi les œuvres d'art prestigieuses exposées, on trouve des peintures de [[Sandro Botticelli]], [[Rembrandt]], et [[Fragonard]], qui font du Musée Jacquemart-André une véritable référence pour les amateurs d'art du monde entier.
-
-###### Archives questions
-
-Quel [[musée]] abrite une remarquable collection d'art italien, incluant des œuvres de [[Botticelli]] et [[Bellini]], dans un cadre conçu au [[XIXe siècle]] par les époux [[Edouard André]] et [[Nélie Jacquemart]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel [[musée parisien]] peut-on admirer la célèbre galerie de peintures du [[Siècle d'Or hollandais]], inaugurée en 1913 dans un ancien hôtel particulier ? <!-- cm003 archivée 2026-11-23 -->

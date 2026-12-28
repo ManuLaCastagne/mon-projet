@@ -41,11 +41,3 @@ Elle est surnommée la "Symphonie des mille" en raison de l'énorme effectif req
 Cette œuvre, explorant des thèmes spirituels et philosophiques, fut composée dans un temps record pour Mahler, durant seulement quelques mois d'un été en 1906, un fait étonnant sachant la complexité de la symphonie. 
 
 Fait remarquable, la première de l'œuvre en 1910 fut dirigée par [[Gustav Mahler]] lui-même et fut l'un des plus grands succès de sa vie, avec une audience de célébrités telle qu'[[Arnold Schönberg]] et [[Richard Strauss]] parmi les spectateurs.
-
-###### Archives questions
-
-Quel surnom, faisant référence au grand nombre de ses choristes et instrumentistes, a-t-on donné à cette symphonie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la huitième [[symphonie]] de [[Gustav Mahler]] en raison du grand nombre de musiciens requis ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle œuvre de [[Gustav Mahler]], créée en 1910, plus de mille interprètes étaient réunis pour la première représentation ? <!-- cm003 archivée 2026-11-23 -->

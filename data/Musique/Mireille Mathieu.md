@@ -20,6 +20,11 @@ indice_5:
   - La Paloma adieu
 indice_6:
   - Acropolis Adieu
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Grande voix de la chanson française, associée à plusieurs tubes, à l’Eurovision et à la variété télévisée, avec une transversalité moyenne."
 revue_claude: 2026-12-19
@@ -49,13 +54,3 @@ En 1974, elle réussit l'exploit de se produire au mythique [[Olympia (salle)]],
 ###### Oeuvres
 
 [[Mon Credo]]
-
-###### Archives questions
-
-Quelle artiste, née en 1946, était une invitée régulière de l'émission de [[Michel Drucker]], "[[Champs-Élysées (émission)]]", où elle a marqué les esprits par ses performances impressionnantes ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-En 1977, quelle chanteuse souhaitait que "[[la paix soit sur le monde, pour les cent mille ans qui viennent]]" dans la chanson "[[Mille colombes]]"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteuse française est surnommée le [[rossignol d'Avignon]] et a commencé sa carrière après avoir remporté le concours de chant "On chante dans mon quartier" en 1965 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel icône de la chanson française a chanté lors de l'inauguration officielle de l'[[Opéra de Sydney]] en 1973, en présence de la reine [[Elizabeth II]] ? <!-- cm003 remplacée 2026-11-23 -->

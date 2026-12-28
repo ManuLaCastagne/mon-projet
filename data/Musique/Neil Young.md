@@ -18,6 +18,13 @@ indice_5 :
   - After the Gold Rush
 indice_6 : 
   - Canadian singer-songwriter
+nationalite:
+  - "Canada"
+  - "États-Unis"
+metier:
+  - "chanteur"
+  - "auteur-compositeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande figure du folk rock, offrant de nombreux repères sur ses albums, groupes, chansons et l’histoire musicale nord-américaine."
 revue_claude: 2026-12-19
@@ -41,7 +48,3 @@ Il a acquis une immense popularité dans les années 1960 et 1970 avec des titre
 Un fait étonnant est qu'en 1982, [[Neil Young]] est devenu le premier artiste à sortir un album entièrement numérique, intitulé "Trans", un exploit rarement connu mais marquant dans l'histoire de la musique. 
 
 En 1995, il a été intronisé au [[Rock and Roll Hall of Fame]] non seulement en tant qu'artiste solo mais également en tant que membre de [[Buffalo Springfield]], ce qui souligne son influence durable sur la scène musicale.
-
-###### Archives questions
-
-Quel chanteur et compositeur canadien a sorti l'album emblématique "[[Harvest]]" en [[1972]] ? <!-- cm003 remplacée 2026-11-23 -->

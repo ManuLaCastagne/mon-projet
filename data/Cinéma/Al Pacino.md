@@ -21,6 +21,11 @@ indice_5:
   - Michael Corleone
 indice_6:
   - Un après-midi de chien
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Acteur universellement célèbre grâce au Parrain, à Scarface, aux Oscars et à une filmographie emblématique."
 revue_claude: 2026-12-14
@@ -46,9 +51,3 @@ Un fait étonnant est qu'il a refusé le rôle principal de [[Star Wars]], celui
 [[Pacino]] a débuté sa carrière sur scène et a rejoint l'[[Actors Studio]] en 1966, où il a été formé par [[Lee Strasberg]], devenant un maître de la Méthode [[Stanislavski]].
 
 Il naît le 25 avril 1940 dans le quartier d'East Harlem, à [[Manhattan]] (New York), de parents italo-américains. <!-- cm043 enrichissement 2026-12-09 -->
-
-###### Archives questions
-
-Quel acteur interprète le gangster cubain Tony Montana dans Scarface de [[Brian De Palma]] en 1983, personnage devenu célèbre notamment pour la réplique « Say hello to my little friend! » ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, huit fois nommé à l’Oscar du meilleur acteur, a finalement remporté la statuette en 1993 pour son rôle de Frank Slade, lieutenant-colonel aveugle et irascible, dans Le Temps d’un week-end ([[Scent of a Woman]]) ? <!-- cm003 remplacée 2026-11-23 -->

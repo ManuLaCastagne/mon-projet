@@ -41,9 +41,3 @@ Le mouvement littéraire des "Hussards" émerge après la [[Seconde Guerre mondi
 Fait étonnant, le mouvement des "Hussards" tire son nom du livre d'[[Arturo Pérez-Reverte]], non lié directement au groupe, mais qui influença la manière dont on se souvient de ce courant littéraire. 
 
 En 1984, [[Jacques Laurent]] remporte le prestigieux prix Goncourt avec son roman « Les Bêtises », marquant ainsi une consécration personnelle et collective pour ce groupe d'auteurs.
-
-###### Archives questions
-
-Quel groupe littéraire des années [[1960]] incluait des écrivains comme [[Roger Nimier]] et [[Antoine Blondin]] et était connu pour son esprit de révolte contre les conventions établies ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom porte le mouvement littéraire qui s'inspire des jeunes officiers de [[Napoléon]] et compte parmi ses membres [[Jacques Laurent]], fondé en [[1950]] ? <!-- cm003 remplacée 2026-11-23 -->

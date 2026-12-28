@@ -22,6 +22,12 @@ indice_6 :
   - Into My Arms
 questions:
  - Participant à la scène post-punk locale avec mes 1ers groupes, je m'installe en Europe en 1980 et fonde en 84 le groupe Bad Seeds.  Rocker australien dont Johnny Cash a repris le succès "The Mercy Seat"...
+nationalite:
+  - "Australie"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Figure importante du rock indépendant et du post-punk, mais moins fréquente dans les quiz généralistes que les grandes stars du rock."
 revue_claude: 2026-11-25
@@ -45,11 +51,3 @@ Dès 1973, il fonde le groupe [[The Birthday Party]], qui est devenu l'un des pi
 En 1984, Nick Cave a formé le groupe [[Nick Cave and the Bad Seeds]], qui est aujourd'hui l'un des groupes les plus durables et influents de la musique rock, avec plus de dix-sept albums studio à leur actif. 
 
 Fait étonnant : en 1996, Nick Cave a demandé à être retiré de la liste des nominations des [[MTV Video Music Awards]], arguant qu'il ne souhaitait pas que son travail soit soumis à une compétition.
-
-###### Archives questions
-
-Dans quel groupe de post-punk formé en [[Australie]] en 1982 a débuté [[Nick Cave]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Pour quel film d'[[Andrew Dominik]], sorti en 2007, [[Nick Cave]] a-t-il composé la bande originale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a sorti l'album solo iconique "[[The Boatman's Call]]" en 1997 ? <!-- cm003 remplacée 2026-11-23 -->

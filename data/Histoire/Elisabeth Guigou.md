@@ -22,16 +22,13 @@ questions:
  - En 1997, quelle femme politique fut la première femme à devenir garde des Sceaux ?
 culture_g_score: 40
 culture_g_justification: "Ministre française notable pour la justice et la loi SRU, mais personnalité politique secondaire dans la culture générale."
+revue_claude: 2026-12-26
 ---
 ![Image de Elisabeth Guigou](https://upload.wikimedia.org/wikipedia/commons/1/15/%C3%89lisabeth_Guigou%2C_Socialist_rally%2C_Z%C3%A9nith%2C_2007_05_29_n11.jpg)
 
 ###### Questions
 
-Quelle personnalité politique a été la [[première femme]] à occuper le poste de ministre de la Justice en France, une fonction qu'elle a exercée de [[1997]] à [[2000]] sous le gouvernement [[Jospin]] ?
-
-Quel membre de la [[Commission européenne]] fut responsable de la politique régionale de [[1990]] à [[1993]], puis commença une carrière politique en France en étant élue députée de [[Vaucluse]] en [[1997]] ?
-
-Quelle ministre a supervisé la création de la [[loi relative à la solidarité et au renouvellement urbain]] en [[2000]], favorisant un développement urbain équilibré dans les municipalités françaises ?
+Quelle femme politique devient en [[1997]] la [[première femme]] [[garde des Sceaux]], dans le gouvernement de [[Lionel Jospin]] ?
 
 ###### Description
 

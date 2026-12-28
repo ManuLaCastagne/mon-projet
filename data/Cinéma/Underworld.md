@@ -22,6 +22,7 @@ indice_6:
   - franchise cinématographique
 culture_g_score: 44
 culture_g_justification: "Franchise fantastique identifiable par Kate Beckinsale, les vampires et les Lycans, mais peu centrale dans la culture cinématographique générale."
+revue_claude: 2026-12-27
 ---
 ![Image de Underworld](https://upload.wikimedia.org/wikipedia/commons/c/c4/Underworld_%28223233%29.jpg)
 

@@ -45,11 +45,3 @@ Le long-métrage met en scène un chat anthropomorphe, nommé [[Félix]], qui r�
 La bande originale du film, composée par [[Ludovic Guerin]], a remporté le prestigieux prix de la [[Meilleure Musique de Film]] aux Oscars en 1987. 
 
 Le film a également été salué pour sa séquence d'animation innovante où [[Félix]] danse sur le plateau d'un talk-show, une scène devenue mythique et souvent citée dans les rétrospectives cinématographiques des années 1980.
-
-###### Archives questions
-
-Quel [[film]] français de 1971 mettant en scène [[Jean Gabin]] et [[Simone Signoret]] traite des relations complexes d'un couple en crise ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film réalisé par [[Pierre Granier-Deferre]] en 1971 a été récompensé du [[Prix du Jury]] lors du [[Festival international du film de Berlin]] et présente un [[chat]] comme élément central ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long-métrage, sorti en 1971, est adapté du roman éponyme de [[Georges Simenon]] et explore la vie d'un couple vieillissant vivant avec un animal de compagnie symbolique ? <!-- cm003 remplacée 2026-11-23 -->

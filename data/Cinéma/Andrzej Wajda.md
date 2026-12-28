@@ -22,6 +22,12 @@ indice_6:
   - Cendres et diamant
 questions:
   - En 1980, dans le film "Le Chef d'orchestre", quel cinéaste polonais met en scène un musicien qui retourne dans la patrie d'où il s'est...
+nationalite:
+  - "Pologne"
+metier:
+  - "réalisateur"
+  - "metteur en scène"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Grand cinéaste polonais lié à l’histoire politique et artistique de son pays, mais relativement peu présent dans les quiz grand public."
 revue_claude: 2026-12-08
@@ -47,11 +53,3 @@ Il a remporté la [[Palme d'or|Palme d'Or]] au [[Festival de Cannes]] en 1981 po
 En 2000, l'[[Académie des Oscars]] lui a décerné un Oscar d'honneur pour l'ensemble de sa carrière, soulignant son impact durable sur le cinéma mondial. 
 
 Parmi ses films les plus notables, on trouve également [[Cendres et diamant]] sorti en 1958, considéré comme un chef-d'œuvre du cinéma polonais et un film emblématique de la période post-Seconde Guerre mondiale.
-
-###### Archives questions
-
-Quel cinéaste polonais, dont le film [[Człowiek z marmuru]] a remporté le [[Prix FIPRESCI]] au Festival de Cannes en 1978, est connu pour avoir influencé le cinéma socialiste en [[Pologne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur est devenu le premier Polonais à recevoir un [[Oscar d'honneur]] pour l'ensemble de sa carrière cinématographique en 2000, qui inclut des films tels que [[Katyń]] et [[Georges Danton]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel metteur en scène a fondé l'une des institutions cinématographiques les plus influentes en [[Europe]], l'[[École de cinéma de Lodz]], où ont été formés bon nombre de réalisateurs polonais célèbres ? <!-- cm003 remplacée 2026-11-23 -->

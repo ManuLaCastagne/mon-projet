@@ -20,6 +20,12 @@ indice_6 :
   - lunettes et cheveux courts
 questions:
  - Emission télévisée d'environ 2 heures réalisée par Massimo Manganaro, j'ai été diffusée de 94 à 2009. Débutant par un générique dû au percussionniste Guem, j'ai reçu un Sept d'or dans la catégorie meilleure émission de société.
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "producteur de télévision"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Animateur et producteur associé à plusieurs émissions très connues, notamment Ça se discute et Toute une histoire."
 revue_claude: 2026-12-21

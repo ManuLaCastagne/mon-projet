@@ -24,8 +24,9 @@ culture_g_score: 60
 culture_g_justification: "Prix Nobel de littérature 2026 : lauréat incontournable des questions d'actualité, autrice encore peu traduite en France."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-21
+revue_claude: 2026-12-27
 ---
+![Image de Anne Carson](https://upload.wikimedia.org/wikipedia/commons/2/2e/Anne_Carson%2C_poet%2C_at_the_2024_National_Book_Awards.jpg)
 
 ###### Questions
 

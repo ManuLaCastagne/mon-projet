@@ -20,8 +20,14 @@ indice_5:
   - Le Boulet
 indice_6:
   - Le Goût des autres
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Acteur français très identifié par plusieurs succès et César, mais moins transversal et fréquent que les grandes figures comiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Gérard Lanvin](https://upload.wikimedia.org/wikipedia/commons/8/89/G%C3%A9rard_Lanvin_Cannes.jpg)
 

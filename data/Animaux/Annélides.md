@@ -17,16 +17,17 @@ questions:
  - Représentés par l'arénicole ou le lombric, nous devons notre nom à notre corps formé d'anneaux.
 culture_g_score: 60
 culture_g_justification: "Groupe zoologique utile pour les vers de terre, la décomposition et la biodiversité marine."
+revue_claude: 2026-12-27
 ---
 ![Image de Annélides](https://upload.wikimedia.org/wikipedia/commons/d/d1/Annelida_collage_%282%29.png)
 
 ###### Questions
 
-Quel groupe d'animaux a été étudié par [[Charles Darwin]] pendant 39 ans, notamment pour leurs effets bénéfiques sur le sol, avant la publication de son livre « The Formation of Vegetable Mould Through the Action of Worms » en 1881 ?
+À quel embranchement appartiennent les vers de terre, sujet du dernier livre de [[Charles Darwin]] (1881) ?
 
-À quel groupe d'animaux appartiennent les [[vers de terre]], qui ont joué un rôle essentiel dans l'agriculture durable en aidant à la décomposition des matières organiques ?
+À quel embranchement d'animaux au corps segmenté appartiennent les sangsues ?
 
-Quel embranchement comprend les animaux marins appelés [[polychètes]], connus pour leur grande variété et leur présence depuis plus de 500 millions d'années dans les mers de l'ère [[Paléozoïque]] ?
+Quel embranchement comprend les vers marins appelés polychètes ?
 
 ###### Description
 

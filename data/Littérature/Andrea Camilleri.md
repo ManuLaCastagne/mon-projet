@@ -23,6 +23,12 @@ indice_6 :
   - auteur de roman
 questions:
  - A quel écrivain italien disparu en 2019 doit-on le roman "Le Manège des erreurs",  paru en France en 2020  et mettant en scène le commissaire Montalbano ?
+nationalite:
+  - "Italie"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Camilleri est surtout rentable pour la littérature policière italienne et le commissaire Montalbano, avec une portée transversale modérée."
 revue_claude: 2026-12-20
@@ -46,9 +52,3 @@ Né en 1925 à [[Porto Empedocle]], en Sicile, Camilleri a connu un succès inte
 Un fait surprenant souvent méconnu est qu'il a publié son premier roman à l'âge de 57 ans avec "Il corso delle cose" en 1978, un âge où la plupart des écrivains ont souvent déjà pris leur envol littéraire.  
 
 Il a continué d'écrire jusqu'à peu avant sa mort en 2019, produisant une œuvre impressionnante qui comprend plus de 30 romans consacrés à [[Montalbano]], dont certains ont été adaptés en série télévisée, renforçant encore davantage sa notoriété.
-
-###### Archives questions
-
-Quel auteur italien, né en 1925 et célèbre pour ses romans policiers mettant en scène le commissaire [[Salvo Montalbano]], a vendu plus de dix millions de livres rien qu'en [[Italie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, avant de devenir célèbre pour sa carrière littéraire, a travaillé comme réalisateur de télévision dans les années 1960 et a grandement contribué au succès de nombreuses adaptations de classiques littéraires en [[Italie]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,6 +22,12 @@ indice_6 :
   - 1897
 questions:
  - J'ai travaillé de nombreuses années sur mon oeuvre majeure, inspirée par l'histoire de Vlad Tepès, un prince de Valachie du XVe siècle. Auteur de "Dracula"...
+nationalite:
+  - "Irlande"
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Auteur presque indissociable de Dracula, marronnier des quiz grâce à la littérature gothique, au vampirisme et à Vlad l’Empaleur."
 revue_claude: 2026-12-20
@@ -45,11 +51,3 @@ Avant sa carrière littéraire, Stoker a travaillé pendant près de 27 ans comm
 Un fait peu connu est que Stoker détenait un intérêt particulier pour la mort et le mystique, lui ayant inspiré non seulement "Dracula" mais aussi d'autres œuvres moins célèbres comme "The Jewel of Seven Stars". 
 
 Un record notable lié à Stoker est son influence durable sur la culture populaire : "Dracula" a inspiré plus de films sur un personnage que tout autre roman, hormis "[[Sherlock Holmes]]", un exploit remarquable pour un livre publié il y a plus de 125 ans.
-
-###### Archives questions
-
-Quel auteur irlandais, né en 1847 et décédé en 1912, est célèbre pour avoir écrit le roman gothique publié en 1897? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a travaillé comme manager du célèbre acteur [[Henry Irving]] tout en écrivant son célèbre roman sur un vampire nommé [[Dracula]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a basé son personnage principal, [[Count Dracula]], sur des recherches et des récits concernant le chef de guerre valaque [[Vlad l'Empaleur]]? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->

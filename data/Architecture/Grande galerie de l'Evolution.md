@@ -42,11 +42,3 @@ Ce chef-d'œuvre architectural a été conçu par l'architecte [[Paul Chemetov]]
 Un fait étonnant est que cette grande galerie est éclairée par une verrière magistrale, qui s'étend sur 1 000 mètres carrés, permettant de recréer l'ambiance lumineuse en fonction des moments de la journée, un exploit technique et artistique unique. 
 
 Fait intéressant, le bâtiment d'origine, appelé autrefois la Galerie de zoologie, a été fermé en 1965 en raison de détériorations importantes causées par le climat et le temps.
-
-###### Archives questions
-
-Quel bâtiment a remplacé l'ancienne [[Galerie de Zoologie]] fermée en 1965 pour devenir une exposition vivante d'évolution biologique dans le [[Jardin des Plantes]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel espace muséal est célèbre pour ses dioramas d'animaux et des expositions sur la biodiversité, inauguré en 1994, dans le [[Ve arrondissement de Paris]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle structure architecturale, ouverte en 1994, est une composante majeure du [[Muséum national d'Histoire naturelle]] à [[Paris]] ? <!-- cm003 archivée 2026-11-23 -->

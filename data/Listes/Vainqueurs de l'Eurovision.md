@@ -1,3 +1,38 @@
+---
+tiroir: oui
+type: catalogue
+migration: cm106
+---
+
+- [[Irlande]] : Nombre de victoires : 7
+- [[Suède]] : Nombre de victoires : 7
+- [[France]] : Nombre de victoires : 5
+- [[Luxembourg]] : Nombre de victoires : 5
+- [[Royaume-Uni]] : Nombre de victoires : 5
+- [[Pays-Bas]] : Nombre de victoires : 5
+- [[Italie]] : Nombre de victoires : 3
+- [[Israël]] : Nombre de victoires : 4
+- [[Ukraine]] : Nombre de victoires : 3
+- [[Suisse]] : Nombre de victoires : 3
+- [[Norvège]] : Nombre de victoires : 3
+- [[Danemark]] : Nombre de victoires : 3
+- [[Allemagne]] : Nombre de victoires : 2
+- [[Autriche]] : Nombre de victoires : 2
+- [[Espagne]] : Nombre de victoires : 2
+- [[Azerbaïdjan]] : Nombre de victoires : 1
+- [[Belgique]] : Nombre de victoires : 1
+- [[Estonie]] : Nombre de victoires : 1
+- [[Finlande]] : Nombre de victoires : 1
+- [[Grèce]] : Nombre de victoires : 1
+- [[Lettonie]] : Nombre de victoires : 1
+- [[Monaco]] : Nombre de victoires : 1
+- [[Portugal]] : Nombre de victoires : 1
+- [[Russie]] : Nombre de victoires : 1
+- [[Serbie]] : Nombre de victoires : 1
+- [[Turquie]] : Nombre de victoires : 1
+- [[Yougoslavie]] : Nombre de victoires : 1
+
+###### Notes
 
 | **Rang** | **Pays**        | **Nombre de victoires** |
 | -------- | --------------- | ----------------------- |

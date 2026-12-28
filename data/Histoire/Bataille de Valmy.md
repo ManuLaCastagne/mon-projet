@@ -9,17 +9,18 @@ fin:
 indice_1 : 
   - Révolution française
 indice_2 : 
-  - Valmy
+  - Prussiens
 indice_3 : 
-  - 20 septembre 1792
+  - victoire française
 indice_4 : 
   - Kellermann
 indice_5 : 
-  - victoire française
+  - 20 septembre 1792
 indice_6 : 
-  - Prussiens
+  - Valmy
 culture_g_score: 84
 culture_g_justification: "Victoire symbolique de la Révolution française, fréquemment reliée à la République, à Kellermann et à Goethe."
+revue_claude: 2026-12-24
 ---
 ![Image de Bataille de Valmy](https://upload.wikimedia.org/wikipedia/commons/c/c8/Valmy_Battle_painting.jpg)
 

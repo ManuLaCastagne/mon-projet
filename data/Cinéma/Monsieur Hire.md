@@ -22,6 +22,11 @@ indice_6 :
   - Roselyne Bosch
 questions:
  - En 1989, dans quel film Michel Blanc, dans le rôle d'un célibataire solitaire, observe-t-il sa voisine, incarnée par Sandrine Bonnaire?
+realisateur:
+  - "[[Patrice Leconte]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Adaptation solide de Simenon avec Michel Blanc, utile pour le cinéma français et la littérature policière, mais rarement incontournable."
 revue_claude: 2026-11-24
@@ -39,7 +44,3 @@ Quel film de [[Patrice Leconte]], en compétition à Cannes en 1989, a une musiq
 ###### Description
 
 [[Monsieur Hire]] est un film réalisé par [[Patrice Leconte]], sorti en 1989. Il s'agit d'une adaptation du roman "[[Les Fiançailles de M. Hire]]" écrit par [[Georges Simenon]] en 1933. Le rôle principal de [[Monsieur Hire]] est incarné par l'acteur [[Michel Blanc]], connu pour sa performance captivante et énigmatique. La musique du film est composée par [[Michael Nyman]], ajoutant une dimension sonore inoubliable à cette œuvre cinématographique.
-
-###### Archives questions
-
-Dans quelle adaptation cinématographique de 1989 de [[Patrice Leconte]] un personnage principal nommé Monsieur Hire devient obsédé par sa voisine ? <!-- cm003 remplacée 2026-11-23 -->

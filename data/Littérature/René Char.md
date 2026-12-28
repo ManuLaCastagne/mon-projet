@@ -22,6 +22,12 @@ indice_6 :
   - Influence sur la poésie moderne
 questions:
  - Poète,  résistant, auteur  du "Marteau sans maître", de "Fureur et mystère", cherchant l'accord entre forces naturelles et aspirations humaines, je suis…
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "résistant"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Poète majeur du XXe siècle, dont la Résistance, le surréalisme et Fureur et mystère offrent plusieurs points d’entrée classiques."
 revue_claude: 2026-12-20
@@ -45,11 +51,3 @@ Ami de [[Paul Éluard]], il a également côtoyé [[André Breton]], bien qu'il 
 Fait peu connu, [[René Char]] a été intégré au programme de cryptographie des Forces françaises combattantes durant la [[Seconde Guerre mondiale]], utilisant son talent pour transformer des messages en codes incassables.
 
 Il est décédé en 1988, laissant derrière lui une œuvre qui continue d'influencer les générations de poètes et écrivains français.
-
-###### Archives questions
-
-Quel poète résistant français, né en 1907 à [[L'Isle-sur-la-Sorgue]], est souvent associé à son pseudonyme de guerre [[Capitaine Alexandre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur du recueil "[[Fureur et mystère]]", publié en 1948, a joué un rôle important dans le mouvement surréaliste avant de s'en éloigner ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a été élu membre de l'Académie [[Mallarmé]] en 1953, devenant une figure majeure de la poésie française du [[XXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

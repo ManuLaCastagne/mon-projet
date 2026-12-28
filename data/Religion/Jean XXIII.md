@@ -18,6 +18,11 @@ indice_5 :
   - Pacem in Terris
 indice_6 : 
   - Pape souriant
+nationalite:
+  - "Italie"
+metier:
+  - "pape"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Pape associé au concile Vatican II et à Pacem in Terris, deux repères récurrents de l’histoire contemporaine de l’Église."
 revue_claude: 2026-12-13
@@ -41,7 +46,3 @@ Devenu pape en 1958, il a convoqué le concile œcuménique Vatican II, un évé
 Un fait étonnant au sujet de [[Jean XXIII]] est qu'il a été le premier pape à recevoir le prestigieux prix Balzan pour l'humanité, la paix et la fraternité entre les peuples en 1963. 
 
 Il est décédé le 3 juin 1963 et a été canonisé par le pape [[François]] le 27 avril 2014, devenant l'un des rares papes à avoir été canonisé au XXIe siècle.
-
-###### Archives questions
-
-Quel [[pape]] élu en [[1958]] a convoqué le [[concile Vatican II]] en [[1962]]? <!-- cm003 remplacée 2026-11-23 -->

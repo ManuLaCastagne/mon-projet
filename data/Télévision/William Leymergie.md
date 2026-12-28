@@ -18,6 +18,12 @@ indice_5:
   - C8
 indice_6:
   - producteur télévisuel
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Présentateur emblématique de Télématin pendant 32 ans, offrant plusieurs repères télévisuels et médiatiques facilement réutilisables."
 ---

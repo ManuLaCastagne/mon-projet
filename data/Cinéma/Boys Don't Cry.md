@@ -9,21 +9,25 @@ date:
 debut: 1999
 fin: 
 indice_1 : 
-  - Hilary Swank
+  - 1999
 indice_2 : 
-  - Brandon Teena
-indice_3 : 
   - Nebraska
+indice_3 : 
+  - transidentité
 indice_4 : 
   - Kimberly Peirce
 indice_5 : 
-  - 1999
+  - Hilary Swank
 indice_6 : 
-  - transidentité
+  - Brandon Teena
 questions:
  - Dans quel film, lui ayant permis d'obtenir un Oscar en 2000, Hilary Swank incarne-t-elle une adolescente se faisant passer pour un garçon?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film important sur l’identité de genre et récompensé pour Hilary Swank, mais peu fréquent en dehors des questions de cinéma et de société."
+revue_claude: 2026-12-27
 ---
 ![Image de Boys Don't Cry](https://upload.wikimedia.org/wikipedia/commons/f/ff/Big_Girls_Don%27t_Cry_featuring_the_Eastcoast_Boys_logo.jpg)
 
@@ -33,7 +37,7 @@ Dans quel film sorti en 1999, [[Hilary Swank]] a-t-elle remporté l'Oscar de la 
 
 Quel film dramatique, basé sur une histoire vraie, a été réalisé par [[Kimberly Peirce]] et explore les thématiques de l'identité de genre et la transphobie ?
 
-Dans quel long-métrage, le personnage principal originaire de [[Nebraska]] se rend dans une petite ville où il trouve l'amour et l'amitié avant de vivre une tragédie ?
+Dans quel film [[Chloë Sevigny]] joue-t-elle Lana Tisdel, dont le héros tombe amoureux dans un bar à karaoké de Falls City ?
 
 ###### Description
 

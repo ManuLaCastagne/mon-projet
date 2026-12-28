@@ -20,14 +20,13 @@ questions:
  - Fils de Saturne ayant été assimilé à une divinité primitive du monde souterrain appelée "Dis Pater", mon nom constituait un surnom rituel du dieu grec des Enfers, Hadès.
 culture_g_score: 68
 culture_g_justification: "Équivalent romain d’Hadès et dieu des richesses souterraines, Pluton est une référence utile mais généralement moins interrogée que son homologue grec."
+revue_claude: 2026-12-27
 ---
 ![Image de Pluton](https://upload.wikimedia.org/wikipedia/commons/1/10/Pluto_Serapis_Archmus_Heraklion.jpg)
 
 ###### Questions
 
 Quel est le nom du dieu romain des enfers, équivalent du dieu grec [[Hadès]], qui est également le frère de [[Jupiter]] et de [[Neptune]] ?
-
-Sous quel nom est également connu [[Hadès]] dans la religion romaine depuis son assimilation par les Romains en -207 avant [[Jésus]] ?
 
 Qui est le maître des richesses souterraines, souvent représenté avec une [[bident]] et un [[casque d'invisibilité]], dans la [[mythologie romaine]] depuis la Rome antique ?
 

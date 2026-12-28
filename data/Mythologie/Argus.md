@@ -20,6 +20,7 @@ questions:
  - Quel prince et géant aux 100 yeux était chargé de surveiller la génisse Mythologie/Io ?
 culture_g_score: 60
 culture_g_justification: "Gardien aux cent yeux associé à Io, Hermès et au paon, connaissance classique mais assez circonscrite."
+revue_claude: 2026-12-27
 ---
 ![Image de Argus](https://upload.wikimedia.org/wikipedia/commons/a/ae/Periclimenes_imperator_%28Emperor_shrimp%29_on_Bohadschia_argus_%28Sea_cucumber%29.jpg)
 
@@ -28,8 +29,6 @@ culture_g_justification: "Gardien aux cent yeux associé à Io, Hermès et au pa
 Quel personnage de la [[mythologie grecque]], doté de cent yeux, était chargé par [[Héra]] de surveiller la nymphe [[Io]] ?
 
 Quel gardien aux cents yeux, tué par [[Hermès]], fut transformé par [[Héra]] en paon, dispersant ses yeux sur la queue de l'animal ?
-
-Quel héros de la mythologie, également connu pour ses nombreux yeux et sa vigilance sans faille, apparaît dans des récits antiques consacrés à [[Zeus]] et [[Héra]] ?
 
 ###### Description
 

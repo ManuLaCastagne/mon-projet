@@ -5,5 +5,7 @@ tags:
   - Norvège
 date: 2003
 ---
-Question : Quel prix, créé en 2003, devant son nom à un scientifique norvégien, constitue avec la médaille...
 
+###### Questions
+
+Quel prix de mathématiques, décerné depuis 2003 et nommé d'après un mathématicien norvégien, est souvent comparé à un prix Nobel ?

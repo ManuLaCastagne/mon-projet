@@ -14,6 +14,7 @@ indice_5 :
   - guembri
 indice_6 : 
   - trance spirituelle
+revue_claude: 2026-12-27
 ---
 
 ![Image de Gnaoua](https://upload.wikimedia.org/wikipedia/commons/e/ec/Gnawa_of_Tunisia_and_Gnawa_of_Morocco.jpg)

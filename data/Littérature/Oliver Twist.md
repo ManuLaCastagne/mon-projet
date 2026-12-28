@@ -19,6 +19,11 @@ indice_5 :
 indice_6 : 
   - Pauvreté enfantine
 revue_claude: 2026-12-21
+auteur:
+  - "[[Charles Dickens]]"
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 ---
 
 ![Image de Oliver Twist]()

@@ -46,11 +46,3 @@ Le tableau se distingue par ses couleurs vibrantes et représente un champ luxur
 Fait étonnant : [[Les Iris]] a été vendu pour un montant record de 53,9 millions de dollars lors d'une vente aux enchères en 1987, ce qui en faisait à l'époque l'œuvre d'art la plus chère jamais vendue. 
 
 Aujourd'hui, cette œuvre emblématique est conservée en sécurité au [[J. Paul Getty Museum]] à [[Los Angeles]].
-
-###### Archives questions
-
-Dans quelle œuvre peinte par [[Vincent van Gogh]] en 1889 peut-on admirer une représentation vibrante d'un jardin fleuri, souvent considérée comme un chef-d'œuvre de [[l'Expressionnisme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tableau vendu en 1987 est devenu célèbre pour avoir battu des records de vente aux enchères pour une peinture de [[Vincent van Gogh]], représentant un jardin de fleurs bleues et blanches ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel tableau, actuellement exposé au [[J. Paul Getty Museum]] aux [[États-Unis]], peut-on voir une interprétation artistique unique de fleurs originaires de [[l'Asie]] fortement associées à [[Vincent van Gogh]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -7,21 +7,25 @@ tags:
 debut: 1956
 fin: 
 indice_1 : 
-  - Première ministre du Royaume-Uni
-indice_2 : 
-  - Brexit
-indice_3 : 
   - Parti conservateur
-indice_4 : 
+indice_2 : 
+  - Margaret Thatcher
+indice_3 : 
   - Cameron
+indice_4 : 
+  - Brexit
 indice_5 : 
   - 2016-2019
 indice_6 : 
-  - Margaret Thatcher
+  - Première ministre du Royaume-Uni
 questions:
  - En juillet 2016, on est dans l'histoire très contemporaine, quelle femme politique succède à David Cameron au poste...
+nationalite:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Première ministre liée au Brexit et à la politique britannique contemporaine, mais moins incontournable que Thatcher ou Churchill."
+revue_claude: 2026-12-25
 ---
 ![Image de Theresa May](https://upload.wikimedia.org/wikipedia/commons/6/6f/Theresa_May_%282015%29_%28cropped%29.jpg)
 

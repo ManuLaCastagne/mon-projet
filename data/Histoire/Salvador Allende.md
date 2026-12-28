@@ -24,6 +24,11 @@ indice_6 :
   - opposition des États-Unis
 questions:
  - En 1973, quel président de la république du Chili fut renversé par un putsch militaire dirigé par Pinochet ?
+nationalite:
+  - "Chili"
+metier:
+  - "président"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Président chilien central pour la guerre froide, le marxisme démocratique, le coup d’État de 1973 et l’histoire latino-américaine."
 verifie_cm034: "2026-11-25"

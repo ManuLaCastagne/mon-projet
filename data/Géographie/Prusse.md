@@ -19,16 +19,15 @@ indice_6:
   - Hohenzollern
 culture_g_score: 84
 culture_g_justification: Entité historique centrale dans la formation de l’Allemagne, fréquemment liée à Bismarck, au militarisme et aux guerres européennes.
+revue_claude: 2026-12-28
 ---
 ![[Pasted image 20261222131510.png]]
 
 ###### Questions
 
-Quelle entité géopolitique unifia le territoire allemand sous la direction de [[Otto von Bismarck]] en 1871?
+Quel royaume, dont le ministre-président [[Otto von Bismarck]] réalise l'unité allemande en 1871, domine le nouvel [[Empire allemand]] ?
 
-Quel royaume d'Europe centrale, renommé pour sa discipline militaire, fusionna avec l'[[Empire allemand]] en 1871?
-
-Quelle région historique possédait comme capitale [[Königsberg]] avant d'être dissoute après 1947?
+Quel État allemand est officiellement dissous par les Alliés le 25 février 1947, comme berceau du militarisme allemand ?
 
 ###### Description
 

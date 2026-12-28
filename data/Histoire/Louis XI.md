@@ -20,14 +20,18 @@ indice_6 :
   - introduction de la Poste royale
 questions:
  - Quel roi de France, ayant régné de 1461 à...
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Louis XI est un souverain classique, utile pour la construction de l’État, la diplomatie, la poste et la fin du Moyen Âge."
 questions_tv_archivees:
   - Quel roi de France, fils de Charles VIII, dont le règne nous est connu par les écrits de Philippe de Comines, était appelé l'universelle Aragne ?
-revue_claude: 2026-12-11
+revue_claude: 2026-12-27
 ---
 
-![Image de Louis XI](https://upload.wikimedia.org/wikipedia/commons/8/83/Capitole_Toulouse_-_Salle_du_Conseil_municipal_-_Entr%C3%A9e_de_Louis_XI_%C3%A0_Toulouse_-_Andr%C3%A9_Roucolle_1908.jpg)
+![Image de Louis XI](https://upload.wikimedia.org/wikipedia/commons/1/1b/Louis_XI_%281423-1483%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/83/Capitole_Toulouse_-_Salle_du_Conseil_municipal_-_Entr%C3%A9e_de_Louis_XI_%C3%A0_Toulouse_-_Andr%C3%A9_Roucolle_1908.jpg -->
 
 ###### Questions
 
@@ -46,11 +50,3 @@ Bien que connu pour ses manœuvres politiques astucieuses et sa construction d'u
 Né en 1423, [[Louis XI]] était réputé pour sa méfiance extrême envers ses proches, allant jusqu'à déployer des moines comme agents secrets pour surveiller son entourage. 
 
 À noter qu’il a grandi à la cour de Bourgogne, sous la protection de [[Philippe le Bon]], après s'être rebellé contre son père en 1440.
-
-###### Archives questions
-
-Quel monarque français est surnommé le "[[Roi universel]]" en raison de sa politique de neutralité qui visait à régner sur les cours d'Europe par la manipulation habile des alliances matrimoniales et diplomatiques au XVe siècle ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roi de France, né en [[1423]] et mort en [[1483]], est connu pour avoir fait installer un système de [[courrier royal]] à cheval, préfigurant ainsi le développement de la [[poste]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel souverain est à l'origine de l'instauration des [[lettres de rémission]], permettant aux criminels de se faire pardonner en payant une amende, utilisant cela comme levier de stabilité sociale et économique sous son règne ? <!-- cm003 remplacée 2026-11-23 -->

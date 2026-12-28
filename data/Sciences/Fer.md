@@ -20,16 +20,13 @@ indice_6 :
   - Rouille
 culture_g_score: 92
 culture_g_justification: "Élément majeur de la chimie, de la métallurgie, de la géologie, de l’histoire des civilisations et du fonctionnement terrestre."
+revue_claude: 2026-12-27
 ---
 ![Image de Fer](https://upload.wikimedia.org/wikipedia/commons/f/f9/Fer_servadou_feuille.jpg)
 
 ###### Questions
 
-Quel est le [[métal]] qui compose environ 35 % du noyau externe de la [[Terre]] et qui joue un rôle crucial dans la génération du champ [[magnétique]] terrestre ?
-
-Quel est l'élément chimique dont le symbole est [[Fe]] et qui a été isolé pour la première fois comme métal pur par [[Henry Cavendish]] en [[1771]] ?
-
-Quel est le [[minéral]] principal utilisé depuis des milliers d'années pour produire de l'[[Acier]], une découverte datant de l'[[Âge du fer]] il y a environ [[2500 ans]] ?
+Quel élément chimique de symbole Fe, de numéro atomique 26, est le principal constituant de l'acier ?
 
 ###### Description
 

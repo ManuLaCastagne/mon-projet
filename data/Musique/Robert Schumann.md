@@ -22,6 +22,11 @@ indice_6 :
   - Dichterliebe Opus 48
 questions:
  - En 1818, quel compositeur allemand écrivit à sa bien-aimée Clara que sa fantaisie était un long cri d'amour vers elle ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Compositeur romantique majeur, utile pour des questions sur Clara Schumann, le piano, les œuvres musicales et son parcours biographique."
 revue_claude: 2026-12-04
@@ -45,7 +50,3 @@ Il est notamment célèbre pour ses [[Lieder]], qu'il a composés en grand nombr
 Un fait étonnant peu connu est que [[Schumann]] a consacré une année entière en 1854 à la composition pour piano seul, ce qui est remarquable étant donné que cette année-là, il a commencé à souffrir de troubles mentaux qui ont conduit à son internement. 
 
 En plus de sa carrière musicale, il est également l'un des fondateurs du journal "[[Neue Zeitschrift für Musik]]" en 1834, une publication influente qui a façonné le goût musical de son époque.
-
-###### Archives questions
-
-Quel célèbre compositeur a composé le [[Concerto pour piano en la mineur]], Op. 54, qui a été créé par sa future femme [[Clara Schumann]] en 1845 ? <!-- cm003 remplacée 2026-11-23 -->

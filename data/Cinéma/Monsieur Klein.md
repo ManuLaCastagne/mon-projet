@@ -22,8 +22,12 @@ indice_6 :
   - Film dramatique français
 questions:
  - Film de Joseph Losey avec Jeanne Moreau, Jean Bouise et Alain Delon dans le rôle titre.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Film majeur sur l’Occupation, l’antisémitisme et l’identité, associé à Joseph Losey et Alain Delon, avec plusieurs angles historiques et cinématographiques."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261210204032.png]]
 

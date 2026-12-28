@@ -24,8 +24,9 @@ culture_g_score: 60
 culture_g_justification: "Lauréat du prix Goncourt 2026 et du Femina 2017 : palmarès littéraire récent, très présent dans les jeux d'actualité."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-22
+revue_claude: 2026-12-24
 ---
+![Image de Philippe Jaenada](https://upload.wikimedia.org/wikipedia/commons/5/51/Philippe_Jaenada-Salon_du_livre_en_Bretagne_2012_%281%29.jpg)
 
 ###### Questions
 

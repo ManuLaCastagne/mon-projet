@@ -20,19 +20,23 @@ indice_5 :
   - Michael Knight
 questions:
  - Dans quelle série le policier Jessie Mach enfourche-t-il une moto équipée de roquettes et d'un système de rayons laser pour mener ses enquêtes?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Série d'action des années 1980 assez oubliée, ne fournissant que quelques repères télévisuels spécialisés."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20250323102215.png]]
 
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2mAcpi0XdLKSbTjAPB6Ezj" width="100%" height="200" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 ###### Questions
 
-Dans quelle série télévisée diffusée pour la première fois en 1985 suit-on les aventures d'un détective aux commandes d'une moto suréquipée ?
+Dans quelle série américaine de 1985, arrêtée au bout de treize épisodes, [[Rex Smith]] tient-il le rôle principal ?
 
-Quel programme télévisé populaire met en scène le personnage de [[Jesse Mach]], un ancien policier qui travaille désormais pour une agence gouvernementale secrète ?
+Dans quelle série Norman Tuttle, agent d'une agence fédérale secrète, recrute-t-il le policier [[Jesse Mach]] pour piloter une moto ultrasophistiquée ?
 
-Dans quelle série le personnage principal collabore-t-il avec une intelligence artificielle du nom de [[Street Hawk]] pour lutter contre le crime ?
+Sous quel titre la série américaine « Street Hawk », diffusée sur ABC en 1985, est-elle connue en France ?
 
 ###### Description
 

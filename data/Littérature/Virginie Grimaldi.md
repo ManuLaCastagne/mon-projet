@@ -18,6 +18,11 @@ indice_5:
   - Quand nos souvenirs viendront danser
 indice_6:
   - Tu comprendras quand tu seras plus grande
+nationalite:
+  - "France"
+metier:
+  - "romancière"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Romancière française populaire auprès du grand public, mais ses œuvres restent peu présentes dans les quiz de culture générale."
 revue_claude: 2026-12-21
@@ -39,7 +44,3 @@ Elle se fait remarquer en 2015 avec son premier livre, "[[Le Premier jour du res
 Un fait étonnant sur [[Virginie Grimaldi]] est qu'elle a figuré trois années consécutives dans le classement des auteurs les plus vendus en France, de 2016 à 2018, grâce à ses récits touchants et accessibles. 
 
 Sa capacité à inspirer et émouvoir un large public lui a valu une reconnaissance particulière dans l'univers littéraire contemporain, consolidant son statut d'auteure incontournable.
-
-###### Archives questions
-
-Quel auteur français, connu pour ses romans contemporains à succès, a publié "Le Parfum du bonheur est plus fort sous la pluie" en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->

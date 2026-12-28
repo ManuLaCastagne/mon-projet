@@ -20,8 +20,14 @@ indice_5:
   - La Magnifique
 indice_6:
   - Sous le Volcan
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Actrice britannique ayant joué dans plusieurs films connus, mais dont la place dans les quiz généralistes demeure secondaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Jacqueline Bisset](https://upload.wikimedia.org/wikipedia/commons/f/fa/Jacqueline_Bisset_Cannes_2017_2.jpg)
 
@@ -29,7 +35,7 @@ culture_g_justification: "Actrice britannique ayant joué dans plusieurs films c
 
 En 1973, dans le film de [[François Truffaut]] "[[La Nuit américaine]]", quelle actrice britannique incarne la star de cinéma Julie Baker?
 
-En 1977, dans "Les Grands Fonds" de [[Peter Yates]], quelle actrice britannique partage l'affiche avec ? 
+En 1977, dans « [[Les Grands Fonds (film)|Les Grands Fonds]] » de [[Peter Yates]], quelle actrice britannique plonge sur une épave aux Bermudes aux côtés de [[Nick Nolte]] ?
 ###### Description
 
 [[Jacqueline Bisset]] est une actrice britannique acclamée, née le 13 septembre 1944 à Weybridge, dans le [[Surrey]]. 

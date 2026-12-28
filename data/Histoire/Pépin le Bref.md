@@ -7,21 +7,25 @@ tags:
 debut: 714
 fin: 768
 indice_1 : 
-  - Roi des Francs
+  - maire du palais
 indice_2 : 
-  - père de Charlemagne
+  - dynastie mérovingienne
 indice_3 : 
   - premier roi carolingien
 indice_4 : 
-  - maire du palais
-indice_5 : 
-  - dynastie mérovingienne
-indice_6 : 
   - sacre en 751
+indice_5 : 
+  - Roi des Francs
+indice_6 : 
+  - père de Charlemagne
 questions:
  - Personnage de l'histoire de France né à Jupille en 715, je combats les Aquitains, les Alamans, les Bavarois, les Saxons.
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Roi charnière entre Mérovingiens et Carolingiens, utile pour les questions sur les Francs, Charlemagne et l’Église."
+revue_claude: 2026-12-25
 ---
 ![Image de Pépin le Bref](https://upload.wikimedia.org/wikipedia/commons/d/d9/Amiel_-_Pepin_the_Short.jpg)
 
@@ -31,7 +35,7 @@ Quel roi des [[Francs]] a été couronné en 751 à [[Soissons]], marquant le d�
 
 Quel personnage historique a été le fils de [[Charles Martel]] et le père de [[Charlemagne]], régnant à partir de 751 jusqu'à sa mort en 768 ?
 
-Quel roi des [[Francs]] a été le premier à être sacré par le [[pape Zacharie]] en 754, officialisant le soutien de l'Église à son règne ? <!-- score: 6 -->
+Quel roi des [[Francs]] est sacré à Saint-Denis par le pape Étienne II en 754 ?
 
 ###### Description
 

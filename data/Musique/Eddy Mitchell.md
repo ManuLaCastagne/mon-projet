@@ -19,16 +19,22 @@ indice_5:
   - Claude Moine
 indice_6:
   - La Dernière Séance
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure durable de la chanson et du rock français, exploitable via les Chaussettes Noires, ses tubes, le cinéma et «La Dernière Séance»."
+revue_claude: 2026-12-28
 ---
 ![Image de Eddy Mitchell](https://upload.wikimedia.org/wikipedia/commons/0/0c/Eddy_Mitchell_avp_2014_2.jpg)
 
 ###### Questions
 
-Quel chanteur a joué avec [[Alain Delon]] dans le film "[[Pour la peau d'un flic]]" sorti en 1981 ?
+Quel chanteur incarne Nono, un simple d'esprit, dans « [[Coup de torchon]] » de [[Bertrand Tavernier]] en 1981 ?
 
-Quel artiste français a interprété le personnage de [[Fred Koele]] dans le film de 2004, [[Iznogoud]] ?
+Quel chanteur reçoit en 1996 le César du meilleur acteur dans un second rôle pour « [[Le bonheur est dans le pré]] » ?
 
 Qui est l'interprète original de la chanson [[Sur la route de Memphis]], sortie en 1976 ?
 

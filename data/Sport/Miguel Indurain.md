@@ -20,8 +20,12 @@ indice_6 :
   - Cinque Grandi Giro
 questions:
  - Quel cycliste espagnol a remporté 5 fois le Tour de France de suite entre 1991 et 1995 ?
+nationalite:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Ses cinq Tours de France consécutifs en font une référence classique du cyclisme, avec toutefois des angles assez concentrés."
+revue_claude: 2026-12-27
 ---
 ![Image de Miguel Indurain](https://upload.wikimedia.org/wikipedia/commons/9/94/Miguel_Indurain_2.jpg)
 
@@ -31,7 +35,7 @@ Quel cycliste espagnol a remporté le [[Tour de France]] cinq fois consécutivem
 
 Quel sportif a gagné le [[Giro d'Italia]] en [[1992]] et [[1993]] tout en réalisant le doublé avec le [[Tour de France]] ces mêmes années ?
 
-Qui est le premier cycliste à avoir remporté les deux épreuves de contre-la-montre et de course sur route aux [[Championnat du Monde de Cyclisme sur Route]] en [[1995]] ?
+Quel coureur espagnol est champion du monde du contre-la-montre en 1995, puis champion olympique de la discipline en 1996 ?
 
 ###### Description
 

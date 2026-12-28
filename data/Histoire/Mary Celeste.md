@@ -7,21 +7,22 @@ tags:
 debut: 1861
 fin: 
 indice_1 : 
-  - mystérieuse disparition
-indice_2 : 
   - navire en mer
-indice_3 : 
-  - équipage introuvable
-indice_4 : 
-  - trouvé à la dérive
-indice_5 : 
-  - 1872
-indice_6 : 
+indice_2 : 
   - légende maritime
+indice_3 : 
+  - mystérieuse disparition
+indice_4 : 
+  - équipage introuvable
+indice_5 : 
+  - trouvé à la dérive
+indice_6 : 
+  - 1872
 questions:
  - En 1872, quel bateau voguant à la dérive est mystérieusement retrouvé sans passager ni équipage au large du Portugal ?
 culture_g_score: 72
 culture_g_justification: "Mystère maritime très célèbre et fréquemment utilisé comme question de culture populaire, mais aux angles historiques limités."
+revue_claude: 2026-12-25
 ---
 ![Image de Mary Celeste](https://upload.wikimedia.org/wikipedia/commons/9/92/Mary_Celeste_as_Amazon_in_1861.jpg)
 

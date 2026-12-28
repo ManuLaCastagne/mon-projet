@@ -22,6 +22,11 @@ indice_6 :
   - chanteur français
 questions:
  - Chanteur né en 1945 au château de Bénouville alors transformé en maternité, j'écris à 12 ans ma 1re chanson, "Le vagabond", qui figure sur mon premier disque en 1967. Surnommé à mes débuts "le Petit prince de la chanson française", j'ai marqué les années 70 avec des titres comme "Voici les clés", "Michèle".
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Interprète de plusieurs tubes durables de la chanson française, Lenorman est un sujet classique mais de portée principalement nationale."
 revue_claude: 2026-11-25
@@ -43,11 +48,3 @@ Un fait étonnant concernant [[Gérard Lenorman]] est qu'il a représenté la Fr
 Son album intitulé "Nostalgies", sorti en 1981, s'est vendu à plus d'un million d'exemplaires et a été certifié disque de diamant, un accomplissement notable pour l'industrie musicale française. 
 
 Lenorman, dont la carrière s'étend sur plus de cinq décennies, a également participé à de nombreuses émissions de variété à la télévision française, renforçant son statut d'icône de la chanson française.
-
-###### Archives questions
-
-Dans quelle chanson de [[Gérard Lenorman]], sortie en 1988, évoque-t-il ses souvenirs de vacances passant par [[l'île de Ré]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel chanteur français, connu pour son tube «[[La Ballade des Gens Heureux]]», a représenté la France au [[Concours Eurovision de la chanson]] en 1980 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste, ayant sorti un album intitulé «[[Le Soleil des Tropiques]]» en 1983, a collaboré avec [[Michel Delpech]] pour ce disque célèbre ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,14 +24,14 @@ questions:
  - Quel groupe de pop-rock français interprète de "Ton mec" et "Plan A" en 2017 doit son nom à un personnage du jeu vidéo "King of Fighter"?
 culture_g_score: 60
 culture_g_justification: "Groupe français très populaire dans les années 2000, surtout retenu pour Le Chemin, ses tubes et ses récompenses."
+revue_claude: 2026-12-28
 ---
-
 
 ![Image de Kyo](https://upload.wikimedia.org/wikipedia/commons/b/b6/Kyo_logo.svg)
 
 ###### Questions
 
-Quel groupe français, formé en 1994, a remporté le [[NRJ Music Award]] de la révélation francophone de l'année en 2004?
+Quel groupe de pop-rock, formé en 1994 par quatre collégiens de [[Verneuil-sur-Seine]], est élu groupe révélation de l'année aux [[Victoires de la musique]] 2004 ?
 ###### Description
 
 Le groupe de rock français [[Kyo]] a été fondé en 1994 par les frères [[Fabien]] et [[Florian Dubos]], ainsi que leurs amis d'enfance [[Nicolas Chassagne]] et [[Benoît Poher]].

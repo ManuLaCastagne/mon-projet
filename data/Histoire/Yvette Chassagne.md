@@ -20,18 +20,20 @@ indice_6 :
   - nommée en 1981
 questions:
  - En 1981, quel poste de haut fonctionnaire chargé de représenter l'Etat dans le département, quelle fut la première femme préfet ?
+nationalite:
+  - "France"
+metier:
+  - "fonctionnaire"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Pionnière de l’administration française, mais personnalité peu connue dont les apparitions en quiz restent rares et spécialisées."
+revue_claude: 2026-12-26
 ---
 ![Image de Yvette Chassagne](https://upload.wikimedia.org/wikipedia/commons/a/a6/Portrait_d%27Yvette_Chassagne_-_Archives_nationales_%28France%29.jpg)
 
 ###### Questions
 
 Quel est le nom de la [[première femme]] à avoir été nommée préfète en France en [[1981]] ?
-
-Qui a été la [[première femme]] à intégrer le conseil d'administration de [[Renault]] en [[1984]] ?
-
-Quelle personnalité a été la pionnière en devenant secrétaire général des [[Affaires économiques et financières]] au niveau du gouvernement français en [[1976]] ?
 
 ###### Description
 

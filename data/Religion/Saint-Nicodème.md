@@ -22,6 +22,7 @@ questions:
  - Quel notable juif, membre des pharisiens, Jésus retrouve-t-il en secret pour lui apprendre qu'il suffit de croire pour accéder au royaume de Dieu?
 culture_g_score: 40
 culture_g_justification: "Personnage du Nouveau Testament identifiable par quelques épisodes, mais rarement interrogé hors d’un contexte biblique précis."
+revue_claude: 2026-12-27
 ---
 ![Image de Saint-Nicodème](https://upload.wikimedia.org/wikipedia/commons/6/65/%C3%89glise_de_Saint-Nicod%C3%A8me.JPG)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Personnage du Nouveau Testament identifiable par quelq
 Quel saint, fêté le 3 août, a aidé [[Joseph d'Arimathie]] à ensevelir [[Jésus]] selon l'[[Évangile de Jean]] ?
 
 Quel personnage du [[Nouveau Testament]] est mentionné comme un pharisien qui est venu rendre visite à [[Jésus]] de nuit pour discuter de ses enseignements dans l'[[Évangile de Jean]] ?
-
-Quel saint a été reconnu par l'[[Église catholique]] et l'[[Église orthodoxe]] pour sa participation au rituel de la préparation du corps du Christ selon l'[Évangile de Jean]], chapitre 19, raconté vers l'an [[33]] ?
 
 ###### Description
 

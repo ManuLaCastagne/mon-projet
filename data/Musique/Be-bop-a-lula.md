@@ -45,9 +45,3 @@ Ce titre a atteint la septième place du Billboard pop chart américain, propuls
 Un fait étonnant sur [[Be-Bop-A-Lula]] est qu'elle était à l'origine en face B du single "Woman Love", mais elle a rapidement éclipsé cette dernière, devenant même l'un des morceaux les plus emblématiques du début du rock 'n' roll.
 
 En 2009, [[Be-Bop-A-Lula]] a été élue par le [[Rock and Roll Hall of Fame]] comme l'une des 500 chansons qui ont façonné le rock and roll.
-
-###### Archives questions
-
-Quel morceau est souvent cité comme l'une des premières influences majeures du [[rock 'n' roll]] et a contribué à populariser ce genre par son succès commercial à la fin des années 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson de [[Gene Vincent]] a résisté à l'épreuve du temps depuis sa sortie, étant reprise par plusieurs artistes de renom comme [[Elvis Presley]], [[The Beatles]] et [[Jeff Beck]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

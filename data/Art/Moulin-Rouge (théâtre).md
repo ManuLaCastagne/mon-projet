@@ -23,12 +23,13 @@ indice_6 :
   - Nicole Kidman
 culture_g_score: 84
 culture_g_justification: "Le Moulin-Rouge est un symbole international de Paris, du cabaret, du cancan, de Toulouse-Lautrec et du cinéma."
+revue_claude: 2026-12-23
 ---
 ![Image de Moulin-Rouge (théâtre)](https://upload.wikimedia.org/wikipedia/commons/6/65/Moulin_Rouge_UK.jpg)
 
 ###### Questions
 
-Quel célèbre cabaret parisien, inauguré en 1889, a inspiré une œuvre éponyme de [[Henri de Toulouse-Lautrec]], offrant une plongée dans la vie nocturne de [[Montmartre]] ?
+Quel cabaret, inauguré en 1889 au pied de la butte [[Montmartre]], doit une notoriété rapide aux affiches et aux tableaux de [[Henri de Toulouse-Lautrec]] ?
 
 Dans quel lieu mythique de Paris peut-on découvrir un somptueux spectacle de [[French cancan]], emblème de la Belle Époque, ouvert pour la première fois au public le 6 octobre 1889 ?
 

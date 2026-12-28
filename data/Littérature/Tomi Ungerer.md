@@ -22,6 +22,13 @@ indice_6 :
   - auteur et dessinateur engagé
 questions:
  - Quel écrivain alsacien a écrit "Maître des Brumes" et "Trois Brigands" ?
+nationalite:
+  - "France"
+  - "Irlande"
+metier:
+  - "illustrateur"
+  - "dessinateur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Illustrateur alsacien reconnu internationalement, utile pour la littérature jeunesse, l'illustration satirique, Jean de la Lune et la culture strasbourgeoise."
 revue_claude: 2026-12-20
@@ -45,7 +52,3 @@ Bien qu'il soit surtout célèbre pour ses livres jeunesse, comme "Les Trois Bri
 Un fait étonnant à propos de [[Tomi Ungerer]] est qu'il prit le risque audacieux, à partir de 1956, de quitter [[Strasbourg]] pour s'installer à [[New York]], où il devint vite célèbre pour ses affiches engagées contre la guerre du [[Vietnam]]. 
 
 Animé par une curiosité insatiable, il parla souvent de son enfance en [[Alsace]] en temps de guerre, ce qui a profondément inspiré son œuvre littéraire et artistique.
-
-###### Archives questions
-
-Quel artiste alsacien a écrit et illustré le livre pour enfants devenu un classique, "[[Jean de la Lune]]", en 1969 ? <!-- cm003 remplacée 2026-11-23 -->

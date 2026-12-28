@@ -14,13 +14,14 @@ indice_5 :
   - Vignoble
 indice_6 : 
   - Appellation d'origine contrôlée
+revue_claude: 2026-12-27
 ---
 
 ![Image de Volnay](https://upload.wikimedia.org/wikipedia/commons/5/59/Volnay_Rue_de_Vaut.jpg)
 
 ###### Questions
 
-Quel [[village]] de [[Bourgogne]] est renommé pour ses vins rouges issus du cépage [[Pinot noir]] et est situé dans la [[Côte de Beaune]] ?
+Quel village viticole de la Côte de Beaune, situé entre Pommard et Meursault, produit des vins rouges de pinot noir ?
 
 ###### Description
 

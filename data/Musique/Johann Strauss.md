@@ -45,11 +45,3 @@ Fils de [[Johann Strauss I]], il a surmonté l'opposition de son père pour deve
 Parmi ses œuvres célèbres, on retrouve "Le Beau Danube Bleu", composé en 1867, qui symbolise la quintessence de la musique viennoise. 
 
 Un fait étonnant est qu'en 1874, année de la première de son opérette "La Chauve-Souris", Johann Strauss a dirigé un orchestre de plus de 100 musiciens lors d'un bal à Boston, établissant ainsi un record pour l'époque en termes de taille d'orchestre dirigée par un seul conducteur.
-
-###### Archives questions
-
-Dans quelle ville est né [[Johann Strauss]], célèbre compositeur autrichien souvent associé à la valse, en [[Vienne]] en 1825 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur a dirigé pour la première fois ses œuvres lors de l'exposition universelle de [[Paris]] en 1867, consolidant ainsi sa renommée internationale ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur du célèbre de la valse "Le Beau Danube bleu", créée en 1867 à [[Vienne]] ? <!-- cm003 remplacée 2026-11-23 -->

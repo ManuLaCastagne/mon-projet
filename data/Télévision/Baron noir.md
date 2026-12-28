@@ -20,6 +20,9 @@ indice_6 :
   - Intrigue politique
 questions:
  - Dès 2016, dans quelle série Kad Merad incarne-t-il un homme politique appelé Philippe Rickwaert?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Série politique française reconnue, utile pour les questions sur Canal+, la fiction politique et Kad Merad, sans être un classique universel."
 revue_claude: 2026-12-22
@@ -43,7 +46,3 @@ Créée par [[Eric Benzekri]] et [[Jean-Baptiste Delafon]], la série s'étend s
 Un fait étonnant est que l'un des épisodes est inspiré par les événements réels de l'élection présidentielle française de [[2017]], démontrant son ancrage dans la réalité contemporaine. 
 
 Malgré son fort ancrage dans la politique française, la série a été bien reçue à l'international, notamment dans les pays anglophones, ce qui est rare pour une série politique non-anglophone.
-
-###### Archives questions
-
-Quelle série politique, créée par [[Eric Benzekri]] et [[Jean-Baptiste Delafon]], a abordé de manière réaliste les dessous de la vie politique française et a été saluée pour sa représentation du climat politique après les élections présidentielles de [[2017]] en [[France]] ? <!-- cm003 remplacée 2026-11-23 -->

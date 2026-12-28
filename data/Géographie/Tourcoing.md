@@ -48,11 +48,3 @@ Elle est réputée pour son riche patrimoine industriel, en particulier dans le 
 Un fait étonnant est que [[Tourcoing]] abrite l'église [[Saint-Christophe]], qui possède la plus grande cloche du [[Nord]] appelée « [[Jeanne d'Arc|Jeanne D'Arc]] », fondue en 1925 et pesant pas moins de 5,5 tonnes. 
 
 La ville a également la particularité de faire partie de l'Eurométropole [[Lille]]-[[Kortrijk]]-[[Tournai]], première structure de coopération transfrontalière en [[Europe]] créée en 2008.
-
-###### Archives questions
-
-Quel centre urbain des [[Hauts-de-France]] est devenu en 1885 le premier à inaugurer un [[service]] de transports en commun par [[bus]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville française, proche de la frontière belge, se trouve une célèbre [[brasserie]] qui a été fondée en 1667 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle commune du [[Nord]] a été ouvert, en 2000, un site culturel innovant appelé [[Le Fresnoy]] qui propose des œuvres d'art numérique et des projections audiovisuelles ? <!-- cm003 remplacée 2026-11-23 -->

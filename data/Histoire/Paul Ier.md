@@ -43,11 +43,3 @@ Il a marqué son règne par des réformes militaires et administratives, mais é
 Un fait étonnant est que [[Paul Ier]] a été obsédé par l'ordre de [[Malte]] au point de se déclarer Grand Maître en [[1798]], bien que n'étant pas catholique, ce qui est unique dans l'histoire de l'ordre. 
 
 Il a été assassiné en [[1801]], après seulement cinq ans de règne, victime d'un complot orchestré par des nobles mécontents de ses réformes et de ses caprices.
-
-###### Archives questions
-
-Quel [[tsar de Russie]], connu pour son règne bref et tumultueux, est monté sur le trône en [[1796]] et a été assassiné en [[1801]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le fils de [[Catherine II de Russie]] connu pour ses réformes controversées et son opposition à la noblesse russe durant son règne de [[1796]] à [[1801]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel souverain russe a établi l'[[Ordre de Malte]] en [[Russie]] après que [[Napoléon Bonaparte]] eut sécularisé cet ordre religieux en [[1798]] ? <!-- cm003 remplacée 2026-11-23 -->

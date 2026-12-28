@@ -22,14 +22,15 @@ indice_6:
   - Influencés par le rock'n'roll
 culture_g_score: 40
 culture_g_justification: "Groupe francophone historique aux origines malgaches, intéressant pour le yé-yé mais peu fréquent dans les quiz actuels."
+revue_claude: 2026-12-28
 ---
 ![Image de The Surfs](https://upload.wikimedia.org/wikipedia/commons/0/09/Les_Surfs_%281964%29.jpg)
 
 ###### Questions
 
-Quel groupe de musique, originaire de [[Madagascar]], a atteint la célébrité avec la chanson « [[Si j'avais un marteau]] » en 1963 ? <!-- score: 4 -->
+Quel groupe malgache est choisi pour représenter Madagascar à l'inauguration de la deuxième chaîne de l'ORTF, le 8 septembre 1963 ?
 
-Quel groupe formé par six frères et sœurs a connu un succès international avec des chansons en espagnol et en anglais dans les années 1960 ? <!-- score: 5 -->
+Quel groupe de quatre frères et deux sœurs Rabaraona figure en 1966 sur la « [[Photo du siècle]] » de « [[Salut les copains]] » ?
 ###### Description
 
 Les [[Surfs]] étaient un groupe musical des années 1960 réputé pour leur style de yé-yé et leur harmonisation vocale complexe. 

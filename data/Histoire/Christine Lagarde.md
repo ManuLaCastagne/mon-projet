@@ -7,21 +7,28 @@ tags:
 debut: 1956
 fin: 
 indice_1 : 
-  - Christine Lagarde
-indice_2 : 
-  - directrice générale du FMI
-indice_3 : 
-  - ministre de l'Économie en France
-indice_4 : 
   - avocate de formation
+indice_2 : 
+  - ministre de l'Économie en France
+indice_3 : 
+  - première femme à occuper ces postes
+indice_4 : 
+  - directrice générale du FMI
 indice_5 : 
   - présidente de la BCE
 indice_6 : 
-  - première femme à occuper ces postes
+  - Christine Lagarde
 questions:
  - En 2011, quelle avocate française, ministre à plusieurs reprises, devient la première femme à occuper le poste de directeur général du FMI?
+nationalite:
+  - "France"
+metier:
+  - "avocate"
+  - "personnalité politique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Responsable du FMI puis de la BCE, elle est une référence fréquente pour les institutions économiques et la place des femmes en politique."
+revue_claude: 2026-12-24
 ---
 ![Image de Christine Lagarde](https://upload.wikimedia.org/wikipedia/commons/6/63/Lagarde%2C_Christine_%28official_portrait_2011%29.jpg)
 
@@ -29,9 +36,7 @@ culture_g_justification: "Responsable du FMI puis de la BCE, elle est une réfé
 
 Quelle ancienne ministre française, née en 1956 à [[Paris]], est devenue la [[première femme]] à diriger le [[Fonds monétaire international]] ([[FMI]]) en juillet [[2011]] ? <!-- score: 6 -->
 
-Quelle personnalité politique a été la [[première femme]] à occuper le poste de président de la [[Banque Centrale Européenne]] ([[BCE]]) à partir de novembre [[2019]] ? 
-
-Qui a été élue « femme la plus puissante du monde » par le magazine [[Forbes]] dans la catégorie des organisations internationales en [[2012]] et [[2013]] ?
+Quelle personnalité a été la [[première femme]] à présider la [[Banque centrale européenne]] ([[BCE]]), à partir de novembre [[2019]] ?
 
 ###### Description
 

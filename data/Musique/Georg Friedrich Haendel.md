@@ -22,6 +22,12 @@ indice_6 :
   - Musique pour les feux d'artifice royaux
 questions:
  - En 1742, à quel compositeur allemand naturalisé britannique doit-on "L'Oratorio le Messie" ?
+nationalite:
+  - "Allemagne"
+  - "Royaume-Uni"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grand compositeur baroque, particulièrement rentable grâce au Messie, à l'opéra, à sa carrière britannique et à ses œuvres orchestrales."
 revue_claude: 2026-11-25
@@ -45,11 +51,3 @@ Un fait étonnant sur Haendel est qu'il a composé cet oratorio en seulement 24 
 Il a passé une grande partie de sa carrière à Londres, où il a influencé le développement de l'opéra anglais, introduisant de nouveaux styles musicaux aux auditoires britanniques. 
 
 Bien que Haendel ait perdu la vue vers la fin de sa vie, il a continué à diriger des performances, démontrant ainsi sa passion et son engagement indéfectible envers la musique.
-
-###### Archives questions
-
-Dans quelle ville [[Georg Friedrich Haendel]] a-t-il composé le célèbre [[Messie]] en 1741 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sous quel prince-électeur, qui deviendra plus tard [[George Ier]] du Royaume-Uni, [[Georg Friedrich Haendel]] a-t-il été nommé Directeur de la musique de la cour de [[Hanovre]] en 1710 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur, né en 1685 et influent dans le développement de l'opéra [[baroque]], est aussi bien connu pour avoir acquis la citoyenneté britannique en 1727 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -18,6 +18,11 @@ indice_5 :
   - années 60
 indice_6 : 
   - célèbre pour sa bague en forme de saint
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Interprète majeur de James Bond et du Saint, il permet de répondre à de nombreuses questions sur le cinéma, les séries et la culture populaire."
 revue_claude: 2026-12-10
@@ -40,7 +45,3 @@ Avant de devenir acteur, il a étudié à la prestigieuse [[Royal Academy of Dra
 Un fait étonnant sur [[Roger Moore]] est qu'il partage le record du plus grand nombre d'apparitions en tant que [[James Bond]] dans sept films, aux côtés de [[Sean Connery]].
 
 En [[1999]], il a été anobli par la reine [[Élisabeth II]] et a reçu le titre de [[Commander of the Order of the British Empire]] pour ses services à l'industrie cinématographique et son engagement humanitaire avec l'[[UNICEF]].
-
-###### Archives questions
-
-Quel acteur a co-animé la cérémonie des [[Oscars]] en [[1983]] aux côtés de [[Liza Minnelli]], [[Walter Matthau]] et [[Dudley Moore]] ? <!-- cm003 archivée 2026-11-23 -->

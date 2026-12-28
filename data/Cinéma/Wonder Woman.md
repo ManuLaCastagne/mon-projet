@@ -40,9 +40,3 @@ Quel film de super-héros de 2017 réalisé par [[Patty Jenkins]], sur une musiq
 ###### Description
 
 [[Wonder Woman]], une figure emblématique de l'univers [[DC Comics]], a connu de nombreuses adaptations cinématographiques, mais c'est avec le film de 2017 qu'elle a révolutionné le grand écran. Réalisé par [[Patty Jenkins]], ce film a permis à [[Gal Gadot]] de s'illustrer dans le rôle titre, rendant hommage au personnage originel créé en 1941 par [[William Moulton Marston]]. La sortie de "Wonder Woman" en 2017 a été suivie de sa suite, "Wonder Woman 1984", qui a vu le jour en 2020, consolidant ainsi l'impact de l'héroïne sur la culture populaire. En raison de son succès, le film a non seulement marqué l'histoire en devenant un symbole de l'autonomisation des femmes, mais il a aussi été le premier film avec une super-héroïne à briser des records au box-office mondial.
-
-###### Archives questions
-
-Quelle œuvre cinématographique a marqué un tournant pour les films de super-héros en présentant une super-héroïne en tête d'affiche, avec une bande-son composée par [[Rupert Gregson-Williams]] en 2017 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage réalisé par [[Patty Jenkins]] est devenu le film le plus rentable jamais réalisé par une réalisatrice, avec un box-office dépassant 821 millions de dollars en 2017 ? <!-- cm003 remplacée 2026-11-23 -->

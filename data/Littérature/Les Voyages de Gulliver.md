@@ -23,6 +23,11 @@ indice_6 :
   - voyageur
 questions:
  - Héros d'un roman satirique de Jonathan Swift, je suis…
+auteur:
+  - "[[Jonathan Swift]]"
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Classique mondial extrêmement transversal, interrogeable par Swift, la satire, Lilliput, les voyages imaginaires et les personnages fantastiques."
 revue_claude: 2026-12-04
@@ -41,7 +46,3 @@ Dans quel livre de la littérature anglaise le personnage principal découvre-t-
 ###### Description
 
 [[Les Voyages de Gulliver]] est un roman satirique écrit par [[Jonathan Swift]] et publié en 1726. Ce roman classique de la littérature anglaise dépeint les aventures extraordinaires de [[Lemuel Gulliver]], un chirurgien qui devient capitaine de navire et explore des terres fantastiques telles que [[Lilliput]] et [[Brobdingnag]]. Bien que souvent considéré comme une œuvre pour enfants, ce livre contient une critique acerbe des mœurs sociales et politiques de l'époque, et notamment des rapports de pouvoir, à travers ses récits fascinants et parfois déconcertants. Un fait étonnant est que [[Les Voyages de Gulliver]] fut l'un des premiers livres à utiliser la technique de l'imprimerie pour être édité clandestinement en [[Irlande]] afin d'éviter la censure des autorités britanniques.
-
-###### Archives questions
-
-Quel roman de [[Jonathan Swift]] critique la société anglaise à travers les voyages imaginaires de son personnage principal, [[Lemuel Gulliver]] ? <!-- cm003 remplacée 2026-11-23 -->

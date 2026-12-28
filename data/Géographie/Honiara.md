@@ -22,19 +22,19 @@ indice_5 :
   - première langue parlée est le pidgin
 indice_6 : 
   - ville fondée pendant la Seconde Guerre mondiale
+pays:
+  - "Îles Salomon"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale d'un petit État du Pacifique surtout mobilisée par des questions sur Guadalcanal et la Seconde Guerre mondiale."
+revue_claude: 2026-12-28
 ---
 ![Image de Honiara](https://upload.wikimedia.org/wikipedia/commons/8/8d/Honiara_aerial_crop.jpg)
 
 ![[Carte_Honiara.png]]
 ###### Questions
 
-Quelle est la capitale des [[Îles Salomon]] depuis leur indépendance en 1978 ?
-
-Dans quelle ville peut-on trouver le [[Mémorial de la Guerre de Guadalcanal]] dédié aux batailles de la [[Seconde Guerre mondiale]] ?
-
-Quelle ville a accueilli les [[Jeux du Pacifique]] en 1981 ?
+Quelle ville, reconstruite après la [[Seconde Guerre mondiale]] pour remplacer Tulagi, est la capitale des [[Îles Salomon]] ?
 
 ###### Description
 

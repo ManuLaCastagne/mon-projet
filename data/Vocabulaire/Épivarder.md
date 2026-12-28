@@ -15,16 +15,11 @@ indice_6:
   - Parler
 culture_g_score: 20
 culture_g_justification: "Régionalisme québécois peu diffusé en francophonie générale, avec une portée essentiellement lexicale et locale."
+revue_claude: 2026-12-27
 ---
 ![Image de Épivarder](https://upload.wikimedia.org/wikipedia/commons/6/67/LL-Q150_%28fra%29-DenisdeShawi-%C3%A9pivarder.wav)
 
 ###### Questions
-
-Quel terme québécois signifie bavarder de manière agréable et informelle durant un moment de détente ?
-
-Comment appelle-t-on l'action de jaser ou parler pour le plaisir, souvent associée à une tradition québécoise lors des [[réunions familiales]] ?
-
-Quel verbe québécois désigne le fait de discuter amicalement sans un but précis, surtout lors des rassemblements conviviaux comme les [[partys]] ?
 
 ###### Description
 

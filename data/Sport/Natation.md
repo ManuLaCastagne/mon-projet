@@ -22,16 +22,13 @@ questions:
  - J'ai été intégré dans les programmes scolaires. Considéré comme un sport complet qui fait travailler tous les muscles et qui s'avère utile à la rééducation, je peux nécessiter...
 culture_g_score: 92
 culture_g_justification: "Discipline olympique universellement connue, ouvrant sur les champions, les records, les techniques et l’histoire du sport."
+revue_claude: 2026-12-26
 ---
 ![Image de Natation](https://upload.wikimedia.org/wikipedia/commons/e/e9/World_Aquatics_logo_2.svg)
 
 ###### Questions
 
-Quel sport a été introduit pour la première fois aux [[Jeux Olympiques de Paris]] en [[1900]] qui se déroulaient dans la [[Seine]] ?
-
 Quelle discipline a permis à [[Michael Phelps]] de remporter un record de 8 médailles d'or aux [[Jeux Olympiques de Pékin]] en [[2008]] ?  
-
-Dans quel sport [[Katie Ledecky]] a-t-elle battu le record du monde du [[1 500 mètres]] avec un temps de 15 minutes et 20,48 secondes en [[2013]] ?
 
 ###### Description
 

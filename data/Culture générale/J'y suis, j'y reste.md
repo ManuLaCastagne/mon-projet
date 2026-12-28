@@ -20,15 +20,12 @@ indice_6 :
   - quizz
 questions:
  - En 1855 après la prise du fort de Malakoff, je témoigne de la volonté...
+revue_claude: 2026-12-27
 ---
 
 ![Image de J'y suis, j'y reste](https://upload.wikimedia.org/wikipedia/commons/6/68/J%27y_suis%2C_j%27y_reste_-_sc%C3%A9nario_-_btv1b6409337h_%281_of_2%29.jpg)
 
 ###### Questions
-
-Quel mot célèbre, prononcé par le général [[Pierre Bosquet]], résume la détermination française lors du siège de [[Sébastopol]] en [[1854]] pendant la [[Guerre de Crimée]] ?
-
-Quel est le mot historique prononcé par le maréchal [[Pierre Clauzel]] en [[1830]] lors de la [[prise d'Alger]] pour indiquer la pérennité de la présence française ?
 
 Quel est le cri de détermination attribué au [[Général Mac-Mahon]] lors de la [[bataille de Malakoff]] en [[1855]], signalant la volonté de maintenir la position conquise ?
 

@@ -22,6 +22,12 @@ indice_6 :
   - Écrivain américain
 questions:
  - En 1993, quel écrivain américain est récompensé par le Prix Médicis étranger pour son roman "Léviathan"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Écrivain américain reconnu, utile pour la littérature postmoderne, New York, le cinéma et les thèmes du hasard et de l’identité."
 revue_claude: 2026-12-10
@@ -45,11 +51,3 @@ Connu pour son style méticuleux et ses thèmes explorant le hasard et l'identit
 Un fait étonnant sur [[Paul Auster]] est qu'en 1995, il a réalisé le film "Smoke" qui a remporté l'Ours d'argent au Festival international du film de [[Berlin]]. 
 
 De plus, avant de devenir célèbre en tant qu'écrivain, il a travaillé comme marin à bord d'un pétrolier, ce qui a inspiré certaines de ses œuvres littéraires.
-
-###### Archives questions
-
-Quel célèbre écrivain américain, né à [[Newark]] en 1947, est connu pour ses récits intégrant des éléments de [[métaphiction]] et de [[postmodernisme]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de la célèbre [[Trilogie new-yorkaise]], parue entre 1985 et 1987, est également reconnu pour être le réalisateur du film [[Lulu on the Bridge]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a remporté le [[Prix Médicis étranger]] en 1993 pour son roman [[Le Livre des illusions]] et est un maître du mélange de réalité et de fiction ? <!-- cm003 remplacée 2026-11-23 -->

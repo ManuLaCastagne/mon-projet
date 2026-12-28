@@ -24,14 +24,14 @@ questions:
  - En 2003, quelle artiste québécoise interpète "De tes rêves à mes rêves" extrait de l'album "Les Secrets des oiseaux" ?
 culture_g_score: 48
 culture_g_justification: "Chanteuse québécoise connue dans l'espace francophone, avec des repères sur la chanson et les récompenses, mais une portée générale modérée."
+revue_claude: 2026-12-28
 ---
-
 
 ![Image de Linda Lemay](https://upload.wikimedia.org/wikipedia/commons/d/d7/Lynda_Lemay-Concert_Carcassonne04410.jpg)
 
 ###### Questions
 
-Quelle chanteuse québécoise a créé la chanson intitulée "[[La Centenaire]]" en l'honneur de sa grand-mère, née en 1907? <!-- score: 5 -->
+Quelle chanteuse québécoise a sorti en 2002 l'album « Les Lettres rouges », qui contient « [[La Centenaire]] » et « Les Deux Hommes » ?
 ###### Description
 
 [[Linda Lemay]] est une auteure-compositrice-interprète québécoise, née en 1966, qui s'est fait connaître pour ses chansons aux paroles poignantes et souvent narratives. 

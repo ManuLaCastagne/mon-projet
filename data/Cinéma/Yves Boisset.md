@@ -18,8 +18,15 @@ indice_5 :
   - Jean Carmet
 indice_6 : 
   - L'Attentat
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Cinéaste français engagé associé à quelques films sociaux et politiques classiques, mais sa fréquence reste occasionnelle."
+revue_claude: 2026-12-27
 ---
 ![Image de Yves Boisset](https://upload.wikimedia.org/wikipedia/commons/6/60/Yves_Boisset_Cannes_2010.JPG)
 
@@ -29,7 +36,7 @@ Quel réalisateur français a dirigé le film [[Dupont Lajoie]] en 1975, critiqu
 
 Qui a réalisé le thriller politique [[Le Prix du Danger]] en 1983, mettant en scène une société obsédée par les jeux télévisés meurtriers de téléréalité? 
 
-Quel cinéaste a été au centre d'une controverse en 1977 pour son film [[Le Juge Fayard dit Le Shériff]], qui critiquait ouvertement le système judiciaire français?
+Quel cinéaste doit remplacer par un « bip » le nom du [[Service d'action civique]] dans « [[Le Juge Fayard dit le Shériff]] » (1977), après une décision de justice ?
 
 ###### Description
 

@@ -20,8 +20,15 @@ indice_6 :
   - Transfusion sanguine
 questions:
  - En 1930, quel médecin américain d'Autriche reçoit le prix Nobel pour sa découverte des groupes sanguins ?
+nationalite:
+  - "Autriche"
+  - "États-Unis"
+metier:
+  - "médecin"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "La découverte des groupes sanguins fait de Landsteiner un repère régulièrement exploité en médecine, biologie et histoire des Nobel."
+revue_claude: 2026-12-27
 ---
 ![Image de Karl Landsteiner](https://upload.wikimedia.org/wikipedia/commons/a/aa/Karl_Landsteiner_%281868-1943%29%2C_bas-relief_%28bronze%29_in_the_Arkadenhof_of_the_University_of_Vienna-.jpg)
 
@@ -30,8 +37,6 @@ culture_g_justification: "La découverte des groupes sanguins fait de Landsteine
 Quel scientifique a découvert les groupes sanguins en [[1900]], révolutionnant le domaine des transfusions sanguines ?
 
 Quel lauréat du Prix Nobel de médecine en [[1930]] a identifié le facteur Rhésus dans le sang humain ?
-
-Quel membre de la National Academy of Sciences a été honoré pour ses travaux sur le système immunitaire, notamment les groupes sanguins [[ABO]] ? <!-- score: 3 -->
 
 ###### Description
 

@@ -23,6 +23,7 @@ indice_6:
   - Osaka
 culture_g_score: 60
 culture_g_justification: "Grande île japonaise utile pour situer Tokyo, Kyoto, le mont Fuji et le cœur historique et démographique du Japon."
+revue_claude: 2026-12-28
 ---
 
 ![Image de Honshu](https://upload.wikimedia.org/wikipedia/commons/7/71/Satellite_image_of_Honshu_in_May_2003.png)
@@ -30,13 +31,13 @@ culture_g_justification: "Grande île japonaise utile pour situer Tokyo, Kyoto, 
 ![[Carte_Honshu.png]]
 ###### Questions
 
-Quelle île, située dans l'anse naturelle de la baie de Wakasu et anciennement appelée Hondo, couvre plus de 60 % de la superficie du Japon?
+Quelle île, la plus grande du Japon, représente environ 60 % de sa superficie ?
 
-Quelle est l'île du Japon qui abrite la plus grande métropole du monde, [[Tokyo]], dont la population a atteint 37 millions d'habitants en 2021 ?
+Sur quelle île du Japon se trouve [[Tokyo]] ?
 
-Quelle île abrite le célèbre [[volcan]] [[Mont Fuji]], un symbole du Japon situé à 3 776 mètres d'altitude, et qui est entré en éruption pour la dernière fois en 1707 ? <!-- score: 6 -->
+Sur quelle île du Japon se dresse le [[mont Fuji]], haut de 3 776 mètres, dont la dernière éruption date de 1707 ?
 
-Sur quelle île du Japon peut-on trouver la ville historique de [[Kyoto]], ancienne capitale impériale du Japon qui a été le siège du gouvernement jusqu'en 1869 ? <!-- score: 7 -->
+Sur quelle île du Japon se trouve [[Kyoto]], capitale impériale jusqu'en 1869 ?
 
 ###### Description
 

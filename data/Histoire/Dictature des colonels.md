@@ -7,21 +7,22 @@ tags:
 debut: 1967
 fin: 1974
 indice_1 : 
-  - Grèce
-indice_2 : 
-  - 1967-1974
-indice_3 : 
-  - junte militaire
-indice_4 : 
   - régime autoritaire
-indice_5 : 
+indice_2 : 
+  - junte militaire
+indice_3 : 
   - coup d'État
-indice_6 : 
+indice_4 : 
   - Georgios Papadopoulos
+indice_5 : 
+  - 1967-1974
+indice_6 : 
+  - Grèce
 questions:
  - Système politique autoritaire sous lequel vécut la Grèce et dont la chute fut précipitée avec la crise de Chypre, je suis…
 culture_g_score: 60
 culture_g_justification: "Régime classique de l’histoire contemporaine grecque, utile pour les questions sur les dictatures militaires, Chypre et la Grèce moderne."
+revue_claude: 2026-12-25
 ---
 ![Image de Dictature des colonels](https://upload.wikimedia.org/wikipedia/commons/3/36/GREEK_JUNTA_MAP_FLAG.png)
 

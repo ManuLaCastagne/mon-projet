@@ -22,16 +22,13 @@ questions:
  - Quel titre porte généralement le mari de la reine notamment en Grande-Bretagne et aux Pays-Bas?
 culture_g_score: 52
 culture_g_justification: "Notion monarchique utile pour comprendre le statut de plusieurs conjoints royaux, mais peu fréquente comme réponse autonome."
+revue_claude: 2026-12-26
 ---
 ![Image de Prince consort](https://upload.wikimedia.org/wikipedia/commons/3/3f/London_-_Prince_Consort_Road.jpg)
 
 ###### Questions
 
-Quel titre a porté [[Albert]] suite à son mariage avec la [[Reine Victoria]] en [[1840]] au sein de la monarchie britannique ?
-
-Quel titre a été octroyé à [[Ferdinand de Saxe-Cobourg-Gotha]] après son mariage avec [[Marie II de Portugal]] en [[1836]] ?
-
-Comment appelle-t-on le statut de [[Henri, duc d'Édimbourg]], époux de la [[Reine Élisabeth II]], bien qu'il ne soit pas roi, à partir de [[1957]] ?
+Quel titre la reine Victoria accorde-t-elle en 1857 à son époux [[Albert de Saxe-Cobourg-Gotha|Albert]] ?
 
 ###### Description
 

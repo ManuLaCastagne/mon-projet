@@ -22,18 +22,21 @@ indice_6 :
   - On ne peut pas dire qu'elle soit franchement adorable
 questions:
  - En 1990, dans quelle comédie Tsilla Chelton répond-elle  "Oui mais qu'est-ce qu'elle est laide!" à une vieille dame qui lui dit  "Elle est gentille ma fille, hein?" Elle lui répond  "Oui mais qu'est-ce qu'elle est laide!"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie française bien établie, régulièrement mobilisable autour d'Étienne Chatiliez, de Tsilla Chelton et des César."
+revue_claude: 2026-12-27
 ---
-![Image de Tatie Danielle](https://upload.wikimedia.org/wikipedia/commons/b/b1/Tombeau_de_Tsilla_Chelton_%28Tatie_Danielle%29.jpg)
-
+![[Pasted image 20261228172740.png]]
 ###### Questions
 
 Dans quelle comédie dramatique française de 1990 réalisée par [[Étienne Chatiliez]], une vieille dame acariâtre et manipulatrice joue-t-elle des mauvais tours à son entourage ?
 
-Quel film met en scène une actrice ayant reçu le César du meilleur espoir féminin en 1991 pour avoir interprété le rôle de [[Sandrine Villeret]] aux côtés de [[Tsilla Chelton]] dans un rôle détestable ?
+Quel film vaut à [[Isabelle Nanty]] une nomination au César du meilleur espoir féminin 1991, pour le rôle de Sandrine Vonnier ?
 
-Quel film, qui incorpore le titre de la chanson éponyme interprétée par [[Luis Mariano]], explore les thèmes de la vieillesse et de la famille à travers les actions machiavéliques de son personnage principal ?
+Quel film de 1990 se termine sur « La Complainte de la vieille salope », chantée par [[Catherine Ringer]] ?
 
 ###### Description
 

@@ -23,6 +23,12 @@ indice_6 :
 questions:
  - Quel poète français né en 1808 et auteur du recueil "Les Chimères" et de la nouvelle "Aurélia", avait pour vrai nom Gérard Labrunie ?
  - Quel écrivain du Culture_G/XIXe siècle évoque sa vie insouciante dans "Les Petits Châteaux de Bohême" et "La Bohème galante"?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "poète"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Poète romantique français identifiable par Faust, Aurélia, le rêve et sa fin tragique, avec une fréquence toutefois modérée."
 ---

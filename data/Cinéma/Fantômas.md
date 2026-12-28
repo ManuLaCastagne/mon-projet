@@ -24,12 +24,13 @@ questions:
  - En 1964, dans quel film d'André Hunebelle le journaliste Fandor et le commissaire Juve pourchassent-ils…
 culture_g_score: 80
 culture_g_justification: "Personnage littéraire et cinématographique français très identifiable, exploitable via ses créateurs, ses films et ses interprètes."
+revue_claude: 2026-12-27
 ---
 ![Image de Fantômas](https://upload.wikimedia.org/wikipedia/commons/1/10/Fantomas_1911.jpg)
 
 ###### Questions
 
-Dans quel film de 1964 un personnage interprété par [[Jean Marais]] et [[Louis de Funès]] poursuit-il un criminel masqué pour la première fois sur grand écran ?   
+Dans quel film d'André Hunebelle sorti en 1964, [[Louis de Funès]] incarne-t-il le commissaire Juve face à un criminel masqué ?
 
 Quel personnage de fiction créé en 1911 par [[Marcel Allain]] et [[Pierre Souvestre]] est devenu un emblème des sagas cinématographiques françaises des années 1960 ?  
 

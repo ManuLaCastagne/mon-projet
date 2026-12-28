@@ -45,9 +45,3 @@ Le groupe a acquis une renommée internationale avec son légendaire album "[[Su
 Un fait étonnant à propos de [[Jefferson Airplane]] est qu'ils furent l'un des premiers groupes à se produire lors de trois célèbres festivals de rock des années 1960: [[Monterey Pop Festival]] en 1967, [[Woodstock]] en 1969, et [[Altamont]] en 1969. 
 
 [[Grace Slick]], la charismatique chanteuse du groupe, a failli prendre un vol seulement quelques jours avant l'accident tragique du vol [[Trans World Airlines]] en 1967, mais avait annulé à la dernière minute, une décision qui lui a sans doute sauvé la vie.
-
-###### Archives questions
-
-Quel groupe emblématique de la scène [[rock psychédélique]] a interprété la célèbre chanson «[[White Rabbit]]» sortie en 1967 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1969, quel groupe a joué sur la même scène que [[Jimi Hendrix]] lors du [[festival de Woodstock]] ? <!-- cm003 remplacée 2026-11-23 -->

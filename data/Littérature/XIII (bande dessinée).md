@@ -46,9 +46,3 @@ L'intrigue tourne autour d'un protagoniste amnésique, connu sous le nom de [[XI
 Un fait étonnant sur cette série est que le tome "Le Jour du Soleil Noir", le premier de la série, a été réimprimé plus de 50 fois depuis sa sortie, établissant un record notable dans le domaine de la bande dessinée européenne. 
 
 Enfin, un spin-off intitulé [[XIII Mystery]], initié en 2008, explore les histoires parallèles et les origines des personnages secondaires, enrichissant davantage l'univers captivant de la série principale.
-
-###### Archives questions
-
-Quelle [[série de bande dessinée]] créée par [[Jean Van Hamme]] et [[William Vance]] a débuté en 1984 et suit un amnésique cherchant à découvrir son identité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[protagoniste]] principal, portant un tatouage en forme de chiffre romain, est au centre de l'intrigue d'une [[bande dessinée]] ayant donné naissance à une adaptation en [[série télévisée]] en 2008 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,16 +20,22 @@ indice_5:
   - Le Capitan
 indice_6:
   - acteur et réalisateur français
+nationalite:
+  - "France"
+metier:
+  - "cascadeur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure majeure du cinéma fantastique et de cape et d’épée, liée à Cocteau, Fantômas et plusieurs classiques français."
+revue_claude: 2026-12-27
 ---
-![Image de Jean Marais](https://upload.wikimedia.org/wikipedia/commons/b/b7/Flickr_-_%E2%80%A6trialsanderrors_-_Jean_Marais_by_Carl_Van_Vechten%2C_1949.jpg)
+![Image de Jean Marais](https://upload.wikimedia.org/wikipedia/commons/9/9f/Jean_Marais_Cannes.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b7/Flickr_-_%E2%80%A6trialsanderrors_-_Jean_Marais_by_Carl_Van_Vechten%2C_1949.jpg -->
 
 ###### Questions
 
 Quel acteur, lancé au théâtre par [[Jean Cocteau]], a effectué de nombreuses cascades dans des films de cape et d'épée comme "Le Capitan"?
-
-En 1960, quel jeune premier joue dans "[[Le Capitaine Fracasse]]" ?
 
 Quel acteur, né en 1913, a réalisé des cascades spectaculaires lui-même dans les films de [[Cocteau]], y compris dans "[[La Belle et la Bête]]" en 1946 ?
 

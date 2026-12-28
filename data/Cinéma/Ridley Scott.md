@@ -20,6 +20,12 @@ indice_5 :
   - réalisateur britannique
 indice_6 : 
   - science-fiction et épopées historiques
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "réalisateur"
+  - "cinéaste"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Réalisateur incontournable lié à Alien, Blade Runner, Gladiator et à de nombreux genres, ce qui en fait un sujet exceptionnellement rentable."
 revue_claude: 2026-12-14
@@ -43,9 +49,3 @@ Sa carrière atypique commence véritablement après l'âge de quarante ans, sou
 Un fait étonnant est que Ridley Scott est diplômé du [[Royal College of Art]] de Londres en 1963, où il a produit son premier court-métrage, mais il a également conçu le célèbre générique de la série télévisée britannique "Doctor Who". 
 
 En 2003, il a été anobli par la [[reine Elizabeth II]] pour sa contribution exceptionnelle à l'industrie cinématographique, devenant ainsi "Sir" Ridley Scott.
-
-###### Archives questions
-
-Quel cinéaste a choisi de rendre hommage au style visuel de [[Métropolis]] de [[Fritz Lang]] dans sa réalisation du film [[Legend]] sorti en 1985 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur a vu l'un de ses films continuer à inspirer des générations et a été nommé pour l'[[Oscar]] du meilleur réalisateur pour [[Gladiator]] en 2000 ? <!-- cm003 remplacée 2026-11-23 -->

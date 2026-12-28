@@ -22,18 +22,25 @@ indice_6 :
   - carrière débutée dans les années 1960
 questions:
  - En 1964, qui interprète "Vous permettez, monsieur" en demandant à un père la permission de danser avec sa fille ?
+nationalite:
+  - "Belgique"
+  - "Italie"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Adamo est une figure majeure de la chanson francophone, associée à de nombreux tubes, à la Belgique et à une carrière internationale."
+revue_claude: 2026-12-28
 ---
 ![Image de Salvatore Adamo](https://upload.wikimedia.org/wikipedia/commons/9/9a/Salvatore_Adamo.jpg)
 
 ###### Questions
 
-Quel chanteur belge-italien a enregistré l'album "[[Amour Perdu]]" en 1963 avant de devenir une icône de la chanson francophone?
+Quel chanteur, arrivé enfant à [[Jemappes]], connaît son premier succès en 1963 avec « Sans toi ma mie » ?
 
-Quel artiste a remporté le [[Grand Prix du Disque]] de l'Académie Charles-Cros en 1965 pour son 45 tours "La Nuit"?
+Quel chanteur voit en 1967 sa chanson « [[Inch'Allah (chanson d'Adamo)|Inch'Allah]] » interdite dans la plupart des pays arabes ?
 
-Quel chanteur a été nommé ambassadeur de l'[[UNICEF]] en 1993 pour ses actions humanitaires tout en conservant une carrière musicale internationale?
+Quel chanteur est nommé ambassadeur de l'[[UNICEF]] Belgique en 1993 ?
 
 ###### Description
 

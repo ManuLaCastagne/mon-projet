@@ -43,11 +43,3 @@ Un fait étonnant à leur sujet est que [[Les Négresses Vertes]] ont été l'un
 Malgré le décès tragique de leur chanteur charismatique, [[Helno]], en 1993, le groupe a continué à se produire et leur album "Trabendo" en 1999 a consolidé leur place dans l'histoire du rock français.
 
 Question : En 1991, quel groupe de rock alternatif évoque le bonheur de faire partie d'une "[[famille nombreuse]]" dans la chanson...
-
-###### Archives questions
-
-Quel groupe a marqué les [[années 1980]] avec une combinaison unique de [[rock]], de [[musique gitane]], et d'influences [[Afrique du Nord]] et [[latines]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel collectif musical, connu pour son énergie et ses influences world music, a été fondé par [[Mathias Cassel]] aussi connu sous le nom de scène [[Matthieu]] en 1987 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel groupe musical français, formé en 1987, a sorti l'album "Mlah" qui contenait le célèbre single "[[Zobi la mouche]]" ? <!-- cm003 remplacée 2026-11-23 -->

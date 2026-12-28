@@ -39,9 +39,3 @@ Dans quel film acclamé présenté au [[Festival de Cannes 2008]], qui a remport
 ###### Description
 
 La série télévisée italienne [[Gomorra]], inspirée du livre éponyme de [[Roberto Saviano]], a été diffusée pour la première fois en 2014. Elle explore les conflits internes des clans mafieux napolitains, mettant en lumière la complexité et la brutalité de ces organisations criminelles. La série a été réalisée par [[Stefano Sollima]] et a reçu une reconnaissance internationale pour son réalisme saisissant. Le film "Gomorra", également basé sur le livre de Saviano, a été réalisé par [[Matteo Garrone]] et est sorti en 2008, remportant le Grand Prix lors du [[Festival de Cannes]] cette même année.
-
-###### Archives questions
-
-Dans quel film italien de 2008, réalisé par [[Matteo Garrone]], suit-on l'influence du crime organisé, en particulier la [[Camorra]], dans la région de [[Naples]] et de [[Caserta]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage de [[Roberto Saviano]], publié en 2006, a inspiré un film du même nom sorti en 2008, abordant les activités d'une organisation criminelle napolitaine ? <!-- cm003 remplacée 2026-11-23 -->

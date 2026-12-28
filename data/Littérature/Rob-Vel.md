@@ -20,6 +20,11 @@ indice_5 :
   - Journal de Spirou
 indice_6 : 
   - Éditions Dupuis
+nationalite:
+  - "France"
+metier:
+  - "dessinateur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Créateur historique de Spirou, utile pour l’histoire de la bande dessinée, mais éclipsé dans les quiz par les reprises du personnage."
 revue_claude: 2026-12-21
@@ -43,9 +48,3 @@ Quel dessinateur anime en 1937 « Les aventures de Toto », scénarisées par sa
 Bien que beaucoup associent [[Spirou]] à [[Franquin]], [[Rob-Vel]] reste un nom incontournable pour les amateurs du 9ème art et a contribué à l'univers de [[Spirou]] jusqu'en 1943.
 
 Un fait particulièrement peu connu est que [[Rob-Vel]] a discrètement continué à contribuer à d'autres œuvres même après avoir été supplanté par d'autres auteurs, ce qui pourrait le classer parmi les figures pionnières, mais souvent oubliées, de la bande dessinée belge.
-
-###### Archives questions
-
-Quel artiste a inventé le personnage de [[Spirou]] en 1938, que l'on retrouve ensuite dans le célèbre journal du même nom ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a conçu le personnage principal d'une série de bandes dessinées publiée par [[Le Journal de Spirou]] à partir de 1938 ? <!-- cm003 remplacée 2026-11-23 -->

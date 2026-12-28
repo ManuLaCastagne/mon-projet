@@ -14,18 +14,14 @@ indice_5 :
   - Floraison estivale
 indice_6 : 
   - Pollinisation entomogame
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Serratule](https://upload.wikimedia.org/wikipedia/commons/6/63/Serratula_tinctoria.jpg)
 
 ###### Questions
 
 Quelle plante herbacée de la famille des [[Asteraceae]] est connue pour ses fleurs violettes ou rosées et est souvent utilisée dans les jardins pour attirer les papillons ? <!-- score: 4 -->
-
-Quel genre de plante, présentant une ressemblance avec les chardons, inclut des espèces parfois utilisées en infusion pour leurs propriétés anti-inflammatoires ?
-
-Quel terme botanique désigne un groupe de plantes qui ont pour habitat préféré les prairies sèches et les pelouses calcaires de l'Europe occidentale ?
 
 ###### Description
 

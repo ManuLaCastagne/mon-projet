@@ -45,11 +45,3 @@ Un fait étonnant concernant [[Suresnes]] est qu'elle abrite le [[Cimetière am�
 Pour les passionnés d'aviation, [[Suresnes]] est également connue pour abriter l'ancien aérodrome de [[Saint-Cloud]] de [[1930]] à [[1953]], utilisé par les pionniers de l'aviation civile. 
 
 Enfin, une partie du prestigieux [[Mont Valérien]], célèbre pour son mémorial de la France combattante, se trouve aussi sur le territoire de [[Suresnes]], attirant de nombreux visiteurs chaque année.
-
-###### Archives questions
-
-Dans quelle ville [[Georges Gorse]], ancien ministre français, maire de [[Boulogne-Billancourt]], est-il décédé en [[2002]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle commune des [[Hauts-de-Seine]] a accueilli la première usine de parfumerie de [[Coty]] en [[1911]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville se trouve le cimetière où repose l'écrivain et explorateur [[Pierre Loti]], bien que son corps y ait été transporté provisoirement en [[1923]] ? <!-- cm003 remplacée 2026-11-23 -->

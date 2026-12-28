@@ -43,7 +43,3 @@ Le personnage principal, le frère [[Cadfael]], joué par [[Derek Jacobi]], rés
 Un fait étonnant est que [[Ellis Peters]], de son vrai nom [[Edith Pargeter]], a écrit les romans après avoir été inspirée par un simple herbier médical médiéval découvert lors d'une visite à l'abbaye. 
 
 La série se démarque par ses décors authentiques et a été tournée en grande partie au pays de Galles, notamment dans la ville de [[Powys]].
-
-###### Archives questions
-
-Quelle série télévisée historique a été produite par [[ITV]] et raconte les aventures d’un ancien croisé devenu moine détective dans le [[Moyen Âge]] anglais ? <!-- cm003 remplacée 2026-11-23 -->

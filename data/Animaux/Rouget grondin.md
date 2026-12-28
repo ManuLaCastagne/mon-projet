@@ -17,16 +17,14 @@ questions:
  - Quel poisson de la famille des triglidés, devant son nom au grognement qu'il émet, est doté d'organes locomoteurs qui ressemblent à des doigts?
 culture_g_score: 23
 culture_g_justification: "Poisson côtier peu connu du grand public, dont les particularités offrent très peu de questions généralistes."
+revue_claude: 2026-12-28
 ---
-![Image de Rouget grondin](https://upload.wikimedia.org/wikipedia/commons/e/ec/Rouget-Grondin_-_estampe_-_JA_%28monogramme_de_l%27artiste%29_-_btv1b532681105.jpg)
+![Image de Rouget grondin](https://upload.wikimedia.org/wikipedia/commons/0/02/Chelidonichthys_lucerna%2C_Triglidae%2C_Scorpaeniformes_%28Tub_gurnard%29.JPG)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ec/Rouget-Grondin_-_estampe_-_JA_%28monogramme_de_l%27artiste%29_-_btv1b532681105.jpg -->
 
 ###### Questions
 
-Quel poisson connu pour émettre des sons grâce à ses muscles et sa vessie natatoire a été étudié par [[Aristote]] dans l'[[Antiquité]] ?
-
-Quel animal, souvent pêché en [[Méditerranée]], porte un nom ayant le même son qu'un appareil utilisé pour dessiner des courbes ?
-
-Quel poisson a inspiré le nom de l'[[école de Paris]], un groupe artistique du début du [[XXe siècle]], grâce à sa couleur rougeâtre ?
+Quel poisson à la robe rouge, de la famille des triglidés, émet des grognements grâce à sa vessie natatoire ?
 
 ###### Description
 

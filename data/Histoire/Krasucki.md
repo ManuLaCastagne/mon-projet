@@ -22,16 +22,15 @@ questions:
  - Quel syndicaliste français d'origine polonaise a été le secrétaire général...
 culture_g_score: 47
 culture_g_justification: "Henri Krasucki est utile pour l’histoire sociale française, la CGT, la Résistance et le communisme, mais reste peu connu hors de ces thèmes."
+revue_claude: 2026-12-26
 ---
 ![Image de Krasucki](https://upload.wikimedia.org/wikipedia/commons/6/6a/Henri_Krasucki_tombe.jpg)
 
 ###### Questions
 
-C’est qui a été le secrétaire général de la [[Confédération générale du travail]] ([[CGT]]) de [[1982]] à [[1992]] ?  
+Qui est secrétaire général de la [[Confédération générale du travail|CGT]] de [[1982]] à [[1992]] ?
 
 Quel résistant français d'origine polonaise, arrêté et torturé par la [[Gestapo]] en [[1943]], a plus tard joué un rôle clé dans le syndicalisme français d'après-guerre ?  
-
-Qui a été nommé à la commission exécutive du Parti communiste français suite à son engagement syndical dans les années [[1950]] et [[1960]] ?
 
 ###### Description
 

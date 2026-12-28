@@ -40,9 +40,3 @@ Elle est la fille du Titan [[Pallas]] et de la nymphe [[Styx]], et accompagne fr
 Un fait étonnant à propos de [[Niké]] est qu'elle est souvent assimilée à la célèbre statue grecque, [[la Victoire de Samothrace]], sculptée vers 190 avant J.-C., qui est à ce jour exposée au [[Louvre]] à Paris.
 
 Contrairement à de nombreux autres dieux de l'Olympe, elle n'a jamais eu de temples majeurs dédiés exclusivement à elle, bien qu'une statue notable d'elle se trouve sur l'acropole d'[[Athènes]], à côté du temple d'[[Athéna Niké]].
-
-###### Archives questions
-
-Quel personnage de la [[mythologie grecque]] a inspiré le nom d'une célèbre marque de sport fondée aux [[États-Unis]] en 1964 par [[Phil Knight]] et [[Bill Bowerman]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle divinité, représentée ailée, est commémorée par l'une des sculptures les plus célèbres exposées au [[Louvre]], découverte sur l'île de [[Samothrace]] en 1863 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

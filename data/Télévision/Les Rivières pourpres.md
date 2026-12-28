@@ -37,9 +37,3 @@ Quelle série de thriller franco-belgo-allemande succède à une adaptation au c
 ###### Description
 
 [[Les Rivières pourpres]] est une série télévisée française policière diffusée pour la première fois sur [[France 2]] en 2018. Adaptée des romans éponymes de [[Jean-Christophe Grangé]], la série met en scène les enquêtes complexes et souvent macabres de deux enquêteurs, [[Pierre Niemans]] et [[Camille Delaunay]]. Un fait étonnant est que le tournage de certains épisodes a conduit l'équipe de production à explorer des lieux rarement utilisés dans des productions françaises, comme les montagnes des [[Tatras]] en [[Slovaquie]]. Un autre point à noter est que la série a été rapidement renouvelée pour une deuxième saison, diffusée dès 2019, en raison de son succès d'audience lors de la première saison.
-
-###### Archives questions
-
-Quel est le nom de la série télévisée française adaptée du roman à succès de [[Jean-Christophe Grangé]] diffusée pour la première fois en [[2018]] sur [[France 2]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série télévisée, ayant reçu des nominations aux [[International Emmy Awards]] en [[2019]], est basée sur des intrigues mêlant mystère et thriller psychologique ? <!-- cm003 remplacée 2026-11-23 -->

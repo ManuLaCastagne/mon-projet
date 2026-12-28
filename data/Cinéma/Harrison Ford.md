@@ -19,8 +19,15 @@ indice_5:
   - Star Wars
 indice_6:
   - acteur américain
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "charpentier"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Acteur incontournable grâce à Han Solo et Indiana Jones, avec une carrière offrant un très grand nombre de questions indépendantes."
+revue_claude: 2026-12-27
 ---
 ![Image de Harrison Ford](https://upload.wikimedia.org/wikipedia/commons/2/28/Harrison_Ford_at_the_2009_Deauville_American_Film_Festival%2C_cropped.jpg)
 
@@ -29,8 +36,6 @@ culture_g_justification: "Acteur incontournable grâce à Han Solo et Indiana Jo
 Quel acteur a joué dans le film culte [[Star Wars]] en 1977 en interprétant le rôle de [[Han Solo]] ?
 
 Qui a incarné l’archéologue aventurier [[Indiana Jones]] pour la première fois dans le film de [[Steven Spielberg]], sorti en 1981 ?
-
-Quel acteur a été révélé par le film [[American Graffiti]] de [[George Lucas]], sorti en 1973 ?
 
 ###### Description
 

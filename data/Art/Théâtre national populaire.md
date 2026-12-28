@@ -25,7 +25,7 @@ indice_6 :
   - théâtre accessible
 culture_g_score: 67
 culture_g_justification: "Institution théâtrale majeure de la décentralisation culturelle française, régulièrement liée à Jean Vilar, Avignon et l’histoire du théâtre public."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-23
 ---
 ![Image de Théâtre National Populaire](https://upload.wikimedia.org/wikipedia/commons/a/af/TNP_renove_2011.JPG)
 
@@ -46,11 +46,3 @@ Sa notoriété a véritablement décollé avec l'arrivée de [[Jean Vilar]] en 1
 Un fait étonnant est que le TNP a été le premier théâtre au monde à proposer un système de réservation informatisé en 1986, ce qui a révolutionné la manière d'accéder aux spectacles. 
 
 Le TNP est actuellement situé à [[Villeurbanne]], près de [[Lyon]], depuis 1972, et continue d'incarner un esprit d'ouverture et d'innovation dans le paysage théâtral français.
-
-###### Archives questions
-
-En quelle année [[Jean Vilar]] a-t-il fondé le [[Théâtre National Populaire]] en lui donnant une nouvelle dynamique orientée vers l'accessibilité de l'art théâtral au plus grand nombre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville, située dans le département du [[Rhône]], le [[Théâtre National Populaire]] a-t-il déménagé en 1972, sous la direction de [[Roger Planchon]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre festival, créé en 1947, est lié à l'histoire du [[Théâtre National Populaire]] par la programmation et les mises en scène de [[Jean Vilar]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,6 +24,9 @@ indice_6 :
   - sommets boisés
 questions:
  - Quel est ce massif culminant de la Bretagne ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Massif breton intéressant pour la géographie régionale et les paysages, mais rarement central dans les quiz généralistes."
 revue_claude: 2026-12-19
@@ -48,11 +51,3 @@ Les [[Monts d'Arrée]] se situent au cœur de la région de [[Bretagne]], dans l
 Fait étonnant, ces monts abritent l'un des seuls climats subarctiques présent en France, caractérisé par des températures relativement basses et une bruyère omniprésente.  
 
 De plus, en 1969, une partie de cet écosystème unique a été intégré au [[Parc naturel régional d'Armorique]], renforçant sa protection et sa valorisation patrimoniale.
-
-###### Archives questions
-
-Dans quel lieu emblématique pourrait-on observer une flore et une faune spécifiques à un milieu qui ressemble plus à un paysage de [[Landes]], rare en France métropolitaine ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel massif situé en [[Bretagne]] se trouve le point culminant de la région, connu sous le nom de Roc'h Ruz, atteignant une altitude de 385 mètres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site naturel a connu un incendie majeur en [[août 2022]], entraînant l'évacuation de plusieurs villages environnants ? <!-- cm003 remplacée 2026-11-23 -->

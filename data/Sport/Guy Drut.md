@@ -20,8 +20,14 @@ indice_6 :
   - France
 questions:
  - En 1976, quel athlète français devient le 1er Européen à être sacré champion olympique sur 110 m haies ?
+nationalite:
+  - "France"
+metier:
+  - "athlète"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Champion olympique français et ancien responsable sportif, utile pour des questions d'athlétisme, de politique sportive et de Jeux de Montréal."
+revue_claude: 2026-12-27
 ---
 ![Image de Guy Drut](https://upload.wikimedia.org/wikipedia/commons/1/11/Guy_Drut_1972.JPG)
 
@@ -30,8 +36,6 @@ culture_g_justification: "Champion olympique français et ancien responsable spo
 Quel champion olympique de [[110 mètres haies]] en [[1976]] est par la suite devenu membre du [[Comité International Olympique]] ?
 
 Quel athlète français a remporté la médaille d'or aux [[Jeux Olympiques de Montréal]] en [[1976]] dans la discipline du [[110 mètres haies]] ?
-
-Quel ancien sportif a été intégré au [[Panthéon de l'athlétisme]] avec un intronisé en l'an [[2022]], ayant brillé aux [[Jeux Olympiques]] des années [[1970]] ?
 
 ###### Description
 

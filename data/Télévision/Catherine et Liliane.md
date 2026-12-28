@@ -37,11 +37,3 @@ Dans quelle shortcom deux secrétaires de la rédaction perruquées commentent-e
 ###### Description
 
 [[Catherine et Liliane]] est une série humoristique française iconique diffusée principalement sur [[Canal+]], mettant en scène deux secrétaires décalées dans leur univers de bureau. Créée par [[Alex Lutz]] et [[Bruno Sanches]], elle a débuté en 2012 et s'est imposée comme un incontournable du paysage télévisuel français jusqu'en 2020. Un fait étonnant et peu connu est que [[Catherine et Liliane]] ont été choisies pour apparaître en duo sur la scène des [[César 2015]], marquant un rare cas de personnages fictifs invités à un tel événement prestigieux. L'émission a su captiver les téléspectateurs par sa capacité à combiner humour décalé et commentaires sur l'actualité, tout en accumulant une impressionnante longévité de huit ans à l'antenne.
-
-###### Archives questions
-
-En quelle émission humoristique diffusée sur [[Canal+]] de [[2012]] à [[2020]] des personnages interprétés par [[Alex Lutz]] et [[Bruno Sanches]] offrent une satire de l'actualité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel duo de personnages fictifs du [[Petit Journal]] a continué de parodier les conversations de bureau au sein de leur propre programme sur [[Canal+]] à partir de [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel sketch récurrent ces "employées de l'année" se moquent-elles des événements marquants de la société en costume d'hôtesses d'accueil ? <!-- cm003 remplacée 2026-11-23 -->

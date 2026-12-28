@@ -20,9 +20,12 @@ indice_6 :
   - All-Star
 questions:
  - On cherche maintenant un basketteur américain, comptant parmi les meilleurs mrqueurs de la NBA, membre des Houston Rockets, surnommé "The Beard" ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Star contemporaine de la NBA, Harden revient par ses récompenses, ses équipes, ses records et ses transferts."
-revue_claude: 2026-12-04
+revue_claude: 2026-12-27
 ---
 ![Image de James Harden](https://upload.wikimedia.org/wikipedia/commons/a/a8/James_Harden_pregame.jpg)
 
@@ -41,9 +44,3 @@ Un fait peu connu à propos de [[James Harden]] est qu'il a enregistré un tripl
 Ce joueur est également célèbre pour sa barbe distincte, au point qu'en 2015, il a fait enregistrer sa barbe comme marque déposée aux [[États-Unis]].
 
 Sa carrière universitaire a débuté à [[Arizona State University]], où il a rapidement attiré l'attention par ses performances exceptionnelles avant de passer à la [[NBA]].
-
-###### Archives questions
-
-Quel basketteur obtient le titre de [[Most Valuable Player]] de la [[NBA]] pour la saison 2017-2018 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel basketteur américain, meilleur marqueur de la saison régulière, a été élu MVP de la NBA pour la saison 2017-2018 ? <!-- cm003 archivée 2026-11-23 -->

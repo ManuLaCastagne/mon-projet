@@ -18,6 +18,9 @@ indice_5:
   - années 1970
 indice_6:
   - BBC
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Œuvre fondatrice de l’humour télévisuel britannique, mobilisable via les Monty Python, le sketch, l’absurde et la culture anglophone."
 ---

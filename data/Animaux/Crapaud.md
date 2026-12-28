@@ -38,11 +38,3 @@ Bien que souvent confondu avec la grenouille, le crapaud se distingue par sa pea
 Un fait étonnant concernant le crapaud est qu'il peut vivre une trentaine d'années en captivité, ce qui est significativement plus long que de nombreux autres amphibiens. 
 
 Un crapaud très célèbre dans le monde est le [[Crapaud Géant]] ou [[Bufo Marinus]], qui a été introduit en [[1935]] en [[Australie]] pour lutter contre les parasites des cultures de canne à sucre.
-
-###### Archives questions
-
-Quel animal est célèbre pour avoir inspiré des personnages tels que [[Triopikeur]] dans le jeu [[Pokémon]] apparu en [[1996]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel animal trouve-t-on une substance appelée [[bufotoxine]], un composé utilisé par certaines tribus pour empoisonner leurs flèches ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal a été à l'origine de la légende des [[entre-chevaux]] dans le folklore français du [[XVIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->

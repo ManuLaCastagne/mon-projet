@@ -22,6 +22,11 @@ indice_6 :
   - adolescence
 questions:
  - Quel roman de Colette, publié en 1923 et se déroulant à la fin d'un été, a pour héros deux adolescents ?
+auteur:
+  - "[[Colette]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roman important de Colette sur l’adolescence et l’éveil amoureux, mais moins central dans les quiz que ses œuvres et sa biographie les plus connues."
 revue_claude: 2026-12-21
@@ -45,7 +50,3 @@ L'histoire se déroule principalement dans la région bretonne, où le personnag
 Un fait étonnant concernant l'œuvre est qu'à sa parution, elle a suscité une vive controverse en raison de ses thèmes jugés audacieux pour l'époque, ce qui a fait de Colette une pionnière dans l'exploration du désir féminin dans la littérature.  
 
 Le roman a été adapté en film en 1954, sous la direction de [[Claude Autant-Lara]], renforçant encore sa place prépondérante dans le paysage culturel français.
-
-###### Archives questions
-
-Quel roman de [[Colette]] se déroule en grande partie dans une station balnéaire fictive inspirée de [[Bretagne]], où deux jeunes découvrent les premiers émois amoureux ? <!-- cm003 remplacée 2026-11-23 -->

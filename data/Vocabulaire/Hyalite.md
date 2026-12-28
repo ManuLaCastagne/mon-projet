@@ -14,18 +14,14 @@ indice_5 :
   - silice
 indice_6 : 
   - pierre précieuse
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Hyalite](https://upload.wikimedia.org/wikipedia/commons/2/2d/Hyalite_opal_Valec.jpg)
 
 ###### Questions
 
-Quel est le nom du minéral qui est une variété d'opale contenant une teneur en eau plus élevée que les autres types d'opale et qui est souvent incolore à légèrement coloré ? <!-- score: 4 -->
-
-Quel est le nom du minéral, parfois appelé opale de [[Muller]], qui peut émettre une fluorescence verte sous lumière ultra-violette ?
-
-Comment appelle-t-on l'opale qui se forme dans les cavités des roches volcaniques, notamment dans des régions comme celle de [[Yellowstone]] ?
+Quelle opale incolore et limpide, appelée aussi verre de Müller, émet une fluorescence verte sous ultraviolet ?
 
 ###### Description
 

@@ -23,18 +23,23 @@ indice_6 :
   - historien de l'art
 questions:
  - Quel artiste utilisait ce Schiste argileux se divisant en feuillets fins pour ses oeuvres ?
+nationalite:
+  - "Italie"
+metier:
+  - "peintre"
+  - "architecte"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Vasari est central pour l’histoire de l’art de la Renaissance, notamment par ses Vies, son activité d’architecte et la diffusion de la notion de Renaissance."
+revue_claude: 2026-12-23
 ---
 ![Image de Giorgio Vasari](https://upload.wikimedia.org/wikipedia/commons/7/78/Giorgio_Vasari_-_Allegory_of_Justice_and_Truth_%281543%29_-_Google_Arts_and_Culture.jpg)
 
 ###### Questions
 
-Quel artiste et historien de l'art du XVIe siècle est connu pour avoir écrit en 1550 les premières biographies des peintres italiens dans son ouvrage intitulé [[Les Vies des meilleurs peintres, sculpteurs et architectes]] ?
+Quel artiste toscan publie en 1550, puis en 1568, « [[Les Vies des meilleurs peintres, sculpteurs et architectes]] », organisées en biographies d'artistes ?
 
-Quel architecte a conçu la Galerie des [[Uffizi]] à [[Florence (ville)]], dont la construction a commencé en 1560 sous le patronage de [[Cosme Ier de Médicis]] ?
-
-Quel peintre, au-delà de son talent artistique, est reconnu pour avoir introduit en 1547 le terme de [[Renaissance]] pour décrire le renouveau artistique de l'Italie dans ses écrits ?
+Quel architecte construit à partir de 1560, pour Cosme de Médicis, le complexe des Offices à Florence ?
 
 ###### Description
 

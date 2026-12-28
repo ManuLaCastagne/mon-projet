@@ -22,6 +22,11 @@ indice_6 :
   - amitié avec Virginia Woolf
 questions:
  - En 1922, quelle femme de lettres  néo-zélandaise publie le recueil de nouvelles "La Garden-Party"?
+nationalite:
+  - "Nouvelle-Zélande"
+metier:
+  - "écrivaine"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Grande nouvelliste moderniste, particulièrement utile pour The Garden Party et la littérature anglophone du début du XXe siècle."
 ---

@@ -14,6 +14,7 @@ indice_5 :
   - Rai
 indice_6 : 
   - Djemila
+revue_claude: 2026-12-27
 ---
 
 ![Image de Chaâbi](https://upload.wikimedia.org/wikipedia/commons/f/fa/Miloud_Chaabi.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le genre musical populaire originaire d'[[Algérie]] qui mélange des influences arabo-andalouses et modernes ?
-
-Quel style de musique est souvent joué lors des mariages et fêtes en [[Algérie]], connu pour ses paroles poétiques en [[arabe dialectal]] ?
 
 Comment appelle-t-on le genre musical algérien, dont des artistes tels que [[El Hadj M'Hamed El Anka]] sont des figures emblématiques ?
 

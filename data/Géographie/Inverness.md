@@ -48,11 +48,3 @@ En 2000, elle a été officiellement reconnue comme une ville par le gouvernemen
 Un fait étonnant concernant [[Inverness]] est qu'il s'agit de l'une des villes à la croissance démographique la plus rapide d'Europe, enregistrant une augmentation de 14 % de sa population entre 2001 et 2011.  
   
 Historiquement, elle est aussi connue pour le château d'[[Inverness]], mentionné dans le célèbre travail théâtral de [[William Shakespeare]], [[Macbeth]], qui situe ici le meurtre du roi Duncan.
-
-###### Archives questions
-
-Quelle ville d'[[Écosse]] est considérée comme la capitale des [[Highlands]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la ville écossaise où la [[bataille de Culloden]] a eu lieu en 1746 ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville écossaise trouve-t-on le siège administratif de la région des [[Highlands]] ? <!-- cm003 remplacée 2026-11-23 -->

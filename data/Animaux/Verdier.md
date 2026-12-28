@@ -17,16 +17,13 @@ questions:
  - Quel petit passereau d'Eurasie, voisin du chardonneret, doit son nom à sa couleur vert et jaune?
 culture_g_score: 40
 culture_g_justification: "Le verdier d'Europe est un oiseau de jardin reconnaissable mais relativement secondaire dans les quiz de culture générale."
+revue_claude: 2026-12-27
 ---
 ![Image de Verdier](https://upload.wikimedia.org/wikipedia/commons/3/3e/GraveMarieAntoinetteVerdier-CimetiereDesRoisGeneva_RomanDeckert31052022.jpg)
 
 ###### Questions
 
-Quel oiseau de la famille des [[Fringillidae]] est connu pour son plumage vert-jaune et a été observé pour la première fois comme espèce en [[1817]] ?
-
-Quel est le nom commun du petit oiseau granivore souvent vu dans les jardins européens, qui a fait l'objet d'une étude sur son déclin dans le [[Journal of Ornithology]] en [[2014]] ?
-
-Quel est l'oiseau qui a été désigné comme espèce clé en [[2005]] en raison de son rôle dans la dispersion des graines dans les écosystèmes européens ?
+Quel fringillidé au plumage vert olivâtre porte des taches jaune vif sur les ailes et sur sa queue fourchue ?
 
 ###### Description
 

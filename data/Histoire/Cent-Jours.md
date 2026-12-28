@@ -7,21 +7,22 @@ tags:
 debut: 1815
 fin: 1815
 indice_1 : 
-  - Napoléon Ier
-indice_2 : 
-  - 1815
-indice_3 : 
-  - retour de l'île d'Elbe
-indice_4 : 
-  - Waterloo
-indice_5 : 
-  - règne bref
-indice_6 : 
   - Louis XVIII
+indice_2 : 
+  - règne bref
+indice_3 : 
+  - Napoléon Ier
+indice_4 : 
+  - 1815
+indice_5 : 
+  - Waterloo
+indice_6 : 
+  - retour de l'île d'Elbe
 questions:
  - Dans quelle période de l'histoire de France, comprise entre le 20 mars et le 22 juin 1815...
 culture_g_score: 97
 culture_g_justification: "Période incontournable de l’histoire napoléonienne, directement reliée à l’île d’Elbe, à Waterloo et à la Restauration."
+revue_claude: 2026-12-24
 ---
 ![Image de Cent-Jours](https://upload.wikimedia.org/wikipedia/commons/7/77/Proclamation_du_ministere_de_la_guerre_1815.jpg)
 

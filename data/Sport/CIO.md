@@ -7,21 +7,22 @@ tags:
 debut: 1894
 fin: 
 indice_1 : 
-  - Jeux Olympiques
+  - Charte Olympique
 indice_2 : 
-  - Pierre de Coubertin
+  - Anneaux Olympiques
 indice_3 : 
   - Lausanne
 indice_4 : 
-  - Anneaux Olympiques
+  - Pierre de Coubertin
 indice_5 : 
-  - Charte Olympique
+  - Jeux Olympiques
 indice_6 : 
   - Comité International Olympique
 questions:
  - Quel organisme sportif international Thomas Bach dirige-t-il depuis 2013 ?
 culture_g_score: 100
 culture_g_justification: "Institution centrale de l'olympisme, le CIO est un marronnier des quiz grâce à son histoire, son fonctionnement, ses dirigeants et ses Jeux."
+revue_claude: 2026-12-26
 ---
 ![Image de CIO](https://upload.wikimedia.org/wikipedia/commons/e/e3/MTR_CIO_%287%29.JPG)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Institution centrale de l'olympisme, le CIO est un mar
 Quel organisme a été créé en [[1894]] à [[Paris]] par [[Pierre de Coubertin]] pour rétablir les [[Jeux Olympiques]] modernes après plus de 1500 ans d'interruption ?
 
 Quelle organisation internationale, basée à [[Lausanne]] depuis [[1915]], est en charge de la supervision mondiale des [[Jeux Olympiques]] ?
-
-Quel groupe a la charge exclusive de déterminer les villes hôtes des [[Jeux Olympiques]], avec la première désignation officielle ayant eu lieu pour les [[Jeux d'été de 1904]] à [[Saint-Louis, Missouri]] ?
 
 ###### Description
 

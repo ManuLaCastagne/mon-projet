@@ -45,11 +45,3 @@ Le texte français, emblématique pour ses allitérations en "u", a été écrit
 Un fait étonnant est que cette version française de [[Françoise Hardy]] a réussi à surpasser en popularité la version originale anglaise, phénomène rare dans le monde de la musique.
 
 En 1969, la chanson a renforcé encore sa notoriété lorsqu'elle est entrée dans les charts, devenant un incontournable de la variété française et un classique à la télévision.
-
-###### Archives questions
-
-Quel titre de la chanson rendue célèbre par [[Françoise Hardy]] en 1968 a été écrit par [[Serge Gainsbourg]] et est la reprise d'une chanson de [[Margaret Whiting]] intitulée "It Hurts to Say Goodbye"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de la chanson qui a été arrangé par [[Jean-Michel Rivat]] et [[Gérard Bourgeois]] pour [[Françoise Hardy]] en 1968 et a atteint la cinquième place du hit-parade français cette année-là? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de chanson est associé à [[Françoise Hardy]], connu pour sa réplique musicale à son ancien amour, et a également été interprété par des artistes internationaux sous différents formats depuis 1968? <!-- cm003 remplacée 2026-11-23 -->

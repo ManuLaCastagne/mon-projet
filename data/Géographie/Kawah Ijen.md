@@ -23,6 +23,9 @@ indice_6 :
   - Mineurs de soufre
 questions:
  - quel volcan d'Indonésie est connu pour ses flammes bleues et son exploitation de soufre ?
+pays:
+  - "Indonésie"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Site volcanique spectaculaire pouvant donner une question de curiosité naturelle, mais encore peu fréquent dans les quiz généralistes."
 revue_claude: 2026-12-19
@@ -46,9 +49,3 @@ Un fait étonnant est la présence, près du sommet, d'émanations de gaz soufr�
 L'une des particularités les plus frappantes de ce site est son exploitation traditionnelle de soufre : les mineurs locaux travaillent dans des conditions éprouvantes pour extraire le minerai, une activité qui continue depuis les années 1960. 
 
 Fait peu connu, le lac de [[Kawah Ijen]] détient le record d'être le lac le plus acide du monde, avec un pH inférieur à 0,5, preuve de l'extrême activité volcanique et chimique de la région.
-
-###### Archives questions
-
-Quel site naturel contient la plus grande mine de soufre à ciel ouvert d'[[Indonésie]], notamment exploitée depuis les années [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lac acide et turquoise, situé dans un cratère volcanique, est une attraction touristique sur l'île de [[Java]] ? <!-- cm003 remplacée 2026-11-23 -->

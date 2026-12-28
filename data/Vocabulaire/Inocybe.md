@@ -14,13 +14,12 @@ indice_5 :
   - Mycologie
 indice_6 : 
   - Sporée
+revue_claude: 2026-12-27
 ---
 
 ![Image de Inocybe](https://upload.wikimedia.org/wikipedia/commons/c/ca/Inocybe_%28vezelkop%29._Locatie%2C_Paddenstoelenreservaat._11-10-2021._%28actm.%29.jpg)
 
 ###### Questions
-
-Quel genre de champignon caractérisé par ses spores brunâtres et souvent associé à des intoxications ?
 
 Quel genre de champignon, souvent confondu avec d'autres champignons forestiers, est notoire pour être responsable d'intoxications en raison de la présence de [[muscarine]] ?
 

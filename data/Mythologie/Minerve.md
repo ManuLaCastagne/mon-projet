@@ -20,16 +20,13 @@ questions:
  - Déesse romaine à laquelle des temples sur l'Aventin et l'Esquilin étaient consacrés,  j'étais célébrée par les musiciens, surtout les joueurs de flûte. Introduite dans la triade dite Capitolino aux côtés de Junon et Jupiter...
 culture_g_score: 72
 culture_g_justification: "Minerve est une divinité romaine importante, utile pour les équivalences avec Athéna et les thèmes de la sagesse, de la guerre et des arts."
+revue_claude: 2026-12-27
 ---
 ![Image de Minerve](https://upload.wikimedia.org/wikipedia/commons/d/d1/Minerve%2C_France_-_panoramio_%287%29.jpg)
 
 ###### Questions
 
 Dans la [[mythologie romaine]], quel est le nom de la déesse de la sagesse qui équivaut à [[Athéna]] dans la [[mythologie grecque]] ?
-
-Quel temple célèbre, construit en 25 avant [[Jésus]], dédié à la déesse de la guerre et de la sagesse, se trouvait sur l'[[Aventin]], l'une des sept collines de [[Rome]] ?
-
-Quel personnage mythologique, reconnue comme patronne des arts et des métiers, a donné son nom à un astéroïde découvert en 1884 par [[Johann Palisa]] ?
 
 ###### Description
 

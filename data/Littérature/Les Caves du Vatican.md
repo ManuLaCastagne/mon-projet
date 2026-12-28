@@ -22,6 +22,11 @@ indice_6 :
   - 1914
 questions:
  - Dans quel roman d'André Gide Amédée Fleurissoir est venu au secours du pape et loge dans un hôtel louche au centre de Rome ?
+auteur:
+  - "[[André Gide]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman important d’André Gide, notamment pour l’acte gratuit et le prix Nobel de son auteur, mais assez spécialisé."
 revue_claude: 2026-12-21
@@ -45,11 +50,3 @@ Ce livre est particulièrement audacieux pour son époque, car il introduit le c
 L'un des faits les plus étonnants concernant ce roman est qu'il comprend la première apparition littéraire du personnage d'[[Anthime Armand-Dubois]], un épiscopiste boiteux supposé guéri miraculeusement, un détail souvent négligé mais qui a fait l’objet de débats parmi les critiques littéraires.
 
 En parallèle, [[Les Caves du Vatican]] brille par son humour noir et sa critique acerbe de la société bourgeoise française, ce qui en fait une œuvre incontournable pour comprendre la satire littéraire du début du XXe siècle.
-
-###### Archives questions
-
-Quel roman de [[André Gide]], publié en 1914, a notamment introduit le terme « acte gratuit » dans la littérature française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre littéraire, ayant pour toile de fond une intrigue de faux enlèvement du Pape, a valu à [[Gide]] d'obtenir une reconnaissance significative malgré son caractère controversé ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel livre [[André Gide]] explore-t-il les thèmes de la moralité et de l'absurde à travers le personnage de [[Lafcadio]], en mettant en scène un meurtre gratuit dans un train ? <!-- cm003 remplacée 2026-11-23 -->

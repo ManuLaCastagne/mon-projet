@@ -17,6 +17,12 @@ indice_5:
   - Cobra
 indice_6:
   - Demolition Man
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Figure mondiale du cinéma populaire, immédiatement associée aux franchises Rocky et Rambo, à l’écriture, à la réalisation et à la culture des années 1980."
 revue_claude: 2026-12-14
@@ -41,11 +47,3 @@ Il est mondialement connu pour ses rôles dans les franchises Rocky et [[Rambo]]
 Fait étonnant, [[Sylvester Stallone]] est l'un des trois seuls acteurs, avec [[Charles Chaplin]] et [[Orson Welles]], à avoir été nominé pour les [[Oscars]] à la fois en tant qu'auteur du scénario et en tant qu'acteur principal pour le même film, [[Rocky (film)]], qui a connu ce succès en 1977.  
 
 En 1985, il est devenu l'acteur le mieux payé d'Hollywood avec un salaire de 12 millions de dollars pour le film [[Rocky IV]], un record à l'époque.
-
-###### Archives questions
-
-Quel acteur a partagé la vedette avec [[Dolly Parton]] dans la comédie musicale [[Rhinestone]] en [[1984]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a écrit et joué dans le film Rocky, qui a remporté l'[[Oscar]] du meilleur film en [[1976]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a incarné le personnage principal dans le film de [[1982]], [[Rambo: First Blood]] ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->

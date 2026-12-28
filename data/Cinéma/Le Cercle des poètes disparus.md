@@ -20,6 +20,9 @@ indice_5:
   - Todd Anderson
 indice_6:
   - élèves et poésie
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Film très célèbre associé à Robin Williams, à Peter Weir, à Carpe diem, à l’éducation et à l’Oscar du scénario.
 revue_claude: 2026-12-15
@@ -42,9 +45,3 @@ Sorti en 1989, le film [[Le Cercle des poètes disparus]] a été réalisé par 
 L'histoire se déroule en 1959 dans la prestigieuse académie fictive de [[Welton]], où les élèves redécouvrent la passion de la poésie et la pensée libre grâce à des méthodes d'enseignement non traditionnelles. 
 
 [[Robert Sean Leonard]] qui joue également dans [[Dr House]] joue Neil Perry, un des étudiants les plus prometteurs de Welton.
-
-###### Archives questions
-
-En 1990, dans quel film un professeur de lettres anglaises, joué par [[Robin Williams]], encourage-t-il ses étudiants à toujours refuser l'ordre établi ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de 1989 mettant en vedette [[Robin Williams]] explore le thème de la pression académique dans un prestigieux internat de la [[Nouvelle-Angleterre]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -42,9 +42,3 @@ En 1971, [[Richard Cocciante]] a composé une comédie musicale qui revisite l'u
 Fait étonnant : en 2017, l'opéra intitulé "Le Petit Prince" par le compositeur [[Rachel Portman]], créé en 2003, a été présenté à Paris, marquant ainsi la première adaptation d'un opéra sur ce thème en France.
 
 Un autre record à noter est que le livre, publié initialement en 1943, est traduit dans plus de 300 langues et dialectes, faisant de [[Le Petit Prince]] l'une des œuvres littéraires les plus traduites au monde.
-
-###### Archives questions
-
-Quel morceau du groupe [[IAM]] présent sur l'album "[[Arts Martiens]]" sorti en 2013 évoque un jeune personnage d'un roman de [[Saint-Exupéry]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de [[Oxmo Puccino]] sorti en 2002 fait référence à une œuvre littéraire célèbre ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

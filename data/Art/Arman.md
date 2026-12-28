@@ -24,18 +24,25 @@ indice_6 :
 questions:
  - Prenant la nationalité américaine en 1972, 12 ans après avoir été un des cofondateurs du groupe des Nouveaux Réalistes, mon pseudonyme est formé par mon prénom auquel j'ai ôté la lettre D. Auteur d'accumulations...
  - En 1982, quel artiste crée l'oeuvre "Long Term Parking", constituée d'automobiles empilées  sur 18 m de haut et prises dans du béton?
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Artiste important des Nouveaux Réalistes, mais relativement spécialisé et moins fréquent que les grandes figures de l'art moderne."
+revue_claude: 2026-12-23
 ---
 ![Image de Arman](https://upload.wikimedia.org/wikipedia/commons/6/64/Arman_%281969%29.jpg)
 
 ###### Questions
 
-Quel artiste franco-américain, né en 1928 à [[Nice]], est connu pour ses accumulations et a participé au groupe des [[Nouveaux Réalistes]] ? <!-- score: 4 -->
+Quel artiste franco-américain, né à Nice en 1928 et auteur des « accumulations », est l'un des membres fondateurs du groupe des nouveaux réalistes ?
 
 Quel sculpteur a créé la célèbre installation "[[Long Term Parking]]" en 1982, composée de voitures empilées dans du béton ?  
 
-Quel artiste a changé son nom à partir de la contraction de son prénom, [[Armand Pierre Fernandez]], pour devenir mondialement connu ?
+Sous quelle signature l'artiste niçois Armand Fernandez, mort à New York en 2005, est-il connu ?
 
 ###### Description
 

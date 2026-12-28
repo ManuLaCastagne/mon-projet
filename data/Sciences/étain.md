@@ -20,14 +20,13 @@ indice_6 :
   - Numéro atomique 50
 culture_g_score: 52
 culture_g_justification: "Métal historique lié au bronze, aux soudures et à l’industrie, mais moins prioritaire que les éléments métalliques les plus célèbres."
+revue_claude: 2026-12-27
 ---
 ![Image de étain](https://upload.wikimedia.org/wikipedia/commons/0/07/ETAIN_EGLISE.JPG)
 
 ###### Questions
 
 Quel métal, utilisé dès le [[Bronze]] dans l'alliage qui a donné son nom à l'[[Âge du Bronze]], est connu pour ses propriétés de résistance à la corrosion et sa malléabilité? <!-- score: 4 -->
-
-Quel élément chimique, dont la fusion de plomb blanc doux a été décrit par [[Pline l'Ancien]] en 23 après [[Jésus-Christ]], est largement utilisé dans le soudage et les couches de protection pour le métal?
 
 Quel matériau a longtemps été employé dans les canettes alimentaires pour sa non-réactivité avec les produits, avant d'être partiellement remplacé par d'autres matériaux plus récents à partir des années [[1970]]?
 

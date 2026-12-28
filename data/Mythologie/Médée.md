@@ -20,6 +20,7 @@ questions:
  - Dans la [[mythologie grecque]], quelle magicienne s'enfuit à Athènes sur un char attelé de 2 dragons ailés, et épousa le roi Egée dont elle eut un fils?
 culture_g_score: 80
 culture_g_justification: "Médée est une héroïne majeure de la mythologie et du théâtre, avec des questions fréquentes sur Jason, les Argonautes, la vengeance et Euripide."
+revue_claude: 2026-12-27
 ---
 ![Image de Médée](https://upload.wikimedia.org/wikipedia/commons/f/f0/Medea_Cherubini_titelblad.jpg)
 
@@ -27,7 +28,7 @@ culture_g_justification: "Médée est une héroïne majeure de la mythologie et 
 
 Quel personnage de la [[mythologie grecque]] a tué ses propres enfants pour se venger de la trahison de [[Jason]] ?
 
-Quel personnage mythologique grec offre à [[Jason]] une tunique empoisonnée destinée à [[Créuse]], causant ainsi sa mort le jour de son mariage ?
+Quelle magicienne envoie à Créuse une tunique empoisonnée qui la tue le jour de ses noces avec Jason ?
 
 Quel personnage de la [[mythologie grecque]] a quitté la [[Colchide]] avec [[Jason]] et les [[Argonautes]] après avoir trahi son père, le roi [[Æétès]] ? <!-- score: 4 -->
 

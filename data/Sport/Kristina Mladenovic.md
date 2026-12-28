@@ -20,8 +20,14 @@ indice_6 :
   - Caroline Garcia
 questions:
  - En 2019, quelle joueuse, affectueusement appelée Kiki, remporte avec Caroline...
+nationalite:
+  - "France"
+metier:
+  - "joueuse de tennis"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Joueuse française performante en double et en Fed Cup, mais moins incontournable que les principales stars du tennis."
+revue_claude: 2026-12-27
 ---
 ![Image de Kristina Mladenovic](https://upload.wikimedia.org/wikipedia/commons/5/55/Kristina_Mladenovic.jpg)
 
@@ -30,8 +36,6 @@ culture_g_justification: "Joueuse française performante en double et en Fed Cup
 Quelle [[tenniswoman]] française a remporté le [[Roland-Garros]] en [[double féminin]] en [[2019]] et [[2020]] ?
 
 Qui a joué un rôle clé dans la victoire de l'équipe française de [[Fed Cup]] en [[2019]] ?
-
-Quelle joueuse a été nommée [[meilleure espoir]] du tennis féminin par la [[WTA]] en [[2017]] ?
 
 ###### Description
 

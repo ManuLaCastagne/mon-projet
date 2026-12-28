@@ -49,9 +49,3 @@ Un fait étonnant à propos de Largo Winch est son adaptation au milieu du ciné
 qui a rapporté plus de deux millions d'entrées, un record pour une adaptation de bande dessinée franco-belge à l'époque. 
 
 Le personnage est souvent comparé à [[James Bond]] grâce à son statut de milliardaire globe-trotter intrigant et ses aventures palpitantes à travers un monde teinté de mystère et de danger.
-
-###### Archives questions
-
-Comment s'appelle le protagoniste de la série de romans dont le premier tome s'intitule "[[L'Héritier]]" publié en 1977 par [[Philippe Francq]] et [[Jean Van Hamme]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de bande dessinée créé par [[Jean Van Hamme]] en 1990 devient héritier d'un empire financier après la mort de son père adoptif Nerio? <!-- cm003 remplacée 2026-11-23 -->

@@ -27,7 +27,7 @@ questions:
 culture_g_score: 83
 culture_g_justification: "Région très transversale, utile pour la géographie Europe-Asie, les peuples, les conflits, les montagnes et la géopolitique postsoviétique."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-12-17
+revue_claude: 2026-12-23
 ---
 ![[Carte_Caucase.png]]
 
@@ -39,7 +39,7 @@ Quelle chaîne la géographie européenne considère-t-elle traditionnellement c
 
 Quelle chaîne de montagnes a pour point culminant l'[[Elbrouz]], à 5 643 m ?
 
-Quel chaîne de montagnes légendaire de la [[mythologie grecque]] fut le lieu où [[Prométhée]] fut enchaîné par [[Zeus]] pour avoir donné le feu aux hommes ? <!-- score: 5 -->
+Sur quelle chaîne de montagnes [[Prométhée]] est-il enchaîné par [[Zeus]] pour avoir donné le feu aux hommes ?
 
 ###### Description
 
@@ -50,16 +50,6 @@ Cette région comprend plusieurs pays tels que la [[Géorgie (pays)]], l'[[Armé
 Fait étonnant, le [[Mont Elbrouz]], situé dans cette région, est la plus haute montagne d'[[Europe]] avec une altitude d'environ 5 642 mètres, bien plus que le [[Mont Blanc]], point culminant des [[Alpes]], qui culmine à environ 4 807 mètres. 
 
 Enfin, le [[Caucase]] a été le théâtre de nombreuses batailles historiques, notamment au cours de la [[Guerre du Caucase]] qui s'est déroulée entre 1817 et 1864, où l'[[Empire russe]] a cherché à dominer la région face à la résistance des tribus montagnardes.
-
-###### Archives questions
-
-Quelle région montagneuse est considérée comme la frontière naturelle entre l'[[Europe]] et l'[[Asie]] depuis l'année 1730 ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel lieu abrite le [[Mont Elbrouz]], considéré comme le plus haut sommet d'[[Europe]], culminant à 5642 mètres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chaîne de montagnes est traditionnellement considérée, depuis le XVIIIe siècle, comme une partie de la limite entre l'[[Europe]] et l'[[Asie]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chaîne de montagnes a été le théâtre des tensions géopolitiques pendant et après la dissolution de l'[[Union soviétique]] en 1991 ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

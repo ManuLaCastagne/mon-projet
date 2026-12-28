@@ -16,6 +16,7 @@ indice_6 :
   - Résistance à la corrosion
 culture_g_score: 43
 culture_g_justification: "Alliage industriel identifiable par son acronyme et ses usages de moulage, mais rarement prioritaire hors technologie des matériaux."
+revue_claude: 2026-12-27
 ---
 ![Image de Zamak](https://upload.wikimedia.org/wikipedia/commons/0/0b/Zamak.jpg)
 
@@ -23,9 +24,7 @@ culture_g_justification: "Alliage industriel identifiable par son acronyme et se
 
 Quel alliage, principalement composé de [[Zn]], de [[Al]], de [[Mg]] et de [[Cu]], est souvent utilisé pour fabriquer des pièces moulées en raison de sa résistance à la corrosion ?
 
-Quelle matière, développée au début du XXe siècle, doit son nom à un acronyme formé par l'association de ses principaux composants en anglais ?
-
-Quel matériau est souvent préféré dans l'industrie pour des produits nécessitant un moulage de haute précision tout en restant économique ?
+Quel alliage de zinc, mis au point au début du XXe siècle, doit son nom aux initiales allemandes de ses composants ?
 
 ###### Description
 

@@ -20,6 +20,11 @@ indice_5:
   - personnage féminin
 indice_6:
   - injustice sociale
+auteur:
+  - "[[Thomas Hardy]]"
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Grand classique de Thomas Hardy, fréquemment associé aux injustices de l'époque victorienne et au destin tragique de son héroïne."
 ---

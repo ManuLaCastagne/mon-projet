@@ -16,17 +16,16 @@ indice_6:
   - Animal emblématique de Madagascar
 culture_g_score: 64
 culture_g_justification: Lémurien emblématique de Madagascar, exploitable en zoologie, géographie et culture populaire, sans être un incontournable absolu.
+revue_claude: 2026-12-27
 ---
 
 ![Image de Maki](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Lemur_catta_2018.jpg/960px-Lemur_catta_2018.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ###### Questions
 
-Quel lémurien est une espèce endémique de Madagascar ?
-
 Quel primate originaire de [[Madagascar]] est connu pour sa queue annelée et sa sociabilité exceptionnelle ?
 
-Quel animal est King Julien, mentionné dans le célèbre film d'animation [[Madagascar]] sorti en [[2005]], et est souvent confondu avec un lémurien ? <!-- score: 4 -->
+À quelle espèce de lémurien appartient le roi Julien du film d'animation « Madagascar » (2005) ?
 
 Quel animal diurne de la famille des lémuriens, dont le nom est associé à une variété de sushi, est considéré comme l'un des symboles emblématiques de [[Madagascar]] ? <!-- score: 6 -->
 

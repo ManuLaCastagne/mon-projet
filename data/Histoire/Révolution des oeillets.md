@@ -7,21 +7,22 @@ tags:
 debut: 1974
 fin: 1974
 indice_1 : 
-  - Portugal
+  - fin de la dictature
 indice_2 : 
-  - 25 avril 1974
-indice_3 : 
   - coup d'État militaire
+indice_3 : 
+  - Portugal
 indice_4 : 
   - fleurs
 indice_5 : 
-  - fin de la dictature
-indice_6 : 
   - MFA (Mouvement des Forces Armées)
+indice_6 : 
+  - 25 avril 1974
 questions:
  - Lors d'une révolution ayant eu lieu en 1974, au Portugal...
 culture_g_score: 80
 culture_g_justification: "Révolution majeure de l’histoire portugaise, utile pour la dictature, la décolonisation, l’armée et la démocratisation européenne."
+revue_claude: 2026-12-25
 ---
 ![[Pasted image 20261205184059.png]]
 ###### Questions

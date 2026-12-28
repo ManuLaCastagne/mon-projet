@@ -22,6 +22,7 @@ questions:
  - Quel sport de combat d'origine coréenne, voisin...
 culture_g_score: 80
 culture_g_justification: "Sport olympique mondialement identifié, permettant des questions sur la Corée, les arts martiaux, les règles et l’olympisme."
+revue_claude: 2026-12-26
 ---
 ![Image de Taekwondo](https://upload.wikimedia.org/wikipedia/commons/f/f9/Taekwondo%26KoreanMartialArtsMagazine.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Sport olympique mondialement identifié, permettant de
 
 Quel art martial, né en [[Corée du Sud]] en 1955, combine des techniques de coup de pied et de poing ?
 
-Quelle discipline a été ajoutée comme sport de démonstration aux [[Jeux olympiques]] de [[Séoul]] en 1988, avant de devenir un sport olympique officiel lors des [[Jeux de [[Sydney]] en 2000]] ?
+Quel art martial d'origine sud-coréenne figure au programme des [[Jeux olympiques d'été]] depuis ceux de 2000 à [[Sydney]] ?
 
-Quel sport de combat, dont le nom se traduit par "la voie des pieds et des poings", a été développé par le général [[Choi Hong Hi]] ?
+Quel art martial, dont le nom se traduit par « la voie des pieds et des poings », doit son nom à [[Choi Hong-hi]] et à Nam Tae-hi ?
 
 ###### Description
 

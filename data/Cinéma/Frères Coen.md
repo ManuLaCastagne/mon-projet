@@ -37,7 +37,3 @@ Quel célèbre duo de frères dans le cinéma américain a débuté avec le film
 ###### Description
 
 [[Joel Coen]] et [[Ethan Coen]], connus ensemble sous le nom des [[frères Coen]], ont révolutionné le cinéma avec leur style unique et leur narration captivante. Leur premier long métrage, [[Blood Simple]], est sorti en 1984 et a immédiatement attiré l'attention pour son ambiance sombre et son intrigue complexe. En 1996, ils ont remporté deux Oscars pour [[Fargo (film)]], un film culte souvent cité pour son mélange inimitable de suspense et d'humour noir. En 2007, leur film [[No Country for Old Men]] a été acclamé pour sa maîtrise narrative et a remporté quatre Oscars, dont celui du meilleur film.
-
-###### Archives questions
-
-Quels cinéastes ont remporté quatre Oscars lors de la [[80ème cérémonie des Oscars]] en 2008, notamment pour le film [[No Country for Old Men]] ? <!-- cm003 archivée 2026-11-23 -->

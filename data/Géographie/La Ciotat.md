@@ -23,17 +23,18 @@ indice_6:
   - Train de l'Escalette
 culture_g_score: 60
 culture_g_justification: "Connue pour l’Eden Théâtre et les projections des frères Lumière, La Ciotat constitue une bonne connaissance française mais assez spécialisée."
+revue_claude: 2026-12-28
 ---
 ![Image de La Ciotat](https://upload.wikimedia.org/wikipedia/commons/7/7c/La_Ciotat_Plan_1830.png)
 
 ![[Carte_La Ciotat.png]]
 ###### Questions
 
-Dans quelle ville française, en 1895, a été projeté le premier film public des [[frères Lumière]], intitulé « L'Arrivée d'un train en gare » ?
+Dans la gare de quelle ville les [[frères Lumière]] tournent-ils « L'Arrivée d'un train », l'un des premiers films de l'histoire ?
 
-Quelle commune des [[Bouches-du-Rhône]] abrite une des plus anciennes salles de cinéma du monde, l'[[Eden Théâtre]], inaugurée en 1889 lié aux débuts des frères Lumière ?
+Quelle commune des [[Bouches-du-Rhône]] possède l'[[Eden Théâtre]], ouvert en 1889, l'une des plus anciennes salles de cinéma du monde ?
 
-Quelle ville revendique l'invention de la [[pétanque]], attribuée en 1907 à Jules Hugues dit « Lenoir » ?
+Quelle ville revendique l'invention de la [[pétanque]], en 1907 ?
 
 ###### Description
 
@@ -56,13 +57,3 @@ Elle est notamment connue pour ses chantiers navals historiques, qui ont vu le j
 Un fait étonnant est que [[La Ciotat]] a accueilli en [[1895]] la première projection privée de films des frères [[lumière]], faisant d'elle le berceau du cinéma avec le célèbre film "L'Arrivée d'un train en gare de La Ciotat". 
 
 Un record intéressant est que la plage de [[La Ciotat]], appelée la "Grande Plage", est souvent reconnue pour avoir les plus grandes quantités de posidonies, des plantes marines, sur le littoral, ce qui en fait un écosystème très riche et diversifié.
-
-###### Archives questions
-
-Dans quelle ville française trouve-t-on le fameux [[Eden Théâtre]], considéré comme le plus vieux cinéma du monde encore en activité ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville de la région [[Provence-Alpes-Côte d'Azur]] le chantier naval [[CMA-CGM]] a-t-il son principal site de construction depuis 1835 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville portuaire des [[Bouches-du-Rhône]] est connue pour abriter la gare où fut projeté le célèbre film des [[Frères Lumière]] en 1895 ? <!-- fusion 2026-12-22 : reprise de « La Ciotat 1 », écartée à la main -->
-
-Dans quelle ville des Bouches-du-Rhône se trouve [[L'Eden Théâtre]], plus vieux cinéma du monde encore existant ? <!-- fusion 2026-12-22 : reprise de « La Ciotat 1 », écartée à la main -->

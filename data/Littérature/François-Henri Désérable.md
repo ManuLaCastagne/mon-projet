@@ -23,8 +23,9 @@ culture_g_score: 40
 culture_g_justification: "Prix Renaudot 2026 pour Le Palais ; Grand prix du roman de l'Académie française 2021."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-22
+revue_claude: 2026-12-24
 ---
+![Image de François-Henri Désérable](https://upload.wikimedia.org/wikipedia/commons/6/6a/FH_D%C3%A9s%C3%A9rable_2021.jpg)
 
 ###### Questions
 

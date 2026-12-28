@@ -14,15 +14,15 @@ indice_5 :
   - Métaux précieux
 indice_6 : 
   - Décoration
+revue_claude: 2026-12-27
 ---
 
 ![Image de Niellure](https://upload.wikimedia.org/wikipedia/commons/6/63/Niello-technik_mindener_kreuz.jpg)
 
 ###### Questions
 
-Quel est le terme utilisé pour décrire l'opération de procédé de [[dorure]] dans le domaine de la [[gainerie]] et de la [[reliure]] ?
+Quel nom désigne l'art de remplir les traits gravés d'un métal d'un émail noir à base de soufre ?
 
-Comment appelle-t-on l'action de presser une feuille d'[[or]] pour qu'elle adhère à un matériau dans le [[métier du cuir]] ?
 ###### Description
 
 La "niellure" est un terme d'orfèvrerie qui désigne un procédé de décoration très ancien consistant à incruster un alliage noir dans des gravures en métal précieux, créant ainsi des motifs contrastés et élégants. 

@@ -20,6 +20,11 @@ indice_6 :
   - Barjots
 questions:
  - Demi-centre réunionnais, élu meilleur joueur du monde en 1995, ce n'est pas rien, je suis considéré comme l'un des meilleurs handballeurs français de l'histoire.
+nationalite:
+  - "France"
+metier:
+  - "handballeur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Symbole du handball français et ancien meilleur joueur mondial, Richardson est régulièrement mobilisable dans les questions sportives françaises."
 revue_claude: 2026-12-02
@@ -43,11 +48,3 @@ Considéré comme l'un des meilleurs joueurs de handball de tous les temps, il a
 Un fait étonnant à son sujet est qu'il a participé à quatre [[Jeux Olympiques]], ce qui témoigne de sa longévité et de sa régularité au plus haut niveau international. 
 
 Après sa carrière professionnelle, il a transmis sa passion en devenant entraîneur, notamment de l'équipe nationale du [[Gabon]] en 2014.
-
-###### Archives questions
-
-Dans quel sport [[Jackson Richardson]] a-t-il été nommé [[meilleur handballeur du monde]] par l'IHF en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur français, nommé [[Jackson Richardson]], a participé aux [[Jeux olympiques]] de [[1992]] et [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le capitaine de l'équipe de [[France de handball]] qui a remporté le [[Championnat du monde de 2001]] ? <!-- cm003 remplacée 2026-11-23 -->

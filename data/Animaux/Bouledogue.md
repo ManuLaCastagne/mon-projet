@@ -17,14 +17,14 @@ questions:
  - Quel chien au museau aplati doit son nom d'origine anglaise au fait qu'il était utilisé, à l'époque élisabéthaine, dans des combats contre des taureaux?
 culture_g_score: 64
 culture_g_justification: "Chien très populaire associé à l’histoire des combats canins, aux races britanniques et à la culture populaire."
+revue_claude: 2026-12-27
 ---
-![Image de Bouledogue](https://upload.wikimedia.org/wikipedia/commons/6/6a/G%C3%A9ricault_-_T%C3%AAte_de_Bouledogue%2C_RF212.jpg)
+![Image de Bouledogue](https://upload.wikimedia.org/wikipedia/commons/7/7c/Bouledogue-fauve-Gaston.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/6a/G%C3%A9ricault_-_T%C3%AAte_de_Bouledogue%2C_RF212.jpg -->
 
 ###### Questions
 
-Quel animal avait un rôle important dans les scènes iconiques du film de [[Martin Scorsese]], "[[The Wolf of Wall Street]]", sorti en [[2013]] ?
-
-Quel type de chien a été, en [[1835]], au cœur d'une loi britannique interdisant les combats de chiens ?
+Quel chien était utilisé contre les taureaux lors du bull-baiting, pratique interdite au Royaume-Uni en 1835 ?
 
 Quel type de race canine a un club identifié comme le plus ancien club canin de race unique, fondé en [[1875]] au [[Royaume-Uni]] ?
 

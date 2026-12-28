@@ -14,6 +14,7 @@ indice_5 :
   - Ordnungspolizei
 indice_6 : 
   - uniformes verts
+revue_claude: 2026-12-27
 ---
 
 ![Image de Schupo](https://upload.wikimedia.org/wikipedia/commons/c/c5/SpVgg_Schupo_Liegnitz.png)

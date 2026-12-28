@@ -20,8 +20,15 @@ indice_5 :
   - The Elephant Man
 indice_6 : 
   - Lost Highway
+nationalite:
+  - "États-Unis"
+metier:
+  - "cinéaste"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cinéaste majeur associé à Twin Peaks, Blue Velvet, au surréalisme et à la musique, offrant de nombreux angles de quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de David Lynch](https://upload.wikimedia.org/wikipedia/commons/a/a9/David_Lynch_%281990%29.jpg)
 

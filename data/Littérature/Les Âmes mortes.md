@@ -22,6 +22,11 @@ indice_6 :
   - critique de la corruption
 questions:
  - En 1842, dans quel roman de Nicolas Gogol, le personnage de Tchitchikov cherche-t-il à valoriser ses terres  par le biais d'une escroquerie ?
+auteur:
+  - "[[Nicolas Gogol]]"
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Œuvre majeure de Gogol, utile pour la littérature russe, la satire sociale, le servage et le personnage de Tchitchikov."
 revue_claude: 2026-12-20

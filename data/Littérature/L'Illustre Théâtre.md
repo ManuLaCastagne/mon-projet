@@ -40,7 +40,3 @@ Cette compagnie, qui a marqué le paysage théâtral du XVIIe siècle, était in
 Un fait étonnant et peu connu est que [[L'Illustre Théâtre]] fut la première compagnie en France à proposer des abonnements, un concept précurseur des abonnements modernes aux spectacles. 
 
 Malgré son ambition, la troupe de [[Molière]] a dû faire face à de nombreuses difficultés financières, ce qui a conduit à sa dissolution en 1645, seulement deux ans après sa formation.
-
-###### Archives questions
-
-Quelle compagnie, qui a marqué le paysage théâtral du XVIIe siècle, était initialement située à l'[[Hôtel de Bourgogne]] avant de déménager [[rue Mazarine]] ? <!-- cm003 remplacée 2026-11-23 -->

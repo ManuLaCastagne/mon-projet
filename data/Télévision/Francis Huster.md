@@ -7,7 +7,9 @@ tags:
 debut: 1947
 fin: 
 indice_1 : 
-  - a animé l'émission Au théâtre ce soir
+  - "Sociétaire de la Comédie-Française"
+indice_1_archive_cm102:
+  - "a animé l'émission Au théâtre ce soir"
 indice_2 : 
   - a été membre du jury de The Best
 indice_3 : 
@@ -17,10 +19,18 @@ indice_4 :
 indice_5 : 
   - participe à des téléfilms français
 indice_6 : 
-  - a joué dans des adaptations télévisées de pièces de théâtre
+  - "Juste Leblanc, Le Dîner de cons"
+indice_6_archive_cm102:
+  - "a joué dans des adaptations télévisées de pièces de théâtre"
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Acteur important du théâtre et du cinéma français, avec une carrière variée mais une fréquence de quiz modérée."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-27
 ---
 ![Image de Francis Huster](https://upload.wikimedia.org/wikipedia/commons/9/9b/Salon_du_livre_de_Paris_2011_-_Francis_Huster_-_002.jpg)
 
@@ -41,11 +51,3 @@ Ce que beaucoup ignorent, c'est qu'il a remporté en [[2013]] le titre de "Perso
 En plus de son talent d'acteur, [[Francis Huster]] est également un réalisateur, ayant dirigé le film "[[Un homme et son chien]]" en [[2008]], collaborant avec l'iconique [[Jean-Paul Belmondo]]. 
 
 De plus, sa passion pour la transmission de l'art dramatique l'a amené à enseigner au prestigieux [[Conservatoire national supérieur d'art dramatique]] à partir de [[2004]].
-
-###### Archives questions
-
-Quel acteur français a incarné le rôle du professeur de théâtre dans le téléfilm à succès [[« Le Cœur des hommes »]] diffusé en [[2003]] sur [[Canal+]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle émission de [[télé-réalité]] française diffusée en [[2022]] cet acteur a-t-il participé pour montrer ses talents de danseur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre du jury a été présent lors de la première saison de [[La France a un incroyable talent]] en [[2006]] ? <!-- cm003 remplacée 2026-11-23 -->

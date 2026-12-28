@@ -7,21 +7,22 @@ tags:
 debut: 1961
 fin: 1989
 indice_1 : 
-  - Berlin
-indice_2 : 
-  - Guerre froide
-indice_3 : 
   - séparation
-indice_4 : 
+indice_2 : 
+  - communisme
+indice_3 : 
   - Est et Ouest
+indice_4 : 
+  - Guerre froide
 indice_5 : 
   - chute en 1989
 indice_6 : 
-  - communisme
+  - Berlin
 questions:
  - Par quelle locution péjorative désignait-t-on le Mur de Berlin?
 culture_g_score: 60
 culture_g_justification: "Surnom connu du mur de Berlin, mais qui ouvre peu d’angles indépendants au-delà de la guerre froide et de la division allemande."
+revue_claude: 2026-12-26
 ---
 ![Image de Mur de la honte](https://upload.wikimedia.org/wikipedia/commons/2/29/Mary_-_Roger-la-Honte%2C_1887.djvu)
 
@@ -31,7 +32,7 @@ Quel surnom a été donné au [[mur de Berlin]], construit en [[1961]] par la [[
 
 Comment appelait-on communément le [[mur de Berlin]] pendant la période de la [[guerre froide]], en raison de sa fonction d'isoler [[Berlin-Ouest]] et d'entraver la liberté de circulation ?  
 
-Quel était le nom péjoratif attribué au [[mur de Berlin]] par les Occidentaux en référence à sa division de la liberté jusqu'à sa chute en [[Culture générale/1989]] ?
+Quel était le nom péjoratif attribué au [[mur de Berlin]] par les Occidentaux en référence à sa division de la liberté jusqu'à sa chute en [[1989]] ?
 
 ###### Description
 
@@ -41,4 +42,4 @@ Sous l'autorité du gouvernement de la [[RDA]] (République Démocratique Allema
 
 Un fait peu connu est qu'environ 5 000 personnes ont réussi à s'échapper en franchissant de manière audacieuse ce mur pendant son existence, utilisant des tactiques ingénieuses telles que des tunnels, des ballons à air chaud et même des véhicules convertis.
 
-Finalement, le Mur de Berlin fut démantelé le 9 novembre [[Culture générale/1989]], événement marquant qui précipita la chute du [[bloc de l'Est]] et annonça la fin de la [[Guerre froide]].
+Finalement, le Mur de Berlin fut démantelé le 9 novembre [[1989]], événement marquant qui précipita la chute du [[bloc de l'Est]] et annonça la fin de la [[Guerre froide]].

@@ -20,8 +20,15 @@ indice_6 :
   - Championnats du monde
 questions:
  - En 2019, quelle sportive américaine décroche son 5e titre mondial depuis 2013 au concours général individuel des Mondiaux de gymnastique?
+nationalite:
+  - "États-Unis"
+  - "Belize"
+metier:
+  - "gymnaste"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Figure exceptionnelle de la gymnastique mondiale, très fréquente dans les quiz grâce à ses records, ses figures, ses titres et son parcours olympique."
+revue_claude: 2026-12-26
 ---
 ![Image de Simone Biles](https://upload.wikimedia.org/wikipedia/commons/f/f6/Simone_Biles%2C_na_prova_final_da_trave_nos_Jogos_Ol%C3%ADmpicos_Rio_2016.jpg)
 

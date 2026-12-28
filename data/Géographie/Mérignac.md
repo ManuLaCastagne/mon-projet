@@ -48,11 +48,3 @@ Considérée comme la deuxième plus grande ville de la région [[Nouvelle-Aquit
 Fait étonnant, c'est à [[Mérignac]] que se situe le plus important aéroport du sud-ouest de la France, l'[[Aéroport de Bordeaux-Mérignac]], qui fut inauguré en 1931. 
 
 Un record peu connu est que Mérignac abritait autrefois la base aérienne 106, qui a été utilisée par l'[[Armée de l'Air]] lors de la [[Seconde Guerre mondiale]] et a vu décoller l'un des premiers avions de chasse à réaction français, le [[Dassault Ouragan]], en 1949.
-
-###### Archives questions
-
-[[Quelle]] ville [[française]], située dans le département de la [[Gironde]], abrite l'aéroport international qui sert principalement la métropole de [[Bordeaux]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville, une piste d'une base aérienne militaire célèbre a été convertie pour l'industrie cinématographique, accueillant des tournages depuis les années 1990 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu est reconnu pour avoir vu la toute première utilisation d'un tramway à accumulation d'électricité en 1890, marquant une innovation dans le transport urbain ? <!-- cm003 remplacée 2026-11-23 -->

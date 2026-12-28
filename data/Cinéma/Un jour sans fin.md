@@ -22,16 +22,18 @@ indice_6 :
   - comédie romantique
 questions:
  - En 1993, dans quel film le personnage incarné par Bill Murray revit-il chaque jour...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Comédie culte mondialement connue, associée à Bill Murray, à la Journée de la marmotte, à la boucle temporelle et à de nombreuses références culturelles."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261222133601.png]]
 
 ###### Questions
 
 Dans quel film de 1993, réalisé par [[Harold Ramis]], un présentateur météo est coincé dans une boucle temporelle, vivant la même journée encore et encore ?
-
-Quel film détourne l'usage habituel de [[Pennsylvanie]] en tant que cadre en mettant en scène une boucle temporelle durant la [[Journée de la marmotte]] ?
 
 Dans quelle comédie culte, mettant en vedette [[Bill Murray]], le personnage principal apprend-il à jouer du [[piano]] au fil des répétitions d'une journée répétée éternellement ?
 

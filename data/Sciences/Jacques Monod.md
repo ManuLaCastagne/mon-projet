@@ -20,6 +20,12 @@ indice_6 :
   - Biologie moléculaire
 questions:
  - Quel biologiste français, prix Nobel de médecine en 1965, est l'auteur de l'ouvrage "Le Hasard et la nécessité"?
+nationalite:
+  - "France"
+metier:
+  - "biologiste"
+  - "biochimiste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Biologiste français nobélisé et auteur influent, Monod est utile en génétique et en philosophie des sciences sans être omniprésent."
 revue_claude: 2026-12-14
@@ -43,9 +49,3 @@ Il est surtout connu pour avoir été co-lauréat du prix [[Nobel]] de physiolog
 Un fait étonnant et peu connu est que [[Jacques Monod]] a également été un fervent défenseur de la philosophie existentialiste, étant étroitement associé aux milieux intellectuels parisiens tels que [[Jean-Paul Sartre]]. 
 
 En plus de sa carrière scientifique prolifique, il a publié en 1970 un ouvrage intitulé "Le Hasard et la Nécessité", qui explore les implications philosophiques de la biologie moderne et a eu un impact considérable sur la pensée scientifique et philosophique de l'époque.
-
-###### Archives questions
-
-Quelle scientifique français, co-récipiendaire du [[Prix Nobel de Physiologie ou Médecine]] en [[1965]], est célèbre pour ses recherches novatrices sur le contrôle génétique et les [[opérons]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du chercheur ayant travaillé chez [[Pasteur]], connu pour avoir développé le concept de la régulation de l'expression génétique par la [[répression enzymatique]] dans les années [[1950]]? <!-- cm003 remplacée 2026-11-23 -->

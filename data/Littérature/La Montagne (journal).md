@@ -45,11 +45,3 @@ Présent principalement dans la région d'[[Auvergne]], le journal est reconnu p
 Un fait étonnant est que [[La Montagne]] compte parmi ses anciens chroniqueurs le célèbre écrivain [[Jean Anglade]], souvent surnommé "le Pagnol auvergnat", qui y publia ses écrits de 1950 à 1960. 
 
 En 2020, le journal a célébré son [[100e]] anniversaire, soulignant sa capacité à traverser les décennies tout en s'adaptant aux nouveaux défis de l'ère numérique.
-
-###### Archives questions
-
-Quel journal local français a été fondé en 1919 et est connu pour son ancrage dans la région [[Auvergne]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom porte le journal qui a été créé par [[Alexandre Varenne]] et qui couvre les actualités de la région [[Auvergne-Rhône-Alpes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel quotidien régional a publié son premier numéro le [[4 octobre 1919]] et est principalement diffusé dans le [[Massif central]] ? <!-- cm003 remplacée 2026-11-23 -->

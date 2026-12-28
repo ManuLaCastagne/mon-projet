@@ -22,6 +22,12 @@ indice_6 :
   - L'Incroyable Vérité premier album
 questions:
  - En 2008, quel chanteur français, portant barbe et lunettes noires, est critiqué pour avoir concouru à l'Eurovision avec une chanson en anglais?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "musicien"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Artiste électronique français connu de quelques amateurs et de l'Eurovision, mais peu fréquent dans les quiz généralistes."
 revue_claude: 2026-12-19
@@ -45,7 +51,3 @@ Il a représenté la France au [[Concours Eurovision de la chanson]] en 2008 ave
 En 2014, son album « [[L'Aventura]] » a été acclamé pour sa tentative audacieuse de recréer une enfance idéalisée dans un [[Brésil]] imaginaire, illustrant son penchant pour le conceptuel et le rêve. 
 
 Fait surprenant, en 2001, son premier album « [[L'Incroyable Vérité]] » a été enregistré dans son appartement avec peu de moyens, démontrant sa capacité à allier créativité et production indépendante, un détail souvent méconnu qui démontre son ingéniosité musicale.
-
-###### Archives questions
-
-Quel chanteur a sorti l'album intitulé "L'Aventura" en 2014, inspiré par le mouvement [[tropicalisme]] brésilien ? <!-- cm003 remplacée 2026-11-23 -->

@@ -46,11 +46,3 @@ La capitale, [[Amsterdam]], célèbre pour ses musées et son réseau de canaux,
 En dehors de ses paysages emblématiques, un fait étonnant est que le [[Vaalserberg]], qui culmine à seulement 322,7 mètres, est le point naturel le plus élevé du pays, situé dans la province du [[Limbourg]]. 
 
 De manière surprenante, les Pays-Bas comptent environ 20% de leur territoire situé au-dessous du niveau de la mer, ce qui a conduit à la construction ingénieuse de barrages et de digues, comme le fameux [[Afsluitdijk]], terminé en 1932, pour protéger le pays des inondations.
-
-###### Archives questions
-
-Quel pays, ayant une grande partie de son territoire situé sous le niveau de la mer, est connu pour ses systèmes avancés de digues et de polders depuis le XIIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle nation européenne, célèbre pour ses champs de [[tulipes]] et ses moulins à vent, a inauguré le projet du [[Plan Delta]] pour protéger son littoral en 1953 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays a pour capitale [[Amsterdam]], et dont le siège du gouvernement et la résidence royale sont situés à [[La Haye]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->

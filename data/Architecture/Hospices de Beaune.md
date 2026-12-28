@@ -23,10 +23,13 @@ indice_6 :
   - fondation philanthropique en 1443
 questions:
  - Polychromes à motifs géométriques typiques de la Bourgogne. Ancien établissement hospitalier...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Les Hospices de Beaune sont un monument français très rentable grâce à leur architecture, leur histoire hospitalière, leur vin et le polyptyque de Van der Weyden."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
 ![Image de Hospices de Beaune](https://upload.wikimedia.org/wikipedia/commons/a/a1/Beaune_H%C3%B4tel-Dieu_Tenture_d%27Isaac_et_Jacob.jpg)
 
@@ -47,7 +50,3 @@ Leur toit aux tuiles vernissées multicolores est devenu un symbole visuel iconi
 Fait étonnant : les Hospices de Beaune possèdent l'une des plus anciennes ventes de charité vinicole du monde, ayant débuté en 1859, et cet événement annuel majeur est encore aujourd'hui très prisé des amateurs de vin et des collectionneurs.  
 
 Le prestigieux Hôtel-Dieu, avec sa grande salle des Pôvres, témoigne de la vocation hospitalière initiale de l'établissement, qui a fonctionné comme hôpital jusqu'en 1971.
-
-###### Archives questions
-
-Quel monument historique, qui abrite toujours une célèbre vente aux enchères de vin depuis 1859, présente un exemple remarquable de l'architecture gothique flamboyante en [[Bourgogne]] ? <!-- cm034 corrigée 2026-11-25 -->

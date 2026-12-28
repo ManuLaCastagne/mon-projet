@@ -7,28 +7,39 @@ tags:
 annee: 1832
 deces: 1885
 indice_1:
-  - auteur du XIXe siècle
+  - "Fonde l'hebdomadaire La Rue"
+indice_1_archive_cm102:
+  - "auteur du XIXe siècle"
 indice_2:
   - journaliste et pamphlétaire
 indice_3:
   - figure de la Commune de Paris
 indice_4:
-  - écrivain de la trilogie autobiographique Jacques Vingtras
+  - "L'Enfant, Le Bachelier, L'Insurgé"
+indice_4_archive_cm102:
+  - "écrivain de la trilogie autobiographique Jacques Vingtras"
 indice_5:
   - fondateur du journal Le Cri du Peuple
 indice_6:
   - militant républicain et socialiste
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Jules Vallès permet de relier littérature, journalisme et Commune de Paris, mais reste une figure secondaire face aux grands écrivains français."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Jules Vallès](https://upload.wikimedia.org/wikipedia/commons/4/4d/Jules_Vall%C3%A8s_%282%29.jpg)
 
 ###### Questions
 
-Quel écrivain et journaliste français né au [[Puy-en-Velay ]]en 1832 a été nommé membre de la [[Commune de Paris]] qu'il défendit dans le journal révolutionnaire "Le Cri du peuple" en 1871 ?
+Quel écrivain et journaliste, né au [[Le Puy-en-Velay|Puy-en-Velay]] en 1832, est élu membre de la [[Commune de Paris]], qu'il défend dans son journal « Le Cri du peuple » ?
 
-Quel acteur clé de la [[Commune de Paris]] a écrit « L'Enfant », un roman autobiographique publié en [[1879]] qui évoque son enfance difficile sous le [[Second Empire]] ?
+Quel acteur de la [[Commune de Paris]] publie en [[1879]] « L'Enfant », roman autobiographique sur son enfance difficile ?
 
 Quel membre de la [[Première Internationale]] s'est exilé à [[Londres]] après la répression de la [[Commune de Paris]] et est revenu en France seulement après l'amnistie de [[1880]] ? <!-- score: 4 -->
 

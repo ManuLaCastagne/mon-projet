@@ -24,6 +24,9 @@ indice_6 :
   - Cocody
 questions:
  - Quelle ville et ancienne capitale de Côte d'Ivoire doit son nom à la tribu qui y vivait à l'origine ?
+pays:
+  - "Côte d'Ivoire"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grande métropole et capitale économique ivoirienne, mobilisable en géographie, histoire coloniale et actualité africaine."
 revue_claude: 2026-11-25
@@ -48,9 +51,3 @@ Située sur la côte Atlantique, en bordure de la lagune [[Ébrié]], la ville s
 Un fait étonnant sur Abidjan est son [[Pont Henri Konan Bédié]], inauguré en 2014, qui est actuellement l'un des plus longs ponts à haubans en Afrique de l’Ouest. 
 
 Enfin, Abidjan est réputée pour son marché de Treichville ouvert en 1956, un lieu animé où se mêlent senteurs d'épices et artisanat local, attirant locaux et touristes en quête d'authenticité.
-
-###### Archives questions
-
-Dans quelle ville peut-on trouver la remarquable architecture contemporaine de la [[Pyramide d'Abidjan]], construite en 1973 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville d'Afrique de l'Ouest se trouve le port qui était en 2022 le plus achalandé de toute la région ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

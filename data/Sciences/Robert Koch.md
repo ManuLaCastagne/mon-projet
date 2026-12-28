@@ -20,6 +20,12 @@ indice_6 :
   - Anthrax
 questions:
  - En 1882, quel médecin allemand découvrit le bacille de la tuberculose...
+nationalite:
+  - "Allemagne"
+metier:
+  - "bactériologiste"
+  - "médecin"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Pionnier fondamental de la microbiologie, relié à la tuberculose, au choléra, à l’anthrax, aux microbes et au Nobel."
 revue_claude: 2026-12-14
@@ -43,9 +49,3 @@ Scientifique allemand renommé, il reçoit le prix Nobel de physiologie ou méde
 Fait étonnant, peu connu, il est le premier à avoir réussi à cultiver le bacille de la tuberculose, [[Mycobacterium tuberculosis]], en 1882, ouvrant ainsi la voie à la recherche microbiologique moderne. 
 
 De plus, [[Robert Koch]] est l'un des fondateurs de la «méthode des postulats de Koch» qui reste une base essentielle pour établir la relation entre un micro-organisme et une maladie.
-
-###### Archives questions
-
-Quel scientifique allemand, lauréat du [[prix Nobel de physiologie ou médecine]] en [[1905]], est connu pour avoir découvert le bacille de la tuberculose, souvent appelé bacille de [[Koch]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pionnier de la [[bactériologie]] a mis en évidence en [[1876]] la bactérie responsable de l'[[anthrax]], contribuant de manière fondamentale au développement de la théorie des germes? <!-- cm003 remplacée 2026-11-23 -->

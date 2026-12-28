@@ -24,6 +24,9 @@ indice_6:
   - tunnel sous la Manche
 questions:
   - A quelle ville de la côte anglaise associe-t-on ces falaises de craie âgées d'environ 100 millions d'années ?
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Ville stratégique du détroit, de la Manche et de la Seconde Guerre mondiale, reconnaissable aussi par ses falaises et son château."
 revue_claude: 2026-12-17
@@ -48,11 +51,3 @@ Elle abrite l'impressionnant [[Château de Douvres]], construit au XIe siècle, 
 Un fait étonnant à propos de [[Douvres]] est qu'elle a été le point de départ du premier vol en avion à traverser la [[Manche]] en 1909, réalisé par [[Louis Blériot]], atteignant [[Calais]] en seulement 37 minutes. 
 
 Enfin, le [[Port de Douvres]] est l'un des plus actifs au monde, traitant environ 16 millions de passagers par an, ce qui en fait une plaque tournante essentielle pour le transport maritime entre le Royaume-Uni et le continent européen.
-
-###### Archives questions
-
-Quel est le point de départ du [[Canal de la Manche]] qui, en 1994, a relié pour la première fois par un tunnel ferroviaire sous-marin la ville de [[Folkestone]] à [[Coquelles]] en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville anglaise surplombe les célèbres falaises blanches qui ont servi de point de défense stratégique durant la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville se situe le château médiéval qui a résisté aux sièges du roi [[Philippe II de France]] en 1216 pendant la [[Première Guerre des Barons]] ? <!-- cm003 remplacée 2026-11-23 -->

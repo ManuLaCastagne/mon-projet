@@ -20,6 +20,12 @@ indice_5 :
   - Harvard
 indice_6 : 
   - Léon
+nationalite:
+  - "États-Unis"
+  - "Israël"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Actrice très connue, associée à des films populaires, à un Oscar et à des réalisateurs majeurs, elle revient régulièrement dans les quiz cinématographiques."
 revue_claude: 2026-12-15

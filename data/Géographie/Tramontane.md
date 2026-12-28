@@ -26,17 +26,14 @@ questions:
  - Vent ayant donné mon nom à un feuilleton français diffusé en 1999, je souffle en moyenne 130 jours par an.  Parcourant le seuil de Naurouze, je suis généralement accompagné d'un ciel dégagé lumineux et suis notamment lié au creusement d'une dépression sur le golfe de Gênes.
 culture_g_score: 60
 culture_g_justification: "La tramontane est un vent régional classique pouvant être interrogé en météorologie, géographie française et culture populaire."
+revue_claude: 2026-12-28
 ---
 ![Image de Tramontane](https://upload.wikimedia.org/wikipedia/commons/b/b8/Septentrio_%28vento_di_Tramontana%29_-_Jacopo_de%27_Barbari.jpg)
 
 ![[Carte_Tramontane.png]]
 ###### Questions
 
-Quel est le nom du vent froid et sec soufflant du nord-ouest en direction du [[golfe du Lion]] qui peut provoquer une baisse rapide des températures dans le [[Languedoc-Roussillon]] ?
-
-Lors d'un épisode célèbre en 1986, quel vent a été invoqué pour expliquer certaines disparitions inexpliquées de voiliers lors de la [[Route du Rhum]] ?
-
-Quel vent porte un nom identique à une chanson de [[Georges Brassens]] publiée en 1972 sur l'album "Fernande" ?
+Quel vent froid et sec souffle du nord-ouest vers le [[golfe du Lion]], sur le Roussillon et le Languedoc ?
 
 ###### Description
 

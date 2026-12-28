@@ -41,7 +41,3 @@ Créée par [[Bruno Solo]] et [[Yvan Le Bolloc'h]], cette série humoristique se
 Fait étonnant, l'épisode intitulé "La Conquête de l'Ouest" diffusé en 2002 détient le record de l'épisode de série humoristique le plus regardé sur [[M6]] le jour de sa diffusion, réunissant plus de 4,8 millions de téléspectateurs.
 
 Caméra Café a donné lieu à plusieurs adaptations internationales, dont une version québécoise et même un film intitulé "Érection" sorti en 2009, prouvant son succès au-delà des frontières de la France.
-
-###### Archives questions
-
-Quel programme télévisé devenu culte a fêté son 20ème anniversaire en [[2021]], en publiant une version remasterisée de ses épisodes originaux ? <!-- cm003 archivée 2026-11-23 -->

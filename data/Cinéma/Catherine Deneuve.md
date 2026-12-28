@@ -20,6 +20,11 @@ indice_5:
   - Palme d'honneur 2005
 indice_6:
   - icône du cinéma français
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Icône internationale du cinéma français, reliée à de nombreux classiques, réalisateurs, rôles et récompenses."
 revue_claude: 2026-12-14
@@ -44,9 +49,3 @@ Elle a également marqué les esprits en jouant dans [[Belle de jour]] de [[Luis
 Catherine Deneuve a collaboré avec plusieurs réalisateurs renommés, dont [[François Truffaut]] dans le film [[Le Dernier Métro]] en 1980, qui lui a valu un [[César de la meilleure actrice]]. 
 
 Son talent a traversé les décennies, et elle a su rester une figure incontournable en apparaissant dans des films contemporains comme [[8 femmes]] de [[François Ozon]] en 2002.
-
-###### Archives questions
-
-De quelle actrice, à l'affiche de "[[Peau d'Âne]]", Renée Simonot, qui a fêté ses 109 ans en septembre 2020, est-elle la mère ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a joué le rôle-titre Séverine Serizy dans [[Belle de jour]] de [[Luis Buñuel]] en 1967 ? <!-- cm003 remplacée 2026-11-23 -->

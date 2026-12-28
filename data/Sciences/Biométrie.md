@@ -22,16 +22,11 @@ questions:
  - Quel terme générique désigne  la technique d'analyse mathématique des caractéristiques biologiques de quelqu'un, notamment grâce à ses empreintes digitales ?
 culture_g_score: 72
 culture_g_justification: "La biométrie est une notion moderne et transversale, mobilisable en sciences, sécurité, informatique et vie quotidienne."
+revue_claude: 2026-12-27
 ---
 ![Image de Biométrie](https://upload.wikimedia.org/wikipedia/commons/f/fc/IrisScanIraq.jpg)
 
 ###### Questions
-
-Quelle technologie a été officiellement utilisée pour sécuriser et authentifier l’identité des athlètes lors des [[Jeux olympiques]] d'[[Athènes]] en [[2004]] ?  
-
-Quel domaine scientifique a permis l'identification unique des personnes à partir de traits physiques et comportementaux, reconnue comme méthode standard par l'[[Organisation de l'aviation civile internationale]] ([[OACI]]) pour les passeports depuis [[2004]] ?  
-
-Quelle méthode a été employée dès [[1892]] par le scientifique [[Francis Galton]] pour prouver l'unicité des empreintes digitales ?
 
 ###### Description
 

@@ -14,17 +14,12 @@ indice_5 :
   - raccourci d'onglet
 indice_6 : 
   - barre d'adresse
+revue_claude: 2026-12-27
 ---
 
 ![Image de Favique](https://upload.wikimedia.org/wikipedia/commons/0/04/Clinique_photographique_de_l%27H%C3%B4pital_Saint-Louis_%28IA_cliniquephotogra00hard%29.pdf)
 
 ###### Questions
-
-Quel est le terme utilisé pour désigner un verre décoré de [[fleurs connues]] ou de [[phénomènes naturels]], réalisé en [[Italie]] à l'époque [[Renaissance]] ?
-
-Comment appelle-t-on un type de poterie ou verre de [[Murano]] qui tire son nom d'une altération de "Venezia" ?
-
-Quel nom porte le style inventé par les [[artisans vénitiens]] pour créer une platine de verre historiquement associée à la ville de [[Venise]] ?
 
 ###### Description
 

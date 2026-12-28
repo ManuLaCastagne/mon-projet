@@ -22,16 +22,15 @@ questions:
  - Quel fossile, datant de 7 milllions d'années et découvert en 2001, est considéré comme le représentant de l'une des premières espèces de la lignée humaine ?
 culture_g_score: 60
 culture_g_justification: "Fossile emblématique de la paléoanthropologie, régulièrement cité pour l'ancienneté de la lignée humaine et sa découverte au Tchad."
+revue_claude: 2026-12-27
 ---
 ![Image de Toumaï](https://upload.wikimedia.org/wikipedia/commons/f/fc/Sahelanthropus_tchadensis_-_TM_266-01-060-1.jpg)
 
 ###### Questions
 
-Quel est le surnom donné au fossile du premier [[hominidé]] bipède découvert au [[Tchad]] en [[2001]] par le paléoanthropologue [[Michel Brunet]] ?
+Quel surnom porte le crâne de Sahelanthropus tchadensis découvert au Tchad en 2001 par l'équipe de Michel Brunet ?
 
 Dans quel fossile découvert en [[2001]] au [[Tchad]] a-t-on trouvé des caractéristiques suggérant un déplacement bipède remontant à environ 7 millions d'années ?
-
-À quel fossile hominidé, dont le crâne est quasiment complet, attribue-t-on la découverte du [[Sahelanthropus tchadensis]] ?
 
 ###### Description
 

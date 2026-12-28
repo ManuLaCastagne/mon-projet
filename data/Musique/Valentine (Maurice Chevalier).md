@@ -43,9 +43,3 @@ Ce qui est particulièrement remarquable, c'est que "Valentine" a non seulement 
 Maurice Chevalier, avec son célèbre canotier, a su marquer les esprits en exportant le charme français à travers l'Atlantique, devenant ainsi, en 1930, l'un des artistes français les mieux payés à Hollywood. 
 
 Un fait surprenant et peu connu est que la chanson "Valentine" était déjà diffusée à l'international dès les années 1930, un des premiers exemples de chanson française touchant un public mondial avant l'ère de la mondialisation musicale.
-
-###### Archives questions
-
-Dans quelle chanson de 1925 de [[Maurice Chevalier]] trouve-t-on une ode à sa célèbre dulcinée ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson de [[Maurice Chevalier]], sortie en 1925, est dédiée à un personnage féminin et souvent associée à la fête de la Saint-Valentin ? <!-- cm003 archivée 2026-11-23 -->

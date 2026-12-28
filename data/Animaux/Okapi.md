@@ -17,6 +17,7 @@ questions:
  - Mammifère africain ayant fait l'objet dès 1987 d'un projet de conservation OCP, je suis un ruminant solitaire d'environ 200 kg doté d'une langue...
 culture_g_score: 68
 culture_g_justification: "Mammifère africain très reconnaissable par ses rayures et son aspect de mélange entre zèbre et girafe, avec des liens à la géographie et à la conservation."
+revue_claude: 2026-12-27
 ---
 ![Image de Okapi](https://upload.wikimedia.org/wikipedia/commons/b/b6/Okapia_johnstoni_-Marwell_Wildlife%2C_Hampshire%2C_England-8a.jpg)
 
@@ -26,7 +27,7 @@ Quel animal mi-[[zèbre]] mi-[[girafe]], a été découvert officiellement par l
 
 Quel mammifère africain a un pelage rayé sur ses pattes arrière qui a longtemps trompé les chercheurs en leur faisant croire qu'il appartenait à une espèce distincte, jusqu'à sa classification correcte au début du [[XXe siècle]] ?
 
-Quel animal vivant dans les forêts tropicales humides est souvent surnommé le "fossile vivant" en raison de son lien évolutif apparent avec des ancêtres antérieurs à ceux des [[giraffes]] modernes ?
+Quel ruminant de la famille des girafidés, endémique des forêts tropicales de la République démocratique du Congo, ressemble à une petite girafe ?
 
 ###### Description
 

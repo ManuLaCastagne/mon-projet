@@ -22,19 +22,21 @@ indice_5 :
   - Forteresse de Kalemegdan
 indice_6 : 
   - Nikola Tesla
+pays:
+  - "Serbie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale balkanique riche en repères historiques, géopolitiques et culturels, notamment autour de la Yougoslavie et du Danube."
+revue_claude: 2026-12-28
 ---
 ![Image de Belgrade](https://upload.wikimedia.org/wikipedia/commons/c/cf/Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg)
 
 ![[Carte_Belgrade.png]]
 ###### Questions
 
-Dans quelle ville européenne a eu lieu l'inauguration de la première télévision publique régulière en 1929 ?
+Quelle capitale se trouve au confluent de la [[Save]] et du [[Danube]] ?
 
-Quel centre de la musique électronique accueille chaque année le festival international de musique [[EXIT]], qui a été élu meilleur festival musical d'Europe en 2007 ?
-
-Dans quelle ville se situe le mausolée de [[Josip Broz Tito]], ancien président de la république fédérative socialiste de [[Yougoslavie]], décédé en 1980 ?
+Dans quelle ville se trouve le mausolée de [[Josip Broz Tito]], président de la [[Yougoslavie]] mort en 1980 ?
 
 ###### Description
 

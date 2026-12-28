@@ -22,16 +22,22 @@ indice_6 :
   - Le Beau Tambour
 questions:
  - Artiste né en Suisse en 1940, j'ai débuté en interprétant des chansons de corps de garde et présenté mon pays à l'Eurovision 1970.
+nationalite:
+  - "Suisse"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteur jeunesse très connu dans l’espace francophone, Henri Dès est utile pour quelques questions musicales et générationnelles, mais peu transversal."
+revue_claude: 2026-12-28
 ---
 ![Image de Henri Dès](https://upload.wikimedia.org/wikipedia/commons/c/c0/Henri_D%C3%A8s.jpg)
 
 ###### Questions
 
-Quel célèbre chanteur pour enfants a été fait [[chevalier de l'ordre des Arts et des Lettres]] par le [[ministère de la Culture français]] en 2019 ?
+Quel chanteur suisse pour enfants a reçu trois [[Victoires de la musique]], pour « L'Évasion de Toni » en 1995, « Far West » en 1997 et « Du soleil » en 2001 ?
 
-Quel artiste a sorti l'album pour enfants intitulé [[Le Beau Tambour]] en 1996 qui est devenu un classique dans le répertoire musical pour enfants ?
+Quel chanteur suisse publie en 1986 l'album pour enfants « [[Le Beau Tambour]] », illustré par [[Étienne Delessert (peintre)|Étienne Delessert]] ?
 ###### Description
 
 [[Henri Dès]], né en 1940 à [[Renens]], est un chanteur suisse principalement connu pour ses chansons destinées aux enfants. 

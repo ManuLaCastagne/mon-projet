@@ -45,9 +45,3 @@ Long de quelque 550 kilomètres, ce lac impressionnant contient environ 132 kilo
 Un fait étonnant est que le [[Lac Nasser]] abrite plus de 32 espèces de poissons, parmi lesquelles le poisson-tigre, reconnu pour sa nature féroce et souvent considéré comme l'un des meilleurs combattants d'eau douce. 
 
 Fait notable, le déplacement des monuments de [[Abou Simbel]] pour éviter leur submersion lors de la création du lac a été une opération archéologique spectaculaire, étalée de 1964 à 1968.
-
-###### Archives questions
-
-En quelle année le [[Lac Nasser]] a-t-il été créé à la suite de la construction du [[Barrage d'Assouan]] en [[Géographie/Égypte]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage a entraîné la création du [[Lac Nasser]] lors de la construction de l'[[Haute-Barrage d'Assouan]] au cours des années 1960 ? <!-- cm003 remplacée 2026-11-23 -->

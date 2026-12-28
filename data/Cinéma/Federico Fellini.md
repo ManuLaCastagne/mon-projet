@@ -20,14 +20,20 @@ indice_5 :
   - Réalisme magique
 indice_6 : 
   - Les clowns
+nationalite:
+  - "Italie"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur fondamental du cinéma italien, associé à plusieurs titres classiques et à des thèmes récurrents de la culture cinématographique."
+revue_claude: 2026-12-27
 ---
 ![Image de Federico Fellini](https://upload.wikimedia.org/wikipedia/commons/9/97/Federico_Fellini_NYWTS_2.jpg)
 
 ###### Questions
 
-[[Quel cinéaste italien]], auteur de [[La Strada]] en 1954, a su créer un univers unique caractérisé par des éléments de féerie et de surréalisme?
+Quel cinéaste italien, auteur de « La Strada » en 1954, a créé un univers mêlant féerie et surréalisme ?
 
 Quel réalisateur a remporté l'[[Oscar]] du meilleur film en langue étrangère pour "[[Huit et demi]]" en 1964, établissant une œuvre qui est une réflexion introspective sur le processus de création?
 

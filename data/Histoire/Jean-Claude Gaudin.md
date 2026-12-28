@@ -7,31 +7,31 @@ tags:
 debut: 1939
 fin: 
 indice_1 : 
-  - Marseille
-indice_2 : 
-  - maire
-indice_3 : 
-  - Sénat
-indice_4 : 
   - politique
-indice_5 : 
-  - Bouches-du-Rhône
-indice_6 : 
+indice_2 : 
   - républicain
+indice_3 : 
+  - Bouches-du-Rhône
+indice_4 : 
+  - Sénat
+indice_5 : 
+  - maire
+indice_6 : 
+  - Marseille
 questions:
  - Qui fut maire de Marseille de 1995 à 2020 ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Longtemps maire de Marseille et acteur de la politique française, il reste surtout pertinent dans des questions politiques contemporaines ciblées."
+revue_claude: 2026-12-26
 ---
 ![Image de Jean-Claude Gaudin](https://upload.wikimedia.org/wikipedia/commons/b/ba/Marseille_Vieux_Port_Night.jpg)
 
 ###### Questions
 
 Quel homme politique français a été élu maire de [[Marseille]] en [[1995]], marquant le début d'un mandat de 25 ans jusqu'en [[2020]] ?
-
-Qui a représenté la région de [[Provence-Alpes-Côte d'Azur]] au Sénat français de [[Culture générale/1989]] à [[1995]] et de [[1998]] à [[2017]] ?
-
-Quel membre du parti politique [[Union pour un Mouvement Populaire]] (développé en [[Les Républicains]] par la suite) a également été ministre de l'Aménagement du territoire sous le gouvernement de [[Jean-Pierre Raffarin]] en [[2004]] ?
 
 ###### Description
 

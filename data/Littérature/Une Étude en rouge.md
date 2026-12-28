@@ -45,9 +45,3 @@ Ce qui rend ce texte particulièrement unique, c'est qu'il est le premier roman 
 Un fait étonnant sur ce livre est qu'il a été initialement publié dans le Beeton's Christmas Annual, un périodique moins connu, et qu'il se vendait à l'époque pour trois shillings; aujourd'hui, les rares exemplaires originaux peuvent atteindre des prix astronomiques lors de ventes aux enchères. 
 
 L'œuvre établit aussi le premier contact entre [[Sherlock Holmes]] et [[Docteur John Watson]], dont l'amitié et le partenariat professionnel allaient devenir légendaires dans le monde entier.
-
-###### Archives questions
-
-Quel livre a introduit le personnage du [[Dr. John Watson]] et a marqué le début des célèbres enquêtes de [[Sherlock Holmes]] à [[Londres]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre littéraire, publiée pour la première fois en 1887 dans le [[Beeton's Christmas Annual]], a lancé la carrière de [[Sherlock Holmes]] et d'[[Arthur Conan Doyle]] ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->

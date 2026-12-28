@@ -45,11 +45,3 @@ Le célèbre serpent hypnotique [[Kaa]], interprété par [[Scarlett Johansson]]
 Avec des effets spéciaux révolutionnaires, le film mêle habilement prises de vue réelles et images de synthèse, transportant les spectateurs dans l'univers luxuriant de la jungle. 
 
 Ce long métrage a été salué par la critique pour son réalisme saisissant et a remporté un Oscar des meilleurs effets visuels en 2017.
-
-###### Archives questions
-
-Dans quelle adaptation cinématographique de [[Le Livre de la jungle]], réalisée par [[Jon Favreau]] en 2016, le personnage de [[Kaa]] est-il doublé par l'actrice [[Scarlett Johansson]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle version animée de [[Walt Disney Pictures]], sortie en 1967, le personnage de [[Kaa]] est-il un serpent hypnotiseur qui tente de manger [[Le Livre de la jungle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage a été incarné par l'acteur [[Giancarlo Esposito]] dans le film de [[Andy Serkis]] intitulé [[Mowgli: La Légende de la jungle]], sorti en 2018, où [[Kaa]] joue également un rôle important ? <!-- cm003 remplacée 2026-11-23 -->

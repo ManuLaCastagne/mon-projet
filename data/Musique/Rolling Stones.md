@@ -45,9 +45,3 @@ Ils sont célèbres pour leur longévité exceptionnelle, avec une carrière s'�
 Un fait surprenant à leur sujet est que leur chanson "[[The Last Time]]", sortie en 1965, était la première composition originale à devenir un énorme succès international, bien qu'ils aient souvent été influencés par des artistes américains de blues et de rock.
 
 Les Rolling Stones détiennent également le record du concert le plus lucratif de l'histoire, leur performance à [[La Havane]] en 2016 attirant plus d'un million de spectateurs, un exploit exceptionnel pour un groupe de rock.
-
-###### Archives questions
-
-Quel groupe de rock britannique a conclu un accord historique avec [[Decca Records]] malgré leur refus initial des [[Beatles]] en 1963 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe légendaire a été qualifié de « plus grand groupe de rock 'n' roll du monde » pour la première fois par [[Sam Cutler]] après leur performance à [[Hyde Park]] en 1969 ? <!-- cm003 remplacée 2026-11-23 -->

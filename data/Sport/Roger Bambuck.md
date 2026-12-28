@@ -20,18 +20,21 @@ indice_6 :
   - Athlétisme
 questions:
  - Quel athlète français termine 5ème de la finale du 100m remportée par Jim Hines à Cinéma/Mexico 1968 ?
+nationalite:
+  - "France"
+metier:
+  - "athlète"
+  - "sprinteur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Athlète français important mais relativement spécialisé, surtout mobilisé dans des questions précises sur l’athlétisme et sa carrière politique."
+revue_claude: 2026-12-27
 ---
 ![Image de Roger Bambuck](https://upload.wikimedia.org/wikipedia/commons/2/21/Roger_Bambuck.JPG)
 
 ###### Questions
 
-Quel athlète français a remporté trois médailles d'or aux [[Jeux méditerranéens]] de [[1967]] à [[Tunis]] ?
-
-Quel détenteur du record européen sur [[100 mètres]] en [[1968]] est devenu plus tard ministre dans le gouvernement [[Michel Rocard]] ?
-
-Quel ancien sprinteur a été le dernier Français à établir un record mondial sur [[200 mètres]] avant [[Christophe Lemaitre]] ?
+Quel sprinteur, seul Français à avoir détenu le record du monde du 100 mètres, a été secrétaire d'État à la Jeunesse et aux Sports de 1988 à 1991 ?
 
 ###### Description
 

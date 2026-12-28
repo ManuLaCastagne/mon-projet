@@ -36,7 +36,3 @@ Quelle série comique, tournée en plan fixe avec des costumes volontairement ki
 [[Les Deschiens]] est une série télévisée française de sketchs courts créée par [[Jérôme Deschamps]] et [[Macha Makeïeff]] d'après leur spectacle « La Famille Deschiens », et diffusée à partir de 1993 sur [[Canal+]]. On distingue la série classique (1993-1998) de la série moderne (2000-2002). Le nom désigne aussi la troupe de comédiens réunie par le couple.
 
 Décor minimaliste, costumes kitsch, plans fixes : les sketchs font surgir l'absurde dans le quotidien de personnages populaires, avec des accents régionaux du nord de la France et de Belgique. [[François Morel]] et [[Yolande Moreau]] y incarnent une famille de fromagers. En 1995, Jérôme Deschamps en présente une version théâtrale, « Les Pieds dans l'eau », dans la cour d'honneur du [[Festival d'Avignon]].
-
-###### Archives questions
-
-Dans quelle série de sketchs [[François Morel]] et [[Yolande Moreau]] incarnent-ils un couple de fromagers ? <!-- cm003 remplacée 2026-11-23 -->

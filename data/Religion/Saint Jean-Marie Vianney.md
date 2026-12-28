@@ -39,11 +39,3 @@ Célèbre pour ses prédications, il est devenu le saint patron des curés en ra
 En 1858, [[Jean-Marie Vianney]] a été déclaré le "patron céleste de tous les curés de l'univers" par le pape [[Pie XI]]. 
 
 Un fait étonnant souvent méconnu : pendant ses premières années de formation, [[Jean-Marie Vianney]] a presque été expulsé du séminaire en raison de ses difficultés à apprendre le latin et à suivre les cours théologiques.
-
-###### Archives questions
-
-Quel homme saint, baptisé avec le prénom de [[Jean-Baptiste-Marie Vianney]] en [[1786]], est principalement honoré pour sa vie exceptionnelle en tant que prêtre catholique et pour ses compétences en tant que confesseur en France? <!-- cm003 archivée 2026-11-23 -->
-
-Quel curé, canonisé en [[1925]] et choisi comme saint patron de tous les curés de l'univers par le pape [[Pie XI]], est célèbre pour sa dévotion envers la confession et son rôle à [[Ars-sur-Formans]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel prêtre, connu pour sa vie pleine d'ascétisme et sa lutte contre le [[jansénisme]], a passé plus de [[40 ans]] dans la paroisse de [[Ars]] qu'il a transformée en un lieu de pèlerinage major pour le sacrement de la réconciliation? <!-- cm003 archivée 2026-11-23 -->

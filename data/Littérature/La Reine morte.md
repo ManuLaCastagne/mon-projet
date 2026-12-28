@@ -22,6 +22,11 @@ indice_6 :
   - Moyen Âge portugais
 questions:
  - En 1942, quel drame d'Henry de Montherlant évoque les amours d'Inès de Castro et de l'infant du Portugal ?
+auteur:
+  - "[[Henry de Montherlant]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pièce reconnue de Montherlant sur Inês de Castro, mais qui reste une référence théâtrale secondaire dans les quiz généralistes."
 revue_claude: 2026-12-21
@@ -45,9 +50,3 @@ Un fait peu connu est que lors de sa première, la pièce a été jouée au [[Th
 Bien que l'histoire se déroule au Portugal, [[Montherlant]] n'a jamais visité ce pays avant d'écrire sa pièce, ce qui souligne la grande imagination et la recherche minutieuse de l'auteur pour recréer un contexte historique précis. 
 
 Le rôle d'Inés a été magistralement interprété par la célèbre actrice [[Marie Ventura]], dont la performance a été saluée pour sa profondeur et son intensité émotionnelle.
-
-###### Archives questions
-
-Quelle pièce, mettant en scène les tensions entre amour et devoir royal dans le [[Portugal médiéval]], est considérée comme l'une des plus grandes réussites théâtrales de la carrière de [[Henry de Montherlant]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le titre de l'œuvre qui a servi de base à un opéra de [[Emmanuel Bondeville]], créé en 1944 au [[Grand Théâtre de Bordeaux]] ? <!-- cm003 remplacée 2026-11-23 -->

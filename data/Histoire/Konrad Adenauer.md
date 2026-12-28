@@ -20,18 +20,23 @@ indice_6 :
   - Premier chancelier de la République fédérale d'Allemagne
 questions:
  - En 1953, quel homme politique allemand est réélu de l'Allemagne fédérale ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "chancelier"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure fondatrice de l’Allemagne fédérale, rentable pour les questions sur l’après-guerre, l’Europe et la reconstruction allemande."
+revue_claude: 2026-12-27
 ---
-![Image de Konrad Adenauer](https://upload.wikimedia.org/wikipedia/commons/6/6e/Antonio_Segni_and_Konrad_Adenauer_by_Giuseppe_Moro%2C_August_1959.jpg)
+![Image de Konrad Adenauer](https://upload.wikimedia.org/wikipedia/commons/f/f3/1932_Konrad_Adenauer_Portrait.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/6e/Antonio_Segni_and_Konrad_Adenauer_by_Giuseppe_Moro%2C_August_1959.jpg -->
 
 ###### Questions
 
 Quel homme politique allemand a été le premier [[chancelier]] de la [[République fédérale d'Allemagne]] après la [[Seconde Guerre mondiale]], prenant ses fonctions en [[1949]] ?
 
-Quel ancien maire de [[Cologne]] a inventé une version précoce de la saucisse de soja dans les années [[1910]], cherchant à pallier la famine qui sévissait après la [[Première Guerre mondiale]] ?
-
-Quel personnage historique a dirigé le pays pendant la plus longue période en tant que [[chancelier]] allemand au cours du XXe siècle, de [[1949]] à [[1963]] ?
+Qui dirige la [[République fédérale d'Allemagne]] comme [[chancelier]] de [[1949]] à [[1963]] ?
 
 ###### Description
 

@@ -20,8 +20,14 @@ indice_6 :
   - Pikes Peak Hill Climb
 questions:
  - Quel pilote finlandais a pris 2 fois le départ du Dakar un 25 décembre...
+nationalite:
+  - "Finlande"
+metier:
+  - "pilote de rallye"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pilote associé au rallye, au Paris-Dakar et à la politique européenne, avec une présence occasionnelle dans les quiz sportifs."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Ari Vatanen](https://upload.wikimedia.org/wikipedia/commons/a/a5/Ari_Vatanen_2012.jpg)
@@ -30,7 +36,7 @@ culture_g_justification: "Pilote associé au rallye, au Paris-Dakar et à la pol
 
 Quel pilote finlandais a remporté le [[Championnat du monde des rallyes]] en [[1981]] ? <!-- score: 4 -->
 
-Quel pilote a été élu député européen sous l'étiquette du [[Parti populaire européen]] en [[1999]] ?
+Quel pilote finlandais, quadruple vainqueur du Paris-Dakar, est député européen de 1999 à 2009 ?
 
 Quel compétiteur a gagné la célèbre course du [[Paris-Dakar]] en [[1987]] au volant d'une [[Peugeot]] ?
 

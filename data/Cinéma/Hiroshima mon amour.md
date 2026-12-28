@@ -41,9 +41,3 @@ L'actrice principale, [[Emmanuelle Riva]], est née à Cheniménil, une petite c
 Le film a été écrit par [[Marguerite Duras]], célèbre écrivain et scénariste française, et a été projeté pour la première fois lors du [[Festival de Cannes]] la même année, suscitant un important engouement critique. 
 
 Un fait étonnant est que [[Hiroshima mon amour]] fut l'un des premiers films à traiter directement des conséquences psychologiques des bombardements atomiques sur le Japon, un sujet qui était à l'époque généralement évité au cinéma.
-
-###### Archives questions
-
-Quel film réalisé en [[1959]] par [[Alain Resnais]] est considéré comme une œuvre majeure du cinéma de la [[Nouvelle Vague]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique voit une co-scénarisation entre le réalisateur [[Alain Resnais]] et l’écrivaine [[Marguerite Duras]] ? <!-- cm003 remplacée 2026-11-23 -->

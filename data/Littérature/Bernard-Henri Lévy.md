@@ -22,6 +22,12 @@ indice_6 :
   - Co-fondateur de la revue 'La Règle du Jeu'
 questions:
  - Quel intellectuel français, souvent appelé BHL, a été fait...
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Intellectuel médiatique très connu en France, mais ses nombreuses activités produisent surtout des questions biographiques ou politiques ciblées."
 ---

@@ -22,6 +22,10 @@ indice_6 :
   - Antiquité grecque
 questions:
  - Fabuliste grec, inspirateur  des "Fables" de La Fontaine, je suis…
+metier:
+  - "fabuliste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure fondatrice de la fable, directement associée à des récits célèbres et à l’influence exercée sur La Fontaine."
 revue_claude: 2026-12-20
@@ -45,7 +49,3 @@ Ses histoires mettent souvent en scène des animaux doués de parole, fournissan
 Un fait étonnant à son sujet est que certaines sources antiques affirment qu'il était esclave avant de gagner sa liberté grâce à son intelligence et son talent pour raconter des histoires captivantes, ce qui laisse penser que son parcours de vie aurait pu influencer l'enseignement de ses fables. 
 
 On raconte même qu'[[Aristote]] se serait amusé de ses œuvres, tandis que des penseurs comme [[Platon]] auraient vu en lui un maître de la parabole, dévoilant le pouvoir intemporel du récit oral à travers la littérature.
-
-###### Archives questions
-
-Quel fabuliste légendaire de l'Antiquité grecque, censé avoir vécu au VIe siècle av. J.-C., est souvent attribué à des histoires comme "Le lièvre et la tortue" ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

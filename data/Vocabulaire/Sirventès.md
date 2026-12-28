@@ -14,6 +14,7 @@ indice_5 :
   - Critique politique
 indice_6 : 
   - Structure répétitive
+revue_claude: 2026-12-27
 ---
 
 ![Image de Sirventès](https://upload.wikimedia.org/wikipedia/commons/c/ca/Guillem_de_Masdovelles%2C_sirventes.jpg)

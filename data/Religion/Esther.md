@@ -20,12 +20,13 @@ indice_6 :
   - Livre d'Esther
 culture_g_score: 72
 culture_g_justification: "Reine biblique liée à Pourim, à l’histoire perse et à la sauvegarde des Juifs, avec plusieurs angles classiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Esther](https://upload.wikimedia.org/wikipedia/commons/d/de/Esthermillais.jpg)
 
 ###### Questions
 
-Dans quelle partie de la [[Bible hébraïque]] et de l'[[Ancien Testament]], le livre raconte-t-il l'histoire d'une jeune femme juive choisie par le roi de [[Perse]] pour devenir reine et sauver son peuple ?
+Quel livre de la Bible raconte l'histoire d'une jeune femme juive devenue reine de Perse, qui sauve son peuple ?
 
 Quel est le prénom de la reine persane, personnage principal d'un livre de l'[[Ancien Testament]], échappant à un décret de massacre par l'entremise de son cousin [[Mardochée]] ?
 

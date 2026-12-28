@@ -20,6 +20,9 @@ indice_6 :
   - innovation marketing
 questions:
  - En 1852, à quel négociant français doit-on le 1er grand magasin parisien?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Fondateur du Bon Marché et pionnier du grand magasin, Boucicaut est pertinent pour l’histoire du commerce mais reste une référence secondaire."
 revue_claude: 2026-12-12
@@ -43,11 +46,3 @@ En introduisant des innovations telles que le libre-service et la possibilité d
 Fait étonnant : il a créé une caisse de secours pour ses employés en 1866, un événement précurseur dans le domaine de la responsabilité sociale des entreprises à une époque où de telles pratiques étaient rares. 
 
 À sa mort le 26 décembre 1877, [[Aristide Boucicaut]] a laissé en héritage non seulement une institution emblématique mais aussi un modèle d'affaires qui a inspiré des générations de commerçants.
-
-###### Archives questions
-
-Quel fondateur de la première version moderne du [[grand magasin]], appelé [[Le Bon Marché]], a révolutionné le commerce de détail à Paris en [[1852]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel homme d'affaires français, né en [[1810]], est connu pour avoir introduit des pratiques commerciales novatrices, telles que le prix fixe et le droit de retourner les marchandises ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pionnier du commerce, décédé en [[1877]], est reconnu pour avoir transformé une petite boutique parisienne en un vaste magasin qui a inspiré les [[Magasins populaires]] à travers le monde ? <!-- cm003 remplacée 2026-11-23 -->

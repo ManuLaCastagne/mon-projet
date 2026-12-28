@@ -20,6 +20,9 @@ indice_6 :
   - Fils de Philippe le Hardi
 questions:
  - En 1419, quel Duc de Bourgogne est assassiné lors d'une rencontre avec le futur Charles VII sur le pont de Montereau?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Duc de Bourgogne central dans la guerre civile entre Armagnacs et Bourguignons, mais moins connu que les principales figures de la Guerre de Cent Ans."
 revue_claude: 2026-12-11
@@ -41,7 +44,3 @@ Quel duc, fils de [[Philippe le Hardi]], a gagné son surnom pour son courage lo
 Fait étonnant, peu connu, [[Jean sans Peur]] est également reconnu pour son intérêt pour les sciences occultes et aurait invité des astrologues et alchimistes à sa cour, espérant obtenir un avantage mystique dans ses ambitions politiques. 
 
 Son règne abrupt se termine lorsque [[Jean sans Peur]] est assassiné en 1419 lors d'une réunion de paix supposée avec le [[dauphin Charles]], le futur [[Charles VII]], sur le pont de [[Montereau]], ajoutant une fin dramatique à sa vie déjà tumultueuse.
-
-###### Archives questions
-
-Quel membre de la famille des [[Valois-Bourgogne]], né en [[1371]], est connu pour avoir commandé des troupes lors de la guerre des [[Armagnacs]] et [[Bourguignons]] contre les [[Armagnacs]] ? <!-- cm003 remplacée 2026-11-23 -->

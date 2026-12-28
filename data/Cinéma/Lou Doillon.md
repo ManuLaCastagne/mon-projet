@@ -18,6 +18,13 @@ indice_5 :
   - Un enfant de toi
 indice_6 : 
   - Demi-sœur
+nationalite:
+  - "France"
+  - "Royaume-Uni"
+metier:
+  - "actrice"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice issue de la famille Birkin-Doillon, mais dont les références restent relativement limitées dans la culture générale."
 revue_claude: 2026-12-03
@@ -41,11 +48,3 @@ Fille de la réalisatrice [[Jane Birkin]] et du cinéaste [[Jacques Doillon]], e
 Un fait étonnant sur [[Lou Doillon]] est qu'elle a été mannequin dès l'âge de 16 ans, devenant rapidement une icône de mode avant de solidifier sa carrière cinématographique. 
 
 En 2012, elle s'impose dans le monde de la musique avec son premier album "Places", qui a remporté un franc succès critique et commercial, montrant ainsi une polyvalence rare entre le cinéma et la chanson.
-
-###### Archives questions
-
-Quelle comédienne, fille de [[Jane Birkin]] et [[Jacques Doillon]], a joué dans le film "[[Polisse]]" de [[Maïwenn]] en [[2011]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice française a été la muse de [[Christopher Thompson]] dans le film "[[Bus Palladium]]" sorti en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de la famille [[Birkin]] est apparu dans le film "[[Boxes]]" réalisé par sa mère en [[2007]] ? <!-- cm003 remplacée 2026-11-23 -->

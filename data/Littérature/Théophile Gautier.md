@@ -22,6 +22,12 @@ indice_6 :
   - critique d'art
 questions:
  - Vers le milieu du 19e siècle, quel écrivain français a publié "Constantinople" et "Le Roman de la momie" ?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "critique"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Auteur romantique et parnassien associé à l'art pour l'art, à Émaux et Camées et à Mademoiselle de Maupin, avec plusieurs angles littéraires."
 revue_claude: 2026-12-20
@@ -42,9 +48,3 @@ Un fait étonnant : bien que principalement reconnu pour ses écrits littéraire
 En 1857, il défendit [[Charles Baudelaire]] lors du procès de [[Les Fleurs du mal]], considérant ces œuvres comme des joyaux poétiques incompris.  
 
 [[Gautier]], qui aimait comparer l'écrivain idéal à un "dévouement sacerdotal", reste aujourd'hui une figure emblématique de la littérature française, souvent cité pour ses contributions stylistiques et critiques.
-
-###### Archives questions
-
-Quel écrivain est connu pour avoir publié un texte influent intitulé [[Mademoiselle de Maupin]] qui explore des thèmes de bisexualité et de travestissement en 1835 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur du XIXe siècle a été nommé chef de file du mouvement littéraire [[Le Parnasse]] après la publication de son livre [[Émaux et Camées]] en 1852 ? <!-- cm003 remplacée 2026-11-23 -->

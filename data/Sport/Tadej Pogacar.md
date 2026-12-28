@@ -23,16 +23,15 @@ questions:
 culture_g_score: 68
 culture_g_justification: "Champion cycliste contemporain de premier plan, mais sa notoriété et son recul historique restent encore inférieurs à ceux des grandes légendes."
 actualite: 2026
+revue_claude: 2026-12-27
 ---
 ![Image de Tadej Pogacar](https://upload.wikimedia.org/wikipedia/commons/a/a9/2022_Tour_of_Slovenia_%28Stage_3%2C_Tadej_Poga%C4%8Dar_celebrating_victory_on_Celje_Castle_v2%29.jpg)
 
 ###### Questions
 
-[[Quel coureur cycliste slovène a remporté le [[Tour de France]] à l'âge de 21 ans en [[2020]], devenant ainsi l'un des plus jeunes vainqueurs de l'histoire de la compétition]] ?
+Quel coureur remporte en 2021 le [[Tour de France]], [[Liège-Bastogne-Liège]] et le [[Tour de Lombardie]] ?
 
-[[Quel cycliste a remporté, en [[2021]], à la fois le [[Tour de France]] et trois monuments du cyclisme, en établissant des performances remarquables dans le [[Tour de Lombardie]], [[Liège-Bastogne-Liège]] et le [[Tour de Lombardie]]]] ?
-
-[[Quel athlète a été récompensé par le [[Vélo d'Or]] en [[2020]] et [[2021]] pour ses performances exceptionnelles dans le monde du cyclisme professionnel]] ?
+Quel coureur slovène reçoit le [[Vélo d'or]] en 2021 ?
 
 Quel coureur slovène remporte en 2026 son cinquième [[Tour de France]], devant [[Remco Evenepoel]] ?
 

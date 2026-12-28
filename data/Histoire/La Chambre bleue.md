@@ -43,9 +43,3 @@ Ce lieu, reconstruit après un incendie en 1689, est célèbre pour son riche d�
 Un fait étonnant peu connu est que la [[Chambre bleue]] a accueilli en 1717 le jeune tsar de Russie, [[Pierre Ier le Grand]], lors de sa visite en France, marquant un moment diplomatique inédit. 
 
 Outre cela, elle se distingue par son plafond unique, qui présente une magnifique peinture de [[François Boucher]], éminent artiste de l'époque, achevée en 1751.
-
-###### Archives questions
-
-Quelle oeuvre composée par le peintre [[Picasso]] en [[1901]], et souvent considérée comme un début de sa période bleue, représente une scène montrant les effets dévastateurs de la pauvreté et de la solitude ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel thriller psychologique réalisé par [[Mathieu Amalric]] en [[2014]] est une adaptation du roman de [[Georges Simenon]] et met en scène un meurtre commis dans un contexte d'infidélité ? <!-- cm003 remplacée 2026-11-23 -->

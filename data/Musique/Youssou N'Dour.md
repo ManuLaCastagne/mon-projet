@@ -22,6 +22,12 @@ indice_6 :
   - Grammy Award pour 'Egypt'
 questions:
  - Artiste sénégalais interprète en 1994 avec Neneh Cherry, du tube "Seven Seconds", en 2012, j'ai été nommé ministre de la Culture et du Tourisme dans mon...
+nationalite:
+  - "Sénégal"
+metier:
+  - "ministre"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Artiste africain majeur, utile pour le mbalax, la world music, les collaborations internationales et la Coupe du monde 1998."
 verifie_cm034: "2026-11-25"
@@ -46,10 +52,6 @@ En 1994, il a atteint une renommée internationale grâce à sa collaboration av
 Un fait étonnant et peu connu est que [[Youssou N'Dour]] a été nommé [[Ministre de la Culture]] et du Tourisme au Sénégal en 2012, illustrant sa forte influence non seulement dans le domaine musical mais aussi sur le plan politique. 
 
 En plus de sa carrière musicale et politique, il est devenu patron de presse en 2003 en fondant le groupe Futurs Médias.
-
-###### Archives questions
-
-Quel célèbre chanteur sénégalais a remporté en 2011 le prestigieux prix [[Polar Music Prize]] considéré comme le "Nobel de la musique" ? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

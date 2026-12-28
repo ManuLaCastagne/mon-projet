@@ -20,16 +20,20 @@ indice_6 :
   - résistant durant la Seconde Guerre mondiale
 questions:
  - Quel juriste français prix Nobel de la Paix en 1968 fut le principal promoteur de la DUDH ?
+nationalite:
+  - "France"
+metier:
+  - "juriste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure majeure des droits de l’homme et de la construction juridique internationale, régulièrement mobilisée dans les quiz historiques."
+revue_claude: 2026-12-25
 ---
 ![Image de René Cassin](https://upload.wikimedia.org/wikipedia/commons/d/d3/Ren%C3%A9_Cassin_nobel.jpg)
 
 ###### Questions
 
 Quel juriste français a reçu le Prix Nobel de la Paix en [[1968]] pour sa participation à la rédaction de la [[Déclaration universelle des droits de l'Homme]] ?
-
-Quelle figure historique française a été membre du Conseil d'État et a joué un rôle clé dans le Conseil de [[Sécurité des Nations Unies]] de [[1946]] à [[1968]] ?
 
 Qui est enterré au [[Panthéon de Paris]] depuis [[1987]] pour ses contributions significatives aux droits de l'homme et ses efforts en tant que résistant pendant la [[Seconde Guerre mondiale]] ?
 

@@ -20,6 +20,12 @@ indice_6 :
   - tragédies écrites en latin
 questions:
  - Précepteur de Néron, qui fut exilé en Corse…
+nationalite:
+  - "Rome antique"
+metier:
+  - "philosophe"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure du stoïcisme et de la Rome impériale, exploitable en philosophie, littérature, politique et histoire de Néron."
 revue_claude: 2026-12-11

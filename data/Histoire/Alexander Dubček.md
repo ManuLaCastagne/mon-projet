@@ -7,21 +7,27 @@ tags:
 debut: 1921
 fin: 1992
 indice_1 : 
-  - Printemps de Prague
-indice_2 : 
   - réformes libérales
+indice_2 : 
+  - communisme avec un visage humain
 indice_3 : 
   - dirigeant tchécoslovaque
 indice_4 : 
-  - communisme avec un visage humain
+  - Printemps de Prague
 indice_5 : 
   - Parti communiste tchécoslovaque
 indice_6 : 
   - 1968
 questions:
  - En 1968, quel homme politique tchéquoslovaque associé au printemps de Prague est nommé 1er secrétaire du PC ?
+nationalite:
+  - "Tchéquie"
+metier:
+  - "secrétaire"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure emblématique du Printemps de Prague, il relie guerre froide, communisme et réformes politiques, avec une fréquence classique mais non constante."
+revue_claude: 2026-12-25
 ---
 
 ![Image de Alexander Dubček](https://upload.wikimedia.org/wikipedia/commons/c/c2/Alexander_Dub%C4%8Dek%2C_1990_%28color%29.png)

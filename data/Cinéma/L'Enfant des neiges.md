@@ -22,16 +22,17 @@ indice_6 :
   - découvertes enneigées
 culture_g_score: 20
 culture_g_justification: "Film d’aventure de Nicolas Vanier peu présent dans la culture générale dominante et offrant peu de repères réutilisables."
+revue_claude: 2026-12-27
 ---
 ![Image de L'Enfant des neiges](https://upload.wikimedia.org/wikipedia/commons/3/33/Sondernach_Emm_autel_ND_des_Neiges_02.jpg)
 
 ###### Questions
 
-Quel livre autobiographique raconte l'incroyable aventure hivernale vécue par [[Cinéma/Nicolas Vanier]] dans les montagnes canadiennes en 1983 ?
+Dans quel documentaire de [[Cinéma/Nicolas Vanier]] sorti en 1995 la chanson de la bande originale est-elle interprétée par [[Dorothée (animatrice)|Dorothée]] ?
 
-Dans quel film de [[Cinéma/Nicolas Vanier]] peut-on suivre le périple d'une famille dans le [[Grand Nord canadien]] face aux défis climatiques extrêmes ?
+Dans quel documentaire de 1995 [[Cinéma/Nicolas Vanier]] emmène-t-il sa femme Diane et leur fille Montaine, âgée de deux ans, en traîneau à [[Chiens|chiens]] à travers les [[montagnes Rocheuses]] ?
 
-Quelle œuvre a été adaptée en un film sorti en 1995 par le réalisateur [[Cinéma/Nicolas Vanier]], relatant un voyage difficile et exceptionnel parmi les étendues enneigées ?
+Quel documentaire de [[Cinéma/Nicolas Vanier]] suit la piste oubliée des chercheurs d'or du [[Klondike]], où est née la légende de [[Jack London]] ?
 
 ###### Description
 

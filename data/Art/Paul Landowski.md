@@ -23,8 +23,14 @@ indice_6 :
   - grande influence sur l'art public du XXe siècle
 questions:
  - A quel sculpteur français né en 1875 doit-on la monumentale "Statue du Christ rédempteur"...
+nationalite:
+  - "France"
+metier:
+  - "sculpteur"
+identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Landowski est surtout rentable grâce au Christ Rédempteur, qui permet des questions croisées sur sculpture, architecture, Rio et monuments."
+revue_claude: 2026-12-23
 ---
 ![Image de Paul Landowski](https://upload.wikimedia.org/wikipedia/commons/d/de/Paul_Landowski_1913.jpg)
 
@@ -32,9 +38,9 @@ culture_g_justification: "Landowski est surtout rentable grâce au Christ Rédem
 
 Quel sculpteur français, né en 1875, est célèbre pour avoir conçu la statue du [[Christ Rédempteur]] à [[Rio de Janeiro]] inaugurée en 1931 ?
 
-Quel artiste a remporté le [[Prix de Rome]] en 1900 dans la catégorie de la sculpture, lui ouvrant les portes des [[Villa Médicis]] ?
+Quel sculpteur remporte le prix de Rome en 1900 avec « David combattant Goliath », devenant pensionnaire de la [[villa Médicis]] ?
 
-Quel sculpteur a réalisé le [[Monument aux morts]] de [[Médée]] en [[Algérie]], inauguré en 1927 ?
+Quel sculpteur réalise en 1928 le monument aux morts d'[[Alger]] ?
 
 ###### Description
 

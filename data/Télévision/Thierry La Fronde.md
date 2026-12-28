@@ -39,9 +39,3 @@ Le personnage principal, joué par [[Jean-Claude Drouot]], est un seigneur déch
 Un fait étonnant est que la série a été si populaire qu'elle a incité la création d'une bande dessinée qui a été publiée à partir de [[1964]], un cas rare où une adaptation sort presque simultanément avec la série originale. 
 
 À l'origine diffusée sur [[ORTF]], "Thierry La Fronde" est composée de deux saisons et un total de 52 épisodes, ce qui reste un record pour une série d'aventures françaises de l'époque.
-
-###### Archives questions
-
-Quel programme diffusé pour la première fois en [[1963]] raconte les aventures d'un héros ayant pour particularité de manier une fronde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de fiction devient célèbre pour son habileté à utiliser une arme traditionnelle dans la série télévisée qui se déroule pendant l'époque médiévale française ? <!-- cm003 archivée 2026-11-23 -->

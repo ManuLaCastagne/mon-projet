@@ -24,19 +24,23 @@ indice_6 :
   - Île-de-France
 questions:
  - Quel fleuve drainant la majeure partie du bassin parisien naît sur le plateau de Langres ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Fleuve français incontournable, au centre de questions sur Paris, l'histoire, la littérature, l'art, les transports et la géographie nationale."
+revue_claude: 2026-12-27
 ---
 ![Image de Seine](https://upload.wikimedia.org/wikipedia/commons/6/60/Seine_Pont_Royal_Louvre_Paris.jpg)
 
 ![[Carte_Seine.png]]
 ###### Questions
 
-Quel célèbre fleuve traverse [[Paris]] depuis plus de 2000 ans et a été immortalisé par des artistes comme [[Claude Monet]] ?
+Quel fleuve se jette dans la [[Manche]] par un estuaire que franchit le [[pont de Normandie]] ?
 
-Quel cours d'eau mesure environ 777 kilomètres de long et a donné son nom à un département créé en 1793 ?
+Quel fleuve d'environ 775 kilomètres reçoit l'[[Oise]] à [[Conflans-Sainte-Honorine]] ?
 
-Quel fleuve était autrefois une voie de transport cruciale pendant la [[Révolution industrielle]], favorisant le commerce avec sa complicité avec le port du [[Havre]] ?
+Quel fleuve a connu en janvier 1910 une crue historique qui a inondé Paris pendant plusieurs semaines ?
 
 ###### Description
 

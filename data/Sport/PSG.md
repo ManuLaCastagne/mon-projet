@@ -22,14 +22,13 @@ questions:
  - Après une longue domination de Montpellier, quel club a remporté 6 des 7 derniers titres de champion de France de handball masculin?
 culture_g_score: 92
 culture_g_justification: "Club français extrêmement médiatisé, régulièrement interrogé via son histoire, ses joueurs, ses titres et ses transferts."
+revue_claude: 2026-12-26
 ---
 ![Image de PSG](https://upload.wikimedia.org/wikipedia/commons/3/3d/PSG-c.jpg)
 
 ###### Questions
 
 Quelle équipe a signé [[Lionel Messi]] en 2021 après son départ du [[FC Barcelone]] ?
-
-Quel club a remporté le premier championnat de France de football à sa création en 1970 après sa fusion avec le [[Stade Saint-Germain]] ?
 
 Quel club a servi de tremplin à [[Kylian Mbappé]] pour devenir l'un des jeunes talents les plus prometteurs du football mondial après son transfert en 2017 ?
 

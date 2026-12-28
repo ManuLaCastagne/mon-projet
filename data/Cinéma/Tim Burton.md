@@ -20,8 +20,15 @@ indice_5:
   - esthétique gothique
 indice_6:
   - Helena Bonham Carter
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Réalisateur mondialement identifiable dont les films, collaborateurs, personnages et univers visuel fournissent de nombreux sujets de quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Tim Burton](https://upload.wikimedia.org/wikipedia/commons/9/95/Tim_Burton-63605.jpg)
 
@@ -29,7 +36,7 @@ culture_g_justification: "Réalisateur mondialement identifiable dont les films,
 
 Qui a dirigé dans de nombreux films son comédien fétiche [[Johnny Depp]] ?
 
-Qui a réalisé ce film sorti en 1994, dans lequel [[Johnny Depp]] incarne-t-il le réalisateur culte de série B [[Ed Wood]] ? <!-- score: 5 -->
+Quel réalisateur a dirigé [[Johnny Depp]] en 1994 dans le rôle d'Ed Wood, cinéaste culte de série B ?
 
 ###### Description
 

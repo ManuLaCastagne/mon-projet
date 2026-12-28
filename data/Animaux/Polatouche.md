@@ -17,6 +17,7 @@ questions:
  - Quel rongeur  également appelé écureuil volant...
 culture_g_score: 32
 culture_g_justification: "Rongeur planeur original mais peu connu, principalement rencontré dans des questions spécialisées sur la faune nordique."
+revue_claude: 2026-12-27
 ---
 ![Image de Polatouche](https://upload.wikimedia.org/wikipedia/commons/1/1c/Pteromys_volans.jpg)
 
@@ -25,8 +26,6 @@ culture_g_justification: "Rongeur planeur original mais peu connu, principalemen
 Quel animal, également connu sous le nom d'écureuil volant de [[Sibérie]], peut planer sur plus de 30 mètres grâce à la membrane de peau qui relie ses pattes ?
 
 Quel rongeur nocturne, vivant principalement dans les forêts de [[Russie]] et des pays nordiques, est connu pour son activité intense peu après le coucher du soleil ?
-
-Quel animal arboricole, doté d'une fourrure douce et épaisse, fut introduit pour la première fois en [[Finlande]] au milieu des années 1800 ?
 
 ###### Description
 

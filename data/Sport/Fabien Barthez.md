@@ -20,6 +20,11 @@ indice_6 :
   - Gardien de but
 questions:
  - En football, quel gardien de but gaucher a été champion d'Europe avec l'Olympique de Marseille en 93 et champion du monde avec la France, 5 ans...
+nationalite:
+  - "France"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Gardien de la France championne du monde et d’Europe, Barthez revient régulièrement dans les questions sur le football français."
 revue_claude: 2026-12-01
@@ -41,9 +46,3 @@ Célèbre pour son rôle de gardien de but en équipe de [[France]] et lors de l
 Un fait étonnant est que [[Fabien Barthez]] a également poursuivi avec succès une carrière dans le sport automobile, notamment en participant aux [[24 Heures du Mans]]. 
 
 Il détient le record de 17 matchs sans prendre de but en [[Coupe du Monde]], un exploit partagé avec le gardien brésilien [[Cláudio Taffarel]].
-
-###### Archives questions
-
-En quelle année [[Fabien Barthez]] a-t-il remporté la [[Coupe du Monde de Football]] avec l'équipe de [[France]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur de football a arrêté sa carrière sportive pour devenir pilote automobile professionnel en [[2013]] ? <!-- cm003 archivée 2026-11-23 -->

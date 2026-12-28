@@ -44,9 +44,3 @@ Le terme "trompe-l'œil" vient du français et signifie littéralement "tromper 
 Un fait étonnant est que l'une des œuvres de trompe-l'œil les plus anciennes et impressionnantes est une fresque de l'architecte et peintre de la Renaissance [[Donato Bramante]], créée sur la façade de l'église [[Santa Maria presso San Satiro]] à Milan en 1482, qui trompe encore aujourd'hui les spectateurs malgré ses cinq siècles d'histoire.
 
 L'art du trompe-l'œil a également été modernisé par des artistes contemporains comme [[Julian Beever]], dont les dessins à la craie sur le trottoir, réalisés dans les années 2000, continuent d'étonner le public avec leur réalisme saisissant et leurs illusions d'optique.
-
-###### Archives questions
-
-Quel genre artistique, particulièrement utilisé au début du [[XVe siècle]], vise à tromper l'œil du spectateur en lui faisant percevoir des objets en trois dimensions sur une surface plane ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel style décoratif, dont le nom signifie "tromper l'œil" en français, est employé depuis l'antiquité pour embellir les intérieurs par des illusions perspectivistes ? <!-- cm003 archivée 2026-11-23 -->

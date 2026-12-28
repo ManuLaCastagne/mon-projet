@@ -22,6 +22,7 @@ indice_6 :
   - Anneau olympique en or
 culture_g_score: 72
 culture_g_justification: "Premiers Jeux en Asie et symbole du retour du Japon, avec des liens utiles entre histoire, technologie et sport."
+revue_claude: 2026-12-27
 ---
 ![Image de Tokyo 1964](https://upload.wikimedia.org/wikipedia/commons/6/6f/The_Soviet_Union_1964_CPA_3086_souvenir_sheet_%281964_Summer_Olympics%2C_Tokyo._Woman_gymnast_and_stadium%29.png)
 
@@ -29,9 +30,7 @@ culture_g_justification: "Premiers Jeux en Asie et symbole du retour du Japon, a
 
 Dans quelle ville ont eu lieu les premiers [[Jeux Olympiques]] d'été diffusés en direct à la télévision mondiale ?
 
-En quelle année [[Tokyo]] a-t-elle accueilli pour la première fois les [[Jeux Olympiques]] ?
-
-Quel événement sportif marquant s'est tenu à [[Tokyo]] sous l'administration de [[Yoshinori Sakai]], né le jour du bombardement d'[[Hiroshima]] ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] la vasque est-elle allumée par [[Yoshinori Sakai]], né le jour du bombardement d'[[Hiroshima]] ?
 
 ###### Description
 

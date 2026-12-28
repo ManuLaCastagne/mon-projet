@@ -23,18 +23,25 @@ indice_6 :
   - œuvres conservées au Louvre
 questions:
  - En 1814, quel peintre a allongé le dos de "La Grande Odalisque" ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 91
 culture_g_justification: "Ingres est incontournable pour le néoclassicisme, le dessin, La Grande Odalisque, les portraits et la rivalité avec Delacroix."
+revue_claude: 2026-12-23
 ---
-![Image de Jean-Auguste-Dominique Ingres](https://upload.wikimedia.org/wikipedia/commons/e/ed/Mus%C3%A9e_Ingres-Bourdelle_-_la_Femme_aux_trois_bras_-_Jean-Auguste-Dominique_Ingres_-_Joconde06070007977.jpg)
+![Image de Jean-Auguste-Dominique Ingres](https://upload.wikimedia.org/wikipedia/commons/4/4b/Mus%C3%A9e_Ingres-Bourdelle_-_Portrait_de_Belv%C3%A8ze-Foulon_-_Ingres_-_Joconde06070001434.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ed/Mus%C3%A9e_Ingres-Bourdelle_-_la_Femme_aux_trois_bras_-_Jean-Auguste-Dominique_Ingres_-_Joconde06070007977.jpg -->
 
 ###### Questions
 
-Quel peintre français célèbre pour son œuvre "[[La Grande Odalisque]]" a été nommé directeur de l'[[Académie de France à Rome]] en 1835 ?
+Quel peintre français, auteur de « [[La Grande Odalisque]] », est nommé directeur de l'[[Académie de France à Rome]] en 1835 ?
 
-Quel artiste né en 1780 dans la ville de [[Montauban]] a influencé le mouvement néoclassique par son portrait "[[Madame Moitessier]]" ?
+Quel peintre, né en 1780 à [[Montauban]], peint « [[Madame Moitessier]] » en 1851 ?
 
-Quel maître du dessin, dont les œuvres sont conservées au [[Musée du Louvre]], est connu pour sa rivalité avec [[Eugène Delacroix]] au XIXe siècle ?
+Quel peintre, avec son « [[Le Vœu de Louis XIII|Vœu de Louis XIII]] » exposé au Salon de 1824, apparaît comme le tenant du classicisme face aux « Massacres de Scio » d'[[Eugène Delacroix]] ?
 
 ###### Description
 

@@ -45,9 +45,3 @@ Il passa la majeure partie de sa vie à [[Delphes]], où il occupa plusieurs fon
 Fait étonnant, souvent méconnu, [[Plutarque]] déclare dans ses écrits que [[Homère]] connaissait les glaciers, ce qui suggère une connaissance surprenante du monde naturel pour l'époque.  
 
 Décédé en 125 ap. J.-C., Plutarque laisse derrière lui une œuvre colossale incluant les "Moralia", un ensemble de 78 essais explorant des thèmes variés comme la philosophie, l'éthique et la religion.
-
-###### Archives questions
-
-Quel biographe, à l'origine de l'œuvre "Les Œuvres morales", a marqué la littérature antique par ses écrits philosophiques et a été une source d'inspiration majeure pour les écrivains durant la [[Renaissance]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, prêtre à [[Delphes]], a rédigé des œuvres influentes qui inspireront plus tard la célèbre devise de [[Shakespeare]] : "Être ou ne pas être" en s'interrogeant sur le positionnement moral des individus ? <!-- cm003 remplacée 2026-11-23 -->

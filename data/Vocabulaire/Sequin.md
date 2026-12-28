@@ -1,5 +1,4 @@
 
 ###### Questions 
 
-Quelle monnaie d'or dont le nom vient de l'arabe "[[sikki]]" fut frappée à [[Venise]] à la fin du [[XIIIe]] ? <!-- score: 7 -->
-
+Quelle pièce d'or, appelée zecchino en vénitien, fut frappée pour la première fois par la [[république de Venise]] en 1284, sous le doge [[Giovanni Dandolo]] ?

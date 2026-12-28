@@ -25,6 +25,7 @@ questions:
  - Quelle technique de construction, utilisant des pans de bois, est typique de l'architecture de régions telles que la Normandie, la Champagne...
 culture_g_score: 64
 culture_g_justification: "Technique architecturale identifiable dans de nombreuses villes européennes, avec des liens utiles vers l’histoire, les matériaux et le patrimoine."
+revue_claude: 2026-12-27
 ---
 ![Image de Colombages](https://upload.wikimedia.org/wikipedia/commons/3/3c/Maison_%C3%A0_colombages_%C3%A0_Rocourt_%28Belgique%29.jpg)
 
@@ -34,7 +35,7 @@ Quel type de structure architecturale, caractérisée par un assemblage de [[Boi
 
 Quelle technique de construction, consistant en une ossature de bois apparente, était populaire dans les maisons de la [[Renaissance]] française et visible dans des villes comme [[Rouen]] et [[Strasbourg]] ?
 
-Comment appelle-t-on le procédé de construction employé dans la maison de [[Shakespeare]] construite en 1564 à [[Stratford-upon-Avon]], typique des demeures anglaises de l'époque élisabéthaine ?
+Comment appelle-t-on le procédé de construction de la maison natale de Shakespeare à Stratford-upon-Avon, à ossature de bois apparente ?
 
 ###### Description
 

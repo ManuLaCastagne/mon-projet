@@ -48,11 +48,3 @@ Célèbre pour sa biodiversité, l'archipel abrite une flore unique grâce à so
 Un fait peu connu est que l'[[île de St Mary's]], la plus grande de l'archipel, est entrée dans l'histoire en accueillant le tout premier match de football en salle en [[Mutinerie de Potemkine]], bien avant que le sport ne devienne populaire ailleurs.
 
 L'économie des îles Scilly repose principalement sur le tourisme, complété par l'agriculture et la pêche, vous emmenant dans un voyage à travers le temps où la modernité rencontre l'authenticité préservée.
-
-###### Archives questions
-
-Quel archipel britannique a officiellement mis fin à son état de guerre avec les [[Pays-Bas]] en 1986, terminant ainsi un conflit qui avait duré depuis 1651 sans aucune bataille ni victime ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle destination touristique est connue pour ses paysages pittoresques et fait partie de la chaîne d'îles à l'extrême sud-ouest de [[Royaume-Uni]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe d'îles est souvent mentionné dans les quiz pour être l'emplacement d'un des jardins subtropicaux les plus prestigieux de [[Royaume-Uni]], le [[Tresco Abbey Garden]] ? <!-- cm003 remplacée 2026-11-23 -->

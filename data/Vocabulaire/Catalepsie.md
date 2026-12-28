@@ -14,6 +14,7 @@ indice_5 :
   - Neurological disorder
 indice_6 : 
   - Trouble du mouvement
+revue_claude: 2026-12-27
 ---
 
 ![Image de Catalepsie](https://upload.wikimedia.org/wikipedia/commons/a/a9/Catalepsys_boy.jpg)

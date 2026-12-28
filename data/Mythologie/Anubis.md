@@ -18,6 +18,7 @@ indice_6:
   - fils d'Osiris et de Nephthys
 culture_g_score: 80
 culture_g_justification: "Divinité égyptienne très reconnaissable, régulièrement interrogée à travers la mort, la momification, les tombes et la mythologie."
+revue_claude: 2026-12-27
 ---
 ![Image de Anubis](https://upload.wikimedia.org/wikipedia/commons/6/6d/Anubis_standing.svg)
 
@@ -27,7 +28,7 @@ Quel [[dieu de la mort]] de la [[mythologie égyptienne]], représenté avec une
 
 Quel dieu égyptien, ayant une tête de [[Chacal]], était associé à la momification et à la vie après la mort dans l'[[Égypte antique]] ?
 
-Quelle divinité, souvent représentée en train de peser le cœur des défunts lors de la cérémonie de la [[psychostasie]], était vénérée dès 3100 av. J.-C. dans l'[[Égypte antique]] ?
+Quel dieu égyptien procède à la pesée du cœur des défunts lors de la psychostasie ?
 
 Quel dieu, fils de [[Népthys]] et de [[Osiris]], est décrit dans les [[Textes des Pyramides]] comme le protecteur des tombes et guide des âmes vers l'au-delà ? <!-- score: 4 -->
 

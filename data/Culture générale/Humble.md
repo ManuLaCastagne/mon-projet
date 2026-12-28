@@ -2,5 +2,7 @@
 tags:
   - Latin
 ---
-Question : Quel adjectif, issu du latin "[[humilis]]", signifiant près de la terre, s'oppose à l'adjectif...
 
+###### Questions
+
+Quel adjectif, issu du latin « humilis » (près de la terre), s'oppose à orgueilleux ?

@@ -42,9 +42,3 @@ Cet événement est rapporté dans l'[[Évangile selon Jean]], écrit vers l'ann
 Un fait étonnant est que l'eau changée en vin était contenue dans six jarres en pierre, chacune capable de contenir entre 80 et 120 litres, ce qui en fait approximativement 720 litres de vin en tout, un exploit unique dans les textes bibliques. 
 
 Le récit des [[Noces de Cana]] est aussi symboliquement interprété par de nombreux théologiens comme une indication de la transformation de l'ancienne alliance entre [[Dieu]] et son peuple en une nouvelle alliance inaugurée par [[Jésus]].
-
-###### Archives questions
-
-Quel épisode biblique célèbre regroupe [[Marie]] et [[Jésus]] dans un événement festif où Jésus réalise son premier miracle public au [[Ier siècle]] après Jésus-Christ ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle scène décrite dans l'[[Évangile selon Jean]], le personnage central intervient lors d'une célébration nuptiale, soulignant l'importance des mariages dans la tradition chrétienne ? <!-- cm003 remplacée 2026-11-23 -->

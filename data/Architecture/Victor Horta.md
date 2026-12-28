@@ -23,6 +23,12 @@ indice_6 :
   - lumière naturelle
 questions:
  - A quel baron architecte belge, pionnier de l'art nouveau, associe-t-on cet atelier devenu musée, situé à Bruxelles?
+nationalite:
+  - "Belgique"
+metier:
+  - "architecte"
+  - "designer"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pionnier majeur de l’Art nouveau, exploitable à travers Bruxelles, l’architecture, le fer et le verre, les hôtels particuliers et le patrimoine."
 revue_claude: 2026-12-02
@@ -46,11 +52,3 @@ Né en 1861 à [[Gand]], il a révolutionné l'architecture au début du [[XXe s
 En 1893, il conçoit l'[[Hôtel Tassel]] à [[Bruxelles]], considéré comme le premier bâtiment Art nouveau au monde. 
 
 Fait surprenant, [[Victor Horta]] a également conçu une des serres royales de [[Laeken]], un ensemble de serres monumentales unique en son genre, un chef-d'œuvre souvent méconnu du grand public.
-
-###### Archives questions
-
-Dans quelle ville belge, Victor Horta a-t-il conçu la [[Maison du Peuple]], un chef-d'œuvre de l'[[Art nouveau]], en 1899 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel designer a influencé le développement du style [[Art nouveau]] en réalisant l'[[Hôtel Tassel]] dans la capitale belge en 1893 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel architecte est à l'origine du [[Musée Horta]] à [[Bruxelles]], qui fut sa maison personnelle et son atelier, achevés en 1901 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,6 +22,11 @@ indice_6 :
   - auteur-compositeur-interprète français
 questions:
  - Ayant débuté comme coursier d'Henri Salvador, c'est à partir du milieu des années 70 que je rencontre le succès avec des titres comme "Ma lycéenne", "Mister Hyde" et surtout "J't'aime bien Lili".  Créateur du conte musical dédié à ma fille "Emilie Jolie", disparu en février...
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur d’Émilie Jolie, conte musical français très connu des générations précédentes et régulièrement mobilisé dans les quiz francophones."
 revue_claude: 2026-12-19
@@ -45,11 +50,3 @@ En dehors de son succès dans la chanson, peu de gens savent que Philippe Chatel
 Il fait partie du petit cercle d'artistes qui ont transcendé les générations avec une œuvre unique et a été récompensé par le Grand Prix de l'Académie Charles-Cros en 1979. 
 
 Chatel a non seulement influencé le monde musical, mais il a aussi contribué à l'essor du théâtre musical pour enfants, marquant ainsi l'histoire culturelle française.
-
-###### Archives questions
-
-Qui a collaboré avec des artistes tels que [[Julien Clerc]], [[Alain Souchon]] et [[Françoise Hardy]] pour un projet musical en 1979 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur-compositeur-interprète a créé le conte musical pour enfants [[Emilie Jolie]] en 1979 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chanteur a remporté le Grand Prix de l'Académie Charles-Cros pour son conte musical en 1980 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,7 +43,3 @@ Ayant joué principalement comme attaquant, il devient une légende de l'[[Olymp
 Un fait étonnant sur [[Fleury di Nallo]] est qu'il a également marqué 6 buts en un seul match de la Coupe de France en 1966 contre le club de [[Limoges FC]], une performance exceptionnelle qui reste gravée dans l'histoire du football français. 
 
 Bien que sa carrière internationale avec l'équipe de France ait été limitée à 10 sélections entre 1962 et 1969, son impact sur le football français, notamment au niveau des records individuels, demeure remarquable.
-
-###### Archives questions
-
-Quel joueur a marqué le tout premier but de l'histoire de [[l'Olympique Lyonnais]] en [[Coupe d'Europe]] en [[1963]] ? <!-- cm003 remplacée 2026-11-23 -->

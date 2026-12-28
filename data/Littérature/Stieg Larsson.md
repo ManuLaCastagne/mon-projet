@@ -22,6 +22,12 @@ indice_6 :
   - Posthume
 questions:
  - A quel écrivain suédois, disparu en 2004, doit-on...
+nationalite:
+  - "Suède"
+metier:
+  - "journaliste"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Auteur de Millénium, incontournable pour le thriller nordique, ses personnages et son parcours journalistique."
 revue_claude: 2026-11-30
@@ -45,11 +51,3 @@ Ce qui est particulièrement étonnant, c'est que, malgré son immense succès l
 Avant de se consacrer à l'écriture, il a travaillé comme journaliste d'investigation et a cofondé la fondation [[Expo]], visant à lutter contre l'extrême droite en Suède.
 
 Un autre point marquant est que son travail posthume a permis à "Millénium" de devenir l'une des œuvres littéraires les plus vendues au XXIe siècle, rivalisant même avec des séries telles que [[Harry Potter]].
-
-###### Archives questions
-
-Dans quelle trilogie policière à succès, parue entre 2005 et 2007, l'auteur suédois [[Stieg Larsson]] introduit-il les personnages de [[Mikael Blomkvist]] et [[Lisbeth Salander]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur suédois décédé en 2004, un an avant la publication de son premier roman à succès, est responsable de l'impulsion de la mode des thrillers nordiques avec la série [[Millénium]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Avant de devenir célèbre dans le monde littéraire, quel suédois a travaillé en tant que journaliste et militant pour lutter contre l'extrême droite, ce qui a inspiré son écriture dans les années 2000 ? <!-- cm003 remplacée 2026-11-23 -->

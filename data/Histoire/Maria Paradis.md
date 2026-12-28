@@ -37,11 +37,3 @@ Quelle servante d'auberge, surnommée « La Paradisa », est née à [[Saint-Ger
 ###### Description
 
 [[Maria Paradis]] est connue comme la [[première femme]] guide des Alpes, marquant ainsi l'histoire de l'alpinisme au début du XIXe siècle. Née en [[1800]] à [[Chamonix]], elle a défié les conventions de son époque en devenant guide en [[1838]]. Un fait étonnant concernant [[Maria Paradis]] est qu'elle a été la première femme à atteindre le sommet du [[Mont Blanc]], ce qu'elle a réalisé en [[1808]], un exploit remarquable à une époque où l'alpinisme était presque exclusivement réservé aux hommes. Sa réussite continue d'inspirer les générations de femmes alpinistes à travers le monde, renforçant son statut de pionnière dans ce domaine.
-
-###### Archives questions
-
-Quel est le nom de la [[première femme]] à avoir pratiqué la médecine sans diplôme en [[Nouvelle-France]] au XVIIe siècle, connue pour ses compétences en soins infirmiers et son dévouement aux [[Amérindiens]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle la pionnière en soins infirmiers et célèbre pour avoir fondé les premières bases d'un service médical féminin en [[Amérique du Nord ]] au milieu du XVIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est la femme notable ayant partagé son expérience de voyage en tant qu'infirmière lors de sa traversée en bateau vers [[Québec]] en [[1642]], apportant une contribution significative à l'établissement de soins de santé ? <!-- cm003 remplacée 2026-11-23 -->

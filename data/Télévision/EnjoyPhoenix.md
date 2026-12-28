@@ -19,6 +19,13 @@ indice_5 :
   - influenceuse française
 indice_6 : 
   - participante à Danse avec les stars
+nationalite:
+  - "France"
+  - "Suisse"
+metier:
+  - "youtubeuse"
+  - "influenceuse"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Youtubeuse pionnière et candidate de téléréalité connue, mais sa notoriété reste liée à la culture numérique récente."
 ---

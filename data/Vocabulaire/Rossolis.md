@@ -34,9 +34,3 @@ Ce terme provient du latin "ros solis", signifiant "rosée du soleil", en réfé
 Au XVIe siècle, [[Giovanni Antonio Scopoli]], célèbre naturaliste italien, a mentionné le Rossolis dans ses travaux sur la flore alpine, contribuant à son intégration dans les herbiers de l'époque.  
 
 Aujourd'hui, le [[Rossolis]] fascine encore les botanistes et amateurs de plantes grâce à ses propriétés uniques et son rôle dans les écosystèmes marécageux.
-
-###### Archives questions
-
-Quel terme désigne à la fois une liqueur ancienne et un [[genre]] de [[plantes carnivores]], notamment la [[droséra]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom d'un [[liqueur]] traditionnelle qui était autrefois fabriquée à partir de [[rosée]] recueillie sur des [[plantes carnivores]] ? <!-- cm003 remplacée 2026-11-23 -->

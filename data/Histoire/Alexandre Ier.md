@@ -43,9 +43,3 @@ Il est notamment connu pour son rôle crucial dans la défaite de [[Napoléon]] 
 Un fait notable et parfois méconnu est qu'[[Alexandre Ier]] a envisagé d'abdiquer en [[1825]], pour se retirer dans un monastère, une décision rare pour un tsar qui soulève des questions sur sa disparition mystérieuse la même année. 
 
 En plus de ses exploits militaires, il fut un ardent promoteur de réformes libérales, bien que ses tentatives aient souvent été entravées par la résistance des nobles russes.
-
-###### Archives questions
-
-Quel empereur de [[Russie]] a survécu à plusieurs tentatives d'assassinat et est connu pour avoir participé au [[Congrès de Vienne]] en [[1815]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel souverain a créé le projet de réformes libérales connu sous le nom de [[Constitution Impériale Russe]] en [[1809]] mais ne l'a jamais mis en œuvre ? <!-- cm003 remplacée 2026-11-23 -->

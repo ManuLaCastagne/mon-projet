@@ -7,21 +7,22 @@ tags:
 debut: 
 fin: -27
 indice_1 : 
-  - métallurgie du fer
+  - transition technologique
 indice_2 : 
-  - après l'âge du bronze
-indice_3 : 
   - Celtes et Germains
-indice_4 : 
+indice_3 : 
   - premier millénaire avant notre ère
+indice_4 : 
+  - après l'âge du bronze
 indice_5 : 
   - développement des outils en fer
 indice_6 : 
-  - transition technologique
+  - métallurgie du fer
 questions:
  - De plus en plus inégalitaires. Débutant en Europe vers 800 avant notre ère et m'achevant avec la conquête romaine, je suis associée à la maîtrise d'un métal ayant notamment permis..
 culture_g_score: 72
 culture_g_justification: "Période structurante de la préhistoire et de l'Antiquité, l'Âge du Fer relie métallurgie, civilisations et chronologie historique."
+revue_claude: 2026-12-25
 ---
 ![Image de Âge de Fer](https://upload.wikimedia.org/wikipedia/commons/9/9f/The_Iron_Age_%28L%27Age_de_fer%29_MET_DP805019.jpg)
 

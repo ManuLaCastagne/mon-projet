@@ -14,6 +14,7 @@ indice_5 :
   - Colorants
 indice_6 : 
   - Chimie organique
+revue_claude: 2026-12-27
 ---
 
 ![Image de Toluidine](https://upload.wikimedia.org/wikipedia/commons/0/0a/Toluidine_isomers.PNG)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quelle [[aniline]] substituée est notamment utilisée comme intermédiaire dans la production de colorant [[azoïque]] ?
-
-Quel composé aromatique, lié à l'histoire de la teinture, est connu pour ses propriétés antiseptiques et son rôle dans l'étude de la [[colorimétrie]] ?
 
 ###### Description
 

@@ -14,14 +14,14 @@ indice_5 :
   - Plage
 indice_6 : 
   - Paysage côtier
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Ganivelle](https://upload.wikimedia.org/wikipedia/commons/a/a6/Sand_fence_-_S%C3%A8te_-_01.jpg)
 
 ###### Questions
 
-Quel dispositif en lattes de bois sert à délimiter des parcours sur les plages tout en étant respectueux de l'environnement, notamment utilisé en [[Bretagne]] et en [[Vendée]] ? <!-- score: 4 -->
+Quelle clôture en lattes de châtaignier sert à protéger les dunes du littoral ?
 
 ###### Description
 

@@ -22,6 +22,7 @@ indice_6:
   - avion poursuivant
 culture_g_score: 97
 culture_g_justification: Chef-d'œuvre universel d'Hitchcock, associé à Cary Grant, à une scène culte et à de nombreux repères du cinéma classique.
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261210203756.png]]
 
@@ -31,9 +32,7 @@ Quel film de [[Alfred Hitchcock]] a une scène célèbre où [[Cary Grant]] est 
 
 Dans quel long-métrage de 1959 un personnage joué par [[Cary Grant]] est-il kidnappé après avoir été pris pour quelqu'un d'autre lors d’un dîner dans un grand hôtel de New York ?
 
-En 1959, dans quel film d'A.Hitchcock, Cary Grant recontre-t-il Eva Marie Saint dans un train allant vers [[Chicago]] ?
-
-Quelle œuvre cinématographique de 1959 marque le début du célèbre thème musical composé par [[Bernard Herrmann]] pour le générique qui accompagne les aventures rocambolesques de [[Roger Thornhill]] ?
+En 1959, dans quel film d'[[Alfred Hitchcock]] [[Cary Grant]] rencontre-t-il Eva Marie Saint dans un train pour Chicago ?
 
 ###### Description
 

@@ -7,6 +7,7 @@ tags:
 date: 2019
 culture_g_score: 85
 culture_g_justification: "Appareil universel et techniquement instructif, interrogeable via la vie quotidienne, la thermodynamique, l’histoire des inventions et la culture populaire."
+revue_claude: 2026-12-27
 ---
 ###### Questions 
 

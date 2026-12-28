@@ -22,12 +22,11 @@ questions:
  - Je dois mon nom à 2 étoiles brillantes, Castor et Pollux. Constellation dont l'abréviation est Gem, je suis…
 culture_g_score: 64
 culture_g_justification: "Référence connue de l’astrologie et de l’astronomie populaire, avec quelques passerelles culturelles mais une portée limitée."
+revue_claude: 2026-12-27
 ---
 ![Image de Gémeaux](https://upload.wikimedia.org/wikipedia/commons/f/fc/%C3%89velyne_Audet_%28Prix_g%C3%A9meaux_2016%29.jpg)
 
 ###### Questions
-
-Quel signe astrologique est associé à la constellation décrite pour la première fois par [[Ptolémée]] dans l'Almageste au IIe siècle avant notre ère ?
 
 Quel signe du zodiaque est lié au mois de juin et est souvent décrit comme étant régulé par la planète [[Mercure]] selon l'astrologie traditionnelle ?
 

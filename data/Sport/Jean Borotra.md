@@ -20,8 +20,14 @@ indice_6 :
   - Années 1920-1930
 questions:
  - Quel champion de tennis né en 1898, surnommé le Basque bondissant...
+nationalite:
+  - "France"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Borotra combine tennis, Quatre Mousquetaires et épisodes de la Seconde Guerre mondiale, ce qui élargit nettement ses angles de quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Jean Borotra](https://upload.wikimedia.org/wikipedia/commons/5/57/Bundesarchiv_Bild_102-10990%2C_Jean_Borotra.jpg)
 
@@ -31,7 +37,7 @@ Quel célèbre joueur de tennis, surnommé le "Basque bondissant", a remporté l
 
 Qui est l'un des "[[Quatre Mousquetaires]]" du tennis français des années [[1920]], aux côtés de [[René Lacoste]], [[Henri Cochet]] et [[Jacques Brugnon]]?
 
-Quel joueur de tennis a connu une notoriété mondiale à la fois pour ses victoires en Grand Chelem et pour avoir survécu à plusieurs captivités durant la [[Seconde Guerre mondiale]]?
+Quel champion de tennis français est déporté au camp de Sachsenhausen, puis transféré au château d'Itter, pendant la [[Seconde Guerre mondiale]] ?
 
 ###### Description
 

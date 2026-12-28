@@ -17,14 +17,13 @@ questions:
  - Quelle sorte de héron blanc au bec noir long et effilé, peut notamment être garzette?
 culture_g_score: 51
 culture_g_justification: "Oiseau identifiable des zones humides, avec quelques liens à la mode et à la culture populaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Aigrette](https://upload.wikimedia.org/wikipedia/commons/9/95/Sous-marin_Aigrette.jpg)
 
 ###### Questions
 
 Quel oiseau a été en danger au XIXe siècle en raison de la mode qui utilisait ses plumes dans l'industrie chapelière ?
-
-Dans le film animé de [[Disney]] "La Petite Sirène" sorti en [[Culture générale/1989]], quel type d'oiseau est [[Eurêka]], le personnage à vocation comique ?
 
 Quel oiseau échassier appartient à la même famille que le [[héron]] et est souvent observé dans les marais et zones humides ?
 

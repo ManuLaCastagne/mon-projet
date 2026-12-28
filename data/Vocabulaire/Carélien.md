@@ -14,13 +14,12 @@ indice_5 :
   - République de Carélie
 indice_6 : 
   - Lac Ladoga
+revue_claude: 2026-12-27
 ---
 
 ![Image de Carélien](https://upload.wikimedia.org/wikipedia/commons/b/bb/Karelian_unofficial_flag.png)
 
 ###### Questions
-
-Quelle langue régionale est parlée dans l'isthme entre le [[Lac Ladoga]] et le [[Lac Onega]] en [[Finlande]] et en [[Russie]]? 
 
 Quel adjectif désigne ce qui est relatif à la [[Carélie]], une région historique partagée par la [[Finlande]] et la [[Russie]]? 
 

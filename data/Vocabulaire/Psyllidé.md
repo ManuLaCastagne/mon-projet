@@ -14,16 +14,15 @@ indice_5 :
   - Agriculture
 indice_6 : 
   - Plantes hôtes
+revue_claude: 2026-12-27
 ---
 ###### Questions
 
-Quel insecte ravageur se nourrit de la sève des plantes, notamment sur les familles de plantes comme les [[Rutacées]] et les [[Fabacées]] ? 
-
-Quel type d'hémiptère possède une capacité de camouflages impressionnante et est souvent confondu avec son cousin le [[puceron]] ?
+Quel petit hémiptère sauteur suce la sève d'arbres fruitiers, comme celui qui ravage le poirier ?
 
 ###### Description
 
-Les [[Psyllidés]], également connus sous le nom de pucerons sauteurs, sont une famille d'insectes de l'ordre des [[Hémiptères]], proches parents des pucerons et cochenilles. 
+Les [[Psyllidés]], également connus sous le nom de pucerons sauteurs, sont une famille d'[[Insectes|insectes]] de l'ordre des [[Hémiptères]], proches parents des pucerons et cochenilles. 
 
 Ces petits insectes sap-suckers se distinguent par leur capacité à sauter pour échapper aux prédateurs, un peu à la manière des puces. 
 

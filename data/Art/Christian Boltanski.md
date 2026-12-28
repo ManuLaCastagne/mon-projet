@@ -23,6 +23,9 @@ indice_6 :
   - œuvres éphémères
 questions:
  - Artiste auquel le Centre Pompidou a consacré l'exposition "Faire son temps" en 2020, frère  du sociologue prénommé Luc, oncle  de l'écrivain Christophe.
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Artiste contemporain français significatif, mais encore relativement spécialisé et peu fréquent dans les quiz généralistes."
 revue_claude: 2026-12-01
@@ -46,11 +49,3 @@ En 2010, il a créé une œuvre atypique, intitulée "Personnes", pour le [[Monu
 Fait peu connu, il a proposé en 2010 à un collectionneur australien de vendre les droits d'enregistrement de son propre cœur battant, soit une œuvre en devenir qui enregistrait chaque battement jusqu'à sa mort. 
 
 Au cours de sa carrière, [[Christian Boltanski]] a reçu de nombreux prix, dont le [[Praemium Imperiale]] en [[Japon]] en 2006, pour l'ensemble de son œuvre marquant une reconnaissance internationale exceptionnelle.
-
-###### Archives questions
-
-En quelle année [[Christian Boltanski]] a-t-il présenté son œuvre intitulée [["Les Archives de C. B."]] qui explore la frontière entre réalité et fiction au [[Musée d'Art Moderne de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel projet artistique de 1989 [[Christian Boltanski]] a-t-il utilisé des vêtements usagés pour évoquer la mémoire collective et l'absence ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre de [[Christian Boltanski]], installée en 2010 à [[Monumenta]] au [[Grand Palais]], a utilisé des milliers de boîtes en métal pour représenter le concept de fragilité de la vie humaine ? <!-- cm003 remplacée 2026-11-23 -->

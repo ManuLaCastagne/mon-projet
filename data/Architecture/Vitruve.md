@@ -23,6 +23,12 @@ indice_6 :
   - traité d'architecture
 questions:
  - Quel architecte romain du Ier siècle est l'auteur du seul traité d'architecture de l'Antiquité ?
+nationalite:
+  - "Rome antique"
+metier:
+  - "ingénieur"
+  - "architecte"
+identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Auteur antique fondamental, relié à l’architecture romaine, à la Renaissance, à Léonard de Vinci et aux principes classiques du bâti."
 revue_claude: 2026-12-02
@@ -46,9 +52,3 @@ Il est surtout connu pour son traité "De Architectura", un ouvrage en dix volum
 Fait étonnant, peu de gens savent que l'influence de [[Vitruve]] s'étend jusqu'à [[Léonard de Vinci]], dont le fameux "Homme de Vitruve" illustre la symbiose entre le corps humain et les proportions idéales décrites dans les écrits de Vitruve. 
 
 Bien qu'il soit essentiel pour notre compréhension de l'architecture classique, il est parfois surprenant d'apprendre que ses propres projets architecturaux restent presque entièrement méconnus ou perdus, à l'exception de quelques structures militaires et hydrauliques mentionnées par des auteurs anciens.
-
-###### Archives questions
-
-Quel théoricien est crédité d'avoir inspiré le concept de "l'homme de [[Vitruve]]", popularisé par [[Léonard de Vinci]] dans son dessin célèbre réalisé en 1490 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur a définis les trois principes fondamentaux de l'architecture : la solidité ([[firmitas]]), l'utilité ([[utilitas]]) et la beauté ([[venustas]]) au Ier siècle avant notre ère ? <!-- cm003 remplacée 2026-11-23 -->

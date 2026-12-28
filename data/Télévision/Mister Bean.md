@@ -43,9 +43,3 @@ La série suit les aventures burlesques et souvent silencieuses de Bean dans des
 Un fait étonnant sur [[Mister Bean]] est que l'épisode "Merry Christmas, Mr. Bean", diffusé pour la première fois le 29 décembre [[1992]], a été regardé par 18,48 millions de téléspectateurs au Royaume-Uni, faisant de lui l'un des épisodes de comédie les plus regardés de l'histoire du pays. 
 
 En plus de la série originale, le personnage a été adapté en films, tels que "[[Bean, le film le plus catastrophe]]" en [[1997]], qui a contribué au rayonnement international de ce personnage muet au style unique.
-
-###### Archives questions
-
-Quel show télévisé, personnage principal en titre, est célèbre pour sa voiture [[Mini Cooper]] jaune canari avec un capot noir, apparue régulièrement dans les épisodes diffusés durant les années [[1990]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage créé par [[Rowan Atkinson]] a été reproduit en figure de cire au [[musée Madame Tussauds]] à Londres en 2000 grâce à sa popularité mondiale ? <!-- cm003 remplacée 2026-11-23 -->

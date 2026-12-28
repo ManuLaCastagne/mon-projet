@@ -24,6 +24,7 @@ questions:
   - Depuis 1999, dans quel palais berlinois de style néoclassique, surmonté d'une coupole, est établi le Bundestag...
 culture_g_score: 96
 culture_g_justification: "Édifice central de l'histoire politique allemande, associé à l'incendie de 1933, à la réunification et à l'art contemporain."
+revue_claude: 2026-12-27
 ---
 ![Image de Reichstag](https://upload.wikimedia.org/wikipedia/commons/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg)
 
@@ -33,8 +34,6 @@ culture_g_justification: "Édifice central de l'histoire politique allemande, as
 Quel bâtiment emblématique de [[Berlin]] a été incendié en 1933, un événement souvent pointé comme marquant le début de la transition vers la dictature en [[Allemagne]] ?
 
 Quel édifice a été enveloppé par les artistes [[Christo]] et [[Jeanne-Claude]] en 1995, transformant temporairement ce symbole politique en œuvre d'art ?
-
-Quel lieu a été le témoin de la signature en 1999 du statut de [[Berlin]] en tant que capitale politique de l'[[Allemagne]] réunifiée ?
 
 ###### Description
 

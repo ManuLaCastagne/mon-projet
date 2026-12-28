@@ -43,11 +43,3 @@ Il a été rédacteur en chef de l'émission légendaire "Télématin", démontr
 Un fait étonnant est que [[Gérard Leclerc]] a remporté en 1985 le prestigieux Prix Richelieu, décerné pour l'ensemble de ses travaux, ce qui démontre sa contribution intellectuelle significative aux médias français.
 
 En 1997, il devient directeur général de la chaîne de télévision parlementaire, [[La Chaîne Parlementaire (LCP)]], renforçant sa carrière en politique et médias, ce qui avait enrichi son profil de journaliste respecté.
-
-###### Archives questions
-
-En quelle année [[Gérard Leclerc]] est-il devenu président de la chaîne de télévision [[La Chaîne parlementaire]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel journaliste a été en charge de présenter l'émission politique "[[La Voix est libre]]" sur [[France 3]] jusqu'en 2009? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel frère de [[Julien Clerc]] a été rédacteur en chef et chroniqueur pour la chaîne [[LCI]]? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,16 +24,15 @@ questions:
  - Morceau de piano de caractère mélancolique évoquant l'atmosphère de la nuit.
 culture_g_score: 72
 culture_g_justification: "Forme musicale classique associée à Chopin et à plusieurs compositeurs, permettant des questions de vocabulaire, d’histoire et de répertoire."
+revue_claude: 2026-12-28
 ---
 ![Image de Nocturne](https://upload.wikimedia.org/wikipedia/commons/2/27/Nocturne_Op._15_No._3.png)
 
 ###### Questions
 
-Quel est le genre musical composé par [[Frédéric Chopin]] entre les années 1827 et 1846 qui a été inspiré par le style vocal de [[John Field]] ? 
+Quelle forme pour piano, cultivée d'abord par l'Irlandais [[John Field]], [[Frédéric Chopin]] illustre-t-il par 21 pièces de 1827 à 1846 ?
 
-Quel type de pièce musicale a été popularisé par [[Clara Schumann]] en 1855 avec son œuvre en la majeur, op. 6, parmi les compositions pour piano de l'époque romantique ? 
-
-Quel est le style de composition séculaire en musique classique, mis en avant par [[Gabriel Fauré]] en 1890 dans son opus 33, et caractérisé par une atmosphère calme et rêveuse ?
+Quel genre de pièce pour piano [[Gabriel Fauré]] a-t-il illustré par une série de treize œuvres, de l'opus 33 à l'opus 119 ?
 
 ###### Description
 

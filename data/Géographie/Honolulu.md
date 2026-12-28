@@ -26,17 +26,14 @@ questions:
  - Quelle ville, dont le nom signifie la rade calme en polynésien, est la capitale des îles Hawaï ?
 culture_g_score: 80
 culture_g_justification: "Capitale d’Hawaï fréquemment associée à Obama, Pearl Harbor, Waikiki, au Pacifique et à l’histoire américaine."
+revue_claude: 2026-12-28
 ---
 ![Image de Honolulu](https://upload.wikimedia.org/wikipedia/commons/5/5f/Honolulu%2C_Hawaii_city.jpg)
 
 ![[Carte_Honolulu.png]]
 ###### Questions
 
-Quelle est la capitale de l'État américain où [[Barack Obama]] est né en 1961 ?
-
-Quelle ville a accueilli les [[Jeux olympiques annuels de la guerre]] en 1918 après son annexion par les États-Unis en 1898 ?
-
-Quelle est la ville la plus éloignée de [[Washington, D.C.]] lorsqu'on voyage encore à l'intérieur des États-Unis ?
+Dans quelle ville, capitale de son État, naît [[Barack Obama]] en 1961 ?
 
 ###### Description
 

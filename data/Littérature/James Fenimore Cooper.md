@@ -22,6 +22,12 @@ indice_6 :
   - Cuirassé
 questions:
  - En 1826, quel écrivain évoque la guerre entre Français et Anglais appuyés par leurs alliés indiens dans "Le Dernier des Mohicans" ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "romancier"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Cooper est un pionnier du roman d’aventures américain, régulièrement associé au Dernier des Mohicans et à la représentation de la frontière."
 revue_claude: 2026-12-20
@@ -45,7 +51,3 @@ Né en 1789 à [[Burlington, New Jersey]], il a beaucoup influencé la littérat
 Fait étonnant : [[Cooper]] a détenu, avant [[Herman Melville]], le record du plus long roman américain publié de son temps avec "[[The Ways of the Hour]]" en 1850. 
 
 En plus de ses contributions littéraires, il a également servi brièvement dans la marine américaine, expérience qui a inspiré plusieurs de ses ouvrages maritimes.
-
-###### Archives questions
-
-Quel auteur est le premier écrivain américain à avoir acquis une renommée internationale, grâce à sa série de romans intitulée [[Les Histoires de Bas-de-Cuir]] ? <!-- cm003 remplacée 2026-11-23 -->

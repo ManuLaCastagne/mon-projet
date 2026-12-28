@@ -20,16 +20,21 @@ indice_6 :
   - abdication de son fils Édouard VIII
 questions:
  - A quel roi de Grande-Bretagne, dont il était le cousin, Nicolas II ressemblait-il à un point tel qu'il arrivait qu'on puisse les confondre?
+nationalite:
+  - "Royaume-Uni"
+  - "Inde"
+metier:
+  - "monarque"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roi britannique associé à la Première Guerre mondiale et à la création de la maison Windsor, avec des angles de quiz assez limités."
+revue_claude: 2026-12-25
 ---
 ![Image de George V](https://upload.wikimedia.org/wikipedia/commons/3/34/George_V_and_Nicholas_II_in_Berlin%2C_1913.jpg)
 
 ###### Questions
 
 Quel roi du Royaume-Uni a changé le nom de la Maison royale de [[Saxe-Cobourg et Gotha]] à [[Windsor]] en juillet [[1917]] ?
-
-Quel souverain a régné pendant à la fois la [[Première Guerre mondiale]] et la crise constitutionnelle de la succession d'[[Edward VIII]] en [[1936]] ? <!-- score: 4 -->
 
 Quel roi du Royaume-Uni a été le premier monarque britannique à délivrer un message de Noël radiodiffusé en [[1932]] ?
 

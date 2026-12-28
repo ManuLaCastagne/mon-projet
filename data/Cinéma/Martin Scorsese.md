@@ -20,6 +20,12 @@ indice_5:
   - New York New York
 indice_6:
   - Le Loup de Wall Street
+nationalite:
+  - "États-Unis"
+  - "Italie"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Cinéaste majeur et très souvent interrogé à travers ses films, ses acteurs, ses récompenses et la conservation du cinéma."
 revue_claude: 2026-12-14
@@ -45,7 +51,3 @@ Parmi ses œuvres les plus célèbres, citons [[Taxi Driver]] (1976), [[Raging B
 Fait peu connu, [[Martin Scorsese]] détient le record du plus grand nombre de nominations au [[Golden Globe]] du meilleur réalisateur, avec un total de 9 nominations, ce qui illustre son influence durable dans l'industrie cinématographique. 
 
 Il a également remporté l'[[Oscar]] du meilleur réalisateur pour [[The Departed]] en 2007, confirmant sa place parmi les plus grands réalisateurs de sa génération.
-
-###### Archives questions
-
-Quel réalisateur a fondé, en 1990, la [[Film Foundation]], une organisation dédiée à la préservation du patrimoine cinématographique mondial ? <!-- cm003 remplacée 2026-11-23 -->

@@ -14,6 +14,7 @@ indice_5 :
   - Yasser Arafat
 indice_6 : 
   - Opérations suicide
+revue_claude: 2026-12-27
 ---
 
 ![Image de Fedayin](https://upload.wikimedia.org/wikipedia/commons/0/08/RudkhanCastle.JPG)
@@ -23,8 +24,6 @@ indice_6 :
 Quel nom désigne les combattants palestiniens impliqués dans la lutte pour l'indépendance et l'identité palestinienne à partir de la fin des années [[1940]] ?
 
 Comment appelle-t-on les militants qui ont mené des opérations de guérilla pour défendre la cause palestinienne, souvent associés à l'[[Organisation de libération de la Palestine]] ?
-
-Quel terme était utilisé pour désigner les insurgés musulmans luttant contre l'occupation britannique en [[Palestine]] avant [[1948]] ?
 
 ###### Description
 

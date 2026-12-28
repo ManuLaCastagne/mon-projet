@@ -43,11 +43,3 @@ Elle s'est fait connaître auprès du grand public grâce à l'émission de tél
 Fait peu connu, [[Mia Frye]] a commencé sa carrière à un très jeune âge, dansant dès ses 8 ans pour de grands artistes tels que [[Michael Jackson]]. 
 
 En 1996, elle a marqué l'histoire musicale française en mettant au point la chorégraphie de la célèbre chanson "Macarena" de [[Los del Río]], qui est devenue un phénomène mondial.
-
-###### Archives questions
-
-Quel membre du jury de [[La Nouvelle Star]] a été connu pour son franc-parler et ses critiques acerbes, à partir de [[2003]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a co-animé l'émission culte [[Danse avec les Stars]] aux côtés de [[Vincent Cerutti]] et [[Sandrine Quétier]] en [[2011]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle animatrice a été remplacée par [[Jean-Marc Morandini]] dans la présentation de [[Star Academy]] sur [[NRJ12]] en [[2012]] ? <!-- cm003 remplacée 2026-11-23 -->

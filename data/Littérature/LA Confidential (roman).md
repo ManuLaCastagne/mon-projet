@@ -43,11 +43,3 @@ L'histoire se déroule à partir d'un triple meurtre sordide au [[Nite Owl Café
 Un fait étonnant concernant LA Confidential est que le roman fait partie du "L.A. Quartet", une série de quatre livres de [[James Ellroy]] dont chaque titre résume un aspect de la ville, mais c'est sans doute le seul à avoir réussi l'exploit d'être non seulement couronné de succès littéraire, mais aussi adapté de manière brillante en film en 1997, recevant ainsi pas moins de neuf nominations aux [[Oscars]] avec [[LA Confidential (film)]]
 
 Bien que le film soit souvent reconnu pour sa fidélité à l'œuvre originale, plusieurs personnages et sous-intrigues du roman n'y apparaissent pas, ce qui pousse les lecteurs curieux à s'y plonger pour une immersion plus complète.
-
-###### Archives questions
-
-Quel ouvrage, troisième volet du [[Quatuor de Los Angeles]], suit les détectives [[Bud White]], [[Ed Exley]] et [[Jack Vincennes]] et est souvent cité pour sa trame narrative complexe et son style de prose unique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roman, publié en 1990, écrit par [[James Ellroy]], est connu pour son exploration sombre et complexe de la corruption et du crime à [[Los Angeles]] dans les années 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre, adapté en film en 1997, a obtenu le [[Golden Globe]] de la meilleure réalisation pour [[Curtis Hanson]] et met en scène les acteurs [[Russell Crowe]], [[Guy Pearce]] et [[Kevin Spacey]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -22,16 +22,20 @@ indice_6 :
   - Le Vent se lève
 questions:
  - En 2014, quel réalisateur britannique situe son film "Jimmy's Hole" en Irlande 10 ans après la fin de la guerre civile évoquée dans "Le Vent se lève" ?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Deux fois palmé et associé à un cinéma social très identifiable, Ken Loach est une référence importante et régulièrement quizée."
+revue_claude: 2026-12-27
 ---
 ![Image de Ken Loach](https://upload.wikimedia.org/wikipedia/commons/b/be/Ken_Loach_Cannes_2014.jpg)
 
 ###### Questions
 
 Quel réalisateur a remporté deux [[Palme d'or]] au [[Festival de Cannes]], une en 2006 pour « Le vent se lève » et une autre en 2016 pour « Moi, Daniel Blake » ?
-
-Quel cinéaste britannique est reconnu pour son style de réalisation distinctif axé sur des questions sociales, et a débuté sa carrière dans les années 1960 avec des téléfilms comme « Cathy Come Home » ?
 
 Quel réalisateur a collaboré avec le scénariste [[Paul Laverty]] pour créer des films qui abordent la classe ouvrière et la justice sociale, et a débuté par le cinéma avec « Kes » en 1969 ?
 

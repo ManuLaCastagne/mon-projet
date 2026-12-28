@@ -22,11 +22,17 @@ indice_6 :
   - temps et maladie
 questions:
  - Quel roman de Thomas Mann le jeune Hans Castorp rend-il visite à son cousin au sanatorium de Davos en Suisse ?
+auteur:
+  - "[[Thomas Mann]]"
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "La Montagne magique est un grand roman européen, utile pour Thomas Mann, le sanatorium, la maladie et les tensions intellectuelles d’avant-guerre."
-revue_claude: 2026-12-10
+revue_claude: 2026-12-28
 ---
-![Image de La Montagne magique](https://upload.wikimedia.org/wikipedia/commons/e/ec/La_Montagne_magique_theatre.jpg)
+![Image de La Montagne magique](https://upload.wikimedia.org/wikipedia/commons/9/95/Thomas_Mann_1929.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/ec/La_Montagne_magique_theatre.jpg -->
 
 ###### Questions
 
@@ -45,9 +51,3 @@ Situé dans un sanatorium des [[Alpes suisses]], le livre explore des thèmes ph
 Un fait étonnant est que [[Thomas Mann]] avait initialement conçu ce roman comme une nouvelle humoristique, mais le projet s'est transformé en une œuvre complexe de plus de 700 pages.
 
 Le livre a été un tel succès qu'il a remporté le [[Prix Nobel de littérature]] en 1929, un événement marquant dans la carrière de [[Thomas Mann]] et dans l'histoire de la littérature mondiale.
-
-###### Archives questions
-
-Quel célèbre roman du début du [[XXe siècle]] se déroule principalement dans un établissement de cure, communément appelé la [[Berghof]], et est considéré comme une œuvre majeure sur les bouleversements politiques et sociaux précédant la [[Première Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage de [[littérature]] allemande, récompensé par le [[Prix Nobel de littérature]] en 1929, explore les thèmes du temps, de la maladie et de la société européenne à travers le séjour prolongé d'un ingénieur dans un sanatorium ? <!-- cm003 remplacée 2026-11-23 -->

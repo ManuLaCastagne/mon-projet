@@ -17,14 +17,13 @@ questions:
  - Quel papillon aux ailes orangées  parcourues de nervures noires se repère grâce au soleil quand il migre du Canada vers le Mexique ?
 culture_g_score: 60
 culture_g_justification: "Le grand monarque est un papillon classique grâce à sa migration spectaculaire, mais ses angles restent principalement naturalistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Grand monarque](https://upload.wikimedia.org/wikipedia/commons/2/28/Narcissus_Grand_Monarque_0zz.jpg)
 
 ###### Questions
 
 Quel papillon, connu pour ses migrations impressionnantes, parcourt chaque année environ 4 000 km pour passer l'hiver au Mexique ?
-
-Quel insecte était en 1975 au centre d'une étude scientifique pour comprendre les effets de la pollution sur les populations de papillons ?
 
 Quel lépidoptère, également appelé [[Danaus plexippus]], est reconnu pour sa capacité à naviguer sur de longues distances grâce à un mécanisme de navigation inné complexe ?
 
@@ -36,4 +35,4 @@ Il est célèbre pour ses migrations spectaculaires, parcourant jusqu'à 4 000 k
 
 Un fait étonnant au sujet du Grand monarque est que, bien qu'il vive normalement entre deux et six semaines, la génération migratrice, connue sous le nom de "génération Methuselah", peut vivre jusqu'à huit mois.
 
-En 1986, les sites d'hivernage des grands monarques au Mexique ont été désignés réserve de biosphère de la [[Monarch Butterfly Biosphere Reserve]], soulignant l'importance cruciale de ces insectes dans le cadre de la biodiversité mondiale.
+En 1986, les sites d'hivernage des grands monarques au Mexique ont été désignés réserve de biosphère de la [[Monarch Butterfly Biosphere Reserve]], soulignant l'importance cruciale de ces [[Insectes|insectes]] dans le cadre de la biodiversité mondiale.

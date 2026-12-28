@@ -17,8 +17,10 @@ questions:
   - Quelle rondelle de papier autocollante renforce les perforations des feuilles classées dans des reliures à anneaux?
 culture_g_score: 64
 culture_g_justification: "Fleur très connue, liée à la symbolique, à l'horticulture et à quelques repères culturels."
+revue_claude: 2026-12-28
 ---
-![Image de Œillet](https://upload.wikimedia.org/wikipedia/commons/f/fc/Dianthus_carthusianorum_Neulengbach_20160611_01.jpg)
+![Image de Œillet](https://upload.wikimedia.org/wikipedia/commons/e/e3/Rosa_%27Oeillet_Parfait%27_01.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/fc/Dianthus_carthusianorum_Neulengbach_20160611_01.jpg -->
 
 ###### Questions
 

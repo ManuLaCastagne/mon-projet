@@ -39,9 +39,3 @@ Quel documentaire produit par [[Jacques Perrin]], fruit de trois ans de tournage
 ###### Description
 
 Le film documentaire [[Microcosmos : Le Peuple de l'herbe]], réalisé par [[Claude Nuridsany]] et [[Marie Pérennou]], est sorti en 1996. Ce chef-d'œuvre cinématographique, qui plonge le spectateur dans l'univers fascinant des insectes et de la vie au ras du sol, a remporté le [[César de la meilleure photographie]] en 1997. Tourné principalement dans la région de l'[[Aveyron]], le film utilise des techniques innovantes pour capturer des scènes saisissantes de la nature. Avec une bande sonore signée [[Bruno Coulais]], "Microcosmos" a également été nominé pour le [[César de la meilleure musique originale]] lors de la même cérémonie.
-
-###### Archives questions
-
-En 1996, quel film français réalisé par [[Claude Nuridsany]] et [[Marie Pérennou]] offre une immersion visuelle et sonore dans l'univers des insectes de la campagne française, considéré comme une prouesse technologique pour les prises de vue du microcosme ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, produit par [[Jacques Perrin]], a nécessité plus de trois ans de tournage pour capturer la beauté des créatures insectes en utilisant des techniques innovantes de macrophotographie, et a été un succès au box-office français en 1996 ? <!-- cm003 remplacée 2026-11-23 -->

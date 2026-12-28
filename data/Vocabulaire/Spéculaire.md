@@ -14,6 +14,7 @@ indice_5 :
   - lumière
 indice_6 : 
   - surface réfléchissante
+revue_claude: 2026-12-27
 ---
 
 ![Image de Spéculaire](https://upload.wikimedia.org/wikipedia/commons/2/2f/Legousia_hybrida_2601.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel adjectif utilise-t-on pour décrire une réflexion de lumière semblable à celle d'un miroir, notamment dans le domaine de l'optique ou des lumières réfléchies dans l'architecture?
-
-Dans quel contexte ou domaine le mot, associé à la réflexion lumineuse sur une surface, pourrait-il être utilisé métaphoriquement pour décrire une réflexion ou introspection personnelle?
 
 ###### Description
 

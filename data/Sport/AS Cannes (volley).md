@@ -37,11 +37,3 @@ Ce club de volley a remporté son premier titre de champion de France en [[1981]
 Un fait étonnant concernant l'[[AS Cannes (volley)]] est qu'il a détenu le record du plus grand nombre de titres consécutifs en Coupe de France, avec cinq victoires de [[1994]] à [[1999]], un exploit rare dans le volley-ball français. 
 
 Dans ses rangs ont évolué de célèbres joueurs internationaux tels que [[Earvin N'Gapeth]], qui ont contribué à faire du club un pilier du sport français pendant de nombreuses années.
-
-###### Archives questions
-
-Dans quel club de [[volley]] français a joué le célèbre joueur [[Andrea Giani]] en [[1991]] avant de devenir l'une des légendes du volleyball international ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel club de [[volley]] masculin a remporté la [[Coupe d'Europe des Vainqueurs de Coupe]] en [[1981]], marquant le début de leur succès sur la scène internationale ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel club a offert à [[Earvin Ngapeth]], l'une des futures stars du volley français, son premier contrat professionnel en [[2008]] ? <!-- score: 6 --> <!-- cm003 archivée 2026-11-23 -->

@@ -20,14 +20,18 @@ indice_6 :
   - championnat d'Hawaï
 questions:
  - Quelle golfeuse américaine, née de parents coréens, a commencé sa carrière à l'Université Stanford, tout comme son idole Tiger Woods ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Golfeuse au parcours original mais relativement peu fréquente dans les quiz généralistes hors des questions sur ses records de précocité."
+revue_claude: 2026-12-27
 ---
 ![Image de Michelle Wie](https://upload.wikimedia.org/wikipedia/commons/b/b3/Michelle_Wie_%288699508521%29.jpg)
 
 ###### Questions
 
-Quel prodige du golf a fait ses débuts professionnels à l'âge de 16 ans en [[2005]], devenant l'une des plus jeunes joueuses à rejoindre la [[LPGA]] ?
+Quelle golfeuse, née en octobre 1989 à [[Honolulu]], a annoncé son passage professionnel le 5 octobre 2005 ?
 
 Quelle golfeuse, originaire d'[[Honolulu]], a remporté l'[[U.S. Women's Open]] en [[2014]], marquant sa première victoire majeure en carrière ?
 

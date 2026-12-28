@@ -24,16 +24,15 @@ questions:
  - Film de Claude Chabrol dont le titre comporte le nom d'un rapace nocturne et qui réunit Christophe Malavoy et Mathilda May en 1987 ?
 culture_g_score: 32
 culture_g_justification: "Adaptation identifiable de Claude Chabrol et Patricia Highsmith, mais œuvre secondaire et peu fréquente dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Cri du hibou](https://upload.wikimedia.org/wikipedia/commons/2/2b/Le_hibou_des_Iesuites._%28IA_lehiboudes00mest%29.pdf)
 
 ###### Questions
 
-Quel film réalisé par [[Claude Chabrol]] en 1987 est l'adaptation d'un roman de [[Patricia Highsmith]] et partage son titre avec un phénomène nocturne lié au monde des oiseaux ? 
+Quel film de [[Claude Chabrol]], sorti en 1987, adapte le roman « The Cry of the Owl » de [[Patricia Highsmith]] ?
 
-Quel thriller psychologique mettant en scène [[Christophe Malavoy]] et [[Mathilda May]] est sorti en 1987 et explore les conséquences de l'obsession dans le cadre d'une adaptation littéraire ?
-
-Dans quel film de 1987, adaptation d'un roman publié en 1962, un homme devient obsédé par une femme qu'il observe en secret, marquant une contribution notable de [[Claude Chabrol]] à la filmographie inspirée de [[Patricia Highsmith]] ?
+Dans quel film de 1987 [[Christophe Malavoy]] joue-t-il Robert, dessinateur installé à Vichy qui épie une jeune femme incarnée par [[Mathilda May]] ?
 
 ###### Description
 

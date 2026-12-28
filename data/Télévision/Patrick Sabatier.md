@@ -18,6 +18,11 @@ indice_5 :
   - Retour sur France 2 dans les années 2000
 indice_6 : 
   - Présentateur du talk-show Bonsoir
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Animateur populaire des jeux et divertissements des années 1980, régulièrement cité mais moins central que les grandes figures télévisuelles."
 ---

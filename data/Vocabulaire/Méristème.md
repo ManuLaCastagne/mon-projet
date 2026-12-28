@@ -14,6 +14,7 @@ indice_5 :
   - Division cellulaire
 indice_6 : 
   - Botanie
+revue_claude: 2026-12-27
 ---
 
 ![Image de Méristème](https://upload.wikimedia.org/wikipedia/commons/0/03/Light_microscopy_of_root_apical_meristem-es.png)
@@ -23,8 +24,6 @@ indice_6 :
 Quel est le tissu végétal, situé aux extrémités des racines et des tiges, responsable de la croissance continue des plantes grâce à ses cellules indifférenciées capables de division cellulaire rapide ?
 
 Quel est le terme botanique désignant les zones spécialisées de [[plantes]] où se déroule activement la division cellulaire pour permettre le développement et la formation de nouvelles cellules végétales, notamment au niveau des bourgeons et des apex racinaires ?
-
-Comment appelle-t-on la région spécifique trouvée dans certains organes des [[plantes]], qui offre la capacité de se différencier en divers types de cellules, jouant ainsi un rôle crucial dans le renouvellement et la régénération tissulaire chez les végétaux ?
 
 ###### Description
 

@@ -45,7 +45,3 @@ Né à [[Budapest]] en 1929, il est déporté à l'âge de 14 ans dans les camps
 Fait étonnant, [[Kertész]] a été l'un des rares lauréats à être récompensé par le Prix Nobel pour une seule œuvre majeure dans son parcours, considérant son importance cruciale dans la littérature mondiale. 
 
 Dans le contexte de la littérature, il a souvent exploré les thèmes de l'aliénation et de l'identité, se plongeant dans des réflexions existentielles qui continuent de résonner avec les lecteurs des générations actuelles.
-
-###### Archives questions
-
-Quel écrivain, survivant de [[l'Holocauste]], a reçu le [[Prix Nobel de Littérature]] en 2002, devenant ainsi le premier Hongrois à obtenir cette distinction ? <!-- cm003 remplacée 2026-11-23 -->

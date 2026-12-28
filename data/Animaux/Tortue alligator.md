@@ -17,16 +17,13 @@ questions:
  - Quelle tortue, capturant des poissons leurrés par l'appendice en forme de ver qui s'agite au bout de sa langue, qui porte un nom évoquant un reptile crocodilien ?
 culture_g_score: 44
 culture_g_justification: "La tortue alligator est un reptile spectaculaire pouvant donner quelques questions de zoologie, mais elle reste une espèce de niche."
+revue_claude: 2026-12-27
 ---
 ![Image de Tortue alligator](https://upload.wikimedia.org/wikipedia/commons/5/56/Alligator_snapping_turtle_yawning.jpg)
 
 ###### Questions
 
-Quel animal, connu pour sa morsure puissante, a inspiré les créateurs du film "Dents de la mer" sorti en [[1975]] ? <!-- score: 4 -->
-
-Quel reptile, principalement originaire des rivières des [[États-Unis]], peut vivre jusqu'à [[100 ans]] et est reconnu pour son incroyable capacité de camouflage ?
-
-Quel animal, parfois appelé le "dinosaure des marécages", a été étudié pour la première fois par le [[zoologiste Edward Drinker Cope]] en [[1869]] ?
+Quel grand reptile d'eau douce d'Amérique du Nord attire les [[Poissons|poissons]] avec un appendice en forme de ver sur sa langue ?
 
 ###### Description
 

@@ -22,6 +22,9 @@ indice_6 :
   - orchestre
 questions:
  - Ballet sur une partition  d'Igor Stravinsky, je suis inspiré d'un conte russe, j'ai pour héros le jeune Ivan qui sera sauvé d'un sorcier par un oiseau fabuleux.
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Ballet majeur de Stravinsky, régulièrement mobilisé autour des Ballets russes, de la musique moderne et de l’histoire de la danse."
 revue_claude: 2026-12-19

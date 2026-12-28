@@ -18,6 +18,9 @@ indice_6 :
   - Sphinx
 questions:
  - Quelle ville d'Egypte, sur la rive Est du Nil, occupe l'emplacement du faubourg méridional de la Thèbes des pharaons ?
+pays:
+  - "Égypte"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Louxor est une référence majeure de l’Égypte antique, associée aux temples, à Thèbes, aux pharaons et aux fêtes religieuses."
 revue_claude: 2026-12-02
@@ -41,11 +44,3 @@ Ce site archéologique impressionnant est constitué de temples, de chapelles et
 Un fait étonnant à connaître est que le [[Temple de Louxor]] est aligné avec le [[Temple de Karnak]] selon un axe qui est parfaitement rectiligne sur une distance de près de trois kilomètres, un exploit architectural remarquable pour l'époque. 
 
 En 1989, une découverte surprenante fut faite lorsque des archéologues mirent au jour un grand nombre de statues enfouies sous l'[[allée des sphinx]] reliant les deux temples, qui avaient été soigneusement enterrées par les prêtres de l'époque pour les protéger.
-
-###### Archives questions
-
-À quel endroit se trouve le [[Temple de Louxor]], dédié à la triade thébaine composée de [[Amon]], [[Mout]] et [[Khonsou]], datant environ de l'année [[1400 av. J.-C.]] ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville d'Égypte a été découvert en 1894 un colosse représentant [[Ramsès II]] qui ornait l'entrée du [[temple de Louxor]] et dont l'histoire remonte au XIIIe siècle [[av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville abritait autrefois le grand festival d'[[Opet]], une célébration annuelle de 27 jours visant à renforcer le lien entre le pharaon et le dieu [[Amon-Rê]], à partir de l'époque du [[Nouvel Empire]] ? <!-- cm003 remplacée 2026-11-23 -->

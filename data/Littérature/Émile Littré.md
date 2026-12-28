@@ -22,6 +22,12 @@ indice_6 :
   - Œuvre monumentale lexicographique
 questions:
  - Quel lexicographe, disciple d'Auguste Comte, est l'auteur d'un monumental "Dictionnaire de la langue française" ?
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "lexicographe"
+identite: a_verifier
 culture_g_score: 69
 culture_g_justification: "Le Littré constitue une référence lexicographique française classique, utile pour la langue, l’Académie et l’histoire intellectuelle, malgré une fréquence modérée."
 revue_claude: 2026-12-04
@@ -43,9 +49,3 @@ UNE DES CHOSES ÉTONNANTES QUE BEAUCOUP D'AMATEURS DE TRIVIA IGNORENT EST QUE LI
 Il a été l'ardent défenseur de la pensée de [[Auguste Comte]] et a largement contribué à la diffusion du positivisme. 
 
 Lors de ses travaux lexicographiques, il a inclus plus de 300 000 citations littéraires, témoignant de sa rigueur et de son obsession du détail, ce qui fait de son dictionnaire une référence encore inégalée à ce jour.
-
-###### Archives questions
-
-Quel lexicographe a publié en 1863 un dictionnaire qui est devenu une référence incontournable en France, souvent simplement connu sous le nom de "Le [[Littré]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été élu en 1871 à l'[[Académie française]] pour le fauteuil numéro 29, succédant à [[Pierre Flourens]] ? <!-- cm003 archivée 2026-11-23 -->

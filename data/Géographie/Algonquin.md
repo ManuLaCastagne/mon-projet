@@ -25,13 +25,14 @@ questions:
  - Quelle ethnie indienne, comptant entre autres les Crees et les Ojibwas, désignait le fleuve d'un nom signifiant le chemin qui marche?
 culture_g_score: 32
 culture_g_justification: "Parc canadien notable, mais référence assez spécialisée et rarement utilisée hors de questions géographiques ou environnementales."
+revue_claude: 2026-12-28
 ---
 ![Image de Algonquin](https://upload.wikimedia.org/wikipedia/commons/9/9c/Port_Edwards_Seafood_Restaurant_Outdoor_Seating_-_panoramio.jpg)
 
 ![[Carte_Algonquin.png]]
 ###### Questions
 
-Quelle forêt canadienne, située en [[Ontario]], a été créée en 1893 pour protéger les rivières des bassins versants mais est devenue un site populaire pour les campeurs et les amateurs de plein air ?
+Quel parc provincial de l'[[Ontario]], créé en 1893, est un haut lieu du canot-camping ?
 ###### Description
 
 Le [[Parc provincial Algonquin]], établi en [[Ontario]] en 1893, est le plus ancien parc provincial du Canada, s'étendant sur une superficie de près de 7 653 km². 

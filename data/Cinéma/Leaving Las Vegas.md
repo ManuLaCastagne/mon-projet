@@ -18,6 +18,9 @@ indice_5:
   - Ben Sanderson
 indice_6:
   - 1995
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Drame connu notamment pour l’Oscar de Nicolas Cage, mais son exploitation en quiz reste surtout limitée au cinéma américain des années 1990."
 revue_claude: 2026-12-16
@@ -36,7 +39,3 @@ Quel film dramatique réalisé par [[Mike Figgis]] met en scène la relation ent
 Un fait étonnant à propos de ce film est qu'il a été tourné en super 16 mm, un format rarement utilisé pour les productions cinématographiques majeures de l'époque.
 
 Lors de sa sortie, "Leaving Las Vegas" a reçu de nombreuses critiques élogieuses, ce qui a contribué à son statut de film culte.
-
-###### Archives questions
-
-Quel film, sorti en [[1995]], a valu à [[Nicolas Cage]] l'[[Oscar]] du meilleur acteur pour son rôle d'homme plongeant dans l'alcoolisme à [[Las Vegas]] ? <!-- cm003 remplacée 2026-11-23 -->

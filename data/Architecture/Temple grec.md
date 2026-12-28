@@ -46,11 +46,3 @@ Construits principalement entre le VIe et le IIe siècle avant notre ère, ces �
 Un fait étonnant est que le [[Temple d'Artémis]] à [[Éphèse]], achevé autour de 550 av. J.-C., était l'une des Sept Merveilles du monde antique et mesurait environ 115 mètres de long sur 55 mètres de large, ce qui en faisait le plus vaste des temples grecs de l'époque. 
 
 En 1987, des fouilles archéologiques sous la direction de l'historien [[Jörg Rüpke]] ont révélé que certains temples grecs possédaient des canalisations complexes pour le drainage de l'eau, prouvant l'avancée technologique des ingénieurs de l'époque.
-
-###### Archives questions
-
-Quelle structure architecturale construite en [[447 av. J.-C.]] sur l'[[Acropole d'Athènes]] est l'un des exemples les plus célèbres de l'architecture dorique et abritait autrefois la statue chryséléphantine d'[[Athéna Parthénos]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel édifice construit au [[5e siècle av. J.-C.]] à [[Olympie]] est célèbre pour abriter l'une des sept merveilles du monde, la statue monumentale de [[Zeus]], sculptée par [[Phidias]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel type de bâtiment religieux antique, souvent érigé en hommage aux dieux, est caractérisé par des colonnes et un plan rectangulaire, étant typiquement orienté vers l'[[est]] pour accueillir la lumière du soleil ? <!-- cm003 remplacée 2026-11-23 -->

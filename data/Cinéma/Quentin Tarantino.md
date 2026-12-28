@@ -17,11 +17,18 @@ indice_5:
   - Reservoir Dogs
 indice_6:
   - Pulp Fiction
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "cinéaste"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Cinéaste mondialement célèbre, très rentable à connaître grâce à ses films, ses acteurs, ses dialogues, ses récompenses et son influence."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-27
 ---
+![Image de Quentin Tarantino](https://upload.wikimedia.org/wikipedia/commons/0/0b/Quentin_Tarantino_by_Gage_Skidmore.jpg)
 
 ###### Questions
 

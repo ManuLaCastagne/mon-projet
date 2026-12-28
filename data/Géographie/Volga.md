@@ -23,6 +23,9 @@ indice_6 :
   - Delta du fleuve
 questions:
  - Quel est ce fleuve couvrant 30% de la plaine russe, qui est le plus long d'Europe ?
+pays:
+  - "Russie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Plus long fleuve d’Europe, fortement associé à la Russie, aux villes européennes, à la mer Caspienne et à la littérature."
 revue_claude: 2026-12-08
@@ -47,11 +50,3 @@ Elle traverse des villes emblématiques de [[Russie]] telles que [[Nijni Novgoro
 Fait peu connu, la [[Volga]] abrite plus d'un quart de la population de toute la [[Russie]], ce qui en fait un véritable pilier de la vie économique et culturelle du pays.
 
 En 1960, le réservoir de [[Kouïbychev]], l'un des plus vastes au monde avec 5 450 kilomètres carrés de superficie, a été créé sur le fleuve pour la production d'énergie hydroélectrique.
-
-###### Archives questions
-
-Quel fleuve d'Europe est considéré comme le plus long et traverse le plus grand nombre de villes, notamment [[Volgograd]], [[Kazan]] et [[Nijni Novgorod]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fleuve, célèbre pour être mentionné dans de nombreuses œuvres littéraires françaises et russes, prend sa source dans les collines de [[Valdaï]] et se jette dans la [[Mer Caspienne]], couvrant une distance totale de 3 692 kilomètres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle voie navigable majeure a été utilisée pour le transport de marchandises depuis l'[[Antiquité]], jouant un rôle clé dans le développement économique de ses rives et étant reliée par un canal à la [[Mer Caspienne]] depuis 1952 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -48,16 +48,6 @@ Fait étonnant, Madame de Staël a été exilée de France pendant dix ans par [
 
 Elle a écrit plusieurs ouvrages majeurs, parmi lesquels « De l'Allemagne », publié en 1810, qui a joué un rôle clé dans la promotion de la culture germanique en France et a contribué à populariser le romantisme.
 
-###### Archives questions
-
-Quel écrivain, connue pour son influence sur le [[romantisme]], a publié en 1807 l'ouvrage "De l'Allemagne" qui a été censuré par [[Napoléon Bonaparte]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle autrice a participé activement à la vie intellectuelle et politique de son temps malgré l'exil imposé par [[Napoléon Bonaparte]] en 1810 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle romancière a écrit [[De l'Allemagne]], livre publié en 1813, qui a joué un rôle crucial dans l'introduction de la littérature allemande en France ? <!-- fusion 2026-12-22 : reprise de « Madame de Stael », écartée à la main -->
-
-Quel écrivain a été exilé par [[Napoléon Bonaparte]] en 1803 pour ses idées politiques et ses écrits influents sur la société et la politique ? <!-- fusion 2026-12-22 : reprise de « Madame de Stael », écartée à la main -->
-
 ###### Archives description
 
 <!-- fusion 2026-12-22 : description de « Madame de Stael » -->

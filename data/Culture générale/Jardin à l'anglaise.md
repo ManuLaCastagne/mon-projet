@@ -1,2 +1,5 @@
-Question : Agencé selon des lignes courbes, je recherche un effet naturel avec des parterres mélangeant plantes vivaces, feuillages colorés et rosiers... 
 
+
+###### Questions
+
+Quel style paysager, aux allées courbes et aux scènes d'apparence naturelle, s'oppose aux parterres géométriques à la française ?

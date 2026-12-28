@@ -48,11 +48,3 @@ Sur cette petite île de 1,5 km de long, les moines cisterciens cultivent depuis
 Un fait étonnant est que [[Saint-Honorat]] possède une chapelle, la [[Chapelle Saint-Sauveur]], qui compte parmi les plus anciens édifices religieux de la région, construite dès 1073. 
 
 De plus, l'île est connue pour son calme et sa beauté naturelle, offrant une expérience unique loin de l'agitation de la [[Côte d'Azur]], ce qui en fait un lieu de retraite prisé des habitants et des touristes.
-
-###### Archives questions
-
-Quelle est l'île située au large de [[Cannes]] qui est célèbre pour son monastère fondé par [[Saint Honorat]] et abrite une communauté de moines depuis environ l'an [[410]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la plus petite des îles de [[Lérins]] où des moines produisent du vin et du miel depuis des siècles, aujourd'hui très prisé par les gourmets ? <!-- cm003 remplacée 2026-11-23 -->
-
-Où se trouve l'abbaye fortifiée historique construite au Moyen Âge, qui continue d'attirer des pèlerins et des visiteurs sur cette île méditerranéenne ? <!-- cm003 remplacée 2026-11-23 -->

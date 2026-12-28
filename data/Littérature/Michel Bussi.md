@@ -22,6 +22,11 @@ indice_6 :
   - Best-seller français
 questions:
  - Professeur à l'université de Rouen, mon roman "Omaha Crimes" a été réédité en 2014 sous le titre "Gravé dans le sable". Figurant parmi les écrivains les plus lus en France, je suis…
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Romancier policier français très vendu, utile pour quelques questions sur le polar contemporain, la géographie et ses best-sellers."
 revue_claude: 2026-12-21
@@ -40,7 +45,3 @@ Quel professeur de géographie, devenu célèbre pour ses romans policiers tels 
 En 2016, Michel Bussi est devenu le deuxième auteur le plus vendu en France, juste derrière [[Guillaume Musso]], ce qui est un record notable pour un écrivain qui a commencé à publier relativement tard dans sa carrière.
 
 Un fait étonnant à propos de [[Michel Bussi]] est qu'il a d'abord publié ses ouvrages chez un éditeur régional, avant de connaître un succès international, ses œuvres étant traduites dans plus de 35 langues à travers le monde.
-
-###### Archives questions
-
-Quel auteur français, spécialisé dans le genre du [[polar]], a publié son tout premier roman, "Code [[Lupin]]", en 2006? <!-- cm003 remplacée 2026-11-23 -->

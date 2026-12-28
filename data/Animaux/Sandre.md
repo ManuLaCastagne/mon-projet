@@ -34,11 +34,3 @@ Quel poisson carnassier, venu du refuge glaciaire ponto-caspien, a été introdu
 Le [[sandre]] est un poisson d'eau douce, appartenant à la famille des [[Percidae]] et à l'ordre des [[Perciformes]]. Son nom scientifique est ''[[Sander lucioperca]]'', et il est souvent appelé brochet-perche en raison de sa ressemblance avec ces deux espèces. Originaire d'[[Europe]] et d'[[Asie]], il est particulièrement apprécié pour sa chair fine et délicate, ce qui en fait une prise prisée des pêcheurs.
 
 Symboliquement, le sandre est parfois associé à la ruse et à la voracité, en raison de ses techniques de chasse efficaces. Un fait étonnant est que le sandre a été introduit avec succès dans les lacs de [[Grande-Bretagne]] à partir du 20e siècle, où il s'est parfaitement adapté à l'environnement local.
-
-###### Archives questions
-
-Quel prédateur aquatique est connu pour sa capacité à frayer dans les rivières d'[[Europe]] et d'[[Asie]] malgré les variations de température, et qui a donné son nom à une espèce découverte pour la première fois au [[XVIe siècle]] par des naturalistes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poisson carnassier d'eau douce a été introduit dans les lacs et rivières de [[Grande-Bretagne]] dans les années 1970 pour contrôler les populations de poissons indésirables et dont le nom est synonyme de finesse gastronomique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel poisson est souvent utilisé pour décrire une configuration de camouflage efficace dans le monde sous-marin, et a été au cœur de controverses de pêche en [[Allemagne]] dans les années 2000, en raison de son impact sur les écosystèmes locaux ? <!-- cm003 remplacée 2026-11-23 -->

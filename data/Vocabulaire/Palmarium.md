@@ -14,13 +14,12 @@ indice_5 :
   - Réserve naturelle
 indice_6 : 
   - Lémuriens
+revue_claude: 2026-12-27
 ---
 
 ![Image de Palmarium](https://upload.wikimedia.org/wikipedia/commons/6/65/Palmarium-18_novembre_1909.jpg)
 
 ###### Questions
-
-Quel est le mot utilisé pour désigner un espace anciennement célèbre pour ses expositions de végétaux exotiques et d'animaux rares au [[XIXe siècle]] à Paris ?
 
 ###### Description
 

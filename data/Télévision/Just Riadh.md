@@ -19,9 +19,17 @@ indice_5 :
   - Algérie
 indice_6 : 
   - vidéos comiques
+nationalite:
+  - "Algérie"
+  - "France"
+metier:
+  - "influenceur"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Créateur de contenu contemporain dont la notoriété reste principalement générationnelle et liée aux réseaux sociaux."
 ---
+![Image de Just Riadh](https://upload.wikimedia.org/wikipedia/commons/7/7a/Just_Riadh_2025.jpg)
+
 ![Image de Just Riadh]()
 
 ###### Questions

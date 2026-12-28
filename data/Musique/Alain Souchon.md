@@ -20,14 +20,21 @@ indice_5:
   - Bidon
 indice_6:
   - J'ai dix ans
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "auteur-compositeur-interprète"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Alain Souchon est une figure importante de la chanson française, associée à de nombreux titres, albums et collaborations."
+revue_claude: 2026-12-28
 ---
 ![Image de Alain Souchon](https://upload.wikimedia.org/wikipedia/commons/1/19/Alain_Souchon_2012.jpg)
 
 ###### Questions
 
-En 1993, quel chanteur déclare "Et je rêve que Soudan, mon pays soudain se soulève" ?
+Quel chanteur évoque en 1993, dans « [[C'est déjà ça (chanson)|C'est déjà ça]] », un migrant qui « rêve que Soudan mon pays soudain se soulève » ?
 
 ###### Description
 

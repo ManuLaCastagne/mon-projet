@@ -41,7 +41,3 @@ Durant son règne, il a connu plusieurs épisodes de folie, le plus mémorable �
 Un fait étonnant sur [[Charles VI]] est qu'en 1393, lors du [[Bal des Ardents]], il échappa de justesse à la mort après qu'un déguisement enflammé ait provoqué un incendie, tuant plusieurs nobles présents. 
 
 Sous son règne, le chaos politique s'est accentué avec l'éclatement de la guerre civile entre les Armagnacs et les Bourguignons, affaiblissant considérablement le royaume de France.
-
-###### Archives questions
-
-Quel roi de France, surnommé "[[Charles le Fou]]", a commencé à montrer des signes de folie en [[1392]] rendant son règne particulièrement chaotique ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

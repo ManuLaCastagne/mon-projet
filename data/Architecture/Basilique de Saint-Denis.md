@@ -25,16 +25,17 @@ questions:
  - Ouvrage majeur de l'art gothique, devant ma façade et mon chevet à l'abbé Suger, j'abrite plus de 70 gisants et tombeaux...
 culture_g_score: 84
 culture_g_justification: "La basilique de Saint-Denis est essentielle pour le gothique, la monarchie française, les sépultures royales et l’histoire de l’art."
+revue_claude: 2026-12-27
 ---
 ![Image de Basilique de Saint-Denis](https://upload.wikimedia.org/wikipedia/commons/c/c9/Basilique_Saint-Denis_Louis_XII_Anne_de_Bretagne_tombeau.jpg)
 
 ###### Questions
 
-Quelle est la première structure à posséder des éléments de [[gothique]] gothique comme les arcs-boutants et les vitraux, terminée en 1144 ?
+Quel édifice, dont le chœur est consacré en 1144, marque la naissance de l'architecture gothique ?
 
 Quelle église royale, qui a commencé sa construction en 1135, est le lieu de sépulture de presque tous les [[Rois de France|rois de France]] depuis [[Dagobert I]] ?
 
-Quel édifice religieux a été ravagé par les combats de la [[Révolution française]] mais a ensuite été restauré par [[Viollet-le-Duc]] au [[XIX]]e siècle ?
+Quel édifice, dont les tombes royales furent profanées en 1793, fut restauré au XIXe siècle par Viollet-le-Duc ?
 
 ###### Description
 

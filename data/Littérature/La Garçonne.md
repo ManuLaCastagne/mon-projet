@@ -22,6 +22,9 @@ indice_6 :
   - Livre interdit en France
 questions:
  - En 1922, quel roman de Victor Margueritte fait scandale en mettant en scène une jeune femme insoumise aux cheveux courts?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman scandaleux de l’entre-deux-guerres, il apporte des repères sur Victor Margueritte, l’émancipation féminine et les débats sociaux."
 revue_claude: 2026-12-21
@@ -45,9 +48,3 @@ Ce livre a fait scandale à sa sortie en raison de son exploration des mœurs se
 Un fait étonnant est que le livre s'est vendu à plus de 700 000 exemplaires en l'espace de deux ans, un record exceptionnel pour l'époque. 
 
 [[La Garçonne]] a également été adapté plusieurs fois au cinéma, dont une version notoire en 1923, réalisée par [[Armand Du Plessy]].
-
-###### Archives questions
-
-Quel ouvrage littéraire controversé, mettant en scène une héroïne libre et émancipée de l'après [[Première Guerre mondiale]], est considéré comme un précurseur de la littérature féministe française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre a inspiré différentes adaptations cinématographiques et télévisuelles, dont une série diffusée en 2020 sur [[France 2]], explorant les thématiques de genre et d'émancipation ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -20,18 +20,20 @@ indice_6 :
   - championnats du monde
 questions:
  - En 1991 et 1993, quelle nageuse française championne d'Europe du 100 m papillon?
+nationalite:
+  - "France"
+metier:
+  - "nageuse"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Nageuse française médaillée olympique, principalement connue des amateurs de natation et des questions sportives spécialisées."
+revue_claude: 2026-12-27
 ---
 ![Image de Catherine Plewinski]()
 
 ###### Questions
 
 Quel nageuse française a remporté deux médailles de bronze aux [[Jeux olympiques d'été]] de [[1992]] à [[Barcelone]] ?
-
-Quelle athlète a été médaillée d'argent sur 100 mètres nage libre lors des [[Championnats du monde de natation]] en [[1991]] à [[Perth]] ?
-
-Qui a été élue nageuse française de l'année à plusieurs reprises durant les années [[1980]] et [[1990]] pour ses performances exceptionnelles ?
 
 ###### Description
 

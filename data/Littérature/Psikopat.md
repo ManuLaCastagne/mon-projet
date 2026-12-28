@@ -22,6 +22,9 @@ indice_6 :
   - Parodie littéraire
 questions:
  - En 2019, de quel magazine de bandes dessinées humoristiques, ayant été lancé par Carali au début des années 80, a-t-on arrêté la publication?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Magazine satirique français connu surtout des amateurs de bande dessinée et rarement mobilisé dans les quiz généralistes."
 revue_claude: 2026-11-30
@@ -45,11 +48,3 @@ Ce magazine a vu le jour grâce à l'impulsion du dessinateur [[Carali]], dont l
 Un fait étonnant concernant [[Psikopat]] est qu'il a servi de tremplin pour de nombreux artistes aujourd'hui célèbres, parmi lesquels [[Charb]] de [[Charlie Hebdo]] et [[Luz]], qui ont contribué à ses pages à leurs débuts. 
 
 En 1991, [[Psikopat]] a même vu ses pages s'enrichir d'une collaboration ponctuelle avec la star américaine de la bande dessinée underground, [[Robert Crumb]], marquant ainsi sa portée internationale.
-
-###### Archives questions
-
-Quel magazine satirique français de bande dessinée, fondé en 1982, est connu pour ses histoires courtes et illustrations humoristiques et porte le nom de [[Psikopat]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel périodique, dirigé par le dessinateur [[Carali]], a été lancé avec le nom complet [[Psikopat, le journal d'un fou]], mais est plus largement connu sous le nom de [[Psikopat]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel magazine, initialement publié par [[Éditions du Square]] et spécialisé dans l'humour noir, les textes et les dessins critiques et satiriques, peut-on retrouver des collaborateurs comme [[Charlie Schlingo]] et [[Coyote]], à partir de 1982 ? <!-- cm003 remplacée 2026-11-23 -->

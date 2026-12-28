@@ -22,18 +22,24 @@ indice_6 :
   - La Cour des grands
 questions:
  - Dans lequel je finis 3e, avec une jambe dans le plâtre.  Enregistrant la même année mon 1er album, "Un jour d'été", disque de platine, j'ai sorti en 2019 mon 6e album intitulé "Demain" et suis devenue coach dans l'émission "The Voice".
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Chanteuse populaire identifiable par Nouvelle Star et Ma philosophie, mais principalement utile pour quelques questions de variété contemporaine."
+revue_claude: 2026-12-28
 ---
 ![Image de Amel Bent](https://upload.wikimedia.org/wikipedia/commons/d/d5/Amel_Bent%2C_2014_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel est le nom de la chanteuse qui a été révélée en 2004 lors de l'émission [[Nouvelle Star]] ?
+Quelle chanteuse, troisième de la saison 2 de [[Nouvelle Star]] en 2004, sort la même année l'album « Un jour d'été » ?
 
-Quelle artiste a interprété le tube "Ma Philosophie", qui a atteint la première place des charts français en 2005 ?
+Quelle chanteuse a classé directement numéro 1 son premier single « [[Ma philosophie]] », coécrit avec [[Diam's]] ?
 
-Qui a participé en 2012 à l'émission [[Danse avec les stars]] et est allée jusqu'en finale de la saison 3 ?
+Quelle chanteuse termine deuxième de la saison 3 de [[Danse avec les stars]] en 2012, avec le danseur Christophe Licata ?
 
 ###### Description
 

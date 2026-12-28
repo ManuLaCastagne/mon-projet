@@ -7,19 +7,25 @@ tags:
 debut: 1914
 fin: 1980
 indice_1 : 
-  - Pin-up
+  - Publicité
 indice_2 : 
-  - Illustrateur
+  - Peinture à l'huile
 indice_3 : 
   - Années 1940-1950
 indice_4 : 
   - Culture populaire américaine
 indice_5 : 
-  - Peinture à l'huile
+  - Illustrateur
 indice_6 : 
-  - Publicité
+  - Pin-up
+nationalite:
+  - "États-Unis"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Elvgren est une référence de l’illustration pin-up et de la culture visuelle américaine, mais son domaine reste étroit."
+revue_claude: 2026-12-24
 ---
 ![Image de Gil Elvgren](https://upload.wikimedia.org/wikipedia/commons/b/bd/Gil_Elvgren_-_The_Verdict_Was%2C_Wow%21_-_1947.jpg)
 
@@ -27,9 +33,9 @@ culture_g_justification: "Elvgren est une référence de l’illustration pin-up
 
 Quel artiste américain, connu pour ses tableaux de pin-up, a exercé une influence majeure sur l'imagerie glamour des [[années 1940]] et [[1950]] ?
 
-Quel illustrateur a collaboré avec [[Brown & Bigelow]] pour produire des calendriers populaires et emblématiques à partir de [[1937]] ?
+Quel illustrateur américain, surnommé le « Norman Rockwell des pin-up », peint de nombreux calendriers pour la compagnie [[Brown & Bigelow]] ?
 
-Quel peintre a formé de nombreux artistes dans son studio à [[Chicago]] et a été un pionnier du style pin-up en introduisant des proportions idéalisées et des poses dynamiques dans ses œuvres ?
+Quel peintre, formé à l'American Academy of Art et inspiré par son mentor [[Haddon Sundblom]], photographiait ses modèles avant de les peindre ?
 
 ###### Description
 

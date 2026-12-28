@@ -18,6 +18,12 @@ indice_5 :
   - Birmingham
 indice_6 : 
   - Amélioration de la Newcomen
+nationalite:
+  - "Écosse"
+metier:
+  - "ingénieur"
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "James Watt est un classique majeur de la révolution industrielle, de la machine à vapeur et de l’unité de puissance."
 revue_claude: 2026-12-14
@@ -41,11 +47,3 @@ En [[1765]], il a conceptualisé la chambre de condensation séparée, une innov
 Un fait étonnant peu connu est que James Watt a également donné son nom à l'[[Unité de mesure|unité de mesure]] de la puissance, le watt, bien que cette appellation n'ait été officialisée qu'après sa mort, en [[1882]]. 
 
 Enfin, bien qu'il ait investi dans diverses entreprises, [[James Watt]] n'a jamais créé sa propre société industrielle, préférant travailler en partenariat avec d'autres inventeurs et entrepreneurs, comme [[Matthew Boulton]].
-
-###### Archives questions
-
-À quel scientifique doit-on l'ajout du terme de "puissance" dans le vocabulaire scientifique, inspirant ainsi le [[watt]], une [[Unité de mesure|unité de mesure]] de la puissance, adoptée en [[1882]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ingénieur et inventeur écossais a considérablement amélioré le [[moteur à vapeur]] à partir de [[1765]] en incluant le concept de condensation séparée, révolutionnant ainsi l'industrie ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre ingénieur, né en [[1736]] à [[Greenock]], a été honoré en donnant son nom à une [[Unité de mesure|unité de mesure]] SI de puissance égale à un [[joule par seconde]] ? <!-- cm003 remplacée 2026-11-23 -->

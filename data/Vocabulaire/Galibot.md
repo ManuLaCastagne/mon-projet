@@ -14,6 +14,7 @@ indice_5 :
   - charbon
 indice_6 : 
   - XIXe siècle
+revue_claude: 2026-12-27
 ---
 
 ![Image de Galibot](https://upload.wikimedia.org/wikipedia/commons/7/7c/Valenciennes_%28H%C3%A9rin_10%29.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le terme utilisé pour désigner un jeune apprenti mineur dans les mines de [[Nord-Pas-de-Calais]] en [[France]] ?
-
-Quel mot d'origine [[Picard]], popularisé par le roman "[[Germinal]]" de [[Émile Zola]], désigne un apprenti mineur travaillant au fond des mines ?
 
 Quel nom, venant de la tradition minière du [[Bassin minier]], est attribué à un adolescent qui apprend le métier de mineur sous-terre ?
 

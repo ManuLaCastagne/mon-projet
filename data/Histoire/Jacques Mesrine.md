@@ -20,6 +20,11 @@ indice_6 :
   - mort en 1979 à Paris
 questions:
  - Homme célèbre disparu en 1979, je suis né en 1936 le jour de la fête des saints Innocent, décoré de la croix de la valeur militaire.
+nationalite:
+  - "France"
+metier:
+  - "criminel"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Criminel français très médiatisé, retenu pour ses braquages, ses évasions et son surnom, mais à la portée culturelle relativement limitée."
 revue_claude: 2026-12-01
@@ -43,7 +48,3 @@ Il est surtout connu pour ses braquages audacieux et ses évasions spectaculaire
 Un fait étonnant à propos de Mesrine est qu'il a réussi à se faire passer pour un journaliste en 1977 afin d'infiltrer une prison enneigée et interviewer lui-même un détenu, ce qui témoigne de son talent exceptionnel pour le déguisement et la tromperie. 
 
 Il a finalement été abattu par la police en 1979 à [[Paris]], mettant fin à une carrière criminelle qui avait dominé les gros titres pendant plus d'une décennie.
-
-###### Archives questions
-
-En quelle année [[Jacques Mesrine]] a-t-il été abattu par la [[BRI]] sur le [[boulevard périphérique]] de [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

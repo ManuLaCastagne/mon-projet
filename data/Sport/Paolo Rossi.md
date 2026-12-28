@@ -43,7 +43,3 @@ Il est célèbre pour avoir mené l'équipe nationale italienne à la victoire l
 Un fait étonnant est qu'il est le seul joueur à avoir jamais remporté la Coupe du Monde, le Soulier d'or et le Ballon d'or la même année, en 1982. 
 
 [[Paolo Rossi]], surnommé "Pablito" par ses fans, a débuté sa carrière professionnelle au [[Juventus Football Club]], une équipe avec laquelle il a remporté de nombreux titres nationaux et internationaux.
-
-###### Archives questions
-
-Quel joueur a remporté le [[Ballon d'Or]] la même année qu'il a aidé l'[[Italie]] à gagner la [[Coupe du Monde]] [[FIFA]] en [[1982]]? <!-- cm003 remplacée 2026-11-23 -->

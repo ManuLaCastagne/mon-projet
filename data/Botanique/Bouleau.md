@@ -15,8 +15,10 @@ indice_6:
   - Contreplaqué
 culture_g_score: 64
 culture_g_justification: "Arbre très reconnaissable par son écorce blanche, associé aux paysages, aux usages du bois et aux peuples autochtones d’Amérique du Nord."
+revue_claude: 2026-12-28
 ---
-![Image de Bouleau](https://upload.wikimedia.org/wikipedia/commons/7/78/Illustration_Betula_pendula0.jpg)
+![Image de Bouleau](https://upload.wikimedia.org/wikipedia/commons/d/db/Haltern_am_See%2C_Westruper_Heide%2C_Solit%C3%A4rbaum_--_2025_--_8748.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/78/Illustration_Betula_pendula0.jpg -->
 
 ###### Questions
 

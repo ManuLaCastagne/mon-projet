@@ -16,6 +16,11 @@ indice_5:
   - inondations saisonnières
 indice_6:
   - delta intérieur
+pays:
+  - "Botswana"
+  - "Angola"
+  - "Namibie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Cours d'eau et delta emblématiques, très rentables pour la géographie africaine, la biodiversité, le Botswana et les déserts."
 revue_claude: 2026-12-17
@@ -39,11 +44,3 @@ Ce delta intérieur est alimenté par la rivière [[Okavango]], qui commence son
 Fait étonnant : le delta de l'Okavango est l'un des rares systèmes fluviaux qui ne se jette pas dans la mer ou un océan, mais plutôt s'évapore et s'infiltre dans le sol, un phénomène qui a conduit à son classement au [[Patrimoine mondial de l'UNESCO]] en 2014. 
 
 Chaque année, environ 11 milliards de mètres cubes d'eau alimentent le delta, créant ainsi l'une des plus grandes zones humides du monde où cohabitent des milliers d'espèces animales et végétales.
-
-###### Archives questions
-
-Quel cours d'eau, se propageant sur environ 1 600 kilomètres, traverse l'[[Angola]], la [[Namibie]], et le [[Botswana]] sans jamais atteindre l'océan, s'évaporant en grande partie dans un delta, est sujet à des inondations annuelles exceptionnelles ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle fleuve d'Afrique achève son cours dans le désert du Kalahari au Botswana ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle rivière du [[Botswana]], alimentant un delta intérieur célèbre en raison de son expansion dans le [[Kalahari]], a vu son flux être étudié pour la première fois par des Européens au cours de l'année 1849 ? <!-- cm003 remplacée 2026-11-23 -->

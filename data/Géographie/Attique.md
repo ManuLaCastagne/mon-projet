@@ -25,6 +25,9 @@ indice_6 :
   - Acropole
 questions:
  - Quelle péninsule venant du grec "promontoire", s'avance au sud-est de la Grèce ?
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Région historique d’Athènes et de la démocratie antique, importante mais souvent éclipsée par la notoriété de la ville elle-même."
 revue_claude: 2026-12-18
@@ -49,11 +52,3 @@ Elle est ceinturée par la mer Égée à l'est et au sud, et par les montagnes [
 Un fait étonnant à propos de l'Attique est qu'elle est la seule des 13 périphéries modernes de la Grèce à abriter plus de 35% de la population totale du pays, concentrée principalement dans sa métropole, [[Athènes]].
 
 De plus, Athènes est souvent considérée comme le berceau de la démocratie en raison des réformes politiques initiées par [[Clisthène]] en 508 avant notre ère, qui ont jeté les bases de la démocratie athénienne.
-
-###### Archives questions
-
-Quel est le nom de la région historique qui abrite la célèbre ville d'[[Athènes]], connue pour avoir été le centre de la civilisation antique et la naissance de la démocratie autour de [[507 avant J.-C.]] <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle région grecque trouve-t-on le mont [[Hymette]] et le golfe de [[Saronique]], tous deux situés dans une zone riche en histoire et en légendes ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle région, composée principalement de la péninsule située au nord-est du [[Péloponnèse]], était un centre d'innovation culturelle et intellectuelle en [[Grèce antique]] ? <!-- cm003 remplacée 2026-11-23 -->

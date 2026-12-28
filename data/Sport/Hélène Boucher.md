@@ -20,6 +20,11 @@ indice_6 :
   - années 1930
 questions:
  - En 1931, quelle aviatrice française accomplit seule un raid entre Paris et Ramadi, en Irak,  avant de conquérir 7 records mondiaux ?
+nationalite:
+  - "France"
+metier:
+  - "aviatrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pionnière française de l'aviation, régulièrement citée pour ses records, son décès précoce et la place des femmes dans le sport aérien."
 ---

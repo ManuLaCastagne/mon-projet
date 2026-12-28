@@ -22,18 +22,26 @@ indice_6 :
   - interprète de Boris Vian
 questions:
  - Au début des années 70, quel chanteur commence l'une de ses chansons aux accents autobiographiques par les mots  "C'est moi, c'est l'Italien"?
+nationalite:
+  - "Italie"
+  - "France"
+metier:
+  - "acteur"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Le double parcours d’acteur et de chanteur de Reggiani fournit plusieurs angles de quiz, sans atteindre la fréquence des figures françaises les plus centrales."
+revue_claude: 2026-12-28
 ---
 ![Image de Serge Reggiani](https://upload.wikimedia.org/wikipedia/commons/8/82/Identite-SergeReggiani-1993-Sacem.png)
 
 ###### Questions
 
-Quel acteur et chanteur italo-français a lancé un album éponyme en 1965, marquant le début de sa carrière dans la musique après s'être consacré principalement au cinéma ?
+Quel acteur se lance dans la chanson en 1964 avec un premier disque consacré aux chansons de [[Boris Vian]] ?
 
-Quel artiste a interprété la célèbre chanson «[[Le Petit Garçon]]», écrite par [[Jean-Loup Dabadie]] en 1968, tout en continuant sa carrière au cinéma ?
+Quel chanteur crée en 1967 « [[Le Petit Garçon]] », première chanson écrite, à sa demande, par [[Jean-Loup Dabadie]] ?
 
-En 1999, quel chanteur, également reconnu pour son talent d'acteur, a reçu un [[Victoires de la musique d'honneur]] pour l'ensemble de sa carrière musicale ?
+Quel acteur et chanteur italo-français reçoit en 2003 une [[Victoires de la musique|Victoire de la musique]] d'honneur ?
 
 ###### Description
 

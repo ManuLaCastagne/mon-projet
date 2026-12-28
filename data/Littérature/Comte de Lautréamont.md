@@ -45,9 +45,3 @@ Ce livre, publié pour la première fois en 1868, est considéré comme un chef-
 Un fait étonnant est que [[Isidore Lucien Ducasse]] est mort à l'âge de 24 ans, le 24 novembre 1870, à [[Paris]], et n'a connu aucune reconnaissance de son vivant, sa renommée ne s'étant accrue qu'après sa mort.  
 
 Les "Chants de [[Maldoror]]" ont été publiés anonymement à l'origine, ce qui a contribué à leur mystère et à leur attrait, leur publication intégrale n'ayant eu lieu qu'en 1890, deux décennies après la disparition de leur auteur.
-
-###### Archives questions
-
-Quel poète a influencé les mouvements [[surréaliste]] et [[dadaïste]] par son œuvre publiée sous le nom de plume [[Comte de Lautréamont]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, né en 1846 à [[Montevideo]], est mort à l'âge de 24 ans à [[Paris]] après avoir écrit un ouvrage majeur de la littérature française sous le nom de [[Comte de Lautréamont]] ? <!-- cm003 remplacée 2026-11-23 -->

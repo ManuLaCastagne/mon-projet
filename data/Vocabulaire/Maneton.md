@@ -14,6 +14,7 @@ indice_5 :
   - Aegyptiaca
 indice_6 : 
   - Ptolémée II
+revue_claude: 2026-12-27
 ---
 
 ![Image de Maneton](https://upload.wikimedia.org/wikipedia/commons/3/38/Manetho_Waddell1940_PD_WholePageIX.jpg)
@@ -23,8 +24,6 @@ indice_6 :
 Quel écrivain de l'Égypte antique a rédigé une œuvre appelée "Aegyptiaca", un récit important sur l'histoire des [[pharaons]]?
 
 Quel historien antique est connu pour sa liste des [[dynasties]] royales de l'Égypte?
-
-Qui est l'auteur célèbre pour avoir relaté la mythique origine divine des [[pharaons]] à travers ses œuvres historiques?
 
 ###### Description
 

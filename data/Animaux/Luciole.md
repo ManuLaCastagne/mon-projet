@@ -17,20 +17,17 @@ questions:
  - Quel coléoptère des régions chaudes, voisin du lampyre, attire des partenaires potentiels...
 culture_g_score: 64
 culture_g_justification: "Insecte très connu pour sa bioluminescence, permettant des questions classiques de chimie, de biologie et de culture populaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Luciole](https://upload.wikimedia.org/wikipedia/commons/2/23/Luciole_9717.JPG)
 
 ###### Questions
 
-Quel insecte a une bioluminescence naturelle qui a inspiré la recherche en biotechnologie pour créer des produits lumineux comme la [[lampemicrobiote]] en 2013 ? 
-
 Quel petit insecte surnommé "ver luisant" est connu pour sa capacité à produire des signaux lumineux grâce à des réactions chimiques avec la luciférine et la luciférase ? 
-
-Quel insecte, mentionné dans les écrits d'[[Aristote]] en 350 av. J.-C., est capable de produire de la lumière dans le but de communiquer et d'attirer des partenaires ?
 
 ###### Description
 
-Les [[Luciole]]s, également connues sous le nom de lampyrides, sont des insectes fascinants et emblématiques de la famille des coléoptères. 
+Les [[Luciole]]s, également connues sous le nom de lampyrides, sont des [[Insectes|insectes]] fascinants et emblématiques de la famille des coléoptères. 
 
 Un fait étonnant à propos des [[Luciole]]s est qu'elles produisent de la lumière via un processus appelé bioluminescence, sans générer de chaleur, un phénomène étudié depuis 1667 par [[Robert Boyle]]. 
 

@@ -24,6 +24,7 @@ questions:
   - Quelle forteresse de grès rose construite sur un piton vosgien et remaniée au XVe siècle, est située à l'ouest de Sélestat et domine la plaine d'Alsace?
 culture_g_score: 60
 culture_g_justification: "Le Haut-Koenigsbourg est un château français classique des quiz patrimoniaux, intéressant pour l’Alsace, Guillaume II et la restauration médiévalisante."
+revue_claude: 2026-12-27
 ---
 ![Image de Haut-Koenigsbourg](https://upload.wikimedia.org/wikipedia/commons/c/ce/Station_de_pompage_du_Haut-Koenigsbourg.jpg)
 
@@ -35,8 +36,6 @@ Quelle forteresse de grès rose construite sur un piton vosgien et remaniée au 
 Quel château fort célèbre du [[XVe siècle]] situé dans les [[Vosges]] a été restauré par l'empereur [[Guillaume II]] entre 1900 et 1908 ?
 
 Quelle forteresse alsacienne offre une vue panoramique sur la plaine d'[[Alsace]] et a été construite à une altitude de [[757]] mètres ?
-
-Quel monument historique français a été classé en 1993 et possède une histoire remontant à plus de [[900]] ans ?
 
 ###### Description
 

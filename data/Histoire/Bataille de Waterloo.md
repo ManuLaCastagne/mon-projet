@@ -39,7 +39,3 @@ La [[Bataille de Waterloo]] eut lieu le 18 juin [[1815]] près de [[Waterloo]], 
 Fait étonnant, le champ de bataille était tellement humide ce jour-là à cause des fortes pluies de la veille, que les mouvements des troupes furent considérablement ralentis, et [[Napoléon]] dut retarder l'attaque de plusieurs heures, ce qui est souvent cité comme une raison cruciale de sa défaite. 
 
 La défaite de Waterloo marqua le début du Second exil de [[Napoléon]] sur l'île d'[[Sainte-Hélène]], où il passa le reste de sa vie jusqu'à sa mort en [[1821]].
-
-###### Archives questions
-
-Quel événement militaire décisif survenu en [[1815]] a marqué la fin du [[Premier Empire]] de [[Napoléon Bonaparte]] ? <!-- cm003 remplacée 2026-11-23 -->

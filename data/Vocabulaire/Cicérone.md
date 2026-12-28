@@ -14,17 +14,12 @@ indice_5 :
   - De re publica
 indice_6 : 
   - Rhetorica
+revue_claude: 2026-12-27
 ---
 
 ![Image de Cicérone](https://upload.wikimedia.org/wikipedia/commons/3/30/Marcus_Tullius_Cicero_dragged_from_his_litter_and_assassinated_by_soldiers_under_the_command_of_Marc_Antony_43_BCE.jpg)
 
 ###### Questions
-
-Quel célèbre orateur romain a joué un rôle clé dans la politique de la fin de la République de [[Rome]] ? 
-
-Quel philosophe et homme d'État a popularisé de nombreuses idées philosophiques grecques dans le monde romain ? 
-
-Quel auteur a écrit des discours et des ouvrages philosophiques qui ont influencé la langue et la littérature latines ?
 
 ###### Description
 

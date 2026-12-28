@@ -43,9 +43,3 @@ Créée par [[Scott Peters]] et [[René Echevarria]], cette série de science-fi
 Autre fait notable, la série a été l'une des premières à être relancée dans le cadre du "Summer Series" en 2004, une stratégie qui a permis à USA Network de devenir un acteur majeur des programmes d'été. 
 
 Un fait étonnant est que le titre "The 4400" était à l'origine simplement un titre provisoire, mais il est devenu si accrocheur que les créateurs ont décidé de le garder pour la série finale.
-
-###### Archives questions
-
-Dans quelle série télévisée diffusée pour la première fois en [[2004]] est-il question de [[4 400 personnes]] ayant mystérieusement disparu au cours du 20ᵉ siècle avant de réapparaître toutes en même temps sans avoir vieilli ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série narrative repose sur la prémisse que des individus enlevés à différentes périodes réintègrent le monde moderne avec des [[capacités inhabituelles]], explorant les implications sociales et personnelles de leur retour ? <!-- cm003 remplacée 2026-11-23 -->

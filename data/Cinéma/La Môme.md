@@ -18,6 +18,11 @@ indice_5 :
   - La Vie en rose
 indice_6 : 
   - Paris
+realisateur:
+  - "[[Olivier Dahan]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Biopic très connu d'Édith Piaf, régulièrement questionné grâce à Marion Cotillard, aux Oscars, à la chanson française et au cinéma français."
 revue_claude: 2026-12-15
@@ -41,9 +46,3 @@ Ce film est devenu un immense succès mondial, remportant deux [[Oscar]]s en [[2
 Fait étonnant, le film a également battu un record en France en ce qui concerne la profondeur d'engagement de l'actrice principale : cotillard a dû passer environ cinq heures par jour au maquillage pour incarner [[Édith Piaf]] à différents âges, un exploit rarement égalé dans l'industrie du cinéma.
 
 Avec une bande-son imprégnée des chansons emblématiques de [[Piaf]], "La Môme" ravive l'émotion et le parcours tumultueux de la "Môme" dans un biopic poignant et intemporel.
-
-###### Archives questions
-
-Quel est le titre du film qui a valu à [[Marion Cotillard]] l'[[Oscar de la meilleure actrice]] en [[2008]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du film dont la bande originale a remporté le [[César de la meilleure musique originale]] en [[2008]] ? <!-- cm003 remplacée 2026-11-23 -->

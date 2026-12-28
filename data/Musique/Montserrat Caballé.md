@@ -20,6 +20,9 @@ indice_5:
   - Bel canto
 indice_6:
   - Festival de Salzbourg
+nationalite:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Soprano majeure rendue particulièrement mémorable par son duo avec Freddie Mercury, tout en restant une connaissance d’opéra relativement spécialisée."
 revue_claude: 2026-12-19
@@ -43,11 +46,3 @@ Elle a marqué l'histoire en collaborant avec [[Freddie Mercury]] en 1987 pour l
 Fait étonnant : en 1965, elle a remplacé au pied levé la célèbre soprano [[Marilyn Horne]] dans "Lucrezia Borgia" de [[Donizetti]], à la [[Carnegie Hall]] de [[New York]], et a connu un triomphe qui a lancé sa carrière internationale.
 
 Son interprétation éblouissante lui a valu une ovation de plus de 20 minutes, un record étonnant pour la salle prestigieuse, souvent cité comme l'un des plus longs applaudissements dans l'histoire de l'opéra.
-
-###### Archives questions
-
-Qui a reçu un [[Grammy Award]] pour son enregistrement de l'[[Opéra Salomé]] de [[Richard Strauss]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est cette soprane qui a performé avec [[Freddie Mercury]] en 1988 pour l'album [[Barcelona]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célèbre soprano s'est produite lors de la cérémonie d'ouverture des [[Barcelone 1992]] ? <!-- cm003 remplacée 2026-11-23 -->

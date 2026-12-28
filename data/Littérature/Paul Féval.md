@@ -22,6 +22,11 @@ indice_6 :
   - Les Mystères de Londres
 questions:
  - Entre 1863 et 1875, à quel écrivain doit-on "Les Habits noirs" en 8 volumes ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur classique du roman-feuilleton, utile pour Le Bossu, Les Mystères de Londres et la littérature populaire du XIXe siècle."
 revue_claude: 2026-12-10
@@ -42,7 +47,3 @@ Il est surtout connu pour son œuvre emblématique, [[Les Mystères de Londres]]
 Fait étonnant : [[Paul Féval]] est l'un des premiers écrivains à avoir signé un contrat d'édition incluant des droits d'auteur, ce qui était révolutionnaire pour l'époque et lui permit de bâtir une fortune à une période où de nombreux écrivains peinaient financièrement. 
 
 Outre sa carrière littéraire, [[Féval]] a également été un pionnier en matière de droits sur les adaptations théâtrales de ses œuvres, puisqu'il fonda la Société des Gens de Lettres en 1838 pour protéger les écrivains contre l'appropriation de leurs travaux.
-
-###### Archives questions
-
-Quel auteur de [[littérature]] est né à [[Rennes]] en 1816, célèbre pour ses romans de [[cape et d'épée]] et ses romans-feuilletons, est l'auteur du roman ''[[Le Chevalier Ténèbre]]'' ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

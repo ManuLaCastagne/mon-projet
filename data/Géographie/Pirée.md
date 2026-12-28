@@ -48,11 +48,3 @@ En 1923, [[Pirée]] a connu une expansion considérable avec l'arrivée massive 
 Fait étonnant : [[Le Pirée]] est le plus grand port de passagers d'Europe et le deuxième plus grand au monde en termes de volume de transport de passagers, avec environ 20 millions de passagers par an. 
 
 De nos jours, [[Pirée]] est non seulement un centre logistique essentiel pour la [[Grèce]] et l'Europe, mais aussi un lieu imprégné d'histoire avec des sites archéologiques comme le [[Théâtre Antique de Zéa]].
-
-###### Archives questions
-
-Quelle ville, considérée comme le berceau des [[Jeux Olympiques]] modernes, a accueilli les premiers Jeux Olympiques en 1896 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville le tunnel routier de base de [[Hampden]] a-t-il été ouvert en 1978, reliant ainsi la région du centre de la ville à la [[Côte Est]] de la Grèce ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville héberge le siège de la Cour suprême de Grèce, connue sous le nom de [[Areopagus]] ou [[Areios Pagos]] ? <!-- cm003 remplacée 2026-11-23 -->

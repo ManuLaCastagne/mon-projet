@@ -43,9 +43,3 @@ Il est le fils d'[[Isaac]] et de [[Rebecca]] et frère jumeau d'[[Ésaü]], bien
 Un fait étonnant concernant [[Jacob]] est qu'il est devenu le père des douze tribus d'[[Israël]], chacune fondée par l'un de ses douze fils, un élément essentiel de l'histoire hébraïque et de la tradition religieuse juive. 
 
 En 1938 avant Jésus-Christ, [[Jacob]] a eu une vision célèbre de l'échelle atteignant les cieux, connue sous le nom de "l'Échelle de [[Jacob]]", à [[Bethel]], constituant un épisode souvent étudié pour son symbolisme religieux profond et son impact sur l'art et la littérature.
-
-###### Archives questions
-
-Dans la tradition [[juive]], qui a vu en rêve une échelle reliant la terre au ciel, épisode connu sous le nom d’« [[échelle de Jacob]] » ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fils préféré de [[Rébecca]] a trompé son père [[Isaac]] pour obtenir la bénédiction destinée à son frère [[Ésaü]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -25,6 +25,9 @@ indice_6 :
   - traversée de la Cité du Vatican
 questions:
  - Quel fleuve d'Sport/Italie,  passant à Rome, se jette dans la partie de la Méditerranée appelée mer Tyrrhénienne ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Le fleuve de Rome est une référence géographique et historique classique, mais ses occurrences restent moins nombreuses que celles des grands fleuves mondiaux."
 revue_claude: 2026-12-08
@@ -47,11 +50,3 @@ Ce cours d'eau, connu sous le nom de ''Tevere'' en italien, est intimement lié 
 Fait étonnant, le Tibre a une particularité unique : sa couleur a historiquement tendance à être jaune brunâtre en raison des dépôts sédimentaires, un aspect qui a marqué son appellation latine ''Tiberis'' résultant de ''theurbs'', qui signifie boueux ou tumultueux.
 
 En 1965, lors d'inondations mémorables, le débit du Tibre a atteint un niveau record de 3 500 mètres cubes par seconde, provoquant des dégâts considérables et entraînant des interventions urbanistiques pour renforcer ses berges à [[Rome]].
-
-###### Archives questions
-
-Quel cours d'eau, ayant vu passer des siècles d'histoire, est célèbre pour son rôle dans la fondation légendaire de [[Romulus]] et [[Rémus]] en [[753 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel fleuve, mesurant environ 406 kilomètres de long, est le troisième plus long d'[[Italie]] et a connu des inondations mémorables, notamment en 1937 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle rivière traverse la ville historique de [[Rome]] et a déjà été une source majeure d'eau douce pour ses anciens habitants ? <!-- cm003 archivée 2026-11-23 -->

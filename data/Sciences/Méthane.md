@@ -17,6 +17,7 @@ indice_6:
   - Gaz naturel
 culture_g_score: 80
 culture_g_justification: Gaz important dans les questions sur le climat, l’énergie, la chimie, les hydrates et l’astronomie planétaire.
+revue_claude: 2026-12-27
 ---
 ![Image de Méthane](https://upload.wikimedia.org/wikipedia/commons/9/94/Methane_CH4.png)
 
@@ -24,9 +25,7 @@ culture_g_justification: Gaz important dans les questions sur le climat, l’én
 
 Quel gaz à effet de serre, souvent associé à l'élevage de bétail, a un potentiel de réchauffement global 28 fois plus élevé que le dioxyde de carbone sur une période de 100 ans ?
 
-Quel hydrocarbure saturé, de formule CH4 le constituant essentiel du gaz naturel et du grisou ?
-
-Quel composé chimique a été détecté dans l'atmosphère de [[Titan]], la plus grande lune de [[Saturne]], par la sonde [[Cassini-Huygens]] en [[2005]] ?
+Quel hydrocarbure saturé, de formule CH4, est le constituant essentiel du gaz naturel et du grisou ?
 
 ###### Description
 

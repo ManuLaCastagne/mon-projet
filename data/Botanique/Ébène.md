@@ -15,8 +15,10 @@ indice_6:
   - Fabrication d'instruments de musique et meubles de luxe
 culture_g_score: 61
 culture_g_justification: "Bois tropical noir très reconnaissable, associé à l'ébénisterie et à des questions de matériaux."
+revue_claude: 2026-12-28
 ---
-![Image de Ébène](https://upload.wikimedia.org/wikipedia/commons/7/7c/Gr%C3%A9goire_Massengo%2C_paire_de_bustes_en_%C3%A9b%C3%A8ne_noire.jpg)
+![Image de Ébène](https://upload.wikimedia.org/wikipedia/commons/6/6a/A_piece_of_ebony_wood_2.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/7c/Gr%C3%A9goire_Massengo%2C_paire_de_bustes_en_%C3%A9b%C3%A8ne_noire.jpg -->
 
 ###### Questions
 

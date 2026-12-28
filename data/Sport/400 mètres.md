@@ -22,14 +22,11 @@ questions:
  - En athlétisme, quelle est la seule épreuve individuelle de sprint dans laquelle on ne mesure pas la vitesse du vent pour homologuer ?
 culture_g_score: 80
 culture_g_justification: "Épreuve olympique classique, riche en références aux records, aux champions et à l’histoire de l’athlétisme."
+revue_claude: 2026-12-26
 ---
 ![Image de 400 mètres](https://upload.wikimedia.org/wikipedia/commons/6/63/400_m_final_Daegu_2011.jpg)
 
 ###### Questions
-
-Quelle distance [[Michael Johnson]] a-t-il parcourue pour établir le record du monde avec un temps de 43,18 secondes lors des [[Jeux Olympiques de 1996]] à [[Atlanta]] ?
-
-Quelle discipline athlétique a vu [[Pieter van der Westhuizen]] franchir la ligne avec un temps remarquable de 44,82 secondes dans le cadre des [[Championnats du Monde 1995]] à [[Göteborg]] ?
 
 Quelle longueur [[Marie-José Pérec]] a-t-elle courue pour remporter la médaille d'or en 48,25 secondes aux [[Jeux Olympiques de 1996]] ?
 

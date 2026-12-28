@@ -22,18 +22,26 @@ indice_6 :
   - carrière internationale
 questions:
  - En 2020, aux Victoires de la musique classique, à quelle soprano russe a-t-on décerné une victoire d'honneur pour l'ensemble...
+nationalite:
+  - "Russie"
+  - "Autriche"
+metier:
+  - "chanteuse"
+  - "lyrique"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Anna Netrebko est une soprano importante de l’opéra contemporain, mais sa spécialisation limite sa fréquence généraliste."
+revue_claude: 2026-12-28
 ---
 ![Image de Anna Netrebko](https://upload.wikimedia.org/wikipedia/commons/4/4f/Anna_Netrebko_-_Romy_2013_a.jpg)
 
 ###### Questions
 
-Quelle célèbre soprano d'origine russe a été reconnue comme l'une des voix marquantes de l'opéra au XXIe siècle et a fait ses débuts au [[Metropolitan Opera]] de New York en 2002 ?
+Quelle soprano russe, née à [[Krasnodar]] en 1971, débute au [[Metropolitan Opera]] de New York en 2002 dans « [[Guerre et Paix (opéra)|Guerre et Paix]] » ?
 
-Quel artiste a reçu l'[[Ordre du Mérite pour la Patrie]] de la Fédération de Russie en 2008, illustrant son impact et sa contribution remarquable à la musique classique ? <!-- score: 4 -->
+Quelle soprano russe reçoit le [[Prix Polar Music]] en 2020 ?
 
-Quelle chanteuse a été la première soprano à chanter aux [[Jeux olympiques]] d'hiver de 2014 lors de la cérémonie d'ouverture à [[Sotchi]] ?
+Quelle soprano russe interprète l'[[hymne olympique]] lors de la cérémonie d'ouverture des [[Jeux olympiques d'hiver de 2014]] à [[Sotchi]] ?
 
 ###### Description
 

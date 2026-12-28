@@ -4,5 +4,7 @@ tags:
   - Années_1970
 date: 1972
 ---
-Question : En 1972, dans quel album de BD le lieutenant [[Blueberry traque]]-t-il l'escroc nommé [[Luckner]], qui recherche une mine d'or légendaire?
 
+###### Questions
+
+En 1972, dans quel album de BD le lieutenant [[Blueberry traque]]-t-il l'escroc nommé [[Luckner]], qui recherche une mine d'or légendaire?

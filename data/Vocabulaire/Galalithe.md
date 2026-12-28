@@ -14,6 +14,7 @@ indice_5 :
   - boutons
 indice_6 : 
   - début XXe siècle
+revue_claude: 2026-12-27
 ---
 
 ![Image de Galalithe](https://upload.wikimedia.org/wikipedia/commons/e/ed/White_casein_Australian_Royal_Airforce_pre-1953_buttons.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel matériau, inventé à la fin du [[19ème siècle]], est fabriqué à partir de [[caséine de lait]] et de [[formaldéhyde]] et a été remplacé par la [[bakélite]] ou le [[plexiglas]] ?
-
-Quel plastique, autrefois populaire pour la fabrication de boutons et d'articles de mode au début du [[20ème siècle]], est écologiquement respectueux car biodégradable ?
 
 ###### Description
 

@@ -41,11 +41,3 @@ Fondée sous le nom de [[Arausio]] par les Romains en 35 av. J.-C., elle est dev
 Un fait étonnant est qu'au XVIe siècle, [[Orange]] était la capitale de la Principauté d'[[Orange]], un État indépendant qui a donné son nom à la dynastie néerlandaise des [[Orange-Nassau]]. 
 
 En 1672, [[Louis XIV]], le Roi Soleil, annexe cette principauté à la France, mais elle reste symboliquement associée à la monarchie néerlandaise, créant ainsi une connexion unique entre la France et les Pays-Bas.
-
-###### Archives questions
-
-Quel mouvement politique a été à l'origine de la [[Révolution orange]], un ensemble de manifestations en [[Ukraine]] en 2004 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de la dynastie qui a été fondée en 1544 après la capture de la forteresse d'[[Orange]] en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel était le nom de la maison qui régnait sur les [[Provinces-Unies]] pendant le 17ème siècle et qui a inspiré un célèbre fruit ? <!-- cm003 remplacée 2026-11-23 -->

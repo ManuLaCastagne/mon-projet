@@ -14,17 +14,12 @@ indice_5 :
   - Medaille d'or
 indice_6 : 
   - Coupe du Monde
+revue_claude: 2026-12-27
 ---
 
 ![Image de Jaquelin](https://upload.wikimedia.org/wikipedia/commons/a/af/Edward_Jaquelin_Jr.jpg)
 
 ###### Questions
-
-Quel est le nom du pilote français, célèbre pour avoir participé à la [[Formule 1]] dans les années 1950, dont le prénom est [[André]] ?
-
-Quel est le patronyme de naissance du coureur automobile connu pour sa rivalité amicale avec [[Louis Rosier]] ?
-
-Quel est le nom de famille du sportif français reconnu pour son unique participation au [[Grand Prix de Monaco]] en [[1950]] ?
 
 ###### Description
 

@@ -20,6 +20,12 @@ indice_6 :
   - maréchal de France
 questions:
  - Quel militaire français, ayant contribué à la victoire de la Marne lors de la Grande Guerre a été fait maréchal à titre posthume en 1921?
+nationalite:
+  - "France"
+metier:
+  - "militaire"
+  - "officier"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Gallieni est une figure classique de la colonisation française et de la bataille de la Marne, avec une fréquence correcte mais des angles relativement limités."
 revue_claude: 2026-12-11
@@ -43,11 +49,3 @@ Il est surtout connu pour son rôle en tant que gouverneur général de [[Madaga
 Un fait étonnant concernant [[Joseph Gallieni]] est qu'il a joué un rôle crucial lors de la [[Première Guerre mondiale]], notamment dans la bataille de la [[Bataille de la Marne|Marne]] en 1914, où sa décision d'utiliser les taxis parisiens pour transporter des troupes renforts est créditée d'avoir aidé à arrêter l'avance allemande.
 
 En reconnaissance de ses contributions, [[Joseph Gallieni]] a été posthumément nommé maréchal de France en 1921, une distinction rarement accordée à titre posthume.
-
-###### Archives questions
-
-Quel officier militaire français a été nommé maréchal à titre posthume en [[1921]] pour son rôle crucial durant les premiers jours de la [[Première Guerre mondiale]], notamment lors de la [[bataille de la Marne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel militaire est connu pour avoir sécurisé la position française dans le [[Tonkin]] (France) après son arrivée à [[Hanoï]] en [[1893]] en tant qu'administrateur et pacificateur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel gouverneur général de [[Madagascar]] a instauré en [[1896]] des réformes administratives importantes pour moderniser la colonie française ? <!-- cm003 remplacée 2026-11-23 -->

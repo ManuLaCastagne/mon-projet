@@ -45,11 +45,3 @@ Elle évoque la douleur de l'attente et la nostalgie amoureuse, des thèmes réc
 Un fait étonnant à propos de cette chanson est qu'elle a été écrite à l'origine pour l’amoureux de l’époque de Barbara, le diplomate [[Paul Faber]], et demeure une de ses créations les plus reprises par divers artistes à travers le monde.
 
 En 2005, la chanson a même été réinterprétée par le célèbre chanteur [[Patrick Bruel]] dans son album "Des souvenirs... ensemble", montrant ainsi son intemporalité et sa popularité continue au fil des décennies.
-
-###### Archives questions
-
-Quel titre de [[Barbara]] a été interprété dans l'émission [[The Voice]] par [[Louise Combier]] en 2015, touchant profondément les téléspectateurs ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle célèbre chanson de [[Barbara]], sortie en 1964, évoque l'attente du retour d'un amant parti ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre de [[Barbara]], enregistrée en 1963, aborde la thématique du temps qui passe et de l'espoir du retour ? <!-- cm003 remplacée 2026-11-23 -->

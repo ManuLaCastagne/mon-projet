@@ -22,6 +22,7 @@ questions:
  - Dans les Evangiles, quel terme araméen désigne l'argent qui corrompt le monde ?
 culture_g_score: 47
 culture_g_justification: "Personnification chrétienne de l'avidité, Mammon apparaît ponctuellement dans la Bible, la littérature et l'iconographie morale."
+revue_claude: 2026-12-27
 ---
 ![Image de Mammon](https://upload.wikimedia.org/wikipedia/commons/6/61/Watts_%E2%80%93_Mammon.jpg)
 
@@ -29,9 +30,7 @@ culture_g_justification: "Personnification chrétienne de l'avidité, Mammon app
 
 Dans la Bible, quel démon symbolise souvent la richesse ou l'avidité et est mentionné dans l'Évangile selon [[Matthieu]] au chapitre 6, verset 24 ?
 
-Quel nom est donné à la personnification de la cupidité ou de l'amour de l'argent dans la littérature chrétienne, souvent associée à un démon, et qui a été popularisé au 12ème siècle ?
-
-Dans la [[Divine Comédie]] de [[Dante Alighieri]], quel démon est utilisé pour incarner l'avarice et est mentionné dans la deuxième partie de l'œuvre, le [[Purgatoire]] ?
+Quel nom personnifie, dans la littérature chrétienne, la cupidité et l'amour de l'argent ?
 
 ###### Description
 

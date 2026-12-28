@@ -18,16 +18,20 @@ indice_5:
   - Navratilova
 indice_6:
   - Reine de la terre battue
+nationalite:
+  - "États-Unis"
+metier:
+  - "joueuse de tennis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande championne de tennis, régulièrement citée pour ses titres du Grand Chelem, sa rivalité avec Navrátilová et ses records sur terre battue."
+revue_claude: 2026-12-26
 ---
 ![Image de Chris Evert](https://upload.wikimedia.org/wikipedia/commons/2/21/Chris_Evert.jpg)
 
 ###### Questions
 
 Quelle joueuse de tennis, née en [[Floride]], a été titrée à 18 reprises en Grand Chelem dont 7 fois à Roland-Garros ?
-
-Quel joueur de tennis a atteint la finale de l'[[US Open]] pendant 16 années consécutives de [[1971]] à [[1986]] ?
 
 Qui a remporté l'[[Open de France]] pour la première fois à l'âge de 19 ans en [[1974]], amorçant une série de sept victoires au total durant sa carrière ? <!-- score: 4 -->
 

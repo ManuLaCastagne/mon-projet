@@ -39,7 +39,3 @@ Quel film a été le deuxième long-métrage d'animation entièrement réalisé 
 [[1001 Pattes]] est un film d'animation produit par [[Pixar Animation Studios]] et sorti en 1998. Ce long-métrage, réalisé par [[John Lasseter]] et [[Andrew Stanton]], raconte l'histoire de [[Tilt]], une fourmi inventive qui cherche à sauver sa colonie de la tyrannie des criquets menés par le redoutable [[Hopper]]. 
 
 Le film a été un succès critique et commercial, rapportant environ 363 millions de dollars au box-office mondial. En plus de son impact économique, [[1001 Pattes]] a été acclamé pour son animation de pointe et a remporté une nomination aux Oscars pour la meilleure musique originale, composée par [[Randy Newman]].
-
-###### Archives questions
-
-Quel film d'animation de [[Pixar]] sorti en 1998 se concentre sur une fourmi nommée [[Tilt]] qui tente de sauver sa colonie des [[sauterelles]] menaçantes ? <!-- cm003 remplacée 2026-11-23 -->

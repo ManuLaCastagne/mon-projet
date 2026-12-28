@@ -21,14 +21,13 @@ indice_6 :
   - Coupe du Monde 1962
 culture_g_score: 80
 culture_g_justification: "Seul gardien Ballon d’or et légende du football, souvent utilisé comme repère dans les quiz sportifs internationaux."
+revue_claude: 2026-12-26
 ---
 ![Image de Lev Yachin](https://upload.wikimedia.org/wikipedia/commons/0/09/Igor_Netto_and_Lev_Yashin_1961.jpg)
 
 ###### Questions
 
-Quel gardien de but, surnommé l'« [[Araignée Noire]] », a été le seul à recevoir le [[Ballon d'or]] en 1963 ?
-
-Quel joueur de [[Football]] des [[Soviets]] a été sélectionné pour le [[FIFA 100]], une liste des 125 meilleurs joueurs vivants, établie par [[Pelé]] en 2004 ?
+Quel gardien de but, surnommé l'« Araignée noire », est le seul à son poste à recevoir le [[Ballon d'or]], en 1963 ?
 
 Quel gardien légendaire a arrêté plus de 150 penalties durant sa carrière et a défendu les buts pour le [[Dynamo Moscou]] entre 1950 et 1970 ?
 

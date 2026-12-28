@@ -22,6 +22,7 @@ questions:
  - Quelle couche de l'atmosphère siège de la majorité des phénomènes météorologiques est la plus proche de la Terre ?
 culture_g_score: 80
 culture_g_justification: "Couche atmosphérique fondamentale, très rentable pour les questions de météorologie, de climat, d'aviation et de structure de l'atmosphère."
+revue_claude: 2026-12-27
 ---
 ![Image de Troposphère](https://upload.wikimedia.org/wikipedia/commons/3/35/Troposphere_CIMG1853.JPG)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Couche atmosphérique fondamentale, très rentable pou
 Quel est le nom de la couche de l'atmosphère terrestre où se produisent la plupart des phénomènes météorologiques et où volent les avions commerciaux ?
 
 Quelle partie de l'atmosphère terrestre, située juste au-dessus de la [[surface de la Terre]], contient environ 75 % de sa masse totale d'air ?
-
-Quelle couche de l'atmosphère terrestre a été observée pour la première fois en [[1902]] et est connue pour sa diminution de température avec l'altitude ?
 
 ###### Description
 

@@ -5,5 +5,5 @@ culture_g_justification: "Spécialité catalane assez connue des amateurs de gas
 
 ###### Questions 
 
-Quel ragoût catalan de poissons a un nom désignant également un drame lyrique ?
+Quel ragoût de poissons originaire de [[Catalogne]] a un nom désignant également un drame lyrique ?
 

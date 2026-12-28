@@ -20,18 +20,24 @@ indice_6 :
   - glisse
 questions:
  - En 1988, quelle ancienne championne de planche à voile, également mannequin, crée sa 1re ligne de maillots de bain?
+nationalite:
+  - "France"
+metier:
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Championne de funboard et personnalité médiatique, Jenna de Rosnay reste une connaissance spécialisée et rarement prioritaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Jenna de Rosnay]()
 
 ###### Questions
 
-Quelle personnalité française, née en 1963, est devenue championne du monde de funboard en 1984, en marquant l'histoire de ce sport extrême ?
+Quelle championne de planche à voile est née en 1963 à Laguna Beach, en Californie ?
 
-En 1991, qui a été la [[première femme]] à réussir une traversée de l'Atlantique sur une planche à voile, illustrant ainsi son talent dans le monde du windsurf ? <!-- score: 4 -->
+Quelle véliplanchiste a établi en 1984 le record du monde de vitesse féminine, à 27,09 nœuds ?
 
-Quelle athlète, autrefois mannequin, a été liée à l'univers de la mode tout en dominant le monde du windsurf au cours des années 1980 et 1990 ?
+Quelle championne de planche à voile, également mannequin, a donné son nom à une ligne de maillots de bain ?
 
 ###### Description
 

@@ -23,15 +23,16 @@ indice_6 :
   - Pays-Bas
 culture_g_score: 96
 culture_g_justification: "La Ronde de Nuit est un chef-d’œuvre universel de Rembrandt, fréquemment interrogé par son auteur, son musée, sa composition et son histoire."
+revue_claude: 2026-12-23
 ---
 ![[Pasted image 20261126180602.png]]
 ###### Questions
 
-Quel tableau célèbre peint par [[Rembrandt]] en 1642 est connu pour son utilisation innovante de la lumière et de l'obscurité?
+Quel portrait de groupe, peint par [[Rembrandt]] en 1642 et commandé par [[Frans Banning Cocq]], est conservé au [[Rijksmuseum Amsterdam|Rijksmuseum]] ?
 
-Quelle œuvre exposée au [[Rijksmuseum]] à [[Amsterdam]] a été redécouverte lors d'une restauration en 1947, révélant qu'elle représentait une scène de jour plutôt que de nuit? <!-- score: 4 -->
+Quel tableau de [[Rembrandt]], assombri par un apprêt au bitume, retrouve lors d'une restauration en 1947 l'aspect que lui connaissaient ses contemporains, celui d'une scène de jour ?
 
-Quel chef-d'œuvre de [[Rembrandt]] a été coupé sur ses bords en 1715 pour s'adapter à un nouvel emplacement dans la [[Salle des Gardes]] de l'[[Hôtel de Ville d'Amsterdam]]?
+Quel tableau de [[Rembrandt]] est réduit en 1715 ou peu après, perdant entre autres deux soldats et une partie d'un pont ?
 
 ###### Description
 

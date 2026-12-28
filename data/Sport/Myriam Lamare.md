@@ -20,6 +20,11 @@ indice_6 :
   - Jeux Olympiques
 questions:
  - En 2004, quelle boxeuse française est la première à être championne du monde ?
+nationalite:
+  - "France"
+metier:
+  - "boxeuse"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Pionnière importante de la boxe féminine française, mais très peu présente dans les quiz généralistes."
 ---

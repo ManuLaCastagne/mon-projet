@@ -17,6 +17,7 @@ questions:
  - Quel petit singe d'Amérique tropicale, voisin du tamarin…
 culture_g_score: 44
 culture_g_justification: "Petit primate reconnaissable et présent dans quelques questions animalières, mais assez peu central."
+revue_claude: 2026-12-27
 ---
 ![Image de Ouistiti](https://upload.wikimedia.org/wikipedia/commons/9/9d/Callithrix_penicillata_-_Maroparque_02.jpg)
 
@@ -24,9 +25,9 @@ culture_g_justification: "Petit primate reconnaissable et présent dans quelques
 
 Quel petit [[Primates|primate]] sud-américain, souvent utilisé dans des recherches sur le comportement, est connu pour sa touffe de poils autour des oreilles?
 
-Quel animal, dont le nom est souvent utilisé dans une expression française pour demander de sourire lors d'une photo, a connu en [[2009]] un regain de popularité grâce à Internet?
+Quel petit singe donne son nom au mot que l'on prononce pour sourire sur une photo ?
 
-Quel animal très sociable, avec de petites dimensions pouvant peser entre 100 et 750 grammes, est souvent vu dans les forêts tropicales de [[l'Amazonie]]?
+Quels petits singes, dont les espèces atlantiques sont endémiques du Brésil, pèsent adultes entre 120 et 400 grammes ?
 
 ###### Description
 

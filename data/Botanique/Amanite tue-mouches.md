@@ -30,7 +30,3 @@ Quel champignon toxique se reconnaît à son chapeau rouge vif ponctué de floco
 Originaire de l'hémisphère nord, ce champignon est reconnaissable par son chapeau rouge vif parsemé de verrues blanches, souvent visible en automne au pied des bouleaux et des pins. 
 
 Bien qu'il soit toxique pour l'homme, l'[[Amanite tue-mouches]] a été utilisé par le passé comme insecticide et, dans certaines cultures, pour ses propriétés hallucinogènes et spirituelles, alors qu'en langage des fleurs, il symbolise le mystère et l'enchantement.
-
-###### Archives questions
-
-Quelle amanite toxique est identifiable à son chapeau identifiable à son chapeau rouge vif ponctué de flocons blancs ? <!-- cm003 remplacée 2026-11-23 -->

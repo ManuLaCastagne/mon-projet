@@ -18,13 +18,16 @@ indice_5 :
   - Drame français
 indice_6 : 
   - Banlieue parisienne
+realisateur:
+  - "[[Abdellatif Kechiche]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Film césarisé d'Abdellatif Kechiche, très utile pour le cinéma français, Marivaux, la banlieue et Sara Forestier."
 revue_claude: 2026-12-08
 ---
-![Image de L'Esquive'](https://upload.wikimedia.org/wikipedia/commons/e/ed/Sara_Forestier_2011_c.jpg)
-<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/bd/Manuel_de_la_boxe_fran%C3%A7aise_et_anglaise_-_m%C3%A9hode_Leboucher_%28IA_b22486197%29.pdf -->
-
+![[Pasted image 20261228161522.png]]
 ###### Questions
 
 Quel film d'[[Abdellatif Kechiche]] reçoit le [[César du meilleur film]] en 2005 ?
@@ -42,9 +45,3 @@ Ce film a remporté le prestigieux [[César du meilleur film]] en 2005, année o
 Un fait étonnant à propos de [[L'Esquive]] est que malgré un budget modeste et une distribution composée en grande partie de jeunes acteurs peu connus, il a réussi à s'imposer face à des productions bien plus coûteuses lors des cérémonies de remise de prix.
 
 Le rôle principal est interprété par [[Sara Forestier]] qui a également remporté le [[César du meilleur espoir féminin]] pour sa performance remarquable.
-
-###### Archives questions
-
-Quel film a remporté le [[César du meilleur film]] en [[2005]], battant notamment "[[Un long dimanche de fiançailles]]" et "[[Les Choristes]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage réalisé par [[Abdellatif Kechiche]] met en scène des adolescents de banlieue cherchant à monter une pièce de [[Marivaux]] en [[2003]] ? <!-- cm003 remplacée 2026-11-23 -->

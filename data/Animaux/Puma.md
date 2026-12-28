@@ -17,16 +17,13 @@ questions:
  - Mammifère carnivore, je suis qualifié de concolor dans mon nom scientifique.  Animal puissant pouvant atteindre 2 m de long avec la queue...
 culture_g_score: 68
 culture_g_justification: "Félin américain bien connu, permettant des questions sur la géographie, les adaptations, les records et les appellations zoologiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Puma](https://upload.wikimedia.org/wikipedia/commons/8/82/Puma_%28Puma_concolor%29_-_20191228.jpg)
 
 ###### Questions
 
-Quel animal est aussi connu sous le nom de « lion des montagnes » et est l'un des félins les plus largement répandus en [[Amérique du Nord]] ?
-
-Quel grand félin a établi un record en sautant sur une distance horizontale de 12 mètres lors d'une expérience en [[1960]] ?
-
-Quel carnivore a été désigné comme animal officiel du département américain des parcs nationaux et de la faune sauvage en [[2017]] ?
+Quel animal est aussi connu sous le nom de « lion des montagnes » et est l'un des [[Félins|félins]] les plus largement répandus en [[Amérique du Nord]] ?
 
 ###### Description
 

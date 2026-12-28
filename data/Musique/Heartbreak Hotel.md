@@ -45,7 +45,3 @@ Quel single d'[[Elvis Presley]], sorti le 27 janvier 1956, avait pour face B ''[
 Un fait étonnant est que [[Heartbreak Hotel]] fut le premier single d'Elvis à se vendre à plus d'un million d'exemplaires, un exploit monumental à cette époque. 
 
 Présentant un style innovant pour son temps, la chanson a marqué l'histoire de la musique en atteignant rapidement les sommets des charts aux États-Unis, faisant d'Elvis un nom connu de tous.
-
-###### Archives questions
-
-Quel titre d'[[Elvis Presley]], sorti en 1956, a été désigné comme la première chanson rock 'n' roll à figurer en tête des ventes selon le magazine [[Billboard]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -18,8 +18,14 @@ indice_5:
   - Guadeloupe
 indice_6:
   - Championnats du monde
+nationalite:
+  - "France"
+metier:
+  - "athlète"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Son record d'Europe du 100 mètres et son titre continental en font une référence régulière de l'athlétisme français."
+revue_claude: 2026-12-27
 ---
 ![Image de Christine Arron](https://upload.wikimedia.org/wikipedia/commons/4/41/Osaka07_D2M_Christine_Arron.jpg)
 
@@ -28,8 +34,6 @@ culture_g_justification: "Son record d'Europe du 100 mètres et son titre contin
 En 1998, à [[Budapest]], quelle athlète française devient championne d'Europe du [[100 mètres]] ?
 
 Quel athlète française a battu le record d'Europe du 100 mètres avec un temps de 10,73 secondes en [[1998]] ?
-
-Qui est devenue la femme la plus rapide du monde à l'âge de 24 ans lors des championnats d'Europe d'[[athlétisme]] à [[Budapest]] en [[1998]] ?
 
 Quelle sportive détient le record d'Europe du 100 mètres depuis [[1998]], un record qui tient toujours en [[2023]] ? <!-- score: 4 -->
 

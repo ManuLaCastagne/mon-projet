@@ -7,21 +7,28 @@ tags:
 debut: 1760
 fin: 1794
 indice_1 : 
-  - Révolution française
-indice_2 : 
   - journaliste et pamphlétaire
+indice_2 : 
+  - personnalité des Jacobins
 indice_3 : 
   - ami de Danton
 indice_4 : 
-  - personnalité des Jacobins
+  - Révolution française
 indice_5 : 
   - guillotiné en 1794
 indice_6 : 
   - Discours de la Lanterne aux Parisiens
 questions:
  - Je m'éloigne ensuite de Robespierre et de sa politique de terreur.  Exposant mes idées dans le journal "Le Vieux Cordelier", je suis jugé avec Danton puis exécuté, comme beaucoup à cette époque, en 1794.
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "révolutionnaire"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Acteur de la Révolution française relié à la prise de la Bastille, au journalisme, à Danton et à la Terreur."
+revue_claude: 2026-12-25
 ---
 ![Image de Camille Desmoulins](https://upload.wikimedia.org/wikipedia/commons/3/35/Camille_Desmoulins-1.jpg)
 

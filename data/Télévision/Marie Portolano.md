@@ -19,6 +19,11 @@ indice_5 :
   - ex-chroniqueuse Touche pas à mon sport
 indice_6 : 
   - documentaire Je ne suis pas une salope
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Journaliste et animatrice contemporaine relativement connue, mais encore peu installée comme référence récurrente de culture générale."
 ---

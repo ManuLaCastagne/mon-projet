@@ -23,6 +23,12 @@ indice_6 :
   - université de Pau
 questions:
  - Quel romancier d'origine sénégalaise est devenu le 1er auteur français à recevoir le prestigieux Booker Prize International ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "spécialiste de la littérature"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Écrivain contemporain important sur la mémoire des tirailleurs sénégalais, mais encore peu installé dans les quiz généralistes."
 revue_claude: 2026-12-21
@@ -46,14 +52,6 @@ En 2018, il a remporté le prestigieux [[Prix Goncourt des lycéens]] pour son r
 En 2021, la traduction anglaise de « Frère d'âme », At Night All Blood Is Black, lui vaut l'[[International Booker Prize]]. 
 
 Agrégé de lettres modernes, spécialiste de la littérature du XVIIIe siècle, il enseigne à l'université de [[Pau]] et des [[Pays de l'Adour]].
-
-###### Archives questions
-
-En quelle année l'auteur [[David Diop]] a-t-il remporté le prestigieux [[Booker Prize International]] avec son livre "[[Frère d'âme]]"? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel prix littéraire du [[continent africain]] a été décerné à [[David Diop]] en 2019 pour son œuvre "[[Frère d'âme]]"? <!-- cm034 corrigée 2026-11-25 -->
-
-Dans quel pays est né l'écrivain [[David Diop]], lauréat du [[Prix Goncourt des lycéens]] en 2018 pour "[[Frère d'âme]]"? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

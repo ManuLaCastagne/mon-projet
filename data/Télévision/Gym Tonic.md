@@ -20,6 +20,9 @@ indice_6 :
   - Toutouyoutou
 questions:
  - Quelle émission était présentée par un duo de danseuses prénommées Véronique et Davina ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Émission culte des années 1980, facilement interrogée via Véronique et Davina, le fitness télévisé et son générique célèbre."
 revue_claude: 2026-12-10
@@ -41,9 +44,3 @@ Les téléspectateurs étaient invités chaque dimanche matin à suivre des séa
 Un fait étonnant est qu'un épisode de "Gym Tonic" a attiré plus de 12 millions de téléspectateurs, un record d'audience phénoménal pour une émission de fitness en France à cette époque. 
 
 [[Davina Delor]], qui a co-animé l'émission, s'est ensuite tournée vers le [[Bouddhisme]] et est devenue nonne, un parcours de vie peu commun pour une personnalité médiatique.
-
-###### Archives questions
-
-Quel programme télévisé est souvent associé à la chanson "[[Everybody's Talkin']]" de [[Harry Nilsson]] grâce à son générique emblématique ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel programme de fitness télévisé a été animé par [[Véronique et Davina]] et est devenu culte dans les années 1980 en France ? <!-- cm003 remplacée 2026-11-23 -->

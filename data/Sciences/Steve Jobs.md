@@ -18,6 +18,11 @@ indice_5 :
   - NeXT
 indice_6 : 
   - iPod
+nationalite:
+  - "États-Unis"
+metier:
+  - "entrepreneur"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Entrepreneur mondialement célèbre, associé à Apple, Pixar, l’informatique, le design et la culture technologique contemporaine."
 revue_claude: 2026-12-14
@@ -41,11 +46,3 @@ En 1976, il crée [[Apple]] avec [[Steve Wozniak]] dans le garage de ses parents
 Fait intriguant, en 1986, [[Steve Jobs]] a racheté la division d'infographie de [[Lucasfilm]], renommée par la suite [[Pixar]], qui deviendra un leader dans le domaine de l'animation avec des succès tels que "Toy Story".  
 
 En 2007, lors d'une conférence de presse, [[Steve Jobs]] a annoncé l'[[iPhone]], un appareil qui combinait un téléphone, un iPod et un navigateur internet, changeant à jamais notre façon de communiquer et d'accéder à l'information.
-
-###### Archives questions
-
-Quel célèbre entrepreneur a cofondé [[Apple]] en [[1976]] et a révolutionné l'industrie technologique avec des produits comme le [[iPhone]] et le [[Macintosh]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pionnier de l'informatique a cofondé [[Pixar]] en [[1986]], transformant une société de production d'animation en un studio à succès avec des films tels que [[Toy Story]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-En [[1985]], quel visionnaire de la technologie a été évincé de la société qu'il avait fondée avant d'y retourner en [[1997]] pour relancer son succès ? <!-- cm003 remplacée 2026-11-23 -->

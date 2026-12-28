@@ -20,8 +20,14 @@ indice_6 :
   - Afrique
 questions:
  - Découvrant la moto trial et m'engageant dans la compétition dès 73, j'ai été le premier pilote à remporter le Paris-Dakar...
+nationalite:
+  - "France"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure historique du Paris-Dakar, exploitable via ses victoires en moto et en auto ainsi que sa direction du rallye."
+revue_claude: 2026-12-27
 ---
 ![Image de Hubert Auriol](https://upload.wikimedia.org/wikipedia/commons/2/2d/Festival_automobile_international_2012_-_Photocall_-_Hubert_Auriol_-_010.jpg)
 
@@ -30,8 +36,6 @@ culture_g_justification: "Figure historique du Paris-Dakar, exploitable via ses 
 Quel pilote de rallye-raid français fut le premier à remporter le [[Paris-Dakar]] à la fois en moto (1981 et 1983) et en auto (1992) ?
 
 Quel aventurier est connu pour avoir été directeur du [[Rallye Dakar]] de 1995 à 2004, après une carrière de pilote marquée par des victoires emblématiques ?
-
-Quel compétiteur légendaire a participé à sa première édition du [[Dakar]] en 1979 et a laissé une empreinte indélébile sur l'épreuve jusqu'à son dernier rôle officiel en 2012 ?
 
 ###### Description
 

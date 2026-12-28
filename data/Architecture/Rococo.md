@@ -25,12 +25,13 @@ questions:
  - Architecture.  Quel mot dérivé de "rocaille" désigne le style en vogue au 18e  inspiré en partie du [[baroque]] italien ?
 culture_g_score: 80
 culture_g_justification: "Style artistique classique des quiz, reliant histoire de l'art, architecture, XVIIIe siècle, monarchie française et culture européenne."
+revue_claude: 2026-12-27
 ---
 ![Image de Rococo](https://upload.wikimedia.org/wikipedia/commons/7/70/Rococo_Mirror_%28PSF%29.png)
 
 ###### Questions
 
-Quel style architectural flamboyant, originaire du début du XVIIIe siècle, notamment dans la période de 1730 à 1760, est caractérisé par son élégance ornementale et ses motifs asymétriques, bardé de dorures et de volutes ?
+Quel style ornemental du XVIIIe siècle se caractérise par ses motifs asymétriques, ses volutes et ses dorures ?
 
 Quel mouvement artistique et architectural, né sous le règne de [[Louis XV]], s'est diffusé à travers l'Europe, influençant des maîtres de la construction tels que [[Balthasar Neumann]] avec ses œuvres comme la [[Résidence de Wurtzbourg]] ?
 

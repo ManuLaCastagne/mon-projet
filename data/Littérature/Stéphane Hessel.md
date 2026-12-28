@@ -18,6 +18,12 @@ indice_5:
   - Nations unies
 indice_6:
   - Indignez-vous !
+nationalite:
+  - "Allemagne"
+metier:
+  - "diplomate"
+  - "résistant"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure médiatique liée à la Résistance, à la diplomatie et à Indignez-vous !, mais moins centrale comme référence littéraire."
 creation: cm033

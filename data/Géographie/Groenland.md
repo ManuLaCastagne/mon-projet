@@ -24,19 +24,23 @@ indice_6 :
   - cercle arctique
 questions:
  - Quelle grande île, située au nord-est du Canada, porte un nom issu du vieux norrois signifiant le pays vert?
+pays:
+  - "royaume de Danemark"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Territoire très rentable à connaître pour sa géographie polaire, son statut politique, sa calotte glaciaire et son rattachement au Danemark."
+revue_claude: 2026-12-28
 ---
 ![Image de Groenland](https://upload.wikimedia.org/wikipedia/commons/6/64/Kalaallit_Nunaat_low_arctic_tundra_map.svg)
 
 ![[Carte_Groenland.png]]
 ###### Questions
 
-Quel territoire, le plus grand en superficie appartenant au [[Danemark]], a acquis son autonomie en 1979 tout en restant sous la souveraineté du royaume danois ? 
+Quel territoire danois obtient en 1979 son autonomie interne, approuvée par référendum le 17 janvier ?
 
-Quel lieu, qui est la plus grande île du monde, couvre environ 2 166 086 km² et est situé entre l'[[Océan Atlantique]] et l'[[Océan Arctique]] ?
+Quelle terre, située entre l'[[océan Atlantique]] et l'[[océan Arctique]], est la plus grande île du monde ?
 
-Quel territoire possède la calotte glaciaire qui représente environ 80 % de sa surface, la deuxième plus grande au monde après celle de l'[[Antarctique]] ?
+Quelle île est recouverte sur environ 80 % de sa surface par un inlandsis, le deuxième du monde après celui de l'[[Antarctique]] ?
 
 ###### Description
 

@@ -7,21 +7,22 @@ tags:
 debut: 1804
 fin: 1893
 indice_1 : 
-  - abolition de l'esclavage
-indice_2 : 
   - homme politique français
-indice_3 : 
-  - décret du 27 avril 1848
-indice_4 : 
-  - Guadeloupe et Martinique
-indice_5 : 
-  - Ministre de la Marine
-indice_6 : 
+indice_2 : 
   - humanitaire et écrivain
+indice_3 : 
+  - Guadeloupe et Martinique
+indice_4 : 
+  - Ministre de la Marine
+indice_5 : 
+  - abolition de l'esclavage
+indice_6 : 
+  - décret du 27 avril 1848
 questions:
  - A quel homme politique, fils d'un fabricant de faïence alsacien, doit-on l'émancipation des esclaves des colonies françaises au XIXe ?
 culture_g_score: 73
 culture_g_justification: "Repère important de l’abolition de l’esclavage en France, souvent interrogé avec 1848, les colonies et la Seconde République."
+revue_claude: 2026-12-25
 ---
 
 ![Image de Victor Schoelcher](https://upload.wikimedia.org/wikipedia/commons/1/14/Cayenne_Victor_Schoelcher_statue_by_Louis-Ernest_Barrias.jpg)
@@ -32,7 +33,7 @@ Quel homme politique et abolitionniste français a joué un rôle majeur dans l'
 
 Quel député de [[la Martinique]] et de [[la Guadeloupe]] était célèbre pour son action en faveur de la fin de l'esclavage au XIXe siècle ?
 
-Qui a signé le décret abolissant l'esclavage dans les colonies françaises le 27 avril [[1848]] ? <!-- score: 1 -->
+Quel sous-secrétaire d'État à la Marine prépare le décret d'abolition de l'esclavage dans les colonies françaises du 27 avril [[1848]] ?
 
 ###### Description
 

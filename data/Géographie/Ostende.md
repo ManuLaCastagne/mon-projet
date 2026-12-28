@@ -24,6 +24,9 @@ indice_6 :
   - casino
 questions:
  - Quelle station balnéaire et principal port de pêche de Belgique porte un nom d'origine flamande signifiant la fin de l'Est?
+pays:
+  - "Belgique"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Station balnéaire belge connue pour son port et son casino, mais dont les usages en quiz restent surtout locaux ou touristiques."
 revue_claude: 2026-11-25
@@ -48,11 +51,3 @@ Connue pour sa riche histoire maritime, elle abrite le [[Vaisseau Mercator]], un
 Un fait surprenant à propos d'Ostende est qu'elle a été la résidence préférée du roi [[Léopold II]] de Belgique, qui y a fait construire de nombreuses infrastructures à la fin du XIXe siècle, dont certaines existent toujours aujourd'hui.
 
 Par ailleurs, Ostende détient le record de l'ascenseur extérieur le plus haut d'Europe, mesurant près de 90 mètres, installé à la [[Tour des Thermes]].
-
-###### Archives questions
-
-Quelle ville côtière belge a accueilli le départ de la célèbre course de cyclisme [[Bruxelles-Ostende]] en 1980 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville belge se trouve le [[Casino d'Ostende]], emblématique depuis son ouverture en 1953 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville se trouve le seul port de pêche belge avec une flotte active depuis le XVIIe siècle, situé sur la côte de [[la mer du Nord]] ? <!-- cm003 remplacée 2026-11-23 -->

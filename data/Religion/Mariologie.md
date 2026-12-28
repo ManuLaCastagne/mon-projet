@@ -22,12 +22,13 @@ questions:
  - Quel nom porte la théologie consacrée à la Vierge Marie ?
 culture_g_score: 31
 culture_g_justification: "Terme théologique précis, utile surtout pour les questions spécialisées sur les dogmes et le culte marial catholique."
+revue_claude: 2026-12-27
 ---
 ![Image de Mariologie](https://upload.wikimedia.org/wikipedia/commons/b/b5/De-Mariologie.ogg)
 
 ###### Questions
 
-Quel domaine théologique, officiellement reconnu par l’[[Église catholique]] lors du Concile d'Éphèse en [[431]], est consacré à l'étude de la place et du rôle de [[Marie]] dans le plan divin ? <!-- score: 6 -->
+Quel domaine de la théologie étudie la place de Marie, que le concile d'Éphèse proclama Mère de Dieu en 431 ?
 
 Quelle branche spécialisée de la théologie a été consolidée par l'encyclique mariale [[Ad Caeli Reginam]] publiée par le [[Pape Pie XII]] en [[1954]] ? 
 

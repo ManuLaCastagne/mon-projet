@@ -5,6 +5,11 @@ tags:
   - Canada
   - Nobel
 date: 2013
+nationalite:
+  - "Canada"
+identite: a_verifier
 ---
-Question : 2013. Femme de lettres canadienne ayant reçu le [[Prix Nobel de littérature]] ?
 
+###### Questions
+
+2013. Femme de lettres canadienne ayant reçu le [[Prix Nobel de littérature]] ?

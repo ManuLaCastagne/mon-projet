@@ -20,6 +20,12 @@ indice_5 :
   - sorcière dans Stardust
 indice_6 : 
   - Le Mystère de l'Étoile
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice américaine très connue grâce à Scarface, Batman Returns et plusieurs nominations aux Oscars, sans être une référence absolument incontournable."
 revue_claude: 2026-11-24
@@ -43,11 +49,3 @@ Elle a été nommée trois fois aux [[Oscars]], notamment pour son rôle dans "[
 Fait peu connu, [[Michelle Pfeiffer]] a interprété toutes ses chansons elle-même dans le film musical "[[Susie et les Baker Boys]]" de 1989, ce qui lui a valu une nomination aux [[Golden Globes]]. 
 
 En 1993, elle a été couronnée "Femme la plus belle du monde" par le magazine [[People]], une reconnaissance qui souligne son mélange unique de talent et de beauté intemporelle.
-
-###### Archives questions
-
-Dans quel film de 1983, [[Michelle Pfeiffer]] joue-t-elle aux côtés d'[[Al Pacino]] dans le rôle d'[[Elvira Hancock]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel rôle emblématique de [[Selina Kyle]] / [[Catwoman]] a été interprété par [[Michelle Pfeiffer]] dans le film [[Batman Returns]] en 1992 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle adaptation cinématographique de [[The Witches of Eastwick]] de 1987, [[Michelle Pfeiffer]] partage-t-elle l'affiche avec [[Jack Nicholson]], [[Cher]] et [[Susan Sarandon]] ? <!-- cm003 remplacée 2026-11-23 -->

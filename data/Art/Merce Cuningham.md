@@ -24,6 +24,7 @@ questions:
   - Quel danseur et chorégraphe américain disparu en 2009 a initié un mouvement ouvrant la voie aux chorégraphes post-modernes ?
 culture_g_score: 56
 culture_g_justification: "Cunningham est central pour la danse contemporaine et ses collaborations avec Cage, mais demeure relativement spécialisé dans les quiz généralistes."
+revue_claude: 2026-12-23
 ---
 ![Image de Merce Cuningham](https://upload.wikimedia.org/wikipedia/commons/c/ce/Catalogue_of_the_University_of_North_Carolina_at_Chapel_Hill_%281920-1921%29_%28IA_catalogueofunive186univ%29.pdf)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Cunningham est central pour la danse contemporaine et 
 
 Quel chorégraphe américain, connu pour avoir collaboré avec le compositeur [[John Cage]], a fondé la [[Merce Cunningham Dance Company]] en 1953 ?
 
-Quel créateur de la pièce révolutionnaire "[[Suite by Chance]]" en 1953 a utilisé des méthodes aléatoires inspirées du [[I Ching]] pour composer ses chorégraphies ? <!-- score: 2 -->
+Quel chorégraphe tire au hasard des éléments du corps et des directions dès 1953, dans « Untitled Solo » ?
 
-Quel chorégraphe a introduit l'idée d'indépendance entre les mouvements de la danse et la musique, établissant une coopération avec le plasticien [[Robert Rauschenberg]] dès 1954 ?
+Quel chorégraphe américain, collaborateur de [[Robert Rauschenberg]] et de [[Jasper Johns]], découple la danse de la musique ?
 
 ###### Description
 

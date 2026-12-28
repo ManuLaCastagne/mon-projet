@@ -38,11 +38,3 @@ L'une des caractéristiques étonnantes de certaines espèces, comme l'[[Ours po
 Les huit espèces existantes, y compris l'[[Ours brun]] et l'[[Ours noir d'Amérique]], se distinguent par des adaptations uniques à leurs environnements locaux, allant de la taille de leur corps à la couleur de leur fourrure.
 
 Un fait remarquable sur les [[Ours polaires]] est qu'ils ne sont pas vraiment de couleur blanche ; leur fourrure est en fait translucide, et leur peau est noire, ce qui leur permet de mieux absorber la chaleur.
-
-###### Archives questions
-
-Quel animal a vu son premier numéro de la peluche emblématique [[Teddy Bear]] être créé par [[Morris Michtom]] en [[1902]] après une caricature dans le [[Washington Post]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal a inspiré le nom donné à la célèbre formation géologique des [[Bear Ears]] en [[Utah]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal est associé aux constellations de la [[Grande Ourse]] et de la [[Petite Ourse]], visibles dans l'hémisphère nord ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,6 +22,11 @@ indice_6 :
   - L'Académie française
 questions:
  - En 1957, dans quel roman, 2e tome des "Souvenirs d'enfance", Marcel Pagnol évoque-t-il le château de La Buzine?
+auteur:
+  - "[[Marcel Pagnol]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Classique très identifiable de Marcel Pagnol, régulièrement associé à l’autobiographie, à la Provence et aux adaptations cinématographiques."
 ---

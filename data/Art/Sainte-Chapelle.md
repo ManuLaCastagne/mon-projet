@@ -23,6 +23,9 @@ indice_6 :
   - située sur l'île de la Cité
 questions:
  - A Paris, quel sanctuaire, construit pour abriter les reliques de la couronne d'épines du Christ est célèbre pour les vitraux de sa chapelle haute?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "La Sainte-Chapelle est un monument parisien incontournable, croisant architecture gothique, Louis IX, reliques, vitraux et patrimoine français."
 revue_claude: 2026-12-05
@@ -44,22 +47,6 @@ Chef-d'œuvre du gothique rayonnant, elle a été conçue pour abriter les préc
 Un fait étonnant est que plus des deux tiers de ses murs sont constitués de vitraux, qui couvrent une surface impressionnante de 618 mètres carrés, ce qui en fait l'une des plus exceptionnelles collections de vitraux du [[XIIIe siècle]]. 
 
 Les fenêtres, qui représentent 1 113 scènes bibliques, ont survécu à des révolutions, incendies et guerres, restant une œuvre d'art incroyablement préservée à travers les âges.
-
-###### Archives questions
-
-Quelle chapelle située à [[Paris]], construite en 1248 au sein du [[Palais de la Cité]], est célèbre pour ses remarquables vitraux qui constituent l'un des exemples les plus représentatifs de l'art gothique rayonnant ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chapelle, ayant subi une restauration supervisée par [[Eugène Viollet-le-Duc]] au XIXe siècle, est souvent admirée pour la somptuosité de ses vitraux qui couvrent environ 618 mètres carrés de surface ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument historique, commandé par le roi [[Louis IX]] pour abriter les reliques de la [[Passion du Christ]], est connu pour avoir été édifié en un temps record de sept ans au XIIIe siècle ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle chapelle gothique située sur l'Île de la Cité à [[Paris]], édifiée en 1248, est célèbre pour ses vitraux exceptionnels représentant des scènes bibliques? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle construction ordonnée par le roi [[Louis IX]] pour abriter des reliques chrétiennes telles que la [[Couronne d'épines]] fut achevée au milieu du XIIIe siècle? <!-- cm003 archivée 2026-11-23 -->
-
-Quel monument architectural est un exemple parfait de l'architecture rayonnante caractéristique de la période gothique, construit pour conserver les reliques de la [[Passion du Christ]]? <!-- cm003 archivée 2026-11-23 -->
-
-Quel édifice gothique de l'[[île de la Cité]], consacré en 1248, a été bâti pour abriter la [[Couronne d'épines]] ? <!-- fusion 2026-12-22 : reprise de « Sainte-Chapelle », doublon -->
 
 ###### Archives description
 

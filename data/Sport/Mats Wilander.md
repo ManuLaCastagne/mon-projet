@@ -20,6 +20,11 @@ indice_6 :
   - Numéro 1 mondial
 questions:
  - En 1982, quel tennisman suédois, âgé de 17 ans...
+nationalite:
+  - "Suède"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Champion suédois classique du tennis, utile pour Roland-Garros, 1988 et les surfaces, mais moins incontournable que les légendes absolues."
 ---

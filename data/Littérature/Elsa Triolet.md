@@ -22,6 +22,13 @@ indice_6 :
   - Membre du groupe de la Résistance française
 questions:
  - Qui est cette femme de lettres, prix Goncourt en 1944 à propos de laquelle Louis Aragon écrivait que ses yeux rendaient "jaloux le ciel d'après la pluie" ?
+nationalite:
+  - "Russie"
+  - "France"
+metier:
+  - "romancière"
+  - "écrivaine"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Écrivaine liée à Aragon, au Goncourt et à la Résistance, offrant plusieurs repères franco-russes malgré une notoriété modérée."
 revue_claude: 2026-12-20
@@ -45,9 +52,3 @@ Elle est surtout reconnue pour avoir été la [[première femme]] à recevoir le
 Fait étonnant, elle a également été l'une des muses de l'artiste [[Marc Chagall]], qui a étudié avec son frère [[Yvan Kagan]], peignant des œuvres inspirées par la famille Kagan. 
 
 En 1928, elle a épousé le poète [[Louis Aragon]], avec qui elle a formé un couple littéraire emblématique, alliant poésie, engagement politique et résistance pendant la [[Seconde Guerre mondiale]].
-
-###### Archives questions
-
-Quelle écrivaine, née en 1896, est la [[première femme]] à recevoir le [[Prix Goncourt]] en 1944 pour son roman "[[Le Premier Accroc coûte deux cents francs]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteure russe, sœur de [[Lilya Brik]] et muse de [[Vladimir Maïakovski]], a joué un rôle majeur dans la littérature française en traduisant les œuvres de [[Boris Pasternak]] et d'autres écrivains soviétiques ? <!-- cm003 remplacée 2026-11-23 -->

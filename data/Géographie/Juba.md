@@ -25,13 +25,14 @@ indice_6 :
   - population multiethnique
 culture_g_score: 44
 culture_g_justification: "Capitale d’un jeune État, utile dans les questions de géographie politique africaine mais peu rentable au-delà de ce repère."
+revue_claude: 2026-12-28
 ---
 ![Image de Juba](https://upload.wikimedia.org/wikipedia/commons/d/d7/Juba_Sudan_aerial_view.jpg)
 
 ![[Carte_Juba.png]]
 ###### Questions
 
-Quel est la capitale du [[Soudan du Sud]] ? <!-- score: 10 -->
+Quelle est la capitale du [[Soudan du Sud]] ?
 ###### Description
 
 [[Juba]] est la capitale du [[Soudan du Sud]], un jeune pays qui a obtenu son indépendance du [[Soudan]] en 2011. Située sur les rives du [[Nil Blanc]], elle est devenue un centre administratif et commercial depuis son développement rapide au milieu des années 2000. La ville a connu une croissance démographique importante, passant d'une petite ville à une métropole de plus d'un million d'habitants en seulement quelques années. [[Juba]] a joué un rôle crucial lors des pourparlers de paix, ce qui en fait un lieu symbolique de réconciliation depuis la signature de l'accord en 2005.

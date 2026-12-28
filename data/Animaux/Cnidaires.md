@@ -17,16 +17,13 @@ questions:
  - Comme le corail, à quel embranchement d'invertébrés aquatiques les méduses appartiennent-ils ?
 culture_g_score: 68
 culture_g_justification: "Groupe zoologique permettant de relier méduses, coraux, anémones et cnidocytes, avec un bon rendement scientifique."
+revue_claude: 2026-12-27
 ---
 ![Image de Cnidaires](https://upload.wikimedia.org/wikipedia/commons/f/f9/Aurelia_aurita_%28Cnidaria%29_Luc_Viatour.jpg)
 
 ###### Questions
 
 Quel groupe animal inclut les [[méduses]], les [[coraux]] et les [[anémones de mer]] ?
-
-Quel embranchement animal possédant des cellules spécialisées appelées [[cnidocytes]] a été identifié pour la première fois par [[Jean-Baptiste Lamarck]] en [[1801]] ?
-
-Quelle classe d'animaux est connue pour leur capacité à se reproduire par bourgeonnement, un processus observé pour la première fois en [[1891]] par le biologiste [[George Howard Parker]] ?
 
 ###### Description
 

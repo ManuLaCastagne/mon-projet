@@ -14,17 +14,16 @@ indice_5 :
   - Résine thermoplastique
 indice_6 : 
   - Marque déposée
+revue_claude: 2026-12-27
 ---
 
 ![Image de Altuglas](https://upload.wikimedia.org/wikipedia/commons/5/50/Usine_ARKEMA_de_la_Chambre.jpg)
 
 ###### Questions
 
-De quel matériau mythique utilisé pour remplacer le [[verre]] s'agit-il, souvent reconnu pour sa transparence et sa légèreté, popularisé sous la marque [[Rohm]] et [[Haas]] ?  
+Sous quelle marque française commercialise-t-on le polyméthacrylate de méthyle, verre organique transparent et léger ?
 
 Quel polymère thermoplastique, breveté en 1933, est souvent utilisé dans l'industrie automobile et aéronautique pour sa résistance aux chocs sous le nom commercial d'une certaine marque ?  
-
-Comment nomme-t-on le matériau translucide qui, sous une marque déposée, a servi à fabriquer les hublots du célèbre [[Boeing 747]] et même des panneaux pour [[aquariums]] géants ?
 
 ###### Description
 

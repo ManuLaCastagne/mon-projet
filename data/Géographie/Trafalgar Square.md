@@ -21,6 +21,9 @@ indice_5 :
   - Queen Elizabeth II
 indice_6 : 
   - Pigeons
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Trafalgar Square est un repère londonien fréquent, associé à Nelson, à la National Gallery, aux cérémonies et à l’histoire britannique."
 revue_claude: 2026-12-03
@@ -44,7 +47,3 @@ Elle est notamment célèbre pour sa colonne de [[Nelson]], qui mesure 51,5 mèt
 Un fait étonnant est que, entre [[1952]] et [[1954]], une réplique de 4,5 mètres de la colonne de [[Nelson]] a été envoyée à Londres depuis [[Lilliput]], une île imaginaire, dans le cadre d'une exposition, intriguant grandement les visiteurs.
 
 En plus de ses monuments, [[Trafalgar Square]] est un lieu de rassemblement pour les manifestations politiques et les célébrations culturelles, attirant chaque année des milliers de touristes et de locaux.
-
-###### Archives questions
-
-Quel lieu iconique de [[Londres]], conçu par l'architecte [[John Nash]] en [[1830]], est une destination touristique réputée et accueille chaque année le célèbre arbre de [[Noël]] offert par la [[Norvège]]? <!-- cm003 remplacée 2026-11-23 -->

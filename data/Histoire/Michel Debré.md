@@ -20,6 +20,9 @@ indice_6 :
   - Gaulliste influent
 questions:
  - Quel homme politique, ayant joué un rôle prépondérant dans la Constitution de 1958, a été Premier Ministre sous Charles de Gaulle ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure importante de la fondation de la Ve République, régulièrement interrogée mais moins incontournable que les principaux chefs d’État français."
 revue_claude: 2026-12-11
@@ -43,9 +46,3 @@ Il a été le tout premier Premier ministre sous le gouvernement du [[Général 
 Un fait étonnant est qu'il est l'un des rares hommes politiques français à avoir été simultanément élu député et maire dans trois départements différents : [[Indre-et-Loire]], [[Réunion]] et [[Paris]], un record peu commun pour un homme politique de son temps. 
 
 Outre ses responsabilités politiques, [[Michel Debré]] était également un fervent défenseur de la francophonie, et il a œuvré pour renforcer l'usage du français comme langue internationale.
-
-###### Archives questions
-
-Quel auteur du projet de Constitution de [[1958]] a également signé les ordonnances pour la départementalisation des territoires d'[[outre-mer]] en [[1960]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel discours télévisé de [[1958]] le père de la [[Cinquième République]] a-t-il exposé son projet de Constitution, un projet qui a changé à jamais le système politique français ? <!-- cm003 remplacée 2026-11-23 -->

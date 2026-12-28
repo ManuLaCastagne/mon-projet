@@ -43,7 +43,3 @@ Avant d'accéder au trône, il a servi comme maréchal d'[[Empire]] de [[Napolé
 Ce qui est particulièrement étonnant, c'est qu'il portait un tatouage sur le bras droit avec les mots "Mort aux rois," ce qui est assez ironique pour un futur monarque ! 
 
 Sous son règne, il a contribué à établir une paix durable en Suède, qui n'a plus connu de guerre depuis [[1814]], marquant ainsi une réussite exceptionnelle en matière de paix dans l'histoire contemporaine.
-
-###### Archives questions
-
-Qui a établi la dynastie royale des [[Bernadotte]] encore régnante aujourd'hui en [[Suède]] ? <!-- cm003 remplacée 2026-11-23 -->

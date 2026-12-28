@@ -22,9 +22,16 @@ indice_6 :
   - Palme d'or
 questions:
  - En 2016, dans le film "Money Monster", quel acteur incarne un animateur de télévision pris en otage en direct  durant l'émission qu'il présente?
+nationalite:
+  - "États-Unis"
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Star internationale mobilisable par Urgences, ses films, sa réalisation, ses engagements et son activité entrepreneuriale."
-revue_claude: 2026-12-14
+revue_claude: 2026-12-27
 ---
 ![Image de George Clooney](https://upload.wikimedia.org/wikipedia/commons/7/73/George_Clooney_66%C3%A8me_Festival_de_Venise_%28Mostra%29_3Alt1.jpg)
 
@@ -49,16 +56,6 @@ Il a remporté son premier Oscar du meilleur second rôle en 2006 pour sa perfor
 En tant que réalisateur, Clooney est également salué pour ses films, notamment [[Good Night, and Good Luck]] sorti en 2005, qui a été nominé pour six Oscars, y compris celui de meilleur réalisateur. 
 
 En 2013, [[Gravity]], où il partage la vedette avec [[Sandra Bullock]], a été acclamé à la fois pour sa réalisation technique et pour sa mise en scène intense, remportant sept Oscars, incluant celui de la meilleure réalisation.
-
-###### Archives questions
-
-Dans quel film sorti en 2000 [[George Clooney]] incarne-t-il un personnage en quête d'un trésor durant la Grande Dépression, inspiré par l'[[Odyssée]] d'[[Homère]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur célèbre pour son rôle de [[Doug Ross]] dans la série télévisée "[[Urgences]]" était initialement prévu pour apparaître uniquement dans quatre épisodes mais est finalement resté pendant cinq saisons ? <!-- score: 6 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a vendu sa marque de tequila [[Casamigos]] pour un montant de 1 milliard de dollars en 2017 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, impliqué dans le scandale des [[Nespresso]] leak en 2019, a joué le rôle principal dans [[Ocean's Eleven]] ? <!-- fusion 2026-12-22 : reprise de « Georges Clooney », écartée à la main -->
 
 ###### Archives description
 

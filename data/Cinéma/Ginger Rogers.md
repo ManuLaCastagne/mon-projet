@@ -22,6 +22,12 @@ indice_6 :
   - Top Hat
 questions:
  - Quelle danseuse blonde était la partenaire de Fred Astaire ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "danseuse"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure majeure de la comédie musicale hollywoodienne, particulièrement rentable grâce à son duo avec Fred Astaire."
 revue_claude: 2026-12-15
@@ -39,11 +45,3 @@ Quelle star de la comédie musicale hollywoodienne achète en 1940 un ranch dans
 ###### Description
 
 [[Ginger Rogers]] était une actrice et danseuse américaine emblématique, connue surtout pour son partenariat avec [[Fred Astaire]] dans une série de films musicaux des années 1930. Elle a remporté l'Oscar de la meilleure actrice en 1941 pour le film "[[Kitty Foyle]]", marquant une étape importante dans sa carrière. Rogers est née en 1911 à Independence, Missouri, et a commencé sa carrière artistique à Broadway avant de se faire un nom à [[Hollywood]]. Elle a joué dans plus de 70 films au cours de sa carrière, démontrant une grande polyvalence dans des genres allant de la comédie musicale aux drames intenses.
-
-###### Archives questions
-
-Avec quel partenaire de danse légendaire a-t-elle formé un duo iconique dans les années 1930, apparaissant dans des films comme "[[Top Hat]]" et "[[Swing Time]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur et danseur célèbre a remporté l'[[Oscar de la meilleure actrice]] pour le film "[[Kitty Foyle]]" en 1941, devenant ainsi l'une des rares danseuses à recevoir un Oscar pour une performance dramatique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel membre de l'[[Hollywood Walk of Fame]] a également marqué l'histoire du [[cinéma américain]] en franchissant avec succès le passage des comédies musicales à des rôles dramatiques dans sa carrière ? <!-- cm003 remplacée 2026-11-23 -->

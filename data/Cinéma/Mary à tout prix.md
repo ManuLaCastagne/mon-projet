@@ -22,6 +22,9 @@ indice_6 :
   - gel pour cheveux
 questions:
  - En 1998, dans quel film incarne-t-il Ted qui essaie de retrouver son amour de jeunesse ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Comédie américaine connue pour ses scènes cultes, ses acteurs et les frères Farrelly, sans constituer un grand classique incontournable."
 revue_claude: 2026-12-16
@@ -43,11 +46,3 @@ Quelle comédie romantique de 1998 est le plus grand succès commercial des [[fr
 Une scène mémorable inclut une situation cocasse impliquant un gel coiffant non conventionnel, qui est devenue emblématique de l'humour des [[Farrelly Brothers]]. 
 
 Bien qu'il ait divisé la critique, le film a été un succès au box-office, amassant plus de 369 millions de dollars à l'échelle mondiale.
-
-###### Archives questions
-
-Quel film des [[frères Farrelly]], sorti en 1998, est célèbre pour une scène où le personnage principal se coince dans une fermeture éclair ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de 1998 les personnages de [[Ben Stiller]] et [[Cameron Diaz]] se retrouvent-ils dans des situations hilarantes impliquant des incidents capillaires ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film a popularisé la chanson "[[Everything She Does Is Magic]]" dans une scène marquante de poursuite amoureuse en 1998 ? <!-- cm003 remplacée 2026-11-23 -->

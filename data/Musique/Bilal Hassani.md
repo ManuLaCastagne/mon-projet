@@ -20,8 +20,14 @@ indice_5 :
   - LGBTQ+
 indice_6 : 
   - YouTuber
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Personnalité médiatique française liée à l’Eurovision et aux débats de société, mais encore peu structurante en culture générale."
+revue_claude: 2026-12-28
 ---
 ![Image de Bilal Hassani](https://upload.wikimedia.org/wikipedia/commons/0/0c/Bilal_hassani_NRJ_Reims_79785.jpg)
 
@@ -29,9 +35,9 @@ culture_g_justification: "Personnalité médiatique française liée à l’Euro
 
 Quel artiste a représenté la France lors de l'[[Eurovision]] en 2019 avec la chanson "Roi" ?
 
-Qui a été révélé au grand public grâce à sa participation à l'émission [[The Voice Kids]] en 2015 ?
+Quel chanteur participe en 2015 à « [[The Voice Kids]] » en reprenant « [[Rise Like a Phoenix]] » de [[Conchita Wurst]] ?
 
-Quel chanteur a été nommé personna non grata dans plusieurs pays en raison de ses prises de position publiques en 2022 ?
+Quel chanteur forme avec [[Jordan Mouillerac]] le premier couple de même genre de « [[Danse avec les stars]] », en 2021 ?
 
 ###### Description
 

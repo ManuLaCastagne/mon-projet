@@ -7,21 +7,22 @@ tags:
 debut: 1947
 fin: 1991
 indice_1 : 
-  - Europe divisée
-indice_2 : 
-  - Guerre froide
-indice_3 : 
-  - frontière idéologique
-indice_4 : 
   - URSS
-indice_5 : 
+indice_2 : 
   - bloc de l'Est
+indice_3 : 
+  - Europe divisée
+indice_4 : 
+  - frontière idéologique
+indice_5 : 
+  - Guerre froide
 indice_6 : 
   - Winston Churchill
 questions:
  - A partir du discours de Fulton en 1946…
 culture_g_score: 93
 culture_g_justification: "Concept central de la guerre froide, fréquemment interrogé avec Churchill, la division de l’Europe et l’affrontement Est-Ouest."
+revue_claude: 2026-12-24
 ---
 ![Image de Rideau de fer](https://upload.wikimedia.org/wikipedia/commons/8/8c/Degas_-_Derri%C3%A8re_le_rideau_de_fer%2C_btv1b104620439.jpeg)
 
@@ -37,7 +38,7 @@ Quel concept a été au cœur des tensions de la [[Guerre froide]], symbolisant 
 
 Le terme "[[Rideau de fer]]" a été utilisé pour la première fois par [[Winston Churchill]] en [[1946]] lors d'un discours à [[Fulton]], faisant référence à la division symbolique entre les pays d'[[Europe de l'Ouest]] et les pays sous influence soviétique à l'est. 
 
-Cette séparation a marqué le début de la [[Guerre froide]], une période de tensions politiques et militaires qui a duré jusqu'à la chute du [[Mur de Berlin]] en [[Culture générale/1989]]. 
+Cette séparation a marqué le début de la [[Guerre froide]], une période de tensions politiques et militaires qui a duré jusqu'à la chute du [[Mur de Berlin]] en [[1989]]. 
 
 Fait étonnant, la longueur totale du [[Rideau de fer]] s'étendait sur environ 7 000 kilomètres, allant de la [[Mer Baltique]] jusqu'à la frontière grecque, incluant même des parties de la frontière entre la [[Corée du Nord]] et la [[Corée du Sud]]. 
 

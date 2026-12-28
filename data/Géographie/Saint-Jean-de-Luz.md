@@ -43,11 +43,3 @@ Elle fait partie de la province historique du [[Labourd]] et est à proximité i
 Un fait étonnant peu connu est que Saint-Jean-de-Luz a été le théâtre du mariage du roi [[Louis XIV]] avec [[Marie-Thérèse d'Autriche]] le 9 juin 1660, un événement qui a scellé une alliance importante entre la France et [[l'Espagne]].
 
 À l'époque, la célèbre église [[Saint-Jean-Baptiste]], où a eu lieu le mariage, a été décorée de splendeur et constitue à ce jour un exemple remarquable du patrimoine religieux de la région.
-
-###### Archives questions
-
-Quelle ville côtière de [[Nouvelle-Aquitaine]] est réputée pour avoir accueilli les noces royales de [[Louis XIV]] et [[Marie-Thérèse d'Autriche]] en 1660 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville des [[Pyrénées-Atlantiques]] est située la célèbre "[[Maison de l'Infante]]", datant du [[XVIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville française a été signé le [[traité des Pyrénées]] en 1659, mettant fin à la guerre franco-espagnole ? <!-- cm003 archivée 2026-11-23 -->

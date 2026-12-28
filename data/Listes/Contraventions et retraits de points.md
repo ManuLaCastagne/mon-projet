@@ -1,3 +1,10 @@
+---
+tiroir: oui
+type: catalogue
+migration: cm106
+---
+###### Notes
+
 [[Excès de vitesse < 20 km/h (hors agglomération)]] : 1 point  
 [[Excès de vitesse < 20 km/h (en agglomération ou zone limitée à 50 km/h)]] : 1 point  
 [[Excès de vitesse de 20 à 29 km/h]] : 2 points  

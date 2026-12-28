@@ -20,6 +20,11 @@ indice_5 :
   - Roulette russe
 indice_6 : 
   - Michael Cimino
+realisateur:
+  - "[[Michael Cimino]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Classique de Cimino et du cinéma sur le Viêt Nam, fréquemment relié à ses acteurs, aux Oscars, à la roulette russe et à l’histoire américaine."
 revue_claude: 2026-12-15
@@ -41,9 +46,3 @@ Quel film a remporté cinq Oscars en 1979, dont ceux du meilleur film et du meil
 Un fait étonnant est que [[Christopher Walken]] a remporté l'[[Oscar]] du meilleur acteur dans un second rôle pour son interprétation de [[Nick]], un ancien combattant tourmenté, marquant ainsi sa première victoire aux [[Oscars]] en 1979. 
 
 Tourné en partie dans la ville de [[Cleveland]], [[Ohio]], pour représenter les scènes se déroulant dans une zone industrielle, le film est aussi célèbre pour son utilisation mémorable de la musique de [[Stanley Myers]], notamment le morceau "Cavatina".
-
-###### Archives questions
-
-Dans quel film primé aux [[Oscars]] en 1979 [[Robert De Niro]], [[Christopher Walken]], et [[Meryl Streep]] jouent les rôles principaux dans une histoire complexe qui manipule le thème de la roulette russe ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel long métrage a remporté cinq [[Oscars]], dont celui du meilleur film, lors de la 51ème cérémonie en 1979, et présente une analyse poignante des répercussions de la guerre sur les soldats américains ? <!-- cm003 remplacée 2026-11-23 -->

@@ -26,17 +26,18 @@ questions:
  - En mars 2021, en voile, quelle nation a conservé le trophée de la coupe de l'America, remporté 4 ans plus tôt?
 culture_g_score: 80
 culture_g_justification: "Pays très rentable pour sa géographie, les Maoris, le droit de vote des femmes, les explorations, le rugby et sa biodiversité."
+revue_claude: 2026-12-28
 ---
 ![Image de Nouvelle-Zélande](https://upload.wikimedia.org/wikipedia/commons/8/8f/Picton_Nouvelle-Z%C3%A9lande..jpg)
 
 ![[Carte_Nouvelle-Zélande.png]]
 ###### Questions
 
-Dans quel pays a-t-on découvert les restes du plus grand perroquet du monde, nommé [[Heracles inexpectatus]], en 2019 ?
+Dans quel pays découvre-t-on, en 2019, les restes d'Heracles inexpectatus, plus grand perroquet connu ?
 
-Quel pays est le premier à avoir accordé le droit de vote aux femmes, en 1893 ?
+Quel pays est le premier, en 1893, à accorder le droit de vote aux femmes ?
 
-Dans quel pays se trouve le sommet le plus haut du continent océanique, le [[Mont Cook]], s'élevant à [[3 724]] mètres ?
+Dans quel pays se trouve l'[[Aoraki/Mont Cook|Aoraki]], ou mont Cook, son plus haut sommet ?
 
 ###### Description
 

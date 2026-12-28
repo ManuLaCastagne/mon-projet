@@ -7,31 +7,37 @@ tags:
 debut: 1986
 fin: 
 indice_1 : 
-  - Roland-Garros
-indice_2 : 
-  - Grand Chelem
-indice_3 : 
-  - Terre battue
-indice_4 : 
   - Majorque
-indice_5 : 
-  - Open d'Australie
-indice_6 : 
+indice_2 : 
   - US Open
+indice_3 : 
+  - Open d'Australie
+indice_4 : 
+  - Grand Chelem
+indice_5 : 
+  - Terre battue
+indice_6 : 
+  - Roland-Garros
 questions:
  - En 2010, quel joueur de tennis espagnol apparaît dans le clip...
+nationalite:
+  - "Espagne"
+metier:
+  - "joueur de tennis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône mondiale du tennis, omniprésente dans les quiz grâce à Roland-Garros, ses records, ses rivaux et ses titres olympiques."
+revue_claude: 2026-12-26
 ---
 ![Image de Rafael Nadal](https://upload.wikimedia.org/wikipedia/commons/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel joueur de tennis a remporté 13 fois l'[[Open de France]] de [[Roland-Garros]] entre [[2005]] et [[2020]] ?
+Quel joueur de tennis remporte 14 fois [[Internationaux de France de tennis|Roland-Garros]] entre [[2005]] et [[2022]] ?
 
-Quel athlète a décroché la médaille d'or en tennis simple à [[l'École Militaire]] lors des [[Jeux Olympiques d'été de 2008]] à [[Pékin]] ?
+Quel joueur espagnol remporte le tournoi olympique de simple messieurs aux [[Jeux olympiques d'été de 2008]] à [[Pékin]] ?
 
-Quel sportif a réalisé un double exceptionnel en remportant le [[Grand Chelem]] de [[Monte-Carlo]] et le [[Masters de Rome]] en [[2010]] ? <!-- score: 6 -->
+Quel joueur remporte en [[2010]] les trois Masters 1000 sur terre battue : Monte-Carlo, Rome et Madrid ?
 
 ###### Description
 

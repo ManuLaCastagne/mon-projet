@@ -20,6 +20,7 @@ indice_6:
   - Actes des Apôtres
 culture_g_score: 100
 culture_g_justification: "Figure fondatrice du christianisme, liée aux Épîtres, à la conversion, aux voyages, à la théologie et à de nombreux repères historiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Saint-Paul](https://upload.wikimedia.org/wikipedia/commons/8/81/Saint_paul_mn.jpg)
 
@@ -29,7 +30,7 @@ Quel apôtre a écrit la majorité des lettres du [[Nouveau Testament]], influen
 
 Dans la religion chrétienne, quel saint surnomme-t-on l'apôtre des Gentils ?
 
-Quel est le nom de l'ancienne capitale de l'île de [[La Réunion]] aujourd'hui Saint-Denis, qui avait été nommée en l'honneur de l'apôtre associé à l'évangélisation des Gentils ?
+Quelle commune de La Réunion, première capitale de l'île avant Saint-Denis, porte le nom de l'apôtre des Gentils ?
 
 Quel apôtre a été converti à la foi chrétienne sur le chemin de [[Damas]], selon les Actes des [[Apôtres]] dans le [[Nouveau Testament]] aux alentours de l'année 36 ?
 

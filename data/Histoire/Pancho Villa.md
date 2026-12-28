@@ -20,16 +20,20 @@ indice_6 :
   - Son vrai nom était Doroteo Arango
 questions:
  - En 1910, quel révolutionnaire du Mexique recrute une armée de cavaliers surnommés les Dorados pour combattre la dictature de Porfirio Diaz ?
+nationalite:
+  - "Mexique"
+metier:
+  - "révolutionnaire"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure de la Révolution mexicaine, exploitable en histoire américaine, politique, armée et cinéma, mais moins fréquente en francophonie que les dirigeants mondiaux."
+revue_claude: 2026-12-25
 ---
 ![Image de Pancho Villa](https://upload.wikimedia.org/wikipedia/commons/d/df/Pancho_villa_horseback.jpg)
 
 ###### Questions
 
 Quel révolutionnaire mexicain a conduit une invasion des États-Unis lors de l'incident de [[Columbus]] en [[1916]] ?
-
-Quel chef militaire, connu pour ses exploits pendant la [[Révolution mexicaine]], a inspiré le personnage de "The Valiant Villista" dans un film américain de [[1914]] ?
 
 Quel leader révolutionnaire a signé un accord de paix avec le gouvernement mexicain, le [[Traité de Sabinas]], en [[1920]] avant d'être assassiné trois ans plus tard ?
 

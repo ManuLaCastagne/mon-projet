@@ -38,9 +38,3 @@ Elle suit les aventures et les mésaventures de la famille Beaumont, incarnée p
 Un fait peu connu est que "Une Famille formidable" détient le record de longévité pour une série dramatique sur [[TF1]], ayant duré 26 ans jusqu'à sa dernière saison en [[2018]]. 
 
 En plus de son succès en France, la série a été exportée dans plus de dix pays, devenant un exemple emblématique de la fiction télévisuelle française à l'international.
-
-###### Archives questions
-
-Dans quelle série télévisée diffusée pour la première fois en [[1992]] retrouve-t-on les aventures de la famille [[Beaumont]], créée par [[Joël Santoni]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série la dynamique familiale a-t-elle été explorée sur [[TF1]] pendant plus de deux décennies jusqu'en [[2018]] ? <!-- cm003 remplacée 2026-11-23 -->

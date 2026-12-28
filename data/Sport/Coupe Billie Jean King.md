@@ -41,11 +41,3 @@ Elle a été rebaptisée en [[2020]] en l'honneur de l'ancienne joueuse de tenni
 Un fait étonnant à propos de cette compétition est qu'en [[1999]], l'équipe des États-Unis a remporté la finale contre la Russie en n'ayant pas perdu un seul match pendant toute la durée du tournoi, une performance unique à ce jour. 
 
 Les équipes comptent une profondeur stratégique exemplaire, ce qui a permis à la ligne de joueurs russes des années 2000, incluant des stars comme [[Anastasia Myskina]], de marquer durablement l'histoire de ce tournoi en récoltant de nombreux titres.
-
-###### Archives questions
-
-Quel événement annuel de tennis par équipe nationale féminine, mettant en avant la compétition entre pays, porte le nom de l'illustre joueuse de tennis [[Billie]]? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tournoi prestigieux de tennis féminin, anciennement connu sous le nom de [[Fed Cup]] en [[2020]]? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle tenniswoman a inspiré [[Michael Jackson]] pour un de ses tubes ? <!-- score: 5 --> <!-- cm003 archivée 2026-11-23 -->

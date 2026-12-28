@@ -20,6 +20,11 @@ indice_5 :
   - L'homme de l'Ouest
 indice_6 : 
   - Hollywood années 1930-1950
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande star du cinéma classique américain, associée au western, à plusieurs Oscars et à des films durablement étudiés."
 revue_claude: 2026-12-08
@@ -44,11 +49,3 @@ Il a remporté deux [[Oscars]] du meilleur acteur, en 1942 pour "[[Sergent York]
 Un fait étonnant à propos de [[Gary Cooper]] est qu'il a été offert le rôle principal dans "[[Autant en emporte le vent]]" (1939), mais il l'a refusé en pensant que le film serait un échec – une décision qu'il a regrettée par la suite. 
 
 Il est décédé le 13 mai 1961 à [[Los Angeles]], laissant derrière lui un impact durable sur l'industrie cinématographique et devenant une véritable légende de l'écran.
-
-###### Archives questions
-
-Quel acteur, connu pour ses rôles dans les films [[Western]], a remporté l'[[Oscar]] du meilleur acteur pour les films [[Sergent York]] en 1942 et [[Le train sifflera trois fois]] en 1953 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a refusé le rôle principal dans le film [[Autant en emporte le vent]], rôle finalement joué par [[Clark Gable]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur, star du [[Cinéma américain]] des années 1930 et 1940, était surnommé "Coop" par ses amis et collègues dans l'industrie cinématographique ? <!-- cm003 remplacée 2026-11-23 -->

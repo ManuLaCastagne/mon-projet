@@ -43,9 +43,3 @@ Cet événement s'est déroulé sous le règne de [[Louis XIII]], et s'inscrit d
 Fait étonnant : lors de ce siège, une immense digue de près de **1 400 mètres** fut construite pour bloquer l'accès maritime à la ville, une prouesse d'ingénierie pour l'époque. 
 
 Finalement, la ville de [[La Rochelle]] capitule le 28 octobre 1628, signifiant la fin du rôle militaire des huguenots en France.
-
-###### Archives questions
-
-Quel siège maritime impliqua des fortifications innovantes mises en œuvre par [[Richelieu]] contre les forces protestantes de [[La Rochelle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel événement historique du [[XVIIe siècle]] a conduit à l'intervention des forces royales sous le commandement de [[Cardinal de Richelieu]] en [[1627]] ? <!-- cm003 archivée 2026-11-23 -->

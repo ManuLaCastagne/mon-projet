@@ -14,6 +14,7 @@ indice_5 :
   - Fleur exotique
 indice_6 : 
   - Horticulture
+revue_claude: 2026-12-27
 ---
 
 ![Image de Cattleya](https://upload.wikimedia.org/wikipedia/commons/b/b4/Cattleya_dowiana_1880.jpg)
@@ -23,8 +24,6 @@ indice_6 :
 Quel est le nom d'un genre distinctif d'orchidées apprécié pour la beauté de ses fleurs et souvent cultivé pour l'horticulture, originaire d'[[Amérique]] du [[Sud]] et [[Amérique]] [[centrale]]?
 
 Comment appelle-t-on le genre d'orchidées qui a été nommé en l'honneur du botaniste anglais [[William]] [[Cattley]]?
-
-Quel genre d'orchidées est associé au mouvement des "[[orchidées]] marchandes" et est souvent utilisé dans les hybrides et pour la création d'orchidées de décoration?
 
 ###### Description
 

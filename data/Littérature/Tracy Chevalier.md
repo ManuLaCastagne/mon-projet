@@ -22,6 +22,13 @@ indice_6 :
   - Couleurs et détails artistiques
 questions:
  - En 1999, quelle écrivaine née à Culture_G/Washington rencontre le succès dès la parution de son 2e roman "La Jeune Fille à la perle"?
+nationalite:
+  - "États-Unis"
+  - "Royaume-Uni"
+metier:
+  - "écrivaine"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Romancière connue surtout pour La Jeune Fille à la perle, qui permet des liens avec Vermeer, la peinture et le roman historique, mais reste assez ciblée."
 revue_claude: 2026-12-21
@@ -45,9 +52,3 @@ Ce roman a été inspiré par le tableau éponyme de [[Johannes Vermeer]], et so
 Un fait étonnant à son sujet est que Chevalier a été intronisée en 2013 au sein de la [[Royal Society of Literature]], ce qui souligne son impact significatif dans le monde littéraire, étant l'une des rares Américaines à recevoir cet honneur. 
 
 De plus, Tracy Chevalier réside au [[Royaume-Uni]] depuis 1984, ce qui l'a amenée à publier ses œuvres principalement en anglais britannique, une particularité qui intrigue souvent ses lecteurs.
-
-###### Archives questions
-
-Quel auteur contemporain a vu son livre "[[La Dernière Fugitive]]" devenir un succès dès sa sortie en 2013, explorant l'histoire des [[Quakers]] au [[XIXe siècle]] américain ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'écrivaine qui a également travaillé comme assistante éditoriale pour la revue [[Penguin Books]] avant de publier son premier roman en 1997 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -45,11 +45,3 @@ Elle abrite la célèbre [[Cathédrale Notre-Dame de Strasbourg]], qui, avec une
 De plus, cette ville est connue pour être le siège officiel du [[Parlement européen]] depuis 1992, confirmant ainsi son importance politique et européenne. 
 
 Un fait étonnant est que [[Strasbourg]] est traversée par l'[[Ill]], une rivière qui contribue à façonner son impressionnant réseau de canaux et rend cette cité fluviale exceptionnelle.
-
-###### Archives questions
-
-Quelle ville est connue pour sa cathédrale qui fut le plus haut bâtiment du monde de [[1647]] à [[1874]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville française, abrite depuis [[1949]] le siège officiel du [[Conseil de l'Europe]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville est le siège officiel du [[Parlement européen]] et accueille ses sessions plénières depuis [[1992]] ? <!-- cm003 remplacée 2026-11-23 -->

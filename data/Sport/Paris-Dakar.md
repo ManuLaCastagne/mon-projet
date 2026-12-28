@@ -20,6 +20,7 @@ indice_6 :
   - Afrique
 culture_g_score: 80
 culture_g_justification: "Rallye-raid mondialement identifié, ouvrant sur Thierry Sabine, l’Afrique, les sports mécaniques, les risques et son déplacement en Arabie saoudite."
+revue_claude: 2026-12-26
 ---
 ![Image de Paris-Dakar](https://upload.wikimedia.org/wikipedia/commons/a/a7/Rally_Dakar_2006_9-2.jpg)
 
@@ -27,9 +28,9 @@ culture_g_justification: "Rallye-raid mondialement identifié, ouvrant sur Thier
 
 Quel rallye-raid iconique a été créé par [[Thierry Sabine]] en [[1978]] et dont la première édition s'est déroulée en [[1979]] ?
 
-Quel événement a été perturbé en [[2008]] à cause de menaces terroristes, entraînant son annulation pour la première fois dans son histoire ?
+Quel rallye-raid voit son édition 2008 annulée pour des raisons de sécurité en [[Mauritanie]] ?
 
-Quel célèbre rallye a vu le départ de sa dernière édition en [[2020]] depuis [[Jeddah]] et non plus sur le continent africain ?
+Quel rallye-raid, disputé en Amérique du Sud de 2009 à 2019, se court en [[Arabie saoudite]] à partir de 2020 ?
 
 ###### Description
 

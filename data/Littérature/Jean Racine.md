@@ -33,6 +33,12 @@ questions:
  - En 1667, quel poète tragique commence sa pièce "Andromaque" par ce vers  "Oui, puisque je retrouve un ami si fidèle"?
 questions:
  - En 1667, quel poète tragique commence sa pièce "Andromaque" par ce vers  "Oui, puisque je retrouve un ami si fidèle"?
+nationalite:
+  - "France"
+metier:
+  - "dramaturge"
+  - "poète"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Racine est incontournable pour la tragédie classique française et ses œuvres Phèdre, Andromaque et Britannicus reviennent très fréquemment."
 verifie_cm034: "2026-11-25"
@@ -57,14 +63,6 @@ Un fait étonnant est que Racine a été élu à l'[[Académie française]] en 1
 Curieusement, Racine renonce au théâtre dès 1677, après [[Phèdre]], pour devenir historiographe du roi ; il n'y revient que pour deux tragédies bibliques, Esther (1689) et [[Athalie]] (1691). Il détenait depuis 1674 la charge de trésorier de France à Moulins.
 
 Question : En 1667, quel poète tragique commence sa pièce "[[Andromaque (pièce)]]" par ce vers: "[[Oui, puisque je retrouve un ami si fidèle]]"?
-
-###### Archives questions
-
-Quel écrivain, membre de l'[[Académie française]] depuis 1673, est décédé en 1699 et était considéré comme l'un des principaux auteurs de la littérature classique française ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel dramaturge français, né en 1639, est connu pour avoir écrit la célèbre tragédie [[Phèdre]] publiée en 1677 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur, célèbre pour ses pièces telles que [[Andromaque (pièce)]] (1667) et [[Britannicus]] (1669), a contribué de manière significative à la popularisation de la tragédie en France au XVIIe siècle ? <!-- cm003 remplacée 2026-11-23 -->
 
 ###### Archives description
 

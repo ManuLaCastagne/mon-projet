@@ -43,9 +43,3 @@ Fils de [[Henri Ier]], il consolida son pouvoir en soumettant les ducs de son ro
 Fait étonnant : lors de son mariage avec [[Adélaïde de Bourgogne]] en 951, il renforça sa domination sur l'Italie, jouant un rôle clé dans l'unification des territoires européens sous son contrôle. 
 
 [[Otton Ier]] fut également un innovateur en gouvernance, utilisant la structure de la "Otonie", un système de duchés régis par des membres de sa famille, pour consolider son empire, un système qui influença la politique européenne durant plusieurs siècles.
-
-###### Archives questions
-
-En quelle année [[Otton Ier]] a-t-il été couronné empereur du [[Saint-Empire romain germanique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel souverain a renforcé le pouvoir impérial en consolidant ses territoires en [[Italie]] après avoir été couronné roi d'[[Italie]] à [[Pavie]] en [[951]] ? <!-- cm003 remplacée 2026-11-23 -->

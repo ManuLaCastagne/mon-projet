@@ -20,8 +20,15 @@ indice_6 :
   - France
 questions:
  - Les New York Knicks en 2016 avant de jouer pour les Memphis Grizzlies puis pour les Clippers de Los Angeles.  Fils d'un tennisman, évoluant au poste...
+nationalite:
+  - "France"
+  - "Suède"
+metier:
+  - "joueur de basket-ball"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Joakim Noah est un basketteur français-américain identifiable par la NBA, la NCAA, les Bulls et sa filiation avec Yannick Noah."
+revue_claude: 2026-12-27
 ---
 ![Image de Joakim Noah](https://upload.wikimedia.org/wikipedia/commons/d/dd/Joakim_Noah_3.jpg)
 
@@ -29,9 +36,7 @@ culture_g_justification: "Joakim Noah est un basketteur français-américain ide
 
 Quel joueur de basketball, fils de l'ancien champion de tennis [[Yannick Noah]], a été nommé [[Défenseur de l'année]] en [[NBA]] en [[2014]] ?
 
-Quel joueur de basketball, qui a été All-Star à deux reprises en [[NBA]], a commandé une prestation de scène avec son père [[Yannick Noah]] lors de son admission à l'[[Université de Floride]], où il a remporté deux titres nationaux en [[NCAA]] en [[2006]] et [[2007]] ?
-
-Quel joueur de basket-ball a été choisit en neuvième position par les [[Chicago Bulls]] lors de la [[Draft NBA]] de [[2007]] après avoir joué pour les [[Gators de la Floride]] ?
+Quel joueur de basket-ball est choisi en neuvième position par les [[Chicago Bulls]] lors de la draft NBA 2007, après avoir joué pour les [[Gators de la Floride]] ?
 
 ###### Description
 

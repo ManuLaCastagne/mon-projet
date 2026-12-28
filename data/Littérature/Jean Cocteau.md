@@ -20,6 +20,12 @@ indice_5:
   - surréalisme
 indice_6:
   - écrivain et cinéaste
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "cinéaste"
+identite: a_verifier
 culture_g_score: 83
 culture_g_justification: "Artiste polyvalent lié à la poésie, au théâtre, au cinéma, à l’opéra et aux arts visuels, Cocteau offre de nombreux angles de questions."
 revue_claude: 2026-12-20
@@ -47,7 +53,3 @@ On se souvient particulièrement de lui pour son film poétique "La Belle et la 
 Un fait étonnant à son sujet est que [[Jean Cocteau]] a été élu membre de l'[[Académie française]] en 1955, ce qui est remarquable compte tenu de sa réputation d'artiste avant-gardiste. 
 
 Il a également noué des liens notables avec d'autres grandes figures de son époque, notamment l'amitié féconde avec le compositeur [[Igor Stravinsky]].
-
-###### Archives questions
-
-Quel membre de [[Les Six]] a écrit le livret pour l'opéra [[Oedipus rex]] de [[Igor Stravinsky]] en 1927 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

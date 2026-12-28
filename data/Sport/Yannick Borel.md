@@ -19,16 +19,20 @@ indice_5 :
   - France
 indice_6 : 
   - Médaille d'or
+nationalite:
+  - "France"
+metier:
+  - "escrimeur"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Médaillé olympique et champion du monde d’épée, mais personnalité sportive relativement spécialisée."
+revue_claude: 2026-12-27
 ---
 ![Image de Yannick Borel](https://upload.wikimedia.org/wikipedia/commons/7/7b/Yannick_Borel_Trophee_Monal_2012.jpg)
 
 ###### Questions
 
 Quel escrimeur français a remporté la médaille d'or en épée par équipes aux [[Jeux olympiques]] de [[Rio]] en 2016 ?
-
-Quel athlète a été élu aux côtés d'[[Estelle Mossely]] comme [[porte-drapeau]] de la délégation française lors de la cérémonie de clôture des [[Jeux Olympiques de Rio]] 2016 ?
 
 Quel membre du club d'escrime de [[Levallois]] a été sacré champion du monde d'épée individuelle en 2018 lors des [[Championnats du monde]] de [[Wuxi]] ?
 

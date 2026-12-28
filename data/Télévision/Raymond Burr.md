@@ -18,6 +18,11 @@ indice_5 :
   - Acteur canadien
 indice_6 : 
   - A également joué dans Ironside
+nationalite:
+  - "Canada"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur fortement associé à deux séries américaines classiques, Perry Mason et Ironside, offrant plusieurs angles télévisuels."
 revue_claude: 2026-12-10
@@ -41,11 +46,3 @@ En plus de ses performances à l'écran, il a intrigué beaucoup par ses activit
 Un fait étonnant peu connu est que, dans sa jeunesse, [[Raymond Burr]] a également travaillé comme éleveur de moutons en Amérique du Sud, avant de se consacrer entièrement à sa carrière d'acteur. 
 
 Par ailleurs, malgré sa stature imposante à l'écran, il mesurait en réalité 1,93 mètre, ce qui ajoutait à sa présence autoritaire dans ses rôles de personnage principal.
-
-###### Archives questions
-
-Quel acteur, connu pour avoir joué dans deux séries télévisées emblématiques, est né en [[1917]] et a été l'interprète de [[Perry Mason]] et de [[Robert T. Ironside]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série télévisée diffusée de [[1957]] à [[1966]] incarne-t-il le célèbre avocat de la défense [[Perry Mason]] ? <!-- score: 10 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui joue le rôle principal dans la série télévisée policière [[Ironside]], diffusée pour la première fois en [[1967]] ? <!-- cm003 remplacée 2026-11-23 -->

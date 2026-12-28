@@ -23,6 +23,9 @@ indice_6 :
   - entraînement cardiovasculaire
 questions:
  - Quel type de danse, mise au point récemment en Colombie, consiste en un mélange de plusieurs danses latines...
+pays:
+  - "Colombie"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Activité mondiale très reconnaissable, mais principalement exploitable pour des questions de loisirs, de danse et de culture populaire."
 ---

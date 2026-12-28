@@ -19,8 +19,8 @@ indice_5 :
   - réduction des déchets électroniques
 indice_6 : 
   - plateforme en ligne
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Back Market](https://upload.wikimedia.org/wikipedia/commons/4/48/Leadenhall_Market_In_London_-_Feb_2006.jpg)
 
@@ -28,9 +28,7 @@ indice_6 :
 
 Quelle plateforme en ligne, fondée en 2014, est devenue le leader de la vente d'appareils électroniques reconditionnés en France ?
 
-Quelle entreprise a annoncé en 2018 un partenariat avec la société logistique [[Happy Returns]] pour faciliter le retour des produits reconditionnés aux [[États-Unis]] ?
-
-Quel site internet, co-fondé par [[Thibaud Hug de Larauze]], [[Vianney Vaute]] et [[Quentin Le Brouster]], a levé plus de 276 millions d'euros en 2021 pour accélérer son développement international ? <!-- score: 6 -->
+Quel site, cofondé en 2014 par Thibaud Hug de Larauze, Vianney Vaute et Quentin Le Brouster, vend des appareils reconditionnés ?
 
 ###### Description
 

@@ -18,18 +18,26 @@ indice_5 :
   - 21 Jump Street
 indice_6 : 
   - United States of Tara
+nationalite:
+  - "Canada"
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice connue grâce à Room, Captain Marvel et son Oscar, mais encore trop récente et moins transversale que les grandes stars établies."
+revue_claude: 2026-12-27
 ---
 ![Image de Brie Larson](https://upload.wikimedia.org/wikipedia/commons/4/40/Captain_Marvel_trailer_at_the_National_Air_and_Space_Museum_4_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel acteur a remporté l'[[Oscar de la meilleure actrice]] en 2016 pour son rôle dans le film [[Room]] ? 
+Quelle actrice a remporté l'[[Oscar de la meilleure actrice]] en 2016 pour son rôle dans le film [[Room]] ?
 
-Quel membre du casting du film de [[Marvel Cinematic Universe]], [[Captain Marvel]], a joué le rôle-titre en 2019 ? 
+Quelle actrice joue le rôle-titre de [[Captain Marvel]] (2019), film du [[Marvel Cinematic Universe]] ?
 
-Quel acteur a fait ses débuts en tant que réalisateur avec le film [[Unicorn Store]] sorti en 2017 ?
+Quelle actrice a réalisé son premier long métrage, [[Unicorn Store]], présenté en 2017 ?
 
 ###### Description
 

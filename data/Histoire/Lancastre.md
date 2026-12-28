@@ -22,6 +22,7 @@ questions:
  - Au XVe siècle, quelle famille anglaise s'oppose à la maison d'York lors de la guerre des Deux-Roses?
 culture_g_score: 80
 culture_g_justification: "Lancastre est un repère essentiel pour la guerre des Deux-Roses, les Plantagenêt, la monarchie anglaise et l’accession des Tudor."
+revue_claude: 2026-12-24
 ---
 ![Image de Lancastre](https://upload.wikimedia.org/wikipedia/commons/1/16/Lancastre_Grove%2C_Bramley_-_geograph.org.uk_-_4598795.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Lancastre est un repère essentiel pour la guerre des 
 Quel nom de maison royale anglaise, impliquée dans une série de guerres civiles connues sous le nom de [[Guerre des Deux-Roses]], était opposée aux [[York]] au cours du 15ème siècle ?
 
 Quelle maison, symbolisée par une rose rouge, a été fondée par [[Edmond Crouchback]] en [[1267]] et a joué un rôle central dans la politique anglaise du [[Moyen Âge]] ?
-
-Quel duché, créé par [[Henri III d'Angleterre]] en [[1267]], fut plus tard la cause de rivalités dynastiques menant au règne de [[Henri VII]] après la bataille de [[Bosworth]] en [[1485]] ?
 
 ###### Description
 

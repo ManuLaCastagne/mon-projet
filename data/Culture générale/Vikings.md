@@ -20,8 +20,8 @@ indice_6 :
   - époque médiévale nordique
 questions:
  - Sous quel nom désigne-t-on les pillards des pays scandinaves...
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Vikings](https://upload.wikimedia.org/wikipedia/commons/d/d7/Dublin_-_Dublinia_-_20190809102938.jpg)
 
@@ -29,7 +29,7 @@ questions:
 
 Quel peuple scandinave a effectué le raid sur [[Lindisfarne]] en [[793]], marquant le début de leur ère d'expansion en [[Europe]]? <!-- score: 6 -->
 
-Quel groupe de navigateurs a découvert l'[[Amérique]] bien avant [[Christophe Colomb]], en arrivant sur les côtes de l'[[île de Terre-Neuve]], au début de l'an [[Chiliogone]]?
+Quel peuple scandinave a laissé sur l'île de [[Terre-Neuve]] des vestiges d'habitations, mis au jour par Helge et Anne Stine Ingstad ?
 
 Quel peuple est responsable de grandes expansions et de la fondation de la ville de [[Dublin]] en [[841]], qui est aujourd'hui la capitale de l'[[Irlande]]?
 

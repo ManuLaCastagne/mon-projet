@@ -19,14 +19,12 @@ indice_6:
   - charmes et séduction
 culture_g_score: 60
 culture_g_justification: "Muse classique de la mythologie grecque, assez fréquente dans les questions sur les neuf Muses mais dotée d'un champ limité."
+revue_claude: 2026-12-27
 ---
 ![Image de Cléo](https://upload.wikimedia.org/wikipedia/commons/b/b5/Clio-Mignard.jpg)
 
 ###### Questions
 
-Quelle muse est généralement représentée avec la trompette et le livre qui me permettent de célébrer et d'enregistrer les grands faits de l'humanité ? <!-- score: 4 -->
-
-Dans la [[mythologie grecque]], quel est le nom de la figure féminine associée à la sagesse et l'art de la stratégie, qui était parfois confondue avec l'[[Athéna]] et invoquée lors des guerres entre 1040 et [[500]] avant notre ère ?
 ###### Description
 
 [[Cléo]], dans la [[mythologie grecque]], est l'une des [[neuf Muses]], filles de [[Zeus]] et de [[Mnémosyne]], déesse de la mémoire. 

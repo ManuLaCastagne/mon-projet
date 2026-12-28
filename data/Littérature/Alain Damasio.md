@@ -20,6 +20,11 @@ indice_5:
   - dystopie
 indice_6:
   - imaginaire original
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Auteur français de science-fiction reconnu, mais encore trop contemporain et spécialisé pour être une priorité généraliste."
 ---

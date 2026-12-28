@@ -7,29 +7,28 @@ tags:
 debut: -550
 fin: -330
 indice_1 : 
-  - Cyrus le Grand
-indice_2 : 
-  - Achéménides
-indice_3 : 
-  - Darius Ier
-indice_4 : 
-  - Persépolis
-indice_5 : 
   - satrapies
-indice_6 : 
+indice_2 : 
+  - Persépolis
+indice_3 : 
   - bataille de Marathon
+indice_4 : 
+  - Darius Ier
+indice_5 : 
+  - Achéménides
+indice_6 : 
+  - Cyrus le Grand
 culture_g_score: 92
 culture_g_justification: "Ensemble central de l’histoire antique, ouvrant sur Cyrus, Darius, les guerres médiques, Alexandre et les civilisations du Proche-Orient."
+revue_claude: 2026-12-24
 ---
 ![Image de Empire perse](https://upload.wikimedia.org/wikipedia/commons/9/98/Achaemenid_Empire_Uz.svg)
 
 ###### Questions
 
-Quel [[empire]] a établi le premier [[système postal]] organisé avec des relais en 550 avant J.-C. sous le règne de [[Cyrus le Grand]] ?
+Quel empire est conquis par [[Alexandre le Grand]], vainqueur à [[Bataille de Gaugamèles|Gaugamèles]] en 331 av. J.-C. ?
 
-Quel [[empire]] a été conquis par [[Alexandre le Grand]] lors de la célèbre [[bataille]] de [[Gaugamèles]] en 331 avant J.-C. ?
-
-Quel [[empire]] a développé l'[[utilisation]] intensive de la [[langue araméenne]] comme une [[lingua franca]] pour administrer un vaste territoire au VIe siècle avant J.-C. ?
+Quel empire fait de l'araméen la langue commune de son administration au VIe siècle av. J.-C. ?
 
 ###### Description
 

@@ -22,14 +22,21 @@ indice_6 :
   - joueur de bridge
 questions:
  - On me retrouve dans "Le Casse",  "Monsieur Ibrahim et les fleurs du Coran". Devenu populaire grâce à mes rôles dans "Lawrence d'Arabie" et "Docteur Jivago".
+nationalite:
+  - "Égypte"
+metier:
+  - "acteur"
+  - "joueur de bridge"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grande figure du cinéma international, directement associée à Lawrence d'Arabie et au Docteur Jivago, avec de nombreux angles biographiques et cinématographiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Omar Sharif](https://upload.wikimedia.org/wikipedia/commons/9/91/Omar_Sharif_1963.JPG)
 
 ###### Questions
 
-Dans quel film de 1965, qui joue le rôle du célèbre révolutionnaire bolchevique [[Youri Jivago]] ? <!-- score: 5 -->
+Dans « [[Docteur Jivago]] » (1965), quel acteur incarne le médecin et poète Youri Jivago ?
 
 En 1962, dans un film épique de [[David Lean]], qui joue le rôle du [[Sherif Ali]] ? <!-- score: 5 -->
 ###### Description

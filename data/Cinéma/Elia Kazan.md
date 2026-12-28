@@ -22,6 +22,13 @@ indice_6 :
   - réalisateur américain d'origine gréco-turque
 questions:
  - Qui a réalisé "Le Dernier Nabab" adapté de Francis Scott Fitzgerald avec Jack Nicholson en guise de syndicaliste et Robert de Niro en puissant producteur hollywoodien ?
+nationalite:
+  - "États-Unis"
+  - "Grèce"
+metier:
+  - "réalisateur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Réalisateur majeur, utile pour le cinéma américain, le théâtre, Marlon Brando, les Oscars et la controverse du maccarthysme."
 revue_claude: 2026-12-14
@@ -45,11 +52,3 @@ Il a dirigé des classiques comme [[Un tramway nommé Désir]] en 1951 et [[Sur 
 Ce qui est moins connu, c'est que Kazan a joué un rôle crucial dans la carrière de plusieurs acteurs emblématiques, dont [[Marlon Brando]], en les dirigeant dans leurs premiers rôles majeurs.
 
 En 1999, il a reçu un Oscar d'honneur à l'âge de 89 ans, suscitant une controverse en raison de son implication passée avec le [[House Un-American Activities Committee]] durant les années 1950.
-
-###### Archives questions
-
-Quel réalisateur de [[cinéma]] a reçu un [[Oscar d'honneur]] controversé en 1999 en raison de ses anciens liens avec la [[Commission des activités anti-américaines]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel metteur en scène a dirigé le film [[Sur les quais]] qui a remporté huit [[Oscars]] lors de la cérémonie de 1955, y compris celui du meilleur film et du meilleur réalisateur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a découvert et lancé la carrière de [[Marlon Brando]] en l'engageant dans la pièce [[Un tramway nommé Désir]] en 1947, avant de réaliser l'adaptation cinématographique en 1951 ? <!-- cm003 remplacée 2026-11-23 -->

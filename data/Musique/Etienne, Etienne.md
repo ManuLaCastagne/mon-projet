@@ -40,7 +40,3 @@ L'une de ses créations les plus marquantes est le tube "Étienne", interprété
 Un fait étonnant à propos de ce titre est qu'il a remporté la Victoire de la Musique du meilleur clip en 1988, un record à l'époque pour un clip de pop française. 
 
 Enfin, Étienne Roda-Gil est connu pour avoir été la plume derrière des succès traversant les décennies, consolidant sa place dans l'histoire musicale de la France.
-
-###### Archives questions
-
-Quel titre culte de 1985 chanté par [[Guesch Patti]] fait référence à un prénom et a marqué les années 80 ? <!-- cm003 remplacée 2026-11-23 -->

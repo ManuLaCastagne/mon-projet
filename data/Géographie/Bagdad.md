@@ -24,8 +24,12 @@ indice_6 :
   - Maison de la Sagesse
 questions:
  - Ancienne résidence des califes abbassides, je suis située sur le Tigre et suis la capitale de l'Irak depuis 1921…
+pays:
+  - "Irak"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Capitale historique du monde islamique, Bagdad relie histoire, sciences, littérature, géopolitique et civilisation abbasside."
+revue_claude: 2026-12-28
 ---
 ![Image de Bagdad](https://upload.wikimedia.org/wikipedia/commons/2/2c/13-08-06-bagdad-nachts.jpg)
 
@@ -34,9 +38,7 @@ culture_g_justification: "Capitale historique du monde islamique, Bagdad relie h
 
 Quelle ville a été fondée en 762 par le calife [[Al-Mansur]] pour devenir la capitale de l'Empire [[abbasside]] ?
 
-Quel ancien centre de la civilisation islamique abritait la célèbre maison de la sagesse, un institut de traduction et de recherche exceptionnel au IXe siècle ?
-
-Dans quelle ville la bibliothèque personnelle d'un calife comprenait-elle plus de 400 000 livres au Xe siècle, mettant en avant son statut de centre intellectuel du monde islamique ?
+Dans quelle ville se trouve au IXe siècle la [[Maison de la sagesse]], centre de traduction et de recherche des califes abbassides ?
 
 ###### Description
 

@@ -20,6 +20,12 @@ indice_6 :
   - Premier vol spatial 1982
 questions:
  - Quel spationaute français, ayant participé à 2 vols à destination de la station MIR fut également astronaute à la NASA de 1999 à 2001?
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "astronaute"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Premier Français dans l’espace et pionnier des sorties extravéhiculaires, Chrétien est un repère spatial francophone assez classique."
 ---

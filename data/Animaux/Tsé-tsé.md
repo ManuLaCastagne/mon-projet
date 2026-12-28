@@ -17,14 +17,13 @@ questions:
  - Quelle mouche africaine du genre glossine est connue par certaines de ses espèces qui propagent la maladie du sommeil?
 culture_g_score: 77
 culture_g_justification: "La mouche tsé-tsé est une référence sanitaire classique, directement liée à l'Afrique, à la maladie du sommeil et aux parasites."
+revue_claude: 2026-12-27
 ---
 ![Image de Tsé-tsé](https://upload.wikimedia.org/wikipedia/commons/5/58/La_Mosca_Ts%C3%A9_Ts%C3%A9_logo.png)
 
 ###### Questions
 
 Quel insecte, vecteur de la maladie du sommeil en [[Afrique]], est connu pour sa piqûre qui peut transmettre le parasite [[Trypanosoma]]?
-
-Quel insecte, appartenant à la famille des [[Glosssinidae]], a été intensivement étudié pour sa biologie depuis les années [[1900]]?
 
 Quel insecte, découvert pour son impact sur la santé humaine au XIXe siècle, tire son nom d’un mot d’origine [[tswana]] signifiant « mouche »?
 

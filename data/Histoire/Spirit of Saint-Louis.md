@@ -7,19 +7,20 @@ tags:
 debut: 1927
 fin: 
 indice_1:
-  - Charles Lindbergh
-indice_2:
-  - 1927
-indice_3:
-  - traversée de l'Atlantique
-indice_4:
   - avion monoplan
-indice_5:
+indice_2:
+  - traversée de l'Atlantique
+indice_3:
   - New York à Paris
-indice_6:
+indice_4:
+  - 1927
+indice_5:
   - premier vol transatlantique en solitaire
+indice_6:
+  - Charles Lindbergh
 culture_g_score: 65
 culture_g_justification: "Nom emblématique de l’aviation grâce à l’exploit de Lindbergh, mais limité à quelques questions sur la traversée de l’Atlantique."
+revue_claude: 2026-12-25
 ---
 
 ![Image de Spirit of Saint-Louis](https://upload.wikimedia.org/wikipedia/commons/5/59/Charles_Lindbergh_and_the_Spirit_of_Saint_Louis_%28Crisco_restoration%2C_with_wings%29.jpg)

@@ -18,18 +18,18 @@ indice_5:
   - Record personnel
 indice_6:
   - France
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Champion du monde français du 800 mètres, connu pour un exploit précis et un épisode médiatique marquant."
+revue_claude: 2026-12-27
 ---
 ![Image de Pierre-Ambroise Bosse](https://upload.wikimedia.org/wikipedia/commons/2/24/Pierre-Ambroise_Bosse_Amsterdam_2016.jpg)
 
 ###### Questions
 
 En [[2017]], quel athlète a remporté la médaille d'or du [[800 mètres]] aux [[Championnats du monde d'athlétisme]] à [[Londres]] ? 
-
-Quel sportif français a publié un livre intitulé "L'art de la victoire : Paris - [[Rio]] - Londres" en [[2018]] ?
-
-En [[2017]], quel athlète a été victime d'une agression qui a entraîné son hospitalisation en France, mais a pu participer et triompher aux [[Championnats du monde d'athlétisme]] la même année ?
 
 ###### Description
 

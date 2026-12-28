@@ -20,6 +20,12 @@ indice_6 :
   - spectacles musicaux
 questions:
  - Quel chorégraphe français, né en 1971, s'est fait connaître auprès du grand public en étant professeur de danse à la "Star Academy"?
+nationalite:
+  - "France"
+metier:
+  - "chorégraphe"
+  - "danseur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Chorégraphe fortement associé à Star Academy et aux spectacles musicaux, avec une présence régulière mais secondaire dans les quiz."
 revue_claude: 2026-12-22
@@ -43,11 +49,3 @@ Il a contribué au succès de nombreuses comédies musicales, dont [[Les Dix Com
 Un fait étonnant sur [[Kamel Ouali]] est qu'il a été choisi pour créer le spectacle de clôture de l'[[Expo 2010]] à [[Shanghai]], un événement qui a attiré des millions de visiteurs du monde entier. 
 
 En 2013, il lance sa propre comédie musicale, [[Dracula, l'amour plus fort que la mort]], démontrant son talent pour mettre en scène des productions ambitieuses et innovantes.
-
-###### Archives questions
-
-Quel chorégraphe a été juré dans l'émission française de téléréalité musicale [[Star Academy]] diffusée sur [[TF1]] à partir de [[2001]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre chorégraphe a mis en scène le spectacle musical [[Cendrillon]] en [[2019]] à l'[[Opéra Bastille]] en France ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a réalisé les chorégraphies de l'émission [[La France a un incroyable talent]] sur [[M6]] entre [[2006]] et [[2008]] ? <!-- cm003 remplacée 2026-11-23 -->

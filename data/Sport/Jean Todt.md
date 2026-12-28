@@ -20,14 +20,20 @@ indice_6 :
   - A.S.O.
 questions:
  - Qui fut nommé Président de la Fédération internationale de l'automobile en 2009 ?
+nationalite:
+  - "France"
+metier:
+  - "copilote de rallye"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Son parcours de copilote, dirigeant de Ferrari et président de la FIA permet de nombreuses questions indépendantes sur le sport automobile."
+revue_claude: 2026-12-26
 ---
 ![Image de Jean Todt](https://upload.wikimedia.org/wikipedia/commons/3/39/Jean_Todt_%28Official%29.png)
 
 ###### Questions
 
-Quel dirigeant français a été président de la [[Fédération Internationale de l'Automobile]] de [[2009]] à [[2021]] et est un ancien copilote de rallye a contribué aux succès de l'écurie [[Ferrari]] en [[Formule 1]] dans les années [[1990]] et [[2000]] ? <!-- score: 5 -->
+Quel ancien copilote de rallye, dirigeant de l'écurie [[Scuderia Ferrari|Ferrari]], préside la [[Fédération internationale de l'automobile|FIA]] de 2009 à 2021 ?
 ###### Description
 
 [[Jean Todt]] est né à [[Pierrefort]], en France, le 25 février 1946. 

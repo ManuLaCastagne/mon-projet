@@ -22,6 +22,12 @@ indice_6 :
   - XXe siècle
 questions:
  - A quel académicien français doit-on la fresque "Les Hommes de Bonne Volonté" ?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+  - "dramaturge"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur de Knock et des Hommes de bonne volonté, suffisamment classique pour les quiz français mais moins incontournable que Molière."
 ---

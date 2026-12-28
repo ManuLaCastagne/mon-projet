@@ -14,6 +14,7 @@ indice_5 :
   - synchrotron
 indice_6 : 
   - physique des hautes énergies
+revue_claude: 2026-12-27
 ---
 
 ![Image de Bévatron](https://upload.wikimedia.org/wikipedia/commons/b/b3/Bevatron_interior_%284675235347%29.jpg)

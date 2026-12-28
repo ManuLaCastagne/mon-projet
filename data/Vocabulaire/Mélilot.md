@@ -14,6 +14,7 @@ indice_5 :
   - Herboristerie
 indice_6 : 
   - Légumineuse
+revue_claude: 2026-12-27
 ---
 
 ![Image de Mélilot](https://upload.wikimedia.org/wikipedia/commons/c/c0/PikiWiki_Israel_10722_Entertainment.jpg)
@@ -23,8 +24,6 @@ indice_6 :
 Quel est le nom de la plante herbacée appartenant à la famille des [[Fabaceae]] et souvent utilisée en [[herboristerie]] pour ses propriétés médicinales, notamment pour ses effets bénéfiques sur la circulation sanguine?
 
 Quelle plante est parfois utilisée comme arôme dans certains plats et boissons, et est connue pour son parfum de [[vanille]] en séchant?
-
-Quelle plante est traditionnellement employée pour ses vertus apaisantes dans la préparation de tisanes ou d'infusions?
 
 ###### Description
 

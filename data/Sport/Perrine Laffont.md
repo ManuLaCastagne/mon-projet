@@ -20,18 +20,20 @@ indice_6 :
   - Freestyle
 questions:
  - En 2018, à Pyeongchang, en ski acrobatique, quelle jeune skieuse française remporte l'or olympique ?
+nationalite:
+  - "France"
+metier:
+  - "skieuse"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Championne olympique française connue, mais principalement exploitable dans des questions sur le ski de bosses."
+revue_claude: 2026-12-27
 ---
 ![Image de Perrine Laffont](https://upload.wikimedia.org/wikipedia/commons/d/d5/2018_PyeongChang_Perrine_Laffont.jpg)
 
 ###### Questions
 
 Quelle athlète française a remporté la médaille d'or en ski de bosses lors des [[Jeux olympiques d'hiver]] de [[Pyeongchang]] en [[2018]] ?
-
-Qui est devenue championne du monde de ski de bosses à [[Deer Valley]] en [[2019]] ?
-
-Quelle sportive a été élue [[Sportive de l'année]] en [[2021]] par le magazine [[L'Équipe]] grâce à ses performances exceptionnelles en ski de bosses ?
 
 ###### Description
 

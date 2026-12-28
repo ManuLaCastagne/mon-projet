@@ -17,16 +17,11 @@ questions:
  - Dont Collioure s'est fait la spécialité, je suis…
 culture_g_score: 52
 culture_g_justification: "Poisson connu en gastronomie et en histoire alimentaire, mais rarement central dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Anchois](https://upload.wikimedia.org/wikipedia/commons/4/46/Anchois_commun_%28Engraulis_encrasicolus%29_%28Ifremer_00665-77738%29.jpg)
 
 ###### Questions
-
-Quel poisson est utilisé pour la préparation traditionnelle de la sauce [[Garum]] dans l'[[Empire Romain]] antique autour de l'an 23 de notre ère ?
-
-Quel petit poisson travaille en symbiose avec le [[Poisson-loup Atlantique]] pour lui offrir de la nourriture en délogeant des invertébrés cachés dans les algues depuis que ces interactions ont été observées au début des années 1980 ?
-
-Quel ingrédient essentiel est utilisé dans certaines versions de l'[[Omelette de Tortilla]], aussi appelée [[Tortilla Española]], en [[Espagne]] depuis sa popularisation au XIXe siècle ?
 
 ###### Description
 

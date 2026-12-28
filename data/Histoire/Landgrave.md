@@ -43,9 +43,3 @@ Un exemple célèbre de landgrave fut [[Philippe Ier de Hesse]], qui a régné d
 Fait étonnant, le terme "Landgrave" est toujours en usage aujourd'hui dans une moindre mesure, bien que principalement comme titre honorifique sans autorité politique réelle. 
 
 En 1247, la fin de la lignée directe des [[Landgraves de Thuringe]] a déclenché une guerre de succession de deux décennies connue sous le nom de "guerre de Succession de Thuringe", un événement souvent méconnu de l'histoire médiévale européenne.
-
-###### Archives questions
-
-Quel titre, détenu par certaines maisons nobles allemandes à partir du [[Moyen Âge]], désignait un seigneur gouvernant sur une étendue de terres relativement vaste tout en étant directement vassal du roi du [[Saint-Empire romain germanique]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre, en dehors de [[comte]] ou [[margrave]], était utilisé pour désigner les seigneurs ayant des droits comparables à ceux d'un duc au sein de l'empire médiéval germanique ? <!-- cm003 remplacée 2026-11-23 -->

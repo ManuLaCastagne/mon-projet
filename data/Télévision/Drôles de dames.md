@@ -20,6 +20,9 @@ indice_6 :
   - Los Angeles
 questions:
  - Dans quelle série télévisée créée en 1976 Charlie, patron invisible, donnait ses instructions par téléphone aux 3 héroïnes ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Série culte associée à la télévision américaine des années 1970, à ses héroïnes, à ses adaptations et à la culture populaire."
 revue_claude: 2026-12-21
@@ -42,7 +45,3 @@ La série suit les aventures de trois détectives privées travaillant pour une 
 Un fait étonnant est que l'actrice [[Farrah Fawcett]], l'une des stars de la série, a quitté le show après seulement une saison, mais son personnage a continué à avoir un impact durable, son image devenant une icône du marketing télévisuel et elle a même convaincu les producteurs de réduire ses heures de tournage initialement prévues à six épisodes en échange de vingt-quatre apparitions sous forme de cameos sur les saisons ultérieures. 
 
 Le générique de [[Drôles de dames]] est resté l'une des marques de fabrique les plus reconnaissables de la télévision américaine des années 70, contribuant à propulser le show au rang de phénomène culturel.
-
-###### Archives questions
-
-Quel programme a introduit la célèbre réplique « [[Charlie’s Angels]], on se rassemble » dans la version française ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

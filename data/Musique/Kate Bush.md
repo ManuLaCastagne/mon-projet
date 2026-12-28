@@ -18,6 +18,11 @@ indice_5 :
   - Cloudbusting
 indice_6 : 
   - This Woman's Work
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Artiste britannique singulière, associée à plusieurs chansons, à l’innovation pop et au regain de popularité de Running Up That Hill."
 revue_claude: 2026-12-09
@@ -41,11 +46,3 @@ Elle est devenue célèbre en 1978 à l'âge de seulement 19 ans avec la sortie 
 En 1985, elle a sorti l'album "Hounds of Love", qui contient le célèbre titre "Running Up That Hill", un morceau qui a connu une résurgence spectaculaire dans les charts mondiaux après avoir été présenté dans la série "[[Stranger Things]]" en 2022. 
 
 Fait peu connu, [[Kate Bush]] détient également le record de plus longue période entre deux apparitions en tête des charts britanniques pour une artiste féminine, soit 44 ans entre "Wuthering Heights" et "Running Up That Hill".
-
-###### Archives questions
-
-Quelle artiste a marqué l'histoire en devenant la [[première femme]] à atteindre la première place des charts britanniques dès la sortie de son single "[[Wuthering Heights]]" en [[1978]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanteuse britannique a sorti l'album [[Hounds of Love]] en [[1985]], qui a ensuite connu un regain de popularité grâce à la série [[Stranger Things]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'interprète de la chanson "[[Running Up That Hill (A Deal with God)]]", qui a reçu une nouvelle reconnaissance internationale en [[2022]] ? <!-- cm003 remplacée 2026-11-23 -->

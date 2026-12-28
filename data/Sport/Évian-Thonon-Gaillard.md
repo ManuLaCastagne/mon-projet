@@ -43,9 +43,3 @@ Le club était basé à [[Thonon-les-Bains]], une ville située au bord du lac L
 Un fait étonnant concernant [[ETG FC]] est qu'il a atteint la finale de la [[Coupe de France]] en [[2013]], une performance remarquable pour un club aussi jeune, mais a été battu par les [[Girondins de Bordeaux]]. 
 
 Un autre point notable est la liquidation du club en [[2016]], marquant une fin précoce pour cette équipe dynamique de la région Rhône-Alpes.
-
-###### Archives questions
-
-Quel club, ayant connu une ascension fulgurante avant de disparaître du football professionnel en [[2016]], était basé à la fois à [[Évian-les-Bains]] et à [[Thonon-les-Bains]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel équipe de football a été promue en [[Ligue 1]] pour la première fois en [[2011]], créant un véritable bouleversement dans le monde du football français ? <!-- cm003 remplacée 2026-11-23 -->

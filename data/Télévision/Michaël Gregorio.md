@@ -8,7 +8,9 @@ fin:
 indice_1 : 
   - humoriste et imitateur vocal français
 indice_2 : 
-  - captation télévisée d’un spectacle scénique
+  - "Graines de star sur M6 (2001)"
+indice_2_archive_cm102:
+  - "captation télévisée d’un spectacle scénique"
 indice_3 : 
   - répertoire de chanteurs internationaux
 indice_4 : 
@@ -16,16 +18,23 @@ indice_4 :
 indice_5 : 
   - diffusion sur France 2
 indice_6 : 
-  - accompagnement par un orchestre en direct
+  - "Révélé par Laurent Ruquier"
+indice_6_archive_cm102:
+  - "accompagnement par un orchestre en direct"
+revue_claude: 2026-12-27
+nationalite:
+  - "France"
+metier:
+  - "humoriste"
+  - "imitateur"
+identite: a_verifier
 ---
 
 ![Image de Michaël Gregorio](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/MICHAEL_PRESS_web.jpg/960px-MICHAEL_PRESS_web.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ###### Questions
 
-Quel imitateur français, connu pour ses performances vocales impressionnantes, a fait ses débuts à la télévision en participant à l’émission [[Graines de Star]] sur [[M6]] ?
-
-Quelle personnalité du spectacle a animé sa propre émission spéciale en 2015 sur [[TF1]] intitulée [[Les 20 ans de carrière de Laurent Gerra]] ?
+Quel imitateur remporte deux fois, en 2001, l'émission « [[Graines de star]] » sur [[M6]] ?
 
 ###### Description
 

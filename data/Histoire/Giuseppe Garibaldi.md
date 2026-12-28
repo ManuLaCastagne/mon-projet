@@ -7,29 +7,32 @@ tags:
 debut: 1807
 fin: 1882
 indice_1 : 
-  - République italienne
-indice_2 : 
-  - Risorgimento
-indice_3 : 
-  - Chemises rouges
-indice_4 : 
   - Héros des deux mondes
+indice_2 : 
+  - République italienne
+indice_3 : 
+  - Risorgimento
+indice_4 : 
+  - Chemises rouges
 indice_5 : 
-  - Expédition des Mille
-indice_6 : 
   - Unité italienne
+indice_6 : 
+  - Expédition des Mille
 questions:
  - Lors d'une expédition menée en 1860, contre le royaume des Deux-Siciles, qui était le chef placé à la tête d'une troupe d'un millier de volontaires?
+nationalite:
+  - "Italie"
+  - "France"
+metier:
+  - "militaire"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Héros central de l'unification italienne, Garibaldi permet de répondre à des questions d'histoire politique, militaire, italienne et latino-américaine."
+revue_claude: 2026-12-24
 ---
 ![Image de Giuseppe Garibaldi](https://upload.wikimedia.org/wikipedia/commons/d/da/Corso_Giuseppe_Garibaldi%2C_Barletta.jpg)
 
 ###### Questions
-
-Quel leader révolutionnaire italien, après avoir joué un rôle clé dans l'unification de l'[[Italie]], a également été un citoyen d'honneur de la [[République d'Uruguay]] pour sa participation à la défense de [[Montevideo]] en [[1846]] ? 
-
-Quel militaire et homme politique du XIXe siècle a été brièvement élu député de [[Nice]] en [[1870]], malgré le fait que sa ville natale ait été annexée par la France ? 
 
 Qui a dirigé une expédition célèbre connue sous le nom de [[Expédition des Mille]] en [[1860]], contribuant de manière décisive à l'unification de l'[[Italie]] du Sud sous le règne du [[Royaume de Piémont-Sardaigne]] ?
 

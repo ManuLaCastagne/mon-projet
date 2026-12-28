@@ -14,6 +14,7 @@ indice_5 :
   - Jugement
 indice_6 : 
   - Mythologie grecque
+revue_claude: 2026-12-27
 ---
 
 ![Image de Aréopage](https://upload.wikimedia.org/wikipedia/commons/9/92/View_of_the_Areopagus_from_the_Acropolis_in_Athens%2C_20240531_1329_9684.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel était le nom du tribunal suprême d'[[Athènes]], situé sur la colline dédiée à [[Arès]], qui jugeait les crimes graves dans l'Antiquité ?
-
-Comment appelle-t-on le groupe de sages et d'orateurs renommés qui sont convoqués pour débattre de grandes questions dans l'antiquité grecque ?
 
 Quel terme désigne un assemblage de personnes réputées pour leur sagesse et leur autorité, inspiré par un ancien conseil judiciaire athénien ?
 

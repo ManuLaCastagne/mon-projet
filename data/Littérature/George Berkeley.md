@@ -18,6 +18,12 @@ indice_5 :
   - A Treatise Concerning the Principles of Human Knowledge
 indice_6 : 
   - Bishop of Cloyne
+nationalite:
+  - "Irlande"
+metier:
+  - "philosophe"
+  - "évêque"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Philosophe classique de l’empirisme, fréquemment associé à l’immatérialisme et à la formule « être, c’est être perçu »."
 ---

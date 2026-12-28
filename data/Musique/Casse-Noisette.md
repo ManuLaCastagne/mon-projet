@@ -22,6 +22,9 @@ indice_6 :
   - Danse de la Fée Dragée
 questions:
  - Ballet dont Andy de Groat donna une version modernisée à l'Opéra de Massy en 1995, ma première représentation a eu lieu au théâtre Marinski en 1892.
+auteur:
+  - "[[Piotr Ilitch Tchaïkovski]]"
+identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Ballet extrêmement célèbre de Tchaïkovski, central dans les quiz sur la musique classique, les ballets, les contes et les fêtes de fin d’année."
 revue_claude: 2026-11-25
@@ -46,9 +49,3 @@ L'œuvre est basée sur l'adaptation par [[Alexandre Dumas]] du conte "Casse-Noi
 Un fait étonnant à propos de [[Casse-Noisette]] est que la danse de la fée Dragée, une pièce centrale du ballet, n'a été réhabilitée que bien après sa création, car la Musique de l'époque était jugée trop innovante et complexe. 
 
 Saviez-vous que lors de sa représentation initiale à [[Saint-Pétersbourg]], le ballet n'a obtenu qu'un succès mitigé et n'a véritablement gagné en popularité que plusieurs décennies plus tard ?
-
-###### Archives questions
-
-Quel ballet de [[Piotr Ilitch Tchaïkovski]], composé en 1892, est basé sur le conte de [[E.T.A. Hoffmann]] intitulé « [[Casse-Noisette et le Roi des souris]] » ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel spectacle traditionnellement joué pendant la période des fêtes de fin d'année, met en scène des jouets qui s'animent et un combat contre le roi des souris, et dont la musique a été composée par [[Piotr Ilitch Tchaïkovski]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -21,6 +21,9 @@ indice_5:
   - Monument historique
 indice_6:
   - Bastion
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Forteresse française remarquable par sa conservation, mais de notoriété et de fréquence limitées dans les quiz généralistes."
 revue_claude: 2026-12-07
@@ -42,9 +45,3 @@ Ce Château impressionne par son exceptionnelle conservation et sa structure dé
 Un fait étonnant concernant [[Bonaguil]] est que, malgré ses impressionnantes fortifications, il n'a jamais été attaqué, servi ainsi davantage de symbole de puissance qu'outil militaire. 
 
 Avec son dernier achèvement notable en 1523, il représente l'ultime exemple de château fort en France, ayant échappé aux destructions subies par de nombreux châteaux lors des guerres de religion et de la Révolution.
-
-###### Archives questions
-
-Quel [[château]] célèbre pour son exceptionnelle conservation a été presque entièrement terminé à la veille de la [[Révolution française]], bien qu'ayant débuté sa construction au [[XIIIe siècle]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel édifice monumental, classé [[Monument historique]] depuis [[1862]], est considéré comme l'un des derniers châteaux forts construits en [[France]] ? <!-- cm003 remplacée 2026-11-23 -->

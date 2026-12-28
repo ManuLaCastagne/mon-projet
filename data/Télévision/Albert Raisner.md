@@ -7,19 +7,30 @@ tags:
 debut: 1922
 fin: 2011
 indice_1 : 
-  - animateur de télévision
+  - "Né à Apolda, en Thuringe"
+indice_1_archive_cm102:
+  - "animateur de télévision"
 indice_2 : 
   - harmonica
 indice_3 : 
   - émission Âge tendre et tête de bois
 indice_4 : 
-  - années 1960
+  - "Présenta le Jeu des 1000 francs"
+indice_4_archive_cm102:
+  - "années 1960"
 indice_5 : 
   - variétés musicales
 indice_6 : 
   - producteur
+nationalite:
+  - "France"
+metier:
+  - "animateur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Animateur et musicien associé à une émission yé-yé majeure, utile pour les questions sur la télévision musicale française."
+revue_claude: 2026-12-27
 ---
 ![Image de Albert Raisner](https://upload.wikimedia.org/wikipedia/commons/8/8a/TrioRaisner-1953.png)
 

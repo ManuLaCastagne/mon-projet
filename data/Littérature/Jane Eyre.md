@@ -21,6 +21,9 @@ indice_5:
   - roman gothique
 indice_6:
   - Lowood
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: Roman mondialement célèbre de Charlotte Brontë, Jane Eyre se prête à des questions littéraires, biographiques, thématiques et cinématographiques.
 ---

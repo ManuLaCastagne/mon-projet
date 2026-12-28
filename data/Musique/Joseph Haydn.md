@@ -22,6 +22,11 @@ indice_6:
   - service des Esterházy
 questions:
   - Quel compositeur autrichien réalisa la symphonie "Les Adieux" à la fin de laquelle les instrumentistes cessent de jouer les uns après les autres ?
+nationalite:
+  - "Allemagne"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Compositeur classique fondamental, associé à la symphonie, au quatuor, à Mozart, à Beethoven et à plusieurs œuvres célèbres."
 revue_claude: 2026-12-06
@@ -48,11 +53,3 @@ Il a passé une grande partie de sa carrière au service de la famille [[Esterh�
 Un fait étonnant à propos de [[Haydn]] est qu'il a écrit 104 symphonies, un chiffre impressionnant qui, selon beaucoup, établit un record pour le plus grand nombre de symphonies composées par un seul individu au XVIIIe siècle.
 
 Il est décédé en 1809, mais son influence perdure encore aujourd'hui, étant souvent associé au développement du quatuor à cordes ainsi qu’à l'évolution de la musique classique en général.
-
-###### Archives questions
-
-Dans quel pays [[Joseph Haydn]] a-t-il composé la majorité de ses [[Symphonies de Londres]] en 1791 et 1792? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur classique, né en 1732, est souvent surnommé le « [[père de la symphonie]] » et a influencé des génies comme [[Wolfgang Amadeus Mozart]] et [[Ludwig van Beethoven]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre compositeur autrichien, mort en 1809, est connu pour sa vaste contribution au développement du [[quatuor à cordes]]? <!-- cm003 remplacée 2026-11-23 -->

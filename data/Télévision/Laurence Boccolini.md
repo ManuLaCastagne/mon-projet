@@ -18,6 +18,9 @@ indice_5 :
   - France 2
 indice_6 : 
   - France Télévisions
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Animatrice très identifiable par Le Maillon faible, Mask Singer et plusieurs jeux télévisés français."
 revue_claude: 2026-12-22
@@ -41,9 +44,3 @@ Elle est principalement connue pour avoir été l'animatrice du célèbre jeu t�
 Un fait étonnant est qu'elle a écrit plusieurs livres, dont un best-seller en 2008 intitulé "Puisque les cigognes ont perdu mon adresse", abordant son combat contre l'infertilité, montrant une facette plus personnelle et émotive de sa personnalité médiatique. 
 
 En 2018, elle a remporté la première saison de l'émission "[[Mask Singer]]" sur [[TF1]], en interprétant des titres cachée sous un déguisement, prouvant son talent vocal et sa capacité à surprendre le public.
-
-###### Archives questions
-
-Quel présentateur a animé l'émission [[Le Maillon faible]] en [[France]] de [[2001]] à [[2007]] ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité de télévision française est devenue la gagnante de l'émission [[Mask Singer]] en [[2020]] ? <!-- cm003 remplacée 2026-11-23 -->

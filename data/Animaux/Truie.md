@@ -17,16 +17,13 @@ questions:
  - De reproduction, je mets bas, après une gestation qui dure en moyenne 115 jours, une portée d'une dizaine...
 culture_g_score: 48
 culture_g_justification: "La truie est un terme d'élevage courant, mais sa connaissance précise apporte peu de réponses variées dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Truie](https://upload.wikimedia.org/wikipedia/commons/7/7f/Scorpaena_scrofa_02.JPG)
 
 ###### Questions
 
-Quel est le nom donné à la femelle du cochon dans les élevages agricoles depuis [[2010]] en lien avec la proposition européenne sur le bien-être animal ?
-
-Quel est l'animal femelle connu pour être utilisé dans les recherches sur le placenta datant des années [[1970]] selon l'étude de [[Rosalyn Yalow]] ?
-
-Quel animal est souvent mis en avant dans les travaux de [[Jane Goodall]] à cause des liens sociaux similaires avec les groupes de chimpanzés étudiés en [[1986]] ?
+Comment appelle-t-on la femelle du porc ?
 
 ###### Description
 

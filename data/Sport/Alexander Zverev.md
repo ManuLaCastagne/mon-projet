@@ -25,8 +25,9 @@ culture_g_score: 50
 culture_g_justification: "Champion olympique 2021 et vainqueur de Roland-Garros 2026."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-22
+revue_claude: 2026-12-24
 ---
+![Image de Alexander Zverev](https://upload.wikimedia.org/wikipedia/commons/2/2d/Alexander_Zverev_in_Miami.jpg)
 
 ###### Questions
 

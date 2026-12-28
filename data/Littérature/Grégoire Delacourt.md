@@ -22,6 +22,11 @@ indice_6 :
   - explorateur des émotions humaines
 questions:
  - A quel écrivain et publicitaire français doit-on le roman "La Liste de mes envies" parue en 2012?
+nationalite:
+  - "France"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Écrivain français contemporain connu pour quelques succès populaires, mais encore secondaire dans la culture générale classique."
 ---

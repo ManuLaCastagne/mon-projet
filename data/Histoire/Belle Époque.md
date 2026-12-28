@@ -40,11 +40,3 @@ Cette époque a vu la montée en puissance de figures emblématiques telles que 
 Fait étonnant : c'est durant la [[Belle Époque]] que le célèbre cabaret [[Moulin Rouge]] a ouvert ses portes en 1889, et parmi ses spectacles, on pouvait admirer la danse mythique du French Cancan qui attirait des spectateurs du monde entier, faisant de cet établissement un centre névralgique du divertissement parisien. 
 
 En 1895, les frères [[Auguste]] et [[Louis Lumière]] organisent la première projection publique payante de cinéma à Paris, marquant le début de l'industrie cinématographique moderne.
-
-###### Archives questions
-
-Comment appelle-t-on la période qui a été célèbre pour ses cabarets tels que le [[Moulin-Rouge (théâtre)]], marquée par des artistes comme [[Henri de Toulouse-Lautrec]] et une vie nocturne florissante, ayant lieu entre la fin du [[XIXe siècle]] et le début du [[XXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la période de prospérité et de croissance culturelle en France et en [[Europe]] qui a duré de [[1890]] à [[1914]], se terminant avec le début de la [[Première Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel terme désigne la période historique qui a vu l'essor de technologies comme le [[cinéma]] et la [[Tour Eiffel]], et qui a accueilli l'[[Exposition Universelle]] de [[1900]] à [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->

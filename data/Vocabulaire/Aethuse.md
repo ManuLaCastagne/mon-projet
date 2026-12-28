@@ -14,6 +14,7 @@ indice_5 :
   - Apiaceae
 indice_6 : 
   - Poison
+revue_claude: 2026-12-27
 ---
 
 ![Image de Aethuse](https://upload.wikimedia.org/wikipedia/commons/a/a4/Medical_Heritage_Library_%28IA_b28758389%29.pdf)

@@ -18,6 +18,9 @@ indice_5 :
   - Hans Zimmer
 indice_6 : 
   - Las Vegas
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Succès mondial associé aux Oscars, à Dustin Hoffman, à Tom Cruise et à la représentation de l’autisme, ce qui le rend très quizable."
 revue_claude: 2026-12-14
@@ -41,7 +44,3 @@ L'histoire tourne autour de la relation complexe entre deux frères, dont l'un e
 Un fait étonnant est que le film a été en partie responsable d'une augmentation de l'intérêt pour la ville de naissance de [[Barry Levinson]], [[Baltimore]], car certaines scènes ont été inspirées par ses souvenirs personnels de cette ville. 
 
 Rain Man a également établi un record en remportant quatre [[Oscars]], dont celui du meilleur film, et [[Dustin Hoffman]] a reçu l'Oscar du meilleur acteur pour sa performance, qui est souvent considérée comme un point culminant de sa carrière.
-
-###### Archives questions
-
-Quel long métrage a inspiré directement le titre et le nom du personnage principal, surnommé ainsi à cause d'une mauvaise prononciation de [[Raymond]], le frère de [[Tom Cruise]] dans l'intrigue ? <!-- cm003 remplacée 2026-11-23 -->

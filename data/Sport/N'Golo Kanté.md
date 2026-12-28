@@ -20,6 +20,12 @@ indice_6 :
   - Ballon d'Or
 questions:
  - Footballeur ayant inscrit mon 1er but en sélection nationale, le 29 mars 2016, jour de mon 25e anniversaire. J'ai commencé à l'US Boulogne. Double champion d'Angleterre.
+nationalite:
+  - "France"
+  - "Mali"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Champion du monde français très médiatisé, associé à Chelsea, Leicester et à plusieurs records de la Premier League."
 revue_claude: 2026-12-12
@@ -43,9 +49,3 @@ Il est connu pour son incroyable capacité à couvrir une grande partie du terra
 Autre fait peu connu, il a commencé sa carrière professionnelle relativement tard puisqu'il ne signe son premier contrat pro avec le [[SM Caen]] qu'en 2013, à l'âge de 22 ans. 
 
 En plus de ses exploits en club, Kanté a joué un rôle crucial dans la victoire de l'équipe de [[France]] lors de la [[Coupe du Monde de la FIFA]] 2018.
-
-###### Archives questions
-
-Quel joueur de football a remporté la [[Coupe du Monde FIFA]] en [[2018]] avec l'équipe de [[France]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel joueur a été élu meilleur joueur de la finale de la [[Ligue Europa UEFA]] en [[2019]] tout en jouant pour le [[Chelsea Football Club]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,6 +20,9 @@ indice_6 :
   - Patinoire
 questions:
  - A quel sport associe-t-on la Coupe Stanley...
+pays:
+  - "Canada"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Sport mondial majeur, riche en questions sur les règles, la NHL, la Coupe Stanley, les Jeux olympiques et Wayne Gretzky."
 revue_claude: 2026-12-06
@@ -45,7 +48,3 @@ Un fait étonnant est que le hockey sur glace fut intégré aux [[Jeux Olympique
 Aujourd'hui, le [[Championnat du monde de hockey sur glace]] est organisé par la [[Fédération internationale de hockey sur glace]] (IIHF) et se déroule chaque année, rassemblant les meilleures équipes nationales du monde. 
 
 Un record impressionnant appartient à la légende du hockey [[Wayne Gretzky]], qui détient 61 records du [[NHL]], y compris celui du plus grand nombre de points en une saison, avec un total incroyable de 215 points en 1985-1986.
-
-###### Archives questions
-
-Dans quel sport le joueur [[Wayne Gretzky]], surnommé "La Merveille", est-il considéré comme l'un des plus grands de tous les temps avec un record de [[894]] buts marqués en [[Ligue nationale de hockey]] (NHL) ? <!-- cm003 remplacée 2026-11-23 -->

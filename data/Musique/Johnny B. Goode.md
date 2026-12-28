@@ -39,7 +39,3 @@ Quelle chanson de [[Chuck Berry]], sortie en single le 31 mars 1958, raconte l'h
 Un fait étonnant est que cette chanson figurait sur le Golden Record envoyé dans l'espace à bord des sondes [[Voyager]] en 1977, faisant de [[Johnny B. Goode]] l'une des seules chansons rock à quitter notre système solaire. 
 
 La popularité du titre a contribué à faire de [[Chuck Berry]] une légende, poussant la chanson à intégrer le classement des 500 plus grandes chansons de tous les temps du magazine [[Rolling Stone]].
-
-###### Archives questions
-
-Quelle chanson de [[Chuck Berry]] est devenue célèbre pour être un modèle de réussite grâce à ses paroles décrivant un jeune guitariste talentueux ? <!-- cm003 remplacée 2026-11-23 -->

@@ -18,14 +18,14 @@ indice_5:
   - salle de concert
 indice_6:
   - auditorium
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Acoustique](https://upload.wikimedia.org/wikipedia/commons/7/77/1977_CNRZ_Physiologie_Acoustique-11-cliche_Jean_Weber.jpg)
 
 ###### Questions
 
-Dans quel domaine un phénomène découvert au [[Théâtre d'Épidaure]], construit au IVe siècle av. J.-C., permet-il à la voix d'un orateur d'être entendue distinctement par une audience de 15 000 personnes ? <!-- score: 5 -->
+Quelle science étudie la propagation du son, qui fait la réputation du théâtre d'Épidaure ?
 
 Quel aspect des concerts à la [[Philharmonie de Paris]], inaugurée en 2015, est réputé pour son exceptionnelle qualité dans le domaine de l'[[Architecture]] ?
 

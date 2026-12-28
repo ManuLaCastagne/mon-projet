@@ -9,19 +9,23 @@ fin: -79
 indice_1 : 
   - Italie
 indice_2 : 
-  - Vésuve
+  - ville romaine antique
 indice_3 : 
   - éruption volcanique
 indice_4 : 
-  - ville romaine antique
+  - cité ensevelie sous la cendre
 indice_5 : 
   - 79 après J.-C.
 indice_6 : 
-  - cité ensevelie sous la cendre
+  - Vésuve
 questions:
  - En l'an 79, avec Stabies, Oplontis, Pompéi, quelle autre cité de l'Italie ancienne fut ensevelie par l' éruption du Vésuve ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Site antique majeur souvent rapproché de Pompéi, mais offrant moins de questions indépendantes que sa voisine plus célèbre."
+revue_claude: 2026-12-25
 ---
 ![Image de Herculanum](https://upload.wikimedia.org/wikipedia/commons/d/d9/Antigua_ciudad_de_Herculano%2C_Italia%2C_2023-03-27%2C_DD_141.jpg)
 
@@ -29,7 +33,7 @@ culture_g_justification: "Site antique majeur souvent rapproché de Pompéi, mai
 
 Quel site historique a été simultanément détruit avec [[Pompéi]] lors de l'éruption du [[Vésuve]] en [[79 après J.-C.]] ?
 
-Quel fut l'un des lieux oubliés jusqu'à sa redécouverte par les fouilles archéologiques au début du [[XVIIIe siècle]] ?
+Quelle cité romaine, ensevelie en 79, est redécouverte au début du [[XVIIIe siècle]] ?
 
 Quelle cité romaine, ensevelie par une coulée pyroclastique, a révélé des fresques et mosaïques exceptionnellement bien conservées ?
 

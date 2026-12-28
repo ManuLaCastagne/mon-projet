@@ -39,9 +39,3 @@ Le [[Muppet Show]] est une célèbre émission de télévision créée par [[Jim
 Le programme est connu pour ses marionnettes charismatiques telles que [[Kermit la grenouille]], [[Piggy la cochonne]], [[Fozzie l’ours]] et [[Gonzo]], qui ont séduit aussi bien les enfants que les adultes à travers le monde. 
 
 Un fait étonnant et peu connu est que l'épisode de [[Star Wars]], avec [[Mark Hamill]] en tant qu'invité spécial, a fait découvrir à de nombreux téléspectateurs le crossover culturel à la télévision bien avant que cette pratique ne devienne courante. 
-
-###### Archives questions
-
-Quel programme télévisé novateur, créé par [[Jim Henson]], a introduit le personnage emblématique de [[Kermit la grenouille]] sur le petit écran à partir de [[1976]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle émission de télévision, diffusée pour la première fois en [[1976]], des marionnettes sont-elles devenues des stars internationales captivant petits et grands ? <!-- cm003 remplacée 2026-11-23 -->

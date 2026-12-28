@@ -22,8 +22,12 @@ indice_6 :
   - pensionnat
 questions:
  - Radicale de toute autorité par la jeunesse. Moyen métrage de Jean Vigo mettant en scène des adolescents se rebellant contre les responsables d'un collège provincial.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Œuvre importante de Jean Vigo et du cinéma français, régulièrement citée pour sa censure, sa rébellion et son influence sur la Nouvelle Vague."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Zéro de conduite](https://upload.wikimedia.org/wikipedia/commons/4/4f/Recueil._%22Z%C3%A9ro_de_conduite%22_film_de_Jean_Vigo_-_btv1b10520768c_%2824_of_28%29.jpg)
@@ -31,8 +35,6 @@ culture_g_justification: "Œuvre importante de Jean Vigo et du cinéma français
 ###### Questions
 
 Quel film réalisé par [[Jean Vigo]] en 1933 a été interdit en France pendant plus de dix ans en raison de son contenu jugé subversif?
-
-Comment s'intitule le film qui raconte la rébellion de jeunes élèves dans un internat sous la direction de [[Jean Dasté]]? <!-- score: 2 -->
 
 Quel est le titre du court-métrage français de 1933 qui a inspiré des réalisateurs tels que [[François Truffaut]] et [[Jean-Luc Godard]] pour ses thèmes révolutionnaires et son style avant-gardiste?
 

@@ -34,11 +34,3 @@ Leur nom provient de leur manière caractéristique de se déplacer en file, sem
 Un fait étonnant concernant ces chenilles est leur potentiel destructeur; en effet, en 1865, une invasion massive a été observée en [[Provence]], provoquant des dégâts significatifs sur la végétation locale. 
 
 Plus trivia parfois, leurs poils urticants libérés en 1913 ont été parmi les premières causes documentées de réactions allergiques et d'urticaire en [[Europe]], posant toujours une menace pour les animaux et les humains susceptibles.
-
-###### Archives questions
-
-Quel type de [[chenille]] forme des longues colonnes sur les arbres, phénomène observé principalement en hiver en [[Europe]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel insecte, connu pour ses poils urticants, a été étudié pour son impact écologique notamment dans les forêts de [[pin]] en [[France]] depuis les années [[1970]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le nom de la larve de papillon qui peut causer des allergies et des dommages respiratoires aux animaux domestiques et aux humains depuis les années [[2000]] ? <!-- cm003 archivée 2026-11-23 -->

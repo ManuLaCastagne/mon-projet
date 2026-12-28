@@ -22,6 +22,7 @@ questions:
  - Dans quelle religion de l'Iran ancien fondée sur une réforme du Mazdéisme par Zarathoustra a-t-on mis très tôt en place un culte du feu?
 culture_g_score: 83
 culture_g_justification: "Religion ancienne liée à la Perse, à l’Avesta, à Ahura Mazda et à l’histoire des idées religieuses, le zoroastrisme est très rentable."
+revue_claude: 2026-12-27
 ---
 ![Image de Zoroastrisme](https://upload.wikimedia.org/wikipedia/commons/1/18/Fravaharchoir.jpg)
 
@@ -29,9 +30,7 @@ culture_g_justification: "Religion ancienne liée à la Perse, à l’Avesta, à
 
 Quel est le nom de la religion fondée par [[Zarathoustra]] au cours du milieu du IIe millénaire av. J.-C., ayant influencé le [[judaïsme]], [[christianisme]] et [[islam]] ?
 
-Comment s'appelle la religion qui avait pour texte sacré l'[[Avesta]], et dont les premiers écrits datent de 224 apr. J.-C. ?
-
-Quelle religion vénère le dieu du feu, [[Ahura Mazda]], et fut la religion d'État de l'[[Empire perse]] avant la conquête musulmane en 651 apr. J.-C. ?
+Quelle religion, fondée par Zarathoustra, fut la religion d'État de l'Empire perse sassanide jusqu'à la conquête musulmane ?
 
 ###### Description
 

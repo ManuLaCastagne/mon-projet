@@ -10,27 +10,34 @@ date:
 debut: 1925
 fin: 2015
 indice_1:
-  - Navarro
-indice_2:
-  - La Rumba
-indice_3:
-  - Le Grand Pardon
-indice_4:
-  - Le Coup de Sirocco
-indice_5:
-  - acteur-réalisateur
-indice_6:
   - cinéma français
+indice_2:
+  - acteur-réalisateur
+indice_3:
+  - Le Coup de Sirocco
+indice_4:
+  - La Rumba
+indice_5:
+  - Le Grand Pardon
+indice_6:
+  - Navarro
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Acteur français associé à Navarro, au cinéma populaire et à sa relation avec Mitterrand, mais d'importance surtout nationale."
+revue_claude: 2026-12-27
 ---
 ![Image de Roger Hanin](https://upload.wikimedia.org/wikipedia/commons/f/f8/Roger_Hanin_Cannes.jpg)
 
 ###### Questions
 
-Quel acteur né à [[Alger]] réalisé le film [[Train d'enfer]], qui traite du thème du racisme en France ? <!-- score: 5 -->
+Quel acteur né à [[Alger]] a réalisé « [[Train d'enfer (film, 1985)|Train d'enfer]] », film de 1985 sur le racisme en France ?
 
-Quel acteur est le beau-frère de l'ancien président français [[François Mitterrand]] à partir de l'année 1981 ? <!-- score: 5 -->
+Quel acteur est devenu en 1959 le beau-frère de [[François Mitterrand]] en épousant la productrice [[Christine Gouze-Rénal]] ?
 
 En 1982, quel acteur-réalisateur interprète Raymond Bettoun, caïd régnant sur un clan de juifs pieds-noirs dans "[[Le Grand Pardon]]" ?
 ###### Description

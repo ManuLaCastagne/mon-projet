@@ -7,21 +7,22 @@ tags:
 debut: 1954
 fin: 1954
 indice_1 : 
-  - 1954
-indice_2 : 
-  - Indochine
-indice_3 : 
-  - Viet Minh
-indice_4 : 
   - siège
-indice_5 : 
+indice_2 : 
   - victoire vietnamienne
-indice_6 : 
+indice_3 : 
   - fin colonisation française
+indice_4 : 
+  - Viet Minh
+indice_5 : 
+  - Indochine
+indice_6 : 
+  - 1954
 questions:
  - Bataille ayant débuté un 13 mars  et m'étant achevée un 7 mai, j'ai vu la capture de 10 300 soldats français.  Suivie par les accords de Genève, j'ai mis aux prises les forces du colonel de Castries et celles du général Vô Nguyên Giap. Bataille livrée en 1954...
 culture_g_score: 80
 culture_g_justification: "Défaite française décisive en Indochine, directement liée à la décolonisation, à Giáp et aux accords de Genève."
+revue_claude: 2026-12-24
 ---
 ![Image de Bataille de Diên Biên Phu](https://upload.wikimedia.org/wikipedia/commons/6/6f/Bataille_Dien_bien_phu_05769.jpg)
 

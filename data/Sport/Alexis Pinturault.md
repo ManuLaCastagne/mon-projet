@@ -20,18 +20,22 @@ indice_6 :
   - Championnats du Monde
 questions:
  - En 2021, sport, quel skieur français a remporté le classement général de la Coupe du monde? (il a remporté le classement général de Coupe du monde, ce qui n'était pas arrivé depuis Luc Alphand et Jean-Claude Killy donc on est quand même avec des monstres !)
+nationalite:
+  - "France"
+metier:
+  - "skieur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Skieur français de premier plan, utile pour les questions sur la Coupe du monde, les Jeux d’hiver et le ski alpin contemporain."
+revue_claude: 2026-12-27
 ---
 ![Image de Alexis Pinturault](https://upload.wikimedia.org/wikipedia/commons/1/1f/Alexis_Pinturault_Grandvalira_2023_SL_1st_run_%287%29.jpg)
 
 ###### Questions
 
-En 2019, quel skieur alpin français a remporté la coupe du monde de combiné pour la quatrième fois de sa carrière ?
+Quel skieur est le seul Français à remporter le petit globe de cristal du combiné, en 2016, 2017, 2019 et 2020 ?
 
 Quel sportif a remporté la médaille d'argent dans le combiné alpin masculin aux [[Jeux Olympiques|Jeux olympiques]] de [[Pyeongchang]] en [[2018]] ?
-
-Quel skieur a été désigné porte-drapeau de la délégation française aux [[Jeux olympiques d'hiver]] de [[Pékin]] en [[2022]] ?
 
 ###### Description
 

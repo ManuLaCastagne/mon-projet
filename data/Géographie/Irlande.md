@@ -29,20 +29,18 @@ questions:
 culture_g_score: 80
 culture_g_justification: "Pays européen très présent dans les quiz par son histoire, sa littérature, sa géographie, sa culture et la question de la partition de l’île."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-28
 ---
 ![Image de Irlande](https://upload.wikimedia.org/wikipedia/commons/3/3c/Irlande1.jpg)
 
 ![[Carte_Irlande.png]]
 ###### Questions
 
-Quel pays, aujourd'hui une république, est issu de l'État libre créé par le [[traité de Londres]] de décembre 1921 ?
+Quel pays, aujourd'hui une république, est issu de l'État libre créé par le [[traité anglo-irlandais]] de décembre 1921 ?
 
-Quel pays, souvent surnommé l'[[île émeraude]], compte deux sites du [[patrimoine mondial de l'UNESCO]] : Brú na Bóinne et Skellig Michael ?
+Dans quel pays se trouvent les sites de Brú na Bóinne et de Skellig Michael, inscrits au [[patrimoine mondial de l'UNESCO]] ?
 
-Quel pays a interdit, le 29 mars 2004, de fumer dans tous les lieux de travail fermés, pubs compris ?
-
-Quel pays européen a vu l'élection de [[Mary Robinson]] comme [[première femme]] présidente en 1990, marquant une étape majeure dans l'histoire politique du pays ?
+Dans quel pays [[Mary Robinson]] devient-elle en 1990 la [[première femme]] présidente ?
 
 ###### Description
 
@@ -53,14 +51,6 @@ Site de merveilles naturelles, le paysage irlandais est dominé par des collines
 Un fait étonnant est que le [[Shannon]], le plus long fleuve d'Irlande et des îles Britanniques, s'étend sur environ 360 à 386 kilomètres selon les sources.
 
 En 1937, l'Irlande a adopté une nouvelle constitution qui fixe le nom de l'État : [[Éire]] en irlandais, Ireland en anglais.
-
-###### Archives questions
-
-En décembre 1921, à quel [[Etat]] le [[traité de Londres]] donne-t-il naissance ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quel pays, souvent surnommé l'[[île émeraude]], possède la plus grande densité de [[sites du patrimoine mondial de l'UNESCO]] par km² en [[Europe]] ? <!-- cm034 corrigée 2026-11-25 -->
-
-Quelle nation est connue pour avoir édicté une loi en 1997 interdisant de fumer à bord de tous les [[avions]] à destination ou en provenance du pays, devenant le premier pays à le faire au niveau mondial ? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

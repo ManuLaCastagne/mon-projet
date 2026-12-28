@@ -20,14 +20,18 @@ indice_6 :
   - Grand Chelem 1981
 questions:
  - Quel ancien demi de mêlée de rugby, capitaine du XV de France ayant  réalisé le Grand chelem en 1977, fut surnommé Le Petit Caporal?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Capitaine et sélectionneur marquant du rugby français, Fouroux peut être interrogé sur plusieurs périodes mais reste un sujet de niche."
+revue_claude: 2026-12-27
 ---
 ![Image de Jacques Fouroux](https://upload.wikimedia.org/wikipedia/commons/5/5f/Jacques_Fouroux_%281971%2C_La_Voulte%29.jpg)
 
 ###### Questions
 
-Quel joueur de [[rugby à XV]] français a été le capitaine de l'équipe nationale lors de la [[Tournée en Afrique du Sud]] de [[1971]] ?  
+Quel demi de mêlée conduit le XV de France au Grand Chelem 1977, réalisé avec les mêmes quinze joueurs ?
   
 Quel entraîneur a conduit l'équipe nationale française à remporter le Grand Chelem du [[Tournoi des Cinq Nations]] en [[1981]] ?  
   

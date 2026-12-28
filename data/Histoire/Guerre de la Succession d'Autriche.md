@@ -41,7 +41,3 @@ Cette guerre a vu s'opposer une coalition de puissances européennes, y compris 
 Un fait étonnant est que la [[Guerre de la Succession d'Autriche]] a permis à [[Marie-Thérèse]] de prouver sa capacité à gouverner, même si elle n'a jamais été couronnée [[empereur du Saint-Empire]]. 
 
 Le conflit s'est conclu avec le [[traité d'Aix-la-Chapelle]] en 1748, rétablissant une paix fragile mais ébranlant les équilibres de pouvoir en Europe.
-
-###### Archives questions
-
-Quelle guerre a débuté en [[1740]] à la suite de la montée sur le trône de [[Marie-Thérèse d'Autriche]], déclenchant une série de conflits en Europe ? <!-- cm003 remplacée 2026-11-23 -->

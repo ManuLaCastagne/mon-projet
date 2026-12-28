@@ -14,6 +14,7 @@ indice_5 :
   - production de sucre
 indice_6 : 
   - cogénération
+revue_claude: 2026-12-27
 ---
 
 ![Image de Bagasse](https://upload.wikimedia.org/wikipedia/commons/7/72/Engenho_da_Calheta_437.jpg)

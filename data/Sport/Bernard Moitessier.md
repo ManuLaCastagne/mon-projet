@@ -20,8 +20,14 @@ indice_6 :
   - Tahiti
 questions:
  - En 1969, quel navigateur français renonce à la victoire alors qu'il est en tête de la 1re course autour du monde en solitaire sans escale?
+nationalite:
+  - "France"
+metier:
+  - "navigateur"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Navigateur rendu célèbre par son abandon du Golden Globe Challenge et son récit, sujet marquant mais relativement spécialisé."
+revue_claude: 2026-12-27
 ---
 ![Image de Bernard Moitessier](https://upload.wikimedia.org/wikipedia/commons/4/49/Bernard_Moitessier_and_William_Rodarmor_on_Moitissier%27s_boat_Joshua_in_Tahiti_in_1971.jpg)
 
@@ -31,7 +37,7 @@ Quel est le navigateur français qui a décidé de ne pas terminer le [[Golden G
 
 Quel sportif a écrit le livre "La Longue Route" retraçant son aventure lors de la première course autour du monde sans escale en 1968-1969 ?
 
-Qui a influencé le monde de la voile en refusant la course à la victoire pour préserver son rêve de voyage autour du monde lors de la compétition de 1968 ?
+Quel navigateur installé en Polynésie a milité contre la nucléarisation du Pacifique Sud ?
 
 ###### Description
 

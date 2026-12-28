@@ -47,7 +47,3 @@ Le territoire est composé de l'île principale, [[Grande Terre]], ainsi que de 
 Fait étonnant, la Nouvelle-Calédonie abrite l'un des plus grands lagons du monde, couvrant une surface de 24 000 km², ce qui en fait un endroit prisé pour la plongée sous-marine. 
 
 La capitale de la Nouvelle-Calédonie est [[Nouméa]], qui a été fondée en 1854 et est souvent surnommée le "Paris du Pacifique" en raison de son ambiance cosmopolite et de ses infrastructures modernes.
-
-###### Archives questions
-
-Quel territoire d'outre-mer, découvert par [[James Cook]] en 1774, est connu pour son mélange unique de cultures kanak, mélamique et européenne ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

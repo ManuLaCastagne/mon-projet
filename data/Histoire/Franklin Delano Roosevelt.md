@@ -7,29 +7,29 @@ tags:
 debut: 1882
 fin: 1945
 indice_1:
-  - Franklin Delano
-indice_2:
-  - Président des États-Unis
-indice_3:
-  - Nouvelle Donne
-indice_4:
-  - Seconde Guerre mondiale
-indice_5:
-  - Eleanor
-indice_6:
   - Theodore
+indice_2:
+  - Eleanor
+indice_3:
+  - Seconde Guerre mondiale
+indice_4:
+  - Président des États-Unis
+indice_5:
+  - Nouvelle Donne
+indice_6:
+  - Franklin Delano
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Président américain fondamental, lié au New Deal, à la Grande Dépression, à la Seconde Guerre mondiale et à l’histoire institutionnelle des États-Unis."
+revue_claude: 2026-12-24
 ---
 ![Image de Roosevelt](https://upload.wikimedia.org/wikipedia/commons/3/32/Vincenzo_Laviosa_-_Franklin_D._Roosevelt_-_Google_Art_Project.jpg)
 
 ###### Questions
 
-Qui a inspiré le nom du "[[Teddy Bear]]" ?
-
-Quel [[Président des États-Unis|président des États-Unis]] a signé le [[New Deal]] durant la [[Grande Dépression]] en [[1933]] ?
-
-Quel homme politique américain est élu Président des Etats-Unis en 1933?
+Quel [[Président des États-Unis|président des États-Unis]], élu le 8 novembre 1932, lance le [[New Deal]] pour combattre la [[Grande Dépression]] ?
 
 Quel président américain a servi quatre mandats après avoir été élu pour la première fois en [[1932]] ?
 

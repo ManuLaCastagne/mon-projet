@@ -7,21 +7,25 @@ tags:
 debut: 1961
 fin: 
 indice_1 : 
-  - 1961
+  - CIA
 indice_2 : 
-  - Cuba
+  - échec
 indice_3 : 
   - invasion
 indice_4 : 
-  - CIA
-indice_5 : 
   - Fidel Castro
+indice_5 : 
+  - 1961
 indice_6 : 
-  - échec
+  - Cuba
 questions:
  - Que par 3 routes traversant un marécage, je comprenais Playa Larga et Playa Giron, où arrivèrent des troupes d'exilés venus mettre fin à une révolution. Site de l'île de Géographie/Cuba...
+pays:
+  - "Cuba"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Échec militaire emblématique de la guerre froide, la Baie des Cochons relie Cuba, Kennedy, Castro et les tensions américano-soviétiques."
+revue_claude: 2026-12-24
 ---
 ![Image de Baie des Cochons](https://upload.wikimedia.org/wikipedia/commons/b/b4/Baie_des_Cochons_locator_map.svg)
 
@@ -29,7 +33,7 @@ culture_g_justification: "Échec militaire emblématique de la guerre froide, la
 
 Quel lieu à [[Cuba]] a été le site d'une tentative ratée d'invasion soutenue par les [[États-Unis]] en [[1961]] ?
 
-Quel site le président [[John F. Kennedy]] a utilisé comme référence pour une opération militaire secrète en [[1961]] durant la [[Guerre froide]] ?
+Quel lieu de [[Cuba]] donne son nom au débarquement manqué d'exilés cubains, soutenu par l'administration de [[John F. Kennedy]] en avril 1961 ?
 
 Quelle baie est devenue célèbre après une opération menée par des exilés cubains entraînés par la [[CIA]] en [[1961]] ?
 

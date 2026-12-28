@@ -14,6 +14,7 @@ indice_5 :
   - Art équestre
 indice_6 : 
   - Aubervilliers
+revue_claude: 2026-12-27
 ---
 
 ![Image de Zingaro](https://upload.wikimedia.org/wikipedia/commons/c/cd/El_zingaro2.jpg)
@@ -23,8 +24,6 @@ indice_6 :
 Quel est le nom de la compagnie de théâtre équestre fondée par [[Bartabas]] en 1984 ?
 
 Quelle compagnie est célèbre pour ses spectacles combinant art équestre, musique et danse, souvent présentés sous chapiteau ?
-
-Quel est le nom associé aux spectacles qui ont révolutionné la mise en scène et l'esthétique de l'art équestre moderne en France ?
 
 ###### Description
 

@@ -39,11 +39,3 @@ Quelle mini-série de 1980 avec [[Richard Chamberlain]] adapte le roman de [[Jam
 ###### Description
 
 [[Shogun Cinéma]] est un festival de films japonais qui rend hommage à l'âge d'or du cinéma japonais, notamment les années 1950. Célébrant des réalisateurs emblématiques tels que [[Akira Kurosawa]], dont le chef-d'œuvre "Rashomon" a remporté le Lion d'Or au Festival de Venise en 1951, le festival met également en avant des acteurs légendaires comme [[Toshiro Mifune]]. En 1954, "Les Sept Samouraïs" de Kurosawa, souvent projeté lors de l'événement, a révolutionné le genre du film d'action. Ce festival met en lumière des classiques du cinéma tout en introduisant le public contemporain à des trésors cachés de la riche histoire cinématographique du Japon.
-
-###### Archives questions
-
-Dans quel film de 1980 un diplomate britannique est-il plongé dans le monde des [[samouraïs]] devenant un des premiers liens entre le [[Japon]] et l'[[Occident]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre du film relatant l'émergence d'un puissance avide de progresser, incarne la complexité des rapports culturels entre le [[Royaume-Uni]] et le [[Japon]] dans les années 1600 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment se nomme l'adaptation cinématographique de 1980 de l'œuvre littéraire de [[James Clavell]] relatant l'histoire d'un navigateur anglais embrassant la vie [[nippone]] ? <!-- cm003 remplacée 2026-11-23 -->

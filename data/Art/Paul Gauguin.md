@@ -23,18 +23,24 @@ indice_6 :
   - Cloisonnisme
 questions:
  - Artiste peignant à la campagne, le dimanche  quand il était employé, avant ses séjours à Pont-Aven, en Polynésie ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 89
 culture_g_justification: "Gauguin est incontournable pour le postimpressionnisme, Tahiti, les voyages, les œuvres célèbres et les débats sur la modernité artistique."
+revue_claude: 2026-12-23
 ---
 ![Image de Paul Gauguin](https://upload.wikimedia.org/wikipedia/commons/9/9d/Paul_Gauguin_-_Fatata_te_Miti_%28By_the_Sea%29_-_Google_Art_Project.jpg)
 
 ###### Questions
 
-Quel artiste a quitté [[Paris]] pour s'installer à [[Tahiti]] en 1891, à la recherche d'une vie plus simple et d'inspiration exotique ?
+Quel peintre obtient en 1891 une mission artistique à [[Tahiti]], où il s'installe dans le village de [[Mataiea]] ?
 
-Quel peintre post-impressionniste a créé l'œuvre célèbre "[[D'où venons-nous ? Que sommes-nous ? Où allons-nous ?]]" en 1897 ?
+Quel peintre considère « [[D'où venons-nous ? Que sommes-nous ? Où allons-nous ?]] », peint en 1897, comme son testament pictural ?
 
-Quel artiste, connu pour son style coloré et primitif, a travaillé comme agent de change à la [[Bourse de Paris]] avant de se consacrer pleinement à la peinture dans les années 1880 ?
+Quel peintre devient agent de change à la [[Bourse de Paris]] avant de se consacrer à la peinture ?
 
 ###### Description
 

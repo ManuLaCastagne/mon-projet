@@ -22,14 +22,13 @@ questions:
  - Me développant grâce à l'invention par V.Cerf et B.Khan du protocole IP, à la base de tout échange de données, je suis le réseau télématique mondial constitué de millions de réseaux.  Permettant de consulter des sites Web, je suis…
 culture_g_score: 100
 culture_g_justification: "Internet est une référence incontournable des quiz contemporains, à la fois technologique, historique, sociale, économique et culturelle."
+revue_claude: 2026-12-27
 ---
 ![Image de Internet](https://upload.wikimedia.org/wikipedia/commons/0/0b/Internet-problems.svg)
 
 ###### Questions
 
 Quel réseau informatique est né en [[1969]] avec le projet [[ARPANET]] du département de la Défense des États-Unis ? <!-- score: 5 -->
-
-Quelle technologie a vu le jour en [[1991]] avec la création du [[World Wide Web]] par [[Tim Berners-Lee]] au [[CERN]] ?
 
 Quel concept a été ajouté à la liste des candidats pour le prix [[Nobel de la Paix]] en [[2010]] pour son impact global sur la communication et la diffusion de l'information ?
 

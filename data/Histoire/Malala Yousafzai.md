@@ -18,6 +18,11 @@ indice_5 :
   - Moi
 indice_6 : 
   - Malala
+nationalite:
+  - "Pakistan"
+metier:
+  - "militante"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Militante, lauréate du Nobel et symbole de l’éducation des filles, elle revient régulièrement dans les quiz contemporains."
 revue_claude: 2026-12-06
@@ -39,9 +44,3 @@ Née le 12 juillet [[1997]] à [[Mingora]] dans la vallée de [[Swat]] au [[Paki
 Son incroyable détermination l'a menée à fonder le [[Malala Fund]], qui travaille pour assurer la scolarisation des jeunes filles à travers le monde. 
 
 Un fait étonnant peu connu est que lors de son discours aux [[Nations Unies]] en [[2013]], elle portait le châle de [[Benazir Bhutto]], ancienne Première ministre pakistanaise, symbolisant la lutte continue pour les droits des femmes au Pakistan.
-
-###### Archives questions
-
-Quel est le nom de la défenseure de l'éducation des filles, devenue célèbre à la suite de ses discours à l'[[Histoire/ONU]] et pour avoir co-écrit le livre "[[I Am Malala]]" en 2013 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle activiste a été nommée [Ambassadrice de paix de l'ONU]] en 2017, faisant d'elle la plus jeune à obtenir ce titre dans l'histoire de cette organisation ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

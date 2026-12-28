@@ -7,29 +7,28 @@ tags:
 debut: 15
 fin: 59
 indice_1 : 
-  - Mère de Néron
+  - Dynastie Julio-Claudienne
 indice_2 : 
-  - Épouse de l'empereur Claude
+  - Personnalité influente de l'Empire romain
 indice_3 : 
   - Sœur de Caligula
 indice_4 : 
-  - Assassinat présumé par ordres de son fils
+  - Épouse de l'empereur Claude
 indice_5 : 
-  - Dynastie Julio-Claudienne
+  - Assassinat présumé par ordres de son fils
 indice_6 : 
-  - Personnalité influente de l'Empire romain
+  - Mère de Néron
 questions:
  - Quelle princesse romaine empoisonna son mari Claude (empereur) pour placer son fils Néron sur le trône ?
 culture_g_score: 64
 culture_g_justification: "Figure importante de la dynastie julio-claudienne, utile pour les successions de Caligula, Claude et Néron ainsi que les intrigues impériales."
+revue_claude: 2026-12-25
 ---
 ![Image de Agrippine (Antiquité)](https://upload.wikimedia.org/wikipedia/commons/d/d3/P1150135_Louvre_Agrippine_ancienne_Ma3133_rwk.jpg)
 
 ###### Questions
 
-Quel personnage historique, grand-mère de [[Néron]], a été assassinée en [[59]] après J.-C. sur ordre de son propre fils, l'empereur [[Néron]] ?
-
-Qui a joué un rôle crucial dans l'ascension au pouvoir de son frère [[Caligula]] en [[37]] après J.-C. avant de devenir elle-même l'impératrice de [[Rome]] ?
+Quelle mère de [[Néron]] est assassinée en 59 apr. J.-C. sur ordre de son fils ?
 
 Quelle femme influente de l'[[Empire Romain]], mère de [[Néron]], a épousé son oncle l'empereur [[Claude]] pour renforcer son pouvoir en [[49]] après J.-C. ?
 

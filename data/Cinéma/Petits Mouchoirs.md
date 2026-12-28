@@ -39,9 +39,3 @@ Quelle comédie dramatique française de 2010 a attiré près de 5,5 millions de
 ###### Description
 
 [[Les Petits Mouchoirs]] est un film réalisé par [[Guillaume Canet]], sorti en 2010. Ce drame français réunit un casting remarquable avec des acteurs tels que [[François Cluzet]], [[Marion Cotillard]] et [[Benoît Magimel]]. L'histoire se concentre sur un groupe d'amis qui, après un événement tragique, partent en vacances à [[Cap Ferret]], un lieu clé qui devient un personnage à part entière du film. [[Les Petits Mouchoirs]] a été un grand succès au box-office français, devenant l'un des films les plus vus de l'année 2010 avec plus de 5 millions d'entrées.
-
-###### Archives questions
-
-Quel long-métrage français a réuni les acteurs [[Marion Cotillard]], [[François Cluzet]], et [[Jean Dujardin]] dans une histoire tournée principalement dans la région de la [[Nouvelle-Aquitaine]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film est une comédie dramatique qui a connu un succès commercial important en France, attirant plus de [[5,2 millions]] de spectateurs lors de sa sortie en salles ? <!-- cm003 remplacée 2026-11-23 -->

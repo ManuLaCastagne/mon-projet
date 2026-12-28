@@ -23,6 +23,11 @@ indice_6 :
   - Robie House
 questions:
  - A quel architecte américain, maître du courant organique, doit-on le musée Guggenheim de New York?
+nationalite:
+  - "États-Unis"
+metier:
+  - "architecte"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Architecte majeur du XXe siècle, associé à plusieurs bâtiments célèbres et à l’architecture organique américaine."
 revue_claude: 2026-12-13
@@ -46,9 +51,3 @@ Il est l'un des pionniers du mouvement architectural moderniste et a conçu plus
 Un fait étonnant est qu'il a conçu le célèbre musée [[Solomon R. Guggenheim Museum]] à New York, qui fut inauguré en 1959, peu après sa mort, et il s'agit de l'un de ses derniers projets majeurs. 
 
 Un autre aspect marquant de sa carrière est qu'il a travaillé sur plusieurs maisons connues sous le nom de "Prairie Houses", où la [[Kauffman House]], mieux connue sous le nom de [[Fallingwater]], construite en 1935, est souvent citée comme l'un des exemples les plus emblématiques de sa vision architecturale.
-
-###### Archives questions
-
-Quel maître de l'architecture a connu une carrière prolifique en Amérique et a conçu la résidence emblématique appelée [[Fallingwater]] en 1935, souvent considérée comme l'une des plus grandes réussites architecturales du XXᵉ siècle ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre architecte a conçu l'hotel [[Imperial]] à [[Tokyo]], un bâtiment qui a étonnamment survécu au tremblement de terre de 1923 grâce à ses techniques innovantes de construction antisismique ? <!-- cm003 remplacée 2026-11-23 -->

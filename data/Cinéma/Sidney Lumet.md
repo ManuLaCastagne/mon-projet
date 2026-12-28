@@ -20,6 +20,11 @@ indice_5:
   - Le Crime de l'Orient-Express
 indice_6:
   - Serpico
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Réalisateur majeur du cinéma américain associé à plusieurs films classiques et à des acteurs célèbres."
 revue_claude: 2026-12-15
@@ -43,13 +48,3 @@ Qui réalise ''[[Network : Main basse sur la télévision]]'' (1976) ?
 Lumet a également réalisé le chef-d'œuvre "[[Dog Day Afternoon]]" en 1975, mettant en vedette [[Al Pacino]] dans le rôle d'un braqueur de banque en plein été new-yorkais. 
 
 En 2007, peu avant sa mort, Lumet a livré "[[Before the Devil Knows You're Dead]]", un thriller familial intense qui a prouvé qu'il n'avait rien perdu de son savoir-faire cinématographique.
-
-###### Archives questions
-
-Pour quel cinéaste américain [[Sean Connery]] a-t-il tourné à cinq reprises, notamment dans "[[Le Crime de l'Orient-Express]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel réalisateur emblématique du [[cinéma américain]] a dirigé [[Al Pacino]] dans le film "Serpico" sorti en 1973 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a réalisé [[Douze hommes en colère]] en 1957, dont l'action se déroule principalement dans une seule salle, avec pour intrigue principale un jury débattant d'une affaire de meurtre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a réalisé [[Network]] paru en 1976 qui critique sévèrement le monde des médias et de la télévision ? <!-- cm003 remplacée 2026-11-23 -->

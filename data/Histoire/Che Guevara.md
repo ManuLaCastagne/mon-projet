@@ -6,8 +6,15 @@ tags:
   - Argentine
   - Cuba
 date: 1964
+nationalite:
+  - "Argentine"
+  - "Cuba"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Icône mondiale de la révolution cubaine, fréquemment associée à Cuba, Fidel Castro, la guérilla et les mouvements révolutionnaires."
+revue_claude: 2026-12-24
 ---
-Question : En 1964 à [[Genève]], quel [[Argentin]], figure de la révolution cubaine, répond aux questions de la [[Radio  télévision suisse]] ?
 
+###### Questions
+
+En 1964 à [[Genève]], quel [[Argentin]], figure de la révolution cubaine, répond aux questions de la [[Radio télévision suisse]] ?

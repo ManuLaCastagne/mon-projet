@@ -22,6 +22,12 @@ indice_6 :
   - rock alternatif
 questions:
  - En 1973, quel artiste américain évoque James Dean dans sa chanson "Walk on the wild side"?
+nationalite:
+  - "États-Unis"
+metier:
+  - "musicien"
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure centrale du rock, exploitable par Velvet Underground, Andy Warhol, ses albums et ses chansons, avec une forte récurrence dans les quiz musicaux."
 revue_claude: 2026-12-19
@@ -46,9 +52,3 @@ Né en 1942, cet artiste a fondé en 1964 le groupe [[The Velvet Underground]], 
 En 1996, [[The Velvet Underground]] a été intronisé au [[Rock and Roll Hall of Fame]], marquant leur importance dans l'histoire de la musique. 
 
 Un fait étonnant à connaître est que [[Lou Reed]] a produit en 1975 un album conceptuel intitulé "Metal Machine Music", considéré comme l'un des disques les plus bruyants et difficiles d'écoute jamais enregistrés, et qui, selon les légendes urbaines, aurait été conçu en partie pour mettre fin à son contrat avec sa maison de disque.
-
-###### Archives questions
-
-Quel membre emblématique du groupe [[The Velvet Underground]] a travaillé étroitement avec l'artiste [[Andy Warhol]] dans les années 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre musicien a interprété la chanson iconique "Walk on the Wild Side" sortie en 1972 ? <!-- cm003 remplacée 2026-11-23 -->

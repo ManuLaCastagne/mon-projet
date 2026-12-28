@@ -24,6 +24,7 @@ questions:
  - Titre dont une version française a été écrite par Alain Boublil, mes paroles évoquant une bataille décrivent une capitulation sans condition devant l'amour.
 culture_g_score: 73
 culture_g_justification: "Chanson d’ABBA très connue, permettant de croiser Eurovision, pop suédoise et référence à la bataille napoléonienne."
+revue_claude: 2026-12-28
 ---
 ![Image de Waterloo](https://upload.wikimedia.org/wikipedia/commons/2/29/Bataille_Waterloo_1815_reconstitution_2011_cuirassier.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Chanson d’ABBA très connue, permettant de croiser E
 
 Quelle chanson du groupe [[ABBA]] a remporté le [[Concours Eurovision de la chanson]] en 1974 ?
 
-Quel titre du groupe [[ABBA]] fait référence à une célèbre bataille historique survenue en 1815 ?
+Quelle chanson d'[[ABBA]] compare la reddition d'une amoureuse à celle de [[Napoléon]] en 1815 ?
 
-Dans quel morceau le groupe [[ABBA]] évoque-t-il une défaite militaire à travers une métaphore amoureuse ?
+Quel titre devient en 1974 le premier des neuf numéros un d'[[ABBA]] au Royaume-Uni ?
 
 ###### Description
 

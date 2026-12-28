@@ -9,7 +9,9 @@ date:
 debut: 1775
 fin: 1817
 indice_1 : 
-  - « Orgueil et Préjugés » est l'une de ses œuvres les plus célèbres
+  - "L'Abbaye de Northanger"
+indice_1_archive_cm102:
+  - "« Orgueil et Préjugés » est l'une de ses œuvres les plus célèbres"
 indice_2 : 
   - ses romans se déroulent souvent dans la campagne anglaise
 indice_3 : 
@@ -19,12 +21,21 @@ indice_4 :
 indice_5 : 
   - elle est morte à 41 ans
 indice_6 : 
-  - son prénom est Jane
+  - "Orgueil et Préjugés (1813)"
+indice_6_archive_cm102:
+  - "son prénom est Jane"
 questions:
  - En 1813, dans "Orgueil et Préjugés", quelle romancière britannique met en scène un couple et ses cinq filles ?
  - En 1813, quelle romancière anglaise étudie la société provinciale  à travers les amours des soeurs Bennet, dans le livre "Orgueil et Préjugés"?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "romancière"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Jane Austen est une référence universelle offrant de multiples questions sur ses romans, leurs personnages, l’Angleterre et les adaptations."
+revue_claude: 2026-12-27
 ---
 ![Image de Jane Austen](https://upload.wikimedia.org/wikipedia/commons/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg)
 

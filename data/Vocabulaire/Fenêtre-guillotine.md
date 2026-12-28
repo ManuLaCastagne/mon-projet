@@ -1,4 +1,3 @@
 ###### Questions 
 
-Quel type de fenêtre dont le châssis glisse verticalement entre deux rainures porte le nom d'un ancien instrument de supplice ?
-
+Quelle baie vitrée, dont le châssis glisse verticalement entre deux rainures, doit son nom à un instrument de supplice de la Révolution ?

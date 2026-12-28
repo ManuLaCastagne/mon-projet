@@ -14,17 +14,12 @@ indice_5 :
   - Bois
 indice_6 : 
   - Contenance
+revue_claude: 2026-12-27
 ---
 
 ![Image de Barricot](https://upload.wikimedia.org/wikipedia/commons/9/9b/LL-Q14185_%28oci%29-Davidgrosclaude-barric%C3%B2t.wav)
 
 ###### Questions
-
-Quel est le terme utilisé pour désigner un petit fût en bois utilisé à [[Bordeaux]] pour le vieillissement de vins de [[cognac]] ?
-
-Quel récipient traditionnel stocke souvent du [[madère]] et est également connu pour sa capacité à contenir environ 225 litres ?
-
-Comment appelle-t-on un conteneur en bois, souvent associé au vieillissement du [[vin]] dans les régions vinicoles françaises ?
 
 ###### Description
 

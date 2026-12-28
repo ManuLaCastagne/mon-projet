@@ -22,6 +22,11 @@ indice_6:
   - actrice française
 questions:
   - Partenaire de Cécile de France dans "Mademoiselle de Jonquières" et de Virginie Efira dans "Reine Victoria" et "Sybil", je joue ma fantaisie comique dans "Antoinette dans les Cévennes". Devenue populaire en incarnant...
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Actrice française contemporaine identifiable par Dix pour cent et son César, mais encore moins incontournable dans la culture générale globale."
 revue_claude: 2026-12-16
@@ -45,9 +50,3 @@ En 2020, elle a remporté le [[César de la meilleure actrice]] pour son interpr
 Elle est également apparue dans des films marquants tels que "[[Ava]]" en 2017, réalisé par [[Léa Mysius]], et "[[Nos batailles]]" en 2018, réalisé par [[Guillaume Senez]]. 
 
 En plus de son succès au cinéma, [[Laure Calamy]] a su s'imposer comme une figure incontournable de la scène artistique française au cours des années 2010 et 2020.
-
-###### Archives questions
-
-Dans [[Antoinette dans les Cévennes]], film de [[Caroline Vignal]] de 2020, qui joue le rôle principal ce qui lui a valu le [[César de la Meilleure Actrice]] en 2021 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans [[Dix pour cent]], diffusé entre 2015 et 2020, qui joue le rôle de [[Noémie Leclerc]], une assistante maladroite et attachante ? <!-- cm003 remplacée 2026-11-23 -->

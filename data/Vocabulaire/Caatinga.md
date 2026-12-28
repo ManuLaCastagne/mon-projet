@@ -14,6 +14,7 @@ indice_5 :
   - biome
 indice_6 : 
   - Nordeste
+revue_claude: 2026-12-27
 ---
 
 ![Image de Caatinga](https://upload.wikimedia.org/wikipedia/commons/2/2a/Caatinga-400x300.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le type de [[biome]] unique qui se trouve principalement dans le nord-est du [[Brésil]], caractérisé par un climat semi-aride et une végétation xérophile ?  
-
-Quel est le nom de la région où les habitants locaux doivent s'adapter à des conditions climatiques difficiles et où la biodiversité est surprenamment riche malgré le manque d'eau ?  
 
 Quel est le biome souvent associé aux plantes résistantes telles que les cactus, et qui abrite des espèces endémiques telles que le [[Mocó]] et le [[Carcará]] ?
 

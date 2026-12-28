@@ -46,9 +46,3 @@ Cette bataille fut un moment décisif pour la France, marquant l'une des victoir
 Un fait étonnant est que, pendant ces affrontements, la tradition veut que le célèbre échange « [[Messieurs les Anglais]], tirez les premiers! » ait eu lieu, soulignant un sens de courtoisie et de bravoure qui caractérisa ce jour.
 
 Cette victoire permit à [[Louis XV]] d'asseoir temporairement son influence sur les [[Pays-Bas autrichiens]], illustrant l'habileté stratégique des forces françaises du XVIIIe siècle.
-
-###### Archives questions
-
-Quel affrontement historique est célèbre pour l'échange de mots entre [[Lord Charles Hay]] et le [[comte d'Auteroche]], illustrant le fair-play des belligérants au milieu d'une bataille en mai [[1745]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors de quelle célèbre confrontation, le maréchal de [[Saxe]] a-t-il brillamment mené les troupes françaises contre les armées alliées de [[Grande-Bretagne]], des [[Pays-Bas autrichiens]] et du [[Saint-Empire]] ? <!-- cm003 remplacée 2026-11-23 -->

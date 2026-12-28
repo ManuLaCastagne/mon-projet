@@ -20,6 +20,12 @@ indice_5:
   - Protégé de Louis XIV
 indice_6:
   - Critique littéraire
+nationalite:
+  - "France"
+metier:
+  - "critique littéraire"
+  - "poète"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Poète et critique majeur du classicisme français, fréquemment associé à L’Art poétique, aux moralistes et à la querelle littéraire."
 ---

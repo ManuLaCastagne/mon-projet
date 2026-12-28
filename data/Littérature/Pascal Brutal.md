@@ -45,11 +45,3 @@ Ce personnage est connu pour vivre dans une France dystopique où il incarne le 
 Un fait étonnant est qu'en 2010, [[Pascal Brutal]] a remporté le Fauve d'Or pour le meilleur album de l'année au [[Festival international de la bande dessinée d'Angoulême]], devenant ainsi le premier personnage de bande dessinée française à être célébré pour sa satire incisive sur la masculinité. 
 
 Les histoires de Pascal Brutal se déroulent dans un futur proche où les repères traditionnels de la société ont disparu, ce qui en fait un matériau riche pour l'exploration sociale par son créateur [[Riad Sattouf]].
-
-###### Archives questions
-
-Quel héros de fiction, connu pour son impressionnante virilité et ses aventures exubérantes, a remporté le Grand Prix du festival [[Angoulême]] de la bande dessinée en 2010 pour le quatrième tome de sa série ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de bandes dessinées, créé par [[Riad Sattouf]], est la figure centrale d'une série commencée en 2006 où il navigue dans un monde post-apocalyptique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel protagoniste, dépeint comme le dernier homme viril de France dans un futur dystopique, a fait ses débuts dans les pages du magazine [[Fluide Glacial]] ? <!-- cm003 remplacée 2026-11-23 -->

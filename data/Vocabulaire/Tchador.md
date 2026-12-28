@@ -14,6 +14,7 @@ indice_5 :
   - modestie
 indice_6 : 
   - moyen-orient
+revue_claude: 2026-12-27
 ---
 
 ![Image de Tchador](https://upload.wikimedia.org/wikipedia/commons/8/8a/2009_Herat_Afghanistan_4112231650.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le vêtement traditionnel souvent porté par les femmes musulmanes en [[Iran]], couvrant tout le corps sauf le visage ?
-
-Quel terme désigne l'habit qui a été sujet de débats en [[France]] concernant la laïcité et le port des signes religieux dans l'espace public ?
 
 Quel vêtement est porté par certaines femmes musulmanes et a été popularisé notamment à travers les reportages sur la révolution islamique en [[Iran]] de 1979 ?
 

@@ -44,9 +44,3 @@ Cependant, son importance dans le paysage médiatique international est indénia
 Un fait étonnant est qu'en 2020, [[RFI]] a battu un record d'audience avec près de 40,8 millions d'auditeurs chaque semaine dans le monde, malgré sa diffusion uniquement radio et numérique. 
 
 Enfin, [[RFI]] est souvent utilisée comme source d'actualité fiable et est accessible dans plus de 150 pays, ce qui en fait l'un des médias internationaux français les plus répandus.
-
-###### Archives questions
-
-Quel média a diffusé sa première émission télévisée le 6 janvier 1975, bien qu'il soit principalement reconnu pour faire des transmissions radio ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle organisation, établie en 1975, est essentielle pour la diffusion internationale de la culture et de la langue française à travers des programmes disponibles en plusieurs langues ? <!-- cm003 remplacée 2026-11-23 -->

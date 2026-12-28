@@ -42,11 +42,3 @@ Il était l'amant de [[Cybele]], la déesse mère, et son culte s'est étendu ju
 Un aspect peu connu de [[Attis]] est qu'il est souvent représenté avec un bonnet phrygien, symbole qui sera plus tard adopté par les révolutionnaires lors de la [[Révolution française]] en 1789. 
 
 Selon la légende, pour montrer sa dévotion à [[Cybele]], [[Attis]] se serait castré sous un pin, et cet arbre est devenu un symbole sacré dans son culte et ses célébrations.
-
-###### Archives questions
-
-Dans la mythologie, quel amant de [[Nana]] a été transformé en pin après avoir été frappé de folie par [[Cybele]], devenant ainsi la divinité tutélaire des bergers et des troupeaux en [[Phrygie]], une région de l'ancienne [[Asie Mineure]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la divinité phrygienne qui était un compagnon de la déesse [[Cybele]] et qui aurait été ressuscité après sa mort, symbolisant le cycle de mort et de renaissance, et qui est souvent commémoré lors des fêtes du [[22 mars]] à [[Rome]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans la mythologie gréco-romaine, quel personnage, parfois associé au phrygien [[Agdistis]], se mutile de chagrin après sa découverte d'une trahison amoureuse ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->

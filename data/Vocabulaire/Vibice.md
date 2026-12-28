@@ -15,6 +15,7 @@ indice_5:
   - éruptions
 indice_6:
   - piqûre d'insecte
+revue_claude: 2026-12-27
 ---
 
 ![Image de Vibice](https://upload.wikimedia.org/wikipedia/commons/b/b6/Whirlabout_%28Polites_vibex_praeceps%29_mating.jpg)
@@ -22,8 +23,6 @@ indice_6:
 ###### Questions
 
 Quel aspect clinique du [[purpura]] avec la [[pétéchie]] et l'[[ecchymose]] est visible par des stries cutanées ?
-
-Quel est le terme médical utilisé pour une ecchymose linéaire, et pour décrire une sorte de lésion cutanée en relief résultant souvent d'une blessure ou d'une pression sur la peau ? <!-- score: 3 -->
 
 ###### Description
 

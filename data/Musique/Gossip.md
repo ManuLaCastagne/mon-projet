@@ -48,13 +48,3 @@ La chanteuse charismatique [[Beth Ditto]], avec sa voix puissante et son style a
 En 2006, leur album "[[Standing in the Way of Control]]" a propulsé le groupe sur la scène internationale, en grande partie grâce à la popularité du titre phare dans la série [[Skins]].
 
 Un fait étonnant à propos de [[Gossip]] est que [[Beth Ditto]] a fait sensation en battant un record en courant sur un tapis roulant à talons hauts lors d'une émission télévisée en Italie, ce qui a renforcé son image de performeuse audacieuse et iconoclaste.
-
-###### Archives questions
-
-Quel morceau, sorti en 2006, a propulsé [[Gossip]] à la reconnaissance internationale avec son son électrisant et a été inclus dans leur album "[[Standing in the Way of Control]]" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe, formé en 1999 à [[Olympia (salle)]] dans l'[[État de Washington]], est connu pour sa musique influencée par le [[punk]] et le [[dance-rock]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel groupe, mené par la charismatique chanteuse [[Beth Ditto]], a joué un rôle clé dans la montée de la musique [[indie]] au milieu des années 2000 ? <!-- cm003 remplacée 2026-11-23 -->
-
-I heard. Formé de 2 filles et un garçon, dont Hannah Blilie à la batterie et Brace Paine à la guitare, je connais le succès avec l'album "Standing in the way of control" ainsi qu'avec le tube "Heavy cross". Groupe dont la séparation est annoncée en 2016... <!-- source: tv --> <!-- cm003 remplacée 2026-11-23 -->

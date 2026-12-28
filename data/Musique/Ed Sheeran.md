@@ -22,16 +22,23 @@ indice_6 :
   - tournées mondiales
 questions:
  - Quel chanteur et guitariste britannique, interprète des tubes "Sing" et "Thinking out loud", porte plus d'une centaine de tatouages sur le corps?
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "chanteur"
+  - "auteur-compositeur-interprète"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Chanteur pop mondialement connu, fréquemment associé à «Shape of You», ses records, ses albums et ses distinctions."
+revue_claude: 2026-12-28
 ---
 ![Image de Ed Sheeran](https://upload.wikimedia.org/wikipedia/commons/1/13/Ed_Sheeran_%288507731877%29.jpg)
 
 ###### Questions
 
-Quel artiste britannique a battu le record du plus long séjour à la première place du [[UK Singles Chart]] en 2017 avec son hit "[[Shape of You]]"?
+Quel chanteur britannique reste 14 semaines numéro un au Royaume-Uni en 2017 avec « [[Shape of You]] » ?
 
-Quel chanteur a été nommé [[Officier de l'Ordre de l'Empire britannique]] ([[OBE]]) en 2017 pour ses services à la musique et à la charité?
+Quel chanteur britannique est fait membre de l'[[ordre de l'Empire britannique]] (MBE) en juin 2017 pour services rendus à la musique et à la charité ?
 
 Quel artiste a remporté le prix de l'[[Artiste de l'année]] aux [[MTV Video Music Awards]] en 2017?
 

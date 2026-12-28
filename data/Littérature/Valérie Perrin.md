@@ -18,6 +18,12 @@ indice_5 :
   - Prix Maison de la Presse
 indice_6 : 
   - Amour et hasard
+nationalite:
+  - "France"
+metier:
+  - "romancière"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Romancière contemporaine à succès en France, mais encore peu installée dans le socle classique des quiz généralistes."
 revue_claude: 2026-12-21
@@ -41,9 +47,3 @@ Elle a reçu le prestigieux Prix Maison de la Presse en [[2018]] pour son roman 
 Un fait étonnant, que peu de gens connaissent, est que [[Valérie Perrin]] travaille souvent en complicité avec son partenaire [[Claude Lelouch]], pour qui elle a été photographe de plateau, apportant ainsi un regard singulier sur ses œuvres. 
 
 En [[2020]], elle a de nouveau marqué les esprits avec la parution de son livre "Les Oubliés du Dimanche", consolidant sa réputation sur la scène littéraire internationale.
-
-###### Archives questions
-
-Quelle romancière a collaboré avec [[Claude Lelouch]] pour écrire des scénarios de films après avoir publié "[[Les Oubliés du dimanche]]" en [[2015]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain a été désigné comme l'un des talents à suivre de la littérature contemporaine suite au succès de "[[Trois]]" publié en [[2021]] ? <!-- cm003 remplacée 2026-11-23 -->

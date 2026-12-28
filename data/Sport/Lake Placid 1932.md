@@ -20,14 +20,13 @@ indice_6:
   - février 1932
 culture_g_score: 44
 culture_g_justification: "Édition historique des Jeux d’hiver, mais généralement réduite à quelques repères sur le lieu et la période."
+revue_claude: 2026-12-27
 ---
 ![Image de Lake Placid 1932](https://upload.wikimedia.org/wikipedia/commons/8/82/Olympic_Bobsled_Run_Lake_Placid2.jpg)
 
 ###### Questions
 
 Quel événement sportif a marqué la première apparition des [[Jeux olympiques d'hiver]] aux [[États-Unis]] ?
-
-Dans quelle ville des [[États-Unis]] a eu lieu la première participation aux [[Jeux olympiques d'hiver]] des [[États-Unis]] en 1932 ?
 
 Quel lieu a accueilli les [[Jeux olympiques d'hiver]] de 1932, contribuant à la popularité des sports d'hiver dans l'État de New York ?
 

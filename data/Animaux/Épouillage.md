@@ -16,6 +16,7 @@ indice_6:
   - Renforcement des liens sociaux
 culture_g_score: 52
 culture_g_justification: L’épouillage éclaire les comportements sociaux des primates et des oiseaux, sans être une réponse très fréquente.
+revue_claude: 2026-12-27
 ---
 
 ![Image de Épouillage](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Composite_image_of_male_chimpanzee_%28left%29_and_male_bonobo_%28right%29_%28CC_BY_version%29.png/1920px-Composite_image_of_male_chimpanzee_%28left%29_and_male_bonobo_%28right%29_%28CC_BY_version%29.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -23,10 +24,6 @@ culture_g_justification: L’épouillage éclaire les comportements sociaux des 
 ###### Questions
 
 A quel rituel, utile d'un point de vue hygiénique et appelé "grooming" en anglais, le [[chimpanzé]] s'adonne-t-il afin de renforcer le lien social ?
-
-Quelle activité, observée chez les [[oiseaux]] notamment les [[corvidés]], consiste à éliminer les parasites et les plumes mortes à l'aide du bec? <!-- score: 4 -->
-
-Quel rituel de toilettage est largement pratiqué par les [[chimpanzés]], décrit pour la première fois par [[Jane Goodall]] en [[1960]] lors de ses études sur le terrain en [[Tanzanie]]?
 
 ###### Description
 

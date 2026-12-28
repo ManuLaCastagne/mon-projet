@@ -14,14 +14,13 @@ indice_5 :
   - Malfrat
 indice_6 : 
   - Classe ouvrière
+revue_claude: 2026-12-27
 ---
 
 ![Image de Gouape](https://upload.wikimedia.org/wikipedia/commons/a/ad/Nouvelle_Eglise_socialiste_dite_religion_internationale_de_la_gouape_universelle%2C_G.36241.jpg)
 
 ###### Questions
 
-Quel terme familier était utilisé sous l'[[Ancien Régime]] pour désigner un petit voleur des rues ?  
-  
 Quel mot désigne un individu de mauvaise vie dans le jargon populaire de [[Paris]] au XIXe siècle ?  
   
 Comment appelle-t-on une personne considérée comme un vaurien ou un voyou de bas étage dans les [[Argot]]s français anciens ?

@@ -24,6 +24,7 @@ questions:
  - En 1996, dans quel film américain Michelle Pfeiffer accepte-t-elle d'enseigner dans un collège sulfureux ?
 culture_g_score: 56
 culture_g_justification: "Film connu grâce à Michelle Pfeiffer et Gangsta’s Paradise, mais son importance cinématographique demeure secondaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Esprit rebelle](https://upload.wikimedia.org/wikipedia/commons/c/c9/Trobriand_-_Le_rebelle%2C_1842.djvu)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Film connu grâce à Michelle Pfeiffer et Gangsta’s 
 
 Quel film sorti en 1995 met en scène [[Michelle Pfeiffer]] dans le rôle principal d'une ancienne marine devenue enseignante dans un lycée difficile ?
 
-Quel est le titre français du film "Dangerous Minds" qui a popularisé la chanson "[[Gangsta's Paradise]]" de [[Coolio]] en 1995 ?
+Quel film de [[John N. Smith]], sorti en 1995, fait connaître la chanson « [[Gangsta's Paradise]] » de [[Coolio]] ?
 
-Dans quel film, un professeur incarné par [[Michelle Pfeiffer]] utilise-t-il des méthodes non conventionnelles pour inspirer ses élèves dans un établissement difficile de [[Los Angeles]] ?
+Quel film adapte l'autobiographie « My Posse Don't Do Homework » de l'enseignante [[LouAnne Johnson]] ?
 
 ###### Description
 

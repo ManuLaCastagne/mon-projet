@@ -20,6 +20,11 @@ indice_5 :
   - 007
 indice_6 : 
   - Le Nom de la rose
+nationalite:
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Interprète historique de James Bond et acteur oscarisé, offrant de nombreux angles sur le cinéma britannique et hollywoodien."
 revue_claude: 2026-12-07
@@ -43,9 +48,3 @@ Connery a remporté un [[Oscar]] du meilleur acteur dans un second rôle en 1988
 Il a également joué le père d'[[Harrison Ford]] dans la série [[Indiana Jones]].
 
 Ses contributions au cinéma ont été récompensées par un titre de [[Chevalier]] de la [[Reine Élisabeth II]] en l'an 2000, l'élevant ainsi au rang de [[Sir Sean Connery]].
-
-###### Archives questions
-
-Quel acteur, connu pour avoir interprété [[James Bond]], a remporté l'[[Oscar]] du meilleur acteur dans un second rôle pour son rôle dans "[[Les Incorruptibles]]" en 1988 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur écossais a refusé un rôle dans le film "Le Seigneur des anneaux" en 2001, affirmant ne pas avoir compris le scénario malgré une offre de rémunération par pourcentage sur les recettes totales ? <!-- cm003 archivée 2026-11-23 -->

@@ -20,6 +20,9 @@ indice_6 :
   - père de la patrie corse
 questions:
  - Evincé des fonctions de gouverneur à l'initiative de la France, j'avais voulu  réformer l'économie et les institutions à Corte. Patriote corse ayant lutté contre les Génois et les Français…
+nationalite:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Leader majeur de l’histoire corse et précurseur du nationalisme, mais relativement périphérique dans la culture générale mondiale."
 revue_claude: 2026-12-12
@@ -43,11 +46,3 @@ En [[1755]], il devint chef de la République corse, mettant en place une Consti
 Fait étonnant : cette Constitution accordait le suffrage universel masculin, un concept révolutionnaire pour ce XVIIIe siècle. 
 
 Après la vente de la Corse à la France par [[Gênes]] en [[1768]], [[Pascal Paoli]] s'exila pendant deux décennies avant de revenir pour diriger l'île sous la protection britannique en [[1794]].
-
-###### Archives questions
-
-Quel leader corse a été élu en [[1755]] comme chef de la [[République]] de [[Corse]] et est connu pour avoir rédigé la première [[constitution démocratique]] de l'époque moderne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui, après l'annexion de la [[Corse]] par la France, est retourné en [[Corse]] en [[1790]] pour une tentative de révolte contre le régime français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[patriote corse]], reconnu pour son influence dans les mouvements révolutionnaires et nationalistes corse, a été dédié un mémorial à [[Morosaglia]] où il est né en [[1725]] ? <!-- cm003 remplacée 2026-11-23 -->

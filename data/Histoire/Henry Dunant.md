@@ -18,6 +18,13 @@ indice_5 :
   - 1828-1910
 indice_6 : 
   - humanitaire
+nationalite:
+  - "Suisse"
+  - "France"
+metier:
+  - "fondateur"
+  - "philanthrope"
+identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Fondateur de la Croix-Rouge et premier Nobel de la paix, Dunant offre des repères très réutilisables sur l'humanitaire, Solferino et le droit de la guerre."
 revue_claude: 2026-12-01
@@ -41,9 +48,3 @@ En 1863, il co-fonde le [[Comité international de la Croix-Rouge]] (CICR) et mi
 Fait étonnant, bien que récompensé par le tout premier [[Prix Nobel de la paix]] en [[1901]], [[Henry Dunant]] a passé une grande partie de sa vie dans la pauvreté, vivant même dans un hospice à [[Heiden]] vers la fin de sa vie. 
 
 Il est mort en [[1910]], ayant laissé un héritage humanitaire durable, malgré les tribulations personnelles et financières qu’il a rencontrées.
-
-###### Archives questions
-
-Dans quelle ville suisse [[Henry Dunant]] est-il né en [[1828]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du fondateur de la [[Croix-Rouge]] qui a reçu le premier prix [[Nobel de la paix]] en [[1901]]? <!-- cm003 remplacée 2026-11-23 -->

@@ -26,6 +26,9 @@ indice_6 :
   - chute d'eau
 questions:
  - Au Venezuela, quelles chutes d'eau, les plus hautes...
+pays:
+  - "Venezuela"
+identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Plus haute chute du monde, régulièrement utilisée comme record géographique et repère vénézuélien, malgré une transversalité limitée."
 revue_claude: 2026-12-18
@@ -50,13 +53,3 @@ Elles tiraient leur nom de l'aviateur américain [[Jimmy Angel]], qui les a déc
 Un fait étonnant est que, lors de son survol, Jimmy Angel a accidentellement atterri son avion sur le plateau d'une montagne voisine appelé [[Auyantepuy]], où l'engin resta bloqué jusqu'en 1970 avant d'être déplacé. 
 
 L'eau des [[chutes Angel]] prend 14 secondes pour toucher le sol depuis la falaise, et lors des jours ensoleillés, elle s'évapore avant même d'atteindre la rivière [[Churun]].
-
-###### Archives questions
-
-En quelle année l'explorateur [[Jimmie Angel]] a-t-il survolé pour la première fois les chutes, qui ont ensuite été nommées [[Angel Falls]] en son honneur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le [[nom de la chute d'eau]] située au [[Venezuela]], connue pour être la plus haute du monde avec une hauteur de 979 mètres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel point d'intérêt majeur en [[Amérique du Sud]] est situé dans le [[Parc national de Canaima]] et est inscrit au [[Patrimoine mondial de l'UNESCO]] depuis 1994 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chute d'eau du [[Venezuela]], haute de 979 mètres, est la plus haute du monde ? <!-- cm003 remplacée 2026-11-23 -->

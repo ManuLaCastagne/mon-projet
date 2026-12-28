@@ -48,9 +48,3 @@ Cette ville a été presque entièrement reconstruite après le tremblement de t
 Une des particularités étonnantes d'[[Agadir]] est qu'elle possède le plus grand marché urbain d'Afrique, le [[Souk El Had]], qui couvre environ 13 hectares.  
 
 Proche de l'océan Atlantique, [[Agadir]] bénéficie d'un climat doux, ce qui en fait une destination touristique populaire, notamment pour les Européens cherchant à échapper aux hivers rigoureux de leur pays.
-
-###### Archives questions
-
-Dans quelle ville portuaire du sud du [[Maroc]] se trouve la plage de [[Taghazout]], réputée pour le surf ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville marocaine est connue pour son festival biennal de musique [[Timitar]], célébrant les cultures amazighes et du monde ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

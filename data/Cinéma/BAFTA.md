@@ -39,11 +39,3 @@ Au sein de quelle académie, fondée en 1947 entre autres par [[David Lean]] et 
 ###### Description
 
 Les [[BAFTA Cinéma]], décernés par la [[British Academy of Film and Television Arts]], sont l'équivalent britannique des Oscars et récompensent le meilleur du cinéma depuis 1947. Chaque année, la cérémonie se tient à [[Londres]] et attire des célébrités du monde entier, consolidant son statut d'événement majeur dans l'industrie cinématographique. En 2019, le film [[Roma]] réalisé par [[Alfonso Cuarón]] a remporté le prestigieux prix du meilleur film, soulignant la reconnaissance croissante des œuvres non anglophones. Historiquement, l'œuvre d'[[Alfred Hitchcock]], célèbre réalisateur britannique, fut honorée d'un [[BAFTA Fellowship]] en 1971, marquant sa contribution exceptionnelle au cinéma.
-
-###### Archives questions
-
-Quel événement annuel, souvent considéré comme l'équivalent britannique des Oscars, a lieu à [[Londres]] et permet de reconnaître les réalisations artistiques de productions cinématographiques du monde entier ? <!-- cm003 remplacée 2026-11-23 -->
-
-Au sein de quelle organisation, fondée en 1947 par [[David Lean]], [[Alexander Korda]] et d'autres figures éminentes de l'industrie, sont organisées des remises de prix qui célèbrent chaque année les succès dans le monde du cinéma et de la télévision au [[Royal Albert Hall]] depuis 2017 ? <!-- cm003 remplacée 2026-11-23 -->
-
-En quelle cérémonie britannique prestigieuse de remise de prix créée en 1947 célèbre-t-on le meilleur du cinéma, récompensant des talents variés et des contributions exceptionnelles dans l'industrie cinématographique au Royaume-Uni ? <!-- cm003 remplacée 2026-11-23 -->

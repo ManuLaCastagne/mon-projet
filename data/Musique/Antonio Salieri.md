@@ -22,6 +22,13 @@ indice_6 :
   - influence notable sur la musique classique
 questions:
  - C'est un extrait de l'opéra "L'Europa riconosciuta" joué en 1778 lors de l'inauguration de la Scala de Milan. A quel compositeur italien, connu pour sa rivalité avec Mozart…
+nationalite:
+  - "Italie"
+  - "Autriche"
+metier:
+  - "compositeur"
+  - "maître de chapelle"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Salieri est une figure classique de la musique viennoise, rendue particulièrement mémorable par son rapport légendaire à Mozart."
 revue_claude: 2026-12-19
@@ -45,9 +52,3 @@ En 1788, [[Salieri]] devient directeur musical de la cour impériale des [[Habsb
 Un fait étonnant sur [[Salieri]] est qu'il a enseigné la musique à de célèbres compositeurs comme [[Ludwig van Beethoven]], [[Franz Schubert]] et [[Franz Liszt]], illustrant son rôle essentiel en tant que pédagogue.
 
 Il est souvent associé à une rivalité supposée avec [[Wolfgang Amadeus Mozart]], bien que les preuves historiques de leur animosité soient minimes et sujettes à débat.
-
-###### Archives questions
-
-Quel compositeur italien, rival de [[Wolfgang Amadeus Mozart]] selon certains récits, a occupé la position de compositeur de la cour à [[Vienne]] entre 1788 et 1824 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur a dirigé la première représentation de l'opéra "[[La Clémence de Titus]]" de [[Wolfgang Amadeus Mozart]] en 1791 ? <!-- cm003 remplacée 2026-11-23 -->

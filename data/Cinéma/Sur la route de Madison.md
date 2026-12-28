@@ -22,6 +22,11 @@ indice_6 :
   - histoire d'amour
 questions:
  - En 1995, dans quel film Clint Eastwood se met-il en scène dans le rôle d'un photographe ?
+realisateur:
+  - "[[Clint Eastwood]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Drame romantique célèbre de Clint Eastwood avec Meryl Streep, utile pour le cinéma américain mais moins transversal qu’un classique majeur."
 revue_claude: 2026-12-15
@@ -45,7 +50,3 @@ L'histoire se déroule dans l'Iowa en 1965 et se concentre sur la rencontre fort
 La bande sonore du film, composée par [[Lennie Niehaus]], ajoute une profondeur émotionnelle qui captive le public et souligne la passion magnétique entre les deux personnages principaux.
 
 Reconnue pour ses performances exceptionnelles, [[Meryl Streep]] a reçu une nomination aux Oscars en 1996 pour le rôle de [[Francesca]], témoignant de l'impact durable du film dans la culture cinématographique.
-
-###### Archives questions
-
-Quel film sorti en 1995 met en vedette [[Meryl Streep]] et [[Clint Eastwood]], racontant l'histoire d'une rencontre marquante dans le cadre pittoresque de l'[[Iowa]]? <!-- cm003 remplacée 2026-11-23 -->

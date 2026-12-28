@@ -14,13 +14,12 @@ indice_5 :
   - Discours bredouillant
 indice_6 : 
   - Bégaiement
+revue_claude: 2026-12-27
 ---
 
 ![Image de Palilalie](https://upload.wikimedia.org/wikipedia/commons/7/7f/De-Palilalie.ogg)
 
 ###### Questions
-
-Quel est le terme médical utilisé pour décrire la répétition involontaire de syllabes ou de mots que l'on retrouve dans certains troubles neurologiques ?
 
 Quel phénomène linguistique, associé aux troubles tels que la [[maladie de Parkinson]] ou le [[syndrome de Gilles de la Tourette]], implique une répétition compulsive et incontrôlée de mots ou de phrases ?
 

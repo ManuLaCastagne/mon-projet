@@ -45,11 +45,3 @@ Fait remarquable, cette œuvre, bien qu'écrite par une Américaine, a été int
 La particularité de cette nouvelle réside dans sa capacité à transmettre un message puissant et intemporel à travers une forme narrative concise, composée de seulement 19 lettres, caractéristique souvent peu connue. 
 
 [[Inconnu à cette adresse]] a également été adapté pour le théâtre et le cinéma, continuant à toucher des générations entières par sa pertinence et son message universel contre la haine et l'intolérance.
-
-###### Archives questions
-
-Dans quel récit les lettres échangées entre [[Martin Schulse]] et [[Max Eisenstein]] sont-elles au cœur de l'intrigue, révélant la pression politique en [[Allemagne]] en [1932] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage épistolaire de [[Kathrine Kressmann Taylor]] publié en [1938] aborde la montée du nazisme à travers la correspondance de deux amis ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre, dont le titre original est [[Address Unknown]], décrit la rupture de l'amitié entre un juif américain et un allemand à l'aube de la [[Seconde Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->

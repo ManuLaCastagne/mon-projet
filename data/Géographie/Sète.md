@@ -48,9 +48,3 @@ Fondée en 1666 par ordre de [[Louis XIV]], Sète était à l'origine un port de
 Un fait peu connu est que Sète est l'une des rares villes françaises à avoir un [[théâtre à l'italienne]], le [[Théâtre Molière]], construit en 1904 et doté d'une acoustique exceptionnelle, ce qui lui permet d'accueillir des représentations de renommée internationale.  
 
 Enfin, la ville est également célèbre pour ses tournois de [[joutes nautiques]], une tradition estivale datant de 1666, qui attirent chaque année des milliers de passionnés et visiteurs.
-
-###### Archives questions
-
-Quel port de la Méditerranée, inauguré en 1666, est aussi connu comme la "Venise du Languedoc" grâce à son réseau dense de canaux ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville [[Georges Brassens]] est-il né en 1921, ce qui est commémoré par un grand festival annuel célébrant l'auteur-compositeur-interprète ? <!-- cm003 remplacée 2026-11-23 -->

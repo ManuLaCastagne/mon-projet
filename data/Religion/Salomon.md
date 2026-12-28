@@ -41,9 +41,3 @@ Quel fils de [[David]] et de [[Bethsabée]] est souvent cité pour avoir écrit 
 Un fait étonnant à son sujet est qu'il a fait construire le [[Temple de Salomon]], un des édifices les plus spectaculaires de l'Antiquité, en seulement sept ans, de 957 à 950 av. J.-C.
 
 Bien que principalement reconnu pour régler des affaires comme le célèbre jugement où il propose de couper un enfant en deux pour discerner sa véritable mère, [[Salomon]] est également crédité d'avoir écrit des textes bibliques tels que les « Proverbes » et le « Cantique des Cantiques ».
-
-###### Archives questions
-
-Quel roi d'[[Israël]], pour son immense sagesse, est souvent associé au jugement du bébé et est mentionné dans les textes bibliques datant d'environ [[970 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage biblique aurait fait construire le premier [[Temple de Jérusalem]] dans les années [[960 av. J.-C.]], devenant ainsi un symbole de construction divine et de foi religieuse ? <!-- cm003 remplacée 2026-11-23 -->

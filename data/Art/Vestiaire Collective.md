@@ -23,14 +23,15 @@ indice_6 :
   - fondée en France
 culture_g_score: 47
 culture_g_justification: "Entreprise française connue dans la mode circulaire, mais encore peu rentable dans un entraînement de culture générale classique."
+revue_claude: 2026-12-23
 ---
 ![Image de Vestiaire Collective](https://upload.wikimedia.org/wikipedia/commons/f/fe/Un_vestiaire_-_estampe_-_JTJ_%28JJ_Tissot%29_-_btv1b105223762.jpg)
 
 ###### Questions
 
-Quel site de revente d'articles de mode de luxe éco-responsable, lancé en 2009, a vu sa popularité exploser à la suite de la crise économique de 2008?
+Quelle plateforme de revente de mode d'occasion, fondée à Paris en 2009, s'étend à Hong Kong, Singapour et l'Australie en 2017 ?
 
-Quel acteur majeur du marché de la mode circulaire, ayant levé plus de 40 millions d'euros en 2017, utilise une approche communautaire pour offrir à ses utilisateurs une garde-robe renouvelable?
+Quelle plateforme de revente de mode d'occasion lève des fonds en 2021 auprès de [[Kering]], de Tiger Global Management et de SoftBank ?
 
 Quel site internet français, dont le siège est basé à [[Paris]], est spécialisé dans la vente de produits de luxe de seconde main, et a été cofondé par [[Fanny Moizant]] et [[Sébastien Fabre]]?
 

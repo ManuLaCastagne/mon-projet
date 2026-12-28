@@ -45,11 +45,3 @@ Il est célèbre pour sa maison située à [[Chartres]], qu'il a entièrement re
 Fait étonnant, peu connu : [[Picassiette]] a utilisé environ 15 tonnes de débris pour orner sa maison et son jardin, transformant ainsi chaque surface disponible en une œuvre d'art distinctive et totalisant plus de 29 000 heures de travail. 
 
 La Maison Picassiette est désormais un site touristique reconnu et témoigne de l'ingéniosité et de la créativité sans limite de Raymond Isidore.
-
-###### Archives questions
-
-Quel [[artiste français]] est connu pour avoir utilisé des morceaux de vaisselle cassée pour créer le [[musée de la Maison Picassiette]] à [[Chartres]] dans les années 1930 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment s'appelle la technique artistique unique qui consiste à utiliser de la vaisselle cassée pour décorer une maison, popularisée par [[Raymond Isidore]], mieux connu sous le nom de [[Picassiette]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville française peut-on trouver la maison décorée par [[Raymond Isidore]], alias [[Picassiette]], qui est devenue un exemple fameux d'[[art brut]] dès 1960 ? <!-- cm003 archivée 2026-11-23 -->

@@ -22,6 +22,7 @@ questions:
  - Quel jeu interactif, lancé fin 2020 et donnant au téléspectateur la possibilité de résoudre une enquête, a été créé par Christophe Dechavanne?
 culture_g_score: 20
 culture_g_justification: "Jeu policier télévisé éphémère et peu mémorable, quasiment absent des quiz généralistes."
+revue_claude: 2026-12-23
 ---
 ![Image de A vous de trouver le coupable](https://upload.wikimedia.org/wikipedia/commons/c/c8/Lettres_a_une_amie_sur_le_moyen_de_trouver_le_bonheur_%28IA_lettresuneamiesu00np%29.pdf)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Jeu policier télévisé éphémère et peu mémorable
 Dans quelle émission de [[télévision]] diffusée pour la première fois en [[1995]] sur [[France 3]] les participants sont-ils invités à résoudre des enquêtes chaque semaine ?
 
 Quel programme a été relancé en [[2009]] après une interruption de plusieurs années et demande aux téléspectateurs de faire preuve de déduction pour découvrir l'identité du suspect ?
-
-Dans quel jeu, présenté par [[Maguy]] en [[1996]], les candidats doivent-ils reconstituer les indices pour résoudre une énigme criminelle ?
 
 ###### Description
 

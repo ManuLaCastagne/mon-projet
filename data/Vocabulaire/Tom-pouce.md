@@ -14,17 +14,14 @@ indice_5 :
   - vaillance
 indice_6 : 
   - aventure
+revue_claude: 2026-12-27
 ---
 
 ![Image de Tom-pouce](https://upload.wikimedia.org/wikipedia/commons/8/8f/Tom_Pouce.pdf)
 
 ###### Questions
 
-Quel personnage miniature de la littérature enfantine, créé par [[Charles Perrault]] dans un conte, est connu pour sa ruse et son habilité à échapper aux dangers malgré sa petite taille ?
-
-Quel dessert pâtissier, composé de couches de pâte feuilletée garnies de crème pâtissière, est célèbre dans la cuisine française ?
-
-Quel film d'animation produit par [[Walt Disney]] en 1958 met en scène un personnage minuscule vivant une série d'aventures extraordinaires ?
+Quel nom, celui d'un petit héros des contes anglais, désigne familièrement une personne de très petite taille ?
 
 ###### Description
 

@@ -23,18 +23,25 @@ indice_6 :
   - avion Concorde
 questions:
  - De la fonction utilitaire et de l'apparence parfaite dans "La Laideur se vend mal".  Pionnier de l'esthétique industrielle...
+nationalite:
+  - "France"
+  - "États-Unis"
+metier:
+  - "designer"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Raymond Loewy est très rentable pour relier design industriel, logos, transports, marques et culture visuelle du XXe siècle."
+revue_claude: 2026-12-23
 ---
 ![Image de Raymond Loewy](https://upload.wikimedia.org/wikipedia/commons/c/c4/Raymond_Loewy_LOC.png)
 
 ###### Questions
 
-Quel designer français, surnommé le "père du design industriel", a conçu en 1961 le fameux logo de [[Lucky Strike]] ?
+Quel designer redessine en 1940 le paquet de cigarettes [[Lucky Strike]], en reproduisant le logo sur les deux faces et en passant le fond vert foncé au blanc ?
 
-Qui est le concepteur d'origine du logo emblématique de la [[NASA]] connu sous le nom de « [[Meatball]] » en 1959 ?
+Quel designer livre pour la NASA le design de l'intérieur de la station spatiale [[Skylab]] ?
 
-Quel designer a joué un rôle crucial dans l'identité visuelle de la bouteille de [[Coca-Cola]], en collaborant au design iconique en 1955 ?
+Quel designer franco-américain, né à Paris en 1893, dessine le logo de [[Shell (entreprise)|Shell]] ?
 
 ###### Description
 

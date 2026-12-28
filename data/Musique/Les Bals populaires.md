@@ -45,11 +45,3 @@ Dans les années 1950, ces bals étaient organisés dans presque toutes les comm
 Un fait étonnant est que le plus grand bal populaire jamais organisé a eu lieu en 1979 à [[Paris]], rassemblant près de 800 000 personnes sur les quais de la [[Seine]] à l'occasion du [[Bicentenaire de la Révolution française]], même si l'événement était prévu pour 1989, ce fut une répétition générale des festivités. 
 
 Ces événements ont aussi inspiré de nombreux artistes, notamment le chanteur [[Georges Brassens]], qui évoque cet esprit jovial et fédérateur dans ses chansons.
-
-###### Archives questions
-
-Quel est le titre de la chanson emblématique sortie en 1977 et interprétée par [[Michel Sardou]] qui évoque les traditions festives françaises ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson de [[Michel Sardou]] a connu un grand succès et fait partie de l'album [[La Vieille]], sortant en 1976, mais qui est également sortie en single l'année suivante ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de [[Michel Sardou]] relate les souvenirs chaleureux des fêtes de village et est devenu classique des soirées dansantes en France depuis sa sortie ? <!-- cm003 remplacée 2026-11-23 -->

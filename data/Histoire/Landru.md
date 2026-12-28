@@ -9,19 +9,20 @@ fin: 1922
 indice_1 : 
   - France
 indice_2 : 
-  - criminel
-indice_3 : 
-  - tueur en série
-indice_4 : 
-  - femmes disparues
-indice_5 : 
   - Belle Époque
-indice_6 : 
+indice_3 : 
+  - criminel
+indice_4 : 
   - incinération
+indice_5 : 
+  - femmes disparues
+indice_6 : 
+  - tueur en série
 questions:
  - De quel criminel surnommé le Barbe-Bleue...
 culture_g_score: 72
 culture_g_justification: "Landru est un criminel très présent dans la culture populaire et les quiz français, mais ses principaux angles relèvent d’un épisode criminel relativement circonscrit."
+revue_claude: 2026-12-25
 ---
 ![Image de Landru](https://upload.wikimedia.org/wikipedia/commons/1/16/LANDRU_1.jpg)
 

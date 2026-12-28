@@ -20,6 +20,7 @@ questions:
  - Dans le culte romain, quelles divinités domestiques présidaient, avec les lares, au maintien et à l'accroissement de la prospérité du foyer?
 culture_g_score: 40
 culture_g_justification: "Divinités domestiques romaines utiles pour distinguer les cultes du foyer, les Pénates restent néanmoins un sujet spécialisé et peu récurrent."
+revue_claude: 2026-12-27
 ---
 ![Image de Pénates](https://upload.wikimedia.org/wikipedia/commons/a/ae/Mus%C3%A9e_Sainte-Menehould_P%C3%A9nates_29112014.jpg)
 
@@ -27,7 +28,7 @@ culture_g_justification: "Divinités domestiques romaines utiles pour distinguer
 
 Quels dieux domestiques de la religion romaine protégeaient le foyer et étaient vénérés aux côtés de [[Vesta]] et des [[Lares]]?
 
-Quel terme désigne les divinités domestiques que [[Énée]] aurait emportées avec lui en fuyant [[Troie]] après sa destruction en [[-1184]]? <!-- score: 3 -->
+Quelles divinités domestiques Énée aurait-il emportées en fuyant Troie ?
 
 Quel nom est donné aux esprits tutélaires associés à la protection des provisions et du stockage dans les maisons de la Rome antique? <!-- score: 3 -->
 

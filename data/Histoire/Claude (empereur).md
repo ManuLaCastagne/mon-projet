@@ -43,11 +43,3 @@ Souvent initialement considéré comme inapte à gouverner en raison de ses hand
 Fait étonnant, il est connu pour avoir été le premier empereur à être né hors de [[Rome]], plus précisément à [[Lugdunum]], dans l'actuelle ville de [[Lyon]], en 10 avant J.-C. 
 
 Un autre aspect intéressant de son règne est qu'il a réformé l'administration judiciaire de l'Empire, en introduisant l'accordement de la citoyenneté romaine à plusieurs étrangers, pratique qui influençait directement l’expansion et l’intégration des provinces.
-
-###### Archives questions
-
-Quel [[empereur romain]], ayant régné de [[41]] à [[54]] après J.-C., est connu pour avoir annexé la province de la [[Bretagne (Rome antique)]] à l'[[Empire romain]] en [[43]] après J.-C. ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[empereur]] a été sélectionné pour devenir chef de l'[[Empire romain]] après l'assassinat de son neveu [[Caligula]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[empereur romain]] est célèbre pour avoir réformé l'administration impériale en intégrant des affranchis dans des postes clé, changeant ainsi la structure traditionnelle du pouvoir romain ? <!-- cm003 remplacée 2026-11-23 -->

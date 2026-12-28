@@ -7,13 +7,13 @@ tags:
 debut: 1807
 fin: 
 indice_1 : 
-  - Général confédéré
+  - Virginie
 indice_2 : 
   - Guerre de Sécession
 indice_3 : 
-  - Virginie
-indice_4 : 
   - Bataille de Gettysburg
+indice_4 : 
+  - Général confédéré
 indice_5 : 
   - Appomattox
 indice_6 : 
@@ -22,16 +22,13 @@ questions:
  - En 1863, quel général américain chef des armées sudistes pendant la Guerre de Sécession est défait à Bataille de Gettysburg ?
 culture_g_score: 76
 culture_g_justification: "Robert E. Lee est une figure classique de la guerre de Sécession, mais ses angles restent principalement militaires et américains."
+revue_claude: 2026-12-25
 ---
 ![Image de Lee](https://upload.wikimedia.org/wikipedia/commons/5/51/Red_Dragon_scuplture_during_River_Lee_flooding%2C_October_2023.jpg)
 
 ###### Questions
 
 Quel est le nom de famille du général qui a commandé l'[[Armée de Virginie du Nord]] pendant la [[Guerre de Sécession américaine]] de [[1862]] à [[1865]] ?
-
-Quel est le nom de famille de l'ancien président de la [[République de Corée]], fondateur de l'[[Université Yonsei]], qui a exercé son mandat de [[1948]] à [[1960]] ?
-
-Quel est le nom de famille du révolutionnaire [[communiste vietnamien]] qui a été président de la [[République démocratique du Viêt Nam]] de [[1956]] à [[1960]] avant d'être remplacé par [[Ho Chi Minh]] ?
 
 ###### Description
 

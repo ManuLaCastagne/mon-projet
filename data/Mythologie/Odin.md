@@ -20,6 +20,7 @@ questions:
  - Quelle grande divinité du panthéon nord-germanique est le dieu de la Guerre et du Savoir?
 culture_g_score: 100
 culture_g_justification: "Dieu central de la mythologie nordique, Odin revient très souvent via les mythes, les Eddas, Thor, Valhalla, les runes et la culture populaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Odin](https://upload.wikimedia.org/wikipedia/commons/6/66/S.M._K%C3%BCstenpanzerschiff_Odin_im_Salut_-_restoration.jpg)
 
@@ -27,13 +28,13 @@ culture_g_justification: "Dieu central de la mythologie nordique, Odin revient t
 
 Quel dieu [[nordique]] a offert l'un de ses yeux pour boire à la source de la sagesse, [[Mimir]], afin d'acquérir une connaissance inégalée dans la mythologie [[viking]] ?
 
-Quel personnage de la mythologie nordique est à la fois le père de [[Thor]] et le dieu des dieux, connu pour sa demeure [[Valhalla]] où les guerriers morts au combat sont amenés ? <!-- score: 2 -->
+Quel personnage de la [[Mythologie nordique|mythologie nordique]] est à la fois le père de [[Thor]] et le dieu des dieux, connu pour sa demeure [[Valhalla]] où les guerriers morts au combat sont amenés ? <!-- score: 2 -->
 
-Qui est le dieu puissant qui, selon les récits de la [[Völuspá]], possédait le cheval à huit jambes nommé [[Sleipnir]], né en [[vers 800]] dans les sagas nordiques ? <!-- score: 6 -->
+Quel dieu nordique chevauche Sleipnir, le cheval à huit jambes ?
 
 ###### Description
 
-[[Odin]] est l'une des figures centrales de la mythologie nordique, souvent associé à la guerre, à la sagesse, et à la poésie. 
+[[Odin]] est l'une des figures centrales de la [[Mythologie nordique|mythologie nordique]], souvent associé à la guerre, à la sagesse, et à la poésie. 
 
 Résidant à [[Asgard]], il est célèbre pour son grand cheval à huit jambes, [[Sleipnir]], et pour avoir sacrifié son œil afin de boire à la source de la sagesse. 
 

@@ -14,6 +14,7 @@ indice_5 :
   - Arrière d'un navire
 indice_6 : 
   - Structure de bateau
+revue_claude: 2026-12-27
 ---
 
 ![Image de Étambot](https://upload.wikimedia.org/wikipedia/commons/a/a6/Etambot_Richelieu.png)
@@ -23,8 +24,6 @@ indice_6 :
 Quel est le nom de la pièce de charpente située à l'arrière d'un [[navire]], souvent considérée comme l'extension de la [[quille]] ?
 
 Dans la construction navale, comment appelle-t-on la structure verticale qui supporte le [[gouvernail]] d'un bateau ?
-
-Quelle partie structurelle du bateau est cruciale pour assurer la stabilité longitudinale, similaire à un poteau arrière ?
 
 ###### Description
 

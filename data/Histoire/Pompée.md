@@ -7,27 +7,29 @@ tags:
 debut: -106
 fin: -48
 indice_1 : 
-  - Romain
-indice_2 : 
   - général
+indice_2 : 
+  - Romain
 indice_3 : 
-  - Triumvirat
-indice_4 : 
-  - César
-indice_5 : 
   - Spartacus
-indice_6 : 
+indice_4 : 
   - Crassus
+indice_5 : 
+  - Triumvirat
+indice_6 : 
+  - César
 questions:
  - Quel homme politique romain forme avec Cinéma/César et Crassus un célèbre triumvirat ?
+nationalite:
+  - "Rome antique"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Grande figure de la République romaine, liée à César, au triumvirat, aux conquêtes et à la guerre civile."
+revue_claude: 2026-12-24
 ---
 ![Image de Pompée](https://upload.wikimedia.org/wikipedia/commons/b/b6/Fran%C3%A7ois_Augustin_Pomp%C3%A9e_Hennet.jpg)
 
 ###### Questions
-
-Quel général célèbre de la [[République romaine]] a été honoré par le Sénat romain avec le titre de "Magnus" après ses succès militaires contre [[Sertorius]] en [[73 av. J.-C.]] ?
 
 Qui fut désigné comme membre du [[Premier Triumvirat]] en [[60 av. J.-C.]], aux côtés de [[Jules César]] et [[Crassus]] ? <!-- score: 6 -->
 

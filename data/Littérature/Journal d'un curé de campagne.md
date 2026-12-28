@@ -22,6 +22,9 @@ indice_6 :
   - spiritualité
 questions:
  - On 1936, quel roman de Georges Bernanos débute par la phrase  "Ma paroisse est une paroisse comme les autres"?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman classique de Bernanos, renforcé par l’adaptation de Bresson, mais dont les angles de quiz restent assez concentrés."
 revue_claude: 2026-12-05
@@ -45,7 +48,3 @@ L'œuvre se déploie principalement dans le village fictif d'[[Ambricourt]], où
 Un fait peu connu est que le roman a remporté le prestigieux [[Grand Prix du roman de l'Académie française]] la même année que sa publication, ce qui en fait un succès critique majeur. 
 
 Ce roman a également été adapté au cinéma en 1951 par le réalisateur français [[Robert Bresson]], et il est célèbre pour sa fidélité à l'œuvre originale et son approbation par [[Bernanos]], qui est rarement accordée par les auteurs pour les adaptations de leurs romans.
-
-###### Archives questions
-
-Dans quel livre, ayant reçu le [[Grand Prix du roman de l'Académie française]] en 1936, un curé de campagne rédige-t-il un journal intime ? <!-- cm003 remplacée 2026-11-23 -->

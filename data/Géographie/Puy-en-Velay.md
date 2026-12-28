@@ -41,11 +41,3 @@ Le Puy-en-Velay est célèbre pour ses lentilles, un produit du terroir bénéfi
 Un fait peu connu est que la ville abrite la statue monumentale de [[Notre-Dame de France]], érigée en 1860 et fabriquée à partir du métal fondu de 213 canons russes saisis lors de la [[Bataille de Sébastopol]] en 1855.
 
 Par ailleurs, la ville de [[Clermont-Ferrand]] n'est pas loin, renforçant les liens culturels et économiques entre ces deux villes historiques de la région.
-
-###### Archives questions
-
-Quel chef-lieu du département de [[la Haute-Loire]], en région [[Auvergne-Rhône-Alpes]], est connu pour sa [[Cathédrale Notre-Dame du Puy]], classée au [[patrimoine mondial de l'UNESCO]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel site français]] est le point de départ de la célèbre [[via Podiensis]], l'un des chemins du [[pèlerinage de Saint-Jacques-de-Compostelle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville débute traditionnellement la fameuse course à pied de montagne, [[Le Grand Trail du Saint-Jacques]] ? <!-- score: 4 --> <!-- cm003 archivée 2026-11-23 -->

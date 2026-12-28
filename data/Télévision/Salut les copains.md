@@ -43,9 +43,3 @@ Elle est rapidement devenue une vitrine incontournable pour les artistes et grou
 Un fait étonnant est que le concert événement organisé par l'émission en [[1963]] a rassemblé plus de 150 000 jeunes sur la Place de la Nation à [[Paris]], créant ainsi un record de foule. 
 
 En parallèle de son succès radiophonique, [[Salut les copains]] a inspiré un magazine du même nom, lancé en [[1962]], qui a connu un immense succès auprès de la jeunesse française.
-
-###### Archives questions
-
-Quelle émission de [[radio]] pour [[adolescents]] a popularisé le terme "copains" en [[France]] à partir de [[1959]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme a inspiré le magazine jeunesse du même nom lancé en [[1962]] et considéré comme le précurseur d'[[OK Podium]] ? <!-- cm003 remplacée 2026-11-23 -->

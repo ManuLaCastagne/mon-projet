@@ -24,19 +24,18 @@ questions:
  - Dans quel pays, le plus peuplé d'Afrique, le yoruba est-il l'une des langues principales, parlée par plus de 25 millions de personnes?
 culture_g_score: 80
 culture_g_justification: "Pays majeur d'Afrique, fréquent dans les quiz pour sa population, son pétrole, ses villes, ses fleuves et son poids politique régional."
+revue_claude: 2026-12-28
 ---
 ![Image de Nigeria](https://upload.wikimedia.org/wikipedia/commons/f/ff/Nigeria_w1_locator.svg)
 
 ![[Carte_Nigeria.png]]
 ###### Questions
 
-Quelle est le pays où la capitale [[Abuja]] a remplacé [[Lagos]] en 1991 comme capitale officielle ?
+Quel pays remplace en 1991 sa capitale [[Lagos]] par [[Abuja]] ?
 
-Quel pays d'[[Afrique]] est le plus peuplé avec une estimation de plus de 200 millions d'habitants en 2021 ?
+Quel est le pays le plus peuplé d'Afrique, avec plus de 200 millions d'habitants ?
 
-Quel est le plus grand producteur de [[Pétrole]] en [[Afrique]] depuis qu'il a commencé ses exportations en 1958 ?
-
-Dans quel pays le Niger et son affluent la Bénoué se rejoignent-ils avant de former un delta d'environ 70 000 km² ?
+Dans quel pays le [[Niger (fleuve)|Niger]] reçoit-il son affluent la [[Bénoué]], avant de former un vaste delta sur le golfe de Guinée ?
 
 ###### Description
 
@@ -59,15 +58,3 @@ Avec une population d'environ 219 millions d'habitants en 2023, il est le pays l
 Très peu connu, le [[Nigeria]] abrite le fleuve [[Niger]], qui est le troisième plus long d'Afrique, mais aussi le plateau de [[Mambilla]], où l'on trouve le plus grand projet d'hydroélectricité en Afrique, la centrale de [[Mambilla]].
 
 En 1960, le [[Nigeria]] obtint son indépendance du Royaume-Uni, et en 1977, il accueillit le Festival mondial des arts nègres, un rassemblement réunissant des milliers d'artistes du monde entier, célébrant la culture africaine.
-
-###### Archives questions
-
-Quel est le pays africain où se trouve [[Lagos]], l'une des villes les plus peuplées du monde, avec une population estimée à plus de 21 millions d'habitants en 2016 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays est le plus grand producteur de [[Pétrole]] en Afrique et le douzième au niveau mondial en 2020 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays abrite le [[delta du Niger]], une des plus grandes zones humides du monde, essentiel à la biodiversité et à l'économie locale, mais qui souffre aussi de graves problèmes de pollution ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays est le plus peuplé d'Afrique et le sixième du monde par son nombre d'habitants ? <!-- fusion 2026-12-22 : reprise de « Nigéria », doublon -->
-
-Quel pays membre de l'OPEP est le premier producteur de pétrole d'Afrique ? <!-- fusion 2026-12-22 : reprise de « Nigéria », écartée à la main -->

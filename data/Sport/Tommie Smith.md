@@ -20,6 +20,12 @@ indice_6 :
   - Athlétisme
 questions:
  - Quel athlète est célèbre pour avoir levé avec son compatriote John Carlos un poing ganté de noir sur le podium du 200 m des Jeux de 1968?
+nationalite:
+  - "États-Unis"
+metier:
+  - "athlète"
+  - "sprinteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Le geste de Mexico 1968 est une référence majeure à la fois sportive, historique et politique, souvent utilisée comme indice de quiz."
 revue_claude: 2026-12-12
@@ -44,7 +50,3 @@ En remportant la médaille d'or au 200 mètres, il établit un record du monde a
 Un fait étonnant sur [[Tommie Smith]] est son action controversée sur le podium, où lui et son coéquipier [[John Carlos]] levèrent un poing ganté de noir, un geste marquant pour les droits civiques.
 
 Outre ses exploits sportifs, [[Tommie Smith]] a également poursuivi une carrière réussie en tant que professeur et entraîneur d'athlétisme après sa retraite de la compétition.
-
-###### Archives questions
-
-Quel sportif est connu pour avoir réalisé un geste emblématique contre la ségrégation raciale lors d'une cérémonie de remise de médailles à [[Mexico]] ? <!-- cm003 remplacée 2026-11-23 -->

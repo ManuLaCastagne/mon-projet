@@ -20,6 +20,9 @@ indice_6 :
   - Sport français
 questions:
  - De 2000 à 2016, quel ancien maire de la ville de Val-de-Reuil a présidé la Fédération française d'athlétisme?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Dirigeant important dans l'athlétisme français mais peu connu du grand public et rarement demandé dans les quiz généralistes."
 ---

@@ -20,16 +20,13 @@ indice_6 :
   - Quatre visages
 culture_g_score: 72
 culture_g_justification: "Divinité majeure de l’hindouisme et de la Trimurti, utile pour plusieurs questions de mythologie comparée mais moins centrale que Shiva ou Vishnou."
+revue_claude: 2026-12-27
 ---
 ![Image de Brahma](https://upload.wikimedia.org/wikipedia/commons/1/1d/Cerverja_Brahma_%28tamanhos%29.JPG)
 
 ###### Questions
 
 Quel dieu est considéré le créateur de l'univers dans la religion [[hindouisme]] et est souvent associé au rôle de créateur dans la [[Trimurti]] ?
-
-Quelle divinité est vénérée dans le temple [[Jagannath]] de [[Puri]] en tant que l'un des nombreux aspects de la création ?
-
-Quel acteur divin de l'univers est connu pour avoir conçu la déesse [[Saraswati]], créatrice de l'écriture et de la musique, en [[100 avant notre ère]] ?
 
 ###### Description
 

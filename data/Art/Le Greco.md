@@ -18,6 +18,12 @@ indice_5 :
   - Laocoon
 indice_6 : 
   - Vue de Tolède
+nationalite:
+  - "Espagne"
+  - "Italie"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grand peintre de la Renaissance, utile pour les questions sur la peinture vénitienne, le maniérisme, l’Espagne et ses œuvres religieuses."
 revue_claude: 2026-12-01
@@ -41,11 +47,3 @@ Bien qu'il ait passé une grande partie de sa carrière en [[Espagne]], c'est à
 Un fait étonnant concernant [[Le Greco]] est qu'il a été l'un des premiers artistes européens à être redécouvert et véritablement reconnu des siècles après sa mort, avec un regain d'intérêt majeur au début du XXe siècle, notamment de la part de peintres modernes comme [[Pablo Picasso]]. 
 
 L'année de sa mort, 1614, à [[Toledo]], marque la fin de la vie d'un artiste dont la profondeur spirituelle et les techniques novatrices continuent d'inspirer et d'intriguer le monde de l'art.
-
-###### Archives questions
-
-Dans quelle ville d'[[Espagne]], l'artiste [[Le Greco]] a-t-il principalement développé son style et réalisé ses œuvres majeures après 1577 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'artiste dont le nom véritable était [[Domínikos Theotokópoulos]], mais qui est aujourd'hui mieux connu sous le pseudonyme de [[Le Greco]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peintre, né en 1541 sur l'île de [[Crète]], a été reconnu pour son style maniériste avec des couleurs vives et des figures élancées ? <!-- cm003 remplacée 2026-11-23 -->

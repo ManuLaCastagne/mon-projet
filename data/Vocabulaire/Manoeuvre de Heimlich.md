@@ -1,4 +1,3 @@
 ###### Questions 
 
-En cas d'étouffement, quelle manoeuvre consiste à effectuer une forte pression à l'aide du poing au niveau du plexus ?
-
+En cas d'étouffement, quel geste de secours consiste à exercer de brusques pressions du poing au creux de l'estomac, sous le sternum ?

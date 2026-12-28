@@ -7,11 +7,11 @@ tags:
 debut: 1753
 fin: 1823
 indice_1 : 
-  - Révolution française
-indice_2 : 
   - mathématicien
-indice_3 : 
+indice_2 : 
   - ingénieur militaire
+indice_3 : 
+  - Révolution française
 indice_4 : 
   - Comité de salut public
 indice_5 : 
@@ -20,16 +20,21 @@ indice_6 :
   - surnommé l'organisateur de la victoire
 questions:
  - Quel homme politique français, surnommé "l'organisateur de la victoire", fut ministre de l'Intérieur durant les Cent Jours ?
+nationalite:
+  - "France"
+metier:
+  - "mathématicien"
+  - "ingénieur militaire"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Lazare Carnot relie Révolution française, Comité de salut public, histoire militaire, mathématiques et ingénierie, mais reste moins connu que les grandes figures révolutionnaires."
+revue_claude: 2026-12-25
 ---
 ![Image de Lazare Carnot](https://upload.wikimedia.org/wikipedia/commons/a/a4/Lazare-Carnot-par-Boilly.jpg)
 
 ###### Questions
 
-Quel stratège militaire, surnommé l'« Organisateur de la victoire », a joué un rôle crucial dans la Révolution française et a réformé l'armée française en 1793 ?
-
-Quel membre de la [[Convention nationale]], lié à l'essor de la [[polytechnique]], a été exilé après la chute de [[Napoléon Bonaparte]] et a fini ses jours en tant que professeur en [[Prusse]] ?
+Quel stratège militaire, surnommé l'« Organisateur de la victoire », a joué un rôle crucial dans la [[Révolution française]] et a réformé l'armée française en 1793 ?
 
 Quel ingénieur, mathématicien et politicien, membre éminent du [[Comité de Salut public]], a contribué à la défense stratégique durant la [[Première Coalition]] et est né en 1753 ?
 

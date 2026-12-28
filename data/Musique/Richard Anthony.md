@@ -22,18 +22,24 @@ indice_6 :
   - Aranjuez mon amour
 questions:
  - En 1962, quel chanteur rencontre le succès avec "J'entends siffler le train"?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Chanteur très représentatif de la variété française des années 1960, mais principalement interrogé à travers quelques adaptations et tubes."
+revue_claude: 2026-12-28
 ---
 ![Image de Richard Anthony](https://upload.wikimedia.org/wikipedia/commons/c/c9/Richard_Anthony_chevalier_des_Arts_et_des_Lettres.jpg)
 
 ###### Questions
 
-Quel chanteur a interprété une version française de la célèbre chanson "[[Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini]]" intitulée "[[Itsi bitsi petit bikini]]" en 1960 ?
+Quel chanteur adapte en français en 1960 « [[Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini]] » sous le titre « [[Itsi bitsi petit bikini]] » ?
 
-Quel artiste a popularisé en 1965 la chanson "[[La terre promise]]", une adaptation française de "[[California Dreamin']]” ?
+Quel chanteur enregistre en 1966 « La Terre promise », adaptation française de « [[California Dreamin']] » des [[The Mamas and the Papas|Mamas & Papas]] ?
 
-Quel chanteur a remporté le Grand Prix du Disque de [[L'Académie Charles Cros]] pour la chanson "[[Et quand bien même]]" en 1966 ?
+Quel chanteur enregistre en 1967 « [[Aranjuez, mon amour]] », adaptation du [[Concerto d'Aranjuez]] de [[Joaquín Rodrigo]] sur des paroles de [[Guy Bontempelli]] ?
 
 ###### Description
 

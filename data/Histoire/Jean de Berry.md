@@ -22,6 +22,11 @@ indice_6 :
   - assassinat en 1416
 questions:
  - Pour quel duc les frères Linbourg réalisent-ils le manuscrit enluminé…
+nationalite:
+  - "France"
+metier:
+  - "collectionneur"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Grand mécène princier du Moyen Âge, particulièrement utile pour les Très Riches Heures, l’art gothique et la famille royale française."
 revue_claude: 2026-12-11
@@ -43,11 +48,3 @@ Reconnu pour son mécénat, [[Jean de Berry]] est devenu célèbre grâce aux "[
 Un fait étonnant est que [[Jean de Berry]] a accumulé des dettes colossales, malgré son immense richesse, en raison de ses dépenses somptuaires pour l'art et l'architecture, un détail souvent méconnu du grand public. 
 
 Le titre a été réutilisé au XIXe siècle par [[Charles-Ferdinand de Bourbon]], né en [[1778]], dont l'assassinat en [[1820]] a profondément secoué la monarchie française à une époque déjà marquée par l'instabilité politique.
-
-###### Archives questions
-
-Quel membre de la famille royale française, connu pour sa passion pour [[l'art]] et le [[patronage des arts]], était le troisième fils du roi [[Jean II le Bon]] et est mort tragiquement en [[1416]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre était porté par [[Jean de France]], frère du roi [[Charles V]], dont les célèbres [[Très Riches Heures]] ont été achevées en [[1416]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-À quel titre fait référence [[Charles d'Artois]], qui fut fait prisonnier par les [[Anglais]] à la [[bataille d'Azincourt]] en [[1415]] avant de finalement retrouver sa liberté en [[1438]] ? <!-- cm003 archivée 2026-11-23 -->

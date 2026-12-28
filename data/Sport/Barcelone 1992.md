@@ -22,14 +22,13 @@ indice_6 :
   - marathon remporté par le Sud-Coréen Hwang Young-cho
 culture_g_score: 80
 culture_g_justification: "Édition olympique très classique, liée au Dream Team, à l'histoire olympique, à plusieurs exploits sportifs et à la ville de Barcelone."
+revue_claude: 2026-12-26
 ---
 ![Image de Barcelone 1992](https://upload.wikimedia.org/wikipedia/commons/7/71/1992_Barcelona_Olympic_Torch.jpg)
 
 ###### Questions
 
-À quelle édition des [[Jeux olympiques]] a-t-on vu la toute première apparition du [[Basket-ball|Basketball]] masculin comme discipline?
-
-Quel grand événement sportif international a marqué le retour de la [[NBA]] après l'absence des joueurs professionnels?
+Lors de quels [[Jeux olympiques]] les joueurs de la [[NBA]] participent-ils pour la première fois, avec la « [[Dream Team]] » ?
 
 Lors de quels [[Jeux olympiques]] a eu lieu la performance historique de l'athlète britannique [[Linford Christie]] remportant la médaille d'or du 100 mètres à 32 ans, devenu ainsi le plus vieux champion olympique de l'épreuve?
 

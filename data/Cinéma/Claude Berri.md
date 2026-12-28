@@ -22,14 +22,21 @@ indice_6 :
   - Germinal
 questions:
  - Quel cinéaste a réalisé le diptyque "Jean de Florette", "Manon des Sources" ?
+nationalite:
+  - "France"
+metier:
+  - "réalisateur"
+  - "producteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure très rentable du cinéma français grâce à Jean de Florette, Manon des Sources, la production et l’Oscar du Poulet."
+revue_claude: 2026-12-27
 ---
 ![Image de Claude Berri](https://upload.wikimedia.org/wikipedia/commons/b/b7/Claude_Berri_1993.jpg)
 
 ###### Questions
 
-Quel réalisateur français, à la fois producteur et scénariste, a remporté l'[[Oscar du meilleur film en langue étrangère]] en 1966 pour son court-métrage [[Le Poulet]] ? 
+Quel réalisateur français a remporté en 1966 l'Oscar du meilleur court métrage pour « Le Poulet » ?
 
 Qui a produit le film [[Tess]] de [[Roman Polanski]], lequel a gagné trois Oscars en 1981 ?
 

@@ -20,8 +20,15 @@ indice_6 :
   - Ligue 1
 questions:
  - En janvier 2021, quel ancien défenseur argentin du club est devenu...
+nationalite:
+  - "Argentine"
+  - "Espagne"
+metier:
+  - "entraîneur"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Entraîneur contemporain très identifiable par le PSG, Tottenham et la Ligue des champions, avec une portée historique limitée."
+revue_claude: 2026-12-27
 ---
 ![Image de Mauricio Pochettino](https://upload.wikimedia.org/wikipedia/commons/8/8a/Mauricio_Pochettino_2016_%28cropped%29.jpg)
 
@@ -31,7 +38,7 @@ Quel ancien joueur de [[football]] argentin a été nommé entraîneur du [[Pari
 
 Quel entraîneur a conduit le [[Tottenham Hotspur]] à sa première finale de [[Ligue des champions de l'UEFA]] en [[2019]] ? <!-- score: 6 -->
 
-Quel ancien défenseur central argentin a joué pour le [[Paris Saint-Germain]] avant de devenir leur entraîneur principal en [[2021]] ?
+Quel défenseur argentin joue au [[Paris Saint-Germain]] de 2001 à 2003, avant d'en devenir l'entraîneur ?
 
 ###### Description
 

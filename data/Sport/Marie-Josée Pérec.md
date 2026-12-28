@@ -44,11 +44,3 @@ Elle a conquis les cœurs avec sa victoire aux Jeux olympiques de [[Barcelone]] 
 Un fait étonnant à propos d'elle est qu'en 1996, elle est devenue la première athlète, homme ou femme, à réaliser le doublé 200 m-400 m aux mêmes [[Jeux olympiques]] depuis le [[Américain]] [[Valerie Brisco-Hooks]] en 1984. 
 
 [[Marie-José Pérec]] détient toujours le record de France du 400 mètres avec un temps impressionnant de 48,25 secondes, établi lors des [[Jeux olympiques]] d’[[Atlanta]], qualifié de l'un des plus rapides de l'histoire en athlétisme féminin.
-
-###### Archives questions
-
-Quel athlète française a remporté trois médailles d'or olympiques en athlétisme, notamment aux [[Jeux Olympiques|Jeux olympiques]] d'été de [[Barcelone 1992]] et d'[[Atlanta 1996]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a été surnommée "La gazelle" pour sa performance sur les pistes et a été élue championne des champions française par [[L'Équipe]] à trois reprises, notamment en [[1992]], [[1995]] et [[1996]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sportive a obtenu le 400 mètres aux championnats du monde d'athlétisme en [[1991]] à [[Tokyo]], marquant une percée majeure dans sa carrière internationale ? <!-- cm003 remplacée 2026-11-23 -->

@@ -7,6 +7,9 @@ tags:
 date: 1975
 culture_g_score: 47
 culture_g_justification: "Groupe pionnier de la musique électronique, surtout mobilisé dans des questions spécialisées sur le krautrock et l'ambient."
+revue_claude: 2026-12-28
 ---
-Question : En 1975, quel groupe allemand de rock électronique sort l'album "[[Rubycon]]" dont la pochette fixe l'image de la chute d'un liquide? On est sur un groupe allemand de rock électronique.
 
+###### Questions
+
+En 1975, quel groupe allemand de musique électronique sort l'album « [[Rubycon]] » ?

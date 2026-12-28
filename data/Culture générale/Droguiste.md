@@ -1,2 +1,5 @@
-Question : Quel commerçant les [[Parisiens]] avaient-ils l'habitude de désigner sous l'expression marchand de couleurs?
 
+
+###### Questions
+
+Quel commerçant les [[Parisiens]] avaient-ils l'habitude de désigner sous l'expression marchand de couleurs?

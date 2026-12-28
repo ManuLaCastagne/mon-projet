@@ -43,11 +43,3 @@ Elles étaient célèbres pour leur style vestimentaire provocant et extravagant
 [[Thérésa Tallien]], surnommée "Notre-Dame de Thermidor", était l'une des figures emblématiques des [[Merveilleuses]], et son influence fut si grande qu'elle participa à la chute de [[Maximilien Robespierre]] en [[1794]]. 
 
 Un fait étonnant est que les [[Merveilleuses]] allaient parfois jusqu'à se promener avec des vêtements transparents dans les rues de Paris pour choquer la société bien-pensante de l'époque, une audace qui, selon certaines sources, aurait même contribué à établir le concept de haute couture.
-
-###### Archives questions
-
-Comment appelait-on les célèbres muses de [[Jules Barbier]] et [[Michel Carré]], des librettistes qui ont influencé la scène lyrique française du [[XIXe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle était l'équipe de danseuses du [[Moulin Rouge]], célèbre cabaret inauguré en [[1889]], qui a contribué à populariser le [[French Cancan]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel était le surnom donné aux années de gloire du [[Théâtre des Variétés]] à [[Paris]], fondé en [[1807]], qui a vu naître de grands succès d'opérette ? <!-- cm003 remplacée 2026-11-23 -->

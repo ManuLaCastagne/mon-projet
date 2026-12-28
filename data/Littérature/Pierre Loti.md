@@ -20,6 +20,12 @@ indice_5:
   - Membre de l'Académie française
 indice_6:
   - Réside à Rochefort
+nationalite:
+  - "France"
+metier:
+  - "officier de marine"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Écrivain voyageur et académicien associé à plusieurs classiques comme Pêcheur d’Islande et à une forte dimension historique et exotique."
 revue_claude: 2026-12-20
@@ -44,9 +50,3 @@ Né en 1850 à [[Rochefort]], il a été nommé membre de l'[[Académie françai
 Un fait étonnant à propos de Pierre Loti est qu'en 1898, il a effectué un pèlerinage à La Mecque, déguisé en Arabe, un exploit rarement tenté à cette époque par des non-musulmans occidentaux.
 
 Il a également été officier de la marine française, ce qui lui a permis de nourrir son œuvre de ses nombreuses aventures autour du globe.
-
-###### Archives questions
-
-Quel auteur possédait une maison transformée en musée en 1950 à Rochefort , célèbre pour son intérieur exotique inspiré de ses voyages ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de "[[Pêcheur d'Islande]]" a été élu en 1891 au fauteuil numéro 13 par l'[[Académie française]], un honneur rare pour un auteur de son époque ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,6 +20,11 @@ indice_5:
   - collaboratrice de Burt Bacharach
 indice_6:
   - détentrice de cinq Grammy Awards
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Chanteuse importante de la pop et du jazz, notamment grâce à Bacharach-David, ses tubes et ses récompenses, mais moins incontournable qu’Ella Fitzgerald."
 revue_claude: 2026-12-19
@@ -41,7 +46,3 @@ Née en 1940, Dionne a remporté son premier [[Grammy Award]] en 1968 pour la ch
 Un fait étonnant à propos d'elle est qu'elle est la première chanteuse afro-américaine à remporter un [[Grammy]] dans la catégorie de la meilleure performance féminine, réalisant cet exploit en 1969, ce qui pourrait surprendre dans un quiz culturel. 
 
 En plus de sa carrière musicale impressionnante, elle est la cousine de chanteuses célèbres telles que [[Whitney Houston]] et a exercé une influence durable sur la musique soul et pop.
-
-###### Archives questions
-
-Qui a chanté "Don't make me over" en 1963 ? <!-- cm003 remplacée 2026-11-23 -->

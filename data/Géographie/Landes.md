@@ -48,11 +48,3 @@ La ville de [[Mont-de-Marsan]], chef-lieu du département, est célèbre pour se
 Un fait étonnant et peu connu est que les [[Landes]] abritent l'une des plus longues plages d'Europe, longue de près de 106 kilomètres, ce qui en fait une destination prisée pour les amateurs de surf et de sports nautiques.
 
 En {{1989}}, le [[Parc naturel régional des Landes de Gascogne]] a été créé pour protéger et valoriser ce riche patrimoine naturel, soulignant l'importance de l'écologie dans ce département.
-
-###### Archives questions
-
-Quel département accueille la [[Dune du Pilat]], la plus haute dune d'[[Europe]], située juste à sa frontière avec la [[Gironde]] mais intégrée historiquement à son territoire jusqu'en 1857 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département se trouve la ville de [[Dax]], célèbre pour ses thermes et ayant obtenu le statut de station thermale par un décret impérial en 1862 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel département français se trouve une forêt artificielle plantée sous l'impulsion de [[Napoléon III]] au XIXe siècle et aujourd'hui la plus grande forêt d'[[Europe occidentale]] ? <!-- cm003 remplacée 2026-11-23 -->

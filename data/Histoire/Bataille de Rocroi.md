@@ -43,9 +43,3 @@ Le commandement des forces françaises était assuré par le jeune [[Louis II de
 Un fait étonnant de cette bataille est que les troupes françaises parvinrent à capturer le drapeau du régiment allemand "Grands Loups", une unité réputée invincible au combat sous ce symbole, ce qui brisa le moral des Espagnols. 
 
 Considérée comme une victoire éclatante pour la France, la [[Bataille de Rocroi]] a affaibli de manière significative l'autorité des [[Habsbourg]] espagnols en Europe.
-
-###### Archives questions
-
-Quelle célèbre confrontation s'est déroulée le 19 mai [[1643]], où les forces françaises ont réussi à défaire l'armée de [[Flandre]] dirigée par [[Francisco de Melo]], démontrant la montée en puissance militaire de la France sous [[Louis XIII]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors de quelle bataille, qui s'est tenue en mai [[1643]], les troupes françaises dirigées par [[Louis II de Bourbon]] ont-elles utilisé des tactiques innovantes pour vaincre les [[tercios espagnols]], contribuant au déclin de la domination espagnole ? <!-- cm003 remplacée 2026-11-23 -->

@@ -9,21 +9,26 @@ date:
 debut: 2019
 fin: 
 indice_1 : 
-  - Elton John
+  - Bohemian Rhapsody comparaison
 indice_2 : 
   - biographie musicale
 indice_3 : 
-  - Taron Egerton
+  - Cannes 2019
 indice_4 : 
   - réalisateur Dexter Fletcher
 indice_5 : 
-  - Cannes 2019
+  - Taron Egerton
 indice_6 : 
-  - Bohemian Rhapsody comparaison
+  - Elton John
 questions:
  - En 2019, quel film de Dexter Fletcher raconte la vie d'Elton John?
+pays:
+  - "Royaume-Uni"
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Biopic connu d'Elton John, utile pour quelques questions de cinéma et de musique, sans être une œuvre incontournable."
+revue_claude: 2026-12-27
 ---
 ![Image de Rocketman](https://upload.wikimedia.org/wikipedia/commons/e/e7/Elton_John_Rocketman_premiere_2019.jpg)
 
@@ -33,7 +38,7 @@ Dans quel film biographique de 2019, [[Taron Egerton]] incarne-t-il le célèbre
 
 Quel film, sorti en 2019, met en scène la transformation de [[Reginald Dwight]] en superstar mondiale sous le nom de scène de [[Elton John]] ?
 
-Dans quel film de 2019 peut-on entendre des chansons emblématiques de [[Elton John]] tout en assistant à la narration de sa vie et de sa carrière musicale ?
+Quel film de [[Dexter Fletcher]] a valu à [[Elton John]] et [[Bernie Taupin]] l'[[Oscar de la meilleure chanson originale]] en 2020 pour « (I'm Gonna) Love Me Again » ?
 
 ###### Description
 

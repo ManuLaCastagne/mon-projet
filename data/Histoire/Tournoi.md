@@ -7,21 +7,22 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - chevaliers
+  - vers 1300
 indice_2 : 
-  - joutes
+  - Grand tournoi de Pontorson
 indice_3 : 
   - Moyen Âge
 indice_4 : 
-  - Grand tournoi de Pontorson
-indice_5 : 
   - armures
+indice_5 : 
+  - joutes
 indice_6 : 
-  - vers 1300
+  - chevaliers
 questions:
  - Au Moyen Age, quel terme  différent de joute désignait la fête au cours de laquelle les chevaliers s'affrontaient à cheval...
 culture_g_score: 64
 culture_g_justification: "Pratique médiévale bien identifiable, utile pour les questions sur la chevalerie, les armes, la noblesse et l’origine des compétitions sportives."
+revue_claude: 2026-12-25
 ---
 ![Image de Tournoi](https://upload.wikimedia.org/wikipedia/commons/8/8e/Tournoi_de_cyclisme36.jpg)
 

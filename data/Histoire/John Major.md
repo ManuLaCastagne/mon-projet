@@ -20,18 +20,18 @@ indice_6 :
   - Maastricht
 questions:
  - Quel leader du parti conservateur, 1er Ministre de GB de 1990 à 1997 ?
+nationalite:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "John Major est utile pour l’histoire politique britannique et le traité de Maastricht, mais demeure nettement moins fréquent et transversal que Thatcher ou Churchill."
+revue_claude: 2026-12-26
 ---
 ![Image de John Major](https://upload.wikimedia.org/wikipedia/commons/d/d1/Prime_Minister_John_Major_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel [[Premier ministre du Royaume-Uni]] a survécu à une improbable tentative de coup d'État au sein de son propre parti en [[1995]] ?
-
 Quel politicien britannique, né en [[1943]], a succédé à [[Margaret Thatcher]] en [[1990]] en tant que [[Premier ministre]] ?
-
-Quel chef du [[Parti conservateur britannique]] a supervisé la restauration de l'économie britannique après la récession de [[1990-1991]] ?
 
 ###### Description
 

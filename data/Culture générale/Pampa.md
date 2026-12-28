@@ -14,6 +14,12 @@ indice_5:
   - agriculture
 indice_6:
   - Amérique du Sud
+pays:
+  - "Argentine"
+  - "Uruguay"
+  - "Brésil"
+identite: a_verifier
+revue_claude: 2026-12-27
 ---
 ###### Questions
 
@@ -22,8 +28,6 @@ Quelle vaste région de prairies, dont le nom est tiré d'un mot quechua forme l
 Dans quelle région d'Amérique du Sud, principalement en [[Argentine]], se trouve l'écosystème de plaines herbeuses connu pour être un centre agricole majeur et produire de grandes quantités de viande bovine et de céréales ?
 
 Quelle vaste étendue de terrain argentin, caractérisée par ses prairies sans limite et son climat tempéré, est surnommée le "grenier de l'Argentine" et joue un rôle crucial dans l’économie depuis le [[XIXe siècle]] ?
-
-Quel écosystème sud-américain, couvrant environ 700 000 kilomètres carrés et s'étendant dans des parties de l'[[Uruguay]] et du [[Brésil]], est vital pour la biodiversité et a été largement modifié par l'agriculture intensive à partir du début du [[XXe siècle]] ?
 
 ###### Description
 

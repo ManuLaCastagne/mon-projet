@@ -21,6 +21,12 @@ indice_5 :
 indice_6 : 
   - Le Grand Pouvoir du Chninkel
 questions:
+nationalite:
+  - "Belgique"
+metier:
+  - "scénariste"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Scénariste majeur de la bande dessinée francophone, Van Hamme est très rentable grâce à XIII, Thorgal, Largo Winch et leurs adaptations."
 questions_tv_archivees:
@@ -48,11 +54,3 @@ Il commence sa carrière dans l'industrie pétrolière avant de se lancer pleine
 Fait étonnant, peu connu, [[Jean Van Hamme]] a obtenu son diplôme de l'École de Commerce Solvay et, en 1968, il a brièvement été directeur chez [[Philips]], mentionnant souvent que ces expériences ont nourri sa compréhension des intrigues financières et des politiques d'entreprise, éléments qu'il exploite remarquablement bien dans [[Largo Winch]]. 
 
 En 2005, son travail acharné et son talent lui valent d'être fait [[Chevalier de la Légion d'honneur]] en France, une reconnaissance rarement accordée à des auteurs de bande dessinée.
-
-###### Archives questions
-
-En quelle année [[Jean Van Hamme]] a-t-il publié le premier album de la série [[XIII]], marquant ainsi un tournant majeur dans le monde de la bande dessinée francophone ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel scénariste belge, connu pour avoir repris en 1995 la série de bande dessinée [[Thorgal]], a également créé la célèbre saga [[Largo Winch]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre romancier et scénariste, né à [[Bruxelles]] en 1939, a reçu en 2005 le [[Grand Prix Saint-Michel]] pour l'ensemble de son œuvre ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,19 +24,23 @@ indice_6 :
   - mangroves
 questions:
  - Aux Etats-Unis, quelle région marécageuse au sud de la Floride qui abrite un parc naturel de 5500 km2 recouvert d'une végétation tropicale ?
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Écosystème et parc national emblématiques, liés à la Floride, aux crocodiliens, à l’UNESCO et à la biodiversité."
+revue_claude: 2026-12-28
 ---
 ![Image de Everglades](https://upload.wikimedia.org/wikipedia/commons/3/36/Everglades_Sawgrass_Prairie_Moni3.JPG)
 
 ![[Carte_Everglades.png]]
 ###### Questions
 
-Quel parc national en [[Floride]], créé en 1947, est reconnu comme étant le plus grand espace sauvage subtropical préservé aux [[États-Unis]] ?
+Quel parc national de [[Floride]] est inauguré par le président [[Harry S. Truman|Harry Truman]] le 6 décembre 1947 ?
 
-Quel est le seul endroit au monde où les [[alligators]] coexistent naturellement avec les [[crocodiles]] ?
+Quel parc national est le seul endroit au monde où les [[alligators]] et les [[crocodiles]] vivent ensemble à l'état naturel ?
 
-Quel écosystème a été inscrit au patrimoine mondial de l'[[UNESCO]] en 1979 et abrite la plus grande colonie de [[panthères de Floride]] restantes ?
+Quels marais de [[Floride]] la journaliste [[Marjory Stoneman Douglas]] défend-elle dans son livre « River of Grass », paru en 1947 ?
 
 ###### Description
 

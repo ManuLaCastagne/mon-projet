@@ -22,14 +22,14 @@ questions:
  - Comme appelle-t-on la tôle de Fer doux recouverte d'une couche d'étain ?
 culture_g_score: 40
 culture_g_justification: "Matériau courant dans l’emballage et l’industrie, mais rarement traité comme sujet autonome dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
 ![Image de Fer-blanc](https://upload.wikimedia.org/wikipedia/commons/3/36/Weissblech_verpackungsstahl.jpg)
 
 ###### Questions
 
-En quelle matière est fabriquée la boîte de conserve,inventée en [[1810]] par [[Peter Durand]], une version améliorée de celle de [[Nicolas Appert]] ? <!-- score: 5 -->
+En quelle matière était fabriquée la boîte de conserve brevetée en 1810 par Peter Durand ?
 
-Quel matériau utilisé à l'époque victorienne pour fabriquer des jouets et ustensiles fut également utilisé pour les signes d'affichage public à partir de [[1837]] jusqu'au milieu du 20e siècle ? <!-- score: 5 -->
 ###### Description
 
 Le fer-blanc, souvent utilisé pour sa capacité à résister à la corrosion et à se plier facilement, est un matériau métallurgique constitué principalement de [[fer]] recouvert d'une fine couche d'[[étain]]. Ce matériau trouve ses origines industrielles à [[Bohemia]], où la production de fer-blanc a été rapportée pour la première fois au XIVe siècle, stimulant ainsi son essor dans toute l'[[Europe]].

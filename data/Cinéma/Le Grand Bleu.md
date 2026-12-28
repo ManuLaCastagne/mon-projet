@@ -20,6 +20,11 @@ indice_5 :
   - dauphins
 indice_6 : 
   - Enzo et Jacques
+realisateur:
+  - "[[Luc Besson]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Film culte du cinéma français, riche en liens avec Luc Besson, l'apnée, la musique, les acteurs et les lieux de tournage."
 revue_claude: 2026-12-15
@@ -43,11 +48,3 @@ Bien que largement critiqué à sa sortie en France, le film a connu un immense 
 Une anecdote étonnante est que la version non censurée du film dure environ dix-sept minutes de plus que la version commercialisée initialement, ce qui en fait un film particulièrement long pour son époque. 
 
 [[Le Grand Bleu]] a également marqué les esprits avec la musique envoûtante composée par [[Éric Serra]], qui a contribué au succès international du film.
-
-###### Archives questions
-
-Dans quel film culte réalisé par [[Luc Besson]], sorti en 1988, retrouve-t-on une compétition d'apnée entre [[Jacques Mayol]] et [[Enzo Maiorca]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre du cinéma français, se déroulant en grande partie sous l'eau et mettant en vedette [[Jean-Marc Barr]] et [[Jean Reno]], a été tourné aux îles [[Amorgos]] et [[Taormina]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film, dont la bande originale a été composée par [[Éric Serra]], est devenu un succès international au moment de sa sortie en 1988 malgré un accueil initial mitigé en France ? <!-- cm003 remplacée 2026-11-23 -->

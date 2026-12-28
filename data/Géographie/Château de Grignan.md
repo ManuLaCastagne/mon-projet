@@ -24,6 +24,9 @@ indice_6 :
   - Monument historique
 questions:
  - Quel est ce village de la Drôme, dominé par château du XVIe siècle, rendu célèbre par Madame de Sévigné et sa fille?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Château français intéressant par son architecture et son lien avec Madame de Sévigné, mais assez rarement mobilisé dans les quiz généralistes."
 revue_claude: 2026-12-04
@@ -46,9 +49,3 @@ Connu pour avoir été la résidence de [[Madame de Sévigné]], le château est
 Un fait étonnant est que ce château, malgré sa longue histoire, a été partiellement détruit à la Révolution française en 1793, avant d'être magnifiquement restauré au début du XXe siècle, ce qui est relativement rare pour les résidences nobles françaises partiellement ruinées à cette période. 
 
 Depuis 1979, le Château de Grignan abrite chaque été les [[Fêtes Nocturnes]], des représentations théâtrales en plein air qui attirent des milliers de visiteurs, combinant ainsi histoire et culture vivante.
-
-###### Archives questions
-
-Quel site touristique, connu pour ses concerts d'été dans la cour renaissance, offre une vue panoramique sur le village de [[Grignan]] en [[Provence]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel monument célèbre situé dans le département de la [[Drôme]] a été restauré au XXᵉ siècle, notamment grâce à [[Marie Fontaine]] et son époux [[Charles Maurice Horace Finaly]] ? <!-- cm003 remplacée 2026-11-23 -->

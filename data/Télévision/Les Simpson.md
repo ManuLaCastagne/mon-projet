@@ -20,6 +20,9 @@ indice_6 :
   - Bart
 questions:
  - Désignée en 1999 par le "Time Magazine" comme la meilleure série du 20e siècle, je me déroule dans la ville de Springfield.
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Référence mondiale de l'animation et de la culture populaire, offrant une multitude de questions sur ses personnages, auteurs, épisodes et satire."
 ---
@@ -35,7 +38,7 @@ Quelle série télévisée a créé un personnage de dessin animé virtuel nomm�
 
 ###### Description
 
-[[Les Simpson]], créée par [[Matt Groening]], est une série animée américaine qui a fait ses débuts sur [[Fox]] en [[Culture générale/1989]]. 
+[[Les Simpson]], créée par [[Matt Groening]], est une série animée américaine qui a fait ses débuts sur [[Fox]] en [[1989]]. 
 
 La série suit les aventures de la famille [[Simpson]], résidant dans la ville fictive de [[Springfield]], et est reconnue pour sa satire sociale et son humour mordant. 
 

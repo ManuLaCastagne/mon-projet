@@ -21,8 +21,14 @@ indice_6 :
 questions:
  - Quel pilote italien a été le premier à inscrire son nom au palmarès du championnat du monde de Formule 1?
  - En quelle année le premier championnat du monde de F1, remporté par Giuseppe Farina, a-t-il lieu ?
+nationalite:
+  - "Italie"
+metier:
+  - "pilote"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Vainqueur du premier championnat du monde de Formule 1, il constitue un repère historique clair mais peu transversal au-delà des débuts de la discipline."
+revue_claude: 2026-12-27
 ---
 ![Image de Giuseppe Farina](https://upload.wikimedia.org/wikipedia/commons/f/fc/NinoFarina.jpg)
 
@@ -30,7 +36,7 @@ culture_g_justification: "Vainqueur du premier championnat du monde de Formule 1
 
 Quel pilote a remporté le premier championnat du monde de [[Formule 1]] en [[1950]] ?
 
-Quel est le nom du pilote italien qui a triomphé lors du [[Grand Prix de Silverstone]] le 13 mai [[1950]] ?
+Quel pilote italien remporte le 13 mai 1950 à Silverstone le premier Grand Prix du championnat du monde, au volant d'une [[Alfa Romeo 158]] ?
 
 Qui a été le coéquipier de [[Juan Manuel Fangio]] chez [[Alfa Romeo]] et vainqueur du premier titre mondial de [[Formule 1]] en [[1950]] ?
 

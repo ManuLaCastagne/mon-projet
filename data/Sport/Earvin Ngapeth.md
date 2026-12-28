@@ -18,8 +18,14 @@ indice_5 :
   - Championnat d'Europe
 indice_6 : 
   - Ligues des Nations
+nationalite:
+  - "France"
+metier:
+  - "volleyeur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Excellent volleyeur français, mais sa notoriété et ses apparitions restent surtout limitées aux quiz sportifs récents."
+revue_claude: 2026-12-27
 ---
 ![Image de Earvin Ngapeth](https://upload.wikimedia.org/wikipedia/commons/c/cb/Brasil_vence_a_Fran%C3%A7a_no_v%C3%B4lei_masculino_1037981-15.08.2016_ffz-5374.jpg)
 
@@ -27,7 +33,7 @@ culture_g_justification: "Excellent volleyeur français, mais sa notoriété et 
 
 Quel joueur français de volley-ball a remporté le titre de meilleur joueur de la [[Ligue mondiale]] en [[2015]] ?
 
-Quel athlète a donné la victoire à la [[France]] en marquant le point décisif lors de la finale de la [[Ligue mondiale]] en [[2017]] ?
+Quel volleyeur a été désigné MVP de la finale olympique des Jeux de [[Tokyo 2020]], face au comité olympique russe ?
 
 Quel volleyeur a été célèbre pour son rôle dans l'équipe nationale française lors de leur premier titre européen à l'[[EuroVolley]] en [[2015]] ?
 

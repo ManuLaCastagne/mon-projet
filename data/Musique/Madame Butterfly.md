@@ -22,6 +22,9 @@ indice_6 :
   - Nagasaki
 questions:
  - Opéra créé à la Scala de Milan en 1904, j'ai été inspiré à mon auteur par une pièce de David Belasco. Mal reçu du public lors de ma première, je me déroule à Nagasaki.
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Opéra très célèbre de Puccini, exploitable par son intrigue, ses personnages, sa création mouvementée et le répertoire lyrique."
 revue_claude: 2026-12-19
@@ -45,7 +48,3 @@ Basé sur une nouvelle de [[John Luther Long]], l'opéra raconte l'histoire trag
 Un fait étonnant est que lors de sa première représentation, l'opéra a été si mal accueilli par le public qu'il a été retiré après cette seule performance, mais après des révisions, il est depuis devenu l'une des œuvres les plus jouées au monde. 
 
 En 1906, deux ans après sa création, une version révisée de [[Madame Butterfly]] a été jouée au [[Covent Garden]] de Londres, marquant le début de son incroyable renaissance et de sa reconnaissance internationale.
-
-###### Archives questions
-
-Quelle œuvre a rencontré un échec retentissant lors de sa première représentation à [[La Scala de Milan]] mais est devenue l'un des opéras les plus populaires au monde ? <!-- cm003 remplacée 2026-11-23 -->

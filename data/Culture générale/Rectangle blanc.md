@@ -1,2 +1,5 @@
-Question : Dans les années 60, quel signal visuel, avertissant les téléspectateurs...
 
+
+###### Questions
+
+Dans les années 1960, quel signal visuel avertissait les téléspectateurs qu'un programme ne convenait pas aux enfants ?

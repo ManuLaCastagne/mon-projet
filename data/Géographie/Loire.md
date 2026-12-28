@@ -24,6 +24,9 @@ indice_6 :
   - longueur d'environ 1 012 km
 questions:
  - Fleuve au régime irrégulier, j'occupe un bassin couvrant un 1/5e du territoire français et traverse une vallée jalonnée de nombreux châteaux de la...
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Fleuve majeur de France, associé aux châteaux, aux vignobles, à la géographie nationale et à plusieurs départements, donc très rentable à apprendre."
 revue_claude: 2026-12-17
@@ -48,11 +51,3 @@ Elle traverse des régions historiques emblématiques telles que le [[Val de Loi
 Un fait étonnant concernant la [[Loire]] est que le fleuve a connu une crue historique en 1856, avec un débit atteignant les 7 000 m³/s, causant des destructions majeures et touchant des milliers de personnes.
 
 En 1995, le fleuve a été au cœur d'un projet ambitieux : la création du [[Loire à Vélo]], une véloroute de 900 kilomètres qui attire chaque année des milliers de cyclistes du monde entier.
-
-###### Archives questions
-
-Quelle région viticole, inscrite au patrimoine mondial de l'[[UNESCO]] depuis 2000, est célèbre pour ses châteaux et est traversée par quel fleuve ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le fleuve le plus long de France, s'étendant sur une distance de 1 006 kilomètres ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département français, créé en 1790 lors de la Révolution française, est nommé d'après le fleuve qui traverse des grandes villes comme [[Saint-Étienne]] et [[Roanne]] ? <!-- cm003 remplacée 2026-11-23 -->

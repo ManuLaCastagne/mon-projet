@@ -24,6 +24,9 @@ indice_6 :
   - célèbre pour ses baies
 questions:
  - Ile de la Manche située au large des côtes françaises, je forme avec Jersey, Aurigny...
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Île anglo-normande surtout utile pour son statut particulier, son lien avec Victor Hugo et quelques questions institutionnelles."
 revue_claude: 2026-11-25
@@ -46,11 +49,3 @@ Malgré sa petite taille, Guernesey jouit d'une grande autonomie sous le statut 
 Un fait étonnant à propos de Guernesey est qu'elle était l'un des rares territoires britanniques occupés par l'Allemagne nazie pendant la [[Seconde Guerre mondiale]] de 1940 à 1945, laissant derrière elle de nombreux vestiges défensifs qui attirent encore aujourd'hui les passionnés d'histoire.
 
 En outre, l'île est célèbre pour son climat doux, qui permet à des plantes méditerranéennes comme le [[geranium maderense]] de fleurir, un spectacle atypique pour une île située à cette latitude.
-
-###### Archives questions
-
-Quel est le lieu qui a sa propre [[monnaie]] appelée [[livre de Guernesey]], émise depuis 1827 et distincte de la [[livre sterling]] britannique ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le [[territoire]] qui, bien qu'il fasse partie des [[îles anglo-normandes]], n'appartient ni au [[Royaume-Uni]] ni à l'[[Union européenne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-À quel endroit se trouve la célèbre [[maison de Hauteville]] où l'écrivain [[Victor Hugo]] a vécu durant son exil de 1856 à 1870 ? <!-- cm003 remplacée 2026-11-23 -->

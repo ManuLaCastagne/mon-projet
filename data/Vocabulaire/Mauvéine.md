@@ -14,6 +14,7 @@ indice_5 :
   - 1856
 indice_6 : 
   - Industrie textile
+revue_claude: 2026-12-27
 ---
 
 ![Image de Mauvéine](https://upload.wikimedia.org/wikipedia/commons/c/c1/Mauveines.png)

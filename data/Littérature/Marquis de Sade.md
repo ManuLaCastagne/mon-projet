@@ -27,7 +27,6 @@ culture_g_justification: "Figure littéraire sulfureuse associée au sadisme, à
 revue_claude: 2026-11-25
 ---
 ![Image de Marquis de Sade](https://upload.wikimedia.org/wikipedia/commons/2/20/Marquis_de_sade.jpg)
-Question : De quel écrivain français du [[XVIIIe]] siècle, auteur de "[[Justine ou les infortunes de la vertu]]", oeuvre qui fut l'objet d'un procès pour outrage aux mœurs ?
 
 ###### Questions
 
@@ -42,9 +41,3 @@ Il est né le 2 juin 1740 à [[Paris]] et est surtout connu pour ses romans lice
 Fait étonnant, le Marquis de Sade a passé plus de 30 ans de sa vie incarcéré, et il a même écrit certaines de ses œuvres les plus célèbres lorsqu'il était emprisonné à la [[Bastille]] et à l'[[asile de Charenton]].
 
 Bien que son œuvre ait été controversée et souvent censurée, son influence sur la littérature moderne est indéniable, et il continue d'être un sujet d'étude et de fascination.
-
-###### Archives questions
-
-En quelle année la chanson du groupe [[Soft Cell]] intitulée « [[Seedy Films]] » mentionnant [[Marquis de Sade]] est-elle sortie ? (1989) <!-- cm003 remplacée 2026-11-23 -->
-
-De quel écrivain français du [[XVIIIe]] siècle, auteur de "[[Justine ou les infortunes de la vertu]]", oeuvre qui fut l'objet d'un procès pour outrage aux mœurs ? <!-- fusion 2026-12-22 : reprise de « Marquis de Sade », écartée à la main -->

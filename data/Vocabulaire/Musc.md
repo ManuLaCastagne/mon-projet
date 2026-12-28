@@ -1,4 +1,3 @@
 ###### Questions 
 
-Du [[Yunnan]] ou du [[Bengale]]. Produite notamment par les ruminants de la famille des moschidés, je constitue l'une des rares substances animales entrant dans la composition des parfums. Sécrétée...
-
+Quelle matière première odorante, sécrétée par une glande abdominale des chevrotains mâles d'Asie, entre dans la composition des parfums ?

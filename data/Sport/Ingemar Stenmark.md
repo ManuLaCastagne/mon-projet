@@ -18,18 +18,24 @@ indice_5:
   - Médailles olympiques
 indice_6:
   - Années 1970-1980
+nationalite:
+  - "Suède"
+metier:
+  - "skieur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Recordman historique du ski alpin, Stenmark est une référence utile des quiz sportifs sans être incontournable en culture générale."
+revue_claude: 2026-12-27
 ---
 ![Image de Ingemar Stenmark](https://upload.wikimedia.org/wikipedia/commons/1/1d/Ingemar_Stenmark_%281979%29.jpg)
 
 ###### Questions
 
-Quel skieur suédois, s'étant illustré de 1975 à 1989, détient le record absolu du nombre de victoires en Coupe du monde de ski alpin ?
+Quel skieur, en activité de 1974 à 1989, signe 86 succès en Coupe du monde, dont 46 en géant et 40 en slalom ?
 
-Quel athlète suédois a détenu le record du plus grand nombre de victoires en une seule saison de la [[Coupe du Monde de ski alpin]] avec 13 victoires en [[1979]] ?
+Quel athlète suédois a détenu le record du plus grand nombre de victoires en une seule saison de la [[Coupe du monde de ski alpin]] avec 13 victoires en [[1979]] ?
 
-Quel sportif a conservé son titre de champion du [[slalom géant]] aux [[Jeux olympiques d'hiver]] de [[Lake Placid 1980]] malgré le boycott des athlètes professionnels ? <!-- score: 4 -->
+Quel skieur suédois est double champion olympique, en slalom et en géant, à Lake Placid en 1980 ?
 
 ###### Description
 

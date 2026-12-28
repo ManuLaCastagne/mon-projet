@@ -20,8 +20,12 @@ indice_6 :
   - Crusaders
 questions:
  - En 2011, lors du Mondial de rugby à XV, quel capitaine de la sélection néo-zélandaise devient le 1er All Black à atteindre les 100...
+nationalite:
+  - "Nouvelle-Zélande"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Légende des All Blacks et double champion du monde, régulièrement interrogée sur le rugby international et ses records."
+revue_claude: 2026-12-26
 ---
 ![Image de Richie McCaw](https://upload.wikimedia.org/wikipedia/commons/0/00/Richie_McCaw_ONZ_%28cropped%29.jpg)
 
@@ -29,7 +33,7 @@ culture_g_justification: "Légende des All Blacks et double champion du monde, r
 
 Quel joueur de [[rugby à XV]] néo-zélandais, capitaine de [[l'équipe des All Blacks]], a remporté deux fois la [[Coupe du Monde de Rugby]] en 2011 et 2015 ?
 
-Qui est le joueur le plus capé de l'histoire de [[l'équipe nationale de rugby]] de [[Nouvelle-Zélande]] avec 148 sélections de 2001 à 2015 ?
+Quel troisième ligne néo-zélandais compte 148 sélections avec les [[All Blacks]] de 2001 à 2015, record ensuite battu par [[Sam Whitelock]] ?
 
 Quel célèbre flanker était considéré comme l'un des meilleurs joueurs de [[rugby]] de tous les temps et a été nommé [[World Rugby Player of the Year]] en 2006, 2009 et 2010 ?
 

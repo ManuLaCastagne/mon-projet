@@ -17,6 +17,7 @@ questions:
  - Ensemble d'organismes appartenant à l'ordre des euphausiacés et désigné par un terme générique, je suis constitué de nombreuses espèces, comme Meganyctiphanes norvegica.  Composé de petits crustacés au corps translucide dont la densité peut atteindre jusqu'à...
 culture_g_score: 68
 culture_g_justification: "Organisme clé des écosystèmes marins, utile pour des questions sur les baleines, les chaînes alimentaires et le climat."
+revue_claude: 2026-12-27
 ---
 ![Image de Krill](https://upload.wikimedia.org/wikipedia/commons/c/c7/Antarctic_krill_%28Euphausia_superba%29.jpg)
 
@@ -25,8 +26,6 @@ culture_g_justification: "Organisme clé des écosystèmes marins, utile pour de
 Quel petit crustacé, essentiel à la chaîne alimentaire marine, est consommé en grande quantité par les [[baleines bleues]] ?
 
 Quelle créature marine est récoltée dans le monde principalement pour ses bienfaits en [[acides gras oméga-3]] ?
-
-Quel organisme marin a été reconnu par [[l'Organisation des Nations unies]] en [[2018]] pour son rôle crucial dans le stockage du [[carbone]] et la réduction du [[changement climatique]] ?
 
 ###### Description
 

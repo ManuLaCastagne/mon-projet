@@ -22,14 +22,11 @@ questions:
  - Quel instrument, dont le nom est formé sur un élément issu du grec signifiant feu, sert à mesurer les hautes températures ?
 culture_g_score: 40
 culture_g_justification: "Instrument scientifique précis mais spécialisé, essentiellement interrogé en thermométrie, astronomie ou procédés industriels."
+revue_claude: 2026-12-27
 ---
 ![Image de Pyromètre](https://upload.wikimedia.org/wikipedia/commons/7/72/Pyrometer_040824.jpg)
 
 ###### Questions
-
-Quel instrument a été inventé à la fin du [[XIXe siècle]] pour mesurer des températures extrêmement élevées sans contact physique avec l'objet ? <!-- score: 4 -->
-
-Quel appareil scientifique est utilisé pour déterminer la température de surface des [[étoiles]], une technique qui a été perfectionnée dans les années [[1900]] ?
 
 Quel dispositif, principalement utilisé dans les industries des [[métaux]] et de la [[céramique]], permet d'estimer la température en analysant le rayonnement thermique, technique qui a été rendue plus précise dans les [[années 1930]] ?
 

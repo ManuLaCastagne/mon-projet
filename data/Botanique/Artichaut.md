@@ -15,12 +15,13 @@ indice_6:
   - Légume comestible dans des plats comme les salades
 culture_g_score: 64
 culture_g_justification: "Légume très connu, susceptible d’apparaître en cuisine, botanique ou alimentation, mais rarement comme sujet central majeur."
+revue_claude: 2026-12-27
 ---
 ![Image de Artichaut](https://upload.wikimedia.org/wikipedia/commons/6/6a/Cynara_cardunculus_var._scolymus_in_Jardin_des_Plante_de_Paris.jpg)
 
 ###### Questions
 
-Quel légume des composées est réputée pour mon action diurétique et apéritive ?
+Quel légume de la famille des composées, dont on mange le cœur et la base des bractées, a des vertus diurétiques ?
 
 ###### Description
 

@@ -40,11 +40,3 @@ Au centre de cet isthme se trouve le célèbre [[canal de Suez]], inauguré en 1
 Fait étonnant, l'[[Isthme de Suez]] est une région particulièrement unique sur le plan géologique, car c'est le seul endroit sur la planète où l'on peut traverser à pied, à la nage, ou en bateau, d'un continent à un autre sans que ceux-ci ne soient davantage séparés par une mer ou un océan. 
 
 Historiquement, cette région a été un point névralgique de nombreuses civilisations, de l'[[Égypte antique]] aux puissances européennes du XIXe siècle, notamment à cause de son importance stratégique et économique.
-
-###### Archives questions
-
-Par quel isthme long de 160 km situé entre la mer Rouge et la Méditerranée, l'Asie est-elle séparée de l'Afrique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est l'étroit corridor terrestre qui sépare l'[[Afrique]] de l'[[Asie]], reliant l'Égypte continentale à la péninsule du [[Sinaï]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel passage terrestre a été traversé par l'expédition de [[Napoléon Bonaparte]] lors de sa campagne en [[Géographie/Égypte]] en 1798 ? <!-- cm003 archivée 2026-11-23 -->

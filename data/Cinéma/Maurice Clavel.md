@@ -20,11 +20,18 @@ indice_5:
   - Le mensonge cinématographique
 indice_6:
   - Télévision Ce Soir ou Jamais
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Intellectuel et journaliste important dans certains milieux, mais trop spécialisé pour les quiz généralistes fréquents."
 revue_claude: 2026-11-24
 ---
-![Image de Maurice Clavel](https://upload.wikimedia.org/wikipedia/commons/b/b5/Frontignan_plaque_Clavel.jpg)
+![Image de Maurice Clavel](https://upload.wikimedia.org/wikipedia/commons/d/d0/Maurice_CLAVEL_-_Wikimedia.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/b5/Frontignan_plaque_Clavel.jpg -->
 
 ###### Questions
 
@@ -45,13 +52,3 @@ En tant que critique de cinéma, il a souvent partagé ses réflexions sur l'ind
 En 1971, Clavel s'est fait remarquer lors du [[Festival de Cannes]] en quittant la cérémonie en protestation contre la censure, marquant ainsi son engagement pour la liberté d'expression. 
 
 Sa carrière littéraire et médiatique a été influencée par ses études à l'[[École Normale Supérieure]] et sa proximité avec des figures du monde intellectuel français telles que [[Jean-Paul Sartre]].
-
-###### Archives questions
-
-Quel réalisateur controversé a été défendu par [[Maurice Clavel]] lors de l'émission de télévision "[[L'Avenir du futur]]" en 1971 pour son film "La Religieuse"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel philosophe et scénariste nommé [[Maurice Clavel]] a collaboré avec le cinéaste [[Luis Buñuel]] pour écrire une version de "La Voie lactée" sortie en 1969? <!-- cm003 remplacée 2026-11-23 -->
-
-En 1971, découvrant que l'un de ses reportages avait été censuré, quel écrivain et journaliste quitte le plateau de l'émission "[[A armes égales]]"? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel critique influent a coécrit le scénario du film [[Mourir pour la patrie]] en 1967 avec le réalisateur [[René Clément]]? <!-- cm003 remplacée 2026-11-23 -->

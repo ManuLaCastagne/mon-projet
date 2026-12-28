@@ -13,25 +13,32 @@ indice_1 :
 indice_2 : 
   - Naissance en 1974
 indice_3 : 
-  - A joué dans Training Day
-indice_4 : 
-  - Compagne de Ryan Gosling
-indice_5 : 
   - D'origine cubaine
-indice_6 : 
+indice_4 : 
   - Mannequin et ambassadrice de mode
+indice_5 : 
+  - A joué dans Training Day
+indice_6 : 
+  - Compagne de Ryan Gosling
+nationalite:
+  - "États-Unis"
+metier:
+  - "actrice"
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Actrice américaine identifiable par quelques films et sa relation avec Ryan Gosling, mais peu centrale dans la culture générale cinématographique."
+revue_claude: 2026-12-27
 ---
 ![Image de Eva Mendes](https://upload.wikimedia.org/wikipedia/commons/1/11/Eva_Mendes_2009.jpg)
 
 ###### Questions
 
-Quelle actrice américaine d'origine cubaine a refusé l'offre de participer à la série [[2 Fast 2 Furious]] (2001) avant d'accepter finalement le rôle ? 
+Quelle actrice d'origine cubaine incarne l'agente Monica Fuentes dans « [[2 Fast 2 Furious]] » de [[John Singleton]] ?
 
-Qui est la compagne du célèbre acteur [[Ryan Gosling]], avec qui elle a commencé à fréquenter suite au tournage de [[The Place Beyond the Pines]] en 2011 ?
+Quelle actrice partage depuis 2011 la vie de [[Ryan Gosling]], rencontré sur le tournage de « [[The Place Beyond the Pines]] » ?
 
-Quelle actrice a débuté sa carrière grâce à une publicité pour [[Mortal Kombat]] en 1998 avant de percer au cinéma ?
+Quelle actrice joue Sara Harris, la compagne du policier incarné par [[Denzel Washington]], dans « [[Training Day]] » ?
 
 ###### Description
 

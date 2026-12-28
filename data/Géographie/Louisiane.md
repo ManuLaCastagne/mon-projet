@@ -24,6 +24,9 @@ indice_6 :
   - Jazz
 questions:
  - Connaissiez-vous le zydeco?  Maintenant, vous connaissez car ce qu'on vient d'entendre, c'est un artiste américain qui s'appelle Clifton Chenier. Il chante un air de zydeco, qui est une musique née de la fusion du blues, du rhythm and blues et du folklore cajun d'origine française. C'est ce qu'on vient d'entendre.  Voici la question  dans quel Etat du sud...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "État américain très rentable grâce à la Louisiane française, l’achat de 1803, La Nouvelle-Orléans, le Mississippi, les bayous et la culture créole."
 revue_claude: 2026-12-17
@@ -48,11 +51,3 @@ Sa capitale est [[Bâton-Rouge]], mais sa plus grande ville, mondialement connue
 Un fait étonnant est que la [[Louisiane]] abrite la plus grande population de crabes bleus du monde, faisant de l'État l'un des principaux producteurs de crabe des États-Unis. 
 
 Cédée par la France aux États-Unis en 1803 dans le cadre de l'historique achat dit de la "vente de la [[Louisiane]]", cet événement a doublé le territoire américain pour seulement 15 millions de dollars.
-
-###### Archives questions
-
-Quel État des [[États-Unis]] possède une législation unique qui dérive du droit [[civil]] français, héritage de son passé colonial, contrairement aux autres États fondés sous le droit [[anglais]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle région des [[États-Unis]] était autrefois un territoire acheté par le président [[Histoire/Thomas Jefferson]] à la France en 1803, doublant presque la taille du pays ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel État américain héberge le [[Bayou]] le plus grand et le plus célèbre des États-Unis, reflet de ses étendues marécageuses caractéristiques ? <!-- cm003 remplacée 2026-11-23 -->

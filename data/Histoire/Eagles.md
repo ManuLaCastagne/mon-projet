@@ -40,11 +40,3 @@ En 1976, ils ont sorti l'album "[[Hotel California]]", qui est devenu l'un des a
 Un fait étonnant sur les [[Eagles]] est qu'ils ont tenu le record pour le plus grand temps écoulé entre deux albums studio numéros un aux États-Unis, soit 28 ans, grâce à "The Long Run" en 1979 et "Long Road Out of Eden" en 2007. 
 
 En 1998, ils ont été intronisés au [[Rock and Roll Hall of Fame]], symbole de leur impact durable sur le monde de la musique.
-
-###### Archives questions
-
-Quel groupe de rock américain, formé en [[1971]] à [[Los Angeles]], est connu pour des succès tels que "[[Hotel California]]" et a vendu plus de 150 millions d'albums dans le monde ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel nom a été choisi par une équipe de [[NFL]] fondée en [[1933]] à [[Philadelphie]], inspiré par l'[[Eagle]], symbole du [[New Deal]] de [[Franklin Delano Roosevelt]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel surnom est donné aux motifs en forme d'aigle utilisés par l'artiste [[Hussein Chalayan]] lors de sa célèbre collection de mode [[Automne-Hiver]] [[2000-2001]], qui a exploré les concepts de la migration et de l'identité ? <!-- cm003 archivée 2026-11-23 -->

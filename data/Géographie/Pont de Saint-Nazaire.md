@@ -24,6 +24,9 @@ indice_6 :
   - ouvrage à haubans
 questions:
  - Dans le pays nantais, quel pont, le plus long de France lors de sa mise en service en 1975, enjambe l'estuaire de la Loire ?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Ouvrage d’art français remarquable, mais généralement limité à des questions sur la Loire, la Bretagne et les records de ponts."
 revue_claude: 2026-12-04
@@ -46,11 +49,3 @@ Avec une longueur impressionnante de 3 356 mètres, c'est l'un des ponts suspend
 Un fait étonnant est qu'au moment de son ouverture, il était le plus long pont d'Europe d'un seul tenant, un record qu'il a conservé pendant plusieurs années. 
 
 Le pont joue un rôle crucial dans la connexion entre les deux rives de la Loire, facilitant le transit quotidien de milliers de véhicules entre la région de [[Loire-Atlantique]] et le reste de la [[Bretagne]].
-
-###### Archives questions
-
-Quel est le nom du [[pont]] qui, inauguré en 1975, relie les villes de [[Saint-Nazaire]] et de [[Saint-Brévin-les-Pins]] en traversant l'estuaire de la [[Loire]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ouvrage d'art, construit pour améliorer les connexions entre la rive droite et la rive gauche de la [[Loire]], est devenu un symbole d'[[ingénierie civile]] en [[Bretagne]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel est le plus long [[pont à haubans]] de France métropolitaine jusqu'en 1995, qui mesure 3 356 mètres de longueur totale ? <!-- cm003 remplacée 2026-11-23 -->

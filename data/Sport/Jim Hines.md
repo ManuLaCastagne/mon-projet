@@ -20,8 +20,15 @@ indice_6 :
   - Premier sous les 10 secondes
 questions:
  - En 1968 dans les JO de Mexico, quel sprinteur américain est le premier athlète à être descendu sous les 10' au 100 m avec 9'95 ?
+nationalite:
+  - "États-Unis"
+metier:
+  - "sprinteur"
+  - "athlète"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Premier homme sous les dix secondes au 100 mètres, Hines est un classique de l’athlétisme mais associé à un nombre d’angles limité."
+revue_claude: 2026-12-27
 ---
 ![Image de Jim Hines](https://upload.wikimedia.org/wikipedia/commons/b/b8/Jim_Hines_1968.jpg)
 
@@ -31,7 +38,7 @@ Quel athlète est devenu le premier homme à courir le 100 mètres en moins de d
 
 Quel sprinteur américain a remporté la médaille d'or du 100 mètres aux [[Jeux Olympiques|Jeux olympiques]] d'[[été 1968]] ?
 
-Qui a été le champion olympique du 100 mètres et a établi un record du monde légendaire en [[1968]] ?
+Quel sprinteur américain détient le record du monde du 100 m de 1968 à 1983, avec 9 s 95 ?
 
 ###### Description
 

@@ -20,6 +20,12 @@ indice_5 :
   - acteur britannique
 indice_6 : 
   - Schindler's List
+nationalite:
+  - "Royaume-Uni"
+  - "Serbie"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Acteur très identifiable par Voldemort, Le Patient anglais et de nombreux rôles historiques, offrant plusieurs passerelles cinématographiques."
 revue_claude: 2026-12-15
@@ -41,9 +47,3 @@ Quel acteur a prêté sa voix, en version originale, au personnage d'[[Alfred Pe
 Un fait étonnant à propos de [[Ralph Fiennes]] est qu'il a été la première personne à interpréter le protagoniste du film [[The Grand Budapest Hotel]], [[Monsieur Gustave H.]], en 2014, dans un style unique qui a contribué au succès critique du film.
 
 En dehors du cinéma, il est le frère aîné de l'acteur [[Joseph Fiennes]] et a également réalisé plusieurs films, dont [[The Invisible Woman]] en 2013, où il incarne lui-même [[Charles Dickens]].
-
-###### Archives questions
-
-Qui a interprété le rôle principal dans le film [[Le Patient anglais]], réalisé par [[Anthony Minghella]] et lauréat de l'[[Oscar du meilleur film]] en 1997 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel acteur a prêté sa voix au personnage de [[Alfred Pennyworth]] dans le film d'animation [[Lego Batman, le film]] en 2017 ? <!-- cm003 remplacée 2026-11-23 -->

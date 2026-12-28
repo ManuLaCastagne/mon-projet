@@ -22,8 +22,14 @@ indice_6 :
   - Chanteur québécois
 questions:
  - Sous quel nom connaît-on le chanteur québécois à la voix éraillée Pierre... Pierre Garand
+nationalite:
+  - "Canada"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chanteur francophone popularisé par Notre-Dame de Paris et The Voice, avec une notoriété forte mais des angles surtout médiatiques."
+revue_claude: 2026-12-28
 ---
 ![Image de Garou](https://upload.wikimedia.org/wikipedia/commons/e/eb/Garou_%28Pierre_Garand%29_-_20090317-02.jpg)
 
@@ -33,7 +39,7 @@ Quel chanteur canadien a interprété le rôle de [[Quasimodo]] dans la comédie
 
 Quel artiste a été coach dans l'émission [[The Voice]] en France lors des saisons 1, 2, 3 et 5 à partir de 2012 ? 
 
-Quel chanteur a remporté un [[World Music Award]] pour le meilleur artiste canadien en 2001 ?
+Quel chanteur québécois entame en 2000 une carrière solo avec l'album « Seul » ?
 
 ###### Description
 

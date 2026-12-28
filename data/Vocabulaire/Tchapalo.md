@@ -16,6 +16,7 @@ indice_6 :
   - Sorgho
 culture_g_score: 27
 culture_g_justification: "Boisson traditionnelle ouest-africaine intéressante pour la géographie culturelle, mais rarement demandée en culture générale."
+revue_claude: 2026-12-27
 ---
 ![Image de Tchapalo](https://upload.wikimedia.org/wikipedia/commons/4/46/Dolo_Moulin.jpg)
 
@@ -23,10 +24,6 @@ culture_g_justification: "Boisson traditionnelle ouest-africaine intéressante p
 
 Quelle boisson traditionnelle à base de mil est populaire en [[Côte d'Ivoire]] ? <!-- score: 3 -->
     
-Quel breuvage alcoolisé est souvent consommé lors des célébrations dans l'ouest de l'[[Afrique]] ?
-
-Quel est le nom donné à la bière de mil appréciée dans plusieurs pays ouest-africains, notamment en [[Burkina Faso]] ?
-
 ###### Description
 
 Le mot "Tchapalo" fait référence à une bière traditionnelle à base de mil, populaire en Afrique de l’Ouest, particulièrement en [[Côte d'Ivoire]] et au [[Burkina Faso]]. 

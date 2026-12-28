@@ -45,9 +45,3 @@ Elle est une princesse indienne sauvée par le personnage principal, [[Phileas F
 Fait étonnant, [[Aouda]] porte le nom d'une ville d'[[Oman]], ce qui pourrait refléter l'intérêt de [[Jules Verne]] pour l'exotisme et les toponymes orientaux dans ses œuvres. 
 
 Bien que le récit soit une fiction, il met en lumière la pratique réelle du sati en Inde, qui a été officiellement interdite par le gouvernement britannique en 1829, mais qui se produisait encore sporadiquement jusqu'au XXe siècle.
-
-###### Archives questions
-
-Quel est le nom de la princesse indienne que [[Phileas Fogg]] sauve d'un [[sacrifice]] dans le roman [[Le Tour du Monde en 80 jours]] de [[Jules Verne]] publié en [[1873]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom du personnage fictif représentant la culture [[indienne]] dans l'œuvre de [[Jules Verne]], qui joue un rôle central pendant le périple de [[Phileas Fogg]] en [[Inde]] ? <!-- cm003 remplacée 2026-11-23 -->

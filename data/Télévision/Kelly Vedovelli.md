@@ -19,6 +19,12 @@ indice_5 :
   - mannequin
 indice_6 : 
   - blonde
+nationalite:
+  - "France"
+metier:
+  - "chroniqueuse"
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Chroniqueuse de téléréalité et de télévision contemporaine, avec une faible importance et peu d'angles de quiz indépendants."
 ---

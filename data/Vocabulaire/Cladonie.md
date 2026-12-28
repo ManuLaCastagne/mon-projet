@@ -14,6 +14,7 @@ indice_5 :
   - Écologie
 indice_6 : 
   - Bryophytes
+revue_claude: 2026-12-27
 ---
 
 ![Image de Cladonie](https://upload.wikimedia.org/wikipedia/commons/b/b9/Cladonie_%28905184647%29.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le nom de ce [[lichen]] souvent trouvé sur les sols acides et qui joue un rôle important dans l'écosystème en fournissant de la nourriture à certains [[mammifères]] en zones froides ?
-
-Quel genre de [[champignon lichénisé]] est commun en [[toundra]] et aide à fixer l'[[azote]] de l'air dans le sol ?
 
 ###### Description
 

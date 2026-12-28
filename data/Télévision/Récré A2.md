@@ -44,11 +44,3 @@ L'émission a été l'un des premiers programmes en France à introduire des des
 [[Récré A2]] n'était pas seulement dédiée aux dessins animés, mais proposait également des rubriques éducatives et de découvertes, avec la participation d'autres animateurs emblématiques comme [[Isabelle]] et [[William Leymergie]]. 
 
 Un fait étonnant est que [[Récré A2]] a été la première émission française à être diffusée simultanément en stéréo sur la radio publique [[France Inter]], une innovation technique pour l'époque.
-
-###### Archives questions
-
-Quel programme mythique créé par [[Dorothée]] a marqué plusieurs générations de jeunes téléspectateurs français entre [[1978]] et [[1988]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme pour enfants a été diffusé sur [[Antenne 2]] à partir de [[1978]] et a vu passer Zorro, [[Goldorak]] et [[Albator]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sous quel titre est connue l'émission qui a popularisé les personnages des [[Schtroumpfs]] et [[Cobra]] à la télévision française à partir de la fin des années [[1970]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

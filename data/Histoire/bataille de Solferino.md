@@ -7,19 +7,20 @@ tags:
 debut: 1859
 fin: 1859
 indice_1 : 
-  - 1859
-indice_2 : 
-  - Napoléon III
-indice_3 : 
-  - Seconde guerre d'indépendance italienne
-indice_4 : 
-  - Coalition franco-sarde
-indice_5 : 
   - Empire d'Autriche
+indice_2 : 
+  - Seconde guerre d'indépendance italienne
+indice_3 : 
+  - Coalition franco-sarde
+indice_4 : 
+  - Napoléon III
+indice_5 : 
+  - 1859
 indice_6 : 
   - Henri Dunant
 culture_g_score: 68
 culture_g_justification: "Bataille importante du Risorgimento, particulièrement rentable grâce à ses liens avec Napoléon III, l’unification italienne et la naissance de la Croix-Rouge."
+revue_claude: 2026-12-25
 ---
 ![Image de bataille de Solferino](https://upload.wikimedia.org/wikipedia/commons/1/10/Solferino_LCD.jpg)
 

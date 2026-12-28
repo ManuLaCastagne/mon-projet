@@ -20,6 +20,11 @@ indice_5 :
   - Les Héroïdes
 indice_6 : 
   - littérature antique
+nationalite:
+  - "Rome antique"
+metier:
+  - "poète"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Auteur majeur de l’Antiquité, incontournable pour les Métamorphoses, la mythologie, la poésie latine et son exil."
 revue_claude: 2026-11-26
@@ -43,9 +48,3 @@ Malgré sa popularité, il fut exilé de Rome en l'an 8 après J.-C. par l'emper
 Un fait surprenant à son sujet est que, bien qu'il soit déjà décédé en 17 après J.-C., ses œuvres étaient si influentes qu'elles ont continué à être interdites par l'[[Église catholique]] jusqu'au 18ème siècle, c'est un record pour un auteur antique! 
 
 Les écrits d'Ovide ont non seulement inspiré de nombreux poètes et artistes comme [[Shakespeare]] et [[Dante Alighieri]], mais ils ont également joué un rôle central dans la transmission de la mythologie gréco-romaine à travers les âges.
-
-###### Archives questions
-
-Dans quel ouvrage publié en [[8 après J.-C.]] [[Ovide]] décrit-il les transformations mythologiques, telles que les métamorphoses des dieux et des mortels ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur du célèbre poème [[Les Amours]], publié vers [[16 avant J.-C.]], a influencé la poésie amoureuse de la Rome antique avec ses écrits élégiaques ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

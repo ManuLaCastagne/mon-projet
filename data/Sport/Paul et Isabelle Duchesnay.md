@@ -43,11 +43,3 @@ Ces deux athlètes franco-canadiens se sont distingués en danse sur glace par l
 Fait étonnant, ils ont été les champions du monde en 1991 grâce à une routine inspirée du film "[[West Side Story]]", ce qui est peu courant pour une telle compétition. 
 
 De plus, ils ont marqué l'histoire en devenant le premier duo frère-sœur à participer ensemble à des compétitions olympiques de patinage.
-
-###### Archives questions
-
-Dans quel duo de danse sur glace, ayant remporté une médaille d'argent aux [[Jeux olympiques d'hiver]] de [[1992]], retrouve-t-on les patineurs [[Paul et Isabelle Duchesnay]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Nous retrouvons [[Paul et Isabelle Duchesnay]] sous les drapeaux de quel pays lors de compétitions internationales, alors qu'ils sont d'origine canadienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel couple de patineurs a étonné le monde en remportant le titre de champions du monde en [[1991]] avec une performance innovante en danse sur glace ? <!-- cm003 remplacée 2026-11-23 -->

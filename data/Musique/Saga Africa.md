@@ -22,18 +22,22 @@ indice_6 :
   - danse en groupe
 questions:
  - Dans quel tube de 1991 Y.Noah évoque-t-il la danse appelée assiko et rend-il hommage aux footballeurs camerounais des Lions Indomptables?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "« Saga Africa » est un tube francophone très identifiable, mais l’apprentissage reste principalement lié à une chanson et à son interprète."
+revue_claude: 2026-12-28
 ---
 ![Image de Saga Africa](https://upload.wikimedia.org/wikipedia/commons/e/ea/DLM_Saga_Gorou_2.jpg)
 
 ###### Questions
 
-Quel single de [[Yannick Noah]], sorti en 1991, est devenu un tube en France et est souvent repris dans des célébrations sportives ?
+Quelle chanson [[Yannick Noah]] chante-t-il avec ses joueurs sur le court de Gerland après la victoire française en [[Coupe Davis 1991|Coupe Davis]] ?
 
-Quel morceau écrit par [[Robert Goldman]] a contribué à lancer la carrière musicale de [[Yannick Noah]] en 1991 ?
+Quel tube de [[Yannick Noah]] reprend en 1991 la musique de « Mary Had a Little Boy » du groupe [[Snap!]] ?
 
-Dans quelle chanson de [[Yannick Noah]], sortie en 1991, retrouve-t-on des influences africaines marquées ?
+Quel titre, onzième et dernier de l'album « [[Black & What]] », devient le tube de l'été 1991 et atteint la deuxième place du [[Top 50]] ?
 
 ###### Description
 

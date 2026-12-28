@@ -17,16 +17,16 @@ questions:
  - Quel lévrier russe de grande taille, au poil long et ondulé, a été utilisé pour la chasse au loup dans son pays d'origine au XIXe?
 culture_g_score: 40
 culture_g_justification: "Race de chien élégante et historiquement intéressante, mais peu fréquente dans les quiz généralistes."
+revue_claude: 2026-12-27
 ---
-![Image de Barzoï](https://upload.wikimedia.org/wikipedia/commons/8/88/Marcadier_Barzo%C3%AF%2C_vue_int%C3%A9rieure.jpg)
+![Image de Barzoï](https://upload.wikimedia.org/wikipedia/commons/2/2f/Bathsheba.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/88/Marcadier_Barzo%C3%AF%2C_vue_int%C3%A9rieure.jpg -->
 
 ###### Questions
 
-Quel chien était autrefois appelé le [[Levrier russe]], avant d'être connu sous un nom plus courant impliquant son apparence caractéristique ?
+Quel lévrier russe à poil long doit son nom à un mot russe signifiant « rapide » ?
 
 Quel type de chien a été un symbole de statut social dans la [[Russie impériale]] dès le [[17e siècle]] et est célèbre pour sa vitesse et son élégance ?
-
-Quel chien de chasse, dont la race a été formalisée au [[19e siècle]], est reconnu pour sa capacité à chasser les loups à vue dans la région du [[Caucase]] ?
 
 ###### Description
 

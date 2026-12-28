@@ -7,19 +7,20 @@ tags:
 debut: 
 fin: 
 indice_1:
-  - Inca
+  - textiles colorés
 indice_2:
-  - Cuzco
-indice_3:
-  - Machu Picchu
-indice_4:
   - langue andine
+indice_3:
+  - Cuzco
+indice_4:
+  - Machu Picchu
 indice_5:
   - empire sud-américain
 indice_6:
-  - textiles colorés
+  - Inca
 culture_g_score: 64
 culture_g_justification: "Langue clé pour les questions sur les Incas et les cultures andines, encore parlée dans plusieurs pays."
+revue_claude: 2026-12-25
 ---
 ![Image de Quechua](https://upload.wikimedia.org/wikipedia/commons/7/7c/Comparsa_mixta_copleando_en_quechua_y_espa%C3%B1ol.wav)
 

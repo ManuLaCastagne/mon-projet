@@ -23,6 +23,12 @@ indice_6 :
   - Artiste et chanteuse
 questions:
  - Je pose pour le "Nu couché à la toile de Jouy" peint par Foujita. Modèle que Man Ray photographia de dos pour "Le Violon d'Ingres", la fameuse photo de Man Ray.
+nationalite:
+  - "France"
+metier:
+  - "modèle"
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Kiki de Montparnasse relie Man Ray, le surréalisme, le Paris artistique des années 1920 et la photographie emblématique."
 revue_claude: 2026-12-05
@@ -46,11 +52,3 @@ Muse et amante du célèbre photographe [[Man Ray]], elle a posé pour certaines
 Un fait étonnant est que Kiki a été la première artiste à avoir son autobiographie publiée en tant que livre illustré, "Souvenirs", en 1929, ce qui était assez rare à l'époque pour une femme dans le monde de l'art. 
 
 Elle est également surnommée la "Reine de Montparnasse" et reste une icône culturelle pour son rôle central dans la scène bohème et artistique de Paris.
-
-###### Archives questions
-
-Quel est le modèle et muse de [[Man Ray]], célèbre pour sa participation à des séances de photographie dans les années 1920 à [[Montparnasse]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui était l'icône du mouvement artistique [[Dada]] et [[surréaliste]], connue pour ses collaborations emblématiques avec des artistes de [[l'École de Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a inspiré la sculpture "[[Le Violon d'Ingres]]" en 1924, résultant en une photographie emblématique qui reste célèbre aujourd'hui ? <!-- cm003 remplacée 2026-11-23 -->

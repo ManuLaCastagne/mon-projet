@@ -22,18 +22,21 @@ indice_6 :
   - différences culturelles et stéréotypes
 questions:
  - En 2017, dans quel film de Lucien Jean-Baptiste, ayant inspiré par la suite une série télévisée, un couple de Noirs adopte-t-il un enfant blanc?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Comédie française à thème social identifiable, mais sa notoriété et sa fréquence dans les quiz restent faibles."
+revue_claude: 2026-12-27
 ---
-![Image de Il a déjà tes yeux](https://upload.wikimedia.org/wikipedia/commons/0/01/Il_a_d%C3%A9j%C3%A0_tes_yeux.png)
-
+![[Pasted image 20261227163534.png]]
 ###### Questions
 
 Dans quel film de [[Lucien Jean-Baptiste]], sorti en 2016, un couple noir adopte un bébé blanc? <!-- score: 4 -->
 
 Quelle comédie française met en scène les acteurs [[Aïssa Maïga]] et [[Zabou Breitman]] confrontés à des préjugés raciaux en 2017? 
 
-Quel long-métrage a été présenté en clôture lors du [[Festival International du Film de Comédie]] de [[l'Alpe d'Huez]] en 2016 pour ses thématiques touchant à l'adoption? <!-- score: 4 -->
+Quelle comédie française, présentée au [[Festival du film francophone d'Angoulême]] en 2016, a inspiré une mini-série diffusée sur France 2 en 2020 ?
 
 ###### Description
 

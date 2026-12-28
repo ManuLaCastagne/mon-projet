@@ -19,6 +19,11 @@ indice_5 :
   - Participation à Danse avec les stars
 indice_6 : 
   - Connu pour ses coups de gueule
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Chroniqueur connu du public de TPMP, mais sujet principalement limité à la télévision et à quelques faits biographiques."
 revue_claude: 2026-12-10
@@ -38,11 +43,3 @@ Il est principalement connu pour sa participation en tant que chroniqueur dans l
 Avant d'embrasser une carrière à la télévision, [[Gilles Verdez]] a travaillé comme journaliste de presse écrite, notamment au [[Parisien]] et à [[L'Équipe]], où il a même co-écrit un livre sur le [[Football]] en 2001 avec [[Jacques Vendroux]]. 
 
 Un fait étonnant à propos de lui est qu'il détient le record de l'un des cris de panique les plus célèbres de la télévision française, poussé lors d'une caméra cachée en 2014 orchestrée par [[Cyril Hanouna]], où il a cru être enlevé par des acrobates déguisés.
-
-###### Archives questions
-
-[[Commentateur]] emblématique de l'émission [[Touche pas à mon poste]] depuis 2013, qui est connu pour ses réactions parfois très passionnées lors des débats télévisés ? <!-- score: 9 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel journaliste a co-écrit le livre "[[La face cachée de [[Marine Le Pen]]]]" publié en 2012, une enquête sur la présidente du [[Rassemblement National]] ? <!-- cm003 archivée 2026-11-23 -->
-
-En 2005, quel chroniqueur a remporté le prix du "Meilleur intervieweur de l'année" à l'occasion du [[Festival de la radio et de la télévision de Monte-Carlo]] ? <!-- cm003 archivée 2026-11-23 -->

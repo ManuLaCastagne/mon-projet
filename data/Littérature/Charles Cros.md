@@ -22,6 +22,12 @@ indice_6 :
   - Académie Charles-Cros
 questions:
  - Quel écrivain, également inventeur et proche de Verlaine et de Villiers de L'Isle-Adam associe son poème "L'Heure verte" à l'absinthe?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "inventeur"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Sujet particulièrement rentable car Charles Cros relie poésie, photographie en couleurs et invention du phonographe, malgré une notoriété modérée."
 revue_claude: 2026-12-20
@@ -45,9 +51,3 @@ Bien qu'il soit surtout connu comme un poète symboliste, il a soumis en 1869 un
 Un fait étonnant est qu'il a aussi imaginé une méthode, appelée "paléophone", visant à communiquer avec des martiens à l'aide de miroirs géants, montrant ainsi son intérêt pour les sciences et l'exploration spatiale bien avant l'ère moderne. 
 
 Enfin, [[Charles Cros]] s'est éteint en 1888, laissant derrière lui une œuvre poétique marquée par des recueils comme "Le Coffret de Santal", tout en étant reconnu à titre posthume pour ses contributions dans les domaines scientifiques et littéraires.
-
-###### Archives questions
-
-Quel poète français a proposé en 1869 le premier procédé de photographie en couleurs, avant même les célèbres frères [[lumière]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'inventeur et écrivain dont le nom est associé, en 1877, à un précurseur du [[phonoautographe]], un ancêtre du gramophone ? <!-- cm003 remplacée 2026-11-23 -->

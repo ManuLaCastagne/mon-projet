@@ -24,6 +24,9 @@ indice_6 :
   - chemin côtier
 questions:
  - Quelle île du golfe du Morbihan, en forme de croix, abrite notamment le bois d'Amour et le bois des Soupirs?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Île bretonne de notoriété limitée, susceptible d’apparaître seulement dans des questions touristiques ou régionales."
 revue_claude: 2026-11-25
@@ -46,11 +49,3 @@ Elle s'étend sur environ 7 kilomètres de long et 3,5 kilomètres de large, fai
 Fait étonnant, l'[[Île aux Moines]] était autrefois séparée du continent par une bande de terre qui a été submergée en 1868, laissant place à un étroit chenal, rendant l'accès uniquement possible par bateau. 
 
 Une anecdote intéressante pour les amateurs de records : si l'île a été classée comme site protégé dès 1938 pour préserver sa richesse écologique et son patrimoine, elle détient également le titre de la plus petite commune de France par sa surface, avec seulement 3,16 km² hors golfe.
-
-###### Archives questions
-
-Quel village breton, situé sur [[Île aux Moines]], a été distingué pour son charme dans le cadre de l'émission télévisée [[Village Préféré des Français]] en 2017 ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle île du golfe du [[Morbihan]], appelée [[Dru(g) Dromenec]] en breton, est particulièrement connue pour ses sentiers de randonnée pittoresques et ses sites mégalithiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lieu, surnommé "la perle du [[Golfe du Morbihan]]", est le joyau de la commune française la plus petite en superficie du département du Morbihan ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,6 +22,12 @@ indice_6 :
   - roses
 questions:
  - Dans l'ouvrage "Terre des Hommes (roman)" paru en 1939, quel homme de lettres et aviateur a écrit  "Aimer, ce n'est point nous regarder l'un l'autre, mais regarder ensemble dans la même direction"?
+nationalite:
+  - "France"
+metier:
+  - "aviateur"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure universelle associant Le Petit Prince, l’aviation, la littérature, la guerre et plusieurs œuvres incontournables."
 verifie_cm034: "2026-11-25"
@@ -56,9 +62,3 @@ Fait étonnant, Saint-Exupéry détient un record inattendu : en 1935, il a surv
 De manière énigmatique, sa disparition aérienne en 1944 au-dessus de la [[Méditerranée]] n'a jamais été élucidée, ajoutant une aura de mystère à sa légende. <!-- cm034 corrigée 2026-11-25 -->
 
 l'épave de son avion a été formellement identifiée en 2003, <!-- cm034 corrigée 2026-11-25 -->
-
-###### Archives questions
-
-Quel auteur, connu pour écrire [[Le Petit Prince]], est également né à [[Lyon]] en 1900 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre auteur français a reçu en 1939 le [[Grand Prix du roman de l'Académie française]] pour son livre [[Terre des Hommes (roman)]] ? <!-- cm003 remplacée 2026-11-23 -->

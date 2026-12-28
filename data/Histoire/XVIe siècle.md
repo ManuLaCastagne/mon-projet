@@ -41,11 +41,3 @@ Le [[XVIe siècle]], période charnière marquée par de profonds bouleversement
 Un fait étonnant de ce siècle est l'établissement du premier tour du monde accompli par [[Fernand de Magellan]] et complété par [[Juan Sebastián Elcano]], bien que Magellan lui-même soit mort aux Philippines en 1521, le voyage s'achevant en 1522. 
 
 En 1543, le scientifique [[Nicolaus Copernicus]] publie "De revolutionibus orbium coelestium", où il propose le modèle héliocentrique de notre système solaire, défiant le système géocentrique en place depuis des siècles.
-
-###### Archives questions
-
-En quelle siècle le [[Concile de Trente]], qui a entraîné la [[Réforme catholique]], a-t-il débuté en 1545 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel siècle a vu la première édition de l'œuvre "[[De humani corporis fabrica]]" du médecin [[André Vésale]], révolutionnant l'anatomie en 1543 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel siècle la [[Reine Élisabeth Ière]] d'[[Angleterre]] a-t-elle accédé au trône en 1558, inaugurant une période de prospérité connue sous le nom d'[[ère élisabéthaine]] ? <!-- score: 8 --> <!-- cm003 remplacée 2026-11-23 -->

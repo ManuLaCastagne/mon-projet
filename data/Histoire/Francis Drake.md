@@ -7,21 +7,28 @@ tags:
 debut: 1540
 fin: 1596
 indice_1 : 
-  - Corsaire anglais
-indice_2 : 
-  - expédition autour du monde
-indice_3 : 
-  - bataille contre l'Armada espagnole
-indice_4 : 
   - Élisabeth Ire
-indice_5 : 
+indice_2 : 
   - attaque de Cadix
+indice_3 : 
+  - Corsaire anglais
+indice_4 : 
+  - expédition autour du monde
+indice_5 : 
+  - bataille contre l'Armada espagnole
 indice_6 : 
   - capitaine du Golden Hind
 questions:
  - Corsaire anglais fait vice-amiral par la reine Elisabeth Ire, en 1587, j'entre dans la rade de Cadiz et y détruis la flotte espagnole.  Ayant accompli le 2e tour du monde après Fernando de Magellan, je suis…
+nationalite:
+  - "Angleterre"
+metier:
+  - "corsaire"
+  - "navigateur"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Navigateur, corsaire et acteur de la défaite de l’Armada, il ouvre plusieurs angles sur les explorations et l’histoire anglaise."
+revue_claude: 2026-12-24
 ---
 ![Image de Francis Drake](https://upload.wikimedia.org/wikipedia/commons/a/a9/1583_portrait_of_Sir_Francis_Drake.jpg)
 
@@ -29,7 +36,7 @@ culture_g_justification: "Navigateur, corsaire et acteur de la défaite de l’A
 
 Quel célèbre corsaire britannique a complété la deuxième circumnavigation de la Terre entre [[1577]] et [[1580]] ?
 
-Quel explorateur a survécu à une des premières tentatives rapportées de navigation à travers le [[Détroit de Magellan]] lors de son expédition entre [[1578]] et [[1579]] ?
+Quel navigateur anglais franchit le [[détroit de Magellan]] en 1578, au cours de son tour du monde ?
 
 Quel amiral a joué un rôle crucial dans la défaite de l'[[Invincible Armada]] espagnole en [[1588]] ?
 

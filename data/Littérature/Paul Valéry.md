@@ -23,6 +23,12 @@ indice_6 :
   - Monsieur Teste
 questions:
  - D'être reçu par d'Annunzio et Rainer Maria Rilke. Elu à l'Académie française en 1925, j'ai rempli tout au long de ma vie des "Cahiers", publiés après ma mort en 1945. Auteur du poème "Le Cimetière marin" et de "Monsieur..."?
+nationalite:
+  - "France"
+metier:
+  - "poète"
+  - "essayiste"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Poète et penseur français classique, fréquemment associé au Cimetière marin, à l’Académie française et à la philosophie."
 revue_claude: 2026-12-20
@@ -46,9 +52,3 @@ En 1925, il est élu à l'[[Académie française]], occupant le fauteuil 38, suc
 Fait étonnant, peu connu : Paul Valéry détient un record insolite, car il a été le premier poète à avoir eu une plage portant son nom de son vivant, la [[Plage de Valéry]] à [[Saint-Clair]], créée dans les années 1920. 
 
 Il est notamment célèbre pour son chef-d'œuvre, « [[La Jeune Parque]] », publié en 1917, une œuvre qui démontre son talent pour mêler complexité linguistique et réflexion philosophique.
-
-###### Archives questions
-
-Quel célèbre écrivain français, connu pour son œuvre poétique, a donné son nom à l'Université de Montpellier fondée en 1970 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est l'auteur de la phrase célèbre "Le [[cimetière marin]]", parue dans la revue [[Nouvelle Revue Française]] en 1920, qui interroge sur le lien entre le temps et l'éternité ? <!-- cm003 remplacée 2026-11-23 -->

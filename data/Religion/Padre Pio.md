@@ -20,6 +20,12 @@ indice_6 :
   - Canonisation
 questions:
  - En Italie, quel prêtre, mort en 1968 et canonisé en 2002, est considéré par la ferveur populaire comme un grand faiseur de miracles ?
+nationalite:
+  - "Italie"
+metier:
+  - "prêtre"
+  - "mystique"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Saint catholique très populaire, Padre Pio est surtout interrogé au sujet des stigmates, de la canonisation et de ses phénomènes mystiques."
 revue_claude: 2026-12-03
@@ -41,11 +47,3 @@ Il est connu pour avoir reçu des stigmates, des marques sur son corps correspon
 Un fait étonnant est que [[Padre Pio]] aurait possédé le don de bilocation, c'est-à-dire la capacité d'être présent à deux endroits en même temps, un phénomène rarissime qui a alimenté les récits miraculeux autour de sa vie.
 
 En 2002, il a été canonisé par le [[Pape Jean-Paul II]], devenant ainsi [[Saint Padre Pio]], reconnu pour sa dévotion et ses contributions spirituelles à l'[[Église catholique]].
-
-###### Archives questions
-
-En quel jour précis de 1918 le prêtre franciscain italien [[Padre Pio]] aurait-il reçu les stigmates alors qu'il était en prière dans le monastère de [[San Giovanni Rotondo]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel mystique catholique canonisé en 2002 sous le pontificat du pape [[Jean-Paul II]] est célèbre pour son don de bilocation et ses stigmates visibles ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel religieux du XXe siècle a été le premier prêtre à célébrer la messe télévisée dans l'histoire italienne, en 1956, depuis le petit écran de la [[RAI]] ? <!-- cm003 archivée 2026-11-23 -->

@@ -41,7 +41,3 @@ Le [[Club des Cordeliers]], officiellement connu sous le nom de [[Société des 
 Fait étonnant : en [[1793]], le club a été le théâtre du premier événement de la Révolution où des femmes ont activement pris la parole lors de leurs assemblées, ce qui était exceptionnel pour l'époque et a inspiré d'autres mouvements féministes. 
 
 Parmi ses membres notables figuraient des personnalités comme [[Georges Danton]] et [[Camille Desmoulins]], mais le club a été dissout en [[1794]] par décret du [[Comité de Salut Public]], marquant la fin de son influence.
-
-###### Archives questions
-
-Quel groupe influent pendant la [[Révolution Française]], basé dans l'ancien couvent des [[Cordeliers]], est connu pour avoir promu l'égalité sociale et la démocratie directe ? <!-- cm003 remplacée 2026-11-23 -->

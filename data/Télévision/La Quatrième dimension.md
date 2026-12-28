@@ -43,11 +43,3 @@ Connu pour ses intrigues captivantes et ses fins souvent surprenantes, le show a
 Fait étonnant : [[William Shatner]], la légende de [[Star Trek]], a joué dans deux épisodes de la série avant de devenir le célèbre capitaine [[Kirk]], notamment dans "[[Cauchemar à 20 000 pieds]]". 
 
 La série est souvent créditée pour avoir élargi les horizons de la télévision en explorant des thèmes comme le paranormal et la psychologie sociale, devenant un pilier de la culture populaire qui a inspiré de nombreux créateurs ultérieurs.
-
-###### Archives questions
-
-Quelle série a introduit le célèbre épisode "To Serve Man", diffusé en [[1962]], qui a marqué les esprits par son plot twist final ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel programme télévisé, qui a inspiré des remakes et des adaptations, a marqué l'histoire de la télévision par sa capacité à détourner le quotidien pour plonger le spectateur dans l'étrange et l'inconnu dès sa première diffusion en [[1959]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle série télévisée culte de [[1959]], créée par [[Rod Serling]], explore-t-on des thèmes de science-fiction, de fantastique et des dimensions parallèles ? Hehe <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

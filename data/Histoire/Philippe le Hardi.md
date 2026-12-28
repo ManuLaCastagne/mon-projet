@@ -43,9 +43,3 @@ Un fait étonnant souvent méconnu est que [[Philippe le Hardi]] agrandit consid
 Il fut l'un des personnages clés au moment de la guerre de Cent Ans, impliqué dans la signature du fameux traité de paix de [[Troyes]] en 1420, bien qu'il soit mort en 1404, ce qui montre l'influence de ses décisions politiques bien après sa mort. 
 
 Son règne est souvent marqué par des réformes économiques importantes dans le duché de [[Bourgogne]], faisant du territoire un centre artistique et économique de l'époque médiévale.
-
-###### Archives questions
-
-Quel frère du roi [[Charles V]] de France a signé en [[1364]] le traité de conscient au nom de son frère, obtenant ainsi le titre de duc de [[Bourgogne]] ? <!-- score: 2 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel duc de [[Bourgogne]] a fondé l’[[Ordre de la Toison d’or]] en [[1430]] pour renforcer les liens de chevalerie dans ses territoires ? <!-- cm003 remplacée 2026-11-23 -->

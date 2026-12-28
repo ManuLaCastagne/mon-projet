@@ -43,9 +43,3 @@ Fondé en [[1861]], c'est l'un des clubs de rugby les plus anciens du monde.
 Un fait étonnant est qu'en [[2006]], les Sale Sharks ont remporté le championnat d'[[Angleterre]], marquant leur premier et unique titre de [[Premiership Rugby]] à ce jour. 
 
 De nombreux joueurs de renommée internationale ont évolué dans cette équipe, dont [[Jason Robinson]], une légende du rugby anglais, qui a aidé le club à remporter ce championnat historique.
-
-###### Archives questions
-
-Quelle équipe de rugby a vu jouer [[Jason Robinson]], célèbre pour avoir remporté la [[Coupe du Monde de Rugby 2003]] avec l'équipe d'[[Angleterre]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle équipe a joué [[Steve Hanley]], qui détient le record du plus grand nombre d'essais inscrits en [[Premiership Rugby]] depuis 2009 ? <!-- cm003 remplacée 2026-11-23 -->

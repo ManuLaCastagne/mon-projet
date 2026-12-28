@@ -20,9 +20,12 @@ indice_5 :
   - Les Incorruptibles
 indice_6 : 
   - Kevin Costner
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Figure liée à la prohibition, à Al Capone et aux Incorruptibles, permettant des questions historiques, policières et cinématographiques."
-revue_claude: 2026-11-23
+revue_claude: 2026-12-27
 ---
 ![Image de Eliot Ness](https://upload.wikimedia.org/wikipedia/commons/b/b1/Eliotness.jpg)
 
@@ -41,9 +44,3 @@ Bien que [[Eliot Ness]] soit souvent associé à la chute de [[Capone]], il est 
 Ness a aussi contribué à moderniser la police dans plusieurs villes américaines après ses faits d'armes à [[Chicago]]. 
 
 Fait peu connu, il s'est même présenté au poste de maire de [[Cleveland]] en 1947, bien qu'il ait été battu aux élections.
-
-###### Archives questions
-
-Dans quel film de [[Brian De Palma]] sorti en 1987, [[Kevin Costner]] incarne-t-il le célèbre agent du [[FBI]], [[Eliot Ness]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel film de [[2000}}, l’agent [[Eliot Ness]] est mentionné lors d'un dîner ayant lieu dans un contexte historique fictif dans le film "[[Billy Elliot]]" ? <!-- cm003 archivée 2026-11-23 -->

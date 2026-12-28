@@ -43,11 +43,3 @@ En tant que joueur, il a marqué l'histoire en devenant le premier joueur natura
 Un fait surprenant sur [[Luis Fernandez]] est qu'il a été le capitaine de l'équipe du [[Paris Saint-Germain]] lors de leur première victoire en [[Coupe de France]] en 1982, face à l'[[AS Saint-Etienne]], une finale mémorable marquée par l'égalisation spectaculaire d'[[Dominique Rocheteau]]. 
 
 Après sa carrière sur le terrain, il a également marqué de son empreinte le monde du football en tant qu'entraîneur, notamment en remportant la [[Coupe des Coupes]] avec le [[Paris Saint-Germain]] en 1996, devenant ainsi l'un des entraîneurs les plus titrés dans l'histoire du club parisien.
-
-###### Archives questions
-
-Quel joueur français a marqué le but décisif lors du célèbre "match de la [[quatrième de finale]]" de la Coupe du Monde [[1986]] contre le [[Brésil]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel ancien footballeur et entraîneur a remporté la [[Ligue 1]] avec le [[Paris Saint-Germain]] en [[1994]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre milieu de terrain fut le premier joueur étranger à entraîner en [[Liga Espagnole]], prenant les rênes du club de [[l'Athletic Bilbao]] en [[1996]] ? <!-- cm003 remplacée 2026-11-23 -->

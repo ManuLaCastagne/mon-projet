@@ -41,7 +41,3 @@ Bien que jumeaux, [[Pollux]] est immortel tandis que [[Castor]] ne l'est pas, ce
 Ces célèbres frères sont également associés à la constellation des [[Gémeaux]], ce qui marque leur importance céleste et mythologique dans des textes remontant à au moins 800 av. J.-C. avec les écrits d'[[Homère]]. 
 
 Fait surprenant, les [[Dioscures]] étaient considérés comme les protecteurs des marins et lors de tempêtes, il était dit que leur apparence sous la forme de feux de [[Saint-Elme]] sur les mâts des navires était de bon augure, un phénomène rare qui alimente encore la curiosité des chercheurs et historiens maritimes.
-
-###### Archives questions
-
-Quel couple de frères, fils de [[Léda]] et de [[Tyndare]], est célèbre pour avoir participé à la [[guerre de Troie]] et à la quête de la [[Toison d'or]] ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

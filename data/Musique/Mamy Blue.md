@@ -22,6 +22,9 @@ indice_6 :
   - succès international
 questions:
  - Dans les années 70, quelle chanson dédiée à sa mère constitue le plus gros succès de la carrière de Nicoletta?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanson internationale à nombreuses reprises, assez classique des quiz musicaux, mais moins structurante que les grands standards mondiaux."
 revue_claude: 2026-12-19
@@ -45,9 +48,3 @@ Un fait étonnant est que, moins d'un an après sa sortie, la chanson a été re
 En 1971, la version anglaise par le groupe [[Pop-Tops]] a atteint les sommets des classements musicaux dans de nombreux pays, marquant une époque où une même chanson pouvait simultanément avoir autant de succès linguistique. 
 
 De manière surprenante, [[Mamy Blue]] a retenu l'attention de plus de 100 artistes différents, devenant l'un des morceaux les plus réinterprétés du XXe siècle.
-
-###### Archives questions
-
-Quelle chanson, écrite par [[Hubert Giraud]] en 1970, a été un hit dans plus de 15 pays et a été interprétée par des artistes comme [[Los Pop-Tops]] et [[Demis Roussos]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel morceau issu du début des années 1970 est célèbre pour avoir été interprété par de nombreux artistes, y compris [[Ivana Spagna]] dans une version italienne en 1984 ? <!-- cm003 remplacée 2026-11-23 -->

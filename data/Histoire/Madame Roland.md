@@ -43,9 +43,3 @@ Elle est célèbre pour ses mémoires écrites alors qu'elle était en captivit�
 Un fait étonnant est que Mme Roland a été arrêtée en 1793 car elle était vue comme une menace par le camp des [[Montagnards]] et, pendant son emprisonnement, elle a écrit plus de 60 lettres et mémoires en quelques mois. 
 
 Elle a été guillotinée la même année, en novembre 1793, et ses dernières paroles, « [[Ô Liberté, que de crimes on commet en ton nom]] ! », sont restées célèbres, marquant une critique acerbe du régime révolutionnaire de cette époque.
-
-###### Archives questions
-
-Qui était l'épouse de [[Jean-Marie Roland]], un ministre révolutionnaire, qui a été guillotinée pendant la [[Terreur]] en France pour ses positions politiques ouvertement pro-[[Girondin]]es ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité de la [[Révolution française]], née [[Marie-Jeanne Phlippon]] en [[1754]], était connue pour son influence politique à travers ses salons littéraires et ses écrits malgré son statut de femme dans une époque dominée par les hommes ? <!-- cm003 remplacée 2026-11-23 -->

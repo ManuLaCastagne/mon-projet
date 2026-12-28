@@ -46,11 +46,3 @@ La statue a été volée et vandalisée à plusieurs reprises au cours des sièc
 De manière surprenante, [[Manneken Pis]] possède une garde-robe impressionnante de près de 1000 costumes, dont un des premiers a été offert par le roi [[Louis XV]] de France après une tentative de vol par des soldats français.
 
 Un fait peu connu est que [[Manneken Pis]] a sa propre "journée internationale", le [[6 août]], pour célébrer la tradition de la statue qui remonte à plus de quatre siècles.
-
-###### Archives questions
-
-Dans quelle ville se trouve la célèbre statue de [[Manneken Pis]], symbole de l'esprit frondeur belge, qui fut réalisée en 1619 par [[Hiëronymus Duquesnoy le Vieux]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel monument célèbre de [[Bruxelles]], représentant un petit garçon en train d'uriner, est souvent vêtu de costumes divers lors de festivités spéciales, dont l'origine remonte au début du [[XVIIe siècle]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de la statue en bronze d'environ 61 cm située près de la [[Grand-Place de Bruxelles]], qui perpétue une légende datant de son installation initiale en 1619 ? <!-- cm003 remplacée 2026-11-23 -->

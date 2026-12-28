@@ -23,18 +23,22 @@ indice_6 :
   - Musée Soulages
 questions:
  - A quel peintre, né en 1919 à Rodez, associe-t-on le concept d'Outrenoir ?
+nationalite:
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure majeure de l’art abstrait français, Soulages est connu grâce à l’Outrenoir mais ses angles de quiz restent relativement concentrés."
+revue_claude: 2026-12-23
 ---
 ![Image de Pierre Soulages](https://upload.wikimedia.org/wikipedia/commons/b/b0/655446-artiste-pierre-soulages_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel [[artiste]] français est célèbre pour avoir développé le concept de l'[[Outrenoir]] à partir de 1979 ?
+Quel peintre français, né à [[Rodez]] en 1919, fait en janvier 1979 l'expérience de l'« outrenoir » ?
 
-Qui a vu l'une de ses peintures atteindre un prix record de 9,6 millions d'euros aux enchères en 2019 ?
-
-Quel peintre a eu une rétrospective marquante au [[Louvre]] à l'occasion de son 100e anniversaire en 2019 ?
+Quel peintre devient en 2019, après [[Pablo Picasso|Picasso]] et [[Marc Chagall|Chagall]], le troisième artiste à connaître de son vivant une rétrospective au Louvre ?
 
 ###### Description
 

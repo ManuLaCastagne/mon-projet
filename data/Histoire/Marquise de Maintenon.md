@@ -7,21 +7,22 @@ tags:
 debut: 1635
 fin: 1719
 indice_1 : 
-  - Françoise d'Aubigné
-indice_2 : 
-  - épouse de Louis XIV
-indice_3 : 
   - influence politique à la cour
+indice_2 : 
+  - née en 1635
+indice_3 : 
+  - fondatrice de l'école de Saint-Cyr
 indice_4 : 
   - gouvernante des enfants illégitimes du roi
 indice_5 : 
-  - fondatrice de l'école de Saint-Cyr
+  - épouse de Louis XIV
 indice_6 : 
-  - née en 1635
+  - Françoise d'Aubigné
 questions:
  - Quelle 2de épouse de Louis XIV recommandait L'Eau de la Reine de Hongrie aux pensionnaires de Saint-Cyr pour ses pouvoirs revitalisants?
 culture_g_score: 80
 culture_g_justification: "Épouse secrète de Louis XIV, fondatrice de Saint-Cyr et ancienne gouvernante, elle revient dans plusieurs thèmes de la cour."
+revue_claude: 2026-12-25
 ---
 ![Image de Marquise de Maintenon](https://upload.wikimedia.org/wikipedia/commons/a/ab/Pierre_Mignard_-_Fran%C3%A7oise_d%27Aubign%C3%A9%2C_marquise_de_Maintenon_%281694%29.jpg)
 

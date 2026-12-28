@@ -47,11 +47,3 @@ Il est délimité par les quartiers de [[Belleville]] à l'ouest et de [[Père L
 Ce quartier a une histoire riche, marquée par l'annexion de 1860, lorsque [[Napoléon III]] intégra cette ancienne commune à Paris.  
 
 Un fait étonnant à propos de Ménilmontant : c'est ici, au [[Théâtre de Ménilmontant]], qu'a eu lieu en 1999 la première représentation en France de la célèbre comédie musicale "[[Rent]]", qui a connu un succès mondial depuis ses débuts.
-
-###### Archives questions
-
-Quel quartier parisien est associé à la chanson emblématique de [[Charles Trenet]] sortie en 1939 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel arrondissement de [[Paris]] porte un nom qui évoque une ancienne commune annexée en 1860 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel quartier abrite le célèbre [[cimetière du Père-Lachaise]],  inauguré en 1804 ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

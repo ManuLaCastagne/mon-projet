@@ -18,6 +18,12 @@ indice_5 :
   - Zadig
 indice_6 : 
   - Lettres philosophiques
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure fondamentale des Lumières, associée à Candide, à la philosophie, aux combats politiques et à de nombreuses formules célèbres."
 revue_claude: 2026-12-09
@@ -43,11 +49,3 @@ Connu pour ses œuvres telles que "[[Candide]]" et "[[Zadig]]", [[Voltaire]] a u
 Un fait étonnant est qu'il a réussi à devenir l'un des hommes les plus riches d'Europe grâce à son implication dans le commerce des billets de loterie, un exploit remarquable pour un écrivain au XVIIIe siècle. 
 
 [[Voltaire]] est mort en 1778, laissant derrière lui un héritage littéraire et philosophique qui continue d'influencer la pensée moderne.
-
-###### Archives questions
-
-Quel auteur, né en [[1694]], est souvent associé à l'ouvrage satirique "[[Candide]]", publié en [[1759]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre philosophe, ayant vécu au [[XVIIIe siècle]], a été emprisonné à plusieurs reprises, notamment à la [[Bastille]], pour ses écrits critiques envers la monarchie et l'Église ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a acheté le [[château de Ferney]] en [[1758]], où il a passé les vingt dernières années de sa vie en devenant un promoteur des idées des [[Lumières]] ? <!-- cm003 remplacée 2026-11-23 -->

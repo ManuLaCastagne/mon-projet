@@ -23,6 +23,12 @@ indice_6:
   - influence de Vitebsk et Paris
 questions:
   - Peintre français d'origine  russe, inspiré par le folklore juif dans les toiles "Moi et le village" ou "Le Violoniste".
+nationalite:
+  - "Russie"
+  - "France"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 91
 culture_g_justification: "Grand artiste du XXe siècle, transversal par la peinture, le judaïsme, le théâtre, les vitraux, Paris, la Russie et l’art public."
 revue_claude: 2026-12-10
@@ -48,11 +54,3 @@ En 1910, [[Chagall]] s'installe à [[Paris]] et s'intègre rapidement à l'avant
 Un fait étonnant est que [[Marc Chagall]] a été le premier artiste vivant à voir ses œuvres exposées au [[Louvre]] en 1967, ce qui constituait une reconnaissance exceptionnelle pour un artiste de son vivant. 
 
 Parmi ses œuvres célèbres figurent les vitraux de la cathédrale de [[Metz]] et le plafond de l'[[Opéra Garnier]] à [[Paris]].
-
-###### Archives questions
-
-Quel peintre a réalisé une œuvre monumentale intitulée "Le Plafond de l'[[Opéra Garnier]]" à [[Paris]] en 1964, remplaçant ainsi le précédent plafond peint par [[Jules Lenepveu]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste a créé les vitraux de la [[Synagogue de l'hôpital Hadassah]] à [[Jérusalem]] en 1962, représentant les douze tribus d'[[Israël]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel artiste célèbre a conçu les costumes et les décors pour le ballet "[[L'Oiseau de feu]]" de [[Igor Stravinsky]] en 1945 ? <!-- cm003 remplacée 2026-11-23 -->

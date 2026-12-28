@@ -44,7 +44,3 @@ Dans quel film de 1930 un professeur incarné par [[Emil Jannings]] suit-il ses 
 C'est ce film qui a propulsé [[Dietrich]] au rang de star internationale, notamment grâce à la chanson "[[Falling in Love Again (Can't Help It)]]" qu'elle interprète dans le film. 
 
 Ce long-métrage est souvent considéré comme un chef-d'œuvre de l'[[expressionnisme allemand]] et a marqué le début de la collaboration entre [[Sternberg]] et [[Dietrich]], un tandem emblématique du cinéma de l'époque.
-
-###### Archives questions
-
-Quel est le premier long métrage parlant produit en Allemagne, qui a connu un succès mondial en 1930 ? <!-- cm003 remplacée 2026-11-23 -->

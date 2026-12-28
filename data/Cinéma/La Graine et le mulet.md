@@ -22,12 +22,13 @@ indice_6:
   - couscous
 culture_g_score: 64
 culture_g_justification: "Film important de Kechiche, récompensé aux César et lié à la culture franco-maghrébine, mais d'une fréquence quiz seulement occasionnelle."
+revue_claude: 2026-12-27
 ---
 ![Image de Graine et le mulet](https://upload.wikimedia.org/wikipedia/commons/f/f6/The_American_elevator_and_grain_trade_%28IA_CAT31053470175%29.pdf)
 
 ###### Questions
 
-En 2007, quel film d'[[Abdellatif Kechiche]], ayant permis à Hafsia Herzi d'obtenir le César du [[Meilleur Espoir Féminin]], a-t-il coproduit ?
+Quel film d'[[Abdellatif Kechiche]], sorti en 2007, a valu à Hafsia Herzi le César du [[Meilleur Espoir Féminin]] ?
 
 Quel long métrage explore le rêve d'un homme âgé de transformer un vieux bateau en restaurant de couscous à [[Sète]] ?
 

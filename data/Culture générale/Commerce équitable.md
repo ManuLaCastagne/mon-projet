@@ -1,2 +1,5 @@
-Question : Quel type de commerce, visant à assurer une juste rémunération du travail des producteurs, est basé sur une solidarité Nord-Sud ?
 
+
+###### Questions
+
+Quelle forme d'échange, visant une juste rémunération des producteurs du Sud, est garantie par des labels comme [[Max Havelaar]] ?

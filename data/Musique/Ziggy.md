@@ -21,14 +21,15 @@ indice_6:
   - rock britannique
 culture_g_score: 56
 culture_g_justification: "Référence musicale identifiable liée à Bowie et à Starmania, mais nettement moins incontournable que Ziggy Stardust lui-même."
+revue_claude: 2026-12-28
 ---
 ![Image de Ziggy](https://upload.wikimedia.org/wikipedia/commons/1/1e/David-Bowie_Early.jpg)
 
 ###### Questions
 
-Dans quelle chanson de 1972 de [[David Bowie]] un personnage excentrique présenté comme son alter ego est-il présenté pour la première fois? <!-- score: 5 -->
+Quel prénom porte le messager extraterrestre au nom de famille Stardust, alter ego que [[David Bowie]] incarne sur scène en 1972 ?
 
-Dans la version anglaise de Starmania, quel nom commençant par un Z porte la chanson un Garçon pas comme les autres ?
+Dans « [[Starmania]] », sous quel nom se fait appeler le jeune disquaire homosexuel dont [[Marie-Jeanne (Starmania)|Marie-Jeanne]] tombe amoureuse ?
 ###### Description
 
 Le titre "Ziggy" est étroitement associé à [[Ziggy Stardust]], l'alter ego emblématique de [[David Bowie]], apparu pour la première fois en 1972 avec l'album concept "The Rise and Fall of Ziggy Stardust and the Spiders from Mars". 

@@ -20,6 +20,10 @@ indice_6 :
   - Église catholique
 questions:
  - Dans un traité publié en 1543, quel astronome polonais a émis l'hypothèse du mouvement de la Terre et des autres planètes autour du Soleil ?
+metier:
+  - "astronome"
+  - "chanoine"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure fondatrice de la révolution scientifique, incontournable pour l’héliocentrisme, la Renaissance, l’astronomie et l’histoire des idées."
 revue_claude: 2026-12-14
@@ -43,9 +47,3 @@ Ce savant a passé la majeure partie de sa vie en tant que chanoine dans [[la Ca
 Un fait étonnant sur [[Nicolas Copernic]] est qu'il a été formé à la médecine et a même servi comme médecin personnel pour son oncle, l'évêque [[Lucas Watzenrode]].
 
 Un astéroïde, [[1322 Coppernicus]], a été nommé en son honneur, reconnaissant son immense contribution à l'astronomie, bien que sa reconnaissance véritable ait pris des siècles après sa mort.
-
-###### Archives questions
-
-Quel scientifique est né le 19 février 1473 à [[Toruń]] et est célèbre pour avoir initié la révolution scientifique en proposant que la [[Terre]] et les autres planètes tournent autour du [[Soleil]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel intellectuel de la [[Renaissance]] a été invité à [[Rome]] en 1500 pour ses connaissances en mathématiques et en astronomie, mais est surtout connu pour sa théorie qui a révolutionné notre compréhension du système solaire? <!-- cm003 remplacée 2026-11-23 -->

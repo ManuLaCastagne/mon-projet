@@ -45,7 +45,3 @@ C'est ici que [[Van Gogh]] a passé les derniers jours de sa vie en 1890, pério
 Le village a également été une source d'inspiration pour d'autres artistes impressionnistes, tels que [[Camille Pissarro]] et [[Paul Cézanne]], attirés par sa beauté paisible et ses paysages bucoliques. 
 
 [[Auvers-sur-Oise]] abrite la célèbre Église Notre-Dame-de-l'Assomption, immortalisée par [[Van Gogh]] dans l'un de ses tableaux, et les tombes de [[Vincent van Gogh]] et son frère [[Théo van Gogh]] au cimetière du village.
-
-###### Archives questions
-
-Dans quelle commune française le célèbre tableau "[[Eglise d'Auvers]]", réalisé en 1890 par [[Vincent van Gogh]], a-t-il été peint ? <!-- cm003 remplacée 2026-11-23 -->

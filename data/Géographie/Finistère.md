@@ -26,17 +26,18 @@ questions:
  - Quel département français porte un nom d'origine latine signifiant "fin de la terre"?
 culture_g_score: 64
 culture_g_justification: "Département français bien identifiable, utile pour quelques repères bretons, géographiques et culturels, mais moins central que les grandes régions ou villes."
+revue_claude: 2026-12-28
 ---
 ![Image de Finistère](https://upload.wikimedia.org/wikipedia/commons/4/4d/Finist%C3%A8re-Position.svg)
 
 ![[Carte_Finistère.png]]
 ###### Questions
 
-Quel département français possède une pointe extrême à l'ouest appelée [[Pointe du Raz]] dans la région de [[Bretagne]] ?
+Quel département breton possède la [[pointe du Raz]] ?
 
-Quel département français, créé en 1790 lors de la Révolution française, porte un nom signifiant "fin de la terre" en breton ?
+Quel département français, créé en 1790 lors de la [[Révolution française]], porte un nom signifiant "fin de la terre" en breton ?
 
-Quel département français est le lieu du [[Festival de Cornouaille]], un événement culturel important qui célèbre la culture bretonne chaque été depuis 1923 ? <!-- score: 4 -->
+Dans quel département se tient chaque été, depuis 1923, le [[Festival de Cornouaille]] ?
 
 ###### Description
 

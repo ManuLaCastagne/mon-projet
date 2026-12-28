@@ -22,6 +22,11 @@ indice_6 :
   - 19ème siècle
 questions:
  - Ecrivain né en 1821. Je débute dans les lettres en traduisant "Eugénie Grandet", avant de publier en 1846 mon 1er roman "Les pauvres gens". Condamné à mort puis gracié, je passe plusieurs années au bagne en Sibérie avant d'écrire mes romans les plus célèbres tels que "L'idiot"...
+nationalite:
+  - "Russie"
+metier:
+  - "écrivain"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Écrivain mondialement incontournable, ouvrant de nombreuses questions sur ses romans, sa psychologie, sa vie et la littérature russe."
 revue_claude: 2026-12-19
@@ -45,11 +50,3 @@ En 1849, Dostoïevski fut arrêté pour son association avec le cercle intellect
 Un fait étonnant est qu’en 1866, [[Fiodor Dostoïevski]] rédigea son roman "Le Joueur" en moins d'un mois pour respecter un délai contractuel, exploitant son propre vécu de passion pour le jeu.  
   
 La renommée de Dostoïevski s'est solidifiée avec des chefs-d'œuvre tels que "[[Crime et Châtiment]]" publié en 1866 et "[[Les Frères Karamazov]]" publié en 1880, ces livres restant des piliers incontournables de la littérature mondiale.
-
-###### Archives questions
-
-Qui est l'auteur du roman [[Crime et Châtiment]], publié en 1866, considéré comme un classique de la littérature russe explorant la psychologie et la morale ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de renommée mondiale a remporté une somme significative en jouant à la [[roulette]] en [[Wiesbaden]], ce qui l'a inspiré pour écrire le roman [[Le Joueur]] en 1867 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel célèbre écrivain russe, né en 1821, a été condamné à la peine de mort, commuée en travaux forcés, pour avoir participé à un cercle intellectuel impliqué dans des activités contre le régime tsariste ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,16 +22,18 @@ indice_6 :
   - ours brutalement réaliste
 questions:
  - En 2016, pour quel film d'Alejandro Gonzalez Inarritu...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Succès important associé à DiCaprio, Iñárritu, aux Oscars, à Hugh Glass et au thème de la survie."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20261209182542.png]]
 
 ###### Questions
 
-Quel film de 2015 a permis à [[Leonardo DiCaprio]] de remporter son premier Oscar du meilleur acteur après avoir été nommé six fois ?
-
-Quel long métrage réalisé par [[Alejandro González Iñárritu]] a remporté l'Oscar de la meilleure photographie trois années consécutives pour le directeur de la photographie [[Emmanuel Lubezki]] ?
+Quel film de 2015 a permis à [[Leonardo DiCaprio]] de remporter son premier Oscar du meilleur acteur ?
 
 Quel film, inspiré de l'histoire vraie du trappeur [[Hugh Glass]], met en scène une lutte intense pour la survie dans l'Amérique du XIXe siècle ?
 

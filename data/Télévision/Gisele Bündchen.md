@@ -18,6 +18,12 @@ indice_5:
   - The Tonight Show
 indice_6:
   - Green Team
+nationalite:
+  - "Brésil"
+metier:
+  - "modèle"
+  - "mannequin"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Top-model mondialement célèbre, surtout rentable pour des questions sur la mode, Victoria's Secret et sa relation avec Tom Brady."
 ---

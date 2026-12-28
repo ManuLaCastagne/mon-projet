@@ -43,11 +43,3 @@ Ce dessert se compose traditionnellement d'une banane coupée en deux, servie av
 [[Lio]], née [[Wanda Maria Ribeiro Furtado Tavares de Vasconcelos]], a connu un succès fulgurant avec ce titre, qui a été vendu à plus de 900 000 exemplaires en France.  
 
 Un fait étonnant est que le premier Banana Split a été créé par [[David Evans Strickler]], un apprenti pharmacien de 23 ans, à [[Latrobe]], en [[Pennsylvanie]], en 1904, faisant de cette ville le berceau de ce dessert emblématique.
-
-###### Archives questions
-
-Quel morceau, écrit par [[Jay Alanski]] et [[Jacques Duvall]], a marqué le début de la carrière musicale de [[Lio]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle chanson sortie en 1979 a été interprétée par la chanteuse [[Lio]] et fait référence à un dessert glacé dans son titre ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre musical a permis à [[Lio]] de se faire connaître du grand public lors de sa sortie à la fin des [[années 70]] ? <!-- cm003 archivée 2026-11-23 -->

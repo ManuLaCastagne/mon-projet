@@ -22,19 +22,23 @@ indice_6 :
   - rivière Severn
 questions:
  - Quelle équipe du tournoi des 6 nations possède un blason orné de 3 plumes d'autruche ?
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Nation constitutive du Royaume-Uni régulièrement associée au dragon, à Cardiff, au rugby, aux paysages et à la culture celte."
+revue_claude: 2026-12-28
 ---
 ![Image de Pays de Galles](https://upload.wikimedia.org/wikipedia/commons/4/45/Wales%2C_Pays_de_Galles%2C_par_John_Speed%2C_1610%2C_BNF_Gallica.jpg)
 
 ![[Carte_Pays de Galles.png]]
 ###### Questions
 
-Quel pays a pour emblème un [[dragon rouge]] sur son drapeau depuis 1959 ? 
+Quel pays fait officiellement du [[dragon rouge]] l'emblème de son drapeau en 1959 ?
 
-Dans quel pays se trouve le plus vieux festival musical du monde, le [[Eisteddfod]], dont les origines remontent au [[XIIe siècle]] ?
+Dans quel pays la tradition de l'[[Eisteddfod]], festival de poésie et de musique, remonte-t-elle à celui tenu à Cardigan en 1176 ?
 
-Quel pays héberge [[Snowdonia]], un parc national créé en 1951 qui abrite le [[mont Snowdon]], le plus haut sommet du pays ? <!-- score: 4 -->
+Quel pays abrite le parc national de [[Snowdonia]], créé en 1951 autour du [[Snowdon]], son plus haut sommet ?
 
 ###### Description
 

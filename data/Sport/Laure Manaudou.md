@@ -21,6 +21,11 @@ indice_6 :
   - multiple titres mondiaux
 questions:
  - Lors des championnats d'Europe de natation 2006 à Budapest, quelle nageuse française a remporté...
+nationalite:
+  - "France"
+metier:
+  - "nageuse"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Première championne olympique française de natation et personnalité médiatique, régulièrement citée dans les quiz sportifs français."
 revue_claude: 2026-12-02
@@ -44,11 +49,3 @@ Elle a également établi un record du monde en 2006, à [[Shanghai]], sur le 40
 Un fait étonnant est qu'en 2007, elle a battu le record français du 100 mètres dos avec un temps de 1 minute 0,88 secondes, une performance remarquable pour une nageuse habituellement spécialiste des longues distances.
 
 [[Laure Manaudou]] est également connue pour avoir été triple championne du monde et détient un total de 117 médailles au cours de sa carrière professionnelle.
-
-###### Archives questions
-
-En quelle année [[Laure Manaudou]] a-t-elle remporté la première médaille d'or olympique pour la France en natation féminine depuis [[Cathy Ferguson]] en 1964 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel exploit [[Laure Manaudou]] a-t-elle réalisé en 2007 lors des [[Championnats du monde de natation]] à [[Melbourne]] qui l'aura distinguée dans l'histoire de la natation française ? <!-- cm003 remplacée 2026-11-23 -->
-
-Lors de quelle compétition [[Laure Manaudou]] a-t-elle établi un record du monde du 200 mètres nage libre en décembre 2006 ? <!-- cm003 remplacée 2026-11-23 -->

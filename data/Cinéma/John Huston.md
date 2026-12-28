@@ -22,16 +22,24 @@ indice_6 :
   - L'Homme qui voulut être roi
 questions:
  - Ma fille Angelica dans "L'honneur des Prizzi" et "Gens de Dublin"...
+nationalite:
+  - "États-Unis"
+metier:
+  - "réalisateur"
+  - "scénariste"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Réalisateur, scénariste et acteur de films majeurs, John Huston possède une carrière très riche, quoique moins connue du grand public francophone."
+revue_claude: 2026-12-27
 ---
-![Image de John Huston](https://upload.wikimedia.org/wikipedia/commons/8/80/John_Huston_-_publicity.JPG)
+![Image de John Huston](https://upload.wikimedia.org/wikipedia/commons/d/dd/John-Huston-uniform-cropped.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/80/John_Huston_-_publicity.JPG -->
 
 ###### Questions
 
-Quel réalisateur a interprété le personnage de [[Noé]] dans [[La Bible (film)]] de 1966, à la place de Charlie Chapin à qui il l'avait proposé ?
+Quel réalisateur a lui-même interprété [[Noé]] dans [[La Bible (film)]] de 1966, à la place de [[Charlie Chaplin]] à qui il l'avait proposé ?
 
-Quel cinéaste a dirigé sa fille dans le film oscarisé [[Le Justicier]] sorti en 1985 ?
+Quel cinéaste a dirigé sa fille Anjelica dans « [[L'Honneur des Prizzi]] » (1985), rôle qui lui valut l'Oscar du meilleur second rôle féminin ?
 ###### Description
 
 [[John Huston]] était un réalisateur emblématique du [[cinéma]] américain, connu pour sa vision unique et son style narratif marquant. 

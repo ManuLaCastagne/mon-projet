@@ -16,12 +16,11 @@ indice_6 :
   - Chimie des couleurs
 culture_g_score: 27
 culture_g_justification: "Technique de teinture spécialisée, principalement mobilisée dans des questions d'artisanat, de textile ou d'histoire des arts."
+revue_claude: 2026-12-27
 ---
 ![Image de Mordancée](https://upload.wikimedia.org/wikipedia/commons/0/01/20190629_avocat_soie_mordanc%C3%A9e_tremp%C3%A9e_%C3%A0_froid.jpg)
 
 ###### Questions
-
-Quel terme désigne l'action de graver ou de préparer un matériau pour la teinture, notamment utilisé dans la teinture des tissus au Mexique dans la culture aztèque ? 
 
 Comment appelle-t-on la technique qui permet de fixer une substance colorante sur un support, utilisée dans la production textile pour créer des motifs durables en utilisant de l'alun ou d'autres agents chimiques ? 
 

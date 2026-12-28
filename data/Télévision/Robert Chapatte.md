@@ -20,11 +20,18 @@ indice_6 :
   - Le Sport en questions
 questions:
  - En 1975, quel ancien coureur cycliste professionnel, devenu journaliste sportif, lance l'émission télévisée "Stade 2"?
+nationalite:
+  - "France"
+metier:
+  - "journaliste"
+  - "coureur cycliste"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pionnier du commentaire cycliste et du journalisme sportif, utile pour les questions sur le Tour de France et la télévision sportive."
 revue_claude: 2026-12-10
 ---
-![Image de Robert Chapatte](https://upload.wikimedia.org/wikipedia/commons/b/bd/S%C3%A9pulture_de_Robert_Chapatte.jpg)
+![Image de Robert Chapatte](https://upload.wikimedia.org/wikipedia/commons/8/84/RobertChapatte-StudioHarcourt-1960.png)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/b/bd/S%C3%A9pulture_de_Robert_Chapatte.jpg -->
 
 ###### Questions
 
@@ -41,11 +48,3 @@ Il a d'abord été cycliste professionnel avant de se reconvertir dans le journa
 Fait étonnant, en 1960, il a intégré l'[[ORTF]] (Office de Radiodiffusion Télévision Française) comme commentateur sportif et a été l'un des pionniers de l'analyse du vélo à la télévision française, introduisant des techniques d'analyse qui sont encore utilisées aujourd'hui. 
 
 Robert Chapatte est également connu pour avoir inventé la fameuse "théorie de l'élastique", qui suggère qu'un groupe de cyclistes va et vient au cours de la course, une terminologie toujours évoquée dans le cyclisme moderne.
-
-###### Archives questions
-
-Quel personnage de la télévision française, ancien cycliste professionnel, est connu pour avoir été l'un des premiers analystes sportifs à la télévision, notamment chez [[Antenne 2]] à partir de [[1968]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel présentateur célèbre pour sa phrase "à vous [[Cognacq-Jay]]", a marqué l'histoire du sport à la télévision française en couvrant le [[Tour de France]] dès [[1959]] pour l'[[Office de Radiodiffusion Télévision Française]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pionnier des commentaires sportifs à la télévision a développé un nouveau style de retransmission en inventant le concept de "rétropédalage tactique" dans les années [[1970]] ? <!-- cm003 archivée 2026-11-23 -->

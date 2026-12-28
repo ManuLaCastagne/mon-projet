@@ -18,6 +18,12 @@ indice_5 :
   - Vérité et Réconciliation
 indice_6 : 
   - Archevêque
+nationalite:
+  - "Afrique du Sud"
+metier:
+  - "archevêque"
+  - "militant"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure de la lutte contre l’apartheid et du Nobel de la paix, utile dans plusieurs thèmes historiques et politiques."
 revue_claude: 2026-12-13
@@ -41,9 +47,3 @@ Il est mieux connu pour son opposition à l'apartheid, mais un fait moins connu 
 Tutu a également servi comme Archevêque de [[Cape Town]], et il a été le [[premier Africain|premier africain]] noir à occuper ce poste dans l'Église anglicane d'Afrique du Sud en 1986. 
 
 En plus de ses réalisations ecclésiastiques, [[Desmond Tutu]] détient le record d'être une des rares personnalités à présider avec succès la [[Commission Vérité et Réconciliation]] dans son pays, qui a été créée en 1995 pour faciliter la transition vers une démocratie post-apartheid.
-
-###### Archives questions
-
-Quel religieux sud-africain, connu pour son engagement en faveur des droits de l'homme, a été le premier [[noir]] à être nommé [[doyen de la cathédrale Saint-Georges]] au [[Cap]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel prêtre [[anglican]] a joué un rôle central dans la [[Commission Vérité et Réconciliation]] établie en [[Afrique du Sud]] après la fin de l'[[apartheid]] ? <!-- cm003 remplacée 2026-11-23 -->

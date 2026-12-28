@@ -17,6 +17,7 @@ questions:
   - Serpent venimeux d'Amérique possédant une queue...
 culture_g_score: 76
 culture_g_justification: "Serpent emblématique reconnaissable à sa sonnette, fréquemment associé au venin, aux Amériques et à des faits zoologiques classiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Crotale](https://upload.wikimedia.org/wikipedia/commons/7/77/Crotale_NG_P1220851.jpg)
 
@@ -24,15 +25,11 @@ culture_g_justification: "Serpent emblématique reconnaissable à sa sonnette, f
 
 Quel serpent dit [[serpent à sonnette]] est connu pour le bruit caractéristique de son avertissement grâce à une structure unique à l'extrémité de sa queue, principalement trouvée en [[Amérique]] ? 
 
-Quel animal était initialement utilisé par les peuples autochtones pour son venin afin de créer des flèches empoisonnées, notamment dans les montagnes [[Appalaches]] ? 
-
-Quel reptile a été au cœur d'une étude scientifique publiée en [[1999]] qui a révélé qu'il pouvait contrôler la quantité de venin injecté en fonction de ses besoins ?
-
 ###### Description
 
 Le [[Crotale]], connu scientifiquement sous le nom de *[[Crotalus]]*, est un serpent venimeux appartenant à l'ordre des [[Squamata]] et à la famille des [[Viperidae]]. 
 
-Il est principalement trouvé dans les régions d'Amérique, notamment en [[Amérique du Nord]], où il joue un rôle écologique crucial en régulant les populations de rongeurs. 
+Il est principalement trouvé dans les régions d'Amérique, notamment en [[Amérique du Nord]], où il joue un rôle écologique crucial en régulant les populations de [[Rongeurs|rongeurs]]. 
 
 Le [[Crotale]] a une signification symbolique importante, notamment pour certaines tribus amérindiennes, où il est souvent perçu comme un symbole de puissance et de danger. 
 

@@ -48,9 +48,3 @@ Avec une superficie d'environ 14 millions de kilomètres carrés, c'est le cinqu
 En 1983, la base scientifique soviétique [[Vostok]] en [[Antarctique]] a enregistré la température naturelle la plus froide jamais observée sur Terre, soit -89,2 °C. 
 
 En dépit des températures glaciales, l'[[Antarctique]] détient environ 70 % de l'eau douce mondiale, emprisonnée sous forme de glace.
-
-###### Archives questions
-
-Quel continent abrite le plus grand désert du monde en termes de superficie totale, connu pour être entièrement recouvert de glace ? <!-- cm003 remplacée 2026-11-23 -->
-
-Sur quel continent a été découverte en 1984 une météorite martienne nommée [[ALH 84001]], qui a alimenté des théories sur la vie sur [[Mars]] ? <!-- cm003 remplacée 2026-11-23 -->

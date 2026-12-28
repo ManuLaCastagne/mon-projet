@@ -14,17 +14,12 @@ indice_5 :
   - Chimie organique
 indice_6 : 
   - Isomère
+revue_claude: 2026-12-27
 ---
 
 ![Image de Isocarène](https://upload.wikimedia.org/wikipedia/commons/0/04/A_treatise_on_the_stability_of_ships_%28IA_0012ATRE%29.pdf)
 
 ###### Questions
-
-Quel est le terme utilisé dans l'industrie du [[pétrole]] pour désigner certains hydrocarbures chimiques rejetés par les moteurs à combustion interne ?
-
-Quel composé chimique trouve-t-on en abondance dans certaines essences de [[bois]] aromatique peuplaires connus pour leurs propriétés distinctives ?
-
-Quelle structure moléculaire à chaîne ramifiée est un exemple type des produits dérivés lors du raffinage pétrolier ?
 
 ###### Description
 

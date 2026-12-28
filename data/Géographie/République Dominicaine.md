@@ -44,11 +44,3 @@ Sa capitale, [[Saint-Domingue]], fondée en 1498 par [[Bartholomé Colomb]], est
 Un fait étonnant est que la République Dominicaine abrite le lac [[Enriquillo]], qui est le plus grand lac et le point le plus bas des Caraïbes, se situa±nt à environ 42 mètres sous le niveau de la mer. 
 
 Il est intéressant de noter que le pays a connu deux fois exactement 31 années d'occupation américaine, la première de 1916 à 1924 et la seconde de 1965 à 1966, ce qui n'est pas sans rappeler l'ingérence étrangère souvent discutée dans la région.
-
-###### Archives questions
-
-Quel pays partage l'île d'[[Hispaniola]] avec [[Haïti]], formant ainsi la deuxième plus grande île des [[Antilles]] en termes de superficie ? <!-- cm003 archivée 2026-11-23 -->
-
-Quelle est la destination où [[Christopher Columbus]] a établi la première colonie européenne du [[Nouveau Monde]] en 1492, connue sous le nom de [[La Isabela]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays se situe la plus haute montagne des [[Caraïbes]], le [[Pico Duarte]], culminant à 3 098 mètres d'altitude ? <!-- cm003 archivée 2026-11-23 -->

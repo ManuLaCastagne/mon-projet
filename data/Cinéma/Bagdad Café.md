@@ -22,6 +22,9 @@ indice_6 :
   - Film 1987
 questions:
  - En 1987, quel film de Percy Adlon avec Marianne Sagebrecht et Jack Palance se déroule dans un motel au bord de la route 66 aux Etats-Unis?
+pays:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film culte mais relativement spécialisé, principalement exploitable via Percy Adlon, Calling You et son cadre désertique."
 revue_claude: 2026-12-16
@@ -43,11 +46,3 @@ Dans quel film Jasmine, touriste bavaroise, se lie-t-elle d'amitié avec Brenda,
 La bande originale du film, avec la chanson emblématique "[[Calling You]]" interprétée par [[Jevetta Steele]], a été nominée pour l'Oscar de la meilleure chanson en 1989. 
 
 Le film, qui explore les thèmes de l'amitié et de la découverte personnelle, a généré un engouement important au point de donner naissance à une série télévisée éponyme diffusée entre 1990 et 1991.
-
-###### Archives questions
-
-Quel long-métrage doit sa notoriété en partie à la chanson phare "[[Calling You]]", interprétée par [[Jevetta Steele]], qui a été nominée pour l'[[Oscar de la meilleure chanson originale]] en 1989 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film de 1987 se déroule dans un petit café perdu dans le désert de [[Mojave]], renommé pour sa bande sonore iconique composée par [[Bob Telson]] ? <!-- score: 3 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel film réalisé par [[Percy Adlon]] explore la relation improbable entre une touriste allemande et la propriétaire d'un café motel aux États-Unis et mêle des éléments de comédie dramatique et de drame social ? <!-- cm003 remplacée 2026-11-23 -->

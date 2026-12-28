@@ -41,11 +41,3 @@ En 1783, il a réalisé la première ascension en montgolfière avec [[Jean-Fran
 Un fait étonnant à son sujet est qu'il a également battu un record malheureux en 1785, devenant la première personne à mourir dans un accident aérien lors d'une tentative de traversée de la [[Manche]] en ballon à gaz. 
 
 Malgré ce tragique événement, [[François Pilâtre de Rozier]] reste une figure emblématique et audacieuse de l'histoire de l'aviation française.
-
-###### Archives questions
-
-Quel pionnier de l'aéronautique a effectué le premier vol humain libre et contrôlé en montgolfière en [[1783]] avec [[Jean-François d'Arlandes]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel inventeur français est reconnu pour son travail sur la sécurité du vol en ballon à la fin du XVIIIe siècle, influençant ainsi l'évolution de l'aérostation ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel héros de l'aviation a péri tragiquement en [[1785]] en tentant la première traversée de la [[Manche]] en montgolfière ? <!-- cm003 remplacée 2026-11-23 -->

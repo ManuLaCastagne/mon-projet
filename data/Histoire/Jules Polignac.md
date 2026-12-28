@@ -45,9 +45,3 @@ Ce personnage controversé est surtout connu pour son rôle central dans l'adopt
 Il est intéressant de noter que malgré ses échecs politiques en France, [[Jules de Polignac]] résida plus tard aux [[États-Unis]] où il devint, selon certaines sources, l'un des promoteurs méconnus de la ville de [[Chicago]], bien qu'il n'ait jamais eu de rôle officiel dans son développement. 
 
 Accusé de haute trahison, il fut condamné à la prison à perpétuité, mais bénéficia d'une amnistie en 1836, ce qui lui permit de passer ses dernières années en relative tranquillité.
-
-###### Archives questions
-
-Comment s'appelle le dernier président du [[Conseil des ministres]] nommé par [[Charles X]] en [[1830]] avant la [[Révolution de Juillet]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le duc ayant joué un rôle déterminant dans le gouvernement français de [[1828]] à [[1830]], sous le règne de [[Charles X]] ? <!-- cm003 remplacée 2026-11-23 -->

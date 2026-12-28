@@ -20,6 +20,11 @@ indice_5:
   - années 1960
 indice_6:
   - Salvatore Dodo Modica
+auteur:
+  - "[[Edmonde Charles-Roux]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Roman récompensé par le Goncourt et adapté au cinéma, mais aujourd’hui relativement peu connu et limité à quelques angles."
 revue_claude: 2026-12-21
@@ -39,11 +44,3 @@ Quel roman, commencé en 1961 à [[Combs-la-Ville]], a été adapté au cinéma 
 Le film [[Oublier Palerme]] a été réalisé par [[Francesco Rosi]] et est sorti en 1990. Adapté du roman éponyme de [[Edmonde Charles-Roux]], il explore les complexités et la corruption politique dans le contexte de [[Sicile]]. 
 
 Un fait étonnant est que ce film a remporté le [[Prix d'interprétation féminine]] au [[Festival de Cannes]] en 1990, une distinction souvent méconnue car elle est plus souvent mentionnée pour ses moments d'intensité politique. Moins connu, [[Oublier Palerme]] a également été l'un des derniers films projetés au [[Festival International du Film de Locarno]] en 1990, avant que le festival ne change de direction artistique l'année suivante.
-
-###### Archives questions
-
-Quel ouvrage a reçu le [[Prix Goncourt]] en 1966 pour son récit entre la [[Sicile]] et [[New York]] au cœur des années 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel roman de [[Edmonde Charles-Roux]] publié en 1966 aborde-t-on l'histoire d'un journaliste français à New York avec un lien vers la mafia sicilienne ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre, adapté en film par [[Francesco Rosi]] en 1990, traite des thèmes de pouvoir et de corruption tout en explorant des racines italiennes ? <!-- cm003 remplacée 2026-11-23 -->

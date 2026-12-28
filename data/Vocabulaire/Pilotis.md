@@ -18,18 +18,14 @@ indice_6:
   - adaptation terrain humide
 questions:
   - Ensemble d'éléments architecturaux dont le nom vient d'un mot picard attesté dès 1365, je fais partie des 5 points de l'architecture moderne de Le Corbusier.
+revue_claude: 2026-12-27
 ---
-
 
 ![Image de Pilotis](https://upload.wikimedia.org/wikipedia/commons/b/b4/Pilotis_house_shops_in_Ganvi%C3%A9.jpg)
 
 ###### Questions
 
-Comment appelle-t-on les structures élévatrices introduites par l'architecte [[Le Corbusier]] en 1929 pour supporter ses bâtiments tels que la [[Villa Savoye]] à [[Poissy]] ? <!-- score: 6 -->
-
-Selon le principe architectural développé dans l'œuvre "Maison domino" en 1914 par [[Le Corbusier]], quel élément est utilisé pour prévenir l'humidité des habitations en les élevant du sol ?
-
-Dans quel système de construction, utilisé dans certaines maisons de [[Patrick and Wendy Reyntiens]] pour les prévenir des inondations, repose-t-on sur des structures verticales permettant d'élever la partie habitable du sol ?
+Comment appelle-t-on l'ensemble de pieux qui soutiennent une construction au-dessus du sol ou de l'eau, comme sous la villa Savoye ?
 
 ###### Description
 

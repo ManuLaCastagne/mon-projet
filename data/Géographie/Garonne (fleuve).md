@@ -47,11 +47,3 @@ Elle traverse des régions importantes, notamment l'[[Occitanie]] et la [[Nouvel
 Un fait étonnant est que la Garonne possède un phénomène naturel rarissime appelé le « mascaret », où une vague remonte la rivière à contre-courant, et ceci est particulièrement visible près de [[Bordeaux]] lors des grandes marées. 
 
 Culminant à 2 000 mètres au-dessus du niveau de la mer à sa source, la Garonne est aussi l'une des seules rivières d'Europe à connaître ce type de phénomène, ce qui la rend unique en son genre.
-
-###### Archives questions
-
-Quelle [[rivière]] française célèbre rejoint l'[[Océan Atlantique]] près de la ville de [[Bordeaux]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle [[rivière]] prend sa source dans les montagnes des [[Pyrénées espagnoles]] avant de traverser le sud-ouest de la [[France]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la [[rivière]] qui est à l'origine de l'inondation majeure à [[Toulouse]] en [[1875]] ? <!-- cm003 remplacée 2026-11-23 -->

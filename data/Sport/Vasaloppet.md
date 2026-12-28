@@ -22,6 +22,7 @@ questions:
  - Ravitaillant mes quelque 15 000 participants avec de la soupe de myrtillesje me déroule sur 90 km de pistes enneigées, c'est du ski de fond, entre Salen et Mora.
 culture_g_score: 52
 culture_g_justification: "Course historique de ski de fond connue en Scandinavie, mais rarement nécessaire dans un entraînement généraliste francophone."
+revue_claude: 2026-12-27
 ---
 ![Image de Vasaloppet](https://upload.wikimedia.org/wikipedia/commons/b/b8/J%C3%B8rgen_Aukland_Vasaloppet_2013_001.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Course historique de ski de fond connue en Scandinavie
 Dans quel événement sportif, organisé pour la première fois en [[1922]], des skieurs parcourent-ils environ [[90 kilomètres]] entre [[Sälen]] et [[Mora]] en [[Suède]] ?
 
 Quel nom porte la plus ancienne course de ski de fond longue distance du monde, inspirée par un événement historique datant de l'année [[1521]] sous le règne de [[Gustave Vasa]] ? <!-- score: 6 -->
-
-Quel marathon de ski annuel attire environ [[15 800 participants]] chaque année, ce qui en fait l'un des plus grands événements de ski de fond en [[Scandinavie]] ?
 
 ###### Description
 

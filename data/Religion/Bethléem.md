@@ -20,10 +20,13 @@ indice_6 :
   - Basilique de la Nativité
 questions:
  - Dans quelle ville la Vierge Marie a vu la naissance de Jésus ?
+pays:
+  - "État de Palestine"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Lieu emblématique du christianisme, fréquemment lié à Jésus, Noël, la Bible et au conflit israélo-palestinien."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
 ![Image de Bethléem](https://upload.wikimedia.org/wikipedia/commons/5/5b/Int%C3%A9rieur_chapelle_de_Bethl%C3%A9em_ouest_2024.jpg)
 
@@ -44,10 +47,6 @@ La ville abrite l'église de la [[Nativité]], qui est l'un des plus anciens éd
 Un fait étonnant est que [[Bethléem]] abrite également l'Université de [[Bethlehem]], fondée en 1973, qui a été la première université enregistrée en Cisjordanie, jouant un rôle clé dans l'éducation des Palestiniens dans la région. 
 
 Chaque année, à Noël, [[Bethléem]] devient le centre des célébrations, attirant des milliers de pèlerins du monde entier, faisant de cette ville un carrefour vivant de spiritualité et de cultures.
-
-###### Archives questions
-
-Dans quelle ville est né [[Jésus]], un événement que les chrétiens célèbrent chaque [[Noël]] depuis l'an [[1]] selon le calendrier traditionnel ? <!-- cm034 corrigée 2026-11-25 -->
 
 ###### Archives description
 

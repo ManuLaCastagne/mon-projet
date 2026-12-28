@@ -22,18 +22,24 @@ indice_6 :
   - Paris
 questions:
  - En 2007, quel chanteur français reprend "Histoire d'un amour" sur son album consacré aux danses de couple?
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 55
 culture_g_justification: "Chanteur français identifiable par «Suzette» et ses influences rétro, mais d’importance et de fréquence limitées dans la culture générale."
+revue_claude: 2026-12-28
 ---
 ![Image de Dany Brillant](https://upload.wikimedia.org/wikipedia/commons/8/89/Dany_Brillant_2012.jpg)
 
 ###### Questions
 
-Quel artiste, dont le prénom de scène est une référence au style vestimentaire des années 1950, a sorti l'album «[[Nouveau jour]]» en 1999 alors qu'il s'appelle [[Daniel Cohen]] de son vrai nom ? 
+Quel chanteur de swing, né Daniel Cohen à [[Tunis]] en 1965, enregistre à Londres son album « [[Nouveau Jour]] », paru en 1999 ?
 
-Quel chanteur a fait ses débuts dans un cabaret parisien nommé «[[Les Trois Mailletz]]» avant de devenir célèbre en 1991 avec le single «[[Suzette]]» ?
+Quel chanteur, engagé au cabaret « [[Aux Trois Mailletz]] », compose « [[Suzette (chanson)|Suzette]] » pour un film de [[Francis Huster]] d'où elle sera coupée ?
 
-Quel musicien, ayant participé à l'album collaborative «[[Les Enfoirés]]» en 1997, a également démontré ses talents d'acteur dans le film musical «[[Alive]]» sorti en 2004 ?
+Quel chanteur publie en 2020 un album de reprises de [[Charles Aznavour]], suivi d'un second volume en duos ?
 
 ###### Description
 

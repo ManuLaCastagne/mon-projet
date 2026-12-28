@@ -20,6 +20,9 @@ indice_6 :
   - siège 1097-1098
 questions:
  - En Turquie, dans quelle ancienne capitale du royaume séleucide aujourd'hui appelée Antakya, a-t-on trouvé de nombreuses mosaïques?
+pays:
+  - "Turquie"
+identite: a_verifier
 culture_g_score: 59
 culture_g_justification: "Ancienne métropole hellénistique, romaine et chrétienne liée aux croisades, Antioche est importante mais relativement spécialisée dans les quiz."
 revue_claude: 2026-12-01
@@ -42,10 +45,4 @@ Elle a atteint son apogée sous le règne des [[Romains]] et jouissait d'une pos
 
 Un fait étonnant à propos d'[[Antioche]] est qu'elle possédait l'une des premières églises chrétiennes, construite dans une caverne datant de l'époque de [[Saint Pierre]], la célèbre église Saint-Pierre, qui fait aujourd'hui partie des plus anciennes églises du monde.
 
-Lors du puissant séisme de [[115]] après J.-C., le premier enregistreur de ce type d'événements historiques, [[Pline le Jeune]], décrivit comment la ville fut presque entièrement détruite, ce qui en fait l'un des plus anciens tremblements de terre enregistrés dans l'histoire.
-
-###### Archives questions
-
-Quelle ville a été le siège de l'un des premiers [[Conciles œcuméniques]] du christianisme, le [[Concile d'Antioche]], en [[341]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a été le centre d'un important tremblement de terre en [[526]] qui a causé des destructions massives et de nombreuses pertes humaines ? <!-- cm003 remplacée 2026-11-23 -->
+Lors du puissant séisme de 115 après J.-C., le premier enregistreur de ce type d'événements historiques, [[Pline le Jeune]], décrivit comment la ville fut presque entièrement détruite, ce qui en fait l'un des plus anciens tremblements de terre enregistrés dans l'histoire.

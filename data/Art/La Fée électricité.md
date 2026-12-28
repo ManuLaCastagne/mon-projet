@@ -46,9 +46,3 @@ Cette fresque panoramique mesure 10 mètres de haut sur 60 mètres de long, ce q
 Un fait étonnant peu connu est que l'œuvre a été conçue en seulement dix mois, un véritable tour de force pour une telle pièce. 
 
 Aujourd'hui, elle est conservée au [[Musée d'Art Moderne de Paris]], et reste une illustration majeure des avancées scientifiques de l'époque ainsi que du talent de [[Dufy]].
-
-###### Archives questions
-
-Quelle fresque a été exposée au [[Pavillon de la Lumière]] lors de l'[[Exposition universelle de 1937]] à Paris et est aujourd'hui conservée au musée d'Art moderne de [[Paris]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel tableau, commandé par [[Paris]] à l'occasion de l'[[Exposition universelle de 1937]], est reconnu pour sa taille gigantesque et sa richesse en détails sur les avancées technologiques ? <!-- cm003 remplacée 2026-11-23 -->

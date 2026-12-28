@@ -21,8 +21,12 @@ indice_5:
   - exposition universelle
 indice_6:
   - sculptures allégoriques
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 68
 culture_g_justification: Pont parisien très reconnaissable par l'Exposition de 1900, l'alliance franco-russe et ses ornements monumentaux.
+revue_claude: 2026-12-27
 ---
 
 ![Image de Pont Alexandre-III](https://upload.wikimedia.org/wikipedia/commons/d/de/Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg)
@@ -31,7 +35,7 @@ culture_g_justification: Pont parisien très reconnaissable par l'Exposition de 
 
 Quel pont parisien, inauguré lors de l'[[Exposition Universelle]] de 1900, symbolise l'amitié franco-russe entre [[la France]] et l'[[Empire russe]] grâce à son nom inspiré d'un tsar ?
 
-Quel pont parisien inauguré en 1900, est le plus richement décoré de la capitale, avec pas moins de 22 sculptures et 32 candélabres et de 4 pégases dorés ?
+Quel pont parisien inauguré en 1900 est orné de quatre colonnes surmontées de renommées dorées ?
 
 ###### Description
 

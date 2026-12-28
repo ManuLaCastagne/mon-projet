@@ -20,6 +20,9 @@ indice_6 :
   - Spectacle animé par Patrick Sébastien
 questions:
  - Programme de divertissement  réalisé par Bernard Gonner, j'ai été conçu à l'origine comme une émission unique, diffusée le 26 décembre 1998. Durant environ 135 mn et réunissant des invités, je me conclus par un final en chanson. Diffusé un samedi soir par mois sur France 2 jusqu'en 2019, j'ai révélé au public Shirley et Dino et Jeff Panacloc.
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Émission populaire et durable, régulièrement associée à Patrick Sébastien, au cabaret, au cirque et au spectacle vivant."
 revue_claude: 2026-12-06
@@ -41,9 +44,3 @@ Un fait étonnant est que l'émission a enregistré un record de longévité et 
 La création de [[Le Plus Grand Cabaret du monde]] a redéfini les émissions de variétés en soulignant l’importance de l’artistique et de l’exceptionnel dans le paysage audiovisuel français. 
 
 L'émission a souvent attiré des célébrités du monde entier, ce qui a renforcé sa réputation comme un carrefour international du spectacle.
-
-###### Archives questions
-
-Quel spectacle télévisé a rassemblé des artistes de cirque et de cabaret du monde entier sur une même scène durant plus de deux décennies? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle émission française emblématique a célébré son 20ème anniversaire en [[2018]] avec une édition spéciale? <!-- cm003 archivée 2026-11-23 -->

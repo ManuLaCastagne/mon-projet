@@ -21,6 +21,11 @@ indice_5:
   - Nathaniel Ayers
 indice_6:
   - Robert Downey Jr.
+realisateur:
+  - "[[Joe Wright]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Drame américain fondé sur une histoire vraie, mais relativement peu connu et rarement mobilisé hors de quelques questions de cinéma."
 revue_claude: 2026-12-17
@@ -45,7 +50,3 @@ Basé sur une histoire vraie, il met en lumière la rencontre entre le journalis
 L'acteur [[Jamie Foxx]] incarne Nathaniel Ayers avec une performance captivante, tandis que [[Robert Downey Jr.]] joue le rôle de Steve Lopez, offrant une dynamique puissante à l'écran. 
 
 Le film a été inspiré par les articles publiés par Steve Lopez dans le [[Los Angeles Times]], qui ont contribué à sensibiliser le public aux conditions des sans-abri à Los Angeles.
-
-###### Archives questions
-
-En 2009, quel film américain, avec Jamie Foxx et Robert Downey Jr, évoque la rencontre d'un joueur de violon sans abris avec un journaliste ? <!-- cm003 remplacée 2026-11-23 -->

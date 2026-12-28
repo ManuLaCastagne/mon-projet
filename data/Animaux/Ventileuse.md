@@ -32,11 +32,3 @@ Une espèce en particulier, le [[phasme de l'île Lord Howe]], longtemps consid�
 Ce qui est particulièrement étonnant, c'est que cet insecte, connu scientifiquement sous le nom de [[Dryococelus australis]], détient le record de la rate de reproduction la plus rapide parmi les phasmes, capable de produire une nouvelle génération en moins de six mois. 
 
 La ventileuse, en partie grâce à de tels exploits, continue aujourd'hui d'intéresser les chercheurs préoccupés par la dégradation de l'environnement et la conservation des espèces.
-
-###### Archives questions
-
-Quel est le nom donné à une femelle [[girafe]] provenant de la [[Réserve nationale de Samburu]] au [[Kenya]], connue pour sa longévité exceptionnelle observée jusqu'en [[2023]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Comment appelait-on une femelle [[girafe]] célèbre pour son rôle dans un programme de suivi des migrations des girafes initié en [[2010]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel nom a-t-on donné à la femelle [[girafe]] qui fut l'une des étoiles d'un documentaire animalier de [[National Geographic]] diffusé pour la première fois en [[2015]] ? <!-- cm003 archivée 2026-11-23 -->

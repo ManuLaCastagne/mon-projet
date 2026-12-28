@@ -22,6 +22,11 @@ indice_6 :
   - Evita
 questions:
  - Quelle Argentine, première dame du pays de 46...
+nationalite:
+  - "Argentine"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Personnalité emblématique de l’Argentine, connue à la fois par la politique, le féminisme, le péronisme et la culture populaire."
 revue_claude: 2026-12-11
@@ -45,11 +50,3 @@ En utilisant sa position, elle a établi une influence significative sur les pol
 Fait étonnant, elle est devenue en [[1951]] la [[première femme]] à être proposée comme candidate à la vice-présidence de l'Argentine, bien que sa candidature ait été retirée pour des raisons de santé sous la pression des militaires. 
 
 Bien qu'elle ne soit jamais officiellement investie de ce titre, le peuple l'a surnommée "Evita", et elle a été sanctifiée par beaucoup, ses souvenirs restant vénérés des décennies après sa mort à l'âge de 33 ans.
-
-###### Archives questions
-
-Qui a été la première dame d'Argentine, dont l'engagement en faveur des droits des femmes et des pauvres a conduit à la mise en place de la [[Fondation Eva Perón]] en [[1948]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage historique argentin, souvent surnommé "Evita", a joué un rôle central dans la politique de son pays durant la présidence de son mari [[Juan Domingo Perón]] entre [[1946]] et [[1952]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure emblématique de l'[[Argentine]] a inspiré une comédie musicale à succès d'[[Andrew Lloyd Webber]] en [[1976]], qui a ensuite été adaptée en film en [[1996]] avec [[Madonna]] dans le rôle-titre ? <!-- cm003 remplacée 2026-11-23 -->

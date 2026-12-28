@@ -18,6 +18,9 @@ indice_6:
   - strangulation
 questions:
   - Selon les récits mythologiques, quelle vallée de l'Argolide correspond à l'endroit où Héraclès a tué un lion ?
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 43
 culture_g_justification: "Némée est surtout associée au lion d’Héraclès et aux Jeux néméens, ce qui en fait un lieu antique utile mais assez secondaire."
 revue_claude: 2026-12-13
@@ -33,9 +36,3 @@ Dans la [[mythologie grecque]], quel lieu est célèbre pour être le site où [
 Située dans le Péloponnèse, [[Némée]] était également le site des Jeux néméens, des compétitions sportives instituées en l'honneur de [[Zeus]] et similaires aux [[Jeux olympiques|Jeux olympiques antiques]]. 
 Un fait étonnant est que l'un des temples de [[Némée]] abritait une immense statue en or et en ivoire représentant [[Zeus]], similaire à celle d'[[Olympie]], bien que peu de gens le sachent car elle fut détruite dès l'Antiquité. 
 La première édition des Jeux néméens remonterait à 573 avant J.-C., et ils se tenaient biennalement, attirant des participants venus de tout le monde grec antique.
-
-###### Archives questions
-
-Quelle région était connue pour son association avec des Jeux, un événement sportif de l'Antiquité grecque se déroulant tous les deux ans à partir de [[573 av. J.-C.]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel était l'abri d'un célèbre Lion, une créature invincible vaincue par [[Héraclès]] lors de ses [[Travaux d'Hercule]] ? <!-- score: 7 --> <!-- cm003 remplacée 2026-11-23 -->

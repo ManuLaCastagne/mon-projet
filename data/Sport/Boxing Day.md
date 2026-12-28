@@ -22,6 +22,7 @@ questions:
  - Par quel anglicisme désigne-t-on la journée du Championnat de foot anglais se déroulant le 26 décembre, en référence à une tradition de Noël?
 culture_g_score: 64
 culture_g_justification: "Tradition britannique connue reliant calendrier, société, commerce et football, mais moins incontournable que les grandes fêtes et événements sportifs."
+revue_claude: 2026-12-27
 ---
 ![Image de Boxing Day](https://upload.wikimedia.org/wikipedia/commons/6/6e/Boxing_Day_countries.png)
 
@@ -29,9 +30,7 @@ culture_g_justification: "Tradition britannique connue reliant calendrier, soci�
 
 En [[Angleterre]], quel jour les matches de la [[Premier League]] se déroulent-ils traditionnellement après Noël ?
 
-Quelle journée spéciale de shopping en [[Royaume-Uni]] a lieu le lendemain de Noël, associée également à des rencontres sportives depuis le XIXe siècle ?
-
-Quel est le nom de la journée qui, depuis les années 1800, est notamment dédiée à des compétitions sportives dans les pays de tradition [[Commonwealth]] ?
+Quel jour férié, célébré le 26 décembre depuis 1871 dans de nombreux pays anglophones, est aussi un grand jour de rencontres sportives ?
 
 ###### Description
 

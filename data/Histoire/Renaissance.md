@@ -7,9 +7,9 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Florence
+  - imprimerie
 indice_2 : 
-  - Léonard de Vinci
+  - Florence
 indice_3 : 
   - 14e au 17e siècle
 indice_4 : 
@@ -17,19 +17,16 @@ indice_4 :
 indice_5 : 
   - Michel-Ange
 indice_6 : 
-  - imprimerie
+  - Léonard de Vinci
 culture_g_score: 100
 culture_g_justification: "Période fondamentale reliant arts, littérature, sciences, imprimerie, humanisme, histoire européenne et grandes figures culturelles."
+revue_claude: 2026-12-24
 ---
 ![Image de Renaissance](https://upload.wikimedia.org/wikipedia/commons/f/f2/Sandro_Botticelli_046.jpg)
 
 ###### Questions
 
-Cet événement historique a vu l'amélioration de l'imprimerie grâce à [[Johannes Gutenberg]] qui a perfectionné le système de presse à imprimer en [[1450]].
-
-Cette période a été marquée par la redécouverte des œuvres de l'[[Antiquité]] et le développement du mouvement artistique et intellectuel en [[Italie]] dès la fin du [[XIVe siècle]].
-
-Ce terme désigne également l'époque où [[Léonard de Vinci]] a peint la célèbre [[Joconde]] entre [[1503]] et [[1506]].
+Quel mouvement de l'histoire européenne, parti d'Italie, remet à l'honneur la littérature, la philosophie et les arts de l'[[Antiquité]] gréco-romaine ?
 
 ###### Description
 

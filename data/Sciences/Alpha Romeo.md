@@ -20,14 +20,11 @@ indice_6 :
   - Alfasud
 culture_g_score: 64
 culture_g_justification: "Marque automobile connue, exploitable en sport automobile, design et industrie, mais moins centrale que les grandes références historiques de l’automobile."
+revue_claude: 2026-12-27
 ---
 ![Image de Alpha Romeo]()
 
 ###### Questions
-
-Quel constructeur automobile a été le premier à intégrer l'utilisation du mot [[Quadrifoglio]] pour un design de chance en [[1914]] ?
-
-Quelle marque a développé la technologie de la [[suspension active]] dans leur modèle de [[Formula 1]] de [[1983]] ?
 
 Quelle entreprise a remporté le [[Championnat du Monde des Marques]] en [[1975]] grâce à ses performances innovantes sur les véhicules de haute performance ?
 

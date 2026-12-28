@@ -48,11 +48,3 @@ Cet immense plan d'eau se situe à une altitude impressionnante de 3 812 mètres
 Un fait étonnant est qu’en 1862, des expéditions ont découvert plusieurs espèces de poissons endémiques, dont certaines ne se trouvent nulle part ailleurs, comme l’[[Orestias cuvieri]]. 
 
 Le lac est également célèbre pour ses îles flottantes artificielles construites par le peuple [[Uros]], qui vivent sur ces plateformes en roseaux « totora » depuis des siècles.
-
-###### Archives questions
-
-Quel est le lac, partagé par le [[Pérou]] et la [[Bolivie]], qui abrite la culture ancestrale des [[Uros]], connue pour ses îles flottantes faites de roseaux, et qui est célèbre pour sa biodiversité unique, y compris de nombreuses espèces de poissons endémiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le plus haut lac navigable du monde, situé dans la [[cordillère des Andes]], à la frontière entre le [[Pérou]] et la [[Bolivie]], et se trouvant à plus de 3 812 mètres d'altitude ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel lac, connu pour être le plus grand lac d'[[Amérique du Sud]] en termes de volume d'eau, a été exploré en 1862 par l'expédition de l'officier de marine [[Charles Wilkes]] pendant son périple noté dans l'ouvrage "Narrative of the United States Exploring Expedition"? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,19 +20,21 @@ indice_6 :
   - LNB
 questions:
  - Quel basketteur français, ayant obtenu 8 titres de champion de France avec le CSP Limoges et un avec le PSG compte 160 sélections avec les Bleus ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Figure importante du basket français et de Limoges, mais peu connue hors des amateurs de basket national."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Richard Dacoury](https://upload.wikimedia.org/wikipedia/commons/b/bb/Richard_Dacoury_R%C3%A9ception_Limoges_CSP_1995_2_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel joueur de [[Basket-ball|Basketball]], ayant pris sa retraite en [[1998]], a remporté neuf titres de champion de [[France]] dans le championnat de Pro A ?
+Quel basketteur, reconverti en consultant et lobbyiste, compte parmi les sportifs français les plus titrés avec quatre coupes d'Europe ?
 
 Qui est cet ancien joueur de [[basket-ball]] français ayant été capitaine de l'équipe de [[Limoges CSP]] lors de leur victoire en [[Euroligue]] en [[1993]] ?
-
-Quel ancien joueur professionnel de [[Basket-ball|Basketball]] a contribué à la victoire de l'équipe de [[France]] pour obtenir une médaille de bronze au championnat d'Europe en [[1984]] ? <!-- score: 1 -->
 
 ###### Description
 

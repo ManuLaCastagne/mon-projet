@@ -22,18 +22,25 @@ indice_6 :
   - Songs in A Minor est son premier album
 questions:
  - En 2002, quelle chanteuse, interprète de "Girl on fire", a écrit le titre "Impossible" pour Christina Aguilera?
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+  - "compositrice"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Alicia Keys est une chanteuse populaire associée à plusieurs tubes, albums et récompenses, avec une fréquence moyenne dans les quiz."
+revue_claude: 2026-12-28
 ---
 ![Image de Alicia Keys](https://upload.wikimedia.org/wikipedia/commons/2/2a/AliciaKeys2013.jpg)
 
 ###### Questions
 
-Quel est le nom de l'artiste qui a reçu 5 [[Grammy Awards]] lors de la même cérémonie en 2002 pour son premier album intitulé [[Songs in A Minor]] ?  
+Quelle chanteuse remporte cinq [[Grammy Awards]] en 2002 grâce à son premier album, « [[Songs in A Minor]] » ?
 
-Quelle chanteuse a interprété le rôle principal dans le documentaire musical de [[PBS]] "[[American Masters: The Girl from Compton]]" diffusé en 2019 ?   
+Quelle chanteuse new-yorkaise chante en 2009 avec le rappeur [[Jay-Z]] « [[Empire State of Mind]] » ?
 
-Qui a écrit le livre pour enfants intitulé "[[Girl on Fire]]" publié en 2020 ?
+Quelle chanteuse américaine sort en septembre 2012 le single « [[Girl on Fire]] », extrait de son cinquième album studio ?
 
 ###### Description
 

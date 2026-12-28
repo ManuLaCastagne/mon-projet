@@ -22,18 +22,23 @@ indice_6 :
   - mathématiques
 questions:
  - Quel savant grec, né vers 580 avant notre ère à Samos, auteur d'un célèbre théorème, considérait la musique comme une science...
+metier:
+  - "philosophe"
+  - "mathématicien"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Figure centrale de l'Antiquité, Pythagore ouvre des questions en mathématiques, philosophie, sciences, histoire et théorie musicale."
+revue_claude: 2026-12-28
 ---
 ![Image de Pythagore](https://upload.wikimedia.org/wikipedia/commons/9/98/Pythagoras%27_Statue%2C_Samos_-_panoramio.jpg)
 
 ###### Questions
 
-Quel philosophe grec est souvent crédité d'avoir contribué à la théorie mathématique de la [[musique]] en observant les rapports de longueurs de corde et les intervalles harmoniques vers 530 avant [[Jésus-Christ (Christ]]?
+Quel philosophe grec [[Diogène Laërce]] présente-t-il comme l'inventeur du canon [[monocorde]], qui montre que la hauteur du son dépend de la longueur de la corde ?
 
-Quel savant de l'Antiquité, né sur l'île de [[Samos]] en -570, est associé à la découverte de la relation entre les longueurs de corde et les harmonies musicales, principe fondamental en [[musique]]?
+Quel savant né à [[Samos]] vers 580 av. J.-C. fonde à [[Crotone]], en Italie du Sud, une communauté philosophique ?
 
-Quelle figure de l'Antiquité, leader d'une communauté aux enseignements influents sur l'acoustique, a approfondi l'étude des proportions arithmétiques dans les sons musicaux et a laissé un impact durable sur la théorie musicale?
+Quel penseur grec a donné son nom à l'accord musical construit exclusivement sur des quintes pures ?
 
 ###### Description
 

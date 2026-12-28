@@ -22,6 +22,13 @@ indice_6 :
   - Lajja
 questions:
  - En 2008, quelle femme de lettres, engagée pour la cause des femmes au Bangladesh, est faite citoyenne d'honneur de la Ville de Paris?
+nationalite:
+  - "Bangladesh"
+  - "Pakistan"
+metier:
+  - "écrivain"
+  - "militante"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Figure littéraire et militante liée aux droits des femmes, à la liberté d'expression et aux controverses religieuses, mais assez rarement questionnée."
 ---

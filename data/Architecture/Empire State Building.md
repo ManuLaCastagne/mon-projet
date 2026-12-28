@@ -23,14 +23,18 @@ indice_6 :
   - King Kong
 questions:
  - Quel gratte-ciel new-yorkais de Manhattan, réalisé de 1930...
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Icône mondiale de New York, l’Empire State Building revient dans des questions d’architecture, de géographie, de cinéma et de culture populaire."
+revue_claude: 2026-12-27
 ---
 ![Image de Empire State Building](https://upload.wikimedia.org/wikipedia/commons/0/05/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg)
 
 ###### Questions
 
-[[Quel]] bâtiment a détenu le record de la plus haute structure du monde de sa construction en 1931 jusqu'à l'achèvement de la [[Tour CN]] en 1976 ?
+Quel gratte-ciel fut le plus haut bâtiment de New York de 1931 à 1973 ?
 
 Quel gratte-ciel iconique de [[New York]] a été conçu par les architectes [[Shreve, Lamb & Harmon]] et a nécessité seulement 410 jours pour être achevé au cours de la [[Grande Dépression]] ?
 

@@ -22,18 +22,24 @@ indice_6 :
   - Prénom Shy'm
 questions:
  - En 2006, quelle chanteuse de R'n'B interprète "Rêve d'enfant" ?
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Shy’m est connue dans la variété et la télévision françaises, mais son importance culturelle et sa portée historique demeurent limitées."
+revue_claude: 2026-12-28
 ---
 ![Image de Shy'm](https://upload.wikimedia.org/wikipedia/commons/b/bd/Shy%27m_2011_cropped.jpg)
 
 ###### Questions
 
-Quel artiste a remporté le NRJ Music Award de l'artiste féminine francophone de l'année en 2012 et 2013 ? <!-- score: 4 -->
+Quelle chanteuse remporte le NRJ Music Award de l'artiste féminine francophone de l'année en 2012 puis en 2013 ?
 
 Quelle chanteuse a participé à l'émission [[Danse avec les stars]] et a remporté la saison 2 en 2011 ?
 
-Quel artiste a sorti l'album "[[Prendre l'air]]" qui a été certifié disque de diamant en 2011 ?
+Quelle chanteuse publie en 2010 l'album « [[Prendre l'air]] », certifié triple disque de platine et réédité en 2011 avec une reprise d'« En apesanteur » de [[Calogero]] ?
 
 ###### Description
 

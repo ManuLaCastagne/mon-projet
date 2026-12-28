@@ -15,18 +15,13 @@ indice_6:
   - Symbole de vigilance et d’acuité visuelle
 culture_g_score: 48
 culture_g_justification: "Rapace identifiable de la faune européenne, l’épervier reste toutefois moins fréquent et moins transversal que les grands rapaces célèbres."
+revue_claude: 2026-12-27
 ---
 ![Image de Épervier](https://upload.wikimedia.org/wikipedia/commons/2/29/Archives_SHDMR_MR_5_G_285_%C3%89pervier.jpg)
 
 ###### Questions
 
 Quel rapace diurne d'Europe possède une queue allongée et des ailes courtes ?
-
-Quel oiseau diurne de proie est connu pour faire partie des oiseaux sacrés dans la mythologie de l'[[Égypte antique]] ?
-
-Quel rapace, mentionné pour ses capacités de chasse remarquables, a fait l'objet d'études approfondies dans le livre "Hawks in Flight" publié en [[1988]] ?
-
-Quel oiseau est reconnu pour son rôle dans les écosystèmes en tant que prédateur de petits mammifères et d'insectes dans la famille des [[Accipitridae]] ?
 
 ###### Description
 

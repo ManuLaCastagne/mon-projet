@@ -45,7 +45,3 @@ Sa capitale, [[Canberra]], a été choisie en 1908 pour mettre fin à la rivalit
 Un fait étonnant à propos de l'[[Australie]] est qu'elle possède plus de 10 000 plages ; si une personne visitait une plage par jour, il lui faudrait environ 27 ans pour toutes les voir !
 
 En 1986, l'[[Australie]] a instauré l'[[Acte d'Australie]] mettant officiellement fin à l'implication législative du Parlement britannique dans les affaires australiennes, renforçant ainsi pleinement son indépendance.
-
-###### Archives questions
-
-Dans quel pays se trouve [[Uluru]], également connu sous le nom d'[[Ayers Rock]], un immense monolithe de grès sacré pour le peuple [[Anangu]], et qui a été inscrit au [[Patrimoine mondial de l'UNESCO]] en 1987 ? <!-- cm003 remplacée 2026-11-23 -->

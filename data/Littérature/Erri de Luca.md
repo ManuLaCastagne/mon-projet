@@ -45,9 +45,3 @@ Avant de devenir un auteur reconnu, [[de Luca]] a mené une vie riche en expéri
 Il est étonnant de savoir que [[de Luca]] a appris l'hébreu de façon autodidacte avant de traduire certains livres de la Bible, tels que l'Exode, sans jamais avoir pris de cours formel, ce qui est un exploit reconnu dans le milieu littéraire.
 
 En 2013, il est accusé d'incitation au sabotage à cause de ses déclarations sur le projet de ligne ferroviaire à grande vitesse Lyon-Turin, une affaire qui a renforcé son image d'écrivain engagé.
-
-###### Archives questions
-
-Quel auteur originaire de [[Naples]], connu pour ses engagements politiques, a travaillé comme traducteur de la [[Bible]] en hébreu ancien ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure littéraire a participé activement à la logistique humanitaire pendant les guerres de l'ex-[[Yougoslavie]] dans les années 1990 tout en poursuivant sa carrière d'écrivain ? <!-- cm003 remplacée 2026-11-23 -->

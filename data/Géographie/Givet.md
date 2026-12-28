@@ -21,16 +21,13 @@ indice_6:
   - Hainaut
 culture_g_score: 20
 culture_g_justification: "Petite commune frontalière d’intérêt historique local, rarement interrogée dans un cadre généraliste."
+revue_claude: 2026-12-28
 ---
 ![[Carte_Givay.png]]
 
 ###### Questions
 
-Quel est l'ancien nom de la ville de [[Charleroi]] en [[Belgique]] avant qu'elle ne soit rebaptisée en 1666 ?
-
-Dans quelle localité a été construite une forteresse par les [[Espagnols]] au XVIIe siècle, que l'on connaît aujourd'hui sous le nom de [[Charleroi]] ?
-
-Quel toponyme était utilisé avant le XVIIe siècle pour désigner l'actuelle commune de [[Charleroi]] en [[Wallonie]] ?
+Quelle ville des Ardennes, dominée par le fort de Charlemont, devient définitivement française en 1699 ?
 
 ###### Description
 

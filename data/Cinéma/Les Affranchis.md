@@ -20,6 +20,11 @@ indice_5 :
   - années 1990
 indice_6 : 
   - Joe Pesci
+realisateur:
+  - "[[Martin Scorsese]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film majeur de Scorsese, très rentable grâce à ses acteurs, ses récompenses, la mafia et son statut de classique du cinéma."
 revue_claude: 2026-12-15
@@ -43,9 +48,3 @@ Le film, basé sur le livre "Wiseguy" de [[Nicholas Pileggi]], est souvent salu�
 Un fait étonnant concernant [[Les Affranchis]] est qu'il détient le record du plus grand nombre de gros mots dans un film à sa sortie, avec 300 occurrences du mot "fuck" en seulement 146 minutes, un aspect souvent souligné pour sa contribution à l’authenticité du langage de la mafia. 
 
 L'une des scènes les plus marquantes de l'œuvre est le plan-séquence de la fameuse entrée dans le [[Copacabana]], qui a nécessité pas moins de huit prises pour être parfaitement réalisée.
-
-###### Archives questions
-
-Quel long-métrage a reçu six nominations aux [[Oscars]], dont une victoire pour [[Joe Pesci]] en tant que meilleur acteur dans un second rôle, représentant [[Tommy DeVito]], un personnage notoire pour sa phrase culte "Funny how?" ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel chef-d'œuvre du cinéma traite des activités criminelles de la famille [[Lucchese]], avec un casting comprenant des acteurs emblématiques tels que [[Robert De Niro]], [[Ray Liotta]] et [[Lorraine Bracco]] ? <!-- cm003 remplacée 2026-11-23 -->

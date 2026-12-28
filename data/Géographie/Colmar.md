@@ -42,11 +42,3 @@ Quelle ville est traversée par la [[Lauch]] et a vu naître Jean-Jacques Waltz,
 Cette charmante ville alsacienne est ornée de maisons à colombages colorées et abrite la célèbre [[Petite Venise]], un quartier pittoresque traversé par la rivière [[Lauch]].
 
 Fondée en [[823]], [[Colmar]] offre également un riche patrimoine culturel avec des sites emblématiques tels que le [[Musée Unterlinden]], qui expose notamment des œuvres du célèbre retable d'[[Isenheim]], chef-d'œuvre de [[Mathias Grünewald]].
-
-###### Archives questions
-
-Quel endroit en [[Alsace]] possède le musée [[Unterlinden]], où se trouve le célèbre [[Retable d'Issenheim]], une œuvre du début du XVIe siècle réalisée par [[Matthias Grünewald]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville pouvez-vous visiter la réplique de la [[Statue de la Liberté]] construite en 2004 pour célébrer le centenaire de la mort de [[Bartholdi]], son créateur ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville française a pour quartier la "[[Petite Venise]]" et est traversé par la [[Lauch]] ? <!-- cm003 remplacée 2026-11-23 -->

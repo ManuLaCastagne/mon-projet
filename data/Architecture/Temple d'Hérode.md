@@ -22,17 +22,18 @@ indice_5:
   - Roi Hérode
 indice_6:
   - Sacrifice rituel
+pays:
+  - "Israël"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Édifice central de l’histoire biblique et juive, fréquemment relié à Hérode, Jérusalem, l’Empire romain et sa destruction en 70."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-27
 ---
 ![Image de Temple d'Hérode](https://upload.wikimedia.org/wikipedia/commons/0/0c/Brooklyn_Museum_-_Reconstruction_of_the_Temple_of_Herod_Southeast_Corner_%28Reconstitution_du_temple_d%27H%C3%A9rode._Angle_sud-est.%29_-_James_Tissot.jpg)
 
 ###### Questions
 
 Quel édifice de [[Jérusalem]], dont les extensions furent entreprises vers 19 av. J.-C. et achevées seulement vers 63, dominait une esplanade de 15 hectares ?
-
-Quel édifice a été agrandi de manière spectaculaire et achevé par rapport à sa version précédente construite par les [[Hébreux]] dans l'[[Ancien Testament]] ?
 
 Quel bâtiment sacré a été détruit par les [[Romains]] lors de la prise de [[Jérusalem]] en l'an [[70 après J.-C.]] ?
 
@@ -53,7 +54,3 @@ Le [[Temple d'Hérode]], également connu sous le nom de Second Temple, était s
 Cet édifice spectaculaire mesurait environ 500 mètres de long et 300 mètres de large, faisant de lui l'une des plus grandes structures religieuses du monde antique à son époque. <!-- cm034 corrigée 2026-11-25 -->
 
 Le Temple d'Hérode a malheureusement été détruit en l'an 70 après J.C. par les armées de l'empereur romain [[Titus]], un événement marquant la fin définitive des rébellions juives de l'époque contre l'Empire romain. <!-- cm034 corrigée 2026-11-25 -->
-
-###### Archives questions
-
-Quel fut le lieu emblématique de [[Jérusalem]] qui a été reconstruit sous le règne d'[[Hérode]] à partir de l'année [[20 avant J.-C.]] ? <!-- cm034 corrigée 2026-11-25 -->

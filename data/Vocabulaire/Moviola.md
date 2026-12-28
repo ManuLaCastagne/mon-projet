@@ -14,6 +14,7 @@ indice_5 :
   - Montage film
 indice_6 : 
   - Brevet 1924
+revue_claude: 2026-12-27
 ---
 
 ![Image de Moviola](https://upload.wikimedia.org/wikipedia/commons/8/81/FirstMoviola.jpg)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le nom du dispositif inventé par [[Iwan Serrurier]] en 1924 pour permettre aux monteurs de visualiser et sélectionner des parties de films?
-
-Quel terme issu de l'[[Italie]] est utilisé pour décrire une machine historique qui a révolutionné le montage cinématographique en facilitant le découpage et l'assemblage d'images?
 
 ###### Description
 

@@ -46,11 +46,3 @@ Son activité a débuté en 1969, mais il a acquis une renommée internationale 
 Un fait étonnant à propos de L'Entarteur est qu'il a réussi à entarter une cinquantaine de personnalités entre 1969 et 2016, événements souvent médiatisés.
 
 Malgré ses actions extraordinaires, Noël Godin se considère avant tout comme un humoriste et un militant anarchiste.
-
-###### Archives questions
-
-Quel personnage, connu sous le nom de [[L'Entarteur]], a fait sensation en lançant des tartes à la crème sur des célébrités dans les années 1990 et 2000 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est cet artiste belge surnommé [[L'Entarteur]] qui a réussi à entarter [[Bill Gates]] en 1998 à [[Bruxelles]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Comment appelle-t-on l'activiste qui a popularisé l'entartage comme forme de protestation en ciblant des personnalités, et a entarté l'auteur britannique [[Salman Rushdie]] en 1992 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -24,6 +24,9 @@ indice_6 :
   - Sciara del Fuoco
 questions:
  - Quel volcan culmine à 926 m  sur la plus septentrionale des îles Eoliennes?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Île et volcan emblématiques, utiles en géographie, volcanologie, histoire des sciences et culture cinématographique."
 revue_claude: 2026-12-17
@@ -48,11 +51,3 @@ Ce [[volcan]] est l'un des plus actifs au monde, en éruption quasi continue dep
 Stromboli présente une particularité étonnante : son activité volcanique, dite "strombolienne", est caractérisée par des explosions modérées mais régulières, permettant l'observation du phénomène sans risque majeur à une certaine distance. 
 
 Un fait peu connu est que l'une des dernières éruptions majeures, en 2002, a entraîné la formation d'un phénomène inhabituel, un tsunami d'une hauteur de 8 mètres, touchant plusieurs des îles de l'archipel éolien et causant des dommages sur [[Stromboli]] même.
-
-###### Archives questions
-
-Quelle île italienne, réputée pour son volcan actif, a inspiré le nom du film d'[[Ingrid Bergman]] sorti en 1950 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel volcan, situé dans les [[îles Éoliennes]], a une éruption nominale qui a donné son nom à un type de volcanisme caractérisé par des explosions régulières modérées ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel site géographique abrite un volcan en activité quasi continue, observé et documenté depuis l'Antiquité par des peuples comme les [[Grecs]] et les [[Romains]] ? <!-- cm003 remplacée 2026-11-23 -->

@@ -22,6 +22,12 @@ indice_6 :
   - Apparition dans Perfectly Fit
 questions:
  - J'ai défilé pour les plus grands créateurs, comme Yves Saint Laurent, Gianni Versace ou Ralph Lauren. Mannequin allemand, égérie de Karl Lagerfeld, devenue en 1993 la mannequin la mieux payée au monde...
+nationalite:
+  - "Allemagne"
+metier:
+  - "mannequin"
+  - "actrice"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Top model emblématique des années 1990, souvent questionnée sur la mode et quelques apparitions audiovisuelles, mais peu sur le cinéma."
 revue_claude: 2026-11-24
@@ -45,9 +51,3 @@ Elle joue également dans "[[Love Actually]]" en 2003, un film culte où elle pa
 Elle est mariée depuis 2002 au réalisateur britannique [[Matthew Vaughn]].
 
 Bien que sa carrière ne soit pas principalement axée sur le cinéma, [[Claudia Schiffer]] a su marquer l'industrie par sa présence charismatique et ses collaborations notables.
-
-###### Archives questions
-
-Quel mannequin, ayant fait partie de l'émission spéciale "[[Absolutely Fabulous: The Last Shout]]" diffusée en 1996, a également prononcé le fameux "I am [[Claudia Schiffer]] !" dans la série ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle figure emblématique de la mode a été décrite comme l'une des "top models" des [[supermodels]] des années 1990 et a fait une apparition dans le clip vidéo "[[Uptown Girl]]" de [[Westlife]] en 2001 ? <!-- cm003 remplacée 2026-11-23 -->

@@ -49,11 +49,3 @@ Le pays est renommé pour les spectaculaires [[Monts Carpathes]], qui occupent e
 Fait surprenant, le [[Palais du Parlement]] de [[Bucarest]], inauguré en 1997, est le deuxième plus grand bâtiment administratif du monde après le [[Pentagone]], mesurant environ 330 000 mètres carrés. 
 
 Les vestiges antiques de [[Sarmizegetusa Regia]], l'ancienne capitale des [[Daces]], fondée au Ier siècle avant J.-C., offrent un aperçu fascinant de la civilisation pré-romaine de la région.
-
-###### Archives questions
-
-Quelle est la patrie d'origine du [[château de Bran]], célèbre pour sa légende associée à [[Dracula]], situé dans les [[Carpates]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel pays est connu pour abriter le plus grand glaiserie de [[sel]] en [[Europe]], la [[salina Turda]], reconvertie en parc d'attractions souterrain? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel pays se trouve le [[Delta du Danube]], l'un des écosystèmes les plus préservés d'Europe, classé au patrimoine mondial de l'[[UNESCO]] depuis 1991? <!-- cm003 remplacée 2026-11-23 -->

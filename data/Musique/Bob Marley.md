@@ -22,19 +22,25 @@ indice_6 :
   - Redemption Song
 questions:
  - Musicien à qui l'on a fait  des funérailles nationales le 21 mai 1981, j'ai enregistré mon 1er tube "Judge not" en 1961.  Né en 45 dans une île des Caraïbes dont l'indépendance en 62 a marqué la naissance d'une industrie musicale locale...
+nationalite:
+  - "Jamaïque"
+metier:
+  - "chanteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Icône mondiale du reggae et de la paix, extrêmement fréquente et exploitable par ses chansons, la Jamaïque et son contexte politique."
+revue_claude: 2026-12-28
 ---
 ![Image de Bob Marley](https://upload.wikimedia.org/wikipedia/commons/f/f8/Bob_Marley_-_Statue_-_Kingston_-_Jamaica.jpg)
 
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/01LrBOfHiRiypjVyBIxWKh" width="100%" height="200" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 ###### Questions
 
-Quel artiste jamaïcain a reçu, en 1981, un ordre de mérite posthume de la part du gouvernement de [[Jamaïque]] pour sa contribution exceptionnelle à la musique ?
+Quel chanteur jamaïcain monte sur scène en final du [[One Love Peace Concert]], le 22 avril 1978 à Kingston, au retour de son exil londonien ?
 
-Quel musicien a survécu à une tentative d’assassinat en 1976 lors d’un concert à [[Kingston]], devenant une figure symbolique de paix et de réconciliation ?
+Quel chanteur échappe le 3 décembre 1976 à une fusillade dans sa maison de [[Kingston]], deux jours avant le concert « Smile Jamaica » ?
 
-Quel célèbre chanteur de reggae a interprété la chanson "No Woman, No Cry", qui est devenue un hit mondialement reconnu dans sa version live de 1975 ?
+Quel chanteur de reggae enregistre en public au Lyceum de Londres, en juillet 1975, la version de « No Woman, No Cry » parue sur l'album « Live! » ?
 
 ###### Description
 

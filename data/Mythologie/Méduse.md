@@ -20,6 +20,7 @@ questions:
  - Quel nom portait la gorgone dont Persée a tranché la tête et dont le sang a donné naissance à Pégase?
 culture_g_score: 96
 culture_g_justification: "Méduse est une figure mythologique universellement identifiable, liée aux Gorgones, à Persée, à la pétrification et à de nombreuses œuvres artistiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Méduse](https://upload.wikimedia.org/wikipedia/commons/c/ce/M%C3%A9duse-Jean-J%C3%A9r%C3%B4me_Baugean-IMG_4777-cropped.JPG)
 
@@ -27,7 +28,7 @@ culture_g_justification: "Méduse est une figure mythologique universellement id
 
 Quel monstre de la [[mythologie grecque]] transformait en pierre quiconque croisait son regard ? <!-- score: 6 -->
 
-Quelle figure mythologique est décapitée par [[Persée]] au 5e siècle avant J.-C. avec l'aide d'un bouclier poli pour éviter son regard ?
+Quelle Gorgone Persée décapite-t-il en évitant son regard grâce à un bouclier poli ?
 
 Quel personnage mythologique est l'une des trois [[Gorgones]] et est connue pour ses serpents à la place des cheveux et son pouvoir pétrifiant ?
 

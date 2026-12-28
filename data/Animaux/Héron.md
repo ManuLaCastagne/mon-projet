@@ -17,16 +17,13 @@ questions:
  - Quel échassier La Fontaine décrit-il dans une fable pourvu d'un long bec…
 culture_g_score: 51
 culture_g_justification: "Oiseau courant et représenté dans les arts, mais relativement peu présent comme réponse précise de quiz."
+revue_claude: 2026-12-27
 ---
 ![Image de Héron](https://upload.wikimedia.org/wikipedia/commons/8/8a/00_H%C3%A9ron_051017_%287%29.jpg)
 
 ###### Questions
 
 Quel oiseau, appartenant à la famille des [[Ardeidae]], possède un cou en forme de S, ce qui lui permet de capturer ses proies avec précision et rapidité?
-
-Quel type d'oiseau est souvent représenté dans les gravures japonaises, notamment dans les œuvres de [[Katsushika Hokusai]], datant des années 1830?
-
-Quel oiseau, dont les premières illustrations remontent à [[L'an 1500]], a été utilisé par [[Léonard de Vinci]] pour ses études sur le vol en raison de sa silhouette élégante et élancée?
 
 ###### Description
 

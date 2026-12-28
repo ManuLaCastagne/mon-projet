@@ -7,21 +7,25 @@ tags:
 debut: 1847
 fin: 1882
 indice_1 : 
-  - Hors-la-loi américain
-indice_2 : 
-  - célèbre pour ses braquages de banques
-indice_3 : 
-  - membre du gang James-Younger
-indice_4 : 
   - ancien soldat confédéré
-indice_5 : 
+indice_2 : 
+  - membre du gang James-Younger
+indice_3 : 
+  - célèbre pour ses braquages de banques
+indice_4 : 
   - mort en 1882
-indice_6 : 
+indice_5 : 
   - tué par Robert Ford
+indice_6 : 
+  - Hors-la-loi américain
 questions:
  - Quel hors-la-loi, né en 1847, fut avec son frère Frank l'un des plus célèbres pilleurs de trains et de banques de l'Ouest américain ?
+nationalite:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Hors-la-loi mythifié de l’Ouest américain, régulièrement associé aux gangs, aux braquages et à sa mort provoquée par Robert Ford."
+revue_claude: 2026-12-25
 ---
 ![Image de Jesse James](https://upload.wikimedia.org/wikipedia/commons/2/22/Jesse_james_portrait.jpg)
 
@@ -30,8 +34,6 @@ culture_g_justification: "Hors-la-loi mythifié de l’Ouest américain, réguli
 Quel célèbre hors-la-loi américain, membre du gang [[James-Younger]], a été tué en [[1882]] par un membre de sa bande nommé [[Robert Ford]] pour toucher une prime ?
 
 Quel bandit du XIXe siècle a participé au braquage notoire de la [[First National Bank]] de [[Northfield]], [[Minnesota]], qui a échoué en [[1876]] et a mené à la capture de plusieurs membres de son gang ?
-
-Qui est l'auteur présumé du faux manifeste publié sous son nom en [[1879]], dans lequel il justifie ses crimes et critique les monopoles du rail, bien qu'il soit peu probable qu'il l'ait réellement écrit ?
 
 ###### Description
 

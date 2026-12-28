@@ -23,6 +23,11 @@ indice_6 :
   - influence de l'Italie
 questions:
  - A partir de 1764 à Paris, quel architecte né près d'Auxerre entreprend la construction de l'église Sainte-Geneviève, futur Panthéon ?
+nationalite:
+  - "France"
+metier:
+  - "architecte"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Soufflot est solidement associé au Panthéon et au néoclassicisme français, ce qui en fait un nom régulièrement exploitable dans les quiz."
 revue_claude: 2026-12-02
@@ -46,11 +51,3 @@ Il est surtout célèbre pour la conception de l’église Sainte-Geneviève, ac
 Un fait étonnant, souvent méconnu, est que Soufflot fut l'un des premiers architectes à intégrer la technique révolutionnaire de la croix de Saint-André dans sa construction, afin d’améliorer la stabilité des édifices en réduisant le poids des structures. 
 
 En matière de formation, Soufflot a notamment étudié à l'[[Académie Royale d'Architecture]] dès 1740, ce qui a grandement influencé ses réalisations et sa vision novatrice du design architectural.
-
-###### Archives questions
-
-Quel bâtiment, initialement conçu par [[Jacques-Germain Soufflot]] en 1764 comme une église dédiée à [[Sainte-Geneviève]], est maintenant un monument laïc qui honore de grands personnages français ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel architecte français, célèbre pour sa contribution au style néoclassique, a conçu le [[Panthéon de Paris]] en 1755 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel architecte, né en 1713 à [[Irancy]], a joué un rôle clé dans l'introduction de l'architecture néoclassique en France avec son projet du [[Panthéon (Paris)]] ? <!-- cm003 remplacée 2026-11-23 -->

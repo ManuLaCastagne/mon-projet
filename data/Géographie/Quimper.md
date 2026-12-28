@@ -49,11 +49,3 @@ La [[cathédrale Saint-Corentin]], œuvre majeure de l'architecture gothique, es
 Un fait étonnant et souvent méconnu est que [[Quimper]] détient le record de la ville la plus pluvieuse de France, avec une précipitation moyenne annuelle de 1 200 mm, ce qui pourrait surprendre de nombreux amateurs de quiz.  
 
 Entourée de paysages pittoresques comme la [[vallée de l'Odet]] et les plages de la [[côte atlantique]], [[Quimper]] est également célèbre pour ses faïences, dont la production remonte à 1690.
-
-###### Archives questions
-
-Quelle ville française célèbre pour sa faïence a accueilli en 1928 l'ouverture de la première usine de céramique produisant des pièces aux motifs bretons ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle ville a été le lieu de naissance du poète [[Max Jacob]] en 1876, connu pour son influence sur le mouvement surréaliste ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle ville bretonne peut-on admirer la spectaculaire cathédrale [[Saint-Corentin]], datant du 13ème siècle, un exemple remarquable de l'architecture gothique ? <!-- cm003 remplacée 2026-11-23 -->

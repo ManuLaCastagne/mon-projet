@@ -24,6 +24,11 @@ indice_6 :
   - houle
 questions:
  - Associée dans la météo marine aux zones appelées Dogger et Fischer, j'abrite quelques-uns des plus grands ports d'Europe et suis séparée de la Manche par le détroit...
+pays:
+  - "Royaume-Uni"
+  - "Allemagne"
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Mer majeure d'Europe du Nord, importante pour les échanges, les ressources, les guerres et les enjeux énergétiques."
 revue_claude: 2026-12-17
@@ -49,11 +54,3 @@ Cette mer est particulièrement célèbre pour ses riches gisements de pétrole 
 Un fait étonnant à propos de la mer est qu'elle abrite le [[Dogger Bank]], un plateau sous-marin qui était une terre émergée habitée durant la dernière période glaciaire. 
 
 De plus, la [[Mer du Nord]] est le site du parc éolien offshore de [[Hornsea Project One]], situé au large du [[Yorkshire]] au [[Royaume-Uni]], qui était, en 2020, le plus grand du monde, avec une capacité de 1,2 gigawatts.
-
-###### Archives questions
-
-Quelle mer située entre le [[Royaume-Uni]] et le [[continent européen]] a été le théâtre de la première installation d'une ferme éolienne offshore, la [[Vindeby Offshore Wind Farm]], en 1991 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle mer abrite le [[Dogger Bank]], un important banc de sable submergé, qui fut le site de la bataille de [[Dogger Bank]] en janvier 1915 pendant la [[Première Guerre mondiale]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle mer est traversée par la plus ancienne route sous-marine au monde, la [[câble télégraphique]] posé en 1851 reliant [[Douvres]] à [[Calais]] ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -48,11 +48,3 @@ Avec une longueur de 217 kilomètres, elle prend sa source à Winkel, au pied de
 Un fait étonnant est que, malgré sa taille modeste, elle a subi des crues historiques, notamment celle de 1998 qui a inondé plusieurs quartiers de [[Strasbourg]]. 
 
 De plus, le nom "Ill" est célèbre pour être orthographié avec trois lettres identiques, un cas assez rare en toponymie française.
-
-###### Archives questions
-
-Quelle ville surnommée "Petite [[Ill, Illinois]]" est connue pour ses abondants [[musées]] d'[[art]] moderne et de [[science]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel [[Ill, Illinois]] est souvent associé à la musique de [[blues]] et a accueilli le célèbre festival de [[Lollapalooza]] en 1991 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel [[état des États-Unis]] a été fondée la ville d'[[Ill, Illinois]] en 1839 ? <!-- cm003 remplacée 2026-11-23 -->

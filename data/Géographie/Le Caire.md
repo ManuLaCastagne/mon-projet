@@ -8,32 +8,36 @@ tags:
   - Géographie
   - Égypte
 indice_1:
-  - Égypte
-indice_2:
-  - fleuve Nil
-indice_3:
-  - pyramides de Gizeh
-indice_4:
-  - musée égyptien
-indice_5:
-  - souk Khan el-Khalili
-indice_6:
   - citadelle de Saladin
+indice_2:
+  - souk Khan el-Khalili
+indice_3:
+  - musée égyptien
+indice_4:
+  - fleuve Nil
+indice_5:
+  - pyramides de Gizeh
+indice_6:
+  - Égypte
+pays:
+  - "Égypte"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Capitale de l’Égypte ancienne et moderne, Le Caire ouvre sur l’histoire, l’archéologie, l’islam, le monde arabe et la géographie africaine.
+revue_claude: 2026-12-27
 ---
 ![Image de Le Caire](https://upload.wikimedia.org/wikipedia/commons/4/4f/Blason_Le_Caire.svg)
 
 ![[Carte_Le Caire.png]]
 ###### Questions
 
-Dans quelle ville se trouve le [[Musée égyptien]] abritant plus de 120 000 artefacts, y compris le célèbre trésor du pharaon [[Toutânkhamon]], depuis son ouverture en 1902 ?
+Dans quelle ville le [[Musée égyptien]] de la place Tahrir a-t-il ouvert ses portes en 1902 ?
 
-Quelle est la ville qui a accueilli le premier [[métro d'Afrique]] et du [[monde arabe]], inauguré en 1987 ?
+Quelle ville a inauguré en 1987 le premier métro du continent africain ?
 
 Quelle capitale abrite le célèbre [[Bazar de Khan el-Khalili]], un marché datant du XIVe siècle, situé dans un quartier médiéval encore fréquenté aujourd'hui ?
 
-Près de quelle ville importante sont situées les grandes pyramides d'Égypte ?
+Quelle ville les [[Fatimides]] fondent-ils en 969 pour en faire leur capitale ?
 
 ###### Description
 

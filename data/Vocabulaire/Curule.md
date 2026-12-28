@@ -14,6 +14,7 @@ indice_5 :
   - siège pliant
 indice_6 : 
   - Empire romain
+revue_claude: 2026-12-27
 ---
 
 ![Image de Curule](https://upload.wikimedia.org/wikipedia/commons/9/9c/Curule_chair%2C_cropped_from_original.gif)

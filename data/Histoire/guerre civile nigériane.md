@@ -7,19 +7,20 @@ tags:
 debut: 1967
 fin: 1970
 indice_1 : 
-  - Nigéria
-indice_2 : 
-  - 1967-1970
-indice_3 : 
-  - Biafra
-indice_4 : 
   - famine
-indice_5 : 
+indice_2 : 
   - sécession
-indice_6 : 
+indice_3 : 
+  - Nigéria
+indice_4 : 
+  - 1967-1970
+indice_5 : 
   - Ojukwu
+indice_6 : 
+  - Biafra
 culture_g_score: 67
 culture_g_justification: "Conflit africain important pour la décolonisation, les crises humanitaires et les sécessions, mais relativement peu fréquent dans les quiz généralistes."
+revue_claude: 2026-12-25
 ---
 ![Image de guerre civile nigériane]()
 

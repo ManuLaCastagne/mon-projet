@@ -20,16 +20,15 @@ questions:
  - Honorée lors des jeux Tarentins, dont le but était d'apporter à la cité purification et prospérité, je suis la fille de Cérès.
 culture_g_score: 51
 culture_g_justification: "Équivalent romain de Perséphone, surtout utile pour le mythe des saisons et quelques références botaniques ou astronomiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Proserpine](https://upload.wikimedia.org/wikipedia/commons/d/d6/Proserpine_Collage.jpg)
 
 ###### Questions
 
-Quelle déesse romaine est enlevée par [[Pluton]] pour devenir la reine des enfers, événement qui inspire la fête de [[Proserpinaca]] célébrée en avril ? <!-- score: 6 -->
+Quelle déesse romaine, fille de Cérès, fut enlevée par Pluton pour devenir reine des Enfers ?
 
 Quel personnage mythologique a donné son nom à l'astéroïde découvert en 1853 par [[Robert Luther]] ? 
-
-Quelle figure de la mythologie a une plante portant son nom, connu sous le nom scientifique de [[Proserpinaca palustris]] ?
 
 ###### Description
 

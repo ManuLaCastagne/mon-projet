@@ -24,6 +24,9 @@ indice_6 :
   - Marché de Ballarò
 questions:
  - Je m'étends sur la côte  d'une île entre Trapani et Cefalù au fond d'un golfe donnant sur la mer Tyrrhénienne.
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande ville méditerranéenne permettant des questions sur la Sicile, les civilisations phénicienne et normande, la mafia et le patrimoine."
 revue_claude: 2026-12-04
@@ -49,9 +52,3 @@ L'un de ses points remarquables est le [[Palazzo dei Normanni]], le plus ancien 
 Un fait étonnant sur [[Palerme]] est sa cathédrale, qui a été construite en 1185 et renferme une méridienne astronomique, un dispositif scientifique exceptionnel permettant de mesurer le temps et de déterminer des phénomènes astronomiques avec une précision rare pour l'époque. 
 
 La ville est également célèbre pour son marché traditionnel, le [[Mercato di Ballarò]], qui existe depuis 1050 et illustre la diversité multiculturelle qui a marqué l'histoire de [[Palerme]].
-
-###### Archives questions
-
-En quelle année la ville de [[Palerme]] a-t-elle été désignée [[Capitale de la Culture Italienne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel port majeur de la [[Méditerranée]] a été fondé par les [[Phéniciens]] au cours du 8ème siècle avant J.-C. et se situe en [[Italie]] ? <!-- cm003 remplacée 2026-11-23 -->

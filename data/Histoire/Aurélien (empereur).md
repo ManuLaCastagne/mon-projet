@@ -43,11 +43,3 @@ Il est remarquable pour avoir construit le mur d'enceinte de Rome, connu sous le
 Un fait étonnant à son sujet est sa création du culte du "Sol Invictus", qui a réuni plusieurs cultes solaires dans l'Empire, et qui a influencé le développement de futures religions monothéistes, y compris le christianisme.
 
 Par ailleurs, [[Aurélien]] fut surnommé "Restitutor Orbis", c'est-à-dire le "Restaurateur du Monde", en raison de ses succès militaires et politiques dans la restauration de l'autorité impériale sur l'ensemble de l'Empire romain.
-
-###### Archives questions
-
-Quel empereur romain, régnant de [[270]] à [[275]], est connu pour avoir restauré les frontières de l'Empire après une période de crises et avoir mis fin à l'[[Empire des Gaules]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel dirigeant a ordonné la construction du [[Mur d'Aurélien]] à [[Rome]] en [[271]] pour protéger la ville contre les menaces extérieures ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le réformateur militaire qui a réorganisé l'armée romaine et porté le titre de [[Restitutor Orbis]] en reconnaissance de ses succès ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->

@@ -7,21 +7,22 @@ tags:
 debut: 1799
 fin: 1799
 indice_1 : 
-  - 1798
-indice_2 : 
-  - Napoléon Bonaparte
-indice_3 : 
-  - Égypte
-indice_4 : 
-  - Campagne française
-indice_5 : 
-  - Bataille navale
-indice_6 : 
   - Contre la flotte britannique
+indice_2 : 
+  - Bataille navale
+indice_3 : 
+  - Campagne française
+indice_4 : 
+  - Égypte
+indice_5 : 
+  - 1798
+indice_6 : 
+  - Napoléon Bonaparte
 questions:
  - En août 1798, lors de quelle bataille navale, disputée à proximité d'Alexandrie, l'escadre...
 culture_g_score: 52
 culture_g_justification: "Bataille napoléonienne identifiable, mais souvent éclipsée dans les quiz par la bataille navale d’Aboukir de 1798."
+revue_claude: 2026-12-26
 ---
 ![Image de Bataille d'Aboukir](https://upload.wikimedia.org/wikipedia/commons/1/1e/Antoine-Jean_Gros_-_Bataille_d%27Aboukir%2C_25_juillet_1799_-_Google_Art_Project.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Bataille napoléonienne identifiable, mais souvent éc
 Quel événement militaire notable de 1799 a vu les forces de [[Napoléon Bonaparte]] affronter l'armée ottomane en Égypte ? <!-- score: 6 -->
 
 Quelle bataille a eu lieu près d'[[Alexandrie]] et a joué un rôle crucial dans la campagne française d'Égypte dirigée par [[Napoléon Bonaparte]] ?
-
-Quel affrontement historique a vu [[Louis Charles Antoine Desaix]] et [[Jean-Baptiste Kléber]] s'illustrer aux côtés de [[Napoléon Bonaparte]] en 1799 sur le sol égyptien ?
 
 ###### Description
 

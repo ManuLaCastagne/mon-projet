@@ -20,11 +20,15 @@ indice_6 :
   - Voyageur infatigable
 questions:
  - Quel empereur romain, successeur de Trajan, protège l'Empire contre les barbares à l'aide de fortifications continues ?
+nationalite:
+  - "Rome antique"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Empereur romain classique, identifiable par le mur d'Hadrien, ses voyages, la consolidation des frontières et le conflit autour de Jérusalem."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-27
 ---
-![Image de Hadrien](https://upload.wikimedia.org/wikipedia/commons/f/f6/Hadrien_France-Lanord.jpg)
+![Image de Hadrien](https://upload.wikimedia.org/wikipedia/commons/d/d7/Bust_Hadrian_Musei_Capitolini_MC817.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/f6/Hadrien_France-Lanord.jpg -->
 
 ###### Questions
 
@@ -43,7 +47,3 @@ Connu pour son amour de la paix, il a consolidé les frontières de l'[[Empire r
 Un fait étonnant sur [[Hadrien]] est son tour de l'Empire, car il est réputé pour avoir passé plus de la moitié de son règne à voyager, visitant presque toutes les provinces, un exploit unique pour un empereur romain de l'époque. 
 
 Sous son règne, il a également instauré de nombreuses réformes administratives et juridiques tout en encourageant les arts et la culture, contribuant à l'essor de l'architecture romaine avec des projets comme la [[Villa d'Hadrien]] à [[Tivoli]].
-
-###### Archives questions
-
-Quel empereur romain ordonna la construction du [[Mur d'Hadrien]] en [[122]] pour séparer la province romaine de [[Britannia]] des tribus picte et calédonienne ? <!-- cm003 remplacée 2026-11-23 -->

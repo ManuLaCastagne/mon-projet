@@ -22,6 +22,11 @@ indice_6 :
   - trahison
 questions:
  - Se voit chargé d'assassiner  Hoederer, chef de la tendance majoritaire accusé de collaboration avec la droite par les minoritaires du parti.  Oeuvre de Jean-Paul Sartre, j'ai été adaptée au cinéma par Fernand Rivers en 1951...
+auteur:
+  - "[[Jean-Paul Sartre]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Pièce importante de Sartre, mais nettement moins fréquente et moins immédiatement identifiable que ses œuvres existentialistes les plus célèbres."
 ---

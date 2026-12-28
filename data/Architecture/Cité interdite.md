@@ -22,6 +22,9 @@ indice_6:
   - Trésor architecture chinoise
 questions:
   - Site de forme rectangulaire d'environ 72 ha, édifié à partir de 1406, j'abrite de nombreux bâtiments et un jardin impérial au sein d'une haute muraille, entourée par un large fossé rempli d'eau.  Orné d'un décor de lions et de dragons, je suis doté d'une immense esplanade centrale...
+pays:
+  - "République populaire de Chine"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Monument impérial chinois incontournable, transversal en histoire, géographie, architecture, culture chinoise et patrimoine mondial."
 revue_claude: 2026-12-02
@@ -41,11 +44,3 @@ S'étendant sur environ 72 hectares, elle est composée de près de 980 bâtimen
 Un fait étonnant est que la Cité interdite a servi de centre politique de la Chine pendant près de 500 ans, abritant 24 empereurs des dynasties [[Ming]] et [[Qing]].
 
 Un record notable est qu'elle compte plus de 9 999 pièces, un nombre considéré comme des plus auspicieux par les empereurs chinois, car il est le maximum possible pour une résidence impériale, le chiffre complet de 10 000 étant réservé aux divinités célestes.
-
-###### Archives questions
-
-En quelle année l'[[empereur Yongle]] a-t-il ordonné la construction de la [[Cité interdite]], qui fut ensuite achevée en 1420 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Combien de bâtiments distincts composent le complexe de la [[Cité interdite]], qui est inscrit au patrimoine mondial de l'[[UNESCO]] depuis 1987 ? <!-- score: 10 --> <!-- cm003 archivée 2026-11-23 -->
-
-Quel monument, situé au cœur de la [[Cité interdite]], comprend une salle majestueuse connue sous le nom de [[Pavillon de l'Harmonie Suprême]] où se déroulaient des cérémonies impériales ? <!-- cm003 archivée 2026-11-23 -->

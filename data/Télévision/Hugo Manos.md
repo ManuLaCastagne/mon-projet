@@ -12,15 +12,26 @@ indice_1 :
 indice_2 : 
   - compagnon de Laurent Ruquier
 indice_3 : 
-  - coach sportif
+  - "Parrain des Vacances des anges 2"
+indice_3_archive_cm102:
+  - "coach sportif"
 indice_4 : 
   - influenceur sur les réseaux sociaux
 indice_5 : 
   - français d'origine grecque
 indice_6 : 
-  - relation avec les médias
+  - "Vainqueur des Traîtres sur M6"
+indice_6_archive_cm102:
+  - "relation avec les médias"
+nationalite:
+  - "France"
+metier:
+  - "chroniqueur"
+  - "influenceur"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Chroniqueur et influenceur récent principalement connu d'un public de téléréalité, avec une faible rentabilité en culture générale."
+revue_claude: 2026-12-27
 ---
 ![Image de Hugo Manos]()
 
@@ -28,9 +39,9 @@ culture_g_justification: "Chroniqueur et influenceur récent principalement conn
 
 Quel influenceur et chroniqueur de télévision est en couple avec [[Laurent Ruquier]] depuis 2018 ?
 
-Quel candidat a été révélé au public grâce à l'émission de télé-réalité [[Les Anges]] en 2018 ? <!-- score: 4 -->
+Quel influenceur devient en 2017 le parrain des candidats des « Vacances des anges 2 », sur [[NRJ12]] ?
 
-Quel ancien entraîneur de sport, maintenant chroniqueur sur [[TPMP People]], est connu pour être un proche collaborateur de [[NT1]] ?
+Quel entrepreneur, créateur en 2016 de salles de fitness d'électrostimulation, devient début 2022 chroniqueur de l'émission « [[TPMP People]] » ?
 
 ###### Description
 

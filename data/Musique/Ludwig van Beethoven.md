@@ -22,18 +22,24 @@ indice_6 :
   - Piano
 questions:
  - De quel musicien allemand, disparu en 1827, peut-on expliquer la composition de "La Sonate au clair de lune" par des...
+nationalite:
+  - "Allemagne"
+metier:
+  - "compositeur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Compositeur universellement incontournable, mobilisable par ses symphonies, sa surdité, le romantisme, l'Europe et de nombreux repères historiques."
+revue_claude: 2026-12-28
 ---
 ![Image de Ludwig van Beethoven](https://upload.wikimedia.org/wikipedia/commons/6/6f/Beethoven.jpg)
 
 ###### Questions
 
-Quel compositeur célèbre, né en 1770 à [[Bonn]], a continué à composer après être devenu sourd ? <!-- score: 6 -->
+Quel compositeur né à [[Bonn]] confie le désespoir que lui cause sa surdité dans le [[Testament de Heiligenstadt]], rédigé en octobre 1802 ?
 
-Quel musicien était l'auteur de la fameuse [[Symphonie n°9]], dont l'Hymne à la Joie est devenu l'hymne officiel de l'[[Union Européenne]] en 1985 ?
+Quel compositeur signe la [[Symphonie n°9]], dont le finale sur l'« [[Ode à la joie]] » devient en 1972 l'hymne du [[Conseil de l'Europe]] ?
 
-Quel compositeur a écrit une lettre devenue célèbre, connue sous le nom de [[Lettre à l'Immortelle Bien-aimée]], en 1812 ?
+Quel compositeur rédige en 1812, lors d'une cure à Teplitz, la [[Lettre à l'Immortelle Bien-aimée]], dont la destinataire reste inconnue ?
 
 ###### Description
 

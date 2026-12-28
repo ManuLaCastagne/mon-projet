@@ -20,8 +20,14 @@ indice_5:
   - prix Lumières
 indice_6:
   - Un Petit Boulot
+nationalite:
+  - "France"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Acteur français estimé et présent dans plusieurs films connus, mais rarement une réponse prioritaire hors du cinéma français contemporain."
+revue_claude: 2026-12-27
 ---
 ![Image de Jacques Gamblin](https://upload.wikimedia.org/wikipedia/commons/3/32/Jacques_Gamblin_Moli%C3%A8res_2018.jpg)
 
@@ -29,7 +35,7 @@ culture_g_justification: "Acteur français estimé et présent dans plusieurs fi
 
 En 2008, quel acteur français interprète un père au côté de [[Zabou Breitman]] dans "[[Le Premier jour du reste de ta vie]]" de Rémi Bezançon ?
 
-En 2011, quel acteur français a reçu le [[Prix d'interprétation masculine]] au [[Festival international du film de Karlovy Vary]] pour son rôle dans le film "Le Nom des gens" ?
+Quel acteur français reçoit l'[[Ours d'argent du meilleur acteur]] à la [[Berlinale 2002]] pour « [[Laissez-passer (film)|Laissez-passer]] » de [[Bertrand Tavernier]] ?
 
 ###### Description
 

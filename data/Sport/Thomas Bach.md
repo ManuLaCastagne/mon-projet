@@ -18,16 +18,18 @@ indice_5 :
   - Allemand
 indice_6 : 
   - International Olympic Committee
+nationalite:
+  - "Allemagne"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Président du CIO et ancien champion olympique, offrant des entrées institutionnelles et sportives, malgré une notoriété personnelle modérée."
+revue_claude: 2026-12-27
 ---
 ![Image de Thomas Bach](https://upload.wikimedia.org/wikipedia/commons/e/e0/14-01-10-tbh-015.jpg)
 
 ###### Questions
 
 Quel athlète ancien champion olympique d'escrime a été élu président du [[Comité international olympique]] en [[2013]] ? <!-- score: 4 -->
-
-Qui a joué un rôle clé dans l'organisation des [[Jeux olympiques de la Jeunesse]] qui ont été institués en [[2010]] sous son influence au [[Comité international olympique]] ?
 
 Quel individu a succédé à [[Jacques Rogge]] pour devenir le neuvième président de l'histoire du [[Comité international olympique]] ?
 

@@ -7,31 +7,37 @@ tags:
 debut: 1947
 fin: 
 indice_1 : 
-  - Première dame des États-Unis
+  - joue un rôle clé lors de la réforme de la santé des années 1990
 indice_2 : 
-  - candidate à la présidence en 2016
+  - sénatrice de l'État de New York
 indice_3 : 
   - secrétaire d'État sous Barack Obama
 indice_4 : 
-  - épouse de Bill Clinton
+  - candidate à la présidence en 2016
 indice_5 : 
-  - joue un rôle clé lors de la réforme de la santé des années 1990
+  - Première dame des États-Unis
 indice_6 : 
-  - sénatrice de l'État de New York
+  - épouse de Bill Clinton
 questions:
  - Quelle ancienne secrétaire d'Etat des Etats-Unis et Première dame...
+nationalite:
+  - "États-Unis"
+metier:
+  - "personnalité politique"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure politique américaine incontournable, interrogée sous des angles liés à la présidence, à la diplomatie, aux droits des femmes et à la vie politique américaine."
+revue_claude: 2026-12-24
 ---
 ![Image de Hillary Clinton](https://upload.wikimedia.org/wikipedia/commons/f/f3/President_Barack_Obama_with_full_cabinet_09-10-09.jpg)
 
 ###### Questions
 
-Quel ancien membre de [[Walmart]] a siégé au conseil d'administration de l'entreprise de 1986 à 1992 avant de devenir une personnalité politique de premier plan ?
+Quelle avocate a siégé au conseil d'administration de [[Walmart]] de 1986 à 1992, avant de devenir une personnalité politique de premier plan ?
 
 Quelle ancienne première dame des [[États-Unis]] et diplômée de l'université de [[Yale]] en 1973 a été réélue au Sénat de l'État de [[New York]] en 2006 ?
 
-Qui a été la [[première femme]] à être candidate à une élection présidentielle américaine en 2016 pour un grand parti, après avoir été secrétaire d'État des [[États-Unis]] de 2009 à 2013 ?
+Qui a été en 2016 la [[première femme]] candidate d'un grand parti à l'élection présidentielle américaine, après avoir été secrétaire d'État des [[États-Unis]] de 2009 à 2013 ?
 
 ###### Description
 

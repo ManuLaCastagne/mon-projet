@@ -22,16 +22,13 @@ questions:
  - Type d'objet astronomique dont une première image de l'ombre a été réalisée en avril 2019, je suis une région de l'espace dont le champ de gravitation...
 culture_g_score: 100
 culture_g_justification: "Objet astrophysique universellement célèbre, central pour des questions de relativité, d'astronomie, de cosmologie et d'observations récentes."
+revue_claude: 2026-12-27
 ---
 ![Image de Trou noir](https://upload.wikimedia.org/wikipedia/commons/3/30/Ambigramme_Trou_noir.png)
 
 ###### Questions
 
-En 1994, quel phénomène cosmique a été détecté au centre de la [[Voie lactée]] par le télescope spatial [[Hubble]], confirmant l'existence d'un objet de plusieurs millions de fois la masse du [[Soleil]] ? 
-
 Quelle entité fascinante, prédite par la théorie de la relativité générale d'[[Albert Einstein]] en 1916, a été photographiée pour la première fois en 2019 grâce au télescope [[Event Horizon Telescope]] ?
-
-Quel phénomène astrophysique extrême, premier à avoir été lié à l'effet de lentille gravitationnelle, a été démontré en 1936 par [[Arthur Eddington]] et explique le déplacement de la lumière lorsqu'elle passe à proximité d'un corps massif ?
 
 ###### Description
 

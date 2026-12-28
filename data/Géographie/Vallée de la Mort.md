@@ -24,6 +24,9 @@ indice_6 :
   - Courses de pierres mouvantes
 questions:
  - Site naturel américain abritant Zabriskie Point, célèbre grâce à un film d'Antonioni. Un des endroits les plus chauds du monde avec un record à 57 degrés.
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Lieu emblématique associé aux records de chaleur, au point le plus bas d’Amérique du Nord et à plusieurs curiosités naturelles."
 revue_claude: 2026-12-17
@@ -48,9 +51,3 @@ Entourée des montagnes de [[Panamint Range]] et de [[Black Mountains]], la vall
 Un fait étonnant peu connu est que la [[Vallée de la Mort]] abrite le point le plus bas d’Amérique du Nord à [[Badwater Basin]], à 86 mètres sous le niveau de la mer.
 
 La flore et la faune de cet environnement extrême incluent la présence inattendue de certaines espèces endémiques, comme le poisson devil's hole pupfish, qui a survécu à cet habitat inhospitalier pendant des milliers d'années.
-
-###### Archives questions
-
-Où se trouve le [[Racetrack Playa]], célèbre pour ses pierres qui se déplacent mystérieusement, un phénomène enfin élucidé en 2014 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle région abrite le bassin de [[Badwater]], le point le plus bas d'Amérique du Nord, situé à 86 mètres en dessous du niveau de la mer ? <!-- cm003 remplacée 2026-11-23 -->

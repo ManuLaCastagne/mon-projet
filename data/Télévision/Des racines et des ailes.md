@@ -18,6 +18,9 @@ indice_5 :
   - Présenté par Carole Gaessler
 indice_6 : 
   - Depuis 1997
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Émission patrimoniale très connue en France, mais principalement interrogée sous l’angle du patrimoine et de la télévision."
 ---

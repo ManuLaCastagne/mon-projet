@@ -20,6 +20,13 @@ indice_5:
   - A écrit en anglais et en français
 indice_6:
   - Récompensée par des prix littéraires
+nationalite:
+  - "France"
+  - "Royaume-Uni"
+metier:
+  - "écrivain"
+  - "romancière"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Romancière contemporaine associée à un best-seller sur la rafle du Vélodrome d'Hiver, utile pour quelques questions littéraires et historiques."
 ---

@@ -24,6 +24,7 @@ questions:
  - En 1950, quelle chanson d'amour d'Edith Piaf est associée à Marcel Cerdan?
 culture_g_score: 88
 culture_g_justification: "Grand classique de Piaf associé à Marcel Cerdan, l’Hymne à l’amour est une référence incontournable de la chanson française et de nombreuses reprises."
+revue_claude: 2026-12-28
 ---
 ![Image de Hymne à l'amour](https://upload.wikimedia.org/wikipedia/commons/5/52/L%E2%80%99%C5%92uvre_n%C2%B0_4139_-_30_janvier_1927_%28extrait_Hymne_%C3%A0_l%E2%80%99Universelle_Humanit%C3%A9%29.djvu)
 
@@ -31,9 +32,7 @@ culture_g_justification: "Grand classique de Piaf associé à Marcel Cerdan, l�
 
 Quelle chanson écrite par [[Édith Piaf]] en 1950 est dédiée à son amant [[Marcel Cerdan]], décédé dans un accident d'avion ?
 
-Quelle chanson écrite par [[Édith Piaf]] a été interprétée lors d'un hommage à sa mémoire en 2013, 50 ans après sa mort ? <!-- score: 4 -->
-
-Quel titre d'[[Édith Piaf]] a été enregistré sur son premier album studio en 1950, devenant un classique de la chanson française ?
+Quelle chanson d'[[Édith Piaf]] [[Céline Dion]] interprète-t-elle depuis la [[tour Eiffel]] lors de la cérémonie d'ouverture des [[Jeux olympiques d'été de 2024]] ?
 
 ###### Description
 

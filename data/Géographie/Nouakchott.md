@@ -22,19 +22,19 @@ indice_5 :
   - Ville la plus peuplée de Mauritanie
 indice_6 : 
   - Climat désertique
+pays:
+  - "Mauritanie"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Capitale de la Mauritanie utile pour les questions sur les États africains et le Sahara, mais rarement interrogée sous des angles variés."
+revue_claude: 2026-12-28
 ---
 ![Image de Nouakchott](https://upload.wikimedia.org/wikipedia/commons/7/70/Fish_market_in_Nouakchott_-_Mauritania.jpg)
 
 ![[Carte_Nouakchott.png]]
 ###### Questions
 
-Quelle est la capitale de la [[Mauritanie]], fondée en 1958 pour remplacer [[Saint-Louis]] comme centre administratif ?
-
-Dans quelle ville se trouve l'une des plus grandes mosquées d'Afrique de l'Ouest, construite en 1982 avec l'aide de [[l'Arabie Saoudite]] ?
-
-Quelle ville, bordée par l'[[océan Atlantique]], a accueilli en 2018 le sommet de l'[[Union africaine]] ?
+Quelle capitale est fondée en 1958 pour remplacer [[Saint-Louis (Sénégal)|Saint-Louis]] comme centre administratif de la [[Mauritanie]] ?
 
 ###### Description
 

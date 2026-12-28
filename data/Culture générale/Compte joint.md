@@ -1,2 +1,5 @@
-Question : Comment appelle-t-on un compte en banque, ouvert au nom de plusieurs titulaires, créant entre eux une solidarité active?
 
+
+###### Questions
+
+Comment nomme-t-on le dépôt bancaire ouvert au nom de plusieurs titulaires, chacun pouvant le faire fonctionner seul grâce à la solidarité active ?

@@ -21,8 +21,14 @@ indice_5:
   - Autoportraits célèbres
 indice_6:
   - Leçons d'anatomie
+nationalite:
+  - "Pays-Bas"
+metier:
+  - "peintre"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Rembrandt est un maître universel de la peinture, abondamment interrogé à travers ses portraits, gravures, œuvres bibliques et son époque."
+revue_claude: 2026-12-23
 ---
 
 ![Image de Rembrandt](https://upload.wikimedia.org/wikipedia/commons/b/bd/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg)
@@ -31,11 +37,11 @@ culture_g_justification: "Rembrandt est un maître universel de la peinture, abo
 
 Quel peintre exécuta "[[La Fuite en Egypte]]" conservée au musée de Tours, quelques années avant sa "[[Ronde de Nuit]]" ? <!-- score: 3 -->
 
-Quel artiste né en 1606 à [[Leyde]] a perdu la majorité de sa richesse malgré un succès considérable au cours de sa vie, en partie à cause de son goût pour les collections d'art hors de prix ?
+Quel peintre, né à [[Leyde]] en 1606, est déclaré en faillite en 1656 après avoir cédé sa maison à son fils Titus ?
 
-Quel peintre reconnu pour ses portraits et ses gravures a été l'un des premiers à avoir des élèves payants, incluant notamment [[Carel Fabritius]] et [[Ferdinand Bol]] au XVIIe siècle ? <!-- score: 4 -->
+Quel peintre néerlandais du XVIIe siècle a pour élèves [[Carel Fabritius]], [[Ferdinand Bol]] et [[Govaert Flinck]] ?
 
-Quel maître de l'âge d'or néerlandais a créé en 1632 l'œuvre célèbre intitulée "[[La Leçon d'anatomie du docteur Tulp]]", qui a largement contribué à sa réputation précoce ?
+Quel maître de l'âge d'or néerlandais peint en 1632 « [[La Leçon d'anatomie du docteur Tulp]] » ?
 
 ###### Description
 

@@ -22,16 +22,15 @@ questions:
  - 2 entraîneurs allemands, c'est un joueur français, Kingsley Coman, qui a été mon unique buteur. M'étant déroulée à huis clos et ayant vu le 6e sacre d'un club bavarois...
 culture_g_score: 52
 culture_g_justification: "Affiche de football connue des amateurs et liée à quelques finales européennes, mais trop spécifique pour être très transversale."
+revue_claude: 2026-12-27
 ---
 ![Image de Bayern-PSG](https://upload.wikimedia.org/wikipedia/commons/8/83/Match_Football_F%C3%A9minin_Paris_SG_x_FC_Bayern_Munich_-_Stade_Parc_Princes_-_Paris_XVI_%28FR75%29_-_2022-03-30_-_13.jpg)
 
 ###### Questions
 
-Quelle rencontre de [[football]] a vu [[Kylian Mbappé]] marquer le but le plus rapide de l'histoire de la [[Ligue des champions]] en [[2021]], en seulement 70 secondes en quart de finale aller ?
+Quelle finale de [[Ligue des champions de l'UEFA|Ligue des champions]], initialement prévue à [[Istanbul]], a été reportée en raison de la [[pandémie de Covid-19]] ?
 
-Quel match de la [[Ligue des champions de l'UEFA]] a été la première finale, depuis 2013, où aucun des deux clubs ne comptait sur [[Cristiano Ronaldo]] ou [[Lionel Messi]] le [[23 août 2020]] ?
-
-Lors de quelle opposition de [[Ligue des champions]] le [[9 mars 2021]], [[Manuel Neuer]] a-t-il effectué sept arrêts déterminants pour aider son équipe à avancer dans le tournoi malgré une défaite en quart de finale ?
+Quelle finale de [[Ligue des champions de l'UEFA|Ligue des champions]] s'est jouée le 23 août 2020 à l'[[Estádio da Luz]] de [[Lisbonne]] ?
 
 ###### Description
 

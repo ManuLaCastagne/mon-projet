@@ -24,6 +24,9 @@ indice_6 :
   - Trapani
 questions:
  - Le 11 mai 1860, dans quelle île Garibaldi débarque-t-il avec ses Chemises rouges, à la tête de l'expédition des Mille ?
+pays:
+  - "Italie"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Grande île méditerranéenne, centrale pour l’Antiquité, les volcans, l’histoire italienne, la mafia et la géographie."
 revue_claude: 2026-12-08
@@ -31,7 +34,6 @@ revue_claude: 2026-12-08
 ![Image de Sicile](https://upload.wikimedia.org/wikipedia/commons/8/84/P1140571_Paris_IV_rue_du_Roi-de-Sicile_rwk.jpg)
 
 ![[Carte_Sicile.png]]
-Question : Le 11 mai 1860, dans quelle [[île Garibaldi]] débarque-t-il avec ses [[Chemises rouges]], à la tête de l'[[expédition des Mille]] ?
 
 ###### Questions
 
@@ -48,13 +50,3 @@ Elle est dominée par l'[[Etna]], le volcan actif le plus élevé d'Europe avec 
 Un fait étonnant est que l'[[Etna]] est non seulement le volcan le plus actif d'Europe, mais il détient également le record du site volcanique avec la plus longue durée d'éruptions continues, remontant à l'année 1500 avant notre ère. 
 
 La capitale, [[Palerme]], fondée en 734 avant J.-C. par des colons phéniciens, abrite aujourd'hui une riche histoire multiculturelle visible dans son architecture et ses traditions.
-
-###### Archives questions
-
-Quelle île est célèbre pour avoir été le site de la [[bataille de l'Eurymédon]] durant l'époque de la [[Grèce Antique]], une bataille qui a contribué à forger l'histoire méditerranéenne au [[Ve siècle av. J.-C.]] ? <!-- cm003 archivée 2026-11-23 -->
-
-Dans quelle île italienne se trouve le volcan actif [[Etna]], l'un des volcans les plus actifs au monde avec sa dernière éruption significative ayant eu lieu en 2021 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel territoire, aujourd'hui une région italienne, abritait au [[VIIIe siècle av. J.-C.]] plusieurs colonies de [[Grèce antique]], influençant grandement le développement culturel de cette partie de la [[Méditerranée]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Le 11 mai 1860, dans quelle [[île Garibaldi]] débarque-t-il avec ses [[Chemises rouges]], à la tête de l'[[expédition des Mille]] ? <!-- fusion 2026-12-22 : reprise de « Sicile », écartée à la main -->

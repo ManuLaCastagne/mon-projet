@@ -22,16 +22,13 @@ questions:
  - Quel gaz de formule H2S est toxique par inhalation…
 culture_g_score: 52
 culture_g_justification: "Gaz chimiquement et écologiquement intéressant, mais généralement cantonné aux questions sur sa toxicité, son odeur et les milieux anoxiques."
+revue_claude: 2026-12-27
 ---
 ![Image de Sulfure d'hydrogène](https://upload.wikimedia.org/wikipedia/commons/1/15/Pvs_sulfure_d%27hydrog%C3%A8ne.svg)
 
 ###### Questions
 
 Quel gaz à l'odeur caractéristique d'œuf pourri est libéré par les [[volcans]] lors d'une éruption ? 
-
-Quel composé chimique, détecté pour la première fois en [[1993]] dans l'atmosphère de [[Jupiter]], est réputé pour sa toxine et son odeur nauséabonde ? 
-
-Quel est le gaz responsable de la couleur noire des eaux anoxiques des fonds marins où s'est déroulée la célèbre "Catastrophe de [[Toxicodrome]]" de [[2013]] ? <!-- score: 4 -->
 
 ###### Description
 

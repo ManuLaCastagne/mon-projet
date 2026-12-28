@@ -43,11 +43,3 @@ Qui fonde et préside le WWF-Royaume-Uni de 1961 à 1982, avant de présider le 
 Célèbre pour son mariage avec la future reine [[Élisabeth II]] en 1947, il est resté marié à la souveraine pendant plus de 73 ans, jusqu’à son décès en 2021, ce qui constitue un record au sein de la monarchie britannique.
 
 Fait étonnant, [[Prince Philip]] était passionné par les ovnis et a même recueilli une bibliothèque de livres sur le sujet, une curiosité relativement peu connue et inhabituelle pour un membre de la famille royale.
-
-###### Archives questions
-
-Quel mari de la [[reine Élisabeth II]], connu pour son franc-parler, a pris sa retraite des engagements publics à l'âge de [[96 ans]] en [[2017]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quel membre]] éminent de la [[famille royale britannique]] a été reconnu comme une [[divinité]] par les habitants de l'île de [[Tanna]] au [[Vanuatu]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Qui]] a été le premier président de la [[World Wildlife Fund]] au [[Royaume-Uni]] en [[1961]] ? <!-- cm003 remplacée 2026-11-23 -->

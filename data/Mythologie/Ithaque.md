@@ -18,8 +18,12 @@ indice_6 :
   - île grecque
 questions:
  - Quelle île, constituant son royaume, Ulysse a-t-il retrouvée 20 ans après son voyage ?
+pays:
+  - "Grèce"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Ithaque est une référence classique de l’Odyssée et d’Ulysse, avec des liens solides entre littérature antique, géographie et mythologie."
+revue_claude: 2026-12-27
 ---
 ![Image de Ithaque](https://upload.wikimedia.org/wikipedia/commons/e/ea/Monnaie_-_Bronze%2C_Ithaque%2C_%C3%89lide%2C_Ithaque_-_btv1b11354313j_%281_of_2%29.jpg)
 
@@ -29,7 +33,7 @@ Quel est le lieu où [[Ulysse]] a tenté de retourner pendant dix ans après la 
 
 Quel royaume était dirigé par [[Laërte]] avant que son fils ne s'en empare dans la [[mythologie grecque]] ?
 
-Quelle île de la mer [[Ionienne]] est connue pour être la demeure légendaire d'[[Ulysse]] et a été identifiée comme son lieu de naissance présumé aux alentours du XIIe siècle av. J.-C. selon des recherches archéologiques ? <!-- score: 6 -->
+Quelle île de la mer Ionienne est la patrie légendaire d'Ulysse ?
 
 ###### Description
 

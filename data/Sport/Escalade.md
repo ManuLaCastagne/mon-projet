@@ -22,17 +22,16 @@ questions:
  - Sport dont l'épreuve appelée combiné a été admise au programme olympique des Jeux de Tokyo en 2020, je suis apparu en France dans les années 70 et me suis démocratisé...
 culture_g_score: 80
 culture_g_justification: "Sport olympique désormais classique, l’escalade permet des questions sur les Jeux, les techniques, les sites naturels et la culture sportive."
+revue_claude: 2026-12-26
 ---
 
 ![Image de Escalade](https://upload.wikimedia.org/wikipedia/commons/8/83/Cadillac_Escalade_2.jpg)
 
 ###### Questions
 
-{{Quel sport a été utilisé pour simuler les mouvements des personnages d'[[Uncharted]], la série de jeux vidéo d'action et d'aventure, afin de donner un réalisme accru aux scènes de grimpe ?}}
+Quelle discipline, disputée en bloc, en difficulté et en vitesse, fait ses débuts olympiques aux [[Jeux olympiques d'été de 2020|Jeux de Tokyo]], tenus en 2021 ?
 
-{{Quelle discipline sportive a fait ses débuts olympiques lors des [[Jeux olympiques de Tokyo 2020]], initialement prévus pour 2020 mais tenus en 2021 ?}}
-
-{{Quel sport extrême est présenté dans le documentaire intitulé [[The Dawn Wall]], sorti en 2017, qui relate l'ascension incroyable du mur de l'aube dans [[El Capitan]], situé dans le [[Parc national de Yosemite]] ?}} <!-- score: 4 -->
+Quel sport est au cœur du documentaire « [[The Dawn Wall]] » (2017), consacré à l'ascension d'[[El Capitan]] dans le [[parc national de Yosemite]] ?
 
 ###### Description
 

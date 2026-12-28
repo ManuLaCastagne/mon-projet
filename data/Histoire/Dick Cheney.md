@@ -20,6 +20,12 @@ indice_5:
   - Adam McKay
 indice_6:
   - Film Vice
+nationalite:
+  - "États-Unis"
+metier:
+  - "vice-président"
+  - "personnalité politique"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: Personnalité politique importante de l'administration Bush, interrogable par la présidence américaine, l'Irak et le film Vice.
 ---

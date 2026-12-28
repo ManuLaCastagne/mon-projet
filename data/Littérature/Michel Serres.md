@@ -22,6 +22,12 @@ indice_6 :
   - Académie française
 questions:
  - A quel philosophe et historien des sciences, dont le nom constitue un palindrome, doit-on l'ouvrage intitulé   "C'était mieux avant!" ?
+nationalite:
+  - "France"
+metier:
+  - "philosophe"
+  - "historien des sciences"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Philosophe et académicien très connu en France, exploitable en philosophie, sciences, éducation et technologie, sans être un marronnier majeur."
 ---

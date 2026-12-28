@@ -7,21 +7,22 @@ tags:
 debut: 1998
 fin: 
 indice_1 : 
-  - Stade de France
-indice_2 : 
-  - Zinédine Zidane
-indice_3 : 
-  - Coupe du Monde
-indice_4 : 
-  - Didier Deschamps
-indice_5 : 
   - Ronaldo
-indice_6 : 
+indice_2 : 
+  - Didier Deschamps
+indice_3 : 
   - 12 juillet 1998
+indice_4 : 
+  - Zinédine Zidane
+indice_5 : 
+  - Coupe du Monde
+indice_6 : 
+  - Stade de France
 questions:
  - Rencontre arbitrée par Saïd Belqola, à laquelle ont notamment assisté Arnold Schwarzenegger, Bill Gates et Sting, j'ai donné lieu à la dernière sélection...
 culture_g_score: 97
 culture_g_justification: "Finale mythique de la Coupe du monde 1998, elle constitue un marronnier français reliant football, Zidane, histoire nationale et culture populaire."
+revue_claude: 2026-12-26
 ---
 
 ![Image de France-Brésil 1998](https://upload.wikimedia.org/wikipedia/commons/8/8e/Tribune_pr%C3%A9sidentielle_finale_France_Br%C3%A9sil_football_12_juillet_1998.jpg)

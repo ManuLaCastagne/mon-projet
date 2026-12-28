@@ -43,7 +43,3 @@ Avant de devenir une figure politique majeure, il a été médecin, un parcours 
 Une anecdote surprenante à son sujet est qu'il a été le dernier président du Conseil à avoir affronté en duel un adversaire politique, [[Paul Deschanel]], en 1893, un fait rare pour un homme politique de son statut à cette époque. 
 
 Outre ses talents politiques, [[Clémenceau]] était aussi un esprit libre en matière de presse; il a fondé le journal "L'Aurore" en 1897, qui a publié la célèbre lettre « [[J'accuse]]… ! » de [[Émile Zola]] lors de l'[[affaire Dreyfus]].
-
-###### Archives questions
-
-Quel journaliste et homme d'État français a fondé le journal "[[L'Aurore]]" en [[1897]], connu pour avoir publié le célèbre "[[J'accuse]]" d'[[Émile Zola]] ? <!-- cm003 remplacée 2026-11-23 -->

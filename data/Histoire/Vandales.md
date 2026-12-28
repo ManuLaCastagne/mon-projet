@@ -41,9 +41,3 @@ Les [[Vandales]] étaient un peuple germanique qui a joué un rôle significatif
 Un fait étonnant souvent méconnu est que, sous le règne de [[Genséric]], les Vandales ont réussi à s'emparer de Rome une seconde fois en juin 455, mais ont laissé la plupart des édifices publics intacts, ce qui contraste avec la réputation destructrice associée au "vandalisme".
 
 Le royaume vandale a perduré jusqu'en 534, lorsque les [[Byzantins]], conduits par le général [[Bélisaire]], conquirent leurs territoires, mettant fin à leur souveraineté.
-
-###### Archives questions
-
-Quel groupe germanique a fondé un royaume en [[Afrique du Nord]] au début du Ve siècle, notamment après avoir traversé le [[Rhin]] en [[406]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel peuple est souvent injustement célèbre pour avoir donné son nom à un terme décrivant des actes de destruction et de pillage, en raison de leurs actions historiques, bien qu'ils aient également contribué à la culture locale après l'établissement de leur royaume en [[Carthage]] en [[439]] ? <!-- cm003 remplacée 2026-11-23 -->

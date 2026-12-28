@@ -19,6 +19,12 @@ indice_5 :
   - championne de France de pole dance
 indice_6 : 
   - contenus sur le bien-être
+nationalite:
+  - "France"
+metier:
+  - "youtubeuse"
+  - "influenceuse"
+identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Influenceuse spécialisée dans le fitness et le développement personnel, très peu rentable pour la culture générale classique."
 revue_claude: 2026-12-01
@@ -42,11 +48,3 @@ En 2019, elle a remporté l'émission télévisée "Ninja Warrior", devenant ain
 [[Juju Fitcats]] est également l'autrice de plusieurs livres best-sellers sur le bien-être, dont "21 jours pour être au top", publié en 2020. 
 
 En plus de sa carrière en ligne, elle est en couple avec le célèbre youtubeur [[Tibo InShape]], un duo souvent surnommé "le couple le plus fit de YouTube France".
-
-###### Archives questions
-
-Quelle influenceuse et créatrice de contenu française sur [[YouTube]], née en 1995, est connue pour ses vidéos sur le fitness, le mode de vie et la nutrition, notamment sous le surnom de [[Juju Fitcats]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité a remporté l'édition 2017 du [[Trophée des Influenceurs Fitness]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le nom de l'auteure du livre "YouBoost" publié en 2020, qui allie conseils de développement personnel et inspiration pour une vie saine ? <!-- cm003 remplacée 2026-11-23 -->

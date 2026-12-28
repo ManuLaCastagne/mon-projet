@@ -18,6 +18,12 @@ indice_5:
   - Izïa
 indice_6:
   - rock et chanson française
+nationalite:
+  - "France"
+metier:
+  - "chanteur"
+  - "acteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur-compositeur important de la chanson française, mais moins central et moins fréquemment interrogé que Brel, Brassens ou Ferrat."
 ---

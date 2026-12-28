@@ -21,6 +21,12 @@ indice_6 :
 questions:
  - Quel cycliste français ayant pris sa retraite en 2002 avec 176 victoires à son palmarès était appelé "le panda" ?
  - En cyclisme, quel nom portent les frères Nicolas et Laurent, natifs de Mazamet ?
+nationalite:
+  - "France"
+metier:
+  - "coureur cycliste"
+  - "consultant sportif"
+identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Figure majeure du cyclisme français, associée à la Vuelta, aux classiques, au maillot à pois et à sa carrière de consultant."
 revue_claude: 2026-12-12
@@ -44,11 +50,3 @@ Il a remporté le classement général de la [[Vuelta a España]] en 1995, ce qu
 Un fait étonnant est qu'il a également été leader du classement mondial UCI pendant deux ans consécutifs, en 1995 et 1996, exploit rare pour un cycliste français à cette époque. 
 
 Après sa carrière cycliste, Jalabert s'est reconverti avec succès en tant que consultant sportif, devenant une voix respectée dans le commentaire de courses cyclistes.
-
-###### Archives questions
-
-Quel ancien cycliste a remporté le [[Tour d'Espagne]] en [[1995]], devenant ainsi le premier Français à le faire depuis [[Bernard Hinault]] en [[1978]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle personnalité sportive a été désignée [[Champion des Champions Français]] par [[L'Équipe]] en [[1995]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel sportif a été victime d'un grave accident en [[1994]] durant la [[Vuelta a España]], mais a réussi à revenir au plus haut niveau dans les années suivantes ? <!-- cm003 remplacée 2026-11-23 -->

@@ -20,6 +20,11 @@ indice_6 :
   - Fils d'Auguste Piccard
 questions:
  - Le 22 janvier 1960, quel océanographe Suisse descend à près de 11 000 m de profondeur dans la fosse des Mariannes ?
+nationalite:
+  - "Suisse"
+metier:
+  - "océanographe"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Jacques Piccard est un repère classique de l’exploration des abysses, mais ses angles de questionnement restent relativement concentrés."
 revue_claude: 2026-12-03
@@ -41,11 +46,3 @@ Fils de [[Auguste Piccard]], il a continué l'héritage familial en réalisant d
 En 1960, il a établi un record mondial en atteignant les abysses de la fosse des Mariannes avec son batiscaphe, le [[Trieste]], atteignant une profondeur incroyable de 10 916 mètres. 
 
 Un fait peu connu est qu'il a aussi collaboré avec la NASA pour étudier l'océanographie en vue des missions lunaires.
-
-###### Archives questions
-
-En quelle année [[Jacques Piccard]] a-t-il atteint le fond de la fosse des Mariannes à bord du batiscaphe [[Trieste]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui est le fils du célèbre ingénieur [[Auguste Piccard]] ayant suivi ses traces pour explorer les profondeurs océaniques ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel scientifique d'origine suisse a conçu le sous-marin utilisé pour l'exploration océanique extrême en 1960, nommé [[Trieste]] ? <!-- cm003 remplacée 2026-11-23 -->

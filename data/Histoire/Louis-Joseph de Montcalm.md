@@ -20,8 +20,14 @@ indice_6 :
   - château de Candiac en Languedoc-Roussillon
 questions:
  - Quel général français, tué en 1759 en défendant Québec, est né au château de Candiac près de Nîmes ?
+nationalite:
+  - "France"
+metier:
+  - "militaire"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Montcalm est un personnage classique de la guerre de Sept Ans et de la Nouvelle-France, mais demeure assez spécialisé."
+revue_claude: 2026-12-26
 ---
 ![Image de Louis-Joseph de Montcalm](https://upload.wikimedia.org/wikipedia/commons/8/88/Louis-Joseph_de_Montcalm_cph.3g09407.jpg)
 
@@ -30,8 +36,6 @@ culture_g_justification: "Montcalm est un personnage classique de la guerre de S
 Quel général français a commandé les troupes lors de la [[Bataille des Plaines d'Abraham]] contre [[James Wolfe]] en [[1759]] ?
 
 Quel homme à la tête des forces françaises était connu pour avoir été mortellement blessé lors de la défaite à la [[Bataille de Québec]] ?
-
-Qui a écrit plusieurs lettres et rapports détaillant la situation militaire en [[Nouvelle-France]] avant sa mort en [[1759]] ?
 
 ###### Description
 

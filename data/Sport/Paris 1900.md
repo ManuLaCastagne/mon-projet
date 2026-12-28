@@ -19,16 +19,13 @@ indice_6:
   - première pierre du Petit Palais
 culture_g_score: 80
 culture_g_justification: "Année particulièrement rentable grâce au croisement entre Jeux olympiques, Exposition universelle, Belle Époque et débuts du métro parisien."
+revue_claude: 2026-12-26
 ---
 ![Image de Paris 1900](https://upload.wikimedia.org/wikipedia/commons/0/09/JOParis_1900.jpg)
 
 ###### Questions
 
-Quel était le site de l'[[Exposition Universelle]] de 1900, un événement qui a attiré plus de 50 millions de visiteurs et a vu l'introduction du [[métro]] dans cette ville ?
-
-Quelle ville a hébergé les deuxièmes [[Jeux Olympiques]] modernes en 1900, marqués par la participation pour la première fois des femmes et des compétitions comme le [[cricket]] et l'[[alpinisme]] ?
-
-Quelle destination a accueilli le [[Congrès mondial du féminisme]] en 1900, où des recommandations importantes concernant les droits des femmes et l'éducation ont été formulées ?
+Quelle ville accueille en 1900 les deuxièmes [[Jeux Olympiques|Jeux olympiques]] modernes, marqués par la première participation des femmes et par une épreuve de [[cricket]] ?
 
 ###### Description
 

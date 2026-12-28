@@ -45,11 +45,3 @@ Elle est devenue un département d'outre-mer français en [[1946]] et est bien c
 Un fait étonnant sur [[La Réunion]] est que son plus haut sommet, le [[Piton des Neiges]], culmine à 3 070 mètres et a été formé il y a environ 3 millions d'années, bien qu'il ne soit plus actif. 
 
 De plus, [[La Réunion]] est la seule région de l'[[Union Européenne]] où l'on peut observer régulièrement des éruptions volcaniques, ce qui en fait une destination unique pour les volcans actifs.
-
-###### Archives questions
-
-Quelle île française de l'[[océan Indien]], célèbre pour son volcan actif, le [[Piton de la Fournaise]], a vu son chaînon montagneux être inscrit au patrimoine mondial de l'[[UNESCO]] en [[2010]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel département d'[[outre-mer]] français, situé à l'ouest de l'île [[Maurice]], est connu pour abriter le sommet le plus haut de l'[[océan Indien]], le [[Piton des Neiges]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel territoire français de l'océan Indien se déroule chaque année, depuis [[Culture générale/1989]], le [[Grand Raid]], une course d'ultra-trail aussi appelée la "Diagonale des Fous" ? <!-- cm003 remplacée 2026-11-23 -->

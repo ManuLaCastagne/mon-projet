@@ -20,6 +20,7 @@ indice_6 :
   - Archevêque de Cantorbéry
 culture_g_score: 72
 culture_g_justification: "L'anglicanisme est un courant chrétien important pour comprendre la Réforme anglaise, Henri VIII, l'Église d'Angleterre et l'histoire britannique."
+revue_claude: 2026-12-27
 ---
 
 ![Image de Anglicanisme](https://upload.wikimedia.org/wikipedia/commons/c/cc/Westminster_abbey_west.jpg)

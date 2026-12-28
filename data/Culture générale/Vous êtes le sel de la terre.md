@@ -1,2 +1,5 @@
-Question : Dans la [[Bible]], quelle affirmation de [[Jésus]] à ses disciples précède la phrase: "[[mais si le sel vient à s'affadir, avec quoi va-t-on le saler?]]"?
 
+
+###### Questions
+
+Dans le [[Sermon sur la montagne]], quelle parole de [[Jésus]] à ses disciples précède : « Mais si le sel perd sa saveur, avec quoi la lui rendra-t-on ? » ?

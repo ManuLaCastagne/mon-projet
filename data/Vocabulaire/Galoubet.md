@@ -14,6 +14,7 @@ indice_5 :
   - Flûte à trois trous
 indice_6 : 
   - Provence
+revue_claude: 2026-12-27
 ---
 
 ![Image de Galoubet](https://upload.wikimedia.org/wikipedia/commons/e/e6/Galoubet_-_SMV_-_F162_07.tif)
@@ -21,8 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel est le nom de la célèbre [[flûte]] provençale souvent jouée avec le [[tambourin]] lors des fêtes traditionnelles ?
-
-Quel instrument à vent est fréquemment utilisé dans les musiques folkloriques du [[sud de la France]], notamment en [[Provence]] ? <!-- score: 5 -->
 
 Comment appelle-t-on la petite flûte à trois trous, emblématique des événements culturels provençaux, semblable au [[Fifre]] occitan ?
 ###### Description

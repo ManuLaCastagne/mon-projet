@@ -22,18 +22,24 @@ indice_6 :
   - Star Academy
 questions:
  - Chanteuse née à Saint-Renan le 28 septembre 1982, j'ai notamment travaillé ma voix avec la professeure de chant Armande Altaï. Révélée en gagnant...
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Chanteuse française populaire, souvent associée à Star Academy, à la Bretagne et à quelques succès, avec une importance limitée."
+revue_claude: 2026-12-28
 ---
 ![Image de Nolwenn Leroy](https://upload.wikimedia.org/wikipedia/commons/b/b9/Photo_-_Festival_de_Cornouaille_2011_-_Nolwenn_Leroy_en_concert_le_22_juillet_-_014.jpg)
 
 ###### Questions
 
-Quelle ancienne gagnante de [[Star Academy]] a sorti son album "[[Bretonne]]" en 2010 avec des reprises de chansons en langue bretonne ?
+Quelle chanteuse née à [[Saint-Renan]] publie en 2010 l'album « [[Bretonne]] », chanté en breton, en français, en anglais et en gaélique irlandais ?
 
-Quel artiste française a participé à l'émission "[[Les Enfoirés]]" pour la première fois en 2006 après avoir remporté [[Star Academy]] en 2002 ?
+Quelle chanteuse, gagnante de la deuxième saison de [[Star Academy]] en 2002, rejoint la troupe des [[Les Enfoirés|Enfoirés]] en 2006 ?
 
-Qui a remporté le titre de "Meilleure artiste féminine francophone" aux [[NRJ Music Awards]] en 2013 ?
+Quelle chanteuse remporte en 2004 le [[NRJ Music Awards|NRJ Music Award]] de la révélation francophone de l'année, portée par le single « Cassé » ?
 
 ###### Description
 

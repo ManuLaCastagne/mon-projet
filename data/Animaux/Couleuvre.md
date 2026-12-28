@@ -15,16 +15,13 @@ indice_6:
   - Symbolisme de la transformation
 culture_g_score: 64
 culture_g_justification: Serpent courant souvent opposé à la vipère, utile pour des questions de zoologie et de distinction des espèces, mais assez limité.
+revue_claude: 2026-12-27
 ---
 ![Image de Couleuvre](https://upload.wikimedia.org/wikipedia/commons/7/79/Couleuvre_Mus%C3%A9e.jpg)
 
 ###### Questions
 
-Quel animal a inspiré [[Bruce Springsteen]] pour son célèbre morceau "Tunnel of Love" sorti en 1987 ?
-
 Quel [[colubridé]] aime se chauffer au soleil, mesure parfois 2 m, est un serpent à écailles lisses et pupilles rondes à la différence de la [[vipère]] ?
-
-Quel serpent est connu pour sa capacité à nager et qui, en 2019, a été identifié comme l'une des menaces pour la biodiversité des [[îles Galápagos]] ?
 
 ###### Description
 
@@ -34,4 +31,4 @@ Contrairement à la vipère, la couleuvre se distingue par ses écailles lisses 
 
 Un fait étonnant sur la couleuvre est que la couleuvre verte et jaune, présente en [[France]], est capable de grimper aux arbres pour attraper ses proies et peut atteindre une longueur de 2 mètres, ce qui en fait l'une des plus grandes couleuvres d'[[Europe]]. 
 
-Un spécimen rare découvert en [[2016]] dans le département du [[Var]] a révélé une longévité inattendue pour une couleuvre sauvage, atteignant l'âge impressionnant de 22 ans, ce qui constitue un record dans cette catégorie de reptiles.
+Un spécimen rare découvert en [[2016]] dans le département du [[Var]] a révélé une longévité inattendue pour une couleuvre sauvage, atteignant l'âge impressionnant de 22 ans, ce qui constitue un record dans cette catégorie de [[Reptiles|reptiles]].

@@ -19,15 +19,19 @@ indice_5:
   - Polisse
 indice_6:
   - actrice française populaire
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Karin Viard est une actrice française reconnue et récompensée, mais ses références restent moins universelles que celles des grandes stars."
+revue_claude: 2026-12-27
 ---
 ![Image de Karin Viard](https://upload.wikimedia.org/wikipedia/commons/6/6e/Karin_Viard_Lumi%C3%A8res_2015.jpg)
 ###### Questions
 
 Quel est le nom de l'actrice française qui a remporté le [[César de la meilleure actrice]] en 2000 pour son rôle dans le film "[[Haut les cœurs !]]" ? <!-- score: 4 -->
-
-Quel est le nom de l'actrice qui a interprété le rôle principal dans la comédie à succès de 2021, "[[Chacun chez soi]]" réalisée par [[Michèle Laroque]] ? <!-- score: 4 -->
 
 Quelle actrice française a débuté sa carrière cinématographique en 1990 avec le film "[[Tatie Danielle]]", même si elle n'y apparaissait que brièvement ?
 

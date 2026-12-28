@@ -20,14 +20,18 @@ indice_6 :
   - emprisonnée pour escroquerie
 questions:
  - Quelle femme d'affaires est inculpée pour escroquerie trois ans après avoir fondé "La Gazette du Franc et des Nations" ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Son scandale financier illustre l’histoire économique française, mais constitue un sujet de niche peu récurrent."
+revue_claude: 2026-12-26
 ---
 ![Image de Marthe Hanau](https://upload.wikimedia.org/wikipedia/commons/d/d3/Marthe_Hanau_1935.png)
 
 ###### Questions
 
-Quel personnage, surnommé la [[Banquière des Années Folles]], est connue pour avoir monté une escroquerie financière à grande échelle dans les [[années 1920]] en France ?
+Quelle femme d'affaires, surnommée « la banquière des Années folles », monte une vaste escroquerie dans les [[années 1920]] ?
 
 Quelle femme, impliquée dans l'un des plus grands scandales financiers de France avant la [[Grande Dépression]], a été arrêtée en [[1928]] pour escroquerie et fraude ?
 

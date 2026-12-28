@@ -20,18 +20,24 @@ indice_5 :
   - créatrice de contenu sur YouTube
 indice_6 : 
   - collaboration avec des marques de mode
+nationalite:
+  - "France"
+metier:
+  - "influenceuse"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Influenceuse contemporaine principalement connue d’un public jeune et spécialisé, avec une faible portée en culture générale classique."
+revue_claude: 2026-12-27
 ---
 ![Image de Paola Locatelli](https://upload.wikimedia.org/wikipedia/commons/8/8b/Pelotas_Cathedral_%28inside%29_dome.JPG)
 
 ###### Questions
 
-Quel est le nom de l'influenceuse française, née en 2004, qui a collaboré avec la marque de mode [[Dior]] pour une collection spéciale? <!-- score: 4 -->
+Quelle influenceuse française, née en 2004 à [[Thionville]], tient le rôle principal du film Netflix « [[Les Liaisons dangereuses (film, 2022)|Les Liaisons dangereuses]] » en 2022 ?
 
-Quelle personnalité a été choisie par [[Netflix]] pour jouer dans la série [[Mortel]] en 2019? 
+Quelle influenceuse joue dans la mini-série « [[Chair tendre]] » sur France.tv, puis dans la série Netflix « Jusqu'ici tout va bien » en 2023 ?
 
-Quelle créatrice de contenu a lancé une ligne de bijoux en partenariat avec la marque [[APM Monaco]] en 2021?
+Quelle influenceuse est reçue à l'[[Palais de l'Élysée|Élysée]] par [[Gabriel Attal]] en octobre 2020 pour relayer un message sanitaire auprès des jeunes ?
 
 ###### Description
 

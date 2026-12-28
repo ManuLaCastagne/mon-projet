@@ -10,7 +10,9 @@ fin:
 indice_1:
   - réalisateur culte des années 1990
 indice_2:
-  - film de science-fiction avec Bruce Willis
+  - "Scénario d'Andrew Kevin Walker"
+indice_2_archive_cm102:
+  - "film de science-fiction avec Bruce Willis"
 indice_3:
   - voyage temporel
 indice_4:
@@ -18,9 +20,17 @@ indice_4:
 indice_5:
   - virus dévastateur
 indice_6:
-  - boucle temporelle
+  - "Brad Pitt et Morgan Freeman"
+indice_6_archive_cm102:
+  - "boucle temporelle"
+realisateur:
+  - "[[David Fincher]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Thriller culte de Fincher, fréquemment questionné par son casting, ses sept péchés capitaux et sa place dans le cinéma policier."
+revue_claude: 2026-12-27
 ---
 ![[Pasted image 20250323110854.png]]
 ###### Questions

@@ -45,9 +45,3 @@ Il met en vedette [[Jon Voight]] dans le rôle de [[Joe Buck]], un jeune homme d
 Fait étonnant, [[Macadam Cow-boy]] a remporté l'Oscar du meilleur film, malgré sa classification X, devenant ainsi le seul film avec cette restriction à remporter ce prix. 
 
 Le film a également été marqué par sa bande originale mémorable, notamment la chanson "Everybody's Talkin'" interprétée par [[Harry Nilsson]], qui a contribué au succès international du film.
-
-###### Archives questions
-
-Quel film de [[John Schlesinger]] a remporté l'Oscar du meilleur film en 1970, devenant ainsi le premier et le seul long métrage classé X à recevoir cette distinction ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre cinématographique sortie en 1969 a révélé l'acteur [[Jon Voight]] dans le rôle d'un gigolo texan nommé [[Joe Buck]] ? <!-- cm003 remplacée 2026-11-23 -->

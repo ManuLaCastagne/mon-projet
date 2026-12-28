@@ -20,6 +20,12 @@ indice_5:
   - Pays de Neige
 indice_6:
   - 1968
+nationalite:
+  - "Japon"
+metier:
+  - "écrivain"
+  - "romancier"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Premier Nobel japonais de littérature et auteur de Pays de neige, il est important mais moins immédiatement connu du grand public occidental."
 revue_claude: 2026-12-20
@@ -61,15 +67,3 @@ Il a reçu le [[prix Nobel de littérature]] en 1968, devenant ainsi la premièr
 Un fait étonnant peu connu est que Kawabata a été profondément marqué par la mort de presque tous les membres de sa famille avant ses quinze ans, ce qui a fortement influencé le thème de la perte dans son œuvre. 
 
 Parmi ses œuvres célèbres, on compte "[[Pays de neige]]" et "[[Les Belles Endormies]]", qui continuent d'être des classiques étudiés dans le monde entier.
-
-###### Archives questions
-
-Qui est l'auteur de [[Pays de neige]], un roman classique de la littérature japonaise publié pour la première fois en 1937 ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-Quel écrivain, célèbre pour sa prose poétique et contemplative, est souvent associé à l'introduction de la littérature japonaise moderne sur la scène internationale au XXe siècle, et dont l'œuvre inclut le roman [[Le Grondement de la montagne]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel romancier, connu pour ses descriptions subtiles et ses explorations de la beauté éphémère de la vie, a remporté le [[Prix Akutagawa]] en 1937 pour sa nouvelle [[Le Danseur d'Izu]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur japonais, premier de son pays à recevoir le [[Prix Nobel de Littérature]], a été récompensé en 1968 pour ses contributions remarquables, dont le roman [[Pays de neige]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel auteur de « [[Pays de neige]] » devient en 1968 le premier écrivain japonais à recevoir le [[prix Nobel de littérature]] ? <!-- fusion 2026-12-22 : reprise de « Yasuri Kawabata », doublon -->

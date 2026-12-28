@@ -20,6 +20,9 @@ indice_6 :
   - exploration
 questions:
  - ur France 3, très belle chaîne de télévision, quelle émission de découverte et lancée en 1990, est aujourd'hui animée par Philippe Gougler, l'excellent, et Carolina de Salvo?
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Magazine de découverte durable de France 3, utile pour des questions de télévision, de voyages et de géographie."
 revue_claude: 2026-12-22
@@ -43,11 +46,3 @@ Animée initialement par [[Sylvain Augier]], le programme a vu une succession de
 Un fait étonnant concernant l’émission est qu’elle a remporté le [[Sept d'or]] du meilleur magazine de découverte en [[1998]], un prix prestigieux dans le paysage audiovisuel français. 
 
 "Faut pas rêver" est remarquable pour sa longévité, car en plus de trois décennies de diffusion, elle a su maintenir un large public en éveillant sans cesse sa curiosité pour des cultures et des paysages lointains.
-
-###### Archives questions
-
-Quel programme de [[France 3]], présenté par [[Philippe Gougler]] depuis [[2014]], explore des cultures et traditions à travers des reportages captivants ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel magazine télévisuel français, créé en [[1990]], invite les spectateurs à découvrir des lieux insolites du monde entier ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel titre de la télévision française évoque l'impossible en montrant des voyages extraordinaires, diffusé initialement sur [[Antenne 2]] avant de passer sur [[France 3]] ? <!-- cm003 remplacée 2026-11-23 -->

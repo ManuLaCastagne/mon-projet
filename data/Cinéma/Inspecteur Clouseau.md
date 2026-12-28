@@ -41,11 +41,3 @@ Ce personnage gaffeur et excentrique, créé par [[Blake Edwards]], est surtout 
 Bien que [[Peter Sellers]] soit le Clouseau le plus connu, l'acteur [[Alan Arkin]] l'a aussi incarné en 1968 dans le film simplement intitulé "Inspector Clouseau", un fait souvent oublié par les amateurs de la saga. 
 
 Un fait étonnant est que le film "The Pink Panther Strikes Again" en 1976 a été nominé pour un [[Oscar]] dans la catégorie Meilleurs Effets Visuels, un exploit rare pour une comédie à cette époque.
-
-###### Archives questions
-
-Dans quel film de [[Blake Edwards]], sorti en 1963, l'inspecteur [[Jacques Clouseau]] fait-il sa première apparition ? <!-- cm003 archivée 2026-11-23 -->
-
-Quel personnage fictif, interprété principalement par [[Peter Sellers]], a été créé par le scénariste [[Maurice Richlin]] et remanié pour devenir le héros comique des films de [[La Panthère rose]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel détective maladroit mais perspicace devient un personnage culte de la comédie dans le cinéma des années 1960 et 1970, notamment grâce à la série de films débutant en 1963 ? <!-- cm003 archivée 2026-11-23 -->

@@ -14,15 +14,12 @@ indice_5 :
   - Mycobionte
 indice_6 : 
   - Phycobionte
+revue_claude: 2026-12-27
 ---
 
 ![Image de Lecanora](https://upload.wikimedia.org/wikipedia/commons/9/93/Lecanora_muralis-2.jpg)
 
 ###### Questions
-
-Quel est le genre de [[lichens]] qui comprend des espèces capables de survivre dans des environnements extrêmes, y compris les régions arctiques et les déserts ? 
-
-Quelle est la dénomination d'un groupe de [[champignons lichénisés]] qui se reproduisent principalement par l'intermédiaire de [[soredia]] et de [[isidia]] ? 
 
 Quel est le nom scientifique d'un taxon de [[lichens crustacés]] qui joue un rôle écologique crucial dans la formation de sols par la décomposition des roches ?
 

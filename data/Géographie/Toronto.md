@@ -26,7 +26,7 @@ questions:
  - Quelle ville abrite la franchise dite des Raptors, seule équipe de basket-ball canadienne à évoluer actuellement dans la NBA?
 culture_g_score: 80
 culture_g_justification: "Toronto revient régulièrement grâce à la Tour CN, au cinéma, au Canada et à son statut de grande métropole nord-américaine."
-revue_claude: 2026-11-25
+revue_claude: 2026-12-23
 ---
 ![Image de Toronto](https://upload.wikimedia.org/wikipedia/commons/9/96/Toronto_-_ON_-_Toronto_Harbourfront7.jpg)
 
@@ -41,7 +41,7 @@ Dans quelle ville canadienne un festival international du film se tient-il chaqu
 
 Quelle ville abrite la franchise dite des Raptors, seule équipe de basket-ball canadienne à évoluer actuellement dans la NBA ?
 
-Dans quelle ville les [[Maple Leafs]], équipe emblématique de la [[Ligue nationale de hockey]], jouent-ils leurs matchs à domicile ? <!-- score: 4 -->
+Quelle grande ville canadienne a pour équipe de hockey sur glace la plus populaire les Maple Leafs ?
 
 ###### Description
 
@@ -52,12 +52,6 @@ La [[Tour CN]], construite en 1976, fut à un certain moment la plus haute struc
 Une particularité surprenante de [[Toronto]] est qu'elle abrite le [[PATH]], le plus vaste réseau piétonnier souterrain au monde, s'étendant sur environ 30 kilomètres.
 
 Chaque année, le [[Festival international du film de Toronto]], lancé en 1976, attire des centaines de milliers de cinéphiles et est reconnu comme l'un des plus influents du monde.
-
-###### Archives questions
-
-Dans quelle ville canadienne se déroule annuellement le [[festival international du film de Toronto]], l'un des événements cinématographiques les plus prestigieux depuis sa création en 1976 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel est le lieu de création de la [[NBA]] en [[1946]] ? <!-- fusion 2026-12-22 : reprise de « Toronto », écartée à la main -->
 
 ###### Archives description
 

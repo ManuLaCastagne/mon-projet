@@ -25,16 +25,17 @@ questions:
  - Quel groupe de pop britannique, en vogue dès les années 60, a créé un label discographique ayant pour logo une pomme verte?
 culture_g_score: 100
 culture_g_justification: "Les Beatles sont une référence universelle, extrêmement fréquente et exploitable en musique, histoire, société, culture britannique et industrie culturelle."
+revue_claude: 2026-12-28
 ---
 ![Image de The Beatles](https://upload.wikimedia.org/wikipedia/commons/6/61/The_Beatles_arrive_at_JFK_Airport.jpg)
 
 ###### Questions
 
-Quel groupe légendaire a donné son dernier concert officiel le 29 août 1966 à [[Candlestick Park]] à [[San Francisco]] ?
+Quel groupe donne son dernier concert de tournée le 29 août 1966 au [[Candlestick Park]] de [[San Francisco]] ?
 
-Quel groupe a inspiré le mouvement de la [[British Invasion]] dans les années 1960 par son apparition sur le [[Ed Sullivan Show]] en 1964 ?
+Quel groupe réunit plus de 70 millions de téléspectateurs américains lors de son passage au « [[Ed Sullivan Show]] », le 9 février 1964 ?
 
-Quel groupe a détenu le record du nombre de chansons numéro un simultanées dans le [[Billboard Hot 100]] en 1964 avec cinq titres ?
+Quel groupe occupe, la semaine du 4 avril 1964, les cinq premières places du [[Billboard Hot 100]] ?
 
 ###### Description
 

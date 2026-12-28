@@ -20,15 +20,19 @@ indice_5:
   - yeux perçants
 indice_6:
   - Sergio Leone
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Figure connue des amateurs de western spaghetti, surtout grâce à Sergio Leone, mais relativement spécialisée dans l’histoire du cinéma."
+revue_claude: 2026-12-27
 ---
 ![Image de Lee Van Cleef](https://upload.wikimedia.org/wikipedia/commons/e/e6/Lee_Van_Cleef_-_Death_Rides_A_Horse_%281%29.jpg)
 
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/1JSIWsJfxOji0FrxFcxdCK" width="100%" height="200" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 ###### Questions
-
-Quel acteur était le favori de [[Sergio Leone]] pour jouer le méchant ?
 
 Dans le western "Le bon, la brute et le truand", quel acteur incarne la Brute aux côtés d'[[Eli Wallach]] et de [[Clint Eastwood]] ?
 ###### Description

@@ -36,9 +36,3 @@ Le [[Taupe-grillon]], également appelé courtilière, est un insecte appartenan
 Un fait étonnant à propos du [[Taupe-grillon]] est qu'il peut mesurer jusqu'à 7 cm de long, ce qui en fait l'un des plus grands orthoptères en [[Europe]].
 
 En 1987, la [[Courtilière commune]] a été choisie pour représenter les dangers de l'introduction d'espèces invasives dans certaines régions agricoles italiennes.
-
-###### Archives questions
-
-Quel insecte, connu pour ses longs tunnels souterrains, a inspiré le personnage de [[Jiminy Cricket]] dans le film [[Pinocchio]] de [[1940]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel animal, surnommé "le violon" en [[Provence]] en raison de ses stridulations, est en réalité un insecte fouisseur ? <!-- cm003 remplacée 2026-11-23 -->

@@ -43,9 +43,3 @@ Le récit suit la vie et les relations tumultueuses d'[[Elizabeth Bennet]], une 
 Un fait étonnant méconnu est que ce roman n'est pas le premier titre que [[Jane Austen]] avait choisi ; il s'intitulait à l'origine "First Impressions", et il a fallu près de 16 ans avant qu'il ne soit finalement publié sous le titre que nous connaissons aujourd'hui. 
 
 À ce jour, [[Orgueil et préjugés]] est considéré comme l'un des romans les plus vendus de tous les temps, ayant franchi le cap des 20 millions d'exemplaires.
-
-###### Archives questions
-
-Quel livre explore les thèmes des classes sociales et du mariage en [[Angleterre]] à la fin du [[XVIIIe siècle]], et est souvent considéré comme l'œuvre la plus célèbre de [[Jane Austen]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel roman, célèbre pour la première phrase iconique sur les hommes célibataires fortunés, a été adapté plusieurs fois au cinéma et à la télévision depuis sa parution initiale en 1813 ? <!-- cm003 archivée 2026-11-23 -->

@@ -22,6 +22,7 @@ questions:
  - Quel inventeur français du XVIIIe siècle est célèbre pour avoir créé 3 automates, dont le Joueur de flûte traversière et le Joueur de tambourin?
 culture_g_score: 60
 culture_g_justification: "Vaucanson fournit des questions mémorables sur les automates, l’invention et l’histoire technique française, sans être une figure majeure mondiale."
+revue_claude: 2026-12-27
 ---
 ![Image de Jacques de Vaucanson](https://upload.wikimedia.org/wikipedia/commons/4/44/Jacques_de_Vaucanson_rectangular.jpg)
 
@@ -30,8 +31,6 @@ culture_g_justification: "Vaucanson fournit des questions mémorables sur les au
 Quel scientifique français a inventé en [[1737]] le premier automate capable de jouer de la flûte traversière avec des doigts artificiels ? <!-- score: 3 -->
 
 Quel ingénieur est célèbre pour avoir conçu en [[1739]] un canard automate capable d'imiter la digestion humaine ?
-
-Quel inventeur a créé pour [[Louis XV]] en [[1741]] un métier à tisser semi-automatique, préfigurant les innovations de l'ère industrielle ?
 
 ###### Description
 

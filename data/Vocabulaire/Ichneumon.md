@@ -14,17 +14,16 @@ indice_5 :
   - Espèces nombreuses
 indice_6 : 
   - Insectes parasitoïdes
+revue_claude: 2026-12-27
 ---
 
 ![Image de Ichneumon](https://upload.wikimedia.org/wikipedia/commons/5/5e/Ichneumon_suspiciosus._-_Flickr_-_gailhampshire.jpg)
 
 ###### Questions
 
-Quel est le nom du serpent égyptien qui, selon les anciens [[Égyptiens]], était capable de tuer des [[crocodiles]] en crevant leur ventre?
+Quel nom donnait-on à la mangouste d'Égypte, qui passait chez les Anciens pour tuer les crocodiles en entrant dans leur ventre ?
 
 Quel nom donne-t-on à la guêpe parasite souvent utilisée dans la lutte biologique pour contrôler des populations de nuisibles agricoles?
-
-Comment appelle-t-on une créature de la mythologie égyptienne, souvent associée à [[Horus]], pour sa capacité à vaincre des prédateurs aquatiques dans les légendes?
 
 ###### Description
 

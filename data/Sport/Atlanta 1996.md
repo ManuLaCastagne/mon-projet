@@ -21,14 +21,15 @@ indice_6:
   - première apparition du beach-volley
 culture_g_score: 60
 culture_g_justification: "Jeux d’Atlanta associés à plusieurs faits mémorables, mais leur rendement reste limité à l’histoire olympique récente."
+revue_claude: 2026-12-27
 ---
 ![Image de Atlanta 1996](https://upload.wikimedia.org/wikipedia/commons/e/ea/Tito_Puentes_band_at_the_1996_Olympics_Atlanta_GA_by_Don_Ramey_Logan.jpg)
 
 ###### Questions
 
-Quel événement a marqué l'introduction officielle du beach-volley comme discipline olympique lors des [[Jeux olympiques d'été]] ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] le beach-volley, le softball et le VTT entrent-ils au programme ?
 
-Lors de quel événement le nageur américain [[Michael Johnson]] a-t-il établi un record pour le 200 mètres et 400 mètres sprint en moins de 20 secondes et 43,18 secondes respectivement ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] [[Michael Johnson]], [[Carl Lewis]] et Marie-José Pérec comptent-ils parmi les héros ?
 
 Pendant quels [[Jeux Olympiques]] une bombe a-t-elle explosé dans le [[Parc du Centenaire]], entraînant une augmentation immédiate des mesures de sécurité ?
 

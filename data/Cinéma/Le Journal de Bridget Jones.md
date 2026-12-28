@@ -22,12 +22,14 @@ indice_6 :
   - années 2000
 questions:
  - En 2001, dans quelle comédie romantique tirée d'un roman d'Helen Fielding Renée Zellweger incarne-t-elle une célibataire qui tombe amoureuse?
+pays:
+  - "Royaume-Uni"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Comédie romantique emblématique reliant littérature, cinéma britannique, culture populaire et plusieurs acteurs très connus."
 revue_claude: 2026-12-03
 ---
-![Image de Le Journal de Bridget Jones](https://upload.wikimedia.org/wikipedia/commons/5/5c/The_Art_journal_%28IA_artjournal6719unse%29.pdf)
-
+![[Pasted image 20261228160200.png]]
 ###### Questions
 
 Quel film britannique, sorti en 2001, raconte les péripéties amoureuses et professionnelles d'une trentenaire londonienne et est basé sur un roman de [[Helen Fielding]] ?
@@ -38,4 +40,10 @@ Dans quel film peut-on retrouver les personnages de [[Mark Darcy]] et [[Daniel C
 
 ###### Description
 
-[[Le Journal de Bridget Jones]] est une comédie romantique britannique sortie en 2001, basée sur le roman éponyme de [[Helen Fielding]] publié en 1996. Le film met en scène [[Renée Zellweger]] dans le rôle de [[Bridget Jones]], une trentenaire londonienne aux prises avec ses insécurités et sa quête d'amour. Aux côtés de Zellweger, [[Colin Firth]] incarne le séduisant [[Mark Darcy]], tandis que [[Hugh Grant]] joue le charmant mais peu fiable [[Daniel Cleaver]]. Réalisé par [[Sharon Maguire]], le film a reçu une nomination aux Oscars pour la performance de Zellweger, renforçant son statut de classique du genre des années 2000.
+[[Le Journal de Bridget Jones]] est une comédie romantique britannique sortie en 2001, basée sur le roman éponyme de [[Helen Fielding]] publié en 1996. 
+
+Le film met en scène [[Renée Zellweger]] dans le rôle de [[Bridget Jones]], une trentenaire londonienne aux prises avec ses insécurités et sa quête d'amour. 
+
+Aux côtés de Zellweger, [[Colin Firth]] incarne le séduisant [[Mark Darcy]], tandis que [[Hugh Grant]] joue le charmant mais peu fiable [[Daniel Cleaver]]. 
+
+Réalisé par [[Sharon Maguire]], le film a reçu une nomination aux Oscars pour la performance de Zellweger, renforçant son statut de classique du genre des années 2000.

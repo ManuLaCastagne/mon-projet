@@ -45,11 +45,3 @@ Ce personnage emblématique est une jeune détective amateur, célèbre pour sa 
 Un fait étonnant concernant [[Alice Roy]] est que dès les années 1940, ses aventures étaient si populaires qu'elles ont même été adaptées en films et en une série télévisée, ce qui en fait l'un des premiers personnages littéraires féminins à être représenté à l'écran. 
 
 En 1979, la série littéraire franchit la barre des 100 exemplaires publiés, consolidant encore plus son statut de phénomène culturel et établissant un record pour une série de livres à destination de la jeunesse.
-
-###### Archives questions
-
-Quel personnage littéraire a été traduit et popularisé en France sous le nom d'[[Alice Roy]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel personnage de [[littérature jeunesse]] féminin, créé par [[Edward Stratemeyer]] en 1930, est également connu sous le nom de [[Nancy Drew]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel détective amateur a fait ses débuts littéraires dans le livre "[[Le Secret du vieux clocheton]]" publié en 1930 ? <!-- cm003 remplacée 2026-11-23 -->

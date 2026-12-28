@@ -37,7 +37,3 @@ Quel observatoire spatial a photographié les « [[Piliers de la Création]] » 
 Le [[Télescope Hubble]], lancé en 1990, est un observatoire spatial qui orbite autour de la Terre et a révolutionné notre compréhension de l'univers. Il a été nommé en l'honneur de l'astronome [[Edwin Hubble]], dont les recherches ont été centrales à l'expansion de notre compréhension cosmologique. Fait étonnant : en 1995, le [[Télescope Hubble]] a capturé l'image légendaire du champ profond de Hubble, une photographie de milliers de galaxies dans une petite région de l'espace, montrant des objets vieux de plusieurs milliards d'années.
 
 Originaire de [[Greenbelt]], dans le [[Maryland]], le [[Goddard Space Flight Center]] est le centre de contrôle principal du télescope.
-
-###### Archives questions
-
-Quel télescope spatial a capturé des images iconiques telles que les [[Piliers de la Création]] dans la [[nébuleuse de l'Aigle]] ? <!-- cm003 remplacée 2026-11-23 -->

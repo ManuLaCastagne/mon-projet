@@ -22,6 +22,11 @@ indice_6 :
   - Camille Claudel 1915
 questions:
  - En 1997, quelle comédienne française a reçu l'Oscar de la meilleure actrice dans un second rôle pour son interprétation dans "Le patient anglais"?
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Juliette Binoche relie cinéma français et international, avec des récompenses majeures et de nombreux films susceptibles d'être interrogés."
 revue_claude: 2026-11-23
@@ -39,9 +44,3 @@ Quelle actrice reçoit le prix d'interprétation féminine à Cannes en 2010 pou
 ###### Description
 
 [[Juliette Binoche]] est une actrice française de renom qui a connu une carrière internationale florissante. Elle a remporté l'Oscar de la meilleure actrice dans un second rôle pour son interprétation dans [[Le Patient anglais]] en 1997. Binoche a également été saluée pour son rôle dans le film [[Trois couleurs : Bleu]] de [[Krzysztof Kieślowski]], sorti en 1993, où elle incarne une femme en deuil cherchant à se reconstruire. En 2010, elle reçoit le prix d'interprétation féminine au [[Festival de Cannes]] pour son rôle dans [[Copie conforme]], réalisé par [[Abbas Kiarostami]].
-
-###### Archives questions
-
-En quelle année [[Juliette Binoche]] a-t-elle remporté le prix d'interprétation féminine au Festival de Cannes pour le film [[Copie conforme (film)]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle actrice française a refusé de tourner pour [[Steven Spielberg]] dans les années 1990, préférant s'engager sur une pièce de théâtre à Paris ? <!-- cm003 remplacée 2026-11-23 -->

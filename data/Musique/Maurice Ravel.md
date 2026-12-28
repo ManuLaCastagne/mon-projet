@@ -22,6 +22,12 @@ indice_6 :
   - Pavane pour une infante défunte
 questions:
  - En 1930, quel compositeur français achève le "Concerto pour la main gauche", commandé par un pianiste invalide de guerre?
+nationalite:
+  - "France"
+metier:
+  - "compositeur"
+  - "pianiste"
+identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Compositeur français incontournable, associé au Boléro, à l’orchestration, à la musique classique et à plusieurs repères biographiques."
 revue_claude: 2026-12-19
@@ -45,11 +51,3 @@ Bien qu'il soit principalement connu pour le célèbre [[Boléro]], créé en 19
 Ravel a composé un total de 86 œuvres, intégrant une multitude de genres musicaux allant du ballet à la musique de chambre, renforçant ainsi sa réputation d'innovateur aux multiples talents. 
 
 En 1932, Maurice Ravel, après un accident de voiture, commence à souffrir de troubles neurologiques qui affecteront son écriture musicale jusqu'à sa mort en 1937.
-
-###### Archives questions
-
-Quel célèbre compositeur français, né en 1875, est connu pour avoir composé le fameux [[Boléro]] en 1928 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel musicien franco-suisse a perdu au championnat de [[Boxe française]] en 1895, un fait surprenant pour un compositeur classique ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel compositeur a décliné la [[Légion d'honneur]] en 1920, alors qu'il était déjà un artiste renommé ? <!-- cm003 remplacée 2026-11-23 -->

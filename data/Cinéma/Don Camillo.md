@@ -39,9 +39,3 @@ Quel curé de [[Brescello]] parle chaque jour au Christ, qui lui répond depuis 
 ###### Description
 
 Le personnage de [[Don Camillo]], protagoniste central de la série de films, a été incarné par l'acteur [[Fernandel]] dans une adaptation cinématographique des années 1950. Le premier film, intitulé "Le Petit Monde de Don Camillo", est sorti en 1952 et fut réalisé par [[Julien Duvivier]]. L'histoire se déroule dans un village fictif de l'Italie, où Don Camillo, un prêtre au caractère bien trempé, entre fréquemment en conflit avec le maire communiste, [[Peppone]], joué par [[Gino Cervi]]. Ce film a connu un succès retentissant et a donné lieu à plusieurs suites, consolidant ainsi le tandem [[Fernandel]]-[[Cervi]] dans l'univers du cinéma humoristique européen.
-
-###### Archives questions
-
-Dans quel film sorti en 1952, ce personnage interprété par [[Fernandel]] devient-il célèbre pour ses interactions humoristiques avec [[Peppone]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel rôle le personnage s'adresse-t-il à un Christ en croix dans l'adaptation cinématographique sortie en 1952, se déroulant dans le village fictif de [[Brescello]] ? <!-- cm003 remplacée 2026-11-23 -->

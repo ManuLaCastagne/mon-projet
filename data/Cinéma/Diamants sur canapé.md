@@ -22,6 +22,11 @@ indice_6 :
   - Henry Mancini
 questions:
  - Dans quel film, sorti en France en 1962, Audrey Hepburn regarde-t-elle avec envie les vitrines du joaillier Tiffany's?
+realisateur:
+  - "[[Blake Edwards]]"
+pays:
+  - "États-Unis"
+identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Classique mondial immédiatement associé à Audrey Hepburn, Moon River, Tiffany's, Truman Capote et de nombreuses scènes cultes."
 revue_claude: 2026-12-14
@@ -40,7 +45,3 @@ Dans quel long métrage une scène célèbre montre-t-elle [[Audrey Hepburn]] ma
 ###### Description
 
 [[Diamants sur canapé]], ou [[Breakfast at Tiffany’s]] en anglais, est un film iconique sorti en 1961, réalisé par [[Blake Edwards]]. Ce long métrage est une adaptation de la nouvelle éponyme de [[Truman Capote]], publiée en 1958. L’histoire met en scène la charmante [[Holly Golightly]], incarnée par [[Audrey Hepburn]], une jeune femme mondaine vivant à New York et fascinée par le luxe, notamment les vitrines de la joaillerie [[Tiffany & Co.]]. Le film a non seulement renforcé le statut d’[[Audrey Hepburn]] en tant que légende du cinéma, mais a également marqué la culture populaire, notamment grâce à sa célèbre chanson "Moon River", composée par [[Henry Mancini]].
-
-###### Archives questions
-
-Dans quelle oeuvre cinématographique peut-on entendre la célèbre chanson "[[Moon River]]", interprétée par [[Audrey Hepburn]] elle-même ? <!-- score: 5 --> <!-- cm003 remplacée 2026-11-23 -->

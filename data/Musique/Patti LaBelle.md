@@ -22,6 +22,11 @@ indice_6 :
   - inspiratrice de nombreux artistes contemporains
 questions:
  - En 1975, dans le tube "Lady Marmelade", quelle chanteuse américaine pose cette question  "Voulez-vous..."
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Grande voix de la soul et du R&B, rendue particulièrement mémorable par Labelle et « Lady Marmalade »."
 revue_claude: 2026-12-04
@@ -45,7 +50,3 @@ Elle est largement reconnue pour sa voix puissante et émotionnelle, et l'un de 
 Un fait étonnant sur [[Patti LaBelle]] est qu'en plus de son incroyable carrière musicale, elle a été l'une des premières chanteuses afro-américaines à posséder une ligne alimentaire à succès, "Patti's Good Life", qui a captivé le public en 1999 avec ses tartes « sweet potato pie » devenues si populaires qu'elles ont déclenché une frénésie d'achat lors des fêtes de fin d'année 2015. 
 
 Bien que ses contributions à la musique et à la télévision lui aient valu de nombreux prix, y compris des Grammy Awards, son impact va bien au-delà de la scène, en faisant d'elle une icône culturelle à part entière.
-
-###### Archives questions
-
-Quelle chanteuse a été nominée pour un [[Grammy Award]] en 1986 pour la chanson "[[Stir It Up]]", issue de la bande originale du film "[[Beverly Hills Cop]]" ? <!-- cm003 remplacée 2026-11-23 -->

@@ -44,9 +44,3 @@ Il est bordé par la [[Mer Rouge]] à l'est, offrant ainsi un accès maritime st
 Un fait étonnant est que le [[Soudan]] abrite plus de pyramides que l'[[Égypte]], avec environ 255 pyramides de l'ancienne civilisation nubienne, principalement situées à [[Mérote]].  
 
 En 2011, après des années de conflit civil, le [[Soudan]] a été divisé, donnant naissance à un nouveau pays, le [[Soudan du Sud]], qui a remporté son indépendance le 9 juillet de cette année-là.
-
-###### Archives questions
-
-Quel État d'[[Afrique]] abrite le [[Nubian Desert]], connu pour ses importantes découvertes archéologiques datant de l'époque de la civilisation de [[Kerma]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle est la nation qui possédait le plus grand nombre de pyramides au monde jusqu'à ce qu'elles soient surpassées par les découvertes en [[Égypte]] ? <!-- cm003 remplacée 2026-11-23 -->

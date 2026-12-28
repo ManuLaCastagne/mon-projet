@@ -1,0 +1,107 @@
+---
+tiroir: oui
+statut: a_verifier
+source: entetes
+creation: cm100
+date: 2026-12-26
+---
+
+- [[Aigrette]]
+- [[Albatros]]
+- [[Alouette]]
+- [[Ara]]
+- [[Araponga blanc]]
+- [[Archéoptéryx]]
+- [[Autour]]
+- [[Autruche]]
+- [[Avocette]]
+- [[Balbuzard]]
+- [[Bécasse]]
+- [[Buse]]
+- [[Cacatoès]]
+- [[Cagou]]
+- [[Calao]]
+- [[Casoar]]
+- [[Chardonneret]]
+- [[Chouette]]
+- [[Cigogne]]
+- [[Condor]]
+- [[Corbeau]]
+- [[Cormoran]]
+- [[Corneille]]
+- [[Coucou]]
+- [[Courlis]]
+- [[Crécerelle]]
+- [[Cygne]]
+- [[Diamant mandarin]]
+- [[Dodo]]
+- [[Épervier]]
+- [[Faisan]]
+- [[Faucon]]
+- [[Fauvette]]
+- [[Flamant rose]]
+- [[Fou]]
+- [[Foulque]]
+- [[Geai]]
+- [[Gélinotte]]
+- [[Gerfaut]]
+- [[Goéland]]
+- [[Grive]]
+- [[Guillemot]]
+- [[Gypaète]]
+- [[Harfang]]
+- [[Harpie]]
+- [[Héron]]
+- [[Hibou grand-duc]]
+- [[Hirondelle]]
+- [[Lagopède]]
+- [[Lori]]
+- [[Loriot]]
+- [[Macareux]]
+- [[Mainate]]
+- [[Manchot]]
+- [[Martin-pêcheur]]
+- [[Martinet]]
+- [[Merle]]
+- [[Mésange]]
+- [[Milan (oiseau)]]
+- [[Moineau]]
+- [[Mouette]]
+- [[Oie cendrée]]
+- [[Oiseau-lyre]]
+- [[Orfraie]]
+- [[Ortolan]]
+- [[Palombe]]
+- [[Paon]]
+- [[Paradisier]]
+- [[Pélican]]
+- [[Perdrix]]
+- [[Perruche]]
+- [[Pétrel]]
+- [[Pigeon ramier]]
+- [[Pintade]]
+- [[Pique-bœuf]]
+- [[Pivert]]
+- [[Roitelet]]
+- [[Rossignol]]
+- [[Rouge-gorge]]
+- [[Serpentaire]]
+- [[Sterne]]
+- [[Tisserin]]
+- [[Toucan]]
+- [[Troglodyte]]
+- [[Vautour]]
+- [[Verdier]]
+
+###### Écartés
+
+- [[Aquilin]] <!-- cm100 écarté 2026-12-26 : adjectif (nez, bec aquilin) -->
+- [[Autruchon]] <!-- cm100 écarté 2026-12-26 : vocabulaire : petit de l'autruche -->
+- [[Chants]] <!-- cm100 écarté 2026-12-26 : notion -->
+- [[Chicoter]] <!-- cm100 écarté 2026-12-26 : verbe (cri de la souris) -->
+- [[Crochets]] <!-- cm100 écarté 2026-12-26 : partie du corps -->
+- [[Duvet]] <!-- cm100 écarté 2026-12-26 : plumage (matériau), pas un oiseau -->
+- [[Jabot]] <!-- cm100 écarté 2026-12-26 : partie du corps -->
+- [[Ovipare]] <!-- cm100 écarté 2026-12-26 : adjectif -->
+- [[Poussin]] <!-- cm100 écarté 2026-12-26 : vocabulaire : petit de la poule -->
+- [[Rectrices]] <!-- cm100 écarté 2026-12-26 : plumes de la queue -->

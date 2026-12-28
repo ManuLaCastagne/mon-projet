@@ -20,6 +20,11 @@ indice_5:
   - faune mythologique
 indice_6:
   - Ofelia
+realisateur:
+  - "[[Guillermo del Toro]]"
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: Œuvre majeure de Guillermo del Toro, à la croisée du fantastique, de l’histoire espagnole, des Oscars et du cinéma mondial.
 revue_claude: 2026-12-15
@@ -37,7 +42,3 @@ Dans quel film la jeune Ofelia, passionnée de contes de fées, est-elle désign
 ###### Description
 
 [[Le Labyrinthe de Pan]] est un film fantastique réalisé par [[Guillermo del Toro]] et sorti en 2006. L'histoire se déroule en [[Espagne]] en 1944, cinq ans après la fin de la [[Guerre civile espagnole]], et suit une jeune fille nommée [[Ofelia]] qui découvre un mystérieux labyrinthe gardé par une créature étrange appelée [[Pan]]. Le film a été acclamé pour sa narration riche et ses effets visuels époustouflants, remportant trois Oscars en 2007 pour la meilleure direction artistique, la meilleure photographie et le meilleur maquillage. [[Le Labyrinthe de Pan]] allie l'horreur à un conte de fées sombre, reflétant les thèmes chers au réalisateur [[Guillermo del Toro]], tels que l'innocence face à la brutalité et le pouvoir de l'imaginaire.
-
-###### Archives questions
-
-Quel film utilise le personnage de [[Ofelia]], une jeune fille, pour naviguer entre la réalité cruelle de l'après-guerre d'Espagne et un monde souterrain magique et dangereux gouverné par [[un faune]] mystérieux ? <!-- cm003 remplacée 2026-11-23 -->

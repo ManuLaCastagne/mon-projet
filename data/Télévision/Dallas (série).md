@@ -44,9 +44,3 @@ Elle est célèbre pour ses intrigues autour des familles [[Ewing]] et [[Barnes]
 Un fait étonnant concernant « Dallas » est que l'épisode "Who Shot [[J.R.]]?", diffusé en [[1980]], a été regardé par près de 83 millions de téléspectateurs américains, ce qui en fait l'un des épisodes les plus regardés de l'histoire de la télévision américaine. 
 
 La série a connu une résurgence avec une suite diffusée de [[2012]] à [[2014]], rassemblant une nouvelle génération autour du succès original.
-
-###### Archives questions
-
-Quel programme a eu un final d'épisode, diffusé en [[1991]], qui a rassemblé plus de [[33,6 millions]] de téléspectateurs devant leur écran aux [[États-Unis]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle série a été rediffusée dans plus de [[90]] pays, atteignant un pic de popularité mondiale dans les années [[1980]] ? <!-- cm003 remplacée 2026-11-23 -->

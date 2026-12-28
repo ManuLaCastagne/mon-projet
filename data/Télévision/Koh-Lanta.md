@@ -19,6 +19,9 @@ indice_5 :
   - feu
 indice_6 : 
   - élimination
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Marronnier majeur de la télévision française, identifiable par Denis Brogniart, les poteaux, les équipes et les nombreuses saisons."
 revue_claude: 2026-12-10

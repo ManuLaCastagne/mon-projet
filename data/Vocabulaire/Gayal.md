@@ -14,6 +14,7 @@ indice_5 :
   - Jangle
 indice_6 : 
   - Ruminant
+revue_claude: 2026-12-27
 ---
 
 ![Image de Gayal](https://upload.wikimedia.org/wikipedia/commons/1/1e/B4_darjeling_para-5.jpg)
@@ -21,10 +22,6 @@ indice_6 :
 ###### Questions
 
 Quel animal domestiqué, originaire de l’[[Inde]] et l’[[Asie du Sud-Est]], est proche parent du [[gaur]] et est reconnu pour sa force et sa résistance ?
-
-Quel bovin, sein d’un groupe dont le [[banteng]] fait aussi partie, est élevé essentiellement dans des régions forestières pour sa fourrure et sa viande de qualité ?
-
-Comment nomme-t-on le bétail, apparenté au [[buffle d'Asie]], qui est souvent utilisé dans l’agriculture locale pour ses capacités de travail ?
 
 ###### Description
 

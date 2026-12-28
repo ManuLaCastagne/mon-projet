@@ -43,11 +43,3 @@ Ce chef-d'œuvre littéraire a été conçu pour offrir une vision épique de l�
 Un fait étonnant est que [[Victor Hugo]] considérait ce livre comme l'œuvre maîtresse de sa carrière littéraire, allant jusqu'à déclarer qu'il s'agissait de "la Bible des temps modernes". 
 
 Le recueil ajoute au style innovant de [[Victor Hugo]], qui avait pour ambition de raconter l'Histoire du monde à travers des récits conçus comme une suite de fresques poétiques et dramatiques.
-
-###### Archives questions
-
-Quel chef-d'œuvre littéraire de [[Victor Hugo]], publié initialement en 1859, est réputé pour illustrer le passage du temps et de l'humanité à travers de nombreux poèmes allant de l'Antiquité à un avenir idéalisé ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quelle œuvre posthume publiée en 1883 [[Victor Hugo]] retrace-t-il l'évolution de l'humanité à travers des poèmes épiques ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel recueil de poèmes écrit par [[Victor Hugo]] entre 1859 et 1883 se divise en trois séries et explore des thèmes tels que le progrès et la civilisation ? <!-- cm003 remplacée 2026-11-23 -->

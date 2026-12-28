@@ -2,5 +2,7 @@
 tags:
   - Grèce
 ---
-Question : Quel terme, issu du grec signifiant peau préparée à [[Pergame]], désigne une peau d'animal...
 
+###### Questions
+
+Quel terme, issu du grec et rappelant la ville de [[Pergame]], désigne une peau d'animal préparée pour l'écriture ?

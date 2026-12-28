@@ -18,8 +18,14 @@ indice_5 :
   - Sugar Ray Robinson
 indice_6 : 
   - Martin Scorsese
+nationalite:
+  - "États-Unis"
+metier:
+  - "boxeur"
+identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Boxeur historique rendu très célèbre par Raging Bull, permettant des questions sur la boxe, le cinéma et la biographie."
+revue_claude: 2026-12-27
 ---
 ![Image de Jake LaMotta](https://upload.wikimedia.org/wikipedia/commons/7/78/Jake_LaMotta_signed_photo_postcard_1952.JPG)
 
@@ -28,8 +34,6 @@ culture_g_justification: "Boxeur historique rendu très célèbre par Raging Bul
 Quel boxeur, dont la vie a inspiré le film « [[Raging Bull]] » de 1980 réalisé par [[Martin Scorsese]], est né en [[1922]] et décédé en [[2017]] ?
 
 Quel boxeur américain a remporté le titre mondial des poids moyens en [[1949]] et est célèbre pour son style agressif et sa capacité à encaisser des coups ?
-
-Quel athlète controversé a été immortalisé dans la culture populaire en étant interprété par [[Robert De Niro]] dans un film biographique ?
 
 ###### Description
 

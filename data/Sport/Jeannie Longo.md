@@ -20,18 +20,20 @@ indice_6 :
   - 59 fois championne de France
 questions:
  - En 2011, quelle cycliste remporte à 52 ans son 11e titre de championne de France du contre-la-montre ?
+nationalite:
+  - "France"
+identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Longévité, nombreux titres mondiaux et records font de Jeannie Longo une référence très rentable du sport français."
+revue_claude: 2026-12-26
 ---
 ![Image de Jeannie Longo](https://upload.wikimedia.org/wikipedia/commons/5/58/Jeannie_Longo_CN2011.JPG)
 
 ###### Questions
 
-[[Quelle]] [[cycliste]] française a remporté un total de 25 championnats du monde et 59 titres nationaux entre 1979 et 2009 ? 
+Quelle athlète bat le record de l'heure sur piste en [[1996]] ?
 
-[[Quelle]] athlète a battu le record mondial de l'heure en [[cyclisme]] sur [[piste]] en [[1996]], une performance qui a tenu jusqu'en [[2000]] ? 
-
-[[Quelle championne]] a participé à plusieurs reprises aux [[Jeux Olympiques]], gagnant une médaille d'or aux [[Jeux olympiques d'été]] de [[1996]] à [[Atlanta]] ?
+Quelle cycliste française remporte la course en ligne sur route aux [[Jeux olympiques d'été de 1996]] à [[Atlanta]] ?
 
 ###### Description
 

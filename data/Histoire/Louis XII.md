@@ -7,31 +7,36 @@ tags:
 debut: 1462
 fin: 1515
 indice_1 : 
-  - Roi de France
-indice_2 : 
-  - père de Claude de France
-indice_3 : 
-  - époux de Jeanne de France
-indice_4 : 
   - Maison de Valois
+indice_2 : 
+  - époux de Jeanne de France
+indice_3 : 
+  - père de Claude de France
+indice_4 : 
+  - succède à Charles VIII
 indice_5 : 
   - surnommé le Père du peuple
 indice_6 : 
-  - succède à Charles VIII
+  - Roi de France
 questions:
  - En 1498, quel roi de France est sacré dans la cathédrale de Reims ?
+nationalite:
+  - "France"
+metier:
+  - "souverain"
+identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Louis XII permet d’aborder les guerres d’Italie, Anne de Bretagne, la Bretagne et la monarchie française de la Renaissance."
+revue_claude: 2026-12-27
 ---
-![Image de Louis XII](https://upload.wikimedia.org/wikipedia/commons/d/db/Voyage_G%C3%AAnes_Marot_Louis_XII.jpg)
+![Image de Louis XII](https://upload.wikimedia.org/wikipedia/commons/1/13/Louis-xii-roi-de-france.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/db/Voyage_G%C3%AAnes_Marot_Louis_XII.jpg -->
 
 ###### Questions
 
 Quel roi de France, connu sous le surnom de [[Père du Peuple]], accéda au trône en [[1498]] à l'âge de 36 ans ?
 
 Quel souverain français épousa [[Anne de Bretagne]], réalisant un mariage en [[1499]] pour renforcer l'unité entre la France et la [[Bretagne]] ?
-
-Quel monarque mit en place en [[1512]] le [[Gouvernement de la Bretagne]] pour centraliser la gestion des terres bretonnes ?
 
 ###### Description
 

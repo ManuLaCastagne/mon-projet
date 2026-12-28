@@ -20,20 +20,25 @@ indice_5:
   - L'Étudiante
 indice_6:
   - Braveheart
+nationalite:
+  - "France"
+metier:
+  - "actrice"
+  - "réalisatrice"
+identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Actrice française très populaire, liée à La Boum, au cinéma international et à James Bond, avec plusieurs angles immédiatement utiles."
+revue_claude: 2026-12-27
 ---
 ![Image de Sophie Marceau](https://upload.wikimedia.org/wikipedia/commons/9/96/Sophie_Marceau_avp_2013_3.jpg)
 
 ###### Questions
 
-En 1980, quelle élève, fréquentant le collège Curie de [[Gentilly]], a été choisie pour tourner dans le film "La Boum"?
-
 Qui joue le rôle de [[Elektra King]] dans le [[James Bond]] de 1999 ?
 
 Qui a incarné la princesse Isabelle dans [[Braveheart]] ?
 
-Qui a remporté le César du [[meilleur espoir féminin]] pour son rôle dans [[La Boum 2]] à l'âge de 16 ans en 1982 ? <!-- score: 8 -->
+Quelle actrice a reçu le César du meilleur espoir féminin en 1983, à seize ans, pour « La Boum 2 » ?
 
 ###### Description
 

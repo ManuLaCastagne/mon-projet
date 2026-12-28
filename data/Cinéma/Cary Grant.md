@@ -20,11 +20,18 @@ indice_5:
   - Oscar d'honneur en 1970
 indice_6:
   - mort en 1986 à Davenport
+nationalite:
+  - "États-Unis"
+  - "Royaume-Uni"
+metier:
+  - "acteur"
+identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure universelle du cinéma hollywoodien, particulièrement rentable grâce à Hitchcock, aux comédies romantiques, aux films d’aventure et à son identité de star."
 creation: cm033
-revue_claude: 2026-12-22
+revue_claude: 2026-12-23
 ---
+![Image de Cary Grant](https://upload.wikimedia.org/wikipedia/commons/5/5b/Cary_Grant%2C_1932.jpg)
 
 ###### Questions
 

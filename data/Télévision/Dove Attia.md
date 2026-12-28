@@ -20,6 +20,12 @@ indice_6 :
   - célèbre pour sa phrase Je ne suis pas convaincu
 questions:
  - Quel producteur de comédies musicales, ancien membre du jury de l'émission "Nouvelle star", a également fait Polytechnique?
+nationalite:
+  - "Tunisie"
+  - "France"
+metier:
+  - "producteur"
+identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Producteur associé à plusieurs comédies musicales et à Nouvelle Star, mais restant une personnalité relativement spécialisée."
 revue_claude: 2026-12-22
@@ -43,9 +49,3 @@ Avant sa carrière dans le spectacle, il a obtenu un diplôme d'ingénieur de l'
 Un fait étonnant est qu'il a également été professeur de mathématiques au prestigieux [[Lycée Louis-le-Grand]] à [[Paris]], où il enseignait avant de se tourner vers l'industrie du divertissement.
 
 Son succès en tant que producteur est indéniable, notamment avec des spectacles comme "Les Dix Commandements" et "Le Roi Soleil", qui ont connu un immense succès, confirmant sa capacité à transformer ses rêves en réalités scéniques depuis le début des années 2000.
-
-###### Archives questions
-
-Quel ancien professeur d'économie a collaboré avec [[Albert Cohen]] pour créer la comédie musicale [[Les Dix Commandements]] en [[2000]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Qui a produit la comédie musicale à succès [[Le Roi Soleil]], qui a été jouée pour la première fois en [[2005]] ? <!-- cm003 remplacée 2026-11-23 -->

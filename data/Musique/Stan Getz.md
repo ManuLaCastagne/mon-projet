@@ -22,6 +22,11 @@ indice_6 :
   - Grammy Awards
 questions:
  - Quel saxophoniste ténor surnommé the Sound...
+nationalite:
+  - "États-Unis"
+metier:
+  - "saxophoniste"
+identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Grand saxophoniste de jazz, particulièrement rentable grâce à Getz/Gilberto, à la bossa nova et à l’histoire du jazz américain."
 revue_claude: 2026-11-25
@@ -45,11 +50,3 @@ Le saxophoniste américain [[Stan Getz]], né en 1927, est réputé pour son jeu
 Un fait étonnant concernant [[Stan Getz]] est son inscription au prestigieux Juilliard School, à seulement 16 ans, bien que contre son gré, avant de quitter rapidement pour se consacrer à sa carrière musicale. 
 
 Ses collaborations avec d'autres artistes de renom, tels que [[Charlie Byrd]], ont permis d'introduire la bossa nova aux États-Unis dans les années 1960, consolidant ainsi son influence sur la scène musicale internationale.
-
-###### Archives questions
-
-Dans quel album de musique, co-enregistré avec [[João Gilberto]], [[Stan Getz]] a-t-il remporté le [[Grammy Award]] de l'année 1965 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Avec quel instrument de musique [[Stan Getz]] a-t-il popularisé le genre de la bossa nova aux États-Unis au début des années 1960 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel saxophoniste de jazz américain a enregistré en 1963 l'album à succès intitulé "Getz/Gilberto" avec [[Antônio Carlos Jobim]] au piano ? <!-- cm003 remplacée 2026-11-23 -->

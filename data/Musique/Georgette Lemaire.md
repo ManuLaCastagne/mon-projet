@@ -22,14 +22,20 @@ indice_6 :
   - Vous étiez belle madame
 questions:
  - En 1968, quelle chanteuse interprète le titre "Vous étiez belle, madame", signé par Jean Dellème, JJ Debout et Pascal Sevran ?
+nationalite:
+  - "France"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Chanteuse française relativement secondaire, dont la carrière fournit peu de points d’entrée dans un entraînement généraliste."
+revue_claude: 2026-12-28
 ---
 ![Image de Georgette Lemaire](https://upload.wikimedia.org/wikipedia/commons/0/0f/Georgette_Lemaire%2C_chanteuse_fran%C3%A7aise.jpg)
 
 ###### Questions
 
-Qui a atteint la deuxième place du concours de la [[Chanson de Paris]] avec la chanson "Vous étiez belle madame" ? <!-- score: 5 -->
+Quelle chanteuse passe en 1968 en vedette américaine d'[[Enrico Macias]] à l'[[Olympia (Paris)|Olympia]] ?
 ###### Description
 
 [[Georgette Lemaire]], née en 1943, est une chanteuse française emblématique de la chanson réaliste des années 1960 et 1970. 

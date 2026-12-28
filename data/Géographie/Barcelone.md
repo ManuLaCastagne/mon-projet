@@ -21,8 +21,12 @@ indice_5 :
   - Camp Nou
 indice_6 : 
   - Barceloneta
+pays:
+  - "Espagne"
+identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Grande ville européenne omniprésente grâce à Gaudí, aux Jeux de 1992, à la Catalogne, à l’architecture et au tourisme."
+revue_claude: 2026-12-27
 ---
 ![[Carte_Barcelone.png]]
 
@@ -32,7 +36,7 @@ Quelle ville espagnole a accueilli les [[Jeux olympiques d'été]] en [[1992]] ?
 
 Dans quelle ville catalane peut-on admirer la célèbre [[Sagrada Família]], conçue par [[Antoni Gaudí]] ?
 
-Dans quelle ville l'artère principale est les "[[Ramblas]]" ?
+Dans quelle ville la [[Rambla]] relie-t-elle la [[place de Catalogne]] au vieux port ?
 
 ###### Description
 

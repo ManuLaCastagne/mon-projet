@@ -22,6 +22,11 @@ indice_6 :
   - Disney Channel
 questions:
  - Quelle chanteuse révélée par la série "Hannah Montana" évoque...
+nationalite:
+  - "États-Unis"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Vedette pop connue pour Hannah Montana et plusieurs succès médiatisés, mais dont l’importance culturelle générale reste modérée."
 revue_claude: 2026-12-19
@@ -45,9 +50,3 @@ En tant que chanteuse, elle a sorti plusieurs albums à succès, dont "Bangerz" 
 Fait peu connu, Miley Cyrus est devenue la première artiste à avoir à la fois 3 albums vendus à plus d'un million d'exemplaires chacun, avant l'âge de 21 ans. 
 
 Par ailleurs, elle est la fille du célèbre chanteur de musique country [[Billy Ray Cyrus]], ce qui a également contribué à ses débuts précoces dans le monde du spectacle.
-
-###### Archives questions
-
-Quel(le) chanteur(se), connu(e) sous le nom de naissance [[Destiny Hope Cyrus]], a lancé sa carrière avec la série télévisée [[Hannah Montana]] sur [[Disney Channel]] en 2006 ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel(le) artiste a choqué le public lors de la cérémonie des [[MTV Video Music Awards]] en 2013 avec sa performance provocante de la chanson "[[We Can't Stop]]" ? <!-- cm003 remplacée 2026-11-23 -->

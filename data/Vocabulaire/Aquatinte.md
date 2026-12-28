@@ -14,6 +14,7 @@ indice_5 :
   - zinc
 indice_6 : 
   - acide nitrique
+revue_claude: 2026-12-27
 ---
 
 ![Image de Aquatinte](https://upload.wikimedia.org/wikipedia/commons/f/f0/Tableau_31_Indians_hunting_the_bison_by_Karl_Bodmer.jpg)

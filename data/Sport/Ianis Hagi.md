@@ -18,6 +18,12 @@ indice_5:
   - Football
 indice_6:
   - Sélection nationale
+nationalite:
+  - "Roumanie"
+  - "Turquie"
+metier:
+  - "footballeur"
+identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Footballeur contemporain encore secondaire dans la culture générale et peu fréquent hors des quiz de football."
 ---

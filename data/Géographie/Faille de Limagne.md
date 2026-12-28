@@ -43,11 +43,3 @@ Quel accident tectonique du [[Puy-de-Dôme]], inscrite au patrimoine mondial en 
 La [[Faille de Limagne]] est une caractéristique géologique remarquable située dans la région du [[Massif central]] en [[France]]. Elle fait partie d'un système complexe de failles qui s'est formé il y a environ 35 millions d'années, pendant la période de l'Oligocène. Un fait étonnant est qu'en 2018, la [[Chaîne des Puys]] et la [[Faille de Limagne]] ont été inscrites au [[Patrimoine mondial de l'UNESCO]], marquant la première inscription d'un site naturel géologique en [[France]].
 
 Leur reconnaissance par l'[[UNESCO]] met en lumière leur importance en tant que témoignage unique de l'histoire interne de la planète.
-
-###### Archives questions
-
-Quel site classé [[Patrimoine naturel]] en 2018 par l'[[UNESCO]] constitue une grande part de l'entité géologique du [[Rift Ouest-européen]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-Dans quel fossé d'effondrement situé en [[Auvergne]] peut-on trouver des formations géologiques datant d'environ 35 millions d'années ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel élément naturel important a été formé par le rift du [[Massif central]] il y a environ 35 millions d'années et se trouve en [[France]] ? <!-- cm003 remplacée 2026-11-23 -->

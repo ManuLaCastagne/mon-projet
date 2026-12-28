@@ -22,6 +22,11 @@ indice_6 :
   - roman historique
 questions:
  - En 2001, pour quel roman se passant en Amérique du Sud, à l'époque de la Renaissance, a permis à Rufin de recevoir le Goncourt en 2001 ?
+auteur:
+  - "[[Jean-Christophe Rufin]]"
+pays:
+  - "France"
+identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Roman récompensé et lié à l’histoire coloniale française, mais encore assez périphérique dans les quiz généralistes."
 revue_claude: 2026-12-05
@@ -45,9 +50,3 @@ Le livre s'inspire de la véritable mission menée par [[Nicolas Durand de Ville
 Un fait étonnant peu connu est que ce roman a reçu le prestigieux prix [[prix Goncourt]] en 2001, faisant de Jean-Christophe Rufin l'un des auteurs les plus rapidement récompensés par ce prix majeur après la publication d'un premier roman. 
 
 Rouge Brésil dépeint non seulement les enjeux politiques et religieux de cette période, mais également les aventures de deux jeunes personnages, [[Just]] et [[Colombe]], envoyés dans cette expédition périlleuse.
-
-###### Archives questions
-
-Quel roman de [[Jean-Christophe Rufin]] publié en 2001 mêle aventures, découvertes et intrigues diplomatiques dans le [[Brésil]] de la [[Renaissance]]? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel livre a remporté le [[Prix Goncourt des lycéens]] en 2001, abordant la tentative française de colonisation du [[Brésil]] à travers les yeux de deux jeunes orphelins? <!-- cm003 remplacée 2026-11-23 -->

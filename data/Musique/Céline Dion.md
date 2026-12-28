@@ -22,18 +22,23 @@ indice_6 :
   - Ziggy
 questions:
  - En 1984, dans sa chanson "Une colombe", quelle star canadienne dit de cet oiseau qu'il "porte son message..."
+nationalite:
+  - "Canada"
+metier:
+  - "chanteuse"
+identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Vedette internationale incontournable, fréquemment interrogée à travers ses chansons, albums, récompenses et performances vocales."
+revue_claude: 2026-12-28
 ---
-
 
 ![Image de Céline Dion](https://upload.wikimedia.org/wikipedia/commons/f/f5/C%C3%A9line_Dion_2012.jpg)
 
 ###### Questions
 
-En 1998, qui avec [[Luc Plamondon]] a donné naissance à la chanson « S'il suffisait d'aimer » qui est devenue un incontournable de son répertoire ? <!-- score: 5 -->
+Quelle chanteuse québécoise interprète « S'il suffisait d'aimer », titre de son album de 1998 écrit par [[Jean-Jacques Goldman]] ?
 
-Qui a sorti un album en 1996 qui contient la ballade à succès « It's All Coming Back to Me Now » et a été produit par [[Jim Steinman]] ? <!-- score: 5 -->
+Quelle chanteuse sort en 1996 l'album « Falling into You », où [[Jim Steinman]] produit sa reprise d'« It's All Coming Back to Me Now » ?
 ###### Description
 
 [[Céline Dion]] est une chanteuse canadienne née en 1968, reconnue internationalement pour sa voix puissante et ses ballades émouvantes. 

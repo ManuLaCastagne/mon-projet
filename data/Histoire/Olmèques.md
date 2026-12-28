@@ -43,11 +43,3 @@ Ils sont surtout renommés pour leurs gigantesques têtes colossales sculptées 
 Un fait étonnant peu connu est que les [[Olmèques]] sont souvent crédités d'avoir inventé le premier système d'écriture de la région, bien avant les [[maya]]s, avec certains glyphes datant d'environ 650 avant notre ère. 
 
 L'influence olmèque s'est étendue bien au-delà de leurs frontières géographiques, influençant des cultures ultérieures comme les [[Zapotèques]] et les [[maya]]s.
-
-###### Archives questions
-
-[[Quelle]] ancienne civilisation mésoaméricaine, ayant existé entre [[1200 av. J.-C.]] et [[400 av. J.-C.]], est célèbre pour ses colossales sculptures de têtes de pierre, représentant probablement des dirigeants ? <!-- score: 4 --> <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quelle]] civilisation est considérée comme la [[culture mère]] de [[Mésoamérique]], ayant influencé les [[Mayas]] et les [[Aztèques]] par ses innovations en matière d'[[architecture]] et de [[sculpture]] ? <!-- cm003 remplacée 2026-11-23 -->
-
-[[Quelle]] société précolombienne a été la première à adopter un système d'écriture en [[Mésoamérique]], dont des exemples ont été découverts sur le [[site archéologique de San Lorenzo]] ? <!-- cm003 remplacée 2026-11-23 -->

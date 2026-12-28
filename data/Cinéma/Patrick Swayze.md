@@ -18,8 +18,15 @@ indice_5 :
   - Jennifer Grey
 indice_6 : 
   - Demi Moore
+nationalite:
+  - "États-Unis"
+metier:
+  - "acteur"
+  - "danseur"
+identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "La notoriété de Dirty Dancing et Ghost en fait une réponse fréquente, avec des liens utiles vers le cinéma populaire, la danse et les années 1980-1990."
+revue_claude: 2026-12-27
 ---
 ![Image de Patrick Swayze](https://upload.wikimedia.org/wikipedia/commons/a/a1/Patrick_Swayze_-_1990_Grammy_Awards_%28cropped%29.jpg)
 
@@ -28,8 +35,6 @@ culture_g_justification: "La notoriété de Dirty Dancing et Ghost en fait une r
 Quel acteur a joué le rôle de [[Johnny Castle]] dans le film à succès de 1987, [[Dirty Dancing]] ?
 
 Quel acteur a été choisi pour interpréter [[Sam Wheat]] dans le film romantique surnaturel de 1990, [[Ghost]] ?
-
-Quel acteur américain a pratiqué la danse classique et a utilisé ses talents dans le film [[Black Dog]] de 1998 ?
 
 ###### Description
 

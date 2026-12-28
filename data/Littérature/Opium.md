@@ -45,11 +45,3 @@ Au XIXe siècle, l'[[opium]] connaît un essor notable en [[Europe]] grâce nota
 Un fait étonnant est qu'en 1839, l'[[Empire Britannique]] lance la première guerre de l’[[Opium]] contre la [[Chine]] pour protéger ses intérêts commerciaux florissants liés à cette drogue. 
 
 Une capsule de pavot peut contenir jusqu'à 20 000 petites graines, chacune de la taille d’une tête d’épingle, ce qui pourrait surprendre comme question dans un quiz.
-
-###### Archives questions
-
-Quel ouvrage publié en 1930 constitue le journal intime de [[Jean Cocteau]] lors de sa cure de désintoxication à l'opium ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quel recueil de textes de [[Claude Farrère]] publié en 1933 rassemble ses réflexions et anecdotes sur l'influence de l'opium sur son œuvre littéraire ? <!-- cm003 remplacée 2026-11-23 -->
-
-Quelle œuvre écrite par [[Thomas de Quincey]], parue pour la première fois en 1821, est considérée comme l'un des premiers récits autobiographiques sur l'expérience de la consommation d'opium ? <!-- cm003 remplacée 2026-11-23 -->
