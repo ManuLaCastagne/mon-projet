@@ -27,7 +27,7 @@ identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure médiatique liée à la Résistance, à la diplomatie et à Indignez-vous !, mais moins centrale comme référence littéraire."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-29
 ---
 
 ###### Questions

@@ -27,14 +27,15 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Nouvelle célèbre de Stefan Zweig, exploitable par les échecs, le nazisme, la psychologie, l’exil et la biographie de l’auteur."
+revue_claude: 2026-12-29
 ---
 ![Image de Joueur d'échecs](https://upload.wikimedia.org/wikipedia/commons/4/4e/Stefan_Zweig2.png)
 
 ###### Questions
 
-Dans quelle oeuvre de [[Stefan Zweig]] un ancien avocat raconte comment il dut sa survie à la pratique d'un jeu de stratégie alors qu'il avait été arrêté par les nazis ?
+Dans quelle œuvre de [[Stefan Zweig]] un aristocrate autrichien, isolé par les nazis dans une chambre d'hôtel, ne survit-il qu'en rejouant mentalement des parties d'un jeu de stratégie ?
 
-Quel livre [[Stefan Zweig]] a-t-il écrit en 1942, se basant sur la psychologie et le drame lié au monde des [[échecs]] ?
+Quel roman court de [[Stefan Zweig]], publié à titre posthume en 1943, oppose le champion Mirko Czentovic au mystérieux Dr B. ?
 
 ###### Description
 

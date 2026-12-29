@@ -24,16 +24,17 @@ questions:
  - Quel écrivain espagnol, surnommé le Phénix des esprits, a écrit plus de 1800 pièces, dont "L'Alcade de Zalamea" en 1600?
 culture_g_score: 67
 culture_g_justification: "Dramaturge central de l’âge d’or espagnol, dont l’œuvre permet des questions sur le théâtre, la poésie et l’Espagne baroque."
+revue_claude: 2026-12-29
 ---
 ![Image de Félix Lope de Vega](https://upload.wikimedia.org/wikipedia/commons/7/79/LopedeVega.jpg)
 
 ###### Questions
 
-Quel dramaturge et poète espagnol, né en 1562, est souvent surnommé le "Phénix des esprits" et a été un des représentants majeurs de l'âge d'or espagnol avec une production littéraire de plus de 1 500 pièces de théâtre, parmi lesquelles beaucoup ont été jouées dans les [[corrales de comedias]] ? <!-- score: 3 -->
+Quel dramaturge espagnol, surnommé le « Phénix des esprits », aurait écrit plus de 1 500 pièces de théâtre ?
 
-Quel auteur, qui a rencontré de nombreux déboires sentimentaux tout au long de sa vie, est entré dans les ordres en 1614 et a tout de même continué à écrire certaines de ses œuvres les plus célèbres, devenant un prêtre prolifique et controversé dans l'histoire littéraire espagnole ?
+Quel dramaturge espagnol du Siècle d'or est ordonné prêtre en 1614 ?
 
-Quel écrivain, malgré une vie marquée par de nombreux défis personnels, a su influencer la littérature espagnole avec ses œuvres emblématiques comme "[[Fuenteovejuna]]" et est mort à [[Madrid]] en 1635 ?
+Quel dramaturge espagnol, auteur de « [[Fuenteovejuna]] », meurt à [[Madrid]] en 1635 ?
 
 ###### Description
 

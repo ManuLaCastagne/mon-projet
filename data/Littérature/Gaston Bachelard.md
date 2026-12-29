@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Philosophe des sciences et penseur de l’imaginaire, utile pour relier épistémologie, poésie, phénoménologie et culture intellectuelle française."
+revue_claude: 2026-12-29
 ---
 ![Image de Gaston Bachelard](https://upload.wikimedia.org/wikipedia/commons/1/1d/Gaston_Bachelard.jpg)
 
@@ -36,8 +37,6 @@ culture_g_justification: "Philosophe des sciences et penseur de l’imaginaire, 
 Quel philosophe des sciences a écrit sur l'imaginaire poétique dans l'ouvrage [[La Poétique de l'espace]], publié en 1957 ?
 
 "[[L'esprit scientifique se constitue comme un ensemble d'erreurs rectifiées]]" : à quel philosophe comptant parmi les fondateurs de la nouvelle épistémologie française doit-on cette citation ?
-
-Quel auteur français a exploré la notion de [[rupture épistémologique]] dans son œuvre "La Philosophie du non", influençant les études en philosophie des sciences au début du [[XXe siècle]] ? <!-- score: 4 -->
 
 Qui a développé une méthode critique appelée [[phénoménotechnique]], cherchant à concilier les sciences et la philosophie, particulièrement dans son livre [[Le Nouvel Esprit scientifique]] de 1934 ?
 

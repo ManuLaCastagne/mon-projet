@@ -24,6 +24,7 @@ questions:
  - En 1996, dans un roman d'Helen Fielding, quelle jeune femme célibataire, vivant à Londres, raconte sa vie dans un journal, et elle a une vie mouvementée ?
 culture_g_score: 76
 culture_g_justification: "Personnage populaire relié à un best-seller, à Jane Austen, au cinéma et à la représentation de la célibataire contemporaine."
+revue_claude: 2026-12-29
 ---
 ![Image de Bridget Jones](https://upload.wikimedia.org/wikipedia/commons/a/a6/Bridget_Kendall_and_Baroness_Neville-Jones_%289250331388%29.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Personnage populaire relié à un best-seller, à Jane
 
 Quel personnage de fiction, créé par [[Helen Fielding]], est apparu pour la première fois dans une colonne de journal du [[The Independent]] en 1995 ? 
 
-Quel journal intime fictif, publié en 1996, est devenu un best-seller mondial et a donné naissance à une série de films à succès mettant en scène [[Renée Zellweger]] ? 
+Quelle héroïne londonienne célibataire, créée par Helen Fielding et qui tient un journal intime, est incarnée au cinéma par [[Renée Zellweger]] ?
 
-Quel roman, inspiré par [[Orgueil et Préjugés]] de [[Jane Austen]], a popularisé l'image de la femme célibataire moderne dans les années 1990 et 2000 ?
+Quelle héroïne d'Helen Fielding, inspirée d'« [[Orgueil et Préjugés]] » de [[Jane Austen]], s'éprend d'un certain Mark Darcy ?
 
 ###### Description
 

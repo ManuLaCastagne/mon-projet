@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Poète central de la Renaissance française, associé à la Pléiade, à la Défense de la langue française et à ses sonnets célèbres."
+revue_claude: 2026-12-29
 ---
 ![Image de Pierre de Ronsard](https://upload.wikimedia.org/wikipedia/commons/9/94/Rose_P_de_Ronsard_FR_2014.jpg)
 
@@ -37,7 +38,7 @@ culture_g_justification: "Poète central de la Renaissance française, associé 
 
 Quel poète de la [[Renaissance]] française, né en 1524, est souvent surnommé le "Prince des poètes" grâce à son influence sur la langue française? 
 
-Quel membre fondateur de la [[Pléiade]], groupe de sept poètes français du XVIe siècle, a proposé un programme de renouvellement de la langue et de la poésie française dans sa préface de 1549 intitulée "Défense et illustration de la langue française"? 
+Quel poète de la [[Pléiade]] publie en 1578 les « [[Sonnets pour Hélène]] » ?
 
 Quel écrivain a écrit le célèbre recueil de poèmes intitulé "Les Amours" en 1552, mettant en avant une série de sonnets dédiés à une femme nommée [[Cassandre]]?
 

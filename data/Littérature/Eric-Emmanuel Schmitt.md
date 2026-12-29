@@ -22,6 +22,7 @@ indice_6:
   - philosophie et spiritualité
 culture_g_score: 76
 culture_g_justification: "Auteur très présent dans la culture francophone grâce au théâtre, aux romans, aux adaptations et au Cycle de l’invisible."
+revue_claude: 2026-12-29
 ---
 ![Image de Eric-Emmanuel Schmitt](https://upload.wikimedia.org/wikipedia/commons/e/ed/Eric-Emmanuel_Schmitt_2013.jpg)
 
@@ -29,11 +30,9 @@ culture_g_justification: "Auteur très présent dans la culture francophone grâ
 
 Quel écrivain a publié son premier roman, [[La Secte des Égoïstes]], en 1994 ?
 
-Quel dramaturge a remporté le [[Grand Prix du Théâtre]] de l'[[Académie française]] en 2001 pour l'ensemble de son œuvre ?
-
 Quel auteur a signé un cycle romanesque intitulé [[le Cycle de l'invisible]], dont le premier volet, [[Milarepa]], est paru en 1997 ? <!-- score: 4 -->
 
-En 2006, quel écrivain français publie le recueil de nouvelles "[[Odette Toulemonde]]" et "Autres histoires" après "[[Oscar et la Dame Rose]]" dans le Cycle de l'invisible en 2002 ?
+Quel écrivain publie en 2002 « [[Oscar et la Dame Rose]] », les lettres d'un enfant malade adressées à Dieu ?
 
 ###### Description
 

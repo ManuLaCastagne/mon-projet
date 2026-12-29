@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Philosophe et académicien très connu en France, exploitable en philosophie, sciences, éducation et technologie, sans être un marronnier majeur."
+revue_claude: 2026-12-29
 ---
 ![Image de Michel Serres](https://upload.wikimedia.org/wikipedia/commons/5/50/16_Michel_Serres_librairie_Dialogues_30_octobre_2014.JPG)
 
@@ -37,9 +38,7 @@ culture_g_justification: "Philosophe et académicien très connu en France, expl
 
 Quel académicien français, auteur de l'essai [[Le Tiers-Instruit]] publié en 1991, est devenu membre de l'[[Académie française]] en 1990 ?
 
-Quel philosophe et historien des sciences français a écrit sur l'importance de la technologie dans le livre [[Petite Poucette]] paru en 2012 ? 
-
-Quel penseur a été l'un des premiers à explorer l'impact des mathématiques en sciences humaines dans son ouvrage [[Hermès]], publié à partir de 1969 ? <!-- score: 4 -->
+Quel philosophe et historien des sciences français publie en 2012 « [[Petite Poucette]] », sur la génération du numérique ?
 
 ###### Description
 

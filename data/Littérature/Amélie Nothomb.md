@@ -30,12 +30,13 @@ metier:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Nothomb est une autrice francophone très identifiable par ses romans, ses prix et son expérience japonaise, avec une portée surtout contemporaine."
+revue_claude: 2026-12-29
 ---
 ![Image de Amélie Nothomb](https://upload.wikimedia.org/wikipedia/commons/9/91/Am%C3%A9lie_Nothomb_02828_G.Garitan.jpg)
 
 ###### Questions
 
-Quel auteur belge a remporté le [[Grand Prix du roman de l'Académie française]] pour son ouvrage [[Premier Sang]] en 2021 ?
+Quelle romancière belge reçoit le [[prix Renaudot]] en 2021 pour « [[Premier Sang]] » ?
 
 Quel écrivain a écrit le roman autobiographique [[Stupeur et Tremblements]], inspiré de son expérience au [[Japon]] et publié en 1999 ?
 
