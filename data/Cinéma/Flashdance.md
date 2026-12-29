@@ -29,7 +29,7 @@ culture_g_score: 64
 culture_g_justification: "Film musical emblématique des années 1980, retenu pour sa chanson et son esthétique, mais d'importance cinématographique modérée."
 revue_claude: 2026-11-24
 ---
-![Image de Flashdance](https://upload.wikimedia.org/wikipedia/commons/8/87/Jan_delay_2013-6.jpg)
+![[Pasted image 20261229190752.png]]
 
 ###### Questions
 
@@ -41,10 +41,8 @@ Quel film de 1983 a lancé la mode du sweat-shirt à l'encolure découpée tomba
 
 ###### Description
 
-Le film [[Flashdance]], réalisé par [[Adrian Lyne]] et sorti en 1983, est un monument du cinéma des années 80, associant musique entraînante et chorégraphies captivantes. 
+Le film [[Flashdance]], réalisé par [[Adrian Lyne]] et sorti en 1983. 
 
 Il met en vedette [[Jennifer Beals]], qui incarne [[Alex Owens]], une jeune femme déterminée à devenir danseuse professionnelle tout en travaillant comme soudeuse dans une aciérie de [[Pittsburgh]]. 
 
 La bande originale du film, avec des titres phares comme "[[Flashdance... What a Feeling]]" interprété par [[Irene Cara]], a remporté l'[[Oscar de la meilleure chanson originale]] en 1984 ou encore [[Maniac]] interprété par [[Michael Senbello]].
-
-Dans le cadre des jeux télévisés, il est intéressant de noter que le succès colossal du film a contribué à populariser le style de danse "street dance" à travers le monde, se classant comme le troisième film le plus lucratif aux États-Unis en 1983.

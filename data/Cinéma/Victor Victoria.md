@@ -43,4 +43,8 @@ Quel film de 1982 vaut à [[Henry Mancini]] et [[Leslie Bricusse]] l'Oscar de la
 
 ###### Description
 
-[[Victor Victoria]] est un film musical sorti en 1982, réalisé par [[Blake Edwards]], qui met en scène [[Julie Andrews]] dans le rôle principal. L'intrigue se déroule dans le Paris des années 1930, où une chanteuse au chômage, [[Victoria Grant]], se fait passer pour un homme déguisé en femme, créant un numéro de cabaret unique et suscitant diverses péripéties. Le film a été salué pour son exploration audacieuse des thèmes de l'identité de genre et de la sexualité, et a valu à [[Julie Andrews]] une nomination pour l'[[Oscar de la meilleure actrice]]. [[Robert Preston]] et [[James Garner]] complètent un casting de talents qui a largement contribué au succès critique et commercial du film.
+[[Victor Victoria]] est un film musical sorti en 1982, réalisé par [[Blake Edwards]], qui met en scène [[Julie Andrews]] dans le rôle principal. 
+
+L'intrigue se déroule dans le [[Paris]] des années 1930, où une chanteuse au chômage, [[Victoria Grant]], se fait passer pour un homme déguisé en femme, créant un numéro de cabaret unique et suscitant diverses péripéties. 
+
+Le film a abordé les thèmes de l'identité de genre et de la sexualité, et a valu à [[Julie Andrews]] une nomination pour l'[[Oscar de la meilleure actrice]]. [[Robert Preston]] et [[James Garner]] complètent le casting.

@@ -27,7 +27,7 @@ revue_claude: 2026-11-24
 ![[Pasted image 20261229190228.png]]
 ###### Questions
 
-Quel film français de [[1982]], réalisé par [[Alexandre Arcady]], met en scène un patriarche mafieux nommé [[Raymond Bettoun]] ?
+Quel film français de [[1982]], réalisé par [[Alexandre Arcady]], met en scène un patriarche mafieux nommé [[Raymond Bettoun]] aux côtés de son fils joué par [[Richard Berry]] ?
 
 Dans quel film de gangsters d'[[Alexandre Arcady]] [[Jean-Louis Trintignant]] joue-t-il le commissaire Duche ?
 

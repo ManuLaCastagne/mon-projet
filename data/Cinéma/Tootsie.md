@@ -45,6 +45,4 @@ Quel film aborde la thématique du travestissement à travers le personnage de [
 
 Il raconte l'histoire d'un acteur au chômage, [[Michael Dorsey]], qui décide de se travestir pour décrocher un rôle féminin dans une série télévisée. 
 
-Peu de gens savent que [[Tootsie]] a été nommé pour dix [[Oscars]] lors de la 55e cérémonie en 1983, ce qui en fait l'un des films les plus nommés de cette année-là, même s'il n'a remporté qu'un seul Oscar, celui de la meilleure actrice dans un second rôle pour [[Jessica Lange]]. 
-
-Une anecdote intéressante : [[Dustin Hoffman]] a déclaré que le rôle l'avait profondément impacté, car en se voyant grimé en femme, il a compris les pressions esthétiques et les discriminations dont sont souvent victime les femmes.
+Peu de gens savent que [[Tootsie]] a été nommé pour dix [[Oscars]] lors de la 55e cérémonie en 1983 mais n'a remporté qu'un seul Oscar, celui de la meilleure actrice dans un second rôle pour [[Jessica Lange]].

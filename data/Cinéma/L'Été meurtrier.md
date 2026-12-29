@@ -29,7 +29,7 @@ culture_g_score: 80
 culture_g_justification: "Classique français fréquemment mobilisable grâce à Jean Becker, Isabelle Adjani, Alain Souchon, Sébastien Japrisot et ses César."
 revue_claude: 2026-12-15
 ---
-![Image de L'Été meurtrier](https://upload.wikimedia.org/wikipedia/commons/8/8a/Jean_Becker.jpg)
+![[Pasted image 20261229190904.png]]
 
 ###### Questions
 
