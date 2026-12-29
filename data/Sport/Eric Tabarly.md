@@ -4,6 +4,8 @@ tags:
   - France
   - Années_1960
   - XXe
+aliases:
+  - Éric Tabarly
 debut: 1931
 fin: 1998
 indice_1 : 
@@ -22,7 +24,7 @@ questions:
  - En 1980, en voile, quel navigateur français établit un nouveau record…
 culture_g_score: 80
 culture_g_justification: "Pionnier français de la voile, Tabarly revient régulièrement dans les questions sur les records, les transatlantiques et la navigation."
-revue_claude: 2026-12-26
+revue_claude: 2026-12-29
 ---
 
 ![Image de Eric Tabarly](https://upload.wikimedia.org/wikipedia/commons/d/da/Eric_Tabarly_en_1975.jpg)
