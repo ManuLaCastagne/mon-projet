@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Humaniste, chancelier et martyr anglais, Thomas More permet de relier Renaissance, politique d'Henri VIII, catholicisme et naissance de la notion d'utopie."
+revue_claude: 2026-12-29
 ---
 ![Image de Thomas More](https://upload.wikimedia.org/wikipedia/commons/7/79/Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Colllection.jpg)
 
@@ -36,11 +37,11 @@ culture_g_justification: "Humaniste, chancelier et martyr anglais, Thomas More p
 
 Quel écrivain de la Renaissance a écrit l'ouvrage influent intitulé [[Utopia]] en 1516, décrivant une société idéale et égalitaire ?
 
-Quel célèbre humaniste anglais, né en 1478, est l'auteur d'un livre qui propose un modèle de société idéale, représentant une île imaginaire appelée [[Utopia]] ?
+Quel humaniste anglais, à qui son ami [[Érasme]] dédie « L'Éloge de la folie », est canonisé en 1935 ?
 
 Quel conseiller d’[[Henri VIII d'Angleterre]] a rédigé un livre important en [[latin]] qui a donné naissance au concept d’utopie en tant qu'idée de perfection sociale ?
 
-Quel humaniste anglais, chancelier d'[[Henri VIII]] et auteur de « L'Utopie », fut exécuté en 1535 ?
+Quel humaniste anglais, [[chancelier]] d'[[Henri VIII]] et auteur de « L'Utopie », fut exécuté en 1535 ?
 
 ###### Description
 

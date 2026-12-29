@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Recueil fondamental de Baudelaire, incontournable pour la poésie française, le symbolisme, le spleen, la modernité et la censure."
+revue_claude: 2026-12-29
 ---
 ![Image de Les Fleurs du mal](https://upload.wikimedia.org/wikipedia/commons/a/ad/Fleurs_du_mal.jpg)
 
@@ -36,9 +37,9 @@ culture_g_justification: "Recueil fondamental de Baudelaire, incontournable pour
 
 Quel recueil de poèmes [[Charles Baudelaire]] a-t-il publié pour la première fois en 1857 et a été condamné pour outrage à la morale publique par la justice française ?
 
-Quel ouvrage littéraire réunit des poèmes traitant des thèmes de la beauté, du spleen et de la modernité, et est une œuvre phare du mouvement [[symboliste]] ?
+Quel recueil de [[Charles Baudelaire]] s'ouvre sur une section intitulée « Spleen et Idéal » ?
 
-Quel livre, contenant des poèmes tels que "L’Albatros" et "Spleen", a fait l'objet de plusieurs rééditions et a élargi la notoriété de son auteur dans le monde entier ?
+Quel recueil de poèmes contient « L'Albatros », « Correspondances » et « Une charogne » ?
 
 ###### Description
 

@@ -24,16 +24,17 @@ questions:
  - Dans quel conte de Perrault un animal rusé fait-il passer son maître pour le marquis de Carabas?
 culture_g_score: 93
 culture_g_justification: "Conte universel de Perrault, abondamment réutilisé par les adaptations, les personnages merveilleux et les références populaires."
+revue_claude: 2026-12-29
 ---
 ![Image de Le Chat botté](https://upload.wikimedia.org/wikipedia/commons/5/58/%C3%89dition_Curmer_%281843%29_-_Le_Chat_bott%C3%A9_-_1.png)
 
 ###### Questions
 
-Dans quel conte publié pour la première fois en 1697 par [[Charles Perrault]] un chat rusé aide-t-il son maître à s'élever dans la société grâce à ses bottes magiques ?
+Dans quel conte publié par [[Charles Perrault]] en 1697 un chat rusé fait-il passer son maître pour le marquis de Carabas ?
 
-Quel personnage félin légendaire de la littérature a inspiré le célèbre studio [[DreamWorks]] pour créer un film d'animation en 2011 ? <!-- score: 4 -->
+Quel personnage de conte, apparu dans « [[Shrek 2]] », a droit en 2011 à son propre film d'animation des studios [[DreamWorks]] ?
 
-Dans quel récit connu le protagoniste, souvent représenté avec des bottes et un chapeau, utilise-t-il son intelligence pour duper un ogre ? <!-- score: 5 -->
+Dans quel conte un chat convainc-t-il un ogre de se changer en souris avant de le dévorer ?
 
 ###### Description
 

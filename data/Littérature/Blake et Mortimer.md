@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Série majeure de la bande dessinée franco-belge, exploitable par ses personnages, Edgar P. Jacobs, Tintin et la ligne claire."
+revue_claude: 2026-12-29
 ---
 ![Image de Blake et Mortimer](https://upload.wikimedia.org/wikipedia/commons/5/55/Blake_et_Mortimer_Lombard_books_60_-_70_-_80.jpg)
 
@@ -34,7 +35,7 @@ culture_g_justification: "Série majeure de la bande dessinée franco-belge, exp
 
 Quel est le nom de la célèbre série de bande dessinée créée par [[Edgar P. Jacobs]] en 1946 ?
 
-Quel duo d'aventuriers a pour cadre l'énigmatique [[Angleterre]] de l'après-guerre dans une série de bande dessinée ?
+Quels héros britanniques, un capitaine et un professeur, affrontent le colonel Olrik dans les albums d'[[Edgar P. Jacobs]] ?
 
 Quels personnages emblématiques ont vécu leurs premières aventures dans la revue [[Tintin]] en 1946 ?
 

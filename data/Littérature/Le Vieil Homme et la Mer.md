@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Le Vieil Homme et la Mer est un classique mondial, régulièrement interrogé à travers Hemingway, les prix littéraires, Cuba et son intrigue."
+revue_claude: 2026-12-29
 ---
 ![Image de Le Vieil Homme et la Mer](https://upload.wikimedia.org/wikipedia/commons/0/05/Aimard_-_Les_Boh%C3%A8mes_de_la_mer%2C_1891.djvu)
 
@@ -38,7 +39,7 @@ Quel roman de [[Ernest Hemingway]] a valu à son auteur le [[Prix Pulitzer]] en 
 
 Quel livre publié en 1952 raconte l'histoire d'un pêcheur cubain qui lutte contre un marlin géant ?
 
-Quel court roman a été un facteur clé dans l'attribution du [[Prix Nobel de Littérature]] en 1954 à [[Ernest Hemingway]] ?
+Quel court roman d'[[Ernest Hemingway]], prix Pulitzer en 1953, est mentionné tout particulièrement lors de la remise de son [[Prix Nobel de littérature|prix Nobel de littérature]] en 1954 ?
 
 ###### Description
 

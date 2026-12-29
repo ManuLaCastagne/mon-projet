@@ -24,6 +24,7 @@ questions:
  - En 1777, quel écrivain ayant pour prénom Pierre-Augustin Caron et auteur dramatique français a fondé la 1re société de protection des droits des auteurs?
 culture_g_score: 80
 culture_g_justification: "Dramaturge classique associé à deux pièces incontournables, à la Révolution française, aux Lumières et à l’histoire américaine."
+revue_claude: 2026-12-29
 ---
 ![Image de Beaumarchais](https://upload.wikimedia.org/wikipedia/commons/a/ae/D%27apr%C3%A8s_Jean-Marc_Nattier%2C_Portrait_de_Pierre-Augustin_Caron_de_Beaumarchais_%28Biblioth%C3%A8que-mus%C3%A9e_de_la_Com%C3%A9die-Fran%C3%A7aise%29_-001.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Dramaturge classique associé à deux pièces incontou
 
 Quel dramaturge français est l'auteur des célèbres pièces "Le Barbier de Séville" et "Le Mariage de Figaro", publiées respectivement en 1775 et 1784 ?
 
-Qui a non seulement écrit des œuvres littéraires, mais a aussi été impliqué dans la vente d'armes pour soutenir l'[[Amerique|Indépendance des États-Unis]] dans les années 1770 ?
+Quel dramaturge français fournit en secret des armes aux insurgés américains, sous le couvert de la compagnie Roderigue Hortalez et Cie ?
 
-Quel auteur du [[XVIIIe siècle]] a également innové dans le domaine de l'horlogerie en déposant plusieurs brevets pour des inventions en 1770 ?
+Quel dramaturge, fils d'horloger, invente en 1753 un nouveau mécanisme d'échappement pour les montres ?
 
 ###### Description
 

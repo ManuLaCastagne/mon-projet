@@ -31,7 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Prix Nobel et grand romancier allemand, utile pour des questions sur la littérature, l'exil, le nazisme et des œuvres comme Les Buddenbrook et La Montagne magique."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 
 ![Image de Thomas Mann](https://upload.wikimedia.org/wikipedia/commons/9/95/Thomas_Mann_1929.jpg)
@@ -41,9 +41,7 @@ revue_claude: 2026-12-28
 
 Quel auteur allemand, lauréat du [[Prix Nobel de littérature|prix Nobel de littérature]] en 1929, a écrit le roman célèbre [[La Montagne magique]], publié en 1924 ? <!-- score: 2 -->
 
-Quel écrivain, frère cadet de [[Heinrich Mann]], a été fortement influencé par la mort de son ami en 1896, événement qui a inspiré la création du personnage principal de son premier roman, [[Les Buddenbrook]] ?
-
-Quel auteur a fui l'Allemagne nazie en 1933 pour s'établir aux États-Unis avant de revenir en Europe à la fin de la [[Seconde Guerre mondiale]], en 1952 ?
+Quel écrivain allemand, exilé en Suisse en 1933 puis installé aux États-Unis en 1938, revient vivre en Suisse en 1952 ?
 
 ###### Description
 

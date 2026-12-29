@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Figure majeure de la littérature d’aventure et de l’anticipation, dont les romans, personnages, voyages et adaptations sont extrêmement interrogés."
+revue_claude: 2026-12-29
 ---
 ![Image de Jules Verne](https://upload.wikimedia.org/wikipedia/commons/4/4b/Jules_Verne_by_%C3%89tienne_Carjat.jpg)
 
@@ -34,7 +35,7 @@ culture_g_justification: "Figure majeure de la littérature d’aventure et de l
 
 Quel écrivain français né le 8 février 1828, a vu certains de ses romans publiés dans la revue "Le Magasin d'éducation et de récréation" de l'éditeur Hetzel ?
 
-À quel écrivain doit-on "[[Les Tribulations d'un Chinois en Chine]]" dont s'est inspiré [[Philippe de Broca]] pour le film du même nom ?
+Quel écrivain a signé « [[Les Tribulations d'un Chinois en Chine]] », roman adapté au cinéma par [[Philippe de Broca]] en 1965 ?
 
 ###### Description
 

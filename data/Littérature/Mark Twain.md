@@ -30,16 +30,13 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Écrivain américain mondialement célèbre, ouvrant sur les romans jeunesse, l’humour, le Mississippi, la langue anglaise et la culture américaine."
+revue_claude: 2026-12-29
 ---
 ![Image de Mark Twain](https://upload.wikimedia.org/wikipedia/commons/0/0c/Mark_Twain_by_AF_Bradley.jpg)
 
 ###### Questions
 
-Quel écrivain célèbre a breveté en 1873 un album de scrapbooking auto-adhésif qui a eu du succès aux [[États-Unis]] ?
-
-Quel auteur a eu une prétendue vision de sa mort exacte un an à l'avance, en annonçant qu'il disparaîtrait en même temps que le retour de la [[Comète de Halley]] et est effectivement décédé en 1910 ?
-
-Quel célèbre écrivain américain a proposé d'épeler « fish » (poisson) avec les lettres « ghoti » pour illustrer l'irrégularité de l'orthographe anglaise, une idée qui remonte au milieu du [[XIXe siècle]] ?
+Quel écrivain américain, né en 1835 l'année d'un passage de la [[Comète de Halley|comète de Halley]], avait annoncé qu'il partirait avec elle, et meurt en avril 1910 au lendemain de son retour ?
 
 ###### Description
 

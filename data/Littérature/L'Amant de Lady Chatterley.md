@@ -24,12 +24,13 @@ questions:
  - En 1928, dans quel roman de David Herbert Lawrence une femme mariée devient-elle la maîtresse d'une garde-chasse ?
 culture_g_score: 80
 culture_g_justification: "L’Amant de Lady Chatterley est un roman classique fréquemment lié à la censure, à la sexualité, aux classes sociales et à D. H. Lawrence."
+revue_claude: 2026-12-29
 ---
 ![Image de L'Amant de Lady Chatterley](https://upload.wikimedia.org/wikipedia/commons/1/14/Finhan_-_mairie_-_bo%C3%AEte_%C3%A0_livres.jpg)
 
 ###### Questions
 
-Quel roman controversé de [[David Herbert Lawrence]] a été publié à titre posthume en 1928 et traite des thèmes de la sexualité et de la classe sociale dans l'Angleterre de l'après-guerre ?
+Quel roman de [[David Herbert Lawrence]] est publié une première fois à Florence en 1928, tiré à mille exemplaires signés par l'auteur ?
 
 Quel livre, souvent au cœur de débats sur la censure au XXe siècle, met en scène la relation entre [[Constance Reid]] et un garde-chasse nommé [[Oliver Mellors]] ?
 

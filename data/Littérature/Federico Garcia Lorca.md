@@ -24,16 +24,15 @@ questions:
  - Quel écrivain surnommé "le Rossignol d'Andalousie" est l'un des plus célèbres poètes espagnols et fut fusillé par les franquistes ?
 culture_g_score: 80
 culture_g_justification: "Grande figure de la littérature espagnole, associée à la poésie, au théâtre, à la Guerre civile et à une mort devenue emblématique."
+revue_claude: 2026-12-29
 ---
 ![Image de Federico Garcia Lorca](https://upload.wikimedia.org/wikipedia/commons/2/22/Federico_Garc%C3%ADa_Lorca._Huerta_de_San_Vicente%2C_Granada.jpg)
 
 ###### Questions
 
-Quel dramaturge et poète espagnol, lié à la [[Génération de '27]], a vu ses œuvres interdites en Espagne jusqu'à la mort de [[Francisco Franco]] en 1975 ?
+Quel poète espagnol est assassiné en août 1936 par des phalangistes entre Víznar et Alfacar, près de Grenade ?
 
-Quel écrivain a été assassiné en 1936 pendant la [[Guerre civile espagnole]], un événement qui a hanté la mémoire littéraire mondiale et a ému la communauté internationale ?
-
-Quel poète a écrit "Poeta en [[Nueva York]]" après avoir passé presque un an aux États-Unis de 1929 à 1930, période particulièrement influente dans son œuvre ?
+Quel poète espagnol écrit « Poète à New York » après un séjour aux États-Unis en 1929 et 1930 ?
 
 ###### Description
 

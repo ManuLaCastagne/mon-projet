@@ -24,16 +24,15 @@ questions:
  - Dans la bande dessinée d'Elzie Crisler Segar, comment se prénomme la fiancée de Popeye?
 culture_g_score: 85
 culture_g_justification: "Personnage mondialement célèbre de la bande dessinée et de l’animation, ouvrant sur Segar, les épinards et la culture populaire."
+revue_claude: 2026-12-29
 ---
 ![Image de Popeye](https://upload.wikimedia.org/wikipedia/commons/2/26/Popeye_transparent.png)
 
 ###### Questions
 
-Dans quelle œuvre de [[E.C. Segar]], publiée pour la première fois en 1929, rencontre-t-on un marin qui tire sa force des épinards ?
+Quel marin, créé par [[E.C. Segar]] en 1929, tire sa force des épinards ?
 
-Quel personnage, originaire de la ville fictive de [[Sweethaven]], a été popularisé à la télévision en 1933 grâce à des dessins animés produits par [[Fleischer Studios]] ?
-
-Quelle icône culturelle, en grande partie responsable de l'augmentation des ventes d'épinards aux [[États-Unis]] dans les années 1930, est également une création de bande dessinée ?
+Quel marin de bande dessinée devient en 1933 la vedette de dessins animés des [[Fleischer Studios]] ?
 
 ###### Description
 

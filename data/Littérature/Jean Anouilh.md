@@ -28,14 +28,14 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Dramaturge français classique des quiz, Anouilh est associé à Antigone, au théâtre du XXe siècle et à plusieurs pièces célèbres."
-revue_claude: 2026-12-02
+revue_claude: 2026-12-29
 ---
 ![Image de Jean Anouilh](https://upload.wikimedia.org/wikipedia/commons/7/73/Anouilh_1940_2b.jpg)
 <!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/0/07/GraveCatherineAndJeanAnouilhAndUrsulaWetzel-CimetiereDePully_RomanDeckert15012023.jpg -->
 
 ###### Questions
 
-Dans "Beckett, ou l'honneur de Dieu", quel dramaturge français décrit le déclin de l'amitié unissant [[Henri II de Plantagenêt]] à un jeune saxon ?
+Dans « Becket ou l'Honneur de Dieu », quel dramaturge français décrit l'amitié brisée d'[[Henri II de Plantagenêt]] et de Thomas Becket ?
 
 Quel dramaturge français a écrit la pièce de théâtre « [[Antigone]] » en 1944, qui est une réécriture moderne de la tragédie grecque éponyme de [[Sophocle]] ?
 

@@ -26,6 +26,7 @@ pays:
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: Roman mondialement célèbre de Charlotte Brontë, Jane Eyre se prête à des questions littéraires, biographiques, thématiques et cinématographiques.
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20260904174035.png]]
 
@@ -33,7 +34,7 @@ culture_g_justification: Roman mondialement célèbre de Charlotte Brontë, Jane
 
 En 1847, dans quel roman de Charlotte Brontë, publié sous le pseudonyme masculin de [[Currer Bell]] une orpheline est-elle élevée par sa tante, Mrs Reed ?
 
-Dans quel film de 2006 adapté d'un roman de Charlotte Brontë [[Ruth Wilson]] joue-t-elle le rôle principal aux côté d'Edward Rochester joué par [[Toby Stephens]] ?
+Dans quelle mini-série de la BBC de 2006 [[Ruth Wilson]] joue-t-elle l'héroïne face à [[Toby Stephens]] en Edward Rochester ?
 
 Quel livre raconte l'histoire d'une gouvernante orpheline et de son amour pour [[Edward Rochester]], qui cache un sombre secret dans le manoir de [[Thornfield Hall]] ?
 
