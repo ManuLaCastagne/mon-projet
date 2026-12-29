@@ -30,14 +30,15 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Romancière française connue pour plusieurs prix et des thèmes autobiographiques, mais sans statut de classique incontournable."
+revue_claude: 2026-12-29
 ---
 ![Image de Delphine de Vigan](https://upload.wikimedia.org/wikipedia/commons/5/5e/Delphine_de_Vigan_-_Le_Livre_sur_la_Place_%2820740240153%29.jpg)
 
 ###### Questions
 
-Quel auteur français a reçu le [[Prix Renaudot]] en 2015 pour son roman explorant la complexité des relations maternelles ? <!-- score: 4 -->
+Quelle romancière reçoit en 2015 le [[Prix Renaudot|prix Renaudot]] pour « D'après une histoire vraie » ?
 
-Quelle écrivaine a remporté le [[Prix Goncourt des Lycéens]] en 2015 grâce à un livre en partie autobiographique sur les non-dits familiaux ?
+Quelle romancière évoque dans « Rien ne s'oppose à la nuit » (2011) les souffrances de sa mère, atteinte de troubles bipolaires ?
 
 Qui est l'auteur du roman à succès paru en 2009, intitulé "[[Les Heures souterraines]]", une œuvre qui aborde la souffrance au travail et l'isolement personnel ?
 

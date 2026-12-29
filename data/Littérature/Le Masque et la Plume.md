@@ -27,13 +27,13 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Institution radiophonique française reconnue, utile pour l’histoire de France Inter et de la critique culturelle, mais limitée à un domaine médiatique précis."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 ![Image de Le Masque et la Plume](https://upload.wikimedia.org/wikipedia/commons/0/06/Le_Masque_et_la_Plume_cin%C3%A9ma.JPG)
 
 ###### Questions
 
-Quelle est l'émission littéraire de [[France Inter]] créée en 1955 qui a su devenir une institution en matière de critique littéraire et cinématographique ?
+Quelle émission de critique de [[France Inter]], créée en 1955, fait débattre des critiques de livres, de films et de théâtre ?
 
 Quelle émission de radio compte le critique de cinéma [[Jean-Louis Bory]] parmi ses débatteurs de 1961 à 1979 ?
 

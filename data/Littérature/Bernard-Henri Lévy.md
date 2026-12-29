@@ -30,14 +30,13 @@ metier:
 identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Intellectuel médiatique très connu en France, mais ses nombreuses activités produisent surtout des questions biographiques ou politiques ciblées."
+revue_claude: 2026-12-29
 ---
 ![Image de Bernard-Henri Lévy](https://upload.wikimedia.org/wikipedia/commons/2/2f/Bernard-Henri_L%C3%A9vy-tau-1.jpg)
 
 ###### Questions
 
 Quel philosophe et écrivain français a publié le livre controversé [[La Barbarie à visage humain]] en 1977 ?
-
-Qui est le cofondateur de la revue littéraire [[Globe]], largement reconnue pour avoir influencé le débat intellectuel français à partir de 1987 ?
 
 Quel intellectuel français a réalisé le documentaire [[Peshmerga]] en 2016, offrant un aperçu des combattants kurdes en Irak ?
 

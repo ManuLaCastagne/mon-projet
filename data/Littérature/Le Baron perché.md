@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman célèbre d’Italo Calvino, utile pour la littérature italienne, la trilogie Nos ancêtres et les thèmes de la liberté, mais pas incontournable."
+revue_claude: 2026-12-29
 ---
 ![Image de Le Baron perché](https://upload.wikimedia.org/wikipedia/commons/e/e6/Catalogue_de_la_pr%C3%A9cieuse_collection_de_Monsieur_le_baron_Michel_%28IA_cataloguedelapre00ride%29.pdf)
 
@@ -46,4 +47,4 @@ Il raconte l'histoire de [[Cosimo Piovasco di Rondò]], un jeune aristocrate du 
 
 Un fait étonnant est que [[Cosimo]] ne descend jamais de son perchoir et parvient à y rester jusqu'à sa mort, ce qui lui permet de traverser des événements historiques sans jamais toucher le sol. 
 
-Le livre explore les thèmes de l'indépendance, de la liberté et de la créativité, et a contribué à faire de [[Calvino]] l'un des écrivains italiens les plus influents de son temps.
+Le livre explore les thèmes de l'indépendance, de la liberté et de la créativité, et a contribué à faire de [[Calvino]] l'un des [[Écrivains italiens|écrivains italiens]] les plus influents de son temps.

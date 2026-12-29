@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "L’auteur de Pinocchio est une référence rentable de littérature jeunesse, de culture italienne et d’adaptations, même si son nom est moins connu que son personnage."
+revue_claude: 2026-12-29
 ---
 ![Image de Carlo Collodi](https://upload.wikimedia.org/wikipedia/commons/6/60/Carlo_Collodi.jpg)
 
@@ -39,7 +40,6 @@ Quel écrivain italien a publié pour la première fois l'histoire de [[Pinocchi
 
 Sous quel pseudonyme l'écrivain [[Carlo Lorenzini]] a-t-il publié son célèbre roman pour enfants ? <!-- score: 4 -->
 
-Qui est l'auteur du roman jeunesse "[[Les Aventures de Pinocchio]]", devenu un classique de la littérature italienne ?
 ###### Description
 
 [[Carlo Collodi]] est un écrivain italien, célèbre pour avoir créé le personnage de [[Pinocchio]] dans "Les Aventures de Pinocchio", initialement publiées en 1881 sous forme de feuilleton dans un journal pour enfants. 

@@ -24,6 +24,7 @@ questions:
  - Dans quel roman d'André Gide, paru en 1919, une jeune non-voyante est-elle éduquée par un pasteur qui tombe amoureux d'elle ?
 culture_g_score: 60
 culture_g_justification: "Roman classique d’André Gide, régulièrement mobilisé autour du prix Nobel, de la morale et de l’adaptation cinématographique, sans être incontournable."
+revue_claude: 2026-12-29
 ---
 ![Image de La Symphonie Pastorale](https://upload.wikimedia.org/wikipedia/commons/f/ff/Gide_-_La_Symphonie_pastorale.pdf)
 
@@ -31,7 +32,7 @@ culture_g_justification: "Roman classique d’André Gide, régulièrement mobil
 
 Quelle œuvre de [[André Gide]], publiée en 1919, explore les thèmes de l'amour et de la morale à travers l'histoire d'un pasteur et d'une jeune fille aveugle ?
 
-Quel roman, ayant valu à son auteur le [[Prix Nobel de littérature]] en 1947, met en scène les dilemmes éthiques d'un pasteur dans un village des [[Alpes vaudoises]] ? 
+Dans quel récit d'[[André Gide]] le pasteur tient-il son journal dans une chaumière du Jura neuchâtelois, dans les années 1890 ?
 
 Quel livre, adapté au cinéma en 1946 par [[Jean Delannoy]], raconte les complications morales et sentimentales autour d'une orpheline recueillie par un homme de foi ?
 

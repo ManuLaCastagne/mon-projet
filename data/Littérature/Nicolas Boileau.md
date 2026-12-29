@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Poète et critique majeur du classicisme français, fréquemment associé à L’Art poétique, aux moralistes et à la querelle littéraire."
+revue_claude: 2026-12-29
 ---
 ![Image de Nicolas Boileau](https://upload.wikimedia.org/wikipedia/commons/2/25/Nicolas_Boileau.PNG)
 
@@ -37,7 +38,7 @@ Dans "[[L'art poétique]]", en 1674, quel écrivain dit que la rime est une escl
 
 Vers 1668, quel écrivain auteur de "L'art poétique" a dit "[[De Paris au Pérou, du Japon jusqu'à Rome, le plus sot animal, à mon avis, c'est l'homme]]" ? <!-- score: 6 -->
 
-Quelle auteur publié en 1674 défend le classicisme dans la querelle des [[Anciens et des Modernes]] ?
+Quel poète, auteur de « L'Art poétique » (1674), défend les Anciens dans la querelle des [[Anciens et des Modernes]] ?
 
 ###### Description
 

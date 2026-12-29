@@ -30,15 +30,14 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur de Knock et des Hommes de bonne volonté, suffisamment classique pour les quiz français mais moins incontournable que Molière."
+revue_claude: 2026-12-29
 ---
 s
 ![Image de Jules Romain](https://upload.wikimedia.org/wikipedia/commons/8/82/Giulio_Romano_-_Meleager_et_Atalanta.jpg)
 
 ###### Questions
 
-Quel écrivain et dramaturge, né en 1885, est l'auteur de la série romanesque "[[Les Hommes de bonne volonté]]" qui compte [[27 volumes]]?
-
-Quel membre de l'[[Académie française]] a été élu en 1946 pour succéder à l'académicien [[Joseph de Pesquidoux]] au fauteuil numéro 13?
+Quel écrivain né en 1885 est l'auteur du cycle romanesque « [[Les Hommes de bonne volonté]] », publié en 27 tomes de 1932 à 1946 ?
 
 Quel auteur a écrit la pièce de théâtre "[[Knock ou le Triomphe de la médecine]]", créée en 1923, mettant en scène le personnage du docteur Knock?
 

@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Premier écrivain africain nobélisé, il relie littérature, théâtre, histoire du Nigeria et guerre du Biafra, mais reste relativement spécialisé."
+revue_claude: 2026-12-29
 ---
 ![Image de Wole Soyinka](https://upload.wikimedia.org/wikipedia/commons/f/f7/Wole_Soyinka_in_2018.jpg)
 
@@ -37,9 +38,7 @@ culture_g_justification: "Premier écrivain africain nobélisé, il relie litté
 
 Quel écrivain nigérian est devenu, en 1986, le [[premier Africain]] à recevoir le [[Prix Nobel de littérature]] ?
 
-Quel auteur de la pièce de théâtre [[Death and the King's Horseman]], publiée en 1975, est reconnu pour ses contributions à la littérature de la diaspora africaine ?
-
-En 1967, quel dramaturge et poète fut emprisonné pendant 27 mois par le gouvernement nigérian en raison de son appel au cessez-le-feu pendant la [[guerre du Biafra]] ?
+Quel dramaturge nigérian est l'auteur des pièces « Le Lion et la perle » (1959) et « La Mort et l'Écuyer du roi » ?
 
 ###### Description
 
