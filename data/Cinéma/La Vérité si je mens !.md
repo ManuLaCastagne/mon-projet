@@ -31,6 +31,8 @@ revue_claude: 2026-12-15
 
 ###### Questions
 
+Quelle comédie aligne [[Richard Bohringer]], [[Richard Anconina]], [[Élie Kakou]], [[Bruno Solo]], [[Vincent Elbaz]] et [[José Garcia]] ?
+
 Dans quelle comédie de 1997 Eddie, embauché par un patron du Sentier qui le croit juif, se fait-il passer pour juif auprès de ses amis et de Sandra ([[Amira Casar]]) ?
 
 Quel film de 1997 suit un jeune chômeur embauché dans l'entrepôt de textile American Dream, dans le quartier du [[Sentier (quartier de Paris)|Sentier]] ?
@@ -41,6 +43,6 @@ Quelle comédie de [[Thomas Gilou]] écrite par [[Michel Munz]] et [[Gérard Bit
 
 [[La Vérité si je mens !]] est un film culte de la comédie française réalisé par [[Thomas Gilou]], sorti en 1997. 
 
-Il met en vedette [[Richard Anconina]], [[José Garcia]], [[Bruno Solo]], [[Gad Elmaleh]], et [[Gilbert Melki]], qui incarnent des personnages travaillant dans le quartier du [[Sentier]] à [[Paris]], un lieu emblématique de l'industrie textile. 
+Il met en vedette des personnages travaillant dans le quartier du [[Sentier]] à [[Paris]], un lieu emblématique de l'industrie textile. 
 
 Un fait peu connu est que le film a été un tel succès qu'il a généré non seulement deux suites, [[La Vérité si je mens ! 2]] en 2001 et [[La Vérité si je mens ! 3]] en 2012, mais il est devenu l'une des franchises cinématographiques françaises les plus lucratives de l'époque. 

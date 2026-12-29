@@ -29,16 +29,18 @@ culture_g_score: 60
 culture_g_justification: "Comédie britannique connue et récompensée, mais dont les possibilités de questions restent assez circonscrites."
 revue_claude: 2026-12-16
 ---
-![Image de The Full Monty](https://upload.wikimedia.org/wikipedia/commons/5/52/Kiwi_Full_Monty_Hosta.jpg)
+![[Pasted image 20261229134301.png]]
 
 ###### Questions
 
 Quel film britannique de 1997 raconte l'histoire de six chômeurs de [[Sheffield]] qui se lancent dans le strip-tease ?
 
-Quel film de [[Peter Cattaneo]] remporte en 1998 le [[British Academy Film Award du meilleur film|BAFTA du meilleur film]] ?
-
-Quel film avec [[Robert Carlyle]] a été adapté en comédie musicale, créée à Broadway en 2000 ?
+Quel film de 1997 de [[Peter Cattaneo]] avec [[Robert Carlyle]]  remporte en 1998 le [[British Academy Film Award du meilleur film|BAFTA du meilleur film]] et a été adapté en comédie musicale, créée à Broadway en 2000 ?
 
 ###### Description
 
-[[The Full Monty]], film britannique réalisé par [[Peter Cattaneo]] et sorti en 1997, dépeint la vie d'un groupe de chômeurs en [[Angleterre]] qui décident de monter un spectacle de strip-tease pour collecter de l'argent. Le film se déroule à [[Sheffield]], une ville autrefois prospère grâce à l'industrie de l'acier, symbolisant la situation économique des années 1990. Avec des acteurs comme [[Robert Carlyle]], qui incarne le personnage principal, [[Gaz]], le film explore des thèmes de masculinité et de redéfinition des rôles sociaux avec humour et sensibilité. Nommé pour l'Oscar du meilleur film, [[The Full Monty]] a remporté le [[BAFTA]] du meilleur film britannique en 1998.
+[[The Full Monty]], film britannique réalisé par [[Peter Cattaneo]] et sorti en 1997, dépeint la vie d'un groupe de chômeurs en [[Angleterre]] qui décident de monter un spectacle de strip-tease pour collecter de l'argent. 
+
+Le film se déroule à [[Sheffield]], une ville autrefois prospère grâce à l'industrie de l'acier, symbolisant la situation économique des années 1990. A
+
+vec des acteurs comme [[Robert Carlyle]], qui incarne le personnage principal, [[Gaz]], le film explore des thèmes de masculinité et de redéfinition des rôles sociaux.

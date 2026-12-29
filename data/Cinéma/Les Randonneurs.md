@@ -29,9 +29,7 @@ culture_g_score: 40
 culture_g_justification: "Comédie française des années 1990 identifiable par son casting, mais trop secondaire pour constituer une priorité."
 revue_claude: 2026-12-17
 ---
-![Image de Les Randonneurs](https://upload.wikimedia.org/wikipedia/commons/0/04/Labeaume_-_Poteau_de_signalisation_pour_les_randonneurs_-_Labeaume_et_Rosi%C3%A8res.jpg)
-
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/30RmEyZdIYdYpSTkMtgtKt" width="100%" height="200" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+![[Pasted image 20261229134058.png]]
 ###### Questions
 
 Quel film de [[Philippe Harel]] attire 1,42 million de spectateurs en 1997 et connaît une suite à Saint-Tropez ?
@@ -42,4 +40,8 @@ Dans quel film de 1997 cinq trentenaires en délicatesse sentimentale partent-il
 
 ###### Description
 
-Le film [[Les Randonneurs]], réalisé par [[Philippe Harel]] en 1997, est une comédie française qui suit les aventures rocambolesques d'un groupe d'amis partant en randonnée en [[Corse]]. Le casting inclut des acteurs notables tels que [[Vincent Elbaz]], [[Karin Viard]], [[Géraldine Pailhas]], [[Mathilde Seigner]] et [[Benoît Poelvoorde]], qui jouent des personnages aussi divers qu'attachants. Le film a été suffisamment populaire pour engendrer une suite, [[Les Randonneurs à Saint-Tropez]], sortie en 2008, conservant une partie de la distribution originale. Avec un ton humoristique et des paysages pittoresques, [[Les Randonneurs]] a su captiver un large public et reste un film emblématique du genre en France.
+Le film [[Les Randonneurs]], réalisé par [[Philippe Harel]] en 1997, est une comédie française qui suit les aventures rocambolesques d'un groupe d'amis partant en randonnée en [[Corse]]. 
+
+Le casting inclut des acteurs notables tels que [[Vincent Elbaz]], [[Karin Viard]], [[Géraldine Pailhas]], [[Mathilde Seigner]] et [[Benoît Poelvoorde]]. 
+
+Le film a été suffisamment populaire pour engendrer une suite, [[Les Randonneurs à Saint-Tropez]], sortie en 2008, conservant une partie de la distribution originale. 

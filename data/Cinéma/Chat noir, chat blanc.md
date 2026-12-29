@@ -33,15 +33,18 @@ revue_claude: 2026-12-16
 ---
 ![[Pasted image 20250323112753.png]]
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4P4azrM6KsoPhlIp3mbcsV" width="100%" height="200" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 ###### Questions
 
 Quel film d'[[Emir Kusturica]] vaut à son auteur le [[Lion d'argent]] du meilleur réalisateur à la [[Mostra de Venise]] en 1998 ?
 
-Quel film d'[[Emir Kusturica]] sorti en 1998 a pour musique celle du [[Emir Kusturica and The No Smoking Orchestra|No Smoking Orchestra]] ?
+Quel film d'[[Emir Kusturica]] sorti en 1998 a pour musique celle du [[Emir Kusturica and The No Smoking Orchestra|No Smoking Orchestra]] avec [[Goran Bregović]] ?
 
-Dans quel film de 1998 Matko, gitan des rives du [[Danube]], projette-t-il de détourner un train d'essence entre la Serbie et la Bulgarie ?
+Dans quel film de 1998 Matko, gitan des rives du [[Danube]], projette-t-il de détourner un train d'essence entre la [[Serbie]] et la [[Bulgarie]] ?
 
 ###### Description
 
-[[Chat noir, chat blanc]] est un film réalisé par [[Emir Kusturica]], sorti en 1998. Cette comédie burlesque se déroule en Serbie et met en scène les aventures rocambolesques de [[Matko Destanov]], joué par [[Bajram Severdzan]], un petit magouilleur. Le long métrage a été présenté au [[Festival de Venise]] où [[Emir Kusturica]] a remporté le [[Lion d'Argent]] pour la meilleure réalisation. La musique, un élément clé du film, a été composée par le groupe de [[Goran Bregović]], renforçant son ambiance festive et excentrique.
+[[Chat noir, chat blanc]] est un film réalisé par [[Emir Kusturica]], sorti en 1998. 
+
+Cette comédie burlesque se déroule en Serbie et met en scène les aventures rocambolesques de [[Matko Destanov]], joué par [[Bajram Severdzan]], un petit magouilleur. 
+
+Le long métrage a été présenté au [[Festival de Venise]] où [[Emir Kusturica]] a remporté le [[Lion d'Argent]] pour la meilleure réalisation. La musique, un élément clé du film, a été composée par le groupe de [[Goran Bregović]].
