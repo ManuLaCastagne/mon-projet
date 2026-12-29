@@ -27,16 +27,13 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Classique de la littérature québécoise et canadienne, mais principalement interrogé sous l’angle de son intrigue, de Louis Hémon et du Québec rural."
+revue_claude: 2026-12-29
 ---
 ![Image de Maria Chapdelaine](https://upload.wikimedia.org/wikipedia/commons/6/6c/Maria_Chapdelaine.png)
 
 ###### Questions
 
 Dans quel roman publié en 1913 par [[Louis Hémon]] peut-on suivre l'histoire d'une jeune femme confrontée à un choix amoureux dans le milieu rural du [[Québec]] au début du XXe siècle ? <!-- score: 4 -->
-
-Quel ouvrage raconte l'histoire d'une héroïne qui symbolise le courage et la résilience face aux épreuves, devenu un classique de la littérature canadienne, et dont l'auteur est mort tragiquement en 1913 avant de voir la publication ?
-
-Dans quelle œuvre, adaptée plusieurs fois au cinéma, retrouve-t-on un portrait poignant de la vie et des défis des colons dans la région du [[Lac Saint-Jean]] au [[Canada huit ans avant la Première Guerre mondiale]] ?
 
 ###### Description
 

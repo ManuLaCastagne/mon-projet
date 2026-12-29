@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Spécialiste reconnu des couleurs, de l’héraldique et du Moyen Âge, utile sur plusieurs thèmes mais encore peu fréquent dans les quiz généralistes."
+revue_claude: 2026-12-29
 ---
 ![Image de Michel Pastoureau](https://upload.wikimedia.org/wikipedia/commons/4/4f/Michel_Pastoureau.png)
 
@@ -36,9 +37,9 @@ culture_g_justification: "Spécialiste reconnu des couleurs, de l’héraldique 
 
 Quel historien et spécialiste français de la [[symbolique]] a écrit une série d'ouvrages consacrés à la signification des couleurs, dont "Bleu : [[Histoire d'une couleur]]", publié en 2002 ?
 
-Quel auteur a remporté le prix [[Médicis]] essai en 2019 pour son livre "Le Loup. Une histoire culturelle" ?
+Quel historien reçoit le prix Médicis essai en 2010 pour « Les Couleurs de nos souvenirs » ?
 
-Quel historien et médiéviste français a été élu membre de l'[[Académie des inscriptions et belles-lettres]] en 2006 ?
+Quel historien médiéviste est élu en 2006 correspondant de l'[[Académie des inscriptions et belles-lettres]] ?
 
 ###### Description
 

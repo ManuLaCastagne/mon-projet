@@ -29,16 +29,13 @@ pays:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Le Livre blanc est une œuvre notable de Cocteau par ses thèmes et son contexte, mais sa fréquence et sa portée quiz restent limitées."
+revue_claude: 2026-12-29
 ---
 ![Image de Le Livre blanc](https://upload.wikimedia.org/wikipedia/commons/c/c9/White_paper_lanterns_hanging_in_Buden_Yasaka_Shrine_in_Kyoto_Japan.jpg)
 
 ###### Questions
 
 Quel roman de [[Jean Cocteau]], publié en 1928, aborde les thèmes de l'homosexualité à une époque où le sujet était encore tabou ?
-
-Quel ouvrage controversé se cache sous ce titre énigmatique et fut auto-publié par son auteur en raison de son contenu audacieux et de son refus par les éditeurs de l'époque ?
-
-Quel livre, souvent attribué à tort à une période postérieure, a en réalité été publié initialement en 1928 et explore les tourments intérieurs de son personnage principal ?
 
 ###### Description
 

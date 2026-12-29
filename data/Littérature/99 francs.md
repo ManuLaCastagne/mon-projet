@@ -22,15 +22,14 @@ indice_6:
   - critique du marketing
 culture_g_score: 56
 culture_g_justification: "Roman contemporain identifiable par Beigbeder, la publicité et son adaptation cinématographique, avec une portée culturelle toutefois moyenne."
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20260816110720.png]]
 ###### Questions
 
 Quel est le titre du roman publié par [[Frédéric Beigbeder]] en 2000 qui explore le monde impitoyable de la publicité à travers les yeux de son personnage principal, [[Octave Parango]] ?
 
-Avant le passage à l'euro, sous quel titre a été publité le livre "14 euros 99" de [[Frédéric Beigbeder]] ?
-
-Quel livre de Beigbeder a été adapté au cinéma avec [[Jean Dujardin]] en rôle-titre ?
+Quel roman de [[Frédéric Beigbeder]] est adapté au cinéma en 2007 par Jan Kounen, avec [[Jean Dujardin]] ?
 ###### Description
 
 [[99 francs]] est un roman satirique publié en 2000 par [[Frédéric Beigbeder]], qui explore le monde impitoyable de la publicité à travers les yeux de son personnage principal, [[Octave Parango]]. 

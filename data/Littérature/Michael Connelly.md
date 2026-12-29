@@ -30,7 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Auteur policier reconnu pouvant servir pour quelques questions sur le roman noir américain, mais restant secondaire dans une culture générale large."
-revue_claude: 2026-12-10
+revue_claude: 2026-12-29
 ---
 ![Image de Michael Connelly](https://upload.wikimedia.org/wikipedia/commons/4/4a/Michael_connelly_2007.jpg)
 

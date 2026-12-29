@@ -29,16 +29,17 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Écrivain français contemporain connu pour quelques succès populaires, mais encore secondaire dans la culture générale classique."
+revue_claude: 2026-12-29
 ---
 ![Image de Grégoire Delacourt](https://upload.wikimedia.org/wikipedia/commons/8/8d/Gregoire_Delacourt.jpg)
 
 ###### Questions
 
-Qui a publié son premier roman, [[L'Écrivain de la famille]] en 2011, et qui a ensuite remporté le [[Prix Marcel Pagnol]] ?
+Quel romancier publie en 2011, à cinquante ans, son premier roman « [[L'Écrivain de la famille]] » ?
 
 Qui a écrit "La Liste de mes envies" en 2012, avec un personnage principal qui remporte le [[jackpot du Loto]] ?
 
-En 2015, quel écrivain a suscité une polémique suite à l'usage du nom de l'actrice [[Scarlett Johansson]], conduisant à une action en justice de sa part ?
+Quel romancier est poursuivi par [[Scarlett Johansson]] pour son roman « La Première chose qu'on regarde » (2013) ?
 
 ###### Description
 

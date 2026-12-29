@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Écrivain prolifique et académicien lié au prix Goncourt, mais rarement prioritaire dans les quiz généralistes contemporains."
+revue_claude: 2026-12-29
 ---
 ![Image de Henri Troyat](https://upload.wikimedia.org/wikipedia/commons/5/5c/Henri_Troyat.jpg)
 
@@ -37,9 +38,7 @@ culture_g_justification: "Écrivain prolifique et académicien lié au prix Gonc
 
 Quel écrivain, d'origine russe, a reçu le [[Prix Goncourt]] en 1938 pour son roman "L'Araigne"?
 
-Qui est l'auteur, membre de l'[[Académie française]], qui a été élu à cette institution en 1959, occupant le fauteuil 28?
-
-Quel écrivain prolifique, ayant à son actif plus de 100 ouvrages, a commencé sa carrière littéraire avec le roman "Faux Jour" publié en 1935?
+Quel écrivain né en Russie, élu à l'[[Académie française]] en 1959, signe la saga « Tant que la Terre durera » ?
 
 ###### Description
 

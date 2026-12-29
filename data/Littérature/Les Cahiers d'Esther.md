@@ -23,6 +23,7 @@ auteur:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "BD contemporaine populaire liée à Riad Sattouf et à la société française, mais encore peu fréquente dans les quiz classiques."
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20250503121148.png]]
 ###### Questions

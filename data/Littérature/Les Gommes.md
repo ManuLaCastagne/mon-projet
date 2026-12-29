@@ -33,18 +33,16 @@ pays:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roman fondateur du Nouveau Roman intéressant pour Robbe-Grillet et ses procédés narratifs, mais relativement spécialisé."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-29
 ---
 ![Image de Les Gommes](https://upload.wikimedia.org/wikipedia/commons/6/6a/Alain_Robbe-Grillet.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/1/1e/Erasers_2023.jpg -->
 
 ###### Questions
 
-Dans quel roman de [[Alain Robbe-Grillet]], publié en 1953, le lecteur découvre-t-il une intrigue labyrinthique marquée par un personnage obsédé par la répétition d'un meurtre ?
+Quel roman d'[[Alain Robbe-Grillet]], publié en 1953, enferme son enquêteur dans une seule ville pendant deux jours ?
 
-Quel ouvrage inaugure le mouvement littéraire du [[Nouveau Roman]], ayant pour thème central la quête d'un détective nommé [[Wallace]] dans une ville frappée par de mystérieux assassinats ?
-
-Dans quelle œuvre, se déroulant sur une période de sept jours, le personnage principal enquête-t-il sur le potentiel meurtre d'un homme nommé [[Daniel Dupont]], seulement pour découvrir des similitudes avec le mythe d'[[Œdipe]] ?
+Dans quel roman de 1953 l'enquêteur Wallas recherche-t-il les assassins de Daniel Dupont, qui a en réalité survécu à l'attentat ?
 
 ###### Description
 
