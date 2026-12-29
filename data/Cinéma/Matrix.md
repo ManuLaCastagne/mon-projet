@@ -26,7 +26,7 @@ culture_g_justification: "Film emblématique abordable par la science-fiction, l
 revue_claude: 2026-12-14
 ---
 ![Image de Matrix](https://upload.wikimedia.org/wikipedia/commons/b/b3/Wachowskis.jpg)
-<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/23/Rhodochrosite_on_Matrix_-_Peru.jpg -->
+
 
 ###### Questions
 
@@ -38,4 +38,6 @@ Quel film a introduit le concept de la "pilule rouge" et "pilule bleue" qui est 
 
 ###### Description
 
-[[Matrix]] est un film de science-fiction sorti en [[1999]], réalisé par les sœurs [[Lana Wachowski|Lana]] et [[Lilly Wachowski|Lilly Wachowski]]. Il met en scène [[Keanu Reeves]], né à [[Beyrouth]], dans le rôle emblématique de [[Neo]]. Un fait étonnant à propos de [[Matrix]] est qu'il a révolutionné l'usage des effets spéciaux avec la technique du "bullet time", permettant de filmer des scènes au ralenti avec un mouvement de caméra fluide et tridimensionnel. Le film est non seulement devenu une référence culturelle mais a aussi rapporté plus de 460 millions de dollars au box-office mondial, établissant un record pour un film classé "R" aux [[États-Unis]] à l'époque.
+[[Matrix]] est un film de science-fiction sorti en [[1999]], réalisé par les sœurs [[Wachowski]]. Il met en scène [[Keanu Reeves]] dans le rôle emblématique de [[Neo]]. 
+
+[[Matrix]] a révolutionné l'usage des effets spéciaux avec la technique du "[[bullet time]]".

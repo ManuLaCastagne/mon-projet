@@ -29,7 +29,7 @@ culture_g_score: 80
 culture_g_justification: "Œuvre majeure d'Almodóvar, régulièrement mobilisée via l'Oscar, Penélope Cruz, ses thèmes et ses références théâtrales."
 revue_claude: 2026-12-15
 ---
-![Image de Tout sur ma mère](https://upload.wikimedia.org/wikipedia/commons/a/a9/Todo_sobre_mi_madre_%286931265504%29.jpg)
+![[Pasted image 20261229182952.png]]
 
 ###### Questions
 
@@ -41,4 +41,10 @@ Dans quel film l'infirmière Manuela perd-elle son fils, renversé par une voitu
 
 ###### Description
 
-[[Tout sur ma mère]] est un film dramatique espagnol réalisé par [[Pedro Almodóvar]] et sorti en 1999. Ce chef-d'œuvre explore des thèmes comme la maternité, l'identité et la perte à travers le voyage émotionnel de [[Manuela]], interprétée par [[Cecilia Roth]], après la mort tragique de son fils, [[Esteban]]. Le film a remporté l'Oscar du meilleur film en langue étrangère lors de la 72e cérémonie des [[Academy Awards]] en 2000. La bande originale a été composée par [[Alberto Iglesias]], collaborateur fréquent d'Almodóvar, ajoutant une dimension poignante à l'œuvre.
+[[Tout sur ma mère]] est un film dramatique espagnol réalisé par [[Pedro Almodovar|Pedro Almodóvar]] et sorti en 1999. 
+
+Ce chef-d'œuvre explore des thèmes comme la maternité, l'identité et la perte à travers le voyage émotionnel de [[Manuela]], interprétée par [[Cecilia Roth]], après la mort tragique de son fils, [[Esteban]]. 
+
+Le film a remporté l'Oscar du meilleur film en langue étrangère lors de la 72e cérémonie des [[Academy Awards]] en 2000. 
+
+La bande originale a été composée par [[Alberto Iglesias]], collaborateur fréquent d'Almodóvar.
