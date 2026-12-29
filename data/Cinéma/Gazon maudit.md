@@ -31,7 +31,7 @@ culture_g_score: 60
 culture_g_justification: "Comédie française populaire abordant des thèmes sociétaux identifiables, sans être un classique majeur du cinéma mondial."
 revue_claude: 2026-12-16
 ---
-![Image de Gazon maudit](https://upload.wikimedia.org/wikipedia/commons/3/3a/French_Twist_Caf%C3%A9_04.JPG)
+![[Pasted image 20261229132845.png]]
 
 ###### Questions
 
@@ -43,4 +43,6 @@ Quelle comédie française de 1995, distribuée aux États-Unis sous le titre ''
 
 ###### Description
 
-[[Gazon maudit]] est un film français réalisé par [[Josiane Balasko]], sorti en 1995. Ce long métrage raconte l'histoire de [[Laurent Lafaye]], interprété par [[Alain Chabat]], un homme marié à [[Loli]], jouée par [[Victoria Abril]], dont la vie est bouleversée par l'arrivée d'une camionneuse lesbienne, [[Marie-Jo]], incarnée par [[Josiane Balasko]]. Lors de sa sortie, le film a connu un grand succès avec plus de 3 millions d'entrées en France. La performance exceptionnelle de [[Josiane Balasko]] et de ses co-stars a valu au film une nomination pour le [[César du meilleur film]] en 1996.
+[[Gazon maudit]] est un film français réalisé par [[Josiane Balasko]], sorti en 1995. 
+
+Ce long métrage raconte l'histoire de [[Laurent Lafaye]], interprété par [[Alain Chabat]], un homme marié à [[Loli]], jouée par [[Victoria Abril]], dont la vie est bouleversée par l'arrivée d'une camionneuse lesbienne, [[Marie-Jo]], incarnée par [[Josiane Balasko]]. 
