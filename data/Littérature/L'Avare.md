@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Comédie incontournable de Molière, fréquemment interrogée à travers Harpagon, ses répliques, son intrigue et le théâtre classique."
+revue_claude: 2026-12-29
 ---
 ![Image de L'Avare](https://upload.wikimedia.org/wikipedia/commons/9/9f/Moli%C3%A8re%2C_L%27Avare_%E2%80%94_Classiques_Illustr%C3%A9s_Vaubourdolle%2C_couverture.jpg)
 
@@ -36,7 +37,7 @@ culture_g_justification: "Comédie incontournable de Molière, fréquemment inte
 
 Quelle pièce de [[Molière]], publiée pour la première fois en 1669, se concentre sur le personnage d'[[Harpagon]] et ses obsessions financières démesurées ? 
 
-Quel chef-d'œuvre de [[Molière]] met en scène une intrigue où l'amour filial affronte la cupidité d'un père avare dans la France du XVIIe siècle ? 
+Dans quelle comédie de [[Molière]] le père veut-il marier sa fille Élise au vieil Anselme, qui la prend « sans dot » ?
 
 Dans quelle œuvre, présentée pour la première fois à Paris le 9 septembre 1668, trouve-t-on le personnage avare nommé [[Harpagon]] ?
 

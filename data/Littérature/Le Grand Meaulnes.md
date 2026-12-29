@@ -26,14 +26,15 @@ pays:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Grand classique scolaire de la littérature française, souvent associé à Alain-Fournier et à son atmosphère onirique, mais peu transversal hors littérature."
+revue_claude: 2026-12-29
 ---
 ![Image de Le Grand Meaulnes](https://upload.wikimedia.org/wikipedia/commons/b/b0/Alain_Fournier.jpg)
 
 ###### Questions
 
-Quelle œuvre, publiée en 1913 par [[Alain-Fournier]], est reconnue pour sa prose lyrique et son atmosphère onirique, mêlant rêve et réalité dans une quête idéalisée en [[Sologne]] ?
+Quel roman d'[[Alain-Fournier]], publié en 1913, raconte l'amour d'un étudiant pour Yvonne de Galais, rencontrée lors d'une noce ?
 
-Quel roman de 1913 est raconté par le meilleur ami du narrateur François Seurel ? 
+Quel roman de 1913 est raconté par François Seurel, fils d'instituteurs et seul ami du héros ?
 
 ###### Description
 

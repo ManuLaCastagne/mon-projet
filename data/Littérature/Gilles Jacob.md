@@ -29,16 +29,15 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Figure importante du Festival de Cannes, mais ses ouvrages et son parcours restent peu fréquents dans les quiz généralistes."
+revue_claude: 2026-12-29
 ---
 ![Image de Gilles Jacob](https://upload.wikimedia.org/wikipedia/commons/c/c0/Direction_du_Festival_de_Cannes_en_2009ds.jpg)
 
 ###### Questions
 
-Quel ancien président du [[Festival de Cannes]] a écrit le livre "[[Le Festival n’a pas eu lieu]]" en 2020 ?
+Quel ancien président du [[Festival de Cannes]] publie en 2009 ses souvenirs, « [[La Vie passera comme un rêve]] » ?
 
-Quel écrivain français, également critique de cinéma, a publié ses mémoires intitulées "[[La Vie passera comme un rêve]]" en 2018 ?
-
-Qui est l'auteur du roman "[[Un homme cruel]]", publié en 2006, qui explore la vie d'un cinéaste fictif ?
+Qui publie en 2016 le livre « [[Un homme cruel]] » chez Grasset ?
 
 ###### Description
 

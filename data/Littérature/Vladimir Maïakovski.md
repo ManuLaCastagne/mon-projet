@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Poète majeur du futurisme russe et de la révolution, important historiquement mais moins fréquent dans les quiz francophones généralistes."
+revue_claude: 2026-12-29
 ---
 ![Image de Vladimir Maïakovski](https://upload.wikimedia.org/wikipedia/commons/5/50/Majakovszkij.jpg)
 

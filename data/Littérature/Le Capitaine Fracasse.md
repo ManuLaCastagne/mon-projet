@@ -25,6 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roman de cape et d’épée reconnu de Théophile Gautier, mais moins présent dans les quiz généralistes que les grands classiques du genre."
+revue_claude: 2026-12-29
 ---
 ![Image de Capitaine Fracasse](https://upload.wikimedia.org/wikipedia/commons/6/64/Le_Capitaine_Fracasse_Gustave_Dor%C3%A9.png)
 
@@ -32,11 +33,7 @@ culture_g_justification: "Roman de cape et d’épée reconnu de Théophile Gaut
 
 En 1863, quel roman de cape et d'épée de [[Théophile Gautier]] raconte les aventures d'une troupe de comédiens ambulants ?
 
-Quel roman publié pour la première fois en 1863 est une œuvre majeure de [[Théophile Gautier]] où un noble désargenté devient un acteur itinérant ?
-
 Quel ouvrage littéraire raconte les aventures du [[baron de Sigognac]] qui se métamorphose en un célèbre personnage de théâtre ?
-
-Quel roman, dont une des adaptations cinématographiques date de 1943, narre les péripéties d'un jeune noble endossant le rôle d'un héros masqué et flamboyant ? <!-- score: 3 -->
 
 ###### Description
 

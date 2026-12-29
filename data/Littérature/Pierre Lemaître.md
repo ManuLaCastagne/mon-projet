@@ -24,6 +24,7 @@ questions:
   - En 2013, à quel écrivain a-t-on décerné le prix Goncourt pour son roman "Au revoir là-haut"?
 culture_g_score: 64
 culture_g_justification: "Écrivain contemporain récompensé par le Goncourt, utile surtout autour de ses romans les plus connus et de la littérature récente."
+revue_claude: 2026-12-29
 ---
 ![Image de Pierre Lemaître](https://upload.wikimedia.org/wikipedia/commons/c/cc/Pierre_Lemaitre_%E2%80%94_Salon_du_livre_de_Paris_-_23_mars_2014_recadr%C3%A9e.jpg)
 
@@ -31,7 +32,7 @@ culture_g_justification: "Écrivain contemporain récompensé par le Goncourt, u
 
 Qui a écrit la trilogie "[[Les Enfants du Désastre]]" ?
 
-Qui est en train d'écrire la tétralogie "[[Les années glorieuses]]" ?
+Quel romancier entame en 2022 avec « Le Grand Monde » la tétralogie « [[Les années glorieuses]] » ?
 ###### Description
 
 Pierre Lemaître est un écrivain français renommé, principalement connu pour ses thrillers et ses œuvres littéraires puissantes qui interrogent profondément la nature humaine. En 2013, il remporte le prestigieux [[Prix Goncourt]] pour son roman "Au revoir là-haut", une œuvre qui plonge dans les conséquences de la [[Première Guerre mondiale]] sur la société française.

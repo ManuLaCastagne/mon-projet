@@ -24,6 +24,7 @@ questions:
  - Dans quel roman de Cormac McCarthy, publié en France en 2008, un jeune garçon accompagne-t-il...
 culture_g_score: 80
 culture_g_justification: "Roman post-apocalyptique majeur de Cormac McCarthy, régulièrement identifié par le Pulitzer, son adaptation et son intrigue père-fils."
+revue_claude: 2026-12-29
 ---
 ![Image de La Route](https://upload.wikimedia.org/wikipedia/commons/7/7a/Amboy_%28California%2C_USA%29%2C_Hist._Route_66_--_2012_--_1.jpg)
 
@@ -33,7 +34,7 @@ Quel roman de [[Cormac McCarthy]] a remporté le [[Prix Pulitzer]] de la fiction
 
 Dans quel roman post-apocalyptique publié en 2006, un père et son fils voyagent à travers des États-Unis dévastés ?
 
-Quel livre, adapté au cinéma en 2009, a été écrit par [[Cormac McCarthy]] et raconte l'histoire d'une survie le long d'une route ?
+Quel roman de [[Cormac McCarthy]] est adapté au cinéma en 2009 par John Hillcoat, avec [[Viggo Mortensen]] dans le rôle du père ?
 
 ###### Description
 

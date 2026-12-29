@@ -34,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Intellectuel français majeur, rentable pour des questions sur la sociologie, la philosophie, la Résistance et la pensée de la complexité."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-29
 actualite: 2026
 ---
 ![Image de Edgar Morin](https://upload.wikimedia.org/wikipedia/commons/c/cf/Edgar_Morin_LslaP_1549751.jpg)

@@ -29,16 +29,13 @@ pays:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Roman important de Colette et utile pour la littérature féminine, mais relativement peu présent dans les quiz généralistes."
+revue_claude: 2026-12-29
 ---
 ![Image de La Vagabonde](https://upload.wikimedia.org/wikipedia/commons/b/bb/Rogue_River_Oregon_USA.jpg)
 
 ###### Questions
 
 Quel roman écrit par [[Colette]] en 1910 met en scène une artiste de music-hall prénommée [[Renée Néré]]?
-
-Quel livre, publié par [[Colette]] au début du XXe siècle, explore l'indépendance féminine à travers le personnage principal évoluant dans le Paris des années 1900?
-
-Dans quel ouvrage de [[Colette]], adapté en film en 1986, suit-on l'histoire d'une femme qui devient une aventurière volontairement seule après un mariage décevant?
 
 ###### Description
 

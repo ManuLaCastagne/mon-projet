@@ -24,6 +24,7 @@ questions:
  - Publication fondée à l'initiative  de personnalités comme Charles-Louis Philippe, mon 1er numéro officiel a paru le 1er février 1909. Ayant notamment compté Marcel Proust parmi mes nombreux collaborateurs  et j'ai été, dès 1911, la propriété exclusive de Gaston Gallimard. Revue littéraire...
 culture_g_score: 56
 culture_g_justification: "Revue centrale de la littérature française du XXe siècle, mais connaissance surtout utile dans les questions spécialisées sur l’édition et les écrivains."
+revue_claude: 2026-12-29
 ---
 ![Image de Nouvelle Revue française](https://upload.wikimedia.org/wikipedia/commons/e/e0/NRF_Num%C3%A9ro_1_F%C3%A9vrier_1909.jpg)
 
@@ -32,8 +33,6 @@ culture_g_justification: "Revue centrale de la littérature française du XXe si
 Quel périodique littéraire fondé en 1908 par [[André Gide]] et [[Jean Schlumberger]] a été un pilier de la scène littéraire française et un espace de publication pour de nombreux écrivains influents ?
 
 Quel est le nom de la revue qui, suite à sa suspension pendant la [[Seconde Guerre mondiale]], a été relancée en 1953 sous la direction de [[Jean Paulhan]] ? <!-- score: 4 -->
-
-Sous quelle publication [[Marcel Proust]] a-t-il publié en 1912 un fragment de [[À la recherche du temps perdu]], marquant une première diffusion de son travail avant la parution complète de son roman ? <!-- score: 2 -->
 
 ###### Description
 

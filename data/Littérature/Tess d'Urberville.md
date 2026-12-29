@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Grand classique de Thomas Hardy, fréquemment associé aux injustices de l'époque victorienne et au destin tragique de son héroïne."
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261205191027.png]]
 
@@ -35,8 +36,6 @@ culture_g_justification: "Grand classique de Thomas Hardy, fréquemment associé
 Dans quel roman de [[Thomas Hardy]] une jeune fille, séduite puis abandonnée, devient-elle une meurtrière ?
 
 Quel roman de [[Thomas Hardy]], publié en 1891, raconte l'histoire tragique de [[Tess Durbeyfield]] et met en lumière les injustices sociales et sexuelles de l'époque victorienne ? 
-
-Quel classique de la littérature anglaise, dont l'édition originale a été publiée en 1891, explore le destin d'une héroïne victime de ses origines sociales et des inégalités de l'ère victorienne ?
 
 ###### Description
 

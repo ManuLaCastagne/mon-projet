@@ -20,14 +20,14 @@ indice_5 :
   - Quatuor pour la fin du Temps
 indice_6 : 
   - Modes à transpositions limitées
-revue_claude: 2026-12-09
+revue_claude: 2026-12-29
 ---
 
 ![Image de Olivier Messiaen]()
 
 ###### Questions
 
-Quel compositeur français, né le 10 décembre 1908, transcrit dans sa musique des chants d'oiseaux ?
+Quel compositeur français, né le 10 décembre 1908, transcrit dans sa musique des chants d'[[Oiseaux|oiseaux]] ?
 
 Quel compositeur devient à 22 ans organiste de l'église de la Trinité à Paris ?
 
@@ -39,7 +39,7 @@ Il étudie au [[Conservatoire de Paris]], où il devient ensuite professeur d’
 
 Écrit en captivité pendant la [[Seconde Guerre mondiale]], son [[Quatuor pour la fin du Temps]] est créé le 15 janvier 1941 au [[Stalag VIII-A]], à [[Görlitz]], devant environ 400 personnes.
 
-Son langage musical intègre notamment les modes à transpositions limitées, les rythmes non rétrogradables et des transcriptions de chants d’oiseaux, éléments présents dans des œuvres comme [[Vingt Regards sur l’Enfant-Jésus]] et le [[Catalogue d’oiseaux]].
+Son langage musical intègre notamment les modes à transpositions limitées, les rythmes non rétrogradables et des transcriptions de chants d’[[Oiseaux|oiseaux]], éléments présents dans des œuvres comme [[Vingt Regards sur l’Enfant-Jésus]] et le [[Catalogue d’oiseaux]].
 
 ###### Archives description
 

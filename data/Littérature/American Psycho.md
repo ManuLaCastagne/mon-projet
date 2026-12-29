@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Roman controversé de Bret Easton Ellis, American Psycho est rentable grâce à son adaptation, son personnage et sa critique de la société de consommation."
+revue_claude: 2026-12-29
 ---
 ![Image de American Psycho](https://upload.wikimedia.org/wikipedia/commons/6/6c/American_Psycho_Title.jpg)
 
@@ -34,7 +35,7 @@ culture_g_justification: "Roman controversé de Bret Easton Ellis, American Psyc
 
 Quel roman écrit par [[Bret Easton Ellis]] en 1991 a créé la controverse en raison de sa violence et de son ton satirique sur le milieu des affaires new-yorkais ?
 
-Dans quel livre publié en 1991, le personnage principal s'appelle [[Patrick Bateman]] et mène une double vie de banquier et de tueur en série ?
+Dans quel roman publié en 1991, [[Patrick Bateman]], conseiller en gestion de patrimoine à [[Wall Street]], mène-t-il une double vie de tueur en série ?
 
 Quel ouvrage, adapté au cinéma en 2000 avec [[Christian Bale]] dans le rôle principal, explore les thèmes de la superficialité et du matérialisme à la fin des années 1980 ?
 

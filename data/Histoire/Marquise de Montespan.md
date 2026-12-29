@@ -4,6 +4,8 @@ tags:
   - France
   - Années_1660
   - XVIIe
+aliases:
+  - Madame de Montespan
 debut: 1640
 fin: 1707
 indice_1 : 
@@ -22,7 +24,7 @@ questions:
  - En 1680, quelle marquise, favorite officielle de Louis XIV, est célèbre pour sa beauté et son esprit, est nommé surintendante de la maison de la Reine ?
 culture_g_score: 60
 culture_g_justification: "Favorite de Louis XIV associée à Versailles, à l’affaire des Poisons et à Maintenon, mais d’importance plus secondaire."
-revue_claude: 2026-12-11
+revue_claude: 2026-12-29
 ---
 ![Image de Marquise de Montespan](https://upload.wikimedia.org/wikipedia/commons/d/d2/Madame_de_Montespan_Pierre_Mignard_Studio.JPG)
 ###### Questions

@@ -26,7 +26,7 @@ identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Écrivain, journaliste, aventurier et résistant français, Kessel permet plusieurs entrées classiques en littérature et en histoire."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-29
 ---
 
 ###### Questions

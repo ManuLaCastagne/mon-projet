@@ -24,18 +24,18 @@ questions:
  - A partir de 1856, quelle femme de lettres d'origine russe a publié à près de 60 ans ses 1ers ouvrages, comme "Les Petites Filles modèles"?
 culture_g_score: 80
 culture_g_justification: "La Comtesse de Ségur est une figure durable de la littérature jeunesse, fréquemment associée aux Malheurs de Sophie et à la Bibliothèque rose."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-29
 ---
 ![Image de La Comtesse de Ségur](https://upload.wikimedia.org/wikipedia/commons/2/28/Gaston_de_S%C3%A9gur_-_La_comtesse_de_S%C3%A9gur%2C_1841_%28couleurs%29.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/6/69/Comtesse_de_S%C3%A9gur_Jean_Boucher_Jardin_Luxembourg.jpg -->
 
 ###### Questions
 
-Quel auteur russe, née en 1799, est célèbre en France pour sa série de livres pour enfants publiés dans la [[Bibliothèque rose]] au [[XIXe siècle]] ?
+Quelle romancière française d'origine russe, née Sophie Rostopchine en 1799, publie ses livres pour enfants dans la [[Bibliothèque rose]] ?
 
-Qui a écrit le roman "Les Malheurs de [[Sophie]]", un ouvrage publié en 1858 faisant partie d'une trilogie connue en littérature enfance-jeunesse ?
+Quelle romancière a écrit « Les Malheurs de [[Sophie]] » (1858), premier volet d'une trilogie poursuivie par « Les Petites Filles modèles » et « Les Vacances » ?
 
-Quel écrivain a commencé sa carrière littéraire à l'âge de [[58 ans]], devenant un pilier de la littérature enfantine avec des ouvrages comme "Les Petites Filles modèles" ?
+Quelle romancière écrit son premier livre à plus de cinquante ans : des contes moraux destinés à ses petits-enfants, réunis sous le titre « Les Nouveaux Contes de fées » ?
 
 ###### Description
 

@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Prix Nobel portugais associé à plusieurs romans célèbres et à des débats religieux et politiques, mais moins fréquent dans les quiz généralistes."
+revue_claude: 2026-12-29
 ---
 ![Image de José Saramago](https://upload.wikimedia.org/wikipedia/commons/5/5c/JSJoseSaramago.jpg)
 

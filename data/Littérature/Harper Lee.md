@@ -28,7 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: Harper Lee est fortement associée à un roman majeur, au prix Pulitzer, aux droits civiques et à Truman Capote.
-revue_claude: 2026-12-03
+revue_claude: 2026-12-29
 ---
 ![Image de Harper Lee](https://upload.wikimedia.org/wikipedia/commons/d/dd/Harper_Lee_Medal.jpg)
 
@@ -36,9 +36,9 @@ revue_claude: 2026-12-03
 
 Quelle auteure américaine, née en 1926 en [[Alabama]], a remporté le [[Prix Pulitzer]] pour son roman publié en 1960 ?
 
-Quelle romancière américaine, amie d'enfance de [[Truman Capote]], a écrit « [[Ne tirez pas sur l'oiseau moqueur]] » ou To Kill a Mockingbird en VO ?
+Quelle romancière américaine, amie d'enfance de [[Truman Capote]], a écrit « [[Ne tirez pas sur l'oiseau moqueur]] » ?
 
-Quel auteur a connu un regain d'intérêt en 2015 avec la publication controversée d'un manuscrit retrouvé intitulé "[[Go Set a Watchman]]" ?
+Quelle romancière américaine publie en 2015 « [[Go Set a Watchman]] », un manuscrit longtemps resté inédit ?
 
 ###### Description
 

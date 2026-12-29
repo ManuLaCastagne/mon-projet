@@ -24,6 +24,7 @@ questions:
  - Quel personnage, créé par Alphonse Daudet en 1872, part chasser le lion en Afrique?
 culture_g_score: 60
 culture_g_justification: "Personnage emblématique de la littérature provençale et de l'œuvre de Daudet, régulièrement mobilisé autour de la fanfaronnade et des adaptations."
+revue_claude: 2026-12-29
 ---
 ![Image de Tartatin de Tarascon]()
 
@@ -31,9 +32,7 @@ culture_g_justification: "Personnage emblématique de la littérature provençal
 
 Quel personnage fictif créé par [[Alphonse Daudet]] en 1872 est connu pour ses aventures hautes en couleur dans le sud de la France ?
 
-Dans quel livre les exploits farfelus d'un fanfaron provençal ont-ils été popularisés sous forme de chroniques dans le journal [[Le Figaro (journal)|Le Figaro]] ?
-
-Quel héros littéraire, au cœur de l'ouvrage publié pour la première fois en volume en 1872, est associé à l'exagération et au mensonge en ayant inspiré des adaptations théâtrales et cinématographiques ?
+Quel antihéros d'[[Alphonse Daudet]] est le personnage principal de trois romans publiés en 1872, 1885 et 1890 ?
 
 ###### Description
 

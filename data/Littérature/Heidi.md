@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 81
 culture_g_justification: "Personnage mondialement célèbre de la littérature jeunesse, associé aux Alpes, à la Suisse, aux adaptations et à plusieurs personnages récurrents."
+revue_claude: 2026-12-29
 ---
 ![Image de Heidi](https://upload.wikimedia.org/wikipedia/commons/1/1a/Spyri_Heidi_Cover_1887.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Personnage mondialement célèbre de la littérature j
 
 Dans quelle œuvre littéraire créée par [[Johanna Spyri]] en 1880 une jeune orpheline est-elle envoyée vivre avec son grand-père dans les [[Alpes suisses]] ?
 
-Quel personnage de roman a été adapté en 1952 dans un film d'animation par les [[Studios Rankin/Bass]], mettant en avant l'histoire d'une fille vivant dans les montagnes suisses ?
+Quelle héroïne de roman suisse [[Shirley Temple]] incarne-t-elle au cinéma en 1937, sous la direction d'Allan Dwan ?
 
-Quel livre, écrit à l'origine en allemand, raconte l'histoire d'une jeune fille qui forme des liens étroits avec un garçon berger nommé [[Peter]] ?
+Dans quel roman la fillette des alpages part-elle vivre à Francfort comme compagne de Clara Sesemann, une enfant infirme ?
 
 ###### Description
 

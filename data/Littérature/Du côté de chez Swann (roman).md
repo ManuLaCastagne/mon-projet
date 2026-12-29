@@ -26,6 +26,7 @@ questions:
  - Menant une vie mondaine dans 2 milieux différents  chez les Guermantes et les Verdurin, j'épouse Odette de Crécy dont j'ai une fille prénommée Gilberte. Personnage de Marcel Proust dont le nom figure...
 culture_g_score: 84
 culture_g_justification: "Premier volume de Proust, régulièrement interrogé pour la madeleine, la mémoire involontaire et À la recherche du temps perdu."
+revue_claude: 2026-12-29
 ---
 ![Image de Du côté de chez Swann (roman)](https://upload.wikimedia.org/wikipedia/commons/7/71/Un_amour_de_Swann_%28a%29.pdf)
 
@@ -35,7 +36,7 @@ Quel est le premier volume de la série [[À la recherche du temps perdu]] publi
 
 Dans quel roman de [[Marcel Proust]] trouve-t-on l'épisode de la dégustation de la Madeleine qui ravive des souvenirs d'enfance ?
 
-Quel livre décrit les soirées mondaines autour de la famille [[Guermantes]] et est le début de l'œuvre majeure de [[Proust]] ?
+Quel roman de [[Marcel Proust]] raconte la passion d'un dandy pour Odette de Crécy, rencontrée dans le salon des Verdurin ?
 
 ###### Description
 

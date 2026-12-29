@@ -29,16 +29,17 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Poète germanophone majeur associé aux Lettres à un jeune poète, à Rodin et à la modernité littéraire européenne."
+revue_claude: 2026-12-29
 ---
 ![Image de Rainer Maria Rilke](https://upload.wikimedia.org/wikipedia/commons/5/5d/Rainer_Maria_Rilke_1900.jpg)
 
 ###### Questions
 
-Quel poète autrichien rencontré sa muse [[Lou Andreas-Salomé]] en 1897, influençant fortement son œuvre ?
+Quel poète autrichien rencontre en 1897 [[Lou Andreas-Salomé]], qui influence fortement son œuvre ?
 
 Quel poète a écrit les célèbres "[[Lettres à un jeune poète]]" adressées à [[Franz Xaver Kappus]] entre 1903 et 1908, offrant des conseils sur l'art et la vie artistique ?
 
-Qui a travaillé comme secrétaire entre 1905 et 1906, influençant sa perception de l'art et menant à la rédaction de l'ouvrage [[Auguste Rodin]] ? <!-- score: 5 -->
+Quel poète séjourne à Paris en 1902 et 1903 pour rédiger une monographie d'[[Auguste Rodin]] ?
 
 ###### Description
 

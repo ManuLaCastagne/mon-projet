@@ -24,14 +24,14 @@ questions:
  - Quel roman publié en 1851, dont le narrateur est engagé à bord d'un baleinier, doit-on à Herman Melville ?
 culture_g_score: 100
 culture_g_justification: "Chef-d’œuvre mondial de Melville, permettant des questions sur la littérature américaine, Achab, la mer, la baleine et les symboles de l’obsession."
+revue_claude: 2026-12-29
 ---
-
 
 ![Image de Moby Dick](https://upload.wikimedia.org/wikipedia/commons/c/cc/Moby_Dick_%28ship%2C_1976%29_005.JPG)
 
 ###### Questions
 
-Dans quel roman de [[Herman Melville]] publié en 1851 peut-on suivre les aventures du capitaine [[Achab]] en quête du célèbre cachalot blanc ?
+Dans quel roman de [[Herman Melville]] publié en 1851 le capitaine [[Achab]] traque-t-il un cachalot blanc ?
 
 Quel ouvrage de la littérature américaine met en scène un narrateur nommé [[Ishmael]] et son voyage à bord du navire [[Pequod]] ? <!-- score: 4 -->
 ###### Description

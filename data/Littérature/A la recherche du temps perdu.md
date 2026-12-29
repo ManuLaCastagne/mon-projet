@@ -22,12 +22,13 @@ indice_6:
   - Narrateur
 culture_g_score: 92
 culture_g_justification: "Chef-d'œuvre mondial de Proust, cette œuvre fournit de nombreux repères littéraires, stylistiques, biographiques et culturels."
+revue_claude: 2026-12-29
 ---
 ![Image de A la recherche du temps perdu](https://upload.wikimedia.org/wikipedia/commons/5/57/MS_A_la_recherche_du_temps_perdu.jpg)
 
 ###### Questions
 
-Quel recueil de Proust commence par "[[Du côté de chez Swann (roman)|Du Côté de chez Swann]]" et s'achève par "[[Le Temps retrouvé]]" ?
+Quel roman de [[Marcel Proust]] en sept tomes s'ouvre sur « [[Du côté de chez Swann (roman)|Du côté de chez Swann]] » et s'achève par « [[Le Temps retrouvé]] » ?
 
 Dans quelle œuvre littéraire, publiée en sept volumes entre 1913 et 1927, un narrateur sans nom raconte ses expériences et réflexions sur des événements de sa vie à [[Combray]] ?
 

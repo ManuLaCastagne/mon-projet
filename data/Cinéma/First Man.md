@@ -26,17 +26,17 @@ questions:
  - Quel film de Damien Chazelle, s'inspirant de faits réels, est sous-titré   "Le 1er homme sur la Lune" ?
 culture_g_score: 60
 culture_g_justification: "Biopic récent reliant cinéma et conquête spatiale, mais généralement moins fréquent que les sujets consacrés directement à Apollo 11 ou Armstrong."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-29
 ---
 ![Image de First Man](https://upload.wikimedia.org/wikipedia/commons/8/80/Exposure_%28%27De_hurkende_man%27%29_Lelystad._07-03-2022._%28d.j.b%29_01.jpg)
 
 ###### Questions
 
-Quel film de [[Damien Chazelle]] sorti en 2018, mettant en vedette [[Ryan Gosling]], retrace les événements marquants de la mission [[Apollo 11]] et le célèbre atterrissage lunaire ?
+Quel film de [[Damien Chazelle]] sorti en 2018 retrace, avec [[Ryan Gosling]], le parcours de [[Neil Armstrong]] jusqu'à la mission [[Apollo 11]] ?
 
 Quel long-métrage a remporté l'Oscar des meilleurs effets visuels aux [[Oscars 2019]] tout en dépeignant la vie de l'astronaute [[Neil Armstrong]] ?
 
-Quel film de 2018 adapte une biographie de [[Neil Armstrong]] écrite par [[James R. Hansen]], qui y apparaît dans le rôle de Kurt Debus ?
+Quel film de 2018 adapte la biographie de [[Neil Armstrong]] écrite par [[James R. Hansen]] ?
 
 ###### Description
 

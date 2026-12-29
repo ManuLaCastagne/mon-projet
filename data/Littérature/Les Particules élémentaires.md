@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman emblématique de Houellebecq, utile pour la littérature contemporaine et les prix littéraires, mais encore relativement spécialisé."
+revue_claude: 2026-12-29
 ---
 ![Image de Les Particules élémentaires](https://upload.wikimedia.org/wikipedia/commons/1/19/Les_Particules_%C3%A9l%C3%A9mentaires_%28fran%C3%A7ais%29%2C_Michel_Houellebecq.jpg)
 
@@ -36,7 +37,7 @@ culture_g_justification: "Roman emblématique de Houellebecq, utile pour la litt
 
 Quel roman de [[Michel Houellebecq]] publié en 1998 traite de la vie de deux demi-frères dans une société en mutation et explore les implications de la biotechnologie ?
 
-Quel ouvrage littéraire a remporté le [[Prix Novembre]] en 1998 avant d'être réédité dans la collection [[Folio]] en 1999 ?
+Quel roman de [[Michel Houellebecq]] reçoit le [[Prix Novembre]] en 1998 ?
 
 Dans quel roman un personnage masculin nommé [[Michel Djerzinski]] travaille-t-il comme chercheur dans un laboratoire au cours des années 1990 ?
 

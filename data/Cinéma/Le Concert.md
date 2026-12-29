@@ -31,7 +31,7 @@ pays:
 identite: a_verifier
 culture_g_score: 35
 culture_g_justification: "Le concert cinéma relie musique et projection, mais reste un concept culturel assez marginal dans les quiz généralistes."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261228172006.png]]
 ###### Questions

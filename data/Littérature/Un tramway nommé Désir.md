@@ -24,7 +24,7 @@ indice_6:
 culture_g_score: 60
 culture_g_justification: "Classique du théâtre américain, prix Pulitzer, et film d'Elia Kazan qui révèle Marlon Brando."
 creation: cm033
-revue_claude: 2026-12-10
+revue_claude: 2026-12-29
 ---
 
 ###### Questions
@@ -41,4 +41,4 @@ Un tramway nommé Désir (A Streetcar Named Desire) est une pièce de théâtre 
 
 Stella vit à La [[Nouvelle-Orléans]] avec Stanley Kowalski, ouvrier d'origine polonaise. L'arrivée de sa sœur Blanche DuBois, venue pour quelques jours, pousse Stanley à percer les secrets de sa belle-sœur. Le titre renvoie au tramway qui circule rue Desire.
 
-[[Elia Kazan]] l'adapte au cinéma en 1951, avec [[Marlon Brando]], qui jouait déjà Stanley sur scène. En France, [[Jean Cocteau]] l'adapte en 1949. André Previn en tire un opéra, et [[Tout sur ma mère]] de Pedro Almodóvar fait jouer un grand rôle à la pièce.
+[[Elia Kazan]] l'adapte au cinéma en 1951, avec [[Marlon Brando]], qui jouait déjà Stanley sur scène. En France, [[Jean Cocteau]] l'adapte en 1949. André Previn en tire un opéra, et [[Tout sur ma mère]] de [[Pedro Almodovar|Pedro Almodóvar]] fait jouer un grand rôle à la pièce.

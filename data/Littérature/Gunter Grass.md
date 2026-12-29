@@ -24,16 +24,13 @@ questions:
  - A quel écrivain allemand, Prix Nobel de littérature en 1999, doit-on le roman "Le Tambour" qui a été adapté au cinéma par Volker Schlondorff ?
 culture_g_score: 71
 culture_g_justification: "Prix Nobel et auteur du Tambour, il ouvre des angles sur la littérature allemande, l'histoire du nazisme et les arts visuels."
+revue_claude: 2026-12-29
 ---
 ![Image de Gunter Grass](https://upload.wikimedia.org/wikipedia/commons/a/a6/G%C3%BCnter_Grass%2C_2004.jpg)
 
 ###### Questions
 
 Quel auteur, lauréat du [[Prix Nobel de littérature]] en 1999, est célèbre pour son roman "[[Le Tambour]]", paru en 1959 ?
-
-Quel écrivain allemand a révélé en 2006 avoir été membre des [[Waffen-SS]], une nouvelle qui a choqué le monde littéraire ?
-
-Quel célèbre auteur et artiste visuel a également contribué au scénario du film "[[L'Œuf du serpent]]", réalisé par [[Ingmar Bergman]] en 1977 ?
 
 ###### Description
 

@@ -27,16 +27,15 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Roman très lu d’Éric-Emmanuel Schmitt, régulièrement lié à la maladie, à l’enfance et à son adaptation, sans être un classique mondial."
+revue_claude: 2026-12-29
 ---
 ![Image de Oscar et la Dame rose](https://upload.wikimedia.org/wikipedia/commons/9/97/Oscar_and_the_Lady_in_Pink%2C_2010.1.jpg)
 
 ###### Questions
 
-Dans quel roman de [[Éric-Emmanuel Schmitt]] publié en 2002 suit-on les correspondances entre un jeune garçon malade et une vieille dame bénévole ?
+Dans quel récit d'[[Éric-Emmanuel Schmitt]] paru en 2002, un garçon de dix ans hospitalisé pour un cancer écrit-il des lettres à Dieu ?
 
-Quel livre inspiré de la pièce de théâtre écrite en 2002 porte le nom d'un enfant malade qui rédige des lettres touchantes pour parler de son quotidien à une Dame rose ?
-
-Quelle oeuvre littéraire d'[[Éric-Emmanuel Schmitt]] aborde les thèmes de la maladie et de l'innocence, et a été adaptée au cinéma en 2009 sous le même titre ?
+Quel récit d'Éric-Emmanuel Schmitt est adapté au cinéma en 2009, avec [[Michèle Laroque]] dans le rôle de Mamie Rose ?
 
 ###### Description
 

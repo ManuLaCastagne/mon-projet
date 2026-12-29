@@ -24,16 +24,15 @@ questions:
  - Phrase d'abord prononcée par un homme qui se fait appeler Cogia Houssain à la fin d'un récit traduit par Antoine Galland, je suis ensuite reprise par le héros de l'histoire. Formule oubliée par le frère de ce dernier, qui ne peut sortir d'un lieu dans lequel...
 culture_g_score: 73
 culture_g_justification: "Formule immédiatement associée à Ali Baba et aux Mille et Une Nuits, offrant des entrées littéraires, culturelles et linguistiques fréquentes en quiz."
+revue_claude: 2026-12-29
 ---
 ![Image de Sésame, ouvre-toi](https://upload.wikimedia.org/wikipedia/commons/7/74/Open_Sesame_Mem_Park_Cem_Memphis_TN_2.jpg)
 
 ###### Questions
 
-Dans quel conte des [[Mille et Une Nuits]], publié pour la première fois en français en 1704, une phrase magique est-elle utilisée pour ouvrir la caverne des voleurs ?
+Quelle formule magique ouvre la caverne des quarante voleurs dans un conte des [[Mille et Une Nuits]] ?
 
 Dans l'histoire d'[[Ali Baba et les quarante voleurs]], quelle formule est utilisée pour accéder à une cachette secrète ?
-
-Dans quelle œuvre de la littérature arabe, contée par [[Shéhérazade]], trouve-t-on une phrase secrète permettant de découvrir un trésor caché ?
 
 ###### Description
 

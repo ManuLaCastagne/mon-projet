@@ -30,14 +30,13 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Représentant important du Nouveau Roman, principalement mobilisé autour de La Modification, de Mobile et de l’expérimentation narrative."
+revue_claude: 2026-12-29
 ---
 ![Image de Michel Butor](https://upload.wikimedia.org/wikipedia/commons/d/d6/Michel-Butor.jpg)
 
 ###### Questions
 
 Quel auteur du [[Nouveau Roman]] a écrit en 1957 le célèbre ouvrage intitulé [[La Modification]] ? <!-- score: 6 -->
-
-Quel romancier français a choisi de structurer son livre [[Mobile]], publié en 1962, de manière non linéaire en utilisant des fragments et des collages ?
 
 Quel écrivain a été récompensé par le prestigieux [[Grand prix de littérature de l'Académie française]] en 2013 pour l'ensemble de son œuvre ?
 

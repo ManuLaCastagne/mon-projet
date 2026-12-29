@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Historienne de la Russie et première femme secrétaire perpétuelle de l'Académie française, repère intéressant mais peu transversal dans les quiz."
+revue_claude: 2026-12-29
 ---
 ![Image de Hélène Carrère d'Encausse](https://upload.wikimedia.org/wikipedia/commons/2/24/H%C3%A9l%C3%A8ne_Carr%C3%A8re_d%E2%80%99Encausse_par_Claude_Truong-Ngoc_sept_2013.jpg)
 

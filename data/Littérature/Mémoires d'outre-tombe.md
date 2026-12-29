@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Grande œuvre autobiographique de Chateaubriand, exploitable en littérature, romantisme, Révolution, Empire et histoire politique."
-revue_claude: 2026-12-20
+revue_claude: 2026-12-29
 ---
 ![Image de Mémoires d'outre-tombe](https://upload.wikimedia.org/wikipedia/commons/4/4f/M%C3%A9moires_d%27Outre-Tombe.png)
 

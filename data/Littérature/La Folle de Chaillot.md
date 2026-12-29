@@ -29,16 +29,13 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pièce connue de Giraudoux, utile pour le théâtre français et la satire politique, sans être aussi incontournable que ses œuvres les plus étudiées."
+revue_claude: 2026-12-29
 ---
 ![Image de La Folle de Chaillot](https://upload.wikimedia.org/wikipedia/commons/f/fd/Madame_Lucia_Sturdza_Bulandra_in_La_Folle_de_Chaillot.jpg)
 
 ###### Questions
 
-Quelle pièce de théâtre écrite par [[Jean Giraudoux]] en 1943 présente une héroïne excentrique qui se bat contre des hommes d'affaires corrompus pour sauver [[Paris]] ?
-
-Dans quelle œuvre théâtrale publiée à titre posthume en 1945, une bande d'excentriques dirigée par une comtesse lutte contre la spéculation et la destruction du patrimoine urbain par les industriels ?
-
-Quel drame satirique se déroule autour d'un café parisien et met en scène un personnage défendant les valeurs humaines contre le capitalisme effréné, dans une pièce de [[Jean Giraudoux]] ?
+Quelle pièce de [[Jean Giraudoux]], écrite pendant l'Occupation, montre une excentrique qui se bat contre des affairistes pour sauver Paris ?
 
 ###### Description
 

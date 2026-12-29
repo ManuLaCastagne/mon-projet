@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Jean Giraud, alias Mœbius, est une figure majeure de la bande dessinée grâce à Blueberry, à son univers graphique et à ses liens avec la science-fiction."
+revue_claude: 2026-12-29
 ---
 ![Image de Jean Giraud](https://upload.wikimedia.org/wikipedia/commons/5/56/Moebius_Lodz_2008.jpg)
 
@@ -37,7 +38,7 @@ culture_g_justification: "Jean Giraud, alias Mœbius, est une figure majeure de 
 
 Quel auteur, également connu sous le pseudonyme de [[Moebius]], a cofondé le collectif [[Les Humanoïdes Associés]] en 1974?
 
-Quel écrivain et illustrateur français a contribué au scénario du film culte de science-fiction "[[Alien]]" en 1979?
+Quel dessinateur français participe à la conception graphique des films « [[Alien]] » et « Tron » ?
 
 Quel créateur de la bande dessinée "[[Blueberry]]" a remporté le [[Grand Prix de la ville d'Angoulême]] en 1981?
 

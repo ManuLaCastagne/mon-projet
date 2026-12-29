@@ -30,14 +30,14 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Auteur important de la bande dessinée indépendante française, mais moins fréquent dans les quiz généralistes que les grands noms populaires."
+revue_claude: 2026-12-29
 ---
-
 
 ![Image de Lewis Trondheim](https://upload.wikimedia.org/wikipedia/commons/7/75/FIBD2015LewisTrondheim.jpg)
 
 ###### Questions
 
-Quel dessinateur français, co-créateur de la fameuse série [[Lapinot]] en 1992, a également publié une bande dessinée intitulée [[Cinéma]] en 1994 ?
+Quel auteur de bande dessinée, membre fondateur de L'Association et de l'OuBaPo, a créé le personnage de [[Lapinot]] ?
 ###### Description
 
 [[Lewis Trondheim]], né en 1964, est un auteur et dessinateur de bandes dessinées français reconnu pour son style unique et inventif. En 1990, il co-fonde la maison d'édition [[L'Association]], qui devient un acteur majeur dans le monde de la bande dessinée indépendante. Un de ses chefs-d'œuvre, la série "[[Les Formidables Aventures de Lapinot]]", démarre en 1992 et établit sa réputation internationale. À partir de 2006, [[Trondheim]] s'intéresse également au cinéma d'animation, participant à l'adaptation animée de son œuvre emblématique, "[[La Mouche]]".

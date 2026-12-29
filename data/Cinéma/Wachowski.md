@@ -26,7 +26,7 @@ questions:
  - A quel nom de famille associe-t-on le réalisateur de la série Matrix ?
 culture_g_score: 80
 culture_g_justification: "Duo directement associé à Matrix, à la science-fiction, à la réalisation, à la transition de genre et à plusieurs œuvres connues."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-29
 ---
 ![Image de Wachowski](https://upload.wikimedia.org/wikipedia/commons/7/7e/Lana_and_Lilly_Wachowski.jpg)
 
@@ -34,11 +34,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel duo de réalisatrices a été révélé au grand public grâce au film révolutionnaire [[Matrix]] sorti en 1999 ? 
+Quelles sœurs cinéastes américaines écrivent et réalisent « [[Matrix]] » en 1999 ?
 
-Qui sont les cinéastes ayant officiellement annoncé leur transition de genre entre 2012 et 2016 ?
+Quelles sœurs cinéastes, Lana en 2012 puis Lilly en 2016, rendent-elles publique leur transition de genre ?
 
-Quel duo a réalisé le film controversé [[Cloud Atlas]] en 2012, une adaptation du roman de [[David Mitchell]] ?
+Quelles cinéastes coréalisent avec [[Tom Tykwer]] « [[Cloud Atlas]] » (2012), adapté du roman de [[David Mitchell]] ?
 
 ###### Description
 

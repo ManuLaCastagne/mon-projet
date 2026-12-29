@@ -19,7 +19,7 @@ indice_6:
 culture_g_score: 45
 culture_g_justification: "Figure surtout connue par le neuvième travail d'Héraclès et, aujourd'hui, par l'univers de Wonder Woman."
 creation: cm033
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 
 ###### Questions

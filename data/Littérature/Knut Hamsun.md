@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Nobélisé et influent dans le roman moderne, mais sa sympathie pour le nazisme constitue l’un des rares angles vraiment récurrents."
+revue_claude: 2026-12-29
 ---
 ![Image de Knut Hamsun](https://upload.wikimedia.org/wikipedia/commons/e/e2/1495._Knut_Hamsun_-_no-nb_digifoto_20150126_00002_bldsa_HA0239_%28cropped%29.jpg)
 
@@ -37,9 +38,7 @@ culture_g_justification: "Nobélisé et influent dans le roman moderne, mais sa 
 
 Quel romancier norvégien, auteur de [[Faim]], a remporté le [[Prix Nobel de littérature]] en 1920 ?
 
-Quel écrivain a controversé pour son soutien à l'Allemagne nazie pendant [[la Seconde Guerre mondiale]] et a été jugé pour trahison en 1947 ?
-
-Quel auteur a partagé une longue rivalité avec [[Henrik Ibsen]], exprimant ses critiques dans l'essai provocateur publié en 1890 intitulé "La vie mystique des lois" ?
+Quel écrivain norvégien, [[Prix Nobel de littérature|prix Nobel de littérature]] en 1920, soutient le parti de Vidkun Quisling pendant la [[Seconde Guerre mondiale]] ?
 
 ###### Description
 

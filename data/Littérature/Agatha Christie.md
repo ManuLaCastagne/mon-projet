@@ -27,16 +27,17 @@ metier:
 identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Agatha Christie est une figure incontournable du roman policier, avec des personnages, œuvres, adaptations et records très fréquemment questionnés."
+revue_claude: 2026-12-29
 ---
 ![Image de Agatha Christie](https://upload.wikimedia.org/wikipedia/commons/f/f7/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
 
 ###### Questions
 
-Quelle femme de lettres née en 1890 a vu ses romans policiers comme "[[Le Crime de l'Orient-Express]]" et "[[Mort sur le Nil]]" être adaptés au cinéma?
+Quelle romancière britannique née en 1890 est l'autrice du « [[Le Crime de l'Orient-Express|Crime de l'Orient-Express]] » et de « [[Mort sur le Nil]] » ?
 
-Quel célèbre autrice de romans policiers décédée en 1976 est également connue sous le pseudonyme de [[Mary Westmacott]] ?
+Quelle romancière britannique morte en 1976 publie aussi des romans sentimentaux sous le pseudonyme de [[Mary Westmacott]] ?
 
-Qui est la [[Reine du crime]] ?
+Quelle romancière anglaise, créatrice d'[[Hercule Poirot]] et de Miss Marple, est surnommée « la reine du crime » ?
 
 ###### Description
 

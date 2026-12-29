@@ -42,7 +42,7 @@ questions:
  - Quel terme italien désigne le littoral s'étendant entre Nice et la frontière italienne ?
 culture_g_score: 72
 culture_g_justification: "La Riviera est une région touristique et culturelle très connue, exploitable par la géographie, le tourisme, l’art et l’histoire mondaine."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 <!-- image retirée (arbitrage A050, 2026-12-28) : https://upload.wikimedia.org/wikipedia/commons/0/03/RIVIERA_CAMPECHE.pdf -->
 

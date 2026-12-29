@@ -24,14 +24,13 @@ questions:
  - Ayant à l'origine trait à la volonté de pratiquer une écriture libre affranchie de tout style, j'ai été ensuite associé à des écrivains tels que Christine Angot. Mot désignant généralement un récit combinant la réalité vécue par l'auteur et son imaginaire...
 culture_g_score: 76
 culture_g_justification: "Notion littéraire contemporaine très présente dans les débats sur l’autobiographie, notamment grâce à Doubrovsky et Ernaux."
+revue_claude: 2026-12-29
 ---
 ![Image de Autofiction](https://upload.wikimedia.org/wikipedia/commons/b/b5/Pr%C3%A9face._autofiction..jpg)
 
 ###### Questions
 
 Quel genre littéraire a été théorisé par [[Serge Doubrovsky]] en 1977, permettant aux écrivains de construire un récit mêlant fiction et expérience personnelle réelle ? 
-
-Quel est le terme utilisé pour décrire une œuvre littéraire où l'auteur se met souvent en scène comme personnage principal tout en inventant des éléments fictifs, popularisé par [[Annie Ernaux]] dans les années 1990 ? 
 
 Comment appelle-t-on le style littéraire cherchant à brouiller la frontière entre réalité et invention, illustré par l'œuvre de [[Christine Angot]] depuis les années 1990 ?
 

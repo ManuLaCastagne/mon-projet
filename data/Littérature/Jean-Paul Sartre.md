@@ -31,7 +31,7 @@ identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Sartre est incontournable pour l’existentialisme, la philosophie, la littérature, l’engagement politique et les débats intellectuels du XXe siècle."
 creation: cm033
-revue_claude: 2026-12-27
+revue_claude: 2026-12-29
 ---
 
 ###### Questions

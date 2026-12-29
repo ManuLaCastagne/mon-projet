@@ -28,7 +28,7 @@ identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Réalisateur français très connu (Les Bronzés, Ridicule), interrogable à travers ses films, ses acteurs et ses César."
 culture_g_justification_archive_a046: "Réalisateur français très connu, interrogable à travers le cinéma, ses œuvres, ses acteurs et son parcours sportif atypique."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 ![Image de Patrice Leconte](https://upload.wikimedia.org/wikipedia/commons/e/e4/Patrice_Leconte_FICM.jpg)
 

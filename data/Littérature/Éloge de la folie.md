@@ -19,7 +19,7 @@ indice_6:
 culture_g_score: 60
 culture_g_justification: "Œuvre phare de l'humanisme, régulièrement associée à Érasme dans les quiz de littérature."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-29
 ---
 
 ###### Questions
@@ -27,8 +27,6 @@ revue_claude: 2026-12-07
 Quelle déclamation satirique, écrite en latin, [[Érasme]] a-t-il composée en 1509 ?
 
 Quel ouvrage d'Érasme, imprimé pour la première fois à Paris en 1511, fut développé pendant son séjour chez [[Thomas More]] ?
-
-Quel texte d'Érasme fut mis à l'Index en 1557, lors de la Contre-Réforme ?
 
 ###### Description
 

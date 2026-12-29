@@ -29,7 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Journaliste française connue pour son enlèvement en Irak et ses enquêtes sociales, avec des angles médiatiques et littéraires distincts."
-revue_claude: 2026-11-30
+revue_claude: 2026-12-29
 ---
 ![Image de Florence Aubenas](https://upload.wikimedia.org/wikipedia/commons/8/8a/FIG_2015_-_Florence_Aubenas_03.jpg)
 

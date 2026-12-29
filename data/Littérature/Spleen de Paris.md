@@ -24,6 +24,7 @@ questions:
  - Quel recueil de Baudelaire, publié à titre posthume en 1869, réunit 50 petits poèmes rédigés à partir de 1857?
 culture_g_score: 64
 culture_g_justification: "Œuvre notable de Baudelaire et de la poésie en prose, mais moins incontournable que Les Fleurs du mal."
+revue_claude: 2026-12-29
 ---
 ![Image de Spleen de Paris](https://upload.wikimedia.org/wikipedia/commons/0/09/Spleen_et_ideal-aquarell.jpg)
 
@@ -31,9 +32,7 @@ culture_g_justification: "Œuvre notable de Baudelaire et de la poésie en prose
 
 Quel recueil d'œuvres poétiques de [[Charles Baudelaire]] a été publié à titre posthume en 1869 ? <!-- score: 2 -->
 
-Quel livre, comportant une série de poèmes en prose, a été inspiré par les expérimentations stylistiques du [[symbolisme]] au XIXe siècle ?
-
-Quel ouvrage de [[Charles Baudelaire]], souvent comparé à [[Les Fleurs du mal]], explore le thème de la mélancolie urbaine à travers une prose poétique ?
+Quel recueil de [[Charles Baudelaire]], publié après sa mort en 1869, est aussi appelé « Petits poèmes en prose » ?
 
 ###### Description
 

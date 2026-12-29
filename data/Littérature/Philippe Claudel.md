@@ -30,14 +30,15 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Auteur et réalisateur français associé aux Âmes grises, au Goncourt des lycéens et au cinéma, avec une portée généraliste moyenne."
+revue_claude: 2026-12-29
 ---
 ![Image de Philippe Claudel](https://upload.wikimedia.org/wikipedia/commons/c/c9/Philippe-Claudel-Il-y-a-longtemps.JPG)
 
 ###### Questions
 
-Quelle personnalité littéraire française a remporté le [[Prix Goncourt des Lycéens]] en 2003 pour son roman "Les Âmes grises" ? 
+Quel écrivain reçoit le prix Renaudot en 2003 pour « Les Âmes grises » ?
 
-Qui est l'auteur et réalisateur du film "Il y a longtemps que je t'aime", qui a débuté sa carrière dans le cinéma avec ce long métrage sorti en 2008 ? 
+Quel écrivain réalise en 2008 son premier long métrage, « Il y a longtemps que je t'aime » ?
 
 Quel écrivain, né en 1962, est également membre de l'[[Académie Goncourt]] depuis 2012 ?
 

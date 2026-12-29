@@ -27,12 +27,13 @@ metier:
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Alain Rey est un repère utile pour la lexicographie et Le Robert, mais rarement interrogé au-delà de ce domaine."
+revue_claude: 2026-12-29
 ---
 ![Image de Alain Rey](https://upload.wikimedia.org/wikipedia/commons/4/4c/Alain_Rey%2C_2014_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel célèbre lexicographe français, né en 1928 à Pont-du-Château, a consacré plus de cinquante ans de sa vie à travailler sur le célèbre dictionnaire [[Le Robert]] ?
+Quel lexicographe né en 1928 à Pont-du-Château devient rédacteur en chef des dictionnaires [[Le Robert]] ?
 
 ###### Description
 
