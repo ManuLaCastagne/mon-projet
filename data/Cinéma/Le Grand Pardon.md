@@ -24,8 +24,7 @@ culture_g_score: 60
 culture_g_justification: "Film français marquant des années 1980, mais principalement mobilisé dans des questions de cinéma national et de gangster."
 revue_claude: 2026-11-24
 ---
-![Image de Le Grand Pardon]()
-
+![[Pasted image 20261229190228.png]]
 ###### Questions
 
 Quel film français de [[1982]], réalisé par [[Alexandre Arcady]], met en scène un patriarche mafieux nommé [[Raymond Bettoun]] ?
@@ -39,7 +38,5 @@ Dans quel film de 1982 [[Roger Hanin]] incarne-t-il le chef d'un clan pied-noir,
 [[Le Grand Pardon]] est un [[film]] français réalisé par [[Alexandre Arcady]], sorti en [[1982]]. 
 
 Ce drame de gangsters met en scène [[Roger Hanin]] dans le rôle de [[Raymond Bettoun]], un patriarche impliqué dans le crime organisé, tentant de gérer les rivalités et trahisons au sein de sa famille. 
-
-Le film a attiré environ 2,18 millions d’entrées en [[France]], témoignant de son succès au box-office. 
 
 Une suite, intitulée [[Le Grand Pardon 2]], a été réalisée par [[Alexandre Arcady]] et sortie en 1992.

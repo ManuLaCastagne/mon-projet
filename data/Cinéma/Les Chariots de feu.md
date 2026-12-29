@@ -29,9 +29,7 @@ culture_g_score: 80
 culture_g_justification: "Classique sportif britannique très rentable par ses Oscars, Vangelis, les Jeux de 1924 et son thème du dépassement de soi."
 revue_claude: 2026-12-15
 ---
-![Image de Chariots de feu](https://upload.wikimedia.org/wikipedia/commons/8/87/Les_filles_du_feu_by_Nerval%2C_G%C3%A9rard_de.pdf)
-
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/6GxhckZeqoWNF9n9XS91HS" width="100%" height="200" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+![[Pasted image 20261229185243.png]]
 ###### Questions
 
 Quel film sorti en 1981 a été célèbrement accompagné par la musique de [[Vangelis]], qui a remporté l'[[Oscar de la meilleure musique de film]] ? 
@@ -44,8 +42,4 @@ Quel film britannique de [[Hugh Hudson]], sorti en 1981, a remporté l'[[Oscar d
 
 [[Les Chariots de feu]] est un film britannique de 1981, réalisé par [[Hugh Hudson]], qui retrace l'histoire inspirante de deux athlètes britanniques participant aux [[Jeux Olympiques|Jeux olympiques]] de Paris en 1924. 
 
-L'œuvre met en avant [[Harold Abrahams]] et [[Eric Liddell]], chacun motivé par des convictions personnelles et religieuses très fortes, sublimées par la composition musicale inoubliable de [[Vangelis]], qui a d'ailleurs remporté l'[[Oscar de la meilleure musique originale]].
-
-Le film a non seulement remporté l'[[Oscar du meilleur film]] en 1982, mais il a également cimenté son statut de classique du cinéma grâce à ses scènes emblématiques tournées sur la plage de [[St Andrews]].
-
-Avec des performances mémorables, notamment celle de l'acteur [[Ben Cross]] dans le rôle d'[[Harold Abrahams]], le film illustre la tension entre aspiration personnelle et défi collectif lors d'un événement sportif international et historique.
+L'œuvre met en avant [[Harold Abrahams]] et [[Eric Liddell]], chacun motivé par des convictions personnelles et religieuses très fortes, sublimées par la composition musicale de [[Vangelis]], qui a remporté l'[[Oscar de la meilleure musique originale]]. Des scènes emblématiques ont été tournées sur la plage de [[St Andrews]].
