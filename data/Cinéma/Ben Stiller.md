@@ -30,7 +30,7 @@ culture_g_score: 76
 culture_g_justification: "Comédien populaire associé à plusieurs comédies et à la famille Stiller, avec de nombreux indices immédiatement exploitables."
 revue_claude: 2026-12-27
 ---
-![Image de Ben Stiller](https://upload.wikimedia.org/wikipedia/commons/c/c8/Ben_Stiller%2C_Paris_%28France%29.jpg)
+![[Pasted image 20261229180143.png]]
 
 ###### Questions
 

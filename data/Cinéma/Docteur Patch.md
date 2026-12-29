@@ -29,8 +29,7 @@ culture_g_score: 48
 culture_g_justification: "Film biographique populaire porté par Robin Williams et une approche médicale originale, mais de portée culturelle secondaire."
 revue_claude: 2026-12-27
 ---
-![Image de Docteur Patch](https://upload.wikimedia.org/wikipedia/commons/4/48/Ecuador_Patch_Adams_2014.jpg)
-
+![[Pasted image 20261229175657.png]]
 ###### Questions
 
 Dans quel film de 1998, l'acteur [[Robin Williams]] incarne-t-il un médecin utilisant l'humour pour aider ses patients ? 
@@ -41,4 +40,10 @@ Dans quel film [[Robin Williams]] joue-t-il un étudiant en médecine de Virgini
 
 ###### Description
 
-[[Docteur Patch]], interprété par [[Robin Williams]], est le personnage principal du film intitulé "[[Patch Adams]]", sorti en 1998. Le film est basé sur l'histoire vraie de [[Hunter "Patch" Adams]], un médecin américain connu pour son approche peu conventionnelle de la médecine et l'utilisation de l'humour dans le traitement des patients. L'histoire se déroule principalement dans les années 1970, lorsque [[Patch Adams]] était étudiant en médecine à la [[Virginia Commonwealth University]]. Réalisé par [[Tom Shadyac]], ce film met en lumière les défis rencontrés par [[Patch]] alors qu'il tente de changer le système médical traditionnel.
+[[Docteur Patch]], interprété par [[Robin Williams]], est le personnage principal du film intitulé "[[Patch Adams]]", sorti en 1998. 
+
+Le film est basé sur l'histoire vraie de [[Hunter "Patch" Adams]], un médecin américain connu pour son approche peu conventionnelle de la médecine et l'utilisation de l'humour dans le traitement des patients. 
+
+L'histoire se déroule principalement dans les années 1970, lorsque [[Patch Adams]] était étudiant en médecine à la [[Virginia Commonwealth University]]. 
+
+Réalisé par [[Tom Shadyac]], ce film met en lumière les défis rencontrés par [[Patch]] alors qu'il tente de changer le système médical traditionnel.
