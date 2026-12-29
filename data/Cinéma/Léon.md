@@ -30,12 +30,16 @@ identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Thriller culte de Luc Besson, fréquemment associé à Jean Reno, Natalie Portman, Gary Oldman et au cinéma des années 1990."
 ---
-![Image de Léon](https://upload.wikimedia.org/wikipedia/commons/2/28/Popularity_of_name_Leon.svg)
+![[Pasted image 20261229132353.png]]
 
 ###### Questions
 
-En 1994, dans quel film de [[Luc Besson]] un tueur à gages, incarné par Jean Reno...
+En 1994, dans quel film de [[Luc Besson]] un tueur à gages est incarné par Jean Reno ?
+
+En 1994, quel film met en scène Mathilda, une jeune fille de 14 ans ?
 
 ###### Description
 
-Le film "[[Léon]]", réalisé par [[Luc Besson]], est sorti en 1994 et s'est rapidement imposé comme un incontournable du cinéma. Dans ce thriller captivant, [[Jean Reno]] incarne Léon, un tueur à gages solitaire qui développe une relation improbable avec [[Mathilda]], une jeune fille interprétée par [[Natalie Portman]] dans son premier rôle au cinéma. Le film se déroule à New York et explore des thèmes forts tels que la vengeance et l'innocence sacrifiée. Grâce à sa réalisation unique et à ses personnages mémorables, "[[Léon]]" est devenu un classique du genre et a solidifié la réputation de [[Luc Besson]] sur la scène internationale.
+Le film "[[Léon]]", réalisé par [[Luc Besson]], est sorti en 1994 et s'est rapidement imposé comme un incontournable du cinéma. Dans ce thriller captivant, [[Jean Reno]] incarne Léon, un tueur à gages solitaire qui développe une relation improbable avec [[Mathilda]], une jeune fille interprétée par [[Natalie Portman]] dans son premier rôle au cinéma. 
+
+Le film se déroule à [[New York]] et explore des thèmes forts tels que la vengeance et l'innocence sacrifiée.

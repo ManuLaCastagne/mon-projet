@@ -38,7 +38,7 @@ Dans les 4 premières saisons de la série "[[21 Jump Street]]", quel acteur am�
 
 Qui incarne le rôle du chocolatier Willy Wonka en 2005 dans le film de [[Tim Burton]] ?
 
-Quel acteur a interprété des personnages atypiques dans « Cry-Baby » (1990), [[Gilbert Grape]] (1993) et « Benny et Joon » (1993) ?
+Quel acteur a interprété des personnages atypiques dans « Cry-Baby » (1990), [[What's Eating Gilbert Grape]] (1993) et « Benny et Joon » (1993) ?
 
 Quel acteur est nommé à l'Oscar pour son rôle de Jack Sparrow dans [[Pirates des Caraïbes : La Malédiction du Black Pearl]] (2003) ?
 

@@ -22,7 +22,7 @@ date: 2026-12-22
 - [[Eyes Wide Shut]]
 - [[Fargo (film)]]
 - [[Gazon maudit]]
-- [[Gilbert Grape]]
+- [[What's Eating Gilbert Grape]]
 - [[Grosse Fatigue]]
 - [[Il faut sauver le soldat Ryan]]
 - [[Jacquot de Nantes]]
