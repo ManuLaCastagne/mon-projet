@@ -32,7 +32,7 @@ culture_g_justification: "Polar d'Alain Delon identifiable dans le cinéma fran�
 revue_claude: 2026-12-27
 ---
 
-![Image de Trois Hommes à abattre](https://upload.wikimedia.org/wikipedia/commons/c/c0/Killer_stellen_sich_nicht_vor.svg)
+![[Pasted image 20261229184920.png]]
 
 ###### Questions
 
@@ -44,4 +44,10 @@ Dans quel polar de 1980 [[Michel Auclair]] joue-t-il Leprince, adjoint du patron
 
 ###### Description
 
-[[Trois Hommes à abattre]] est un film policier français sorti en 1980, réalisé par [[Jacques Deray]] et basé sur le roman de [[Jean-Patrick Manchette]]. Le protagoniste, incarné par [[Alain Delon]], se nomme [[Michel Gerfaut]], un homme qui se retrouve malgré lui mêlé à une affaire d'assassinats politiques. À ses côtés, l'actrice [[Dalila Di Lazzaro]] interprète le rôle de sa compagne, [[Béa]]. La bande originale du film, qui contribue à l'atmosphère tendue du thriller, est signée par le compositeur [[Claude Bolling]].
+[[Trois Hommes à abattre]] est un film policier français sorti en 1980, réalisé par [[Jacques Deray]] et basé sur le roman de [[Jean-Patrick Manchette]]. 
+
+Le protagoniste, incarné par [[Alain Delon]], se nomme [[Michel Gerfaut]], un homme qui se retrouve malgré lui mêlé à une affaire d'assassinats politiques. 
+
+À ses côtés, l'actrice [[Dalila Di Lazzaro]] interprète le rôle de sa compagne, Béa. 
+
+La bande originale du film, qui contribue à l'atmosphère tendue du thriller, est signée par le compositeur [[Claude Bolling]].

@@ -31,8 +31,7 @@ culture_g_score: 51
 culture_g_justification: "Film associé à Romy Schneider, Francis Girod et aux Années folles, mais moins présent dans les quiz que les grands classiques français."
 revue_claude: 2026-11-24
 ---
-![Image de La Banquière](https://upload.wikimedia.org/wikipedia/commons/3/30/Vue_du_village_de_Saint-Andr%C3%A9-de-la-Roche_travers%C3%A9_par_la_Banqui%C3%A8re_%282%29.JPG)
-
+![[Pasted image 20261229184523.png]]
 ###### Questions
 
 Quel film de [[Francis Girod]] (1980) s'inspire de la vie de [[Marthe Hanau]] à travers le personnage d'Emma Eckhert ?
@@ -43,4 +42,8 @@ Dans quel film de 1980, [[Romy Schneider]] donne-t-elle la réplique à [[Jean-L
 
 ###### Description
 
-Le film "[[La Banquière]]", réalisé par [[Francis Girod]], est sorti en 1980 et met en scène [[Romy Schneider]] dans le rôle principal d'[[Emma Eckhert]], une femme d'affaires au destin tragique. Inspiré de la vie de [[Marthe Hanau]], le film explore l'ascension et la chute de cette ambitieuse banquière dans les années 1920 et 1930. [[Jean-Louis Trintignant]], [[Marie-France Pisier]] et [[Claude Brasseur]] complètent la distribution, apportant profondeur et intensité à ce drame financier et humain. Écrit par [[Francis Girod]], [[Georges Conchon]] et [[Frederic Grendel]], le scénario a été récompensé par un [[César de la meilleure adaptation]] en 1981.
+Le film "[[La Banquière]]", réalisé par [[Francis Girod]], est sorti en 1980 et met en scène [[Romy Schneider]] dans le rôle principal d'[[Emma Eckhert]], une femme d'affaires au destin tragique. 
+
+Inspiré de la vie de [[Marthe Hanau]], le film explore l'ascension et la chute de cette ambitieuse banquière dans les années 1920 et 1930. 
+
+[[Jean-Louis Trintignant]], [[Marie-France Pisier]] et [[Claude Brasseur]] complètent la distribution.

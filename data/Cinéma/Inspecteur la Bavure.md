@@ -31,8 +31,7 @@ culture_g_score: 44
 culture_g_justification: "Comédie française populaire auprès d’un public francophone, mais à la portée culturelle et aux angles limités."
 revue_claude: 2026-12-16
 ---
-![Image de Inspecteur la Bavure](https://upload.wikimedia.org/wikipedia/commons/e/e5/Bulletin_de_la_Soci%C3%A9t%C3%A9_arch%C3%A9ologique%2C_scientifique_et_litt%C3%A9raire_du_Vend%C3%B4mois_%28IA_duvendomois16soci%29.pdf)
-
+![[Pasted image 20261229184245.png]]
 ###### Questions
 
 Quel film français réalisé par [[Claude Zidi]] en 1980 met en scène [[Coluche]] dans le rôle principal d'un policier maladroit ?
@@ -43,4 +42,10 @@ Dans quel film de 1980 [[Dominique Lavanant]] joue-t-elle Marie-Anne Prossant, u
 
 ###### Description
 
-Le film [[Inspecteur la Bavure]], réalisé par [[Claude Zidi]], est sorti en 1980 et s'inscrit dans la comédie française typique des années 80. Il met en scène [[Coluche]] dans le rôle de [[Michel Clément]], un policier maladroit qui se retrouve à traquer le célèbre criminel [[Roger Morzini]], interprété par [[Gérard Depardieu]]. Le scénario joue sur le comique de situation et de personnage, un style caractéristique de [[Claude Zidi]], qui a également travaillé sur des œuvres comme [[L'Aile ou la Cuisse]]. Accompagné de la musique de [[Vladimir Cosma]], ce film demeure un classique du patrimoine cinématographique français et a été vu par près de 3,5 millions de spectateurs en salles.
+Le film [[Inspecteur la Bavure]], réalisé par [[Claude Zidi]], est sorti en 1980 et s'inscrit dans la comédie française typique des années 80. 
+
+Il met en scène [[Coluche]] dans le rôle de [[Michel Clément]], un policier maladroit qui se retrouve à traquer le célèbre criminel [[Roger Morzini]], interprété par [[Gérard Depardieu]]. 
+
+Le scénario joue sur le comique de situation et de personnage, un style caractéristique de [[Claude Zidi]], qui a également travaillé sur des œuvres comme [[L'Aile ou la Cuisse]]. 
+
+Sur la musique de [[Vladimir Cosma]].
