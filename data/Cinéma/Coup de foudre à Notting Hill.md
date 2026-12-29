@@ -30,7 +30,7 @@ culture_g_score: 73
 culture_g_justification: "Comédie romantique très connue, liée à Hugh Grant, Julia Roberts, Richard Curtis et à plusieurs éléments musicaux."
 revue_claude: 2026-12-03
 ---
-![Image de Coup de foudre à Notting Hill](https://upload.wikimedia.org/wikipedia/commons/6/68/Kinetic_sculpture_Notting_Hill_Gate.jpg)
+![[Pasted image 20261229182149.png]]
 
 ###### Questions
 

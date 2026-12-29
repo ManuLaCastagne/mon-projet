@@ -39,4 +39,10 @@ Quel groupe de musiciens cubains, dont le nom est devenu célèbre grâce à un 
 
 ###### Description
 
-Le film documentaire [[Buena Vista Social Club]], réalisé par [[Wim Wenders]] en 1999, se concentre sur les légendes de la musique cubaine, ressuscitant leur carrière grâce à cet hommage visuel. Le projet tire son origine de l'enregistrement de l'album éponyme en 1996, produit par [[Ry Cooder]], qui a réuni des musiciens cubains talentueux, longtemps oubliés. Parmi les musiciens célèbres présentés, on compte [[Compay Segundo]], [[Ibrahim Ferrer]] et [[Rubén González]], chacun redécouvrant la scène internationale. Le film a été nominé pour l'[[Oscar du meilleur film documentaire]] en 2000, consolidant le renouveau de la musique traditionnelle cubaine à l'échelle mondiale.
+Le film documentaire [[Buena Vista Social Club]], réalisé par [[Wim Wenders]] en 1999, se concentre sur les légendes de la musique cubaine, ressuscitant leur carrière grâce à cet hommage visuel. 
+
+Le projet tire son origine de l'enregistrement de l'album éponyme en 1996, produit par [[Ry Cooder]].
+
+Parmi les musiciens célèbres présentés, on compte [[Compay Segundo]], [[Ibrahim Ferrer]] et [[Rubén González]], chacun redécouvrant la scène internationale. 
+
+Le film a été nominé pour l'[[Oscar du meilleur film documentaire]] en 2000.
