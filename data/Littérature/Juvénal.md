@@ -9,6 +9,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Satiriste latin classique, utile pour identifier la satire romaine et quelques formules célèbres, sans être un marronnier majeur."
+revue_claude: 2026-12-29
 ---
 
 ###### Questions

@@ -29,12 +29,13 @@ metier:
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Romancière contemporaine associée à un best-seller sur la rafle du Vélodrome d'Hiver, utile pour quelques questions littéraires et historiques."
+revue_claude: 2026-12-29
 ---
 ![Image de Tatiana de Rosnay](https://upload.wikimedia.org/wikipedia/commons/e/e0/Paris_-_Salon_du_livre_2013_-_Tatiana_de_Rosnay_001.jpg)
 
 ###### Questions
 
-En 2021, quelle romancière publie "[[Célestine du Bac]]", une dizaine d'années après la parution de "[[Elle s'appelait Sarah]]"?
+Quelle romancière publie en 2021 « [[Célestine du Bac]] », quinze ans après « [[Elle s'appelait Sarah]] » ?
 
 Quel auteur a écrit le roman à succès "[[Elle s'appelait Sarah]]" publié en 2006 ?
 

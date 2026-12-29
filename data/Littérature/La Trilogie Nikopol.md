@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 50
 culture_g_justification: "Œuvre majeure de la bande dessinée française des années 1980, connue des amateurs de BD et de science-fiction."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-29
 ---
 
 ###### Questions

@@ -25,7 +25,7 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Locke est fondamental pour l’empirisme, la philosophie politique, les droits naturels, les Lumières et l’histoire intellectuelle des États-Unis."
-revue_claude: 2026-12-09
+revue_claude: 2026-12-29
 ---
 ![Image de John Locke](https://upload.wikimedia.org/wikipedia/commons/0/0f/John_Locke_by_John_Greenhill.jpg)
 
@@ -33,7 +33,7 @@ revue_claude: 2026-12-09
 
 Quel philosophe anglais né en 1632, auteur de la « Lettre sur la tolérance », est l'un des fondateurs de l'empirisme ?
 
-Quel auteur a développé la théorie de la "tabula rasa" dans son ouvrage "Essai sur l'entendement humain" publié en [[Angleterre]] en 1689 ?
+Quel philosophe anglais compare l'esprit humain à une « table rase » dans son « Essai sur l'entendement humain » (1689) ?
 
 Sur la pensée de quel philosophe anglais s'appuie la [[Déclaration d'indépendance des États-Unis]] pour fonder les droits de l'homme ?
 

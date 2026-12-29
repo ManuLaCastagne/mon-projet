@@ -29,16 +29,15 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Prix Nobel polonais et auteur de Quo Vadis, utile pour la littérature historique et l'identité polonaise, avec une fréquence modérée."
+revue_claude: 2026-12-29
 ---
 ![Image de Henryk Sienkiewicz](https://upload.wikimedia.org/wikipedia/commons/7/7f/Henryk_Sienkiewicz_signature.svg)
 
 ###### Questions
 
-Quel écrivain polonais a reçu le [[Prix Nobel de littérature]] en [[Mutinerie de Potemkine]] pour ses « mérites exceptionnels en tant qu'écrivain épique » ?
+Quel écrivain polonais reçoit le [[Prix Nobel de littérature|prix Nobel de littérature]] en 1905 ?
 
-Qui est l'auteur du célèbre roman [[Quo Vadis]] publié en 1896, qui a été traduit dans plus de [[50 langues]] à travers le monde ?
-
-Quel écrivain est reconnu pour son influence sur l'identité nationale polonaise à travers ses œuvres littéraires à la fin du [[19e siècle]] et au début du [[20e siècle]] ?
+Quel écrivain polonais publie en 1896 « [[Quo Vadis]] », roman sur les premiers chrétiens de Rome au temps de Néron ?
 
 ###### Description
 

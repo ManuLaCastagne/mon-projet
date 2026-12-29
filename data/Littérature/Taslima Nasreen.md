@@ -31,16 +31,17 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Figure littéraire et militante liée aux droits des femmes, à la liberté d'expression et aux controverses religieuses, mais assez rarement questionnée."
+revue_claude: 2026-12-29
 ---
 ![Image de Taslima Nasreen](https://upload.wikimedia.org/wikipedia/commons/3/30/Taslima_Nasrin_par_Claude_Truong-Ngoc_novembre_2013.jpg)
 
 ###### Questions
 
-Quel auteur d'origine [[Bangladesh]] a suscité une controverse internationale avec la publication de son roman provocateur "[[Lajja]]" en 1993 ?
+Quelle écrivaine bangladaise suscite une controverse internationale avec son roman « [[Lajja]] » en 1993 ?
 
 Quelle écrivaine a reçu le [[Prix Simone de Beauvoir pour la Liberté des Femmes]] en 2008 pour ses engagements en faveur des droits des femmes et de la liberté d'expression ?
 
-Quel auteur féministe a été contrainte de quitter le [[Bangladesh]] en 1994 en raison des menaces de mort qu'elle a reçues après la publication de ses écrits jugés blasphématoires ?
+Quelle autrice féministe est contrainte de quitter le [[Bangladesh]] en 1994, après une fatwa prononcée contre elle à la suite de la parution de « Lajja » ?
 
 ###### Description
 

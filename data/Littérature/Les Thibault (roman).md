@@ -24,6 +24,7 @@ questions:
  - Quel cycle romanesque de Roger-Martin du Gard publié de 1922 à 1940 trace le portrait d'une famille bourgeoise ?
 culture_g_score: 52
 culture_g_justification: "Saga importante de Martin du Gard, utile pour le Nobel et la littérature de l’entre-deux-guerres, mais peu présente dans les quiz grand public."
+revue_claude: 2026-12-29
 ---
 ![Image de Les Thibault (roman)](https://upload.wikimedia.org/wikipedia/commons/3/32/Saint-Thibault-des-Vignes_-_Place_de_l%27%C3%89glise.jpg)
 
@@ -31,7 +32,7 @@ culture_g_justification: "Saga importante de Martin du Gard, utile pour le Nobel
 
 Quel suite romanesque écrite par [[Roger Martin du Gard]] a remporté le [[Prix Nobel de Littérature]] en 1937 ? <!-- score: 5 -->
 
-Dans quel suite romanesque publiée entre 1922 et 1940, les lecteurs suivent l'histoire d'une famille bourgeoise parisienne à travers les bouleversements sociaux et politiques du début du XXe siècle ? <!-- score: 4 -->
+Quel cycle romanesque de [[Roger Martin du Gard]], publié de 1922 à 1940, suit une famille bourgeoise et ses deux fils, Antoine et Jacques ?
 ###### Description
 
 La saga familiale [[Les Thibault]], écrite par [[Roger Martin du Gard]], est une série de huit tomes publiés entre 1922 et 1940, qui offre une plongée introspective et sociologique dans la société française du début du XXe siècle.

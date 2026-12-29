@@ -26,7 +26,7 @@ questions:
   - Personnage principal d'une oeuvre de fiction parue dès 1937, je suis le fils unique de Bungo Bessac et Belladonna Touc. Né en 1290, élevant mon neveu Frodon à la mort de ses parents, je pars de la Comté en compagnie de 13 nains et du seigneur Thorin qui m'a engagé...
 culture_g_score: 90
 culture_g_justification: Roman fondateur de la fantasy moderne, relié à Tolkien, à la Terre du Milieu, au cinéma, aux dragons et à une culture populaire massive.
-revue_claude: 2026-12-20
+revue_claude: 2026-12-29
 ---
 ![Image de Le Hobbit](https://upload.wikimedia.org/wikipedia/commons/a/a6/TSF_Bilbo_le_Hobbit.jpg)
 

@@ -24,16 +24,15 @@ questions:
   - Premier vers du poème "Brise marine", faisant écho à l'allusion biblique "la chair est faible la chair est triste, hélas et j'ai lu tous les livres."...
 culture_g_score: 59
 culture_g_justification: "Poème classique de Mallarmé et du symbolisme, identifiable par un vers célèbre mais offrant un nombre d’angles limité."
+revue_claude: 2026-12-29
 ---
 ![Image de Brise marine (poème)](https://upload.wikimedia.org/wikipedia/commons/a/a0/La_conqu%C3%AAte_des_%C3%A9toiles_-_po%C3%A8me_%C3%A9pique_%28IA_laconquetedeseto00mari_0%29.pdf)
 
 ###### Questions
 
-Quel poème de [[Stéphane Mallarmé]], publié en 1865, évoque-t-il un désir d'évasion et l'appel du voyage ?
+Quel poème de [[Stéphane Mallarmé]], écrit en 1865 à Tournon, paraît en 1866 dans « [[Le Parnasse contemporain]] » ?
 
 Quel est le titre du poème où l'auteur utilise le vers "[[La chair est triste, hélas ! et j'ai lu tous les livres]]", illustrant le thème de la mélancolie et de l'ennui ?
-
-Dans quel poème, publié dans la revue [[Le Parnasse contemporain]], retrouve-t-on une structure en vers et un style symboliste propre à [[Stéphane Mallarmé]] ?
 
 ###### Description
 

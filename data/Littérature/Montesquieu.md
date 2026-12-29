@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Figure fondamentale des Lumières, associée à la séparation des pouvoirs, aux Lettres persanes et à l’histoire des idées politiques."
+revue_claude: 2026-12-29
 ---
 ![Image de Montesquieu](https://upload.wikimedia.org/wikipedia/commons/f/fc/Montesquieu_1.png)
 
@@ -39,7 +40,7 @@ Quel philosophe des Lumières publie anonymement en 1721 un ouvrage satirique in
 
 Quel auteur français explore la séparation des pouvoirs dans son œuvre majeure intitulée [[De l’esprit des lois]], parue en 1748 ?
 
-Quel écrivain influent du siècle des Lumières est né au [[Château de La Brède]] en 1689 ?
+Quel philosophe des Lumières naît en 1689 au [[Château de La Brède]], près de Bordeaux ?
 
 ###### Description
 

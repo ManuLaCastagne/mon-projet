@@ -36,7 +36,7 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Auteur central de la science-fiction moderne, relié à Blade Runner, aux uchronies, aux dystopies et à de nombreuses adaptations."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-29
 ---
 ![Image de Philip K. Dick](https://upload.wikimedia.org/wikipedia/commons/2/2c/Philip_K_Dick_in_early_1960s_%28photo_by_Arthur_Knight%29_02_%28cropped%29.jpg)
 

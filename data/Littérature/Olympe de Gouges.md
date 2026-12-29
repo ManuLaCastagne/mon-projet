@@ -34,7 +34,7 @@ metier:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Figure majeure de la Révolution française et de l’histoire du féminisme, fréquemment interrogée autour de sa Déclaration et de son exécution."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-29
 ---
 
 ![Image de Olympe de Gouges](https://upload.wikimedia.org/wikipedia/commons/b/be/Montauban_-_Olympe_de_Gouges_theater.jpg)

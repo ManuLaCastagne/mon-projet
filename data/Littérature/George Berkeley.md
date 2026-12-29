@@ -26,6 +26,7 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Philosophe classique de l’empirisme, fréquemment associé à l’immatérialisme et à la formule « être, c’est être perçu »."
+revue_claude: 2026-12-29
 ---
 ![Image de George Berkeley](https://upload.wikimedia.org/wikipedia/commons/3/32/George_Berkeley_by_John_Smibert.jpg)
 

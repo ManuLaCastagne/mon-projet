@@ -26,7 +26,7 @@ indice_6:
   - ministre des Affaires étrangères de Louis XVIII
 culture_g_score: 80
 culture_g_justification: "Grande figure du romantisme français, également écrivain politique et diplomate, offrant de nombreux repères littéraires et historiques."
-revue_claude: 2026-12-09
+revue_claude: 2026-12-29
 ---
 ![Image de Chateaubriand](https://upload.wikimedia.org/wikipedia/commons/5/55/Chateaubriand_by_Aim%C3%A9_Millet.JPG)
 

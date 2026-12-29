@@ -29,14 +29,13 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Dystopie majeure de Bradbury, fréquemment associée à la censure, aux livres et à la science-fiction."
+revue_claude: 2026-12-29
 ---
 ![Image de Fahrenheit 451](https://upload.wikimedia.org/wikipedia/commons/b/bf/FAHRENHEIT_451_by_Ray_Bradbury%2C_Corgi_1957._160_pages._Cover_by_John_Richards.jpg)
 
 ###### Questions
 
 Dans quel roman dystopique publié en 1953 par [[Ray Bradbury]] les pompiers sont-ils chargés de brûler les livres ?
-
-Quel livre dépeint une société où la possession de livres est illégale et où la censure est appliquée par l'État, écrit par [[Ray Bradbury]] en 1953 ?
 
 Quel est le titre du roman dans lequel le personnage principal, [[Guy Montag]], remet en question son rôle de pompier dans une société future contrôlée par la censure, publié en 1953 ?
 

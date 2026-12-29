@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Roman contemporain primé, utile pour Gaël Faye, le Burundi, les génocides et la littérature francophone récente."
+revue_claude: 2026-12-29
 ---
 ![Image de Petit Pays](https://upload.wikimedia.org/wikipedia/commons/a/a9/Rabba_Rabbi.jpg)
 
@@ -36,9 +37,7 @@ culture_g_justification: "Roman contemporain primé, utile pour Gaël Faye, le B
 
 Quel roman de [[Gaël Faye]], publié en 2016, raconte l'enfance d'un garçon dans le [[Burundi]] des années 1990 avant le génocide rwandais ? <!-- score: 6 -->
 
-Quel livre a remporté le [[Prix Goncourt des Lycéens]] en 2016 et traite du déracinement et de l'exil à travers les yeux d'un jeune garçon nommé [[Gaby]] ?
-
-Dans quel ouvrage semi-autobiographique, [[Gaël Faye]] dépeint-il la vie dans un pays d'[[Afrique de l'Est]] à la veille de la guerre civile et du génocide ?
+Quel premier roman de [[Gaël Faye]], prix Goncourt des lycéens 2016, suit Gabriel, un enfant de [[Bujumbura]] pris dans la guerre civile burundaise ?
 
 ###### Description
 

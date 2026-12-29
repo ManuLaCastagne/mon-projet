@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 87
 culture_g_justification: "Dramaturge mondialement important, associé au théâtre épique, à Kurt Weill, à l’engagement politique et à plusieurs pièces classiques."
+revue_claude: 2026-12-29
 ---
 ![Image de Bertolt Brecht](https://upload.wikimedia.org/wikipedia/commons/f/f8/Bundesarchiv_Bild_183-W0409-300%2C_Bertolt_Brecht.jpg)
 
@@ -34,7 +35,7 @@ culture_g_justification: "Dramaturge mondialement important, associé au théât
 
 Quel dramaturge allemand a écrit la pièce « [[La Vie de Galilée]] » en 1938?
 
-Quel auteur est associé à la création du « [[théâtre épique]] » au début du XXème siècle?
+Quel dramaturge allemand théorise le « [[théâtre épique]] » et l'effet de distanciation ?
 
 Quel écrivain a collaboré avec le compositeur [[Kurt Weill]] pour créer « [[L'Opéra de quat'sous]] » en 1928?
 

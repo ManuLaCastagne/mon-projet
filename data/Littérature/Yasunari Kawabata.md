@@ -28,7 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Premier Nobel japonais de littérature et auteur de Pays de neige, il est important mais moins immédiatement connu du grand public occidental."
-revue_claude: 2026-12-20
+revue_claude: 2026-12-29
 ---
 ![Image de Yasunari Kawabata](https://upload.wikimedia.org/wikipedia/commons/b/b5/Yasunari_Kawabata_1938.jpg)
 

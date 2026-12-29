@@ -29,16 +29,17 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Écrivain autrichien très présent grâce à ses nouvelles, biographies, au Monde d’hier et à son destin lié à la montée du nazisme."
+revue_claude: 2026-12-29
 ---
 ![Image de Stefan Zweig](https://upload.wikimedia.org/wikipedia/commons/4/4e/Stefan_Zweig2.png)
 
 ###### Questions
 
-A quel écrivain autrichien doit-on la nouvelle "[[La Confusion des sentiments]]", en 1926 ?
+À quel écrivain autrichien doit-on la nouvelle « [[La Confusion des sentiments]] », publiée en 1927 ?
 
 Quel écrivain autrichien a rédigé une biographie de [[Marie-Antoinette]] publiée pour la première fois en 1932 ?
 
-Quel célèbre auteur a écrit ''[[Le Monde d'hier]]'', une autobiographie publiée à titre posthume en 1942 suite à son suicide partagé avec sa femme désespéré par la montée du nazisme ?
+Quel écrivain autrichien poste à son éditeur le manuscrit du « [[Le Monde d'hier|Monde d'hier]] » la veille de son suicide, en février 1942 ?
 
 ###### Description
 

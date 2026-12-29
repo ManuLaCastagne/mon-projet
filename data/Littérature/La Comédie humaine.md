@@ -24,16 +24,15 @@ questions:
  - Ensemble de romans dont 5 des personnages ont fait l'objet de sculptures installées dans les jardins de la préfecture d'Indre-et-Loire. Comptant plus de 2 000 personnages, ma 1re partie, "Etudes de moeurs"...
 culture_g_score: 92
 culture_g_justification: "Projet littéraire monumental de Balzac, La Comédie humaine relie de nombreux romans, personnages, périodes historiques et notions sur la société française."
+revue_claude: 2026-12-29
 ---
 ![Image de La Comédie humaine](https://upload.wikimedia.org/wikipedia/commons/9/90/La_Com%C3%A9die_humaine_06.jpg)
 
 ###### Questions
 
-Quelle œuvre, initiée par [[Honoré de Balzac]] en 1834, vise à dépeindre tous les aspects de la société française du XIXe siècle à travers plus de 90 romans, récits et essais ?
+Sous quel titre d'ensemble, adopté en 1842 en référence à Dante, [[Honoré de Balzac]] réunit-il plus de 90 romans, récits et essais ?
 
 Quel cycle littéraire, composé d'œuvres comme [[Le Père Goriot]] et [[Eugénie Grandet]], explore les relations sociales de la France post-napoléonienne sous la Restauration et la Monarchie de Juillet ?
-
-Quel projet littéraire ambitieux, publié jusqu'à la mort de son auteur en 1850, est souvent comparé à une gigantesque fresque sociale et est considéré comme précurseur de la sociologie littéraire ?
 
 ###### Description
 

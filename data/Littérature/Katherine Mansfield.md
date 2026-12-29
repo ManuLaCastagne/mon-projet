@@ -29,16 +29,15 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Grande nouvelliste moderniste, particulièrement utile pour The Garden Party et la littérature anglophone du début du XXe siècle."
+revue_claude: 2026-12-29
 ---
 ![Image de Katherine Mansfield](https://upload.wikimedia.org/wikipedia/commons/5/5f/Katherine_Mansfield_%28no_signature%29.jpg)
 
 ###### Questions
 
-Quel auteur néo-zélandais, née en 1888, a été une figure majeure de la littérature moderniste et est décédée à l'âge prématuré de [[34 ans]] ?
+Quelle écrivaine née à Wellington en 1888 meurt de la tuberculose à Avon, en [[Seine-et-Marne]], en janvier 1923 ?
 
-Quel auteur de l'histoire de la littérature a écrit la célèbre nouvelle "[[The Garden Party]]" en 1922 peu avant sa mort ?
-
-Quel écrivain célèbre a fréquenté le [[Queen's College, London]], une institution qui a également accueilli de futures romancières influentes telles que [[Virginia Woolf]] ?
+Quelle nouvelliste publie en 1922 « [[The Garden Party]] », peu avant sa mort ?
 
 ###### Description
 

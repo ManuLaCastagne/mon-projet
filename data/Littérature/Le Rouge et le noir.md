@@ -24,6 +24,7 @@ questions:
  - Dans quel roman de Stendhal le jeune Julien Sorel...
 culture_g_score: 80
 culture_g_justification: "Roman central de Stendhal, régulièrement mobilisé pour la Restauration, Julien Sorel, le réalisme et les thèmes de l’ambition."
+revue_claude: 2026-12-29
 ---
 ![Image de Le Rouge et le noir](https://upload.wikimedia.org/wikipedia/commons/d/d7/Red_rose_with_black_background.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Roman central de Stendhal, régulièrement mobilisé p
 
 Dans quel roman publié en 1830 par [[Stendhal]] trouve-t-on le personnage de [[Julien Sorel]] qui aspire à s'élever socialement, oscillant entre l'ambition militaire et ecclésiastique ?
 
-Quelle œuvre majeure de la littérature française décrit la société française sous la [[Restauration]] et traite des thèmes de l'amour, de l'ambition et de l'hypocrisie sociale ?
+Dans quel roman de [[Stendhal]], sous-titré « Chronique de 1830 », le précepteur Julien Sorel séduit-il Mme de Rênal ?
 
-Quel livre de [[Stendhal]], dont le titre évoque les couleurs de l'armée et de l'Église, se déroule en France et explore les luttes internes et les aspirations d'un jeune homme ambitieux ?
+Quel roman de 1830 s'inspire de l'affaire Berthet, un séminariste qui tira sur la mère des enfants dont il était le précepteur ?
 
 ###### Description
 

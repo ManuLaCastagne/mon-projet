@@ -24,6 +24,7 @@ questions:
  - En 1999, quel roman d'Amélie Nothomb retrace la vie difficile d'une jeune européenne dans une entreprise japonaise ?
 culture_g_score: 64
 culture_g_justification: "Roman très connu d’Amélie Nothomb, régulièrement associé au Japon, à l’entreprise et au Grand Prix de l’Académie française."
+revue_claude: 2026-12-29
 ---
 ![Image de Stupeur et tremblements](https://upload.wikimedia.org/wikipedia/commons/7/74/Fear_and_trembling_-_the_sickness_unto_death.jpg)
 
@@ -32,8 +33,6 @@ culture_g_justification: "Roman très connu d’Amélie Nothomb, régulièrement
 Quel roman, publié en 1999, a valu à [[Amélie Nothomb]] le [[Grand Prix du roman de l'Académie française]] ?
 
 Dans quel ouvrage une jeune femme belge de naissance, employée dans une entreprise japonaise, raconte avec ironie son expérience de l'année 1990 au Japon ?
-
-Quelle œuvre littéraire explore la complexité des relations hiérarchiques et culturelles au sein d'une entreprise japonaise, écrite par [[Amélie Nothomb]] et parue à la fin du [[XXe siècle]] ?
 
 ###### Description
 

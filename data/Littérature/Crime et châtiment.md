@@ -23,6 +23,7 @@ indice_6:
   - culpabilité
 culture_g_score: 100
 culture_g_justification: Chef-d’œuvre universel de Dostoïevski, extrêmement rentable pour la littérature russe, la psychologie, la philosophie, le crime et la notion de culpabilité.
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20260905165459.png]]
 ###### Questions
@@ -31,7 +32,7 @@ Quel roman de [[Fiodor Dostoïevski]], publié en 1866, explore la psychologie d
 
 Dans quel ouvrage, se déroulant principalement à [[Saint-Pétersbourg]], un ancien étudiant lutte avec sa conscience après avoir commis un double meurtre censé prouver une théorie sur les « hommes extraordinaires » ?
 
-Quel livre traite des thèmes de la culpabilité et de l'expiation et présente l'introspection d'un meurtrier hanté par ses actes, écrit par un auteur russe majeur de la seconde moitié du [[19e siècle]] ?
+Quel roman de [[Fiodor Dostoïevski]] s'achève sur la déportation de son héros en [[Sibérie]], où le rejoint Sonia Marmeladova ?
 
 ###### Description
 

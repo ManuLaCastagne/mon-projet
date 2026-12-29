@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Classique très identifiable de Marcel Pagnol, régulièrement associé à l’autobiographie, à la Provence et aux adaptations cinématographiques."
+revue_claude: 2026-12-29
 ---
 ![Image de Le Château de ma mère](https://upload.wikimedia.org/wikipedia/commons/7/7c/Delarue-Mardrus_-_La_m%C3%A8re_et_le_fils%2C1925.djvu)
 
@@ -36,13 +37,11 @@ culture_g_justification: "Classique très identifiable de Marcel Pagnol, réguli
 
 Dans quelle œuvre publiée en 1957 retrouve-t-on les souvenirs d'enfance de [[Marcel Pagnol]] pendant ses vacances à [[La Treille]] ?
 
-Quel livre, deuxième volume de la série autobiographique de [[Marcel Pagnol]], raconte une anecdote célèbre de passe-muraille autour du [[canal de Marseille]] ? <!-- score: 4 -->
-
-Dans quel ouvrage de [[Marcel Pagnol]] peut-on lire une histoire de dévouement familial marquée par l'amour de l'écriture et de la nature provençale ?
+Dans quel livre de souvenirs de [[Marcel Pagnol]] la famille longe-t-elle le [[canal de Marseille]] à travers des propriétés privées grâce à une clé confiée par Bouzigue ?
 
 ###### Description
 
-Le roman "Le Château de ma mère", écrit par [[Marcel Pagnol]], est publié en 1957 et constitue le deuxième tome de ses mémoires romancées, intitulées "Souvenirs d'enfance". 
+Le roman "Le Château de ma mère", écrit par [[Marcel Pagnol]], est publié en 1957 et constitue le deuxième tome de ses mémoires romancées, intitulées "[[Souvenirs d'enfance]]". 
 
 Dans cet ouvrage, [[Pagnol]] relate avec tendresse et nostalgie ses vacances en famille dans la campagne aixoise, mettant en scène des personnages attachants tels que son père inventif et sa mère aimante. 
 

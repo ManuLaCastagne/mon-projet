@@ -24,7 +24,7 @@ indice_6:
   - bande originale
 culture_g_score: 60
 culture_g_justification: "Film érotique emblématique des années 1980, surtout mobilisé par son casting, sa bande originale et ses scènes célèbres."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20260803220309.png]]
 ###### Questions
@@ -35,7 +35,7 @@ Quel film avec [[Mickey Rourke]] et [[Kim Basinger]] adapte ''Le Corps étranger
 
 Quel film de 1986 fait entendre ''[[Slave to Love]]'' de [[Bryan Ferry]] dans sa bande originale ?
 
-Quel film de 1986 comprend une célèbre scène de strip-tease effectué sur la chanson "[[You Can Leave Your Hat On|You can leave your hat on]]" de [[Joe Cocker]] ?
+Dans quel film de 1986 [[Kim Basinger]] effectue-t-elle un strip-tease sur « [[You Can Leave Your Hat On]] » de [[Joe Cocker]] ?
 
 ###### Description
 

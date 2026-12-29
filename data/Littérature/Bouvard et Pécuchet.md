@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Œuvre significative de Flaubert, souvent citée pour sa satire de la connaissance, mais moins connue du grand public que Madame Bovary."
+revue_claude: 2026-12-29
 ---
 ![Image de Bouvard et Pécuchet](https://upload.wikimedia.org/wikipedia/commons/6/63/Bouvard_et_P%C3%A9cuchet_1881_cover.png)
 
@@ -36,9 +37,7 @@ culture_g_justification: "Œuvre significative de Flaubert, souvent citée pour 
 
 Quel est le titre de la dernière œuvre inachevée de [[Gustave Flaubert]], publiée à titre posthume en 1881 ?
 
-Dans quel roman les personnages principaux s'engagent-ils dans diverses tentatives d'auto-éducation avant de devenir scripteurs copiants ?
-
-Quel livre explore le thème de l'absurdité de la quête de connaissance à travers le parcours de deux copistes, devenu un projet phare de [[Gustave Flaubert]] à la fin de sa vie ?
+Dans quel roman de [[Gustave Flaubert]] deux copistes, enrichis par un héritage, se lancent-ils dans l'agriculture, la chimie ou la médecine ?
 
 ###### Description
 

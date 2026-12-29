@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français populaire et identifiable par la Bête du Gévaudan, Christophe Gans et son mélange des genres, sans être incontournable."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261228160352.png]]
 ###### Questions
@@ -36,7 +36,7 @@ Quel film réalisé par [[Christophe Gans]] en 2001 met en scène un mélange de
 
 Dans quel long métrage l'acteur [[Vincent Cassel]] interprète-t-il le rôle de [[Jean-François de Morangias]], un aristocrate complexe avec une particularité physique surprenante ?
 
-Dans quel film de 2001 [[Mark Dacascos]] joue-t-il la Bête du Gévaudan ?
+Dans quel film de [[Christophe Gans]] sorti en 2001 [[Mark Dacascos]] joue-t-il Mani, un Iroquois qui accompagne le chevalier Grégoire de Fronsac en Gévaudan ?
 
 ###### Description
 

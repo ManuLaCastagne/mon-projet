@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Classique du cinéma d'animation japonais et du studio Ghibli, régulièrement cité parmi les plus grands films d'animation."
 creation: cm033
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 
 ![Image de Le Tombeau des lucioles](https://upload.wikimedia.org/wikipedia/commons/7/74/Grave_of_the_Fireflies_Logo_fr.svg)

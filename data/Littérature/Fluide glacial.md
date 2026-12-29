@@ -27,6 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 63
 culture_g_justification: "Magazine français majeur de la bande dessinée humoristique, relié à Gotlib, à de nombreux auteurs et à la satire."
+revue_claude: 2026-12-29
 ---
 ![Image de Fluide glacial](https://upload.wikimedia.org/wikipedia/commons/7/7c/Fluideglacial_Quai_des_Bulles_2015.jpg)
 

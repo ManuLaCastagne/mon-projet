@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Romancier français primé, Echenoz est une référence contemporaine utile, mais son apparition dans les quiz reste surtout littéraire et occasionnelle."
+revue_claude: 2026-12-29
 ---
 ![Image de Jean Echenoz](https://upload.wikimedia.org/wikipedia/commons/7/76/Jean_Echenoz_%282016%29.png)
 

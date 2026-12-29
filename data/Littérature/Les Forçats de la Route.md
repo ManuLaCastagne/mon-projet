@@ -22,7 +22,7 @@ questions:
  - Quelle expression associée à Albert Londres est employée pour souligner la difficulté des cyclistes sur le Tour de France ?
 culture_g_score: 60
 culture_g_justification: "Titre journalistique classique lié à Albert Londres et à l’histoire du Tour de France, avec plusieurs angles culturels convergents."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 ![Image de Les Forçats de la Route](https://upload.wikimedia.org/wikipedia/commons/3/35/66188-Saint-Pierre-dels-Forcats-Routes-Hydro.png)
 
@@ -30,9 +30,7 @@ revue_claude: 2026-12-28
 
 Quelle expression, popularisée lors du [[Tour de France 1924]], est attribuée à tort au journaliste [[Albert Londres]] ?
 
-Quel titre d'[[Albert Londres]] accompagne ''[[Tour de France]], tour de souffrance'' parmi ses écrits sur les cyclistes ?
-
-Quel reportage d'[[Albert Londres]] sur le [[Tour de France]], publié dans ''[[Le Petit Parisien]]'' du 23 juin au 20 juillet 1924, a donné son titre au recueil qui en est tiré ?
+Quel recueil d'[[Albert Londres]], aussi intitulé « Tour de France, tour de souffrance », rassemble ses articles de 1924 parus dans « [[Le Petit Parisien]] » sur les coureurs du Tour ?
 
 ###### Description
 

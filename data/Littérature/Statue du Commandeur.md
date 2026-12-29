@@ -24,16 +24,13 @@ questions:
  - Dans Don Juan, quel personnage emmène le héros dans les enfers ?
 culture_g_score: 68
 culture_g_justification: "Figure mémorable de Dom Juan, utile pour Molière, le mythe de Don Juan et le thème du châtiment surnaturel."
+revue_claude: 2026-12-29
 ---
 ![Image de Statue du Commandeur](https://upload.wikimedia.org/wikipedia/commons/b/b2/La_statue_du_commandeur_-_pantomime_en_3_actes_%281892%29_%2814776059755%29.jpg)
 
 ###### Questions
 
 Quel personnage mythique du célèbre drame écrit par [[Molière]] en 1665 revient d'entre les morts pour punir [[Don Juan]] ?
-
-Quel symbole de la justice implacable apparaît lors du souper dans l'œuvre de [[Molière]] pour emmener [[Don Juan]] en enfer ?
-
-Dans la pièce [[Dom Juan ou le Festin de Pierre]], quel personnage statufié joue un rôle crucial en accompagnant le libertin vers sa destinée tragique ?
 
 ###### Description
 

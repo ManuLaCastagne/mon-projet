@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Grand drame romantique de Victor Hugo, régulièrement associé au théâtre, à l’auteur et à l’histoire littéraire."
+revue_claude: 2026-12-29
 ---
 ![Image de Ruy Blas](https://upload.wikimedia.org/wikipedia/commons/3/3e/Ruy_Blas_%2811Jan09%2C_H121462%2C_copy_B%29.webm)
 
@@ -36,9 +37,9 @@ culture_g_justification: "Grand drame romantique de Victor Hugo, régulièrement
 
 Quel personnage de [[Victor Hugo]], écrit en 1838, est un valet devenu ministre sous une fausse identité dans une œuvre de théâtre en cinq actes ?
 
-Dans quelle pièce de théâtre, mise en scène pour la première fois le 8 novembre 1838 à la [[Comédie-Française]], un héros romantique tombe amoureux de la reine d'Espagne ?
+Quel drame de [[Victor Hugo]], créé le 8 novembre 1838 par la troupe du théâtre de la Renaissance, montre un laquais amoureux de la reine d'Espagne ?
 
-Quel drame romantique de [[Victor Hugo]], publié en 1838, relate l'histoire complexe d'un héros dont le maître conspire pour discréditer l'aristocratie espagnole ?
+Dans quel drame de [[Victor Hugo]] don Salluste se venge-t-il de la reine en faisant passer son laquais pour un grand seigneur ?
 
 ###### Description
 

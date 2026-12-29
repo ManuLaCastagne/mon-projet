@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Auteur français de science-fiction reconnu, mais encore trop contemporain et spécialisé pour être une priorité généraliste."
+revue_claude: 2026-12-29
 ---
 ![Image de Alain Damasio](https://upload.wikimedia.org/wikipedia/commons/f/fe/Alain_Damasio.jpg)
 

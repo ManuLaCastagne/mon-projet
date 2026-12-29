@@ -26,7 +26,7 @@ identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Lawrence d'Arabie est une figure historique et littéraire majeure, mobilisable sur la Première Guerre mondiale, le Moyen-Orient, l'espionnage et les mémoires."
 fiche_complete: 2026-12-26
-revue_claude: 2026-12-26
+revue_claude: 2026-12-29
 ---
 ![Image de Thomas Edward Lawrence](https://upload.wikimedia.org/wikipedia/commons/2/2d/Te_lawrence.jpg)
 

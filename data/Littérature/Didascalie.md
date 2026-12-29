@@ -24,6 +24,7 @@ questions:
  - Je suis souvent limité au nom des personnages. Défini comme tout ce qui n'est pas du dialogue dans le texte d'une pièce  de théâtre...
 culture_g_score: 65
 culture_g_justification: "Terme théâtral classique et très réutilisable pour identifier la structure et les indications de mise en scène d’une pièce."
+revue_claude: 2026-12-29
 ---
 ![Image de Didascalie](https://upload.wikimedia.org/wikipedia/commons/d/d8/Pri%C3%A8re_de_Manass%C3%A9_dans_la_Didascalie_grecque.jpg)
 
@@ -32,8 +33,6 @@ culture_g_justification: "Terme théâtral classique et très réutilisable pour
 Dans le jargon théâtral, quel terme désigne une indication scénique donnée par l'auteur dans le texte d'une pièce pour guider le jeu des comédiens, souvent écrite en italique ?
 
 Quel mot, dérivé du grec, est utilisé pour désigner les instructions de mise en scène dans une pièce de théâtre, qui permettent de déterminer la gestuelle et les mouvements des acteurs ?
-
-Les annotations scéniques intégrées dans le texte d'une pièce de théâtre, introduites pour la première fois de manière systématique par [[Molière]] dans ses œuvres du XVIIe siècle, sont connues sous quel terme technique ?
 
 ###### Description
 

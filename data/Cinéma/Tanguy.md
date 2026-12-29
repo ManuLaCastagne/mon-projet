@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Comédie française populaire ayant donné son nom à un phénomène social, avec des angles liés au film, aux acteurs et à la société."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261228160603.png]]
 ###### Questions
@@ -36,7 +36,7 @@ Quel prénom porte le fils de 28 ans qui refuse de quitter ses parents dans le f
 
 Dans quel film de 2001 les parents joués par [[Sabine Azéma]] et [[André Dussollier]] tentent-ils de se débarrasser de leur fils ?
 
-Quel prénom, popularisé par une comédie de 2001, désigne familièrement un jeune adulte joué par Eric Berger qui s'éternise chez ses parents ?
+Quel rôle-titre [[Éric Berger]] tient-il en 2001 dans une comédie dont le nom est passé dans la langue courante ?
 
 ###### Description
 

@@ -31,7 +31,7 @@ pays:
 identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Adaptation française peu marquante, rarement interrogée en dehors de son lien avec Marc Levy."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261228171515.png]]
 ###### Questions

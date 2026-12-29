@@ -29,14 +29,13 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Pièce importante de Sartre, mais nettement moins fréquente et moins immédiatement identifiable que ses œuvres existentialistes les plus célèbres."
+revue_claude: 2026-12-29
 ---
 ![Image de Les Mains sales](https://upload.wikimedia.org/wikipedia/commons/0/0f/Recueil._%22Les_mains_sales%22_de_Jean-Paul_Sartre_-_btv1b10525186r_%28033_of_202%29.jpg)
 
 ###### Questions
 
 Dans quelle pièce écrite par [[Jean-Paul Sartre]] en 1948, un jeune intellectuel nommé [[Hugo]] est-il confronté à un dilemme moral au sein d'un parti communiste fictif ?
-
-Quel drame existentiel se déroulant durant une période de troubles politiques a été créé par [[Jean-Paul Sartre]] et explore les thèmes de la trahison et de l'authenticité ?
 
 Dans quelle œuvre de [[Jean-Paul Sartre]] le personnage de [[Hoederer]], un dirigeant politique, joue-t-il un rôle central et est assassiné ?
 

@@ -24,16 +24,13 @@ questions:
  - En août 44. Affichant mon titre et mon logo en rouge sur mes versions papier et numérique, je suis en tête des quotidiens français avec mes éditions régionales...
 culture_g_score: 55
 culture_g_justification: "Grand quotidien régional français, mais ses apparitions en quiz restent surtout liées à la presse et à quelques prix littéraires."
+revue_claude: 2026-12-29
 ---
 ![Image de Ouest-France](https://upload.wikimedia.org/wikipedia/commons/d/d1/Ouest-France_logo.svg)
 
 ###### Questions
 
-Quel journal français, fondé en 1944, est l'un des plus importants en termes de diffusion en France et se concentre sur l'actualité régionale et littéraire ?
-
-Quel quotidien régional a contribué à la promotion des nouvelles littéraires et a même lancé un [[prix littéraire]] en 2010 pour récompenser les jeunes auteurs ?
-
-Quel titre de presse, ayant son siège à [[Rennes]], s'est imposé comme un acteur majeur dans la couverture de l'actualité littéraire bretonne depuis près de huit décennies ?
+Quel quotidien régional français paraît pour la première fois le 7 août 1944 ?
 
 ###### Description
 

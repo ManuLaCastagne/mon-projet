@@ -29,12 +29,12 @@ pays:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Film français mondialement identifiable, très rentable pour Jeunet, Tautou, Montmartre, Yann Tiersen et les Oscars."
-revue_claude: 2026-12-14
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261228160109.png]]
 ###### Questions
 
-Quel film réalisé par [[Jean-Pierre Jeunet]] en 2001, avec [[Audrey Tautou]]et [[Matthieu Kassovitz]], a été nommé cinq fois aux Oscars ?
+Quel film réalisé par [[Jean-Pierre Jeunet]] en 2001, avec [[Audrey Tautou]] et [[Mathieu Kassovitz]], a été nommé cinq fois aux Oscars ?
 
 Dans quel film l'héroïne, serveuse au Café des 2 Moulins à [[Montmartre]], organise-t-elle une chasse au trésor pour rendre un album photo perdu ?
 

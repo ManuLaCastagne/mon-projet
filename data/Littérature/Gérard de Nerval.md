@@ -31,6 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Poète romantique français identifiable par Faust, Aurélia, le rêve et sa fin tragique, avec une fréquence toutefois modérée."
+revue_claude: 2026-12-29
 ---
 ![Image de Gérard de Nerval](https://upload.wikimedia.org/wikipedia/commons/f/f3/G%C3%A9rard_de_Nerval_-_caricature_de_Nadar.jpg)
 
@@ -38,7 +39,7 @@ culture_g_justification: "Poète romantique français identifiable par Faust, Au
 
 Quel écrivain français a promené un homard en laisse dans les jardins du [[Palais-Royal]] en 1850 en suscitant l'étonnement des passants ?
 
-Quel poète, né en 1808, a traduit la célèbre œuvre [[Faust]] de [[Johann Wolfgang von Goethe]] en français à l'âge de 19 ans ?
+Quel poète romantique est retrouvé pendu rue de la Vieille-Lanterne, à Paris, le 26 janvier 1855 ?
 
 Quel auteur du courant du [[romantisme]] s'est tragiquement suicidé à l'âge de 46 ans en se pendant dans une rue de [[Paris]] en 1855 ?
 
