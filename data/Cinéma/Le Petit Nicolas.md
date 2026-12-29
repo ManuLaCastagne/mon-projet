@@ -29,7 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Personnage central de la culture française, reliant Goscinny, Sempé, littérature jeunesse, animation et adaptations cinématographiques."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261228172229.png]]
 ###### Questions

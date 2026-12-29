@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 60
 culture_g_justification: "Classique du thriller français, chef-d'œuvre de Clouzot avec Signoret, dont le double retournement final est passé dans la culture populaire."
 creation: cm033
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 
 ![Image de Les Diaboliques (film)](https://upload.wikimedia.org/wikipedia/commons/c/c9/Les_Diaboliques_logo.svg)

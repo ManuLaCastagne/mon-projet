@@ -41,7 +41,7 @@ questions:
 culture_g_score: 70
 culture_g_justification: "Acteur australien, Joker de The Dark Knight (Oscar posthume 2009) et héros du Secret de Brokeback Mountain, fréquent dans les quiz de cinéma."
 culture_g_archive_a023: "0 — Salle de cinéma très obscure et sans ancrage identifiable dans les références habituelles des quiz généralistes."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 <!-- image retirée (arbitrage A023, 2026-12-28) : https://upload.wikimedia.org/wikipedia/commons/3/3e/S_Mary%2C_East_Ruston%2C_Norfolk_-_Ledger_slab_-_geograph.org.uk_-_2064338.jpg -->
 

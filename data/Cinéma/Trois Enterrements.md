@@ -29,7 +29,7 @@ pays:
 identite: verifiee
 culture_g_score: 68
 culture_g_justification: "Film cannois important, exploitable via Tommy Lee Jones, Guillermo Arriaga, le western et ses récompenses."
-revue_claude: 2026-12-26
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261228162501.png]]
 ###### Questions

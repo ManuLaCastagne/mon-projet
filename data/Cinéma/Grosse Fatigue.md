@@ -29,7 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie française originale sur le sosie et le milieu du spectacle, mais dont la fréquence reste moyenne."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 ![Image de Grosse Fatigue](https://upload.wikimedia.org/wikipedia/commons/f/f4/Grosse_Fatigue_-_logo.png)
 

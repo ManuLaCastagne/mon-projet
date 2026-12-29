@@ -41,7 +41,7 @@ indice_6_archive_cm034:
   - "village historique"
 culture_g_score: 60
 culture_g_justification: "Capitale de Sainte-Lucie assez classique, mais le sujet reste limité malgré quelques repères caribéens et historiques."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 <!-- image retirée (arbitrage A044, 2026-12-28) : https://upload.wikimedia.org/wikipedia/commons/9/94/Pinus_halepensis%2C_Castries%2C_H%C3%A9rault_01.jpg -->
 
@@ -52,13 +52,13 @@ Quelle ville est la capitale de Sainte-Lucie, dans les Petites Antilles ?
 
 Quelle capitale antillaise, fondée par les Français en 1650, doit son nom au ministre de la Marine qui obtint en 1783 le retour provisoire de son île à la France ?
 
-Dans quelle capitale des Petites Antilles naît en 1930 le poète [[Derek Walcott]], prix Nobel de littérature 1992 ? <!-- cm043 enrichissement 2026-12-28 -->
+Dans quelle capitale des Petites Antilles naît en 1930 le poète [[Derek Walcott]], [[Prix Nobel de littérature|prix Nobel de littérature]] 1992 ? <!-- cm043 enrichissement 2026-12-28 -->
 
 ###### Description
 
 Castries est la capitale et la principale ville de [[Sainte-Lucie]], île des [[Petites Antilles]] ; le tiers de la population du pays y habite. Fondée par les Français en 1650, elle doit son nom actuel au ministre de la Marine [[Charles Eugène Gabriel de La Croix de Castries|Charles Eugène Gabriel de La Croix]], marquis de Castries, qui obtint par le [[Traité de Versailles (1783)|traité de Versailles]] de 1783 le retour provisoire de l'île à la France. Siège du gouvernement, la ville possède un plan hippodamien et un port, l'un des plus importants des Antilles, qui accueille cargos, ferrys et paquebots de croisière ; l'[[aéroport George F. L. Charles de Sainte-Lucie|aéroport George F. L. Charles]] se trouve à 2 km au nord.
 
-La [[Basilique-cathédrale de l'Immaculée-Conception de Castries|basilique-cathédrale de l'Immaculée-Conception]], construite à partir de 1894 et décorée par [[Dunstan St. Omer]], est la plus grande cathédrale des Caraïbes ; elle a été élevée au rang de basilique mineure en 1999. Le poète [[Derek Walcott]], prix Nobel de littérature 1992, est né à Castries en 1930.
+La [[Basilique-cathédrale de l'Immaculée-Conception de Castries|basilique-cathédrale de l'Immaculée-Conception]], construite à partir de 1894 et décorée par [[Dunstan St. Omer]], est la plus grande cathédrale des Caraïbes ; elle a été élevée au rang de basilique mineure en 1999. Le poète [[Derek Walcott]], [[Prix Nobel de littérature|prix Nobel de littérature]] 1992, est né à Castries en 1930.
 
 ###### Archives description
 

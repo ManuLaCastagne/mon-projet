@@ -30,16 +30,16 @@ pays:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Comédie dramatique française dotée d’un casting notable et d’un César, mais à la fréquence de quiz limitée."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261228161108.png]]
 ###### Questions
 
-Quel film réalisé en 2002 par [[Michel Blanc]] a réuni des acteurs comme [[Charlotte Rampling]], [[Carole Bouquet]] et [[Jacques Dutronc]] ?
+Quel film de [[Michel Blanc]] sorti en 2002 réunit [[Charlotte Rampling]], [[Carole Bouquet]] et [[Jacques Dutronc]] dans un chassé-croisé de couples en vacances ?
 
 Quel film de [[Michel Blanc]] a pour suite ''[[Voyez comme on danse (film)|Voyez comme on danse]]'', seize ans plus tard ?
 
-Quel film de 2002 se déroule en grande partie au palace [[Westminster]] du [[Le Touquet-Paris-Plage|Touquet]] dans une comédie dramatique française basée sur un roman de [[Joseph Connolly]] ?
+Quelle comédie dramatique française de 2002, adaptée d'un roman de [[Joseph Connolly]], se déroule en grande partie à l'hôtel Westminster du [[Le Touquet-Paris-Plage|Touquet]] ?
 
 ###### Description
 

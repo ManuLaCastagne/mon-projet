@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Comédie britannique culte chez les cinéphiles, avec plusieurs liens au cinéma de genre, mais une fréquence généraliste modérée."
-revue_claude: 2026-12-08
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261228163540.png]]
 ###### Questions

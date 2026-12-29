@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film indépendant devenu un classique contemporain, régulièrement mobilisé pour ses acteurs, ses Oscars et son intrigue familiale."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261228163406.png]]
 ###### Questions

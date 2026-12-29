@@ -33,7 +33,7 @@ indice_6_archive_cm034:
   - "spectacles ambulants"
 questions:
   - Caractérisé par 2 enroulements de volutes lorsque je suis dit ionique, dans l'un des 5 ordres classiques gréco-romains.
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 
 ![Image de Chapiteau](https://upload.wikimedia.org/wikipedia/commons/c/cf/Mus%C3%A9e_de_Corbie%2C_fac-simil%C3%A9_du_chapiteau_d%27Adam_et_%C3%88ve_3.jpg)

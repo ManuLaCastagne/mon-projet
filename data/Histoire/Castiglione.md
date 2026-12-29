@@ -31,7 +31,7 @@ questions:
 culture_g_score: 60
 culture_g_justification: "Écrivain et diplomate de la Renaissance, auteur du Livre du courtisan ; à ne pas confondre avec la bataille de Castiglione (1796)."
 culture_g_justification_archive_cm034: "Nom associé à une victoire importante de Napoléon en 1796, mais facilement confondu avec le courtisan et écrivain Baldassare Castiglione."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 ![Image de Castiglione](https://upload.wikimedia.org/wikipedia/commons/9/94/Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg)
 

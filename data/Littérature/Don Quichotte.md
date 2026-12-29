@@ -28,6 +28,7 @@ pays:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: Chef-d’œuvre universel associé au premier roman moderne, à Cervantès, aux moulins à vent et à l’histoire de la littérature.
+revue_claude: 2026-12-29
 ---
 ![Image de Don Quichotte](https://upload.wikimedia.org/wikipedia/commons/2/27/Georges_Rochegrosse%27s_poster_for_Jules_Massenet%27s_Don_Quichotte.jpg)
 
@@ -35,11 +36,11 @@ culture_g_justification: Chef-d’œuvre universel associé au premier roman mod
 
 Quel roman de [[Miguel de Cervantes]], publié en deux parties en 1605 et 1615, raconte les aventures d’un gentilhomme de [[La Manche]] qui, après avoir lu trop de romans de chevalerie, décide de devenir chevalier errant ?
 
-Quel héros est épris de [[Dulcinée]], personnage éponyme ?
+Quel héros de [[Miguel de Cervantes]] voue un amour chevaleresque à [[Dulcinée]] du Toboso, une paysanne qu'il idéalise ?
 
 Dans quelle œuvre majeure de la littérature espagnole le chevalier autoproclamé est-il accompagné dans ses aventures par son fidèle écuyer [[Sancho Panza]] ?
 
-Dans quel roman publié en 1605 et 1615 le personnage principal combat-il des moulins à vent, symbolisant son combat contre des ennemis imaginaires ?
+Quel chevalier errant charge des moulins à vent qu'il prend pour des géants ?
 
 ###### Description
 

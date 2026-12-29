@@ -27,7 +27,7 @@ realisateur:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film ambitieux de Scorsese avec un casting prestigieux et un cadre historique identifiable, mais moins incontournable que ses plus grands classiques."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-29
 ---
 ![[Pasted image 20261228161220.png]]
 ###### Questions
@@ -36,7 +36,7 @@ Quel film réalisé par [[Martin Scorsese]] en 2002 met en scène le quartier de
 
 Dans quel film l'acteur [[Daniel Day-Lewis]] a-t-il interprété le personnage de [[Bill le Boucher]] ?
 
-Quel film suit [[Amsterdam Vallon]], joué par [[Leonardo DiCaprio]], qui cherche à venger la mort de son père, tué par [[Bill le Boucher]], un chef de gang charismatique et impitoyable interprété par [[Daniel Day-Lewis]] ?
+Dans quel film de [[Martin Scorsese]] sorti en 2002, [[Leonardo DiCaprio]] incarne-t-il Amsterdam Vallon, venu venger son père tué par Bill le Boucher, joué par [[Daniel Day-Lewis]] ?
 
 ###### Description
 

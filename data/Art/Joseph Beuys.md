@@ -32,7 +32,7 @@ metier:
 identite: verifiee
 culture_g_score: 51
 culture_g_justification: "Beuys offre plusieurs angles sur Fluxus, la performance et l’art conceptuel, mais demeure une référence relativement spécialisée."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 ![Image de Joseph Beuys](https://upload.wikimedia.org/wikipedia/commons/0/0f/Beuys-Feldman-Gallery.jpg)
 

@@ -36,7 +36,7 @@ questions:
 culture_g_score: 31
 culture_g_justification: "Reine des Pays-Bas de 1980 à 2013, mère du roi Willem-Alexander : utile pour les monarchies européennes contemporaines."
 culture_g_justification_archive_cm034: "Reine et impératrice médiévale intéressante, mais très rarement interrogée hors de l’histoire spécialisée de la Bourgogne et du Saint-Empire."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-29
 ---
 <!-- image retirée (arbitrage A035, 2026-12-28) : https://upload.wikimedia.org/wikipedia/commons/d/dd/Faguet_-_Propos_litt%C3%A9raires%2C_1re_s%C3%A9rie%2C_1902.djvu -->
 
@@ -52,7 +52,7 @@ Quelle souveraine néerlandaise, née en 1938 au [[palais de Soestdijk]], résid
 
 Beatrix, née le 31 janvier 1938 au [[palais de Soestdijk]], à [[Baarn]], est reine des [[Pays-Bas]] du 30 avril 1980 au 30 avril 2013 ; fille aînée de la reine [[Juliana (reine des Pays-Bas)|Juliana]] et du prince [[Bernhard de Lippe-Biesterfeld|Bernhard]], elle accède au trône par l'abdication de sa mère. 
 
-Réfugiée avec sa mère à [[Ottawa]] pendant la Seconde Guerre mondiale, elle devient héritière présomptive en 1948 et obtient en 1961 un diplôme de droit de l'[[université de Leyde]]. 
+Réfugiée avec sa mère à [[Ottawa]] pendant la [[Seconde Guerre mondiale]], elle devient héritière présomptive en 1948 et obtient en 1961 un diplôme de droit de l'[[université de Leyde]]. 
 
 Son mariage, le 10 mars 1966 à la [[Westerkerk (Amsterdam)|Westerkerk]] d'[[Amsterdam]], avec le diplomate allemand [[Claus von Amsberg]], ancien membre des Jeunesses hitlériennes et de la Wehrmacht, provoque des manifestations ; une bombe fumigène est lancée sur le carrosse par des [[Provo (mouvement)|Provos]], et [[Michel Delpech]] l'évoque dans la chanson « [[Inventaire 66 (chanson)|Inventaire 66]] ». 
 
