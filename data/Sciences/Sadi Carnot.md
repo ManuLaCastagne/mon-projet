@@ -22,9 +22,10 @@ questions:
  - Quel physicien français, né en 1796, a laissé son nom à un principe constituant le 2e principe de la thermodynamique?
 culture_g_score: 80
 culture_g_justification: "Physicien classique de l’histoire des sciences, fréquemment associé à la thermodynamique, aux machines à vapeur et au cycle de Carnot."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-30
 ---
-![Image de Sadi Carnot](https://upload.wikimedia.org/wikipedia/commons/3/33/Tramway_Marseille_Sadi_Carnot_1.JPG)
+![Image de Sadi Carnot](https://upload.wikimedia.org/wikipedia/commons/8/84/Sadi_Carnot_%2814782530655%29.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/33/Tramway_Marseille_Sadi_Carnot_1.JPG -->
 
 ###### Questions
 

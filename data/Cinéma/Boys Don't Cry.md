@@ -9,17 +9,17 @@ date:
 debut: 1999
 fin: 
 indice_1 : 
-  - 1999
+  - Kimberly Peirce
 indice_2 : 
   - Nebraska
 indice_3 : 
-  - transidentité
+  - 1999
 indice_4 : 
-  - Kimberly Peirce
-indice_5 : 
-  - Hilary Swank
-indice_6 : 
   - Brandon Teena
+indice_5 : 
+  - transidentité
+indice_6 : 
+  - Hilary Swank
 questions:
  - Dans quel film, lui ayant permis d'obtenir un Oscar en 2000, Hilary Swank incarne-t-elle une adolescente se faisant passer pour un garçon?
 pays:
@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film important sur l’identité de genre et récompensé pour Hilary Swank, mais peu fréquent en dehors des questions de cinéma et de société."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261229180438.png]]
 
@@ -35,7 +35,7 @@ revue_claude: 2026-12-27
 
 Dans quel film sorti en 1999, [[Hilary Swank]] a-t-elle remporté l'Oscar de la meilleure actrice pour son interprétation de [[Brandon Teena]] ?
 
-Quel film dramatique, basé sur une histoire vraie dans le [[Nebraska]], a été réalisé par [[Kimberly Peirce]] et explore les thématiques de l'identité de genre et la transphobie ?
+Quel film de [[Kimberly Peirce]] (1999) retrace les derniers jours d'un jeune homme trans assassiné en 1993 dans le [[Nebraska]] ?
 
 Dans quel film [[Chloë Sevigny]] joue-t-elle Lana Tisdel, dont le héros tombe amoureux dans un bar à karaoké de [[Falls City]] ?
 

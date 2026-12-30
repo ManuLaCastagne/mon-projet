@@ -30,9 +30,10 @@ metier:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Poète majeur de l’humanisme et de la Renaissance, associé à Laura, au Canzoniere et à l’influence européenne du pétrarquisme."
-revue_claude: 2026-12-10
+revue_claude: 2026-12-30
 ---
-![Image de Pétrarque](https://upload.wikimedia.org/wikipedia/commons/5/5f/Statue_of_Francesco_Petrarca-_Uffizi_Gallery.jpg)
+![Image de Pétrarque](https://upload.wikimedia.org/wikipedia/commons/5/59/Francesco_Petrarca00.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/5f/Statue_of_Francesco_Petrarca-_Uffizi_Gallery.jpg -->
 
 ###### Questions
 

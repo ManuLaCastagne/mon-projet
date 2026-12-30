@@ -7,28 +7,29 @@ tags:
 debut: 2022
 fin:
 indice_1:
-  - Frieda McFadden
+  - Mari délicieux
 indice_2:
-  - Détenue soubrette
+  - Horrible Madame Winchester
 indice_3:
   - Riche famille new-yorkaise
 indice_4:
-  - Horrible Madame Winchester
+  - Détenue soubrette
 indice_5:
-  - Mari délicieux
-indice_6:
   - Littérature américaine
+indice_6:
+  - Frieda McFadden
 auteur:
   - "[[Freida McFadden]]"
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Best-seller récent de Freida McFadden, il peut être cité ponctuellement mais n’a pas encore une importance culturelle établie."
+revue_claude: 2026-12-30
 ---
 ![Image de La Femme de ménage voit tout]()
 
 ###### Questions
 
-Quelle trilogie de [[Freida McFadden]] évoque la vie d'une détenue libérée après dix ans de prison et employée dans une riche famille de [[New York]] ?
+Quel roman de [[Freida McFadden]] (2022) suit Millie, détenue libérée après dix ans de prison, engagée comme employée de maison chez les Winchester ?
 
 ###### Description
 

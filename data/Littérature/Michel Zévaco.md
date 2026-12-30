@@ -9,19 +9,18 @@ date:
 debut: 1860
 fin: 1918
 indice_1 : 
-  - Les Pardaillan
-indice_2 : 
-  - auteur français du XIXe siècle
-indice_3 : 
-  - romans de cape et d'épée
-indice_4 : 
-  - feuilletoniste
-indice_5 : 
   - né en 1860
-indice_6 : 
+indice_2 : 
   - anarchiste
+indice_3 : 
+  - feuilletoniste
+indice_4 : 
+  - auteur français du XIXe siècle
+indice_5 : 
+  - romans de cape et d'épée
+indice_6 : 
+  - Les Pardaillan
 questions:
- - A quel auteur né en 1860 doit-on les romans "Le Capitan" et "Le Pardaillan" ?
 nationalite:
   - "France"
 metier:
@@ -30,14 +29,19 @@ metier:
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Feuilletoniste français important dans le roman populaire, mais aujourd’hui peu connu et rarement présent hors de questions littéraires spécialisées."
+questions_tv_archivees:
+  - A quel auteur né en 1860 doit-on les romans "Le Capitan" et "Le Pardaillan" ?
+revue_claude: 2026-12-30
 ---
 ![Image de Michel Zévaco](https://upload.wikimedia.org/wikipedia/commons/b/b7/Michel_Z%C3%A9vaco.jpg)
 
 ###### Questions
 
-Quel écrivain français du début du XXe siècle a commencé sa carrière en tant qu'éditeur pour le journal anticlérical "[[Gueux]]" en 1898 ?  
-Quel auteur de romans populaires a créé la célèbre série de romans de [[cape et d'épée]] "[[Les Pardaillan]]", débutée en 1907 ?  
-Quel ancien journaliste anarchiste a été banni de France avant de se consacrer avec succès à la littérature avec des feuilletons publiés dans "[[Le Matin]]" à partir de [[Mutinerie de Potemkine]] ?
+Quel écrivain débute comme feuilletoniste avec « Borgia ! », publié dans « [[La Petite République]] » de [[Jean Jaurès]] ?
+Quel feuilletoniste crée le chevalier Jean de Pardaillan, héros d'un cycle de cape et d'épée publié en volumes à partir de 1907 ?
+Quel ancien journaliste anarchiste devient en 1905 le feuilletoniste attitré du [[Le Matin (France)|Matin]], aux côtés de [[Gaston Leroux]] ?
+
+À quel auteur né en 1860 doit-on les romans « Le Capitan » et « Les Pardaillan » ? <!-- source: tv -->
 
 ###### Description
 

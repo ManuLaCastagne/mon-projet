@@ -9,17 +9,17 @@ date:
 debut: 1994
 fin: 
 indice_1 : 
-  - Quentin Tarantino
+  - valise mystérieuse
 indice_2 : 
-  - Vincent Vega
+  - 1994
 indice_3 : 
   - Mia Wallace
 indice_4 : 
-  - danse iconique
+  - Vincent Vega
 indice_5 : 
-  - 1994
+  - danse iconique
 indice_6 : 
-  - valise mystérieuse
+  - Quentin Tarantino
 questions:
  - Contenant la scène culte d'un concours de twist dansé sur le morceau "You never can tell" de Chuck Berry. Je réunis John Travolta et Uma Thurman. Film de Quentin Tarantino, Palme d'or au festival de Cannes.
 realisateur:
@@ -29,7 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Film culte de Tarantino, très fréquent dans les quiz grâce à sa Palme d’or, son casting, ses scènes et sa narration non linéaire."
-revue_claude: 2026-12-14
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261229132530.png]]
 
@@ -39,7 +39,7 @@ Dans quel film de [[Quentin Tarantino]], sorti en 1994, retrouve-t-on une célè
 
 Quel film emblématique a relancé la carrière de [[John Travolta]] grâce à son rôle de [[Vincent Vega]] en 1994 ?
 
-Quel film a remis la chanson de 1962 [[Misirlou]] au goût du jour ?
+Quel film de 1994 s'ouvre sur « [[Misirlou]] », reprise surf rock de [[Dick Dale]] enregistrée en 1962, qu'il remet au goût du jour ?
 
 ###### Description
 

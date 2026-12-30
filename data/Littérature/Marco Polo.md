@@ -28,9 +28,10 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Explorateur universellement célèbre, mobilisable pour l’histoire médiévale, la Chine, la route de la soie, Venise et les récits de voyage."
-revue_claude: 2026-12-09
+revue_claude: 2026-12-30
 ---
-![Image de Marco Polo](https://upload.wikimedia.org/wikipedia/commons/4/44/MarcoPoloStatueInHangzhou.JPG)
+![Image de Marco Polo](https://upload.wikimedia.org/wikipedia/commons/5/54/Marco_Polo_portrait.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/44/MarcoPoloStatueInHangzhou.JPG -->
 
 ###### Questions
 

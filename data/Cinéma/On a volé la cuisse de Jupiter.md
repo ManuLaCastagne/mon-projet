@@ -38,7 +38,7 @@ pays:
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Comédie française ancienne surtout connue des amateurs du genre, avec une probabilité faible d’être réponse dans un quiz généraliste."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261229184837.png]]
 ###### Questions
@@ -47,7 +47,7 @@ Dans quel film français de [[Philippe de Broca]] sorti en 1980 retrouve-t-on le
 
 Dans quel film de 1980 [[Francis Perrin (acteur)|Francis Perrin]] joue-t-il Charles-Hubert Pochet, jeune archéologue accusé de meurtre ?
 
-Quel suite du film [[Tendre Poulet]] tourne autour du vol d'un fragment de statue d'Aphrodite découvert en Grèce par un jeune archéologue ?
+Quelle suite de « [[Tendre Poulet]] » tourne autour du vol d'un fragment de statue d'Aphrodite découvert en Grèce par un archéologue ?
 
 ###### Description
 

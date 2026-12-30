@@ -25,7 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Comédie française très populaire et régulièrement citée, mais ses principaux angles restent liés à son intrigue, ses personnages et au quartier du Sentier."
-revue_claude: 2026-12-15
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261229133453.png]]
 

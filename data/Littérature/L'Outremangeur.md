@@ -27,16 +27,15 @@ auteur:
 identite: a_verifier
 culture_g_score: 23
 culture_g_justification: "Roman graphique et film relativement confidentiels, dont la connaissance répond à très peu de questions généralistes."
+revue_claude: 2026-12-30
 ---
 ![Image de L'Outremangeur](https://upload.wikimedia.org/wikipedia/commons/d/da/The_morality_of_marriage%2C_and_other_essays_on_the_status_and_destiny_of_woman_%28IA_moralityofmarria00cairrich%29.pdf)
 
 ###### Questions
 
-Quel roman graphique de [[Tonino Benacquista]], publié en 2004, raconte l'histoire d'un ancien policier devenu obèse qui doit résoudre une enquête meurtrière pour conserver sa liberté ?
+Quelle bande dessinée de [[Tonino Benacquista]] et [[Jacques Ferrandez]], publiée chez [[Casterman]] en 1998, a pour héros un commissaire boulimique et obèse ?
 
-Quelle œuvre a été adaptée en film en 2003 par [[Thierry Binisti]] avant même que le roman graphique ne soit publié l'année suivante ?
-
-Dans quel ouvrage le personnage principal doit-il consommer des quantités astronomiques de nourriture tout en collaborant avec une enquête policière afin d'éviter d'être incarcéré ? <!-- score: 5 -->
+Quelle bande dessinée [[Thierry Binisti]] adapte-t-il au cinéma en 2003, avec [[Éric Cantona]] en commissaire de 160 kg ?
 
 ###### Description
 

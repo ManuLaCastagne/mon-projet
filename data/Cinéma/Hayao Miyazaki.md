@@ -30,9 +30,10 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Maître mondial de l’animation, associé à Ghibli, à de nombreux films cultes, aux Oscars et à la culture japonaise."
-revue_claude: 2026-12-07
+revue_claude: 2026-12-30
 ---
-![Image de Miyazaki](https://upload.wikimedia.org/wikipedia/commons/4/4e/Miyazaki_Montage.jpg)
+![Image de Miyazaki](https://upload.wikimedia.org/wikipedia/commons/e/ef/Hayao_Miyazaki.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/4/4e/Miyazaki_Montage.jpg -->
 
 ###### Questions
 

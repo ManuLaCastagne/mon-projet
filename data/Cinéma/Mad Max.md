@@ -25,7 +25,7 @@ pays:
 culture_g_score: 75
 culture_g_justification: "Film fondateur du cinéma post-apocalyptique, qui a révélé Mel Gibson et lancé une saga toujours vivante : une référence courante des quiz de cinéma."
 creation: cm033
-revue_claude: 2026-12-29
+revue_claude: 2026-12-30
 ---
 
 ![Image de Mad Max](https://upload.wikimedia.org/wikipedia/commons/1/10/OriginalMadMaxInterceptor.JPG)

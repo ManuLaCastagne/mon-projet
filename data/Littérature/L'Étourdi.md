@@ -20,12 +20,13 @@ indice_6:
   - 1655
 culture_g_score: 40
 culture_g_justification: "Pièce ancienne de Molière, elle est nettement moins connue et moins interrogée que ses grandes comédies."
+revue_claude: 2026-12-30
 ---
 ![Image de L'Étourdi](https://upload.wikimedia.org/wikipedia/commons/7/71/Etourdi_Moliere.jpg)
 
 ###### Questions
 
-Dans quelle pièce de [[Molière]] représentée pour la première fois à Lyon en 1655 le jeune Léandre veut-il épouser une esclave prénommée Célie ? <!-- score: 5 -->
+Dans quelle comédie de [[Molière]], créée à Lyon en 1655, Lélie fait-il échouer par ses maladresses les ruses de son valet Mascarille pour obtenir l'esclave Célie ?
 ###### Description
 
 [[L'Étourdi ou les Contretemps]] est une comédie en cinq actes écrite par [[Molière]], qui fit sa première apparition en 1655. 
