@@ -29,9 +29,7 @@ culture_g_score: 71
 culture_g_justification: "Épopée criminelle importante de Sergio Leone, mais moins fréquemment interrogée que ses westerns les plus célèbres."
 revue_claude: 2026-12-27
 ---
-![Image de Il était une fois en Amérique](https://upload.wikimedia.org/wikipedia/commons/1/17/Il_etait_une_fois_en_amerique.jpg)
-<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/f1/Pont_de_Manhattan_-_2007.jpg -->
-<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/06/C%27era_una_volta_in_America_%28Once_Upon_a_Time_in_America%29_logo.png -->
+![[Pasted image 20261230095830.png]]
 
 ###### Questions
 
@@ -39,10 +37,12 @@ Quel film réalisé par [[Sergio Leone]] en 1984 relate l'évolution des [[Etats
 
 Dans quel film de [[Sergio Leone]] [[Robert De Niro]] joue-t-il le gangster [[David "Noodles" Aaronson]] ?
 
-Dans quel film la bande originale composée par [[Ennio Morricone]] ajoute une dimension dramatique aux scènes se déroulant durant la période de la prohibition aux [[États-Unis]] ?
+Dans quel film de 1984 la bande originale composée par [[Ennio Morricone]] ajoute une dimension dramatique aux scènes se déroulant durant la période de la prohibition aux [[États-Unis]] ?
 
 ###### Description
 
-[[Il était une fois en Amérique]], réalisé par [[Sergio Leone]], est un film de gangster épique sorti en 1984, qui constitue une saga nostalgique sur l'amitié et la trahison à travers différentes décennies. Le film met en vedette [[Robert De Niro]] et [[James Woods]] et narre l'histoire complexe de la pègre juive à [[New York]] depuis les années 1920 jusqu'aux années 1960. 
+[[Il était une fois en Amérique]], réalisé par [[Sergio Leone]], est un film de gangster épique sorti en 1984, qui constitue une saga nostalgique sur l'amitié et la trahison à travers différentes décennies. 
 
-Un fait étonnant et peu connu est que ce chef-d'œuvre, dans sa version initiale, atteignait une durée impressionnante de près de 4 heures, bien que la version américaine ait été drastiquement réduite à environ 2 heures, ce qui a initialement affecté sa réception critique. [[Sergio Leone]] avait envisagé [[Il était une fois en Amérique]] comme le dernier volet d'une trilogie sur l'histoire américaine, précédé par [[Il était une fois dans l'Ouest]] et [[Il était une fois la révolution]].
+Le film met en vedette [[Robert De Niro]] et [[James Woods]] et narre l'histoire complexe de la pègre juive à [[New York]] depuis les années 1920 jusqu'aux années 1960. 
+
+C'est le troisième et dernier volet de la Trilogie du temps portant sur plusieurs périodes-clés de l'histoire américaine. Le premier opus, [[Il était une fois dans l'Ouest]], se situe à l'époque de la conquête de l'Ouest. Le deuxième, [[Il était une fois la révolution]], se déroule en pleine révolution mexicaine.

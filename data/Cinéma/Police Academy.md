@@ -29,7 +29,7 @@ culture_g_score: 73
 culture_g_justification: "Série de comédies très connue, régulièrement interrogée par ses personnages, ses acteurs, ses suites et son succès populaire."
 revue_claude: 2026-12-03
 ---
-![Image de Police Academy](https://upload.wikimedia.org/wikipedia/commons/7/73/Philippine_National_Police_Academy_Logo.png)
+![[Pasted image 20261230100250.png]]
 
 ###### Questions
 
@@ -43,4 +43,4 @@ Dans quel film trouve-t-on le personnage emblématique de [[Mahoney]], interpré
 
 Le film original, réalisé par [[Hugh Wilson]], suit les aventures burlesques de nouvelles recrues dans une académie de police, incarnées notamment par l'acteur [[Steve Guttenberg]] qui interprète le personnage principal, [[Carey Mahoney]]. 
 
-En tout, la franchise se compose de sept films, avec le dernier volet, [[Police Academy: Mission to Moscow]], sorti en 1994. Coïncidant avec un intérêt marqué pour les comédies légères des années 80, la série a acquis une popularité internationale, marquant la décennie avec son humour décalé et ses personnages excentriques.
+En tout, la franchise se compose de sept films, avec le dernier volet, [[Police Academy: Mission to Moscow]], sorti en 1994.

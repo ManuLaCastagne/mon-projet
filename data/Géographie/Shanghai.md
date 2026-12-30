@@ -43,6 +43,6 @@ Quelle ville chinoise a accueilli l'Exposition universelle de 2010, l'[[Expo 201
 
 Durant les [[Années folles]] des années 1920, [[Shanghai]] était déjà surnommée le "Paris de l'Est" en raison de son rayonnement culturel et de son extravagante architecture Art déco. 
 
-En 1990, le gouvernement chinois a établi la [[Zone économique spéciale de Pudong]] qui a transformé Shanghai en l'un des centres financiers les plus importants d'Asie et une ville d'influence mondiale. 
+En 1990, le gouvernement chinois a établi la [[Zone économique spéciale de Pudong]] qui a transformé Shanghai en l'un des centres financiers les plus importants d'Asie. 
 
-Fait moins connu, [[Shanghai]] abrite la plus longue ligne de métro automatisée au monde, la ligne 16, inaugurée en 2013, qui s'étend sur plus de 60 kilomètres sans conducteur humain.
+[[Shanghai]] abrite la plus longue ligne de métro automatisée au monde, la ligne 16, inaugurée en 2013, qui s'étend sur plus de 60 kilomètres sans conducteur humain.

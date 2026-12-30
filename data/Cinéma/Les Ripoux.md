@@ -31,8 +31,7 @@ culture_g_score: 73
 culture_g_justification: "Comédie policière française très connue, régulièrement associée à Claude Zidi, Noiret, Lhermitte et aux César."
 revue_claude: 2026-12-15
 ---
-![Image de Les Ripoux](https://upload.wikimedia.org/wikipedia/commons/e/e3/Quality_street_%28IA_qualitystreet00barriala%29.pdf)
-
+![[Pasted image 20261230100118.png]]
 ###### Questions
 
 Quel film français de [[Claude Zidi]], sorti en 1984, a remporté le [[César]] du Meilleur Film en 1985 avec une histoire de policiers aux méthodes peu conventionnelles ?
@@ -43,10 +42,8 @@ Quel film de [[Claude Zidi]], sorti en 1984, attire 5,8 millions de spectateurs 
 
 ###### Description
 
-[[Les Ripoux]] est un film français réalisé par [[Claude Zidi]], sorti en 1984, qui mélange astucieusement comédie et polar. 
+[[Les Ripoux]] est un film français réalisé par [[Claude Zidi]], sorti en 1984, qui mélange comédie et polar. 
 
 Le film raconte l'histoire de [[René]], interprété par [[Philippe Noiret]], un policier véreux qui s'associe à un jeune collègue intègre joué par [[Thierry Lhermitte]], pour mettre en place des magouilles en tout genre. 
 
-Un fait étonnant est que Les Ripoux a remporté le [[César du meilleur film]] en 1985, battant ainsi des concurrents de très haute volée, ce qui est un exemple rare où une comédie est distinguée avec cette prestigieuse récompense en France. 
-
-Le succès du film a été tel qu'il a engendré deux suites, [[Ripoux contre Ripoux]] en 1990 et [[Ripoux 3]] en 2003, formant ainsi une trilogie populaire du cinéma français.
+Le film a engendré deux suites, [[Ripoux contre Ripoux]] en 1990 et [[Ripoux 3]] en 2003.
