@@ -31,7 +31,7 @@ culture_g_score: 77
 culture_g_justification: "Grand film sur la guerre du Viêt Nam, fréquemment relié à Oliver Stone, aux Oscars, à l'histoire militaire et au cinéma américain."
 revue_claude: 2026-12-15
 ---
-![Image de Platoon](https://upload.wikimedia.org/wikipedia/commons/f/f2/Infantry_Platoon_Nato.svg)
+![[Pasted image 20261230103230.png]]
 
 ###### Questions
 
@@ -43,4 +43,10 @@ Quel film, tourné aux [[Philippines]] juste après la révolution contre [[Ferd
 
 ###### Description
 
-[[Platoon]] est un film de guerre américain réalisé par [[Oliver Stone]], sorti en 1986. Ce film, qui se déroule pendant la [[guerre du Viêt Nam]], est largement inspiré de l'expérience personnelle de [[Stone]] en tant que soldat sur le terrain. Il a remporté l'[[Oscar du Meilleur Film]] en 1987, et Stone a également été récompensé par l'[[Oscar du Meilleur Réalisateur]] la même année. Le casting inclut des acteurs notables comme [[Charlie Sheen]], [[Willem Dafoe]] et [[Tom Berenger]], dont la performance a largement contribué à la renommée de ce chef-d'œuvre cinématographique.
+[[Platoon]] est un film de guerre américain réalisé par [[Oliver Stone]], sorti en 1986. 
+
+Ce film, qui se déroule pendant la [[guerre du Viêt Nam]], est largement inspiré de l'expérience personnelle de [[Stone]] en tant que soldat sur le terrain. 
+
+Il a remporté l'[[Oscar du Meilleur Film]] en 1987, et Stone a également été récompensé par l'[[Oscar du Meilleur Réalisateur]] la même année. 
+
+Le casting inclut les combattants [[Charlie Sheen]], [[Willem Dafoe]] et [[Tom Berenger]].

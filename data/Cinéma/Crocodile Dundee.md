@@ -41,4 +41,10 @@ Quelle comédie d'aventure de 1986 a pour héros un personnage inspiré de l'Aus
 
 ###### Description
 
-[[Crocodile Dundee]] est un film culte réalisé par [[Peter Faiman]], sorti en 1986, qui met en scène le charismatique [[Paul Hogan]] dans le rôle de [[Michael J. "Crocodile" Dundee]]. Ce film australo-américain raconte l'histoire de [[Sue Charlton]], une journaliste incarnée par [[Linda Kozlowski]], qui part en [[Australie]] pour interviewer un chasseur de crocodiles renommé. [[Crocodile Dundee]] a été un véritable succès commercial, rapportant plus de 328 millions de dollars dans le monde entier, et a donné naissance à plusieurs suites, dont [[Crocodile Dundee II]] en 1988. Ce long-métrage a contribué à populariser l'image de l'[[Australie]] à travers le globe et a raffermi la carrière de [[Paul Hogan]], qui a remporté un [[Golden Globe]] du meilleur acteur en 1987.
+[[Crocodile Dundee]] est un film culte réalisé par [[Peter Faiman]], sorti en 1986, qui met en scène le charismatique [[Paul Hogan]] dans le rôle de [[Michael J. "Crocodile" Dundee]]. 
+
+Ce film australo-américain raconte l'histoire de [[Sue Charlton]], une journaliste incarnée par [[Linda Kozlowski]], qui part en [[Australie]] pour interviewer un chasseur de crocodiles renommé.
+
+Crocodile Dundee a donné naissance à plusieurs suites, dont [[Crocodile Dundee II]] en 1988. 
+
+Ce long-métrage a contribué à populariser l'image de l'[[Australie]] à travers le globe et a raffermi la carrière de [[Paul Hogan]], qui a remporté un [[Golden Globe]] du meilleur acteur en 1987.

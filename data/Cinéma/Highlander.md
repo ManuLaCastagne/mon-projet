@@ -29,7 +29,7 @@ culture_g_score: 64
 culture_g_justification: "Film culte des années 1980, régulièrement identifiable par son slogan, ses personnages et sa saga dérivée."
 revue_claude: 2026-12-27
 ---
-![Image de Highlander](https://upload.wikimedia.org/wikipedia/commons/9/93/Guetteurs.jpg)
+![[Pasted image 20261230102722.png]]
 
 ###### Questions
 
@@ -37,8 +37,12 @@ Dans quel film de 1986, réalisé par [[Russell Mulcahy]], Christopher Lambert j
 
 Quel film culte des années [[80]] a pour slogan "Il ne peut en rester qu'un" ? <!-- score: 4 -->
 
-Quelle saga cinématographique commence par un film où le personnage principal doit affronter des immortels dans un duel, l'origine de ces personnages étant dévoilée dans un long métrage de 1986 ?
+Quelle film de 1986 met en scène [[Sean Connery]] en tant que guerrier espagnol d’origine égyptienne et [[Christophe Lambert]] en tant que chef venant d'[[Écosse]] ?
 
 ###### Description
 
-[[Highlander]], un film culte de science-fiction et de fantasy, est sorti en 1986. Réalisé par [[Russell Mulcahy]], il met en scène [[Christopher Lambert]] dans le rôle de [[Connor MacLeod]], un immortel écossais qui se bat pour survivre face à d'autres de son espèce. Le long-métrage est aussi célèbre pour sa bande originale composée par le groupe de rock britannique [[Queen]], notamment avec la chanson "Princes of the Universe". Le succès du film a donné naissance à plusieurs suites et une série télévisée, faisant de l'univers de Highlander un incontournable pour les fans du genre.
+[[Highlander]], un film culte de science-fiction et de fantasy, est sorti en 1986. 
+
+Réalisé par [[Russell Mulcahy]], il met en scène Christophe Lambert dans le rôle de [[Connor MacLeod]], un immortel écossais qui se bat pour survivre face à d'autres de son espèce. 
+
+Le long-métrage est aussi célèbre pour sa bande originale composée par le groupe de rock britannique [[Queen]], notamment avec la chanson "Princes of the Universe".
