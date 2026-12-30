@@ -8,24 +8,25 @@ tags:
 debut: 1998
 fin:
 indice_1:
-  - Dawson Leery
+  - The WB
 indice_2:
-  - Joey Potter
+  - Capeside
 indice_3:
   - Pacey Witter
 indice_4:
-  - Capeside
+  - Joey Potter
 indice_5:
-  - The WB
-indice_6:
   - James Van Der Beek
+indice_6:
+  - Dawson Leery
 culture_g_score: 68
 culture_g_justification: La série Dawson’s Creek est une référence de la culture télévisuelle des années 1990-2000, avec plusieurs personnages et repères exploitables.
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261004114857.png]]
 ###### Questions
 
-Quel est le nom de famille du personnage principal interprété par [[James Van Der Beek]] dans une série télévisée américaine diffusée pour la première fois en [[1998]] ?
+Quelle série américaine créée par [[Kevin Williamson]], diffusée de 1998 à 2003 sur [[The WB]], suit des adolescents de la ville fictive de Capeside ?
 ###### Description
 
 [[Dawson's Creek]] est une série télévisée américaine créée par [[Kevin Williamson]], diffusée pour la première fois en 1998 sur [[The WB]], une chaîne qui devint plus tard [[The CW]]. 

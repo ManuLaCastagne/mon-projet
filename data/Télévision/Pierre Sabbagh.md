@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Pionnier de la télévision française, créateur du journal télévisé et d’Au théâtre ce soir, avec une forte valeur historique."
+revue_claude: 2026-12-30
 ---
 ![Image de Pierre Sabbagh](https://upload.wikimedia.org/wikipedia/commons/0/07/PierreSabbagh-1949-RTF.png)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/83/Sabbagh_%28et_Pierre%29_Hirsch_%28joueurs_de_tennis%29_-_photographie_de_presse_-_Agence_Rol_-_btv1b530367985.jpg -->
@@ -35,9 +36,9 @@ culture_g_justification: "Pionnier de la télévision française, créateur du j
 
 Quel journaliste a créé et présenté le tout premier journal télévisé en France le 29 juin [[1949]] ?
 
-Quel présentateur a été le pionnier de l'émission de théâtre à la télévision avec "Au théâtre ce soir" diffusée pour la première fois en [[1966]] ?
+Quel homme de télévision crée en 1966 « [[Au théâtre ce soir]] », à la suite d'une longue grève de la télévision ?
 
-Quel réalisateur a contribué au premier véritable journal télévisé français à la [[Radiodiffusion-télévision française]] (RTF) et a intégré cette avancée télévisée dès les années [[1950]] ?
+Quel animateur présente dans les années 1960 « L'Homme du XXe siècle », jeu de culture générale décliné en jeu de société ?
 
 ###### Description
 

@@ -7,28 +7,29 @@ tags:
 debut: 1969
 fin: 1974
 indice_1:
-  - Humour surréaliste
+  - années 1970
 indice_2:
   - émission britannique
 indice_3:
-  - John Cleese
+  - BBC
 indice_4:
   - sketches absurdes
 indice_5:
-  - années 1970
+  - Humour surréaliste
 indice_6:
-  - BBC
+  - John Cleese
 pays:
   - "Royaume-Uni"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Œuvre fondatrice de l’humour télévisuel britannique, mobilisable via les Monty Python, le sketch, l’absurde et la culture anglophone."
+revue_claude: 2026-12-30
 ---
 ![Image de Monty Python's Flying Circus](https://upload.wikimedia.org/wikipedia/commons/a/ab/Monty_python_foot.png)
 
 ###### Questions
 
-En 1970, quelle émission télévisée britannique iconique a introduit le concept du "[[Spam]]" dans un sketch ? <!-- score: 6 -->
+Dans quelle série de la [[BBC]] est diffusé le 15 décembre 1970 le sketch « [[Spam]] », qui a donné son nom aux courriels indésirables ?
 
 ###### Description
 

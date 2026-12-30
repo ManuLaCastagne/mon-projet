@@ -7,17 +7,17 @@ tags:
 debut: 1980
 fin: 
 indice_1:
-  - modèle brésilienne
-indice_2:
-  - Victoria's Secret
-indice_3:
-  - épouse Tom Brady
-indice_4:
-  - animatrice de télévision
-indice_5:
-  - The Tonight Show
-indice_6:
   - Green Team
+indice_2:
+  - The Tonight Show
+indice_3:
+  - animatrice de télévision
+indice_4:
+  - Victoria's Secret
+indice_5:
+  - modèle brésilienne
+indice_6:
+  - épouse Tom Brady
 nationalite:
   - "Brésil"
 metier:
@@ -26,12 +26,13 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Top-model mondialement célèbre, surtout rentable pour des questions sur la mode, Victoria's Secret et sa relation avec Tom Brady."
+revue_claude: 2026-12-30
 ---
 ![Image de Gisele Bundchen](https://upload.wikimedia.org/wikipedia/commons/4/45/Gisele_Bundchen2.jpg)
 
 ###### Questions
 
-Quel mannequin brésilien est apparu dans l'ouverture du Super Bowl en 2015, présentant une rétrospective de sa carrière dans une vidéo hommage diffusée lors du match? 
+Quel mannequin brésilien défile sur l'air de « [[La Fille d'Ipanema]] » lors de la cérémonie d'ouverture des [[Jeux olympiques d'été de 2016]] ?
 
 Quelle top-model brésilienne des années 2000-2010 a épousé [[Tom Brady]], star de football américain ?
 

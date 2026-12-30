@@ -25,16 +25,13 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Chaîne internationale française importante pour les questions sur les médias, la francophonie et la communication publique."
+revue_claude: 2026-12-30
 ---
 ![Image de France 24](https://upload.wikimedia.org/wikipedia/commons/c/c1/France_24_logo_%282013%29.svg)
 
 ###### Questions
 
 Quel média d'information international a été lancé par l'État français en [[2006]] pour promouvoir le point de vue français sur l'actualité mondiale ?
-
-Quelle chaîne de télévision est devenue en [[2010]] la première chaîne d'information française à diffuser en [[haute définition]] sur le territoire national ?
-
-Quel organisme médiatique a, en [[2018]], modifié son identité visuelle pour renforcer sa présence numérique et s'adapter aux nouvelles consommations de l'information ?
 
 ###### Description
 

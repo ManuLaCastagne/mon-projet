@@ -7,17 +7,17 @@ tags:
 debut: 1948
 fin: 
 indice_1 : 
-  - 1. Présentatrice de 7 sur 7
+  - 6. Petite-fille de Paul Rosenberg
 indice_2 : 
   - 2. Née en 1948
 indice_3 : 
-  - 3. Journaliste française
-indice_4 : 
   - 4. A reçu le 7 d'Or
+indice_4 : 
+  - 3. Journaliste française
 indice_5 : 
   - 5. Ex-femme de Dominique Strauss-Kahn
 indice_6 : 
-  - 6. Petite-fille de Paul Rosenberg
+  - 1. Présentatrice de 7 sur 7
 questions:
  - Célèbre animatrice de l'émission "7 sur 7" de 84 à 97…
 nationalite:
@@ -28,16 +28,15 @@ metier:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Grande figure du journalisme télévisé français, régulièrement associée à 7 sur 7, aux interviews politiques et à sa vie publique."
+revue_claude: 2026-12-30
 ---
 ![Image de Anne Sinclair](https://upload.wikimedia.org/wikipedia/commons/f/f0/Anne_Sinclair_in_2020.png)
 
 ###### Questions
 
-Quel est le nom de la journaliste et animatrice qui a présenté l'émission politique [[Soir 3]] en [[1981]] ?
-
 Quelle célèbre animatrice a été à la tête de l'émission [[7 sur 7]] de [[1984]] à [[1997]] sur la chaîne [[TF1]] ?
 
-Quel est le nom de la personnalité qui a reçu le [[7 d'or]] de la meilleure animatrice en [[1990]] pour son travail à la télévision française ?
+Quelle journaliste reçoit en 1988 puis en 1990 le Sept d'or du meilleur animateur de débats ?
 
 ###### Description
 

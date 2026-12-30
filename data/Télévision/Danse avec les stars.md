@@ -24,6 +24,7 @@ pays:
 identite: a_verifier
 culture_g_score: 69
 culture_g_justification: "Format très populaire et régulièrement interrogé à travers ses participants, ses animateurs, ses danseurs et ses adaptations."
+revue_claude: 2026-12-30
 ---
 ![Image de Danse avec les stars](https://upload.wikimedia.org/wikipedia/commons/4/40/Danse_avec_les_stars_08_02_14_Galaxie.jpg)
 
@@ -31,9 +32,9 @@ culture_g_justification: "Format très populaire et régulièrement interrogé �
 
 Quel programme de télévision français a été diffusé pour la première fois en 2011 et est basé sur le format [[Strictly Come Dancing]] ?
 
-Dans quel show de [[TF1]], [[Laurent Ournac]] a-t-il participé en 2013 avant de devenir co-présentateur de l'émission ?
+Dans quelle émission de [[TF1]] [[Laurent Ournac]], candidat en 2013, devient-il coprésentateur aux côtés de [[Sandrine Quétier]] en 2015 ?
 
-Quel programme réunit des célébrités et des danseurs professionnels dans une compétition de danse, célébrant son dixième anniversaire en 2021 ?
+Quel concours de danse de [[TF1]] le chanteur [[M. Pokora]] remporte-t-il lors de la première saison, en 2011 ?
 
 ###### Description
 

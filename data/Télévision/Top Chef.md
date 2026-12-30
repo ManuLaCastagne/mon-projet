@@ -12,17 +12,17 @@ indice_1 :
 indice_1_archive_cm102:
   - "cuisine"
 indice_2 : 
-  - compétition
-indice_3 : 
   - jurés
+indice_3 : 
+  - candidats
 indice_4 : 
-  - "Philippe Etchebest, Hélène Darroze"
+  - compétition
 indice_4_archive_cm102:
   - "chefs étoilés"
 indice_5 : 
   - épreuves culinaires
 indice_6 : 
-  - candidats
+  - "Philippe Etchebest, Hélène Darroze"
 questions:
  - Présentée par Stéphane Rotenberg, je demande de la créativité pour réussir des trompe-l'oeil ou des recettes à partir d'un ingrédient.
 pays:
@@ -30,17 +30,15 @@ pays:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Concours culinaire français très populaire, régulièrement interrogé par ses chefs, ses candidats, son animateur et son format."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-30
 ---
 ![Image de Top Chef](https://upload.wikimedia.org/wikipedia/commons/a/a0/Chef_Pam_is_in_Top_Chef_Thailand_as_Judge.png)
 
 ###### Questions
 
-En quelle émission culinaire française diffusée depuis 2010 le chef [[Philippe Etchebest]] est-il devenu célèbre en tant que juré et mentor de candidats ?
+Dans quel concours de [[M6]] le chef [[Philippe Etchebest]] siège-t-il au jury depuis la sixième saison ?
 
-Quel programme télévisé a accueilli un épisode spécial en 2018, où tous les candidats de différentes saisons se sont affrontés en duo avec des célébrités françaises ?
-
-Dans quelle compétition de cuisine télévisuelle le chef [[Michel Sarran]] a-t-il été juré pendant plusieurs saisons avant d'être remplacé en 2021 par le chef [[Glenn Viel]] ?
+Dans quelle compétition culinaire [[Glenn Viel]] remplace-t-il au jury [[Michel Sarran]], présent de la saison 6 à la saison 12 ?
 
 ###### Description
 

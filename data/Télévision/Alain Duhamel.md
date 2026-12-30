@@ -29,17 +29,15 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande figure du journalisme politique français, régulièrement reliée aux médias, aux élections et à la vie politique contemporaine."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-30
 ---
 ![Image de Alain Duhamel](https://upload.wikimedia.org/wikipedia/commons/1/12/Alain_Duhamel_14_mars_2009.jpg)
 
 ###### Questions
 
-Quel journaliste et chroniqueur politique français a participé pour la première fois à l'émission "[[Les Grosses Têtes]]" en [[2000]] ?
+Quel journaliste anime avec [[Jacqueline Baudrier]] le débat du second tour de 1974 entre [[Valéry Giscard d'Estaing]] et [[François Mitterrand]] ?
 
-Quel analyste politique a célébré ses [[50 ans de carrière]] à la télévision française en [[2013]] ?
-
-Quel journaliste a commencé à collaborer régulièrement avec l'émission "[[L'Heure de vérité]]" en [[1982]] ?
+Avec [[Albert du Roy]], quel journaliste interroge les invités politiques de « [[L'Heure de vérité]] », émission créée en 1982 par [[François-Henri de Virieu]] ?
 
 ###### Description
 

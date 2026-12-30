@@ -7,7 +7,7 @@ tags:
 debut: 1919
 fin: 
 indice_1:
-  - Chat noir et blanc
+  - Effet spécial avant-gardiste
 indice_2:
   - Mascotte de DreamWorks
 indice_3:
@@ -17,19 +17,16 @@ indice_4:
 indice_5:
   - Gros sourire
 indice_6:
-  - Effet spécial avant-gardiste
+  - Chat noir et blanc
 culture_g_score: 68
 culture_g_justification: "Personnage fondateur de l'animation, utile pour des questions sur les débuts du dessin animé, la télévision et l'histoire de la culture populaire."
+revue_claude: 2026-12-30
 ---
 ![Image de Félix le chat](https://upload.wikimedia.org/wikipedia/commons/a/aa/Felix_aprilmaze_08.jpg)
 
 ###### Questions
 
-Quel personnage est devenu le premier à être diffusé à la télévision en 1928, sur la station expérimentale [[W2XBS]] de [[New York]] ? <!-- score: 4 -->
-
-Quel personnage de dessin animé a été utilisé comme première image test pour la diffusion de télévision aux États-Unis en 1928 ?
-
-Quel personnage iconique de dessins animés a vu ses aventures animées apparaître à la télévision américaine dès 1958 ?
+Quel personnage de dessin animé revient à la télévision américaine dans une série de [[Joe Oriolo]], qui lui ajoute un sac magique ?
 
 ###### Description
 

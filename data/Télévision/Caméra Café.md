@@ -7,22 +7,23 @@ tags:
 debut: 2001
 fin: 2004
 indice_1 : 
-  - France
-indice_2 : 
-  - humour de bureau
-indice_3 : 
-  - machine à café
-indice_4 : 
-  - José et Jean-Claude
-indice_5 : 
-  - format court
-indice_6 : 
   - société Geugène Electro Stim
+indice_2 : 
+  - format court
+indice_3 : 
+  - France
+indice_4 : 
+  - humour de bureau
+indice_5 : 
+  - José et Jean-Claude
+indice_6 : 
+  - machine à café
 questions:
- - Dans "Caméra Café", quel personnage de célibataire, travaillant au service archives, est incarnée par Armelle ?
 culture_g_score: 73
 culture_g_justification: "Série humoristique française culte, régulièrement interrogée pour son dispositif original, ses personnages, ses acteurs et son adaptation au cinéma."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-30
+questions_tv_archivees:
+  - Dans "Caméra Café", quel personnage de célibataire, travaillant au service archives, est incarnée par Armelle ?
 ---
 ![Image de Caméra Café](https://upload.wikimedia.org/wikipedia/commons/e/ed/Cam%C3%A9ra_Caf%C3%A9_Logo_%28Reproduction%29.png)
 
@@ -30,7 +31,9 @@ revue_claude: 2026-12-06
 
 Dans quelle série télévisée française, diffusée pour la première fois en [[2001]], les intrigues se déroulent-elles principalement devant la machine à café d'une entreprise ? 
 
-Quelle série humoristique française a donné lieu à un film en [[2009]], continuant les aventures de ses personnages emblématiques ? 
+Quelle série humoristique de [[M6]] est adaptée au cinéma dans « Espace détente », puis en 2009 dans « Le Séminaire » ?
+
+Dans quelle série de M6 l'actrice Armelle incarne-t-elle Maéva Capucin, la documentaliste de l'entreprise ? <!-- source: tv -->
 
 ###### Description
 
