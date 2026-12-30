@@ -52,7 +52,7 @@ Président du conseil militaire de 1774 à 1791, il colonise la steppe pontique 
 
 L'expression « [[village Potemkine]] », qui l'accuse d'avoir fait bâtir de faux villages pour plaire à sa souveraine, vient d'un pamphlet du diplomate saxon Georg von Helbig ; Potemkine reconnaissait avoir fait fleurir les villages visités, mais niait ces décors. 
 
-Sergent-major de la garde à cheval, il participe au coup d'État de 1762 qui porte [[Catherine II]] au pouvoir ; il devient son favori après la guerre russo-turque de 1768-1774 et reste le personnage le plus influent de Russie pendant dix-sept ans. Son nom a été donné au [[Potemkine (cuirassé)|cuirassé Potemkine]].
+Sergent-major de la garde à cheval, il participe au coup d'État de 1762 qui porte [[Catherine II]] au pouvoir ; il devient son favori après la guerre russo-turque de [[1768]]-1774 et reste le personnage le plus influent de Russie pendant dix-sept ans. Son nom a été donné au [[Potemkine (cuirassé)|cuirassé Potemkine]].
 
 ###### Archives description
 

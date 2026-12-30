@@ -31,7 +31,7 @@ revue_claude: 2026-12-28
 
 ###### Questions
 
-Quel ballet en un acte de [[Darius Milhaud]], satire des années folles, fut créé le 20 juin 1924 au [[Théâtre des Champs-Élysées]] ?
+Quel ballet en un acte de [[Darius Milhaud]], satire des [[années folles]], fut créé le 20 juin 1924 au [[Théâtre des Champs-Élysées]] ?
 
 Pour quel ballet des [[Ballets russes]], sur un livret de [[Jean Cocteau]], [[Coco Chanel]] a-t-elle dessiné les costumes en 1924 ?
 

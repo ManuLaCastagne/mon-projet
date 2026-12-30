@@ -36,7 +36,7 @@ Quel est le premier [[chancelier]] allemand à participer aux commémorations du
 
 Quel ancien [[chancelier]] allemand, en fonction de 1998 à 2005, préside ensuite pour [[Gazprom]] le conseil de surveillance du consortium du gazoduc [[Nord Stream]] ?
 
-Quel homme politique allemand, né en 1944 à Mossenberg-Wöhren, met en place les réformes de l'« agenda 2010 » ?
+Quel homme politique allemand, né en 1944 à Mossenberg-Wöhren, met en place les réformes de l'« agenda [[2010]] » ?
 
 Quel leader du [[Parti social-démocrate d'Allemagne]] (SPD) a succédé à [[Helmut Kohl]] en tant que [[chancelier]], avant d'être remplacé par [[Angela Merkel]] en [[2005]] ? <!-- score: 6 -->
 

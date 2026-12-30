@@ -39,7 +39,7 @@ Qui est l'individu ayant créé la revue financière [[La Gazette du Franc]] en 
 
 ###### Description
 
-[[Marthe Hanau]], surnommée "la banquière des années folles", est née en [[1886]] à Paris et est devenue l'une des figures centrales du scandale financier de l'entre-deux-guerres en France. 
+[[Marthe Hanau]], surnommée "la banquière des années folles", est née en [[1886]] à Paris et est devenue l'une des figures centrales du scandale financier de [[l'entre-deux-guerres]] en France. 
 
 Elle a fondé en [[1925]] le journal économique "La Gazette du Franc", qui lui a permis d'attirer de nombreux investisseurs et de bâtir un système de Ponzi colossale, détournant des millions de francs avant que son système ne s'effondre en [[1928]].
 
