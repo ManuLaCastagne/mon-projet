@@ -35,7 +35,7 @@ revue_claude: 2026-12-27
 
 Quel athlète américain a remporté une médaille d'or dans chaque épreuve de patinage de vitesse sur glace masculin aux [[Jeux olympiques d'hiver]] de [[1980]] à [[Lake Placid]] ? 
 
-Quel patineur de vitesse a établi [[quatre records olympiques]] et un [[record du monde]] lors d'un même événement organisé en [[1980]] ? 
+Quel patineur de vitesse a établi quatre records olympiques et un record du monde lors d'un même événement organisé en [[1980]] ? 
 
 Quel champion olympique de patinage de vitesse a ensuite couru le [[Tour de France]] avec l'équipe 7-Eleven ?
 

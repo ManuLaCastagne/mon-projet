@@ -22,11 +22,11 @@ culture_g_justification: "Reptile commun et souvent utilisé pour distinguer lé
 
 ###### Questions
 
-Quel reptile appartenant à la famille des [[anguidae]] est souvent confondu avec un serpent en raison de son corps allongé et dépourvu de pattes, mais est en réalité un lézard inoffensif ?
+Quel reptile appartenant à la famille des anguidae est souvent confondu avec un serpent en raison de son corps allongé et dépourvu de pattes, mais est en réalité un lézard inoffensif ?
 
 Quel animal, appelé parfois faux serpent, est capable de se séparer d'une partie de sa queue en cas d'attaque pour échapper à un prédateur, et a la capacité de la régénérer par la suite ? <!-- score: 4 -->
 
-Quel lézard sans pattes, souvent trouvé dans les jardins européens, est parfois surnommé le "serpent de verre" en raison de sa capacité à se détacher facilement si on le saisit, phénomène observé pour la première fois dans les études de [[herpétologie]] dans les années [[1880]] ?
+Quel lézard sans pattes, souvent trouvé dans les jardins européens, est parfois surnommé le "serpent de verre" en raison de sa capacité à se détacher facilement si on le saisit, phénomène observé pour la première fois dans les études de herpétologie dans les années [[1880]] ?
 
 ###### Description
 

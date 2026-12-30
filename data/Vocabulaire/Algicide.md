@@ -21,11 +21,11 @@ indice_6 :
 
 ###### Questions
 
-Quel produit chimique est utilisé pour éliminer les [[algues]] indésirables dans les plans d'eau ? <!-- score: 4 -->
+Quel produit chimique est utilisé pour éliminer les algues indésirables dans les plans d'eau ? <!-- score: 4 -->
 
-Quel est le terme utilisé pour décrire une substance qui inhibe la croissance des [[algues]] ?
+Quel est le terme utilisé pour décrire une substance qui inhibe la croissance des algues ?
 
-Comment appelle-t-on un traitement appliqué dans le but de contrôler les populations d'[[algues]] dans les piscines ?
+Comment appelle-t-on un traitement appliqué dans le but de contrôler les populations d'algues dans les piscines ?
 
 ###### Description
 

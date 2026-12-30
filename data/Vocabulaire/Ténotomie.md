@@ -20,7 +20,7 @@ indice_6:
 
 ###### Questions
 
-Quel terme médical désigne l'opération qui implique la section d'un [[tendon]] ?
+Quel terme médical désigne l'opération qui implique la section d'un tendon ?
 ###### Description
 
 La ténotomie est une procédure chirurgicale qui consiste à sectionner un tendon, permettant ainsi de soulager des tensions excessives ou de corriger des déformations. 

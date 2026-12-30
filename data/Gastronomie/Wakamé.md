@@ -7,5 +7,5 @@ culture_g_justification: "Algue japonaise devenue familière avec la cuisine asi
 ---
 ###### Questions 
 
-Au [[Gastronomie/Japon]], quelle algue comestible à feuilles frisées, d'un vert foncé tirant sur le brun, est commercialisée séchée?
+Au [[Japon]], quelle algue comestible à feuilles frisées, d'un vert foncé tirant sur le brun, est commercialisée séchée?
 

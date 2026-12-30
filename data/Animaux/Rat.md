@@ -25,7 +25,7 @@ revue_claude: 2026-12-27
 
 Quel animal a été à l'origine de la propagation de la [[Peste noire]] au Moyen Âge en tant que porteur de puces infectées par la bactérie [[Yersinia pestis]] en 1347 ?
 
-Quel animal est considéré comme sacré dans certaines cultures, notamment dans la mythologie [[hindoue]], où il est vu comme le véhicule du dieu [[Ganesh]] ?
+Quel animal est considéré comme sacré dans certaines cultures, notamment dans la mythologie hindoue, où il est vu comme le véhicule du dieu [[Ganesh]] ?
 
 ###### Description
 

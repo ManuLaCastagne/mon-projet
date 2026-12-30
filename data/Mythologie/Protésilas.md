@@ -26,7 +26,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel héros grec de la [[mythologie]] est connu pour être le premier à mourir lors de la guerre de [[Troie]] après avoir posé le pied sur les rivages troyens, accomplissant ainsi une prophétie ?
+Quel héros grec de la mythologie est connu pour être le premier à mourir lors de la guerre de [[Troie]] après avoir posé le pied sur les rivages troyens, accomplissant ainsi une prophétie ?
 
 Quel prince de Thessalie venait d'épouser [[Laodamie fille d'Acaste|Laodamie]] quand il partit pour Troie ?
 

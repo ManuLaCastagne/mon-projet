@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle est l'appellation historique de la [[goutte]], une maladie qui affecte les articulations, souvent associée à une consommation excessive de nourriture et d'alcool ?
+Quelle est l'appellation historique de la goutte, une maladie qui affecte les articulations, souvent associée à une consommation excessive de nourriture et d'alcool ?
 
 ###### Description
 

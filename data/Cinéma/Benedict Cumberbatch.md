@@ -37,7 +37,7 @@ Quel acteur a été nommé à l'[[Oscar du meilleur acteur]] pour son rôle dans
 
 ###### Description
 
-[[Benedict Cumberbatch]] est un acteur britannique principalement reconnu pour ses rôles dans le domaine du [[cinéma]], avec une carrière marquée par sa performance dans [[The Imitation Game]] réalisé par [[Morten Tyldum]], sorti en [[2014]]. 
+[[Benedict Cumberbatch]] est un acteur britannique principalement reconnu pour ses rôles dans le domaine du cinéma, avec une carrière marquée par sa performance dans [[The Imitation Game]] réalisé par [[Morten Tyldum]], sorti en [[2014]]. 
 
 Ce film, produit au [[Royaume-Uni]], raconte l'histoire du mathématicien [[Alan Turing]] qui a déchiffré le code [[Enigma]] pendant la [[Seconde Guerre mondiale]], un exploit qui a eu un impact majeur sur l'issue du conflit.
 

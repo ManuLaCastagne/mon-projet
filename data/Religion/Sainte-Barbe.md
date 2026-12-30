@@ -32,7 +32,7 @@ Quel est le nom de la sainte chrétienne qui est honorée le 4 décembre chaque 
 
 Quelle sainte aurait été emprisonnée dans une tour par son père avant d'être décapitée, et dont la légende raconte que la foudre s'est abattue sur son père peu après son exécution? <!-- score: 3 -->
 
-Quel personnage légendaire de [[l'Église chrétienne]] a vécu au IIIe siècle dans la région de [[Nicomédie]], sous le règne de [[l'empereur Maximien]], et est associée aux métiers utilisant des explosifs en raison d'un miracle supposé lié au feu?
+Quel personnage légendaire de l'[[Église chrétienne]] a vécu au IIIe siècle dans la région de [[Nicomédie]], sous le règne de [[l'empereur Maximien]], et est associée aux métiers utilisant des explosifs en raison d'un miracle supposé lié au feu?
 
 ###### Description
 

@@ -31,9 +31,9 @@ Quel animal a été central dans la culture et la survie des peuples autochtones
 
 ###### Description
 
-Le [[Bison]] est un mammifère impressionnant, principalement associé aux plaines de [[Amérique du Nord]] et de [[Europe]], où ses variantes les plus connues, le [[bison américain]] et le [[bison d'Europe]], ont évolué. 
+Le [[Bison]] est un mammifère impressionnant, principalement associé aux plaines de [[Amérique du Nord]] et de [[Europe]], où ses variantes les plus connues, le bison américain et le [[bison d'Europe]], ont évolué. 
 
-Un fait étonnant est que le [[bison américain]] peut peser jusqu'à 1 200 kg et courir à une vitesse de 56 km/h, ce qui en fait l'un des animaux terrestres les plus rapides pour sa taille. 
+Un fait étonnant est que le bison américain peut peser jusqu'à 1 200 kg et courir à une vitesse de 56 km/h, ce qui en fait l'un des animaux terrestres les plus rapides pour sa taille. 
 
 C'est en 1905 que le [[American Bison Society]] a été fondée pour aider à conserver ce symbole américain, alors que leur population avait été réduite à seulement quelques centaines en raison de la chasse excessive. 
 

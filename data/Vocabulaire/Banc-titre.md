@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel élément visuel utilise-t-on dans une émission de [[télévision]] pour afficher le nom d'une personne interviewée ou son titre à l'écran ?
+Quel élément visuel utilise-t-on dans une émission de télévision pour afficher le nom d'une personne interviewée ou son titre à l'écran ?
 
 Quel élément utilisait-on pour permettre de voir le tirage de l'émission [[Des Chiffres et des Lettres]] dans les années 1970 ?
 

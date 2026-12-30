@@ -33,7 +33,7 @@ Dans la [[mythologie romaine]], quel est le nom de la déesse associée à la ch
 Quelle déesse de la [[mythologie romaine]], souvent considérée comme l'équivalente de la déesse [[Tyché]] dans la [[mythologie grecque]], était vénérée pour influencer la richesse et le succès individuel ?
 ###### Description
 
-[[Fortuna]], déesse de la chance et du hasard dans la mythologie [[romaine]], était souvent représentée avec une roue symbolisant l'instabilité de la fortune. 
+[[Fortuna]], déesse de la chance et du hasard dans la mythologie romaine, était souvent représentée avec une roue symbolisant l'instabilité de la fortune. 
 
 Célébrée lors de fêtes, telles que les [[Fortunalia]], qui se tenaient le 24 juin, elle tenait également une corne d'abondance pour souligner sa capacité à distribuer richesse et prospérité. 
 

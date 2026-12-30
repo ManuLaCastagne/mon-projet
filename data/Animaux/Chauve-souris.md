@@ -22,11 +22,11 @@ culture_g_justification: "Mammifère unique par le vol, associé à l’écholoc
 
 ###### Questions
 
-Quel est le seul mammifère capable de voler activement depuis environ [[50 millions d'années]] ?
+Quel est le seul mammifère capable de voler activement depuis environ 50 millions d'années ?
 
 Quel animal nocturne utilise l'[[écholocation]], découverte par les scientifiques en [[1940]], pour naviguer et chasser dans l'obscurité totale ?
 
-Quel animal est responsable, selon les études menées en [[2015]], de la dispersion de plus de [[500 espèces]] de plantes tropicales grâce à sa capacité à polliniser et disperser les graines ?
+Quel animal est responsable, selon les études menées en [[2015]], de la dispersion de plus de 500 espèces de plantes tropicales grâce à sa capacité à polliniser et disperser les graines ?
 
 ###### Description
 

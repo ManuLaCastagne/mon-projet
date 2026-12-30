@@ -31,7 +31,7 @@ En juin 1859, durant la [[Campagne d'Italie]], quelle bataille les Français ont
 
 Quel événement de [[1859]] donne son nom à une teinture rouge-violet ?
 
-Quelle confrontation pendant la [[deuxième guerre d'indépendance italienne]] a vu les troupes [[françaises]] de [[Napoléon III]] et les forces [[sardes]] affronter l'armée [[autrichienne]] pour assurer la victoire contre l'[[Autriche]] ?
+Quelle confrontation pendant la deuxième guerre d'indépendance italienne a vu les troupes françaises de [[Napoléon III]] et les forces sardes affronter l'armée autrichienne pour assurer la victoire contre l'[[Autriche]] ?
 
 ###### Description
 

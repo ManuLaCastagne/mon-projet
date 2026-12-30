@@ -29,7 +29,7 @@ Quel véhicule emblématique de [[Volkswagen]] lancé en [[1938]] est souvent af
 
 ###### Description
 
-La [[Animaux/Coccinelle]], également connue sous le nom de "bête à bon Dieu", est un insecte coloré apprécié notamment pour son rôle dans l'agriculture comme régulateur naturel des pucerons. 
+La [[Coccinelle]], également connue sous le nom de "bête à bon Dieu", est un insecte coloré apprécié notamment pour son rôle dans l'agriculture comme régulateur naturel des pucerons. 
 
 On dénombre environ 5 000 espèces de coccinelles à travers le monde, dont la fameuse [[Harmonia axyridis]], ou coccinelle asiatique, introduite en [[Europe]] dans les années [[1980]] pour la lutte biologique. 
 

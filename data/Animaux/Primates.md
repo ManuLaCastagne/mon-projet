@@ -25,7 +25,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel ordre de mammifères inclut des espèces telles que les [[chimpanzés]], les [[gorilles]], et les [[orangs-outans]], dont la classification scientifique fut établie par [[Carolus Linnaeus]] en 1758 ?
+Quel ordre de mammifères inclut des espèces telles que les chimpanzés, les gorilles, et les orangs-outans, dont la classification scientifique fut établie par [[Carolus Linnaeus]] en 1758 ?
 
 ###### Description
 

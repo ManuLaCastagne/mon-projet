@@ -22,7 +22,7 @@ indice_6 :
 
 Comment appelle-t-on la décoloration de la peau due à une exposition excessive à l'argent chez un individu?
 
-Quel est le terme médical désignant une pigmentation gris-bleu de la peau après une exposition prolongée à des composés à base d'[[argent]]?
+Quel est le terme médical désignant une pigmentation gris-bleu de la peau après une exposition prolongée à des composés à base d'argent?
 
 Sous quel nom scientifique est connue la condition causant une coloration bleutée de la peau des personnes travaillant dans certaines industries utilisant l'argent, telle que décrite dans une étude du [[British Journal of Dermatology]]?
 

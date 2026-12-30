@@ -43,7 +43,7 @@ Quel livre, appartenant à la trilogie [[Nos ancêtres]], explore les thèmes de
 
 Le roman « [[Le Baron perché]] », publié en 1957 par l'auteur italien [[Italo Calvino]], est le deuxième volet de sa trilogie intitulée « Nos ancêtres ». 
 
-Il raconte l'histoire de [[Cosimo Piovasco di Rondò]], un jeune aristocrate du XVIIIe siècle, qui décide de vivre dans les arbres après une dispute avec ses parents, à l'âge précis de [[12 ans]], en 1767. 
+Il raconte l'histoire de [[Cosimo Piovasco di Rondò]], un jeune aristocrate du XVIIIe siècle, qui décide de vivre dans les arbres après une dispute avec ses parents, à l'âge précis de 12 ans, en 1767. 
 
 Un fait étonnant est que [[Cosimo]] ne descend jamais de son perchoir et parvient à y rester jusqu'à sa mort, ce qui lui permet de traverser des événements historiques sans jamais toucher le sol. 
 

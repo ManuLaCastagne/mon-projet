@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 Quel événement mythologique nordique qui marque la fin du monde, lors duquel le [[loup Fenrir]] dévore [[Odin]], est décrit dans les [[Eddas]] poétiques ?
 
-Comment s'appelle l'apocalypse de la [[Mythologie nordique|mythologie nordique]] où les dieux [[Aesir]] affrontent les [[géants de glace]] lors d'une bataille finale ?
+Comment s'appelle l'apocalypse de la [[Mythologie nordique|mythologie nordique]] où les dieux [[Aesir]] affrontent les géants de glace lors d'une bataille finale ?
 
 Quel est le nom de l'événement qui survient après la mort de [[Baldr]], déclenchant une série de catastrophes conduisant à la destruction de plusieurs mondes dans la [[Mythologie nordique|mythologie nordique]] ?
 

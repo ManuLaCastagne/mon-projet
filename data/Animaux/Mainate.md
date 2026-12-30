@@ -31,6 +31,6 @@ Le [[mainate]] est un oiseau de la famille des [[Sturnidés]], originaire des r�
 
 Cet oiseau est réputé pour sa capacité exceptionnelle à imiter la voix humaine, défiant par certains aspects les talents du plus célèbre imitateur ailé, le perroquet. 
 
-Un fait étonnant est que le [[mainate religieux]], sous-espèce connue sous le nom scientifique d'[[Acridotheres tristis]], est considéré comme l'un des [[Oiseaux|oiseaux]] les plus nuisibles au monde et a été classé parmi les 100 pires espèces envahissantes par l'Union internationale pour la conservation de la nature en [[2000]]. 
+Un fait étonnant est que le mainate religieux, sous-espèce connue sous le nom scientifique d'[[Acridotheres tristis]], est considéré comme l'un des [[Oiseaux|oiseaux]] les plus nuisibles au monde et a été classé parmi les 100 pires espèces envahissantes par l'Union internationale pour la conservation de la nature en [[2000]]. 
 
 En captivité, ces oiseaux peuvent vivre jusqu'à 25 ans, offrant ainsi de longues années de compagnie pour ceux qui les adoptent.

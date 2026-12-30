@@ -39,7 +39,7 @@ Quel partenaire de [[Roger Murtaugh]] est incarné par Clayne Crawford dans la s
 
 [[Martin Riggs]] est un personnage fictif emblématique du cinéma, interprété par [[Mel Gibson]] dans la série de films [[L'Arme fatale]], qui a débuté en 1987. 
 
-Ancien soldat des [[forces spéciales]], il devient détective à la division homicide de la police de [[Los Angeles]] et se distingue par son tempérament imprévisible et ses méthodes peu conventionnelles. 
+Ancien soldat des forces spéciales, il devient détective à la division homicide de la police de [[Los Angeles]] et se distingue par son tempérament imprévisible et ses méthodes peu conventionnelles. 
 
 Peu de gens savent que, dans la préparation du premier film, le personnage de [[Martin Riggs]] devait initialement être interprété par [[Bruce Willis]], qui a finalement refusé le rôle. 
 

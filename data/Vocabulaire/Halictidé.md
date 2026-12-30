@@ -32,4 +32,4 @@ On les trouve principalement dans des régions tempérées et tropicales à trav
 
 Contrairement à leurs cousines mellifères, beaucoup d'halictidés sont solitaires ou présentent des comportements sociaux primitifs, offrant un sujet fascinant d'étude pour les entomologistes tels que [[Charles Michener]], pionnier dans l'étude des abeilles. 
 
-En plus de leur rôle écologique, les halictidés sont aussi un morceau majeur dans les réflexions sur la biodiversité, soutenues par des institutions comme [[l'Union internationale pour la conservation de la nature]] (UICN).
+En plus de leur rôle écologique, les halictidés sont aussi un morceau majeur dans les réflexions sur la biodiversité, soutenues par des institutions comme l'[[Union internationale pour la conservation de la nature]] (UICN).

@@ -45,7 +45,7 @@ Quelle auteure a publié en 1791 la "[[Déclaration des droits de la femme et de
 
 Quel est le nom de plume de [[Marie Gouze]], une femme de lettres et pamphlétaire française ayant participé activement aux débats révolutionnaires à la fin du [[XVIIIe siècle]] ? <!-- score: 3 -->
 
-Quelle pionnière du [[féminisme]] a été exécutée par la guillotine en 1793 pour ses écrits et son engagement politique durant la [[Révolution française]] ?
+Quelle pionnière du féminisme a été exécutée par la guillotine en 1793 pour ses écrits et son engagement politique durant la [[Révolution française]] ?
 
 ###### Description
 

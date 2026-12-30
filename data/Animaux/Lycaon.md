@@ -24,7 +24,7 @@ culture_g_justification: "Canidé africain original, régulièrement mobilisé p
 
 Quel canidé d'Afrique, également appelée loup peint, chasse au sein de groupes dont l'un des individus immobilise la proie qui sera dévorée?
 
-Quel animal carnivore, également connu sous le nom de [[chien sauvage africain]], vit en meute et a un taux de réussite spectaculaire lors de la chasse, atteignant souvent 80 %?
+Quel animal carnivore, également connu sous le nom de chien sauvage africain, vit en meute et a un taux de réussite spectaculaire lors de la chasse, atteignant souvent 80 %?
 
 Quel animal, victime de la chasse et de la perte de son habitat, a vu sa population diminuée de façon dramatique, le classant comme espèce presque menacée sur la [[Liste rouge de l'UICN]]?
 

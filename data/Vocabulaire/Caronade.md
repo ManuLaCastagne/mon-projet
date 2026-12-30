@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel type de canon de marine, inventé par les [[écossais]] au [[XVIIIe siècle]], est connu pour sa légèreté et sa capacité à tirer à courte portée ?
+Quel type de canon de marine, inventé par les écossais au [[XVIIIe siècle]], est connu pour sa légèreté et sa capacité à tirer à courte portée ?
 
 Comment appelle-t-on un canon de marine conçu à [[Falkirk]] en Écosse par la [[Carron Company]], réputé pour sa facilité de manipulation par rapport aux canons de son époque ?
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel roi d'[[Angleterre]] a été exécuté en [[1649]] après avoir été condamné pour haute trahison pendant la [[guerre civile anglaise]] ?
+Quel roi d'[[Angleterre]] a été exécuté en [[1649]] après avoir été condamné pour haute trahison pendant la guerre civile anglaise ?
 
 ###### Description
 

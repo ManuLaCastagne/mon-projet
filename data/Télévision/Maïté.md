@@ -45,4 +45,4 @@ Elle a su captiver le public par sa personnalité chaleureuse et son franc-parle
 
 Un fait étonnant et peu connu à propos de [[Maïté]] est qu'avant de devenir célèbre à l'écran, elle a été infirmière régionale pour le [[Centre des Lutte Antituberculeuses]] des [[Landes]], puis garde-chasse, avant de se tourner vers la télévision. 
 
-En [[1995]], elle a même fait une apparition remarquée dans le célèbre film français ''[[Les Trois Frères]]'' par [[Télévision/Les Inconnus]], prouvant ainsi sa popularité au-delà des émissions culinaires. 
+En [[1995]], elle a même fait une apparition remarquée dans le célèbre film français ''[[Les Trois Frères]]'' par [[Les Inconnus]], prouvant ainsi sa popularité au-delà des émissions culinaires. 

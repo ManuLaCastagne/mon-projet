@@ -32,7 +32,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel film culte de [[fantasy]] des années 1980, dirigé par [[Ron Howard]], a inspiré une suite sous forme de série télévisée en 2022 ? 
+Quel film culte de fantasy des années 1980, dirigé par [[Ron Howard]], a inspiré une suite sous forme de série télévisée en 2022 ? 
 
 En 1988, quel film fantastique de Ron Howard avec Val Kilmer met en scène le peuple imaginaire des Nelwyns ?
 

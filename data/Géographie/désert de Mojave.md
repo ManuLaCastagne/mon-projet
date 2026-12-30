@@ -35,7 +35,7 @@ Dans quelle région aride se trouve la vallée de la Mort, où l'on a relevé 56
 
 ###### Description
 
-Le [[désert de Mojave]] est situé principalement dans le sud-est de la [[Géographie/Californie]], aux [[États-Unis]], et s'étend également dans des parties du [[Nevada]], de l'[[Arizona]] et de l'[[Utah]]. 
+Le [[désert de Mojave]] est situé principalement dans le sud-est de la [[Californie]], aux [[États-Unis]], et s'étend également dans des parties du [[Nevada]], de l'[[Arizona]] et de l'[[Utah]]. 
 
 Ce désert est célèbre pour abriter la [[Vallée de la Mort]], connue pour être l'un des endroits les plus chauds sur terre, où une température record de 56,7 degrés Celsius a été enregistrée en 1913. 
 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-25
 
 Quel est le titre utilisé par les [[souverains de [[Russie]]]] depuis 1547 jusqu'à l'abdication de [[Nicolas II]] en 1917 ?
 
-Quel est le titre hérité du mot latin "Caesar" adopté par [[Ivan IV]], surnommé [[le Terrible]], lorsqu'il se proclama monarque absolu en [[1547]] ?
+Quel est le titre hérité du mot latin "Caesar" adopté par [[Ivan IV]], surnommé le [[Terrible]], lorsqu'il se proclama monarque absolu en [[1547]] ?
 
 ###### Description
 

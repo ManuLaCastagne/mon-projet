@@ -30,7 +30,7 @@ revue_claude: 2026-12-16
 
 ###### Questions
 
-Quel type de film à petit budget était projeté en première partie d'un [[double programme]], deux films par séance au prix d'un seul ?
+Quel type de film à petit budget était projeté en première partie d'un double programme, deux films par séance au prix d'un seul ?
 
 À quelle catégorie de films à petit budget, d'abord projetés en première partie de séance, se rattache ''[[La Nuit des morts-vivants]]'' de [[George A. Romero]], produit en quelques semaines à [[Pittsburgh]] ?
 

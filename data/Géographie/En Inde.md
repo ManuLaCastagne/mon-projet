@@ -33,7 +33,7 @@ revue_claude: 2026-12-17
 ![[Carte_En Inde.png]]
 ###### Questions
 
-Dans quel pays se trouve le [[palais des vents]], construit en 1799 à [[Jaipur]] par le mahârâja Sawâi Pratap Singh ?
+Dans quel pays se trouve le palais des vents, construit en 1799 à [[Jaipur]] par le mahârâja Sawâi Pratap Singh ?
 
 Dans quel pays se trouve le [[Harmandir Sahib|temple d'Or]] d'[[Amritsar]], dont Guru Arjan ordonne la construction en 1601 ?
 

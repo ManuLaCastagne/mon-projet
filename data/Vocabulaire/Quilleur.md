@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quel est le terme utilisé pour désigner une personne pratiquant le jeu de [[quilles]] ?  
+Quel est le terme utilisé pour désigner une personne pratiquant le jeu de quilles ?  
   
-Comment appelle-t-on un joueur qui participe à un championnat de [[bowling]] ?  
+Comment appelle-t-on un joueur qui participe à un championnat de bowling ?  
   
-Quel est le nom d'un homme dont le métier consiste à entretenir et organiser des pistes de jeu de [[quilles]] ?
+Quel est le nom d'un homme dont le métier consiste à entretenir et organiser des pistes de jeu de quilles ?
 
 ###### Description
 

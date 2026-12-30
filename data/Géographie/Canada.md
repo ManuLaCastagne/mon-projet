@@ -43,7 +43,7 @@ Quel pays partage avec les [[États-Unis]] une frontière de 8 893 km, la plus l
 
 [[Le Canada]] est le deuxième plus grand pays du monde en termes de superficie totale, couvrant environ 9,98 millions de kilomètres carrés, juste après la [[Russie]]. 
 
-Sa capitale est [[Ottawa]], située dans la province de [[l'Ontario]], bien qu'étrangement, ce ne soit ni [[Toronto]] ni [[Montréal]], souvent considérées comme les villes les plus emblématiques du pays. 
+Sa capitale est [[Ottawa]], située dans la province de l'[[Ontario]], bien qu'étrangement, ce ne soit ni [[Toronto]] ni [[Montréal]], souvent considérées comme les villes les plus emblématiques du pays. 
 
 Un fait étonnant et peu connu à propos du Canada est qu'il possède plus de lacs que le reste du monde combiné, ce qui représente environ 60 % des lacs d'eau douce de la planète. 
 

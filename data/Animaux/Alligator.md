@@ -22,11 +22,11 @@ culture_g_justification: "Reptile emblématique associé aux États-Unis, aux pr
 
 ###### Questions
 
-Quel animal a survécu à l'extinction massive ayant causé la disparition des dinosaures il y a environ [[65 millions d'années]] ?
+Quel animal a survécu à l'extinction massive ayant causé la disparition des dinosaures il y a environ 65 millions d'années ?
 
 Quel reptile possède une capacité unique de régénérer certaines partie de ses chromosomes, une caractéristique rare identifiée pour la première fois chez cette espèce en [[1950]] ?
 
-Quel prédateur aquatique a une puissance de morsure qui a été mesurée scientifiquement à environ [[16 460 newtons]], la plus puissante enregistrée pour un animal vivant ?
+Quel prédateur aquatique a une puissance de morsure qui a été mesurée scientifiquement à environ 16 460 newtons, la plus puissante enregistrée pour un animal vivant ?
 
 ###### Description
 

@@ -29,7 +29,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel site accueillait l'un des plus célèbres [[oracles]] de l'[[Antiquité]], qui attirait des visiteurs désireux de consulter la [[Pythie]] ?
+Quel site accueillait l'un des plus célèbres oracles de l'[[Antiquité]], qui attirait des visiteurs désireux de consulter la [[Pythie]] ?
 
 Quelle ville était considérée comme le centre du monde ((omphalos)) dans la [[Grèce antique]], selon la mythologie et avait aussi un sanctuaire dédiée à [[Apollon]] ?
 

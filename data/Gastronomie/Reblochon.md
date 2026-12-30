@@ -5,5 +5,5 @@ culture_g_justification: "Fromage savoyard très connu, régulièrement associé
 
 ###### Questions 
 
-Quel [[fromage]] au lait de vache à pâte pressée non cuite porte un nom savoyard signifiant "[[traire à nouveu]]" ?
+Quel [[fromage]] au lait de vache à pâte pressée non cuite porte un nom savoyard signifiant "traire à nouveu" ?
 

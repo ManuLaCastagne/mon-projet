@@ -31,9 +31,9 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Quelle personnalité politique a dirigé les [[États-Unis]] lors des attentats du [[11 septembre 2001]] ?
+Quelle personnalité politique a dirigé les [[États-Unis]] lors des attentats du 11 septembre [[2001]] ?
 
-Quel candidat est déclaré vainqueur de l'élection présidentielle américaine face à [[Al Gore]], après un arrêt de la [[Cour suprême des États-Unis|Cour suprême]] du [[12 décembre 2000]] ?
+Quel candidat est déclaré vainqueur de l'élection présidentielle américaine face à [[Al Gore]], après un arrêt de la [[Cour suprême des États-Unis|Cour suprême]] du 12 décembre [[2000]] ?
 
 Quel ancien président américain a reçu un diplôme de licence de [[Yale]] et un MBA de la [[Harvard Business School]] ?
 

@@ -47,4 +47,4 @@ Ces îles, qui comprennent [[Inis Mór]], [[Inis Meáin]] et [[Inis Oírr]], cou
 
 Un fait étonnant peu connu est que les îles d'Aran accueillent l'un des plus anciens cinémas en plein air encore en activité en Europe, ouvert pour la première fois en 1949 sur [[Inis Meáin]]. 
 
-Les îles sont également célèbres pour leurs célèbres pulls en laine tricotés, un emblème de la culture [[irlandaise]] qui aurait vu le jour sur [[Inis Mór]] à la fin du XIXe siècle.
+Les îles sont également célèbres pour leurs célèbres pulls en laine tricotés, un emblème de la culture irlandaise qui aurait vu le jour sur [[Inis Mór]] à la fin du XIXe siècle.

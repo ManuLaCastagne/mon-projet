@@ -7,5 +7,5 @@ culture_g_justification: "Champignon réputé et associé à la toxicité crue, 
 ---
 ###### Questions 
 
-Quel champignon estimé au chapeau alvéolé dont le nom dérive du latin "[[maurus]]", est toxique crue ?
+Quel champignon estimé au chapeau alvéolé dont le nom dérive du latin "maurus", est toxique crue ?
 

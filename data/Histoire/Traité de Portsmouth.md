@@ -6,4 +6,4 @@ revue_claude: 2026-12-24
 
 ###### Questions
 
-Quel accord de paix, signé le 5 septembre 1905 aux États-Unis grâce à la médiation de [[Theodore Roosevelt]], met fin à la [[guerre russo-japonaise]] ?
+Quel accord de paix, signé le 5 septembre 1905 aux États-Unis grâce à la médiation de [[Theodore Roosevelt]], met fin à la guerre russo-japonaise ?

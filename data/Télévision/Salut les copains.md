@@ -30,7 +30,7 @@ revue_claude: 2026-12-05
 
 Quelle émission d'[[Europe 1]], conçue sur une idée de Jean Frydman, était lancée par [[Frank Ténot]] et Daniel Filipacchi ?
 
-Quel nom portait la célèbre émission de [[radio]] présentée par [[Daniel Filipacchi]] diffusée pour la première fois le 19 octobre [[1959]] ? <!-- score: 3 -->
+Quel nom portait la célèbre émission de radio présentée par [[Daniel Filipacchi]] diffusée pour la première fois le 19 octobre [[1959]] ? <!-- score: 3 -->
 
 Quel titre d'émission d'Europe 1 a été repris par un magazine pour la jeunesse paru de 1962 à 2006 ?
 

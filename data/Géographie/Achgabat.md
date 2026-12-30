@@ -34,7 +34,7 @@ revue_claude: 2026-12-18
 ![[Carte_Achgabat.png]]
 ###### Questions
 
-Quelle capitale détient le record mondial de la plus haute concentration de bâtiments en [[marbre blanc]], selon le [[Livre Guinness des records]] en 2013 ?
+Quelle capitale détient le record mondial de la plus haute concentration de bâtiments en marbre blanc, selon le [[Livre Guinness des records]] en 2013 ?
 
 Quelle capitale abrite la tour Turkménistan, plus haut bâtiment du pays avec ses 211 mètres ?
 

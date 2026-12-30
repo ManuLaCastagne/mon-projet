@@ -36,7 +36,7 @@ revue_claude: 2026-11-30
 
 ###### Questions
 
-En 2002, quel écrivain algérien, ayant pour pseudonyme les [[prénoms de sa femme]], c'est un homme qui écrit sous un nom de plume féminin, publie en 2002 "[[Les Hirondelles de Kaboul]]", c'est un grand écrivain ?
+En 2002, quel écrivain algérien, ayant pour pseudonyme les prénoms de sa femme, c'est un homme qui écrit sous un nom de plume féminin, publie en 2002 "[[Les Hirondelles de Kaboul]]", c'est un grand écrivain ?
 
 Quel écrivain algérien, officier pendant vingt-cinq ans, a quitté l'armée en 2000 pour se consacrer à l'écriture ?
 

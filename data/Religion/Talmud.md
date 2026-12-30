@@ -28,9 +28,9 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel texte central de [[la religion juive]] a été compilé entre les années 200 et 500 de notre ère, et contient les discussions rabbiniques sur la loi, l'éthique, la coutume et l'histoire ?
+Quel texte central de la religion juive a été compilé entre les années 200 et 500 de notre ère, et contient les discussions rabbiniques sur la loi, l'éthique, la coutume et l'histoire ?
 
-Quel ouvrage, souvent considéré comme complémentaire à la [[Torah]], est un texte fondamental dans l'étude du [[judaïsme rabbinique]] et comprend la [[Michna]] et la [[Gemara]] ?
+Quel ouvrage, souvent considéré comme complémentaire à la [[Torah]], est un texte fondamental dans l'étude du judaïsme rabbinique et comprend la [[Michna]] et la [[Gemara]] ?
 
 Quel recueil de textes est rédigé principalement en hébreu et en araméen, avec des commentaires et des études qui ont influencé des siècles de pensée et de loi juive ?
 

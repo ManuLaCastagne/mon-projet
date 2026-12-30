@@ -30,7 +30,7 @@ revue_claude: 2026-12-25
 
 Quel événement médiéval, prisé par les chevaliers, culminait souvent par de somptueux banquets et mettait à l'honneur les compétences martiales depuis le XIIᵉ siècle, notamment sous le règne de [[Richard Coeur de Lion]] ?
 
-Quelle compétition historique, dont le principe a influencé les principes des sports modernes, était organisée dès le XIᵉ siècle et avait pour but de préparer militairement les [[seigneurs]] et combattants du [[Moyen Âge]] ?
+Quelle compétition historique, dont le principe a influencé les principes des sports modernes, était organisée dès le XIᵉ siècle et avait pour but de préparer militairement les seigneurs et combattants du [[Moyen Âge]] ?
 
 Quel type de rassemblement était fréquemment organisé par la noblesse européenne, particulièrement en France et en [[Angleterre]], pour démontrer leur habileté à cheval et leur adresse au combat fictif au cours du XIIIᵉ siècle ?
 

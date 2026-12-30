@@ -35,7 +35,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Qui a représenté [[la France]] au [[Concours Eurovision de la chanson]] en 2009 avec la chanson "[[Et s'il fallait le faire]]" ?
+Qui a représenté la [[France]] au [[Concours Eurovision de la chanson]] en 2009 avec la chanson "[[Et s'il fallait le faire]]" ?
 
 Quelle chanteuse née à [[Forbach]] a vendu plus de 20 millions de disques depuis son premier album, ''[[Mademoiselle chante...]]'', paru en 1988 ?
 

@@ -36,7 +36,7 @@ revue_claude: 2026-12-20
 
 ###### Questions
 
-Quel auteur britannique d'origine indienne a été victime d'une [[fatwa]] en 1989 après la publication controversée de son roman [[Les Versets sataniques]] ? <!-- score: 2 -->
+Quel auteur britannique d'origine indienne a été victime d'une fatwa en 1989 après la publication controversée de son roman [[Les Versets sataniques]] ? <!-- score: 2 -->
 
 Quel écrivain anglo-indien, né en 1947 à [[Bombay]], a reçu le prestigieux [[Booker Prize]] en 1981 pour son œuvre [[Les Enfants de minuit]] ?
 

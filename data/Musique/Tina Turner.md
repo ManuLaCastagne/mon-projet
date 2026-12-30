@@ -41,7 +41,7 @@ Quelle chanteuse américaine obtint en janvier 2013 le droit de cité de [[Küsn
 
 Quelle chanteuse fit l'un des plus grands retours de l'histoire de la musique avec l'album ''[[Private Dancer]]'' (1984) ?
 
-Qui est la chanteuse de [[musique rock]] née [[Anna Mae Bullock]] en 1939 dans le [[Tennessee]] aux [[États-Unis]] ?
+Qui est la chanteuse de musique rock née [[Anna Mae Bullock]] en 1939 dans le [[Tennessee]] aux [[États-Unis]] ?
 
 ###### Description
 

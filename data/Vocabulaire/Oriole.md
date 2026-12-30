@@ -23,7 +23,7 @@ revue_claude: 2026-12-13
 
 Quel oiseau chanteur d'Amérique du Nord, du genre ''Icterus'', était appelé « Baltimore bird » par les colons du [[Maryland]] dès 1669 ?
 
-Quel nom d'oiseau américain porte, depuis 1954, l'équipe de [[baseball]] de [[Baltimore]] ?
+Quel nom d'oiseau américain porte, depuis 1954, l'équipe de baseball de [[Baltimore]] ?
 
 Quel oiseau noir et doré de la famille des [[Icteridae]] doit son nom aux armoiries du baron de Baltimore ?
 

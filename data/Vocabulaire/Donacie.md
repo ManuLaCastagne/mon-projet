@@ -28,4 +28,4 @@ Le terme "Donacie" (Emprunté du latin scientifique moderne donacia, du grec don
 
 Cette famille a été décrite pour la première fois par le naturaliste français [[Étienne Geoffroy Saint-Hilaire]] au début du XIXe siècle, ce qui en fait un sujet d'étude intéressant dans l'histoire de l'entomologie. 
 
-Les donacies sont souvent observés près des [[lacs]] et des [[étangs]], où leurs larves se nourrissent de plantes aquatiques, contribuant ainsi au maintien de l'écosystème. 
+Les donacies sont souvent observés près des lacs et des étangs, où leurs larves se nourrissent de plantes aquatiques, contribuant ainsi au maintien de l'écosystème. 

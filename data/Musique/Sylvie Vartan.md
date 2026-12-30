@@ -44,7 +44,7 @@ Quelle chanteuse a interprété « Comme un garçon » en 1967 ?
 
 ###### Description
 
-[[Sylvie Vartan]] est une icône de la [[musique]] yé-yé française des années 1960, née le 15 août 1944 à [[Iskretz]], en [[Bulgarie]]. 
+[[Sylvie Vartan]] est une icône de la musique yé-yé française des années 1960, née le 15 août 1944 à [[Iskretz]], en [[Bulgarie]]. 
 
 Elle a connu un succès fulgurant en France avec son premier grand hit, "La plus belle pour aller danser", sorti en 1964, une chanson écrite par [[Charles Aznavour]] qui a conquis les palmarès internationaux. 
 

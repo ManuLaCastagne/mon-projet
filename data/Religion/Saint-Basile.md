@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 Quel est le nom du [[docteur de l'Église]] qui a rédigé sa règle pour les moines et prôné une vie communautaire chrétienne vers l'année 356 ?
 
-Quel [[saint]] orthodoxe, fêté le 1er janvier, est connu pour avoir institué des hôtels pour accueillir les pauvres à [[Césarée]] au IVe siècle ?
+Quel saint orthodoxe, fêté le 1er janvier, est connu pour avoir institué des hôtels pour accueillir les pauvres à [[Césarée]] au IVe siècle ?
 
 ###### Description
 

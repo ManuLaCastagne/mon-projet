@@ -32,7 +32,7 @@ revue_claude: 2026-12-11
 
 Quel général et homme politique romain célèbre pour sa relation avec [[Cléopâtre]] fut impliqué dans la guerre civile à la suite de l'assassinat de [[Jules César]] en [[44 av. J.-C.]] ? <!-- score: 5 -->
 
-Quel général romain, consul en 44 av. J.-C., forme en 43 av. J.-C. le [[second triumvirat]] avec [[Octave]] et [[Lépide]] ?
+Quel général romain, consul en 44 av. J.-C., forme en 43 av. J.-C. le second triumvirat avec [[Octave]] et [[Lépide]] ?
 ###### Description
 
 [[Marc Antoine]], né en 83 av. J.-C., était un général et homme politique romain étroitement lié à [[Jules César]], dont il fut l'un des plus fidèles lieutenants.

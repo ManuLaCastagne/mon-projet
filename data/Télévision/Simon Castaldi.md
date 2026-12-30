@@ -32,6 +32,6 @@ Quel candidat de téléréalité, révélé par « [[Les Princes de l'amour]] »
 
 [[Simon Castaldi]], né en 2000, est le fils du célèbre animateur de télévision [[Benjamin Castaldi]] et de l'animatrice [[Valérie Sapienza]]. Il s'est fait connaître en participant à l'émission de télé-réalité "[[Les Princes et les Princesses de l'Amour]]" en 2020, marquant ses débuts dans le monde de la télévision.
 
-En dehors des caméras, il a étudié à [[l'École Supérieure de Gestion]], prouvant qu'il valorise l'éducation en parallèle de sa carrière médiatique.
+En dehors des caméras, il a étudié à l'[[École Supérieure de Gestion]], prouvant qu'il valorise l'éducation en parallèle de sa carrière médiatique.
 
 Fait étonnant, en 2021, lors de sa participation à l'émission "[[Objectif Reste du Monde]]", il a été le plus jeune concurrent à remporter trois épreuves consécutives lors de la même semaine, un record qui intrigue les amateurs de jeux télévisés et passionnés de télé-réalité.

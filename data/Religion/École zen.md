@@ -40,4 +40,4 @@ L'[[École zen]], qui fait partie du bouddhisme mahayana, trouve son origine pri
 
 Un fait étonnant à propos de cette école est qu'en 1967, [[Taisen Deshimaru]] a fondé le premier dojo zen en France, dans une petite cave de [[Paris]], marquant ainsi une étape importante dans la diffusion de la pratique zen en Europe.
 
-Une caractéristique unique de l'[[École zen]] est sa méthode de méditation, connue sous le nom de [[zazen]], qui consiste à s'asseoir en posture de lotus sans bouger pendant de longues périodes, parfois jusqu'à plusieurs heures, ce qui exige à la fois concentration et endurance remarquables.
+Une caractéristique unique de l'[[École zen]] est sa méthode de méditation, connue sous le nom de zazen, qui consiste à s'asseoir en posture de lotus sans bouger pendant de longues périodes, parfois jusqu'à plusieurs heures, ce qui exige à la fois concentration et endurance remarquables.

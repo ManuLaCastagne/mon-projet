@@ -40,7 +40,7 @@ Quel groupe du [[New Jersey]] enregistre « Jungle Boogie », reprise en 1994 da
 
 [[Kool and the Gang]] est un groupe emblématique fondé en 1964 par les frères [[Robert "Kool" Bell]] et [[Ronald Bell]] dans l'état du [[New Jersey]]. 
 
-Leur style unique mêle [[jazz]], [[soul]], [[funk]], et [[R&B]], et a donné naissance à des succès planétaires comme "Celebration", sorti en 1980. 
+Leur style unique mêle jazz, soul, funk, et [[R&B]], et a donné naissance à des succès planétaires comme "Celebration", sorti en 1980. 
 
 Un fait étonnant à leur sujet est qu'ils ont reçu un total de 31 disques d'or et de platine, ce qui est un exploit exceptionnel dans l'industrie musicale. 
 

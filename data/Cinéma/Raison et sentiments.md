@@ -44,4 +44,4 @@ Le film met en vedette [[Emma Thompson]], qui a également écrit le scénario e
 
 L'intrigue suit les aventures des sœurs [[Dashwood]], [[Elinor]] et [[Marianne (journal)]], incarnées respectivement par [[Emma Thompson]] et [[Kate Winslet]], alors qu'elles naviguent à travers les complexités sociales et amoureuses de l'Angleterre du début du XIXe siècle. 
 
-En plus de sa reconnaissance critique, le film a aussi été un succès commercial, avec des recettes mondiales s'élevant à plus de [[134 millions de dollars]].
+En plus de sa reconnaissance critique, le film a aussi été un succès commercial, avec des recettes mondiales s'élevant à plus de 134 millions de dollars.

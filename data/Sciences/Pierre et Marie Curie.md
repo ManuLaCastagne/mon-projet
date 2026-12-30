@@ -30,7 +30,7 @@ revue_claude: 2026-12-03
 
 Quels époux ont partagé avec Henri Becquerel le prix Nobel de physique de 1903 ?
 
-Quel couple a découvert les éléments [[polonium]] et [[radium]] en 1898, contribuant de manière significative à la chimie moderne?
+Quel couple a découvert les éléments polonium et radium en 1898, contribuant de manière significative à la chimie moderne?
 
 Quels époux scientifiques ont été transférés ensemble au [[Panthéon]] de Paris en 1995 ?
 

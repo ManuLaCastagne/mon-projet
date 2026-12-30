@@ -24,7 +24,7 @@ Quel arbuste est souvent utilisé en phytothérapie pour ses propriétés régul
 
 Quel ingrédient est couramment utilisé dans les produits naturels pour aider à diminuer les symptômes du syndrome prémenstruel et de la ménopause, grâce à ses effets sur l'équilibre hormonal ?
 
-Comment se nomme la plante médicinale mentionnée dans des textes anciens comme ayant des propriétés bénéfiques pour la santé reproductive, souvent employée dans les traditions de [[médecine traditionnelle]] ?
+Comment se nomme la plante médicinale mentionnée dans des textes anciens comme ayant des propriétés bénéfiques pour la santé reproductive, souvent employée dans les traditions de médecine traditionnelle ?
 
 ###### Description
 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 ![[Pasted image 20260804075041.png]]
 ###### Questions
 
-Quel film de [[science-fiction]] sorti en 2019 met en vedette [[Brad Pitt]] dans le rôle d'un astronaute parcourant le système solaire à la recherche de son père ?
+Quel film de science-fiction sorti en 2019 met en vedette [[Brad Pitt]] dans le rôle d'un astronaute parcourant le système solaire à la recherche de son père ?
 
 Dans quel film de [[James Gray]] [[Tommy Lee Jones]] joue-t-il Clifford McBride, chef du projet Lima disparu près de Neptune ?
 

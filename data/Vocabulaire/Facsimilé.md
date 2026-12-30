@@ -26,7 +26,7 @@ Comment appelle-t-on la reproduction exacte d'un document souvent utilisée dans
 
 Quel est le terme utilisé pour désigner la copie fidèle d'un document qui est souvent confondue avec une photocopie, mais qui en réalité se concentre davantage sur une reproduction exacte que sur un simple doublage ?
 
-Dans le monde des communications, quel mot est utilisé pour décrire la transmission de documents sous forme d'images, particulièrement à travers un système de télécommunication comme cela avait été largement diffusé grâce au [[télécopieur]] dans les années 1980 et 1990 ?
+Dans le monde des communications, quel mot est utilisé pour décrire la transmission de documents sous forme d'images, particulièrement à travers un système de télécommunication comme cela avait été largement diffusé grâce au télécopieur dans les années 1980 et 1990 ?
 
 ###### Description
 

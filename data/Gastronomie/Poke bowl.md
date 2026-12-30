@@ -5,5 +5,5 @@ culture_g_justification: "Spécialité hawaïenne devenue populaire, mais encore
 
 ###### Questions 
 
-Quelle [[salade]] typiquement [[hawaïenne]]...
+Quelle [[salade]] typiquement hawaïenne...
 

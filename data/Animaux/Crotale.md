@@ -33,4 +33,4 @@ Il est principalement trouvé dans les régions d'Amérique, notamment en [[Amé
 
 Le [[Crotale]] a une signification symbolique importante, notamment pour certaines tribus amérindiennes, où il est souvent perçu comme un symbole de puissance et de danger. 
 
-Un fait étonnant est que le crotale utilise son organe spécial, la [[fossette loreale]], pour détecter la chaleur de ses proies à distance, une caractéristique qui pourrait bien faire l'objet d'une question lors d'un quiz télévisé.
+Un fait étonnant est que le crotale utilise son organe spécial, la fossette loreale, pour détecter la chaleur de ses proies à distance, une caractéristique qui pourrait bien faire l'objet d'une question lors d'un quiz télévisé.

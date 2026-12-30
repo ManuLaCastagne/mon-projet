@@ -26,7 +26,7 @@ revue_claude: 2026-12-28
 
 Quel est le nom des [[Chevaux|chevaux]] présents dans le [[Nevada]] qui ont été protégés par le [[Wild Free-Roaming Horses and Burros Act]] instauré en [[1971]] aux États-Unis ?
 
-Comment appelle-t-on les [[Chevaux|chevaux]] qui descendent des montures introduites dans le [[Mexique]] du [[XVIe siècle]] par les [[conquistadors]] et qui vivent aujourd'hui encore en liberté ? <!-- score: 5 -->
+Comment appelle-t-on les [[Chevaux|chevaux]] qui descendent des montures introduites dans le [[Mexique]] du [[XVIe siècle]] par les conquistadors et qui vivent aujourd'hui encore en liberté ? <!-- score: 5 -->
 
 ###### Description
 

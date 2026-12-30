@@ -37,13 +37,13 @@ revue_claude: 2026-12-27
 
 Quelle nécropole antique égyptienne abrite la [[pyramide de Djoser]], considérée comme la plus ancienne pyramide à degrés, construite vers [[2650 avant J.-C.]] ?
 
-Dans quelle localité se trouve la célèbre [[pyramide à degrés]], œuvre majeure de l'architecte [[Imhotep]] ?
+Dans quelle localité se trouve la célèbre pyramide à degrés, œuvre majeure de l'architecte [[Imhotep]] ?
 
 Quel site archéologique, situé à environ 30 km au sud du [[Caire]], a été classé au [[patrimoine mondial de l'UNESCO]] en 1979 en raison de ses nombreux monuments exceptionnels ?
 
 ###### Description
 
-La nécropole de [[Saqqarah]], située en [[Géographie/Égypte]] à environ 30 kilomètres au sud du [[Caire]], est un vaste complexe funéraire renommé pour sa richesse historique et culturelle. 
+La nécropole de [[Saqqarah]], située en [[Égypte]] à environ 30 kilomètres au sud du [[Caire]], est un vaste complexe funéraire renommé pour sa richesse historique et culturelle. 
 
 Elle abrite la célèbre pyramide à degrés de [[Djoser]], construite par l'architecte [[Imhotep]] vers 2650 av. J.-C., qui est considérée comme la plus ancienne structure monumentale en pierre taillée au monde. 
 

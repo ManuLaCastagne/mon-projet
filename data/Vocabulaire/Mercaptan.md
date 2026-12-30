@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel composé chimique, connu pour son odeur nauséabonde, est souvent ajouté au [[gaz naturel]] pour détecter les fuites ?
+Quel composé chimique, connu pour son odeur nauséabonde, est souvent ajouté au gaz naturel pour détecter les fuites ?
 
 ###### Description
 

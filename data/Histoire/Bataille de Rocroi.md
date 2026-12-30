@@ -28,7 +28,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel événement militaire de [[1643]], marquant une victoire décisive pour les [[armées françaises]] commandées par le duc d'[[Enghien]] contre les [[Espagnols]] pendant la [[Guerre de Trente Ans]], est considéré comme un tournant dans l'équilibre des puissances européennes ?
+Quel événement militaire de [[1643]], marquant une victoire décisive pour les armées françaises commandées par le duc d'[[Enghien]] contre les [[Espagnols]] pendant la [[Guerre de Trente Ans]], est considéré comme un tournant dans l'équilibre des puissances européennes ?
 
 Quelle bataille du 19 mai 1643 voit l'armée du [[duc d'Enghien]] vaincre l'armée des Flandres de [[Francisco de Melo]], cinq jours après la mort de [[Louis XIII]] ?
 
@@ -36,7 +36,7 @@ Quelle bataille de la [[guerre de Trente Ans]], livrée dans les Ardennes en mai
 
 ###### Description
 
-La [[Bataille de Rocroi]], qui s'est déroulée le 19 mai 1643, fut un tournant décisif dans la [[Guerre de Trente Ans]] et est souvent considérée comme marquant la fin de la suprématie des [[tercios]] espagnols. 
+La [[Bataille de Rocroi]], qui s'est déroulée le 19 mai 1643, fut un tournant décisif dans la [[Guerre de Trente Ans]] et est souvent considérée comme marquant la fin de la suprématie des tercios espagnols. 
 
 Le commandement des forces françaises était assuré par le jeune [[Louis II de Bourbon]], plus connu sous le nom de [[Grand Condé]], qui avait à peine 22 ans à l'époque, lui permettant de s'illustrer comme l'un des grands stratèges militaires de son temps. 
 

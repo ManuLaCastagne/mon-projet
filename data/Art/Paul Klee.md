@@ -39,7 +39,7 @@ revue_claude: 2026-12-10
 
 ###### Questions
 
-Quel artiste, né en 1879 à [[Münchenbuchsee]] en [[Suisse]], est connu pour son approche unique combinant l'art moderne et des éléments du [[surréalisme]] et du [[cubisme]]?
+Quel artiste, né en 1879 à [[Münchenbuchsee]] en [[Suisse]], est connu pour son approche unique combinant l'art moderne et des éléments du [[surréalisme]] et du cubisme?
 
 Qui, en 1920, a rejoint le corps enseignant du célèbre [[Bauhaus]] et a influencé plusieurs générations d'artistes à travers ses enseignements novateurs ?
 

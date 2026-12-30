@@ -30,13 +30,13 @@ revue_claude: 2026-12-11
 
 Quel était le titre utilisé dans l'[[Empire ottoman]] pour désigner un haut fonctionnaire, équivalent parfois à un ministre, particulièrement influent entre le [[XVIe]] et le [[XIXe siècle]] ?
 
-Par quel terme d'origine arabe les historiens désignent-ils, de façon anachronique, le tjaty, second personnage de l'[[Égypte antique]] après le [[pharaon]] ?
+Par quel terme d'origine arabe les historiens désignent-ils, de façon anachronique, le tjaty, second personnage de l'[[Égypte antique]] après le pharaon ?
 
-Quel nom était donné, dans les empires du monde islamique médiéval, aux fonctionnaires qui conseillaient le [[calife]], tout en ayant une autorité administrative majeure, notamment sous le règne des [[Abbassides]] au [[VIIIe siècle]] ?
+Quel nom était donné, dans les empires du monde islamique médiéval, aux fonctionnaires qui conseillaient le calife, tout en ayant une autorité administrative majeure, notamment sous le règne des [[Abbassides]] au [[VIIIe siècle]] ?
 
 ###### Description
 
-Le [[Vizir]] était un haut fonctionnaire dans la bureaucratie des [[pharaons]] de l'[[Égypte antique]], jouant un rôle clé dans l'administration du royaume et la gestion des ressources. 
+Le [[Vizir]] était un haut fonctionnaire dans la bureaucratie des pharaons de l'[[Égypte antique]], jouant un rôle clé dans l'administration du royaume et la gestion des ressources. 
 
 Bien que le titre de vizir soit principalement associé à l'Égypte ancienne, il a été adopté dans d'autres cultures, comme dans l'Empire [[Ottoman]], où le Grand Vizir était le premier ministre de l'État. 
 

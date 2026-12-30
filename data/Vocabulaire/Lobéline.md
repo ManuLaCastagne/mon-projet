@@ -28,7 +28,7 @@ Quel alcaloïde est présent à la fois dans le tabac indien et dans le tabac du
 
 Quel alcaloïde pyridinique, à l'index thérapeutique étroit, peut provoquer accélération respiratoire, tremblements et convulsions ?
 
-Quel alcaloïde agit comme ligand du VMAT2 et stimule modérément la libération de [[dopamine]] ?
+Quel alcaloïde agit comme ligand du VMAT2 et stimule modérément la libération de dopamine ?
 
 ###### Description
 

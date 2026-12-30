@@ -30,7 +30,7 @@ Quelle reine d'Égypte de la dynastie lagide, née vers 69 av. J.-C. à [[Alexan
 
 Quelle figure historique a eu une célèbre relation avec [[Jules César]] et plus tard avec [[Marc Antoine]], influençant le cours de l'histoire romaine avant de se suicider en [[-30 avant J.-C.]] ?
 
-Quel personnage emblématique de l'Égypte antique a été le dernier pharaon de la dynastie [[ptolémaïque]], marquant la fin de l'indépendance égyptienne ?
+Quel personnage emblématique de l'Égypte antique a été le dernier pharaon de la dynastie ptolémaïque, marquant la fin de l'indépendance égyptienne ?
 
 ###### Description
 

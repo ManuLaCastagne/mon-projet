@@ -29,7 +29,7 @@ Quel événement sportif a eu lieu pour la première fois au VIIIe siècle avant
 
 Dans quelle compétition inspirée par les légendaires jeux organisés en [[776 av. J.-C.]] à [[Olympie]], les dieux grecs se disputaient-ils les faveurs des mortels?
 
-Dans quelle manifestation un [[berger]] a-t-il remporté un marathon en 1896 ?
+Dans quelle manifestation un berger a-t-il remporté un marathon en 1896 ?
 
 Quelle célébration a inspiré [[Pierre de Coubertin]] à recréer un événement moderne en 1894, sur la base des récits mythologiques de [[Pindare]] et d'autres auteurs grecs anciens?
 

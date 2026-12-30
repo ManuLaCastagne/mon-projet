@@ -34,7 +34,7 @@ En 1975, quelle femme politique française, alors ministre de la Santé publique
 
 Elle a été la première présidente du [[Parlement européen]] après les élections parlementaires directes de [[1979]], qui est-ce ?
 
-Elle a été la ministre de la [[Santé]] française à l'origine de la loi de [[1975]] légalisant l'[[interruption volontaire de grossesse]], qui est-ce ?
+Elle a été la ministre de la [[Santé]] française à l'origine de la loi de [[1975]] légalisant l'interruption volontaire de grossesse, qui est-ce ?
 
 Elle a été élue à l'[[Académie française]] en [[2008]], devenant ainsi la sixième femme membre sous le fauteuil numéro 13, qui est-ce ?
 

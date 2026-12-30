@@ -46,10 +46,10 @@ Quel [[Président des États-Unis|président des États-Unis]] envoie l'[[expéd
 
 ###### Description
 
-[[Histoire/Thomas Jefferson]] fut le troisième président des [[États-Unis]], en fonction de 1801 à 1809, après avoir été le principal auteur de la [[Déclaration d'indépendance]] en 1776. 
+[[Thomas Jefferson]] fut le troisième président des [[États-Unis]], en fonction de 1801 à 1809, après avoir été le principal auteur de la [[Déclaration d'indépendance]] en 1776. 
 
 Connu pour ses talents variés, il était aussi architecte et a dessiné les plans de sa demeure, [[Monticello]], en Virginie. 
 
-Un fait étonnant sur [[Histoire/Thomas Jefferson]] est qu'il possédait une vaste bibliothèque comptant près de 6 500 livres, qu'il vendit en 1815 pour reconstruire la [[Bibliothèque du Congrès]], rendant celle-ci la plus grande bibliothèque du monde à l'époque. 
+Un fait étonnant sur [[Thomas Jefferson]] est qu'il possédait une vaste bibliothèque comptant près de 6 500 livres, qu'il vendit en 1815 pour reconstruire la [[Bibliothèque du Congrès]], rendant celle-ci la plus grande bibliothèque du monde à l'époque. 
 
 Bien que fervent défenseur des droits des hommes, [[Jefferson]] possédait plus de 600 esclaves et n'a pas libéré la plupart d'entre eux, suscitant une complexité dans l'évaluation de son héritage.

@@ -31,7 +31,7 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Dans quelle place française [[Jeanne d'Arc]] fut-elle brûlée vive le [[30 mai 1431]] ?
+Dans quelle place française [[Jeanne d'Arc]] fut-elle brûlée vive le 30 mai [[1431]] ?
 
 Quel lieu historique de [[Rouen]] est connu pour être le site de l'exécution de la célèbre héroïne française du [[XVe siècle]] ?
 

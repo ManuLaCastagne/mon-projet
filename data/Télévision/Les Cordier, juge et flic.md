@@ -41,6 +41,6 @@ Quelle série créée par Alain Page compte 61 épisodes d'environ 90 minutes, d
 
 La série met en scène [[Pierre Mondy]] dans le rôle du juge [[Cordier]], accompagné de son fils policier, interprété par [[Bruno Madinier]], et de sa fille journaliste, incarnée par [[Charlotte Valandrey]]. 
 
-Un fait étonnant concernant la série est qu'elle fait partie des programmes dramatiques de TF1 ayant atteint les records d'audience de la chaîne dans les années 1990, recueillant parfois plus de [[10 millions de téléspectateurs]]. 
+Un fait étonnant concernant la série est qu'elle fait partie des programmes dramatiques de TF1 ayant atteint les records d'audience de la chaîne dans les années 1990, recueillant parfois plus de 10 millions de téléspectateurs. 
 
 Elle a eu un tel impact qu'elle a non seulement consolidé la popularité de ses acteurs principaux, mais a également conduit à la création d'une suite intitulée [[Commissaire Cordier]] en [[2005]].

@@ -23,7 +23,7 @@ revue_claude: 2026-12-13
 
 Quel roi de [[Salamine]], frère de [[Pélée]], est le fils d'[[Éaque]] et d'Endéis ?
 
-Quel personnage de la [[mythologie grecque]] a donné son nom à une [[cariatide]] masculine ? <!-- score: 3 -->
+Quel personnage de la [[mythologie grecque]] a donné son nom à une cariatide masculine ? <!-- score: 3 -->
 
 Qui est le père des héros [[Ajax]] et [[Teucer]], et est connu pour avoir participé à la quête de la [[Toison d’Or]] avec [[Jason]] ?
 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-26
 
 Quels [[Jeux olympiques d'hiver]], disputés en Russie, sont déclarés ouverts par [[Vladimir Poutine]] ?
 
-À quels [[Jeux olympiques d'hiver]] le [[slopestyle]] fait-il son apparition, en ski comme en snowboard ?
+À quels [[Jeux olympiques d'hiver]] le slopestyle fait-il son apparition, en ski comme en snowboard ?
 
 ###### Description
 

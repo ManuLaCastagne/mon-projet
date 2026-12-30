@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est l'insecte souvent confondu avec la [[mouche domestique]] mais qui est en réalité un parasite hématophage ?
+Quel est l'insecte souvent confondu avec la mouche domestique mais qui est en réalité un parasite hématophage ?
 
 Quel insecte peut être vecteur de maladies pour le bétail en raison de ses piqûres fréquentes ?
 

@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quelle est la condition qui désigne le [[mal de mer]] éprouvé par [[les marins]] et les passagers pendant une croisière ?
+Quelle est la condition qui désigne le mal de mer éprouvé par les marins et les passagers pendant une croisière ?
 
-Comment appelle-t-on le phénomène qui touche fréquemment ceux qui naviguent en haute mer et qui peut être décrit comme un trouble dérivé du [[mal des transports]] ?
+Comment appelle-t-on le phénomène qui touche fréquemment ceux qui naviguent en haute mer et qui peut être décrit comme un trouble dérivé du mal des transports ?
 
-Quel terme médical est utilisé pour évoquer l'intense sensation de malaise ressentie lors d'une traversée en mer, souvent mentionnée dans les récits de [[voyage en bateau]] ?
+Quel terme médical est utilisé pour évoquer l'intense sensation de malaise ressentie lors d'une traversée en mer, souvent mentionnée dans les récits de voyage en bateau ?
 
 ###### Description
 

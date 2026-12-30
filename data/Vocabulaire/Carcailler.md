@@ -22,7 +22,7 @@ indice_6 :
 
 Quel verbe signifie pousser son cri en parlant de la [[caille]] ?
 
-Quel terme désigne en [[argot lyonnais]] l'acte de vibrer d'excitation au cours d'un événement, planifier ses rêves ou futures réussites ?
+Quel terme désigne en argot lyonnais l'acte de vibrer d'excitation au cours d'un événement, planifier ses rêves ou futures réussites ?
 
 Quel verbe utilisé dans le parler de [[Lyon]] fait référence à une grande passion ou effervescence pour un projet ou une idée ?
 

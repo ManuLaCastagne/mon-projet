@@ -34,7 +34,7 @@ revue_claude: 2026-12-28
 
 ###### Questions
 
-Quel philosophe grec [[Diogène Laërce]] présente-t-il comme l'inventeur du canon [[monocorde]], qui montre que la hauteur du son dépend de la longueur de la corde ?
+Quel philosophe grec [[Diogène Laërce]] présente-t-il comme l'inventeur du canon monocorde, qui montre que la hauteur du son dépend de la longueur de la corde ?
 
 Quel savant né à [[Samos]] vers 580 av. J.-C. fonde à [[Crotone]], en Italie du Sud, une communauté philosophique ?
 

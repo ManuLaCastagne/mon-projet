@@ -28,7 +28,7 @@ revue_claude: 2026-12-25
 
 Quel bombardier donne son titre à une chanson du groupe [[Orchestral Manoeuvres in the Dark]] sortie en 1980 ?
 
-Quel est le nom du [[bombardier]] américain qui a largué la première [[bombe atomique]] sur [[Hiroshima]] le 6 août [[1945]] ?
+Quel est le nom du [[bombardier]] américain qui a largué la première bombe atomique sur [[Hiroshima]] le 6 août [[1945]] ?
 
 Quel Boeing B-29 Superfortress est baptisé par son pilote, [[Paul Tibbets]], en l'honneur de sa mère ?
 

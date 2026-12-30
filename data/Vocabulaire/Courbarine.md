@@ -23,10 +23,10 @@ revue_claude: 2026-12-27
 
 ###### Description
 
-La *courbarine* est un terme désignant un ancien remède fabriqué à partir d'écorce de [[curaçao]] ou de [[cinchona]], arbres connus pour leur forte concentration en quinine. 
+La *courbarine* est un terme désignant un ancien remède fabriqué à partir d'écorce de [[curaçao]] ou de cinchona, arbres connus pour leur forte concentration en quinine. 
 
 Elle a été popularisée au XVIIIe siècle par le médecin écossais [[William Cullen]], qui recommandait son usage pour traiter la fièvre et les syndromes similaires au paludisme. 
 
-À cette époque, des explorateurs comme [[Alexander von Humboldt]] ont documenté l'utilisation de l'écorce de [[quinquina]] par les peuples indigènes d'Amérique du Sud. 
+À cette époque, des explorateurs comme [[Alexander von Humboldt]] ont documenté l'utilisation de l'écorce de quinquina par les peuples indigènes d'Amérique du Sud. 
 
 La courbarine a malheureusement perdu de son importance au profit de traitements modernes, mais elle reste un exemple fascinant de l'évolution de la médecine à travers les siècles.

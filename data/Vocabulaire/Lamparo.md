@@ -24,7 +24,7 @@ revue_claude: 2026-12-27
 
 Quel est le nom de la lampe utilisée traditionnellement pour attirer les [[poissons]] durant la pêche nocturne en [[Méditerranée]] ?
 
-Comment s'appelle le type d'éclairage souvent associé aux pratiques de pêche depuis des [[bateaux]] dans les régions méditerranéennes ?
+Comment s'appelle le type d'éclairage souvent associé aux pratiques de pêche depuis des bateaux dans les régions méditerranéennes ?
 
 ###### Description
 

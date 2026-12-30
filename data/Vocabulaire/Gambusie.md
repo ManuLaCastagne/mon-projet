@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom du poisson qui a été introduit dans de nombreux pays pour lutter biologiquement contre les moustiques, notamment ceux vecteurs de la [[dengue]] et du [[paludisme]] ?
+Quel est le nom du poisson qui a été introduit dans de nombreux pays pour lutter biologiquement contre les moustiques, notamment ceux vecteurs de la dengue et du paludisme ?
 
 Quel petit poisson vivant en eaux douces et saumâtres, originaire du [[sud des États-Unis]] et du [[nord du Mexique]], est connu pour sa capacité à se reproduire rapidement et à vivre dans des milieux pollués ?
 

@@ -31,7 +31,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Dans quelle bataille, survenue en [[778]], le célèbre [[chevalier]] [[Roland]] a-t-il trouvé la mort en protégeant l'arrière-garde de [[Charlemagne]] contre les [[Basques]] ?
+Dans quelle bataille, survenue en [[778]], le célèbre chevalier [[Roland]] a-t-il trouvé la mort en protégeant l'arrière-garde de [[Charlemagne]] contre les [[Basques]] ?
 
 Quelle embuscade, tendue par les [[Vascons]] le 15 août 778, détruit l'arrière-garde de l'armée de [[Charlemagne]] revenant de [[Pampelune]] ?
 

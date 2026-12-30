@@ -30,7 +30,7 @@ revue_claude: 2026-12-25
 
 Dans quelle localité française située dans la région de [[Lorraine]] est née [[Jeanne d'Arc]] en [[1412]] ? <!-- score: 6 -->
 
-Dans quel village des [[Vosges]] peut-on visiter la maison natale de [[Jeanne d'Arc]], classée [[monument historique]] en [[1840]] ?
+Dans quel village des [[Vosges]] peut-on visiter la maison natale de [[Jeanne d'Arc]], classée monument historique en [[1840]] ?
 
 ###### Description
 

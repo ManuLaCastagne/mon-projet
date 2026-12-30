@@ -24,7 +24,7 @@ Quel tissu est obtenu par la régénération de fibres de [[cellulose]] et est s
 
 Quel matériau textile souple et résistant est décrit comme une alternative durable au [[coton]] dans l'industrie de la mode ?
 
-Comment appelle-t-on la fibre synthétique qui imite la [[soie]] et est issue de la transformation chimique de la [[pâte de bois]] ?
+Comment appelle-t-on la fibre synthétique qui imite la soie et est issue de la transformation chimique de la pâte de bois ?
 
 ###### Description
 

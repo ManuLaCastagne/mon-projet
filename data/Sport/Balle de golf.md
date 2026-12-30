@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 Quel objet a été laissé sur la [[Lune]] par l'astronaute [[Alan Shepard]] lors de la mission [[Apollo 14]] en 1971 ?
 
-Quel objet a un design comportant généralement 336 alvéoles, rendant sa forme aérodynamique et optimisant sa trajectoire dans le jeu de [[golf]] ?
+Quel objet a un design comportant généralement 336 alvéoles, rendant sa forme aérodynamique et optimisant sa trajectoire dans le jeu de golf ?
 
 Quel objet sportif ne doit pas peser plus de 45,93 grammes selon une annexe des règles de son sport ?
 

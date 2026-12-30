@@ -45,7 +45,7 @@ Dans quel roman de Gide Lafcadio, voulant commettre « un crime sans motif », f
 
 [[Les Caves du Vatican]] est un roman publié en 1914 par l'illustre écrivain [[André Gide]], lauréat du prix [[Nobel de littérature]] en 1947. 
 
-Ce livre est particulièrement audacieux pour son époque, car il introduit le concept de « [[faux-vrai]] », une idée novatrice à l'époque qui remet en question la ligne entre la vérité et la tromperie dans la narration.
+Ce livre est particulièrement audacieux pour son époque, car il introduit le concept de « faux-vrai », une idée novatrice à l'époque qui remet en question la ligne entre la vérité et la tromperie dans la narration.
 
 L'un des faits les plus étonnants concernant ce roman est qu'il comprend la première apparition littéraire du personnage d'[[Anthime Armand-Dubois]], un épiscopiste boiteux supposé guéri miraculeusement, un détail souvent négligé mais qui a fait l’objet de débats parmi les critiques littéraires.
 

@@ -29,7 +29,7 @@ culture_g_justification: "Distinction mathématique prestigieuse et liée à Per
 
 Quel prix prestigieux a été attribué pour la première fois en [[1936]] pour des réalisations exceptionnelles en sciences mathématiques ? <!-- score: 4 -->
 
-Quelle distinction considérée comme l'équivalent du [[prix Nobel]] pour les mathématiques est décernée tous les quatre ans à des mathématiciens de moins de [[40 ans]] ?
+Quelle distinction considérée comme l'équivalent du [[prix Nobel]] pour les mathématiques est décernée tous les quatre ans à des mathématiciens de moins de 40 ans ?
 
 Quel honneur reconnu dans le domaine des mathématiques a été refusé par le mathématicien [[Grigori Perelman]] en [[2006]] ?
 

@@ -23,11 +23,11 @@ revue_claude: 2026-12-27
 
 Quel type de fruit est communément associé à la famille des [[Cucurbitacées]] et comprend des exemples comme les melons et les pastèques ?
 
-Comment appelle-t-on le type de fruit charnu qui se développe à partir d'un ovaire inférieur et qui est typique des plantes comme les [[courges]], les [[concombres]] et les [[melons]] ?
+Comment appelle-t-on le type de fruit charnu qui se développe à partir d'un ovaire inférieur et qui est typique des plantes comme les courges, les concombres et les melons ?
 
 ###### Description
 
-Le terme "péponide" désigne un type de fruit caractéristique des plantes de la famille des [[Cucurbitacées]], à laquelle appartiennent des espèces comme le [[concombre]], la [[courge]], le [[melon]] et la [[pastèque]]. 
+Le terme "péponide" désigne un type de fruit caractéristique des plantes de la famille des [[Cucurbitacées]], à laquelle appartiennent des espèces comme le [[concombre]], la courge, le melon et la pastèque. 
 
 La particularité des péponides réside dans leur texture externe coriace et leur intérieur charnu et aqueux, faisant de ces fruits un choix populaire pour les salades et les plats estivaux. 
 

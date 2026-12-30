@@ -37,7 +37,7 @@ revue_claude: 2026-12-10
 
 Quelle pièce d'[[Eugène Ionesco]], créée en 1950, met en scène les Smith et les Martin ?
 
-Quelle pièce, emblème du [[théâtre de l'absurde]], est créée le 11 mai 1950 au théâtre des Noctambules, dans une mise en scène de Nicolas Bataille ?
+Quelle pièce, emblème du théâtre de l'absurde, est créée le 11 mai 1950 au théâtre des Noctambules, dans une mise en scène de Nicolas Bataille ?
 
 Quelle pièce d'[[Eugène Ionesco]] est inspirée par la méthode d'apprentissage « L'anglais sans peine » ?
 

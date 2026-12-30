@@ -30,7 +30,7 @@ revue_claude: 2026-12-25
 
 Quel événement historique s'est produit le 21 juin [[1943]] à [[Caluire-et-Cuire]] durant la [[Seconde Guerre mondiale]] ?
 
-Quelle opération orchestrée par [[Klaus Barbie]], chef de la [[Gestapo]] à [[Lyon]], a conduit à un coup majeur contre la [[résistance française]] en [[1943]] ?
+Quelle opération orchestrée par [[Klaus Barbie]], chef de la [[Gestapo]] à [[Lyon]], a conduit à un coup majeur contre la résistance française en [[1943]] ?
 
 ###### Description
 

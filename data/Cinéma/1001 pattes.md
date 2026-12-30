@@ -32,7 +32,7 @@ revue_claude: 2026-12-16
 
 Quel film d'animation de [[Pixar]] sorti en 1998 suit la fourmi Tilt, partie chercher de l'aide contre une bande de sauterelles ?
 
-Quel film a été le deuxième long-métrage d'animation entièrement réalisé en [[images de synthèse]] par [[Pixar Animation Studios]] après [[Toy Story]] paru en 1995 ?
+Quel film a été le deuxième long-métrage d'animation entièrement réalisé en images de synthèse par [[Pixar Animation Studios]] après [[Toy Story]] paru en 1995 ?
 
 ###### Description
 

@@ -1,4 +1,4 @@
 ###### Questions 
 
-Quelle [[pierre verte]] peut être qualifiée de "[[cipolin]]" ?
+Quelle pierre verte peut être qualifiée de "cipolin" ?
 

@@ -31,11 +31,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-En 2010, quelle athlète française spécialiste du [[lancer du marteau]] remporte la médaille de bronze aux [[Championnats d'Europe d'athlétisme]] ?
+En 2010, quelle athlète française spécialiste du lancer du marteau remporte la médaille de bronze aux [[Championnats d'Europe d'athlétisme]] ?
 
 Quelle lanceuse de marteau française a récupéré en 2017 la médaille de bronze des [[Jeux Olympiques|Jeux olympiques]] de [[Pékin 2008]] ?
 
-En 2003, qui a établi un record français avec un lancer de 72,92 mètres dans la discipline du [[lancer du marteau]] ?
+En 2003, qui a établi un record français avec un lancer de 72,92 mètres dans la discipline du lancer du marteau ?
 
 ###### Description
 

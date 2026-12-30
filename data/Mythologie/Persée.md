@@ -38,6 +38,6 @@ Quel fils de [[Danaé]] et de [[Zeus]], devenu roi de [[Tirynthe]], fonda [[Myc�
 
 Fils de [[Zeus]] et de [[Danaé]], il fut équipé par des dieux bienveillants : [[Hermès]] lui offrit des sandales ailées, et [[Athéna]] lui prêta un bouclier réfléchissant. 
 
-Un fait étonnant est que [[Persée]] a utilisé la tête de [[Méduse]] non seulement pour accomplir ses exploits héroïques, mais aussi pour transformer en pierre le titan [[Mythologie/Atlas]], un aspect peu mentionné dans les récits courants. 
+Un fait étonnant est que [[Persée]] a utilisé la tête de [[Méduse]] non seulement pour accomplir ses exploits héroïques, mais aussi pour transformer en pierre le titan [[Atlas]], un aspect peu mentionné dans les récits courants. 
 
 Dans la continuité de son étonnant parcours, il fonda la ville de [[Mycènes]], qui deviendra l'une des cités-États les plus puissantes de la Grèce antique avant l'an 1200 avant J.-C.

@@ -39,7 +39,7 @@ Dans quelle émission politique, présentée initialement par [[François-Henri 
 
 ###### Description
 
-[[L'Heure de vérité]] est une émission politique emblématique de [[la télévision française]], diffusée sur [[Antenne 2]] de 1982 à 1995. 
+[[L'Heure de vérité]] est une émission politique emblématique de la télévision française, diffusée sur [[Antenne 2]] de 1982 à 1995. 
 
 Connu pour ses entretiens approfondis, ce programme a marqué l'histoire télévisuelle en recevant de nombreuses personnalités politiques, dont le célèbre interview de [[François Mitterrand]] face à [[Jean-Marie Le Pen]] en 1984. 
 

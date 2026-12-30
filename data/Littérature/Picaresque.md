@@ -42,6 +42,6 @@ La littérature picaresque est un genre littéraire apparu en [[Espagne]] au cou
 
 Ce genre a influencé de nombreuses œuvres à travers l'[[Europe]], y compris ''[[The Life and Opinions of Tristram Shandy, Gentleman]]'' de [[Laurence Sterne]] en 1759, démontrant une large portée géographique et culturelle. 
 
-Fait étonnant, le terme "picaresque" dérive du mot [[picaro]], signifiant vagabond ou fripon en espagnol, et la structure narrative de ces récits a inspiré même des œuvres modernes considérées comme des classiques, comme [[Les Aventures de Huckleberry Finn]] de [[Mark Twain]] en 1884.
+Fait étonnant, le terme "picaresque" dérive du mot picaro, signifiant vagabond ou fripon en espagnol, et la structure narrative de ces récits a inspiré même des œuvres modernes considérées comme des classiques, comme [[Les Aventures de Huckleberry Finn]] de [[Mark Twain]] en 1884.
 
 Un record à noter est que la première traduction anglaise de ''[[Lazarillo de Tormes]]'' a été publiée dès 1576, une vitesse remarquable pour l'époque qui témoigne de son impact immédiat et international.

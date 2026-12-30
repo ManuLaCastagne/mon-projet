@@ -27,7 +27,7 @@ Quel adjectif désigne ce qui est relatif à la [[Carélie]], une région histor
 
 Le terme "Carélien" se réfère principalement à tout ce qui est lié à la [[Carélie]], une région géographique et culturelle située entre la [[Finlande]] et la [[Russie]]. 
 
-Historiquement, la Carélie a été un point de rencontre et de conflit entre plusieurs puissances, ce qui a contribué à la richesse culturelle de cette région, où l'on parle le carélien, une langue finno-ougrienne proche du [[finnois]]. 
+Historiquement, la Carélie a été un point de rencontre et de conflit entre plusieurs puissances, ce qui a contribué à la richesse culturelle de cette région, où l'on parle le carélien, une langue finno-ougrienne proche du finnois. 
 
 Un fait intéressant est que le carélien a inspiré plusieurs œuvres littéraires, notamment le célèbre poème épique finlandais, le [[Kalevala]], compilé par [[Elias Lönnrot]] au XIXe siècle, qui puise largement dans les mythes et chansons traditionnels caréliens. 
 

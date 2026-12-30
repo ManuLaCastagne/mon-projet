@@ -7,5 +7,5 @@ culture_g_justification: "Terme culinaire russe très spécialisé, rarement dem
 ---
 ###### Questions 
 
-Par quel mot russe désigne-t-on le gros [[cornichon]] au vinaigre doux, préparé avec de l'aneth et d'autres aromates?
+Par quel mot russe désigne-t-on le gros cornichon au vinaigre doux, préparé avec de l'aneth et d'autres aromates?
 

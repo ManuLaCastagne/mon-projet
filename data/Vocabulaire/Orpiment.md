@@ -24,7 +24,7 @@ Quel minéral jaune vif, contenant du trioxyde d'arsenic, était autrefois utili
 
 Quel minéral toxique, quasi abandonné en peinture en raison de sa dangerosité, partage son nom avec l'expression latine "auripigmentum" ?
 
-Quel composé naturellement présent dans [[volcans]] et [[sources chaudes]] se décompose pour libérer des vapeurs d'arsenic ?
+Quel composé naturellement présent dans volcans et sources chaudes se décompose pour libérer des vapeurs d'arsenic ?
 
 ###### Description
 

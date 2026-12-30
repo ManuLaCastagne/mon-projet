@@ -37,7 +37,7 @@ Quel meneur, né à [[Lansing (Michigan)|Lansing]] en 1959, est choisi en premi�
 
 Quel célèbre athlète a été nommé au [[NBA All-Star Game MVP]] deux fois, en [[1990]] et [[1992]], malgré avoir pris sa retraite entre ces deux événements ?
 
-Quel joueur emblématique des [[Lakers]] a révélé publiquement en [[1991]] être atteint du virus de l'[[immunodéficience humaine]] ([[VIH]]), provoquant une prise de conscience mondiale sur le [[SIDA]] et le [[VIH]] ?
+Quel joueur emblématique des [[Lakers]] a révélé publiquement en [[1991]] être atteint du virus de l'immunodéficience humaine ([[VIH]]), provoquant une prise de conscience mondiale sur le [[SIDA]] et le [[VIH]] ?
 
 ###### Description
 

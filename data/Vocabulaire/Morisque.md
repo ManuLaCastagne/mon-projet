@@ -24,7 +24,7 @@ Quel est le nom donné aux [[musulmans d'Espagne]] qui ont été convertis de fo
 
 Quel terme désigne les [[musulmans d'Espagne]] expulsés lors de l'expulsion de 1609 sous le règne de [[Philippe III d'Espagne]] ?
 
-Comment appelle-t-on les [[musulmans]] qui ont continué à pratiquer leur religion en secret après avoir été convertis au christianisme en [[Espagne]] ?
+Comment appelle-t-on les musulmans qui ont continué à pratiquer leur religion en secret après avoir été convertis au christianisme en [[Espagne]] ?
 
 ###### Description
 

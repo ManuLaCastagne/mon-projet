@@ -34,7 +34,7 @@ revue_claude: 2026-12-10
 
 ###### Questions
 
-Quel présentateur français a ouvert le [[journal télévisé]] de [[TF1]] en 1976 avec la célèbre phrase 'La France a peur' après une affaire criminelle retentissante ?
+Quel présentateur français a ouvert le journal télévisé de [[TF1]] en 1976 avec la célèbre phrase 'La France a peur' après une affaire criminelle retentissante ?
 
 Quel présentateur du journal de TF1, né en 1933 à Thiers-sur-Thève, meurt à Saint-Malo en 2010 ?
 

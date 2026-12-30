@@ -29,7 +29,7 @@ Quel terme est souvent utilisé pour exprimer la nostalgie ressentie par les [[P
 
 ###### Description
 
-Le terme "Saudade", souvent considéré comme intraduisible et originaire du [[Portugal]], exprime un sentiment profond de mélancolie et de nostalgie, couramment associé à la [[culture portugaise]] et brésilienne. 
+Le terme "Saudade", souvent considéré comme intraduisible et originaire du [[Portugal]], exprime un sentiment profond de mélancolie et de nostalgie, couramment associé à la culture portugaise et brésilienne. 
 
 Ce mot est une composante clé du [[fado]], un genre musical portugais qui tire sa puissance émotionnelle de cette sensation unique d'absence et de désir inassouvi. 
 

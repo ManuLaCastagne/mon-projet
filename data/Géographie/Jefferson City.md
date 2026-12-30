@@ -30,7 +30,7 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Quelle est la capitale de l'État américain du [[Missouri]], nommée en l'honneur de [[Histoire/Thomas Jefferson]], troisième président des [[États-Unis]] ? 
+Quelle est la capitale de l'État américain du [[Missouri]], nommée en l'honneur de [[Thomas Jefferson]], troisième président des [[États-Unis]] ? 
 
 Quelle ville, siège du [[comté de Cole]], est dominée par un Capitole bâti sur une falaise surplombant la rivière [[Missouri]] ?
 
@@ -44,4 +44,4 @@ Souvent appelée "Jeff City", elle est située sur la rivière [[Missouri]], pr�
 
 Un fait étonnant est que [[Jefferson City]] est l'une des rares capitales d'État aux [[États-Unis]] à ne pas être desservie par une autoroute inter-États directe, ce qui en fait une curiosité géographique et une question surprenante pour un quiz. 
 
-Elle a été nommée en l'honneur de [[Histoire/Thomas Jefferson]], le troisième président des [[États-Unis]], et accueille un magnifique bâtiment du Capitole, achevé en 1917, connu pour sa rotonde impressionnante et ses sculptures artistiques.
+Elle a été nommée en l'honneur de [[Thomas Jefferson]], le troisième président des [[États-Unis]], et accueille un magnifique bâtiment du Capitole, achevé en 1917, connu pour sa rotonde impressionnante et ses sculptures artistiques.

@@ -35,7 +35,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel célèbre [[Maréchal de France]], né en [[1851]], a signé l'[[armistice]] mettant fin à la [[Première Guerre mondiale]] le 11 novembre [[1918]] dans un wagon à [[Rethondes]] ? <!-- score: 6 -->
+Quel célèbre [[Maréchal de France]], né en [[1851]], a signé l'armistice mettant fin à la [[Première Guerre mondiale]] le 11 novembre [[1918]] dans un wagon à [[Rethondes]] ? <!-- score: 6 -->
 
 Quel militaire français a été promu [[Commandant en Chef des Armées Alliées]] sur le front occidental pendant la [[Première Guerre mondiale]] en [[1918]] ? <!-- score: 6 -->
 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 Quel gaz noble a été découvert en [[1898]] par les chimistes [[William Ramsay]] et [[Morris Travers]] à partir de l'air liquide et est utilisé aujourd'hui dans les enseignes lumineuses ?
 
-Quel élément chimique, portant le numéro atomique 10, est un exemple représentatif des gaz rares et a été isolé peu après le [[krypton]] et le [[xénon]] ?
+Quel élément chimique, portant le numéro atomique 10, est un exemple représentatif des gaz rares et a été isolé peu après le krypton et le [[xénon]] ?
 
 Quel gaz est utilisé depuis les années [[1910]] pour créer des lumières vives aux couleurs vives, particulièrement populaire dans l'industrie publicitaire et artistique ?
 

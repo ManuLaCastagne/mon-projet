@@ -32,7 +32,7 @@ revue_claude: 2026-12-20
 
 Quel livre de [[Paulo Coelho]] publié en 1988 est devenu l'un des livres les plus traduits dans le monde avec plus de 80 langues ?
 
-Quel roman, publié originellement en [[portugais]], raconte le voyage initiatique d'un berger nommé [[Santiago]] cherchant un trésor au pied des [[pyramides d'Égypte]] ?
+Quel roman, publié originellement en portugais, raconte le voyage initiatique d'un berger nommé [[Santiago]] cherchant un trésor au pied des [[pyramides d'Égypte]] ?
 
 Quelle œuvre littéraire, traduite pour la première fois en France en 1994, a contribué à la notoriété mondiale de son auteur grâce à ses thèmes philosophiques et spirituels ?
 

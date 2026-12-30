@@ -28,9 +28,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel sportif, détenteur du record du monde de [[lancer du javelot]] depuis [[1996]], a lancé à une distance de 98,48 mètres ?
+Quel sportif, détenteur du record du monde de lancer du javelot depuis [[1996]], a lancé à une distance de 98,48 mètres ?
 
-Qui est le triple champion olympique au [[lancer du javelot]] ayant remporté des médailles d'or en [[1992]], [[1996]] et [[2000]] ?
+Qui est le triple champion olympique au lancer du javelot ayant remporté des médailles d'or en [[1992]], [[1996]] et [[2000]] ?
 
 Quel athlète tchèque est reconnu pour avoir été le premier à lancer le javelot au-delà de 95 mètres en [[1993]] ?
 

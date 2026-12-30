@@ -33,7 +33,7 @@ Quelle émission, sujette à plusieurs interruptions et reprises, permet de suiv
 
 ###### Description
 
-"[[Questions au gouvernement]]" est une émission politique diffusée depuis [[1981]] sur [[France 3]], offrant une tribune hebdomadaire permettant aux parlementaires d'interroger les membres du [[gouvernement français]] sur des sujets d'actualité. 
+"[[Questions au gouvernement]]" est une émission politique diffusée depuis [[1981]] sur [[France 3]], offrant une tribune hebdomadaire permettant aux parlementaires d'interroger les membres du gouvernement français sur des sujets d'actualité. 
 
 Ce programme est un élément clé de la démocratie parlementaire française, ayant lieu chaque année parlementaire, généralement le mardi et le mercredi, et donne lieu à des échanges souvent vifs et passionnés. 
 

@@ -24,7 +24,7 @@ culture_g_justification: "Le teckel est une race très reconnaissable, liée à 
 
 Quelle race de chien a été initialement développée en [[Allemagne]] au XIXe siècle pour chasser le blaireau ?
 
-Quel type de chien était la mascotte du célèbre artiste de [[pop art]] [[David Hockney]] à partir des années 1990 ?
+Quel type de chien était la mascotte du célèbre artiste de pop art [[David Hockney]] à partir des années 1990 ?
 
 Quelle race a inspiré le chien animé [[Rantanplan]] dans la bande dessinée [[Lucky Luke]] ?
 

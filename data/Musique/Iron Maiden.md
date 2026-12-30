@@ -31,7 +31,7 @@ revue_claude: 2026-12-09
 
 Quel groupe de hard britannique dont le chanteur est [[Bruce Dickinson]] porte un nom faisant référence à un instrument de torture médiéval ?
 
-Quel groupe britannique de [[heavy metal]], formé à Londres en 1975, a pour mascotte un mort-vivant nommé [[Eddie]] ?
+Quel groupe britannique de heavy metal, formé à Londres en 1975, a pour mascotte un mort-vivant nommé [[Eddie]] ?
 
 Quel groupe est fondé par le bassiste [[Steve Harris]] en décembre 1975 ?
 

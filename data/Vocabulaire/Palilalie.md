@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel phénomène linguistique, associé aux troubles tels que la [[maladie de Parkinson]] ou le [[syndrome de Gilles de la Tourette]], implique une répétition compulsive et incontrôlée de mots ou de phrases ?
 
-Comment nomme-t-on le symptôme souvent associé à l'[[aphasie]] qui se manifeste par la tendance à répéter un mot déjà prononcé de manière excessive ?
+Comment nomme-t-on le symptôme souvent associé à l'aphasie qui se manifeste par la tendance à répéter un mot déjà prononcé de manière excessive ?
 
 ###### Description
 

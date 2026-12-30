@@ -42,8 +42,8 @@ Quel complexe de Manhattan, dont l'architecte principal fut Raymond Hood, a ét�
 
 ###### Description
 
-Le [[Rockefeller Center]], un emblème de l'[[architecture]] new-yorkaise, a été construit entre [[1931]] et [[1940]] sur l'initiative de [[John D. Rockefeller Jr.]]. Situé au cœur de [[New York]], ce complexe commercial et culturel s'étend sur 89 000 mètres carrés et comprend 19 bâtiments, dont le fameux [[Radio City Music Hall]]. 
+Le [[Rockefeller Center]], un emblème de l'architecture new-yorkaise, a été construit entre [[1931]] et [[1940]] sur l'initiative de [[John D. Rockefeller Jr.]]. Situé au cœur de [[New York]], ce complexe commercial et culturel s'étend sur 89 000 mètres carrés et comprend 19 bâtiments, dont le fameux [[Radio City Music Hall]]. 
 
-Fait étonnant: bien que le [[Rockefeller Center]] soit inscrit au [[registre national des lieux historiques]] depuis [[1987]], il est surtout connu pour son immense patinoire, inaugurée en [[1936]], qui pouvait à l'époque accueillir simultanément plus de 150 patineurs. 
+Fait étonnant: bien que le [[Rockefeller Center]] soit inscrit au registre national des lieux historiques depuis [[1987]], il est surtout connu pour son immense patinoire, inaugurée en [[1936]], qui pouvait à l'époque accueillir simultanément plus de 150 patineurs. 
 
 Le centre est devenu l'un des lieux incontournables de la grande métropole américaine, notamment célèbre pour son gigantesque sapin de Noël illuminé chaque année au mois de décembre.

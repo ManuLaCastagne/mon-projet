@@ -29,7 +29,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel cycliste français a remporté le championnat du monde de [[cyclisme sur piste]] en [[sprint individuel]] en [[2015]] ?
+Quel cycliste français a remporté le championnat du monde de cyclisme sur piste en sprint individuel en [[2015]] ?
 
 Quel pistard a été champion du monde de vitesse par équipes de 2006 à 2009, puis en 2015 ?
 

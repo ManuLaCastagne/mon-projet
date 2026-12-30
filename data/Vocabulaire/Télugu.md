@@ -21,7 +21,7 @@ indice_6 :
 
 ###### Questions
 
-Quelle est la langue parlée principalement dans l'État indien de [[l'Andhra Pradesh]] ?
+Quelle est la langue parlée principalement dans l'État indien de l'[[Andhra Pradesh]] ?
 
 Quelle langue, écrite avec un alphabet du même nom, est utilisée par une communauté notable en [[Telangana]] et dans certaines régions du [[Tamil Nadu]] ?
 
@@ -29,7 +29,7 @@ Quelle langue dravidienne est l'une des langues officielles de l'[[Inde]] et pos
 
 ###### Description
 
-Le [[télugu]] est une langue dravidienne principalement parlée dans l'État d'[[Andhra Pradesh]] et dans le [[Telangana]], en [[Inde]]. C'est l'une des vingt-deux langues officielles reconnues par la Constitution indienne et elle est la troisième langue la plus parlée dans le pays après le [[hindi]] et le [[bengali]]. 
+Le [[télugu]] est une langue dravidienne principalement parlée dans l'État d'[[Andhra Pradesh]] et dans le [[Telangana]], en [[Inde]]. C'est l'une des vingt-deux langues officielles reconnues par la Constitution indienne et elle est la troisième langue la plus parlée dans le pays après le hindi et le bengali. 
 
 Le [[télugu]] a une histoire littéraire riche qui remonte à plus de mille ans, avec des œuvres notables telles que le poème épique "Mahabharata" traduit par le poète [[Nannaya]]. 
 

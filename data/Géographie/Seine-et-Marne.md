@@ -39,7 +39,7 @@ Dans quel département se trouve le [[château de Vaux-le-Vicomte]], à Maincy ?
 
 ###### Description
 
-[[Seine-et-Marne]] est un département français situé dans la région [[Île-de-France]], entouré notamment par les départements de [[Val-d'Oise]], [[Oise]], [[Aisne]], [[Géographie/Marne]], [[Aube 1]], [[Yonne]], [[Essonne]], [[Seine-Saint-Denis]], [[Val-de-Marne]] et [[Hauts-de-Seine]].  
+[[Seine-et-Marne]] est un département français situé dans la région [[Île-de-France]], entouré notamment par les départements de [[Val-d'Oise]], [[Oise]], [[Aisne]], [[Marne]], [[Aube 1]], [[Yonne]], [[Essonne]], [[Seine-Saint-Denis]], [[Val-de-Marne]] et [[Hauts-de-Seine]].  
 
 Créé en [[1790]] lors de la [[Révolution française]], ce territoire est le plus vaste de l'[[Île-de-France]], couvrant environ la moitié de la région avec ses 5 915 km².  
 

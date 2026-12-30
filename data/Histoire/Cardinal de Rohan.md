@@ -36,7 +36,7 @@ Quel personnage appartenant à une éminente famille alsacienne et ayant le titr
 
 Le [[Cardinal de Rohan]], de son nom complet [[Louis René Édouard de Rohan]], est né en [[1734]] et est issu de la prestigieuse famille aristocratique française des [[Rohan]]. 
 
-Il est surtout connu pour son implication dans l'affaire du [[collier de la reine]] en [[1785]], un scandale retentissant qui a profondément terni la réputation de la [[Reine Marie-Antoinette]]. 
+Il est surtout connu pour son implication dans l'affaire du collier de la reine en [[1785]], un scandale retentissant qui a profondément terni la réputation de la [[Reine Marie-Antoinette]]. 
 
 Fait étonnant : malgré cette affaire, il réussit à conserver son titre de cardinal et retrouva des faveurs en devenant en [[1803]] le grand aumônier de l'empereur [[Napoléon Bonaparte]], un retournement de situation inattendu pour l'époque. 
 

@@ -21,11 +21,11 @@ culture_g_justification: "Mot littéraire encore identifiable pour désigner un 
 
 ###### Questions
 
-Quel terme désigne en français une personne ou une chose qui est le modèle parfait, un [[exemple]] à imiter ?
+Quel terme désigne en français une personne ou une chose qui est le modèle parfait, un exemple à imiter ?
 
 Quel mot était autrefois utilisé pour désigner une pierre précieuse parfaite, souvent utilisée dans la poésie médiévale pour désigner le modèle idéal ?
 
-Quel terme voit ses racines étymologiques remonter au [[latin]] "paragonare", qui signifie "comparer" ?
+Quel terme voit ses racines étymologiques remonter au latin "paragonare", qui signifie "comparer" ?
 
 ###### Description
 

@@ -24,7 +24,7 @@ Quel est le terme utilisé pour désigner un cordage servant à attacher un bate
 
 Quel nom donne-t-on à ce type de cordage, souvent fabriqué à l'aide de fibres résistant à l'eau, utilisé dans la marine pour amarrer les navires ?
 
-Dans l'univers des bateaux et de la navigation, comment appelle-t-on le type de corde robuste qui est employée pour l'amarrage, et qui est indispensable sur un [[navire]] ?
+Dans l'univers des bateaux et de la navigation, comment appelle-t-on le type de corde robuste qui est employée pour l'amarrage, et qui est indispensable sur un navire ?
 
 ###### Description
 

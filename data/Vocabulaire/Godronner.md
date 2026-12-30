@@ -17,7 +17,7 @@ indice_6 :
 ---
 ###### Questions
 
-Quel est le terme utilisé en [[couture]] pour désigner la technique de plisser ou de froncer un tissu dans un but décoratif ?
+Quel est le terme utilisé en couture pour désigner la technique de plisser ou de froncer un tissu dans un but décoratif ?
 
 Quel verbe décrit l'action de former des ondulations régulières sur un tissu que l'on retrouve souvent dans les vêtements historiques ou traditionnels ?
 

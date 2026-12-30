@@ -46,6 +46,6 @@ Quelle animatrice succède en 2004 à [[Maïtena Biraben]] dans « [[Les Materne
 
 Avant de percer à la télévision, elle a débuté sa carrière dans les années 1990 en tant que mannequin et a également travaillé comme animatrice radio, notamment sur [[RTL]]. 
 
-Un fait étonnant à son sujet est qu'elle a été nommée ambassadrice d'un jour par [[l'ONU]] en 2012 pour promouvoir les droits des femmes et l'égalité des sexes, un honneur rare pour une personnalité de la télévision française. 
+Un fait étonnant à son sujet est qu'elle a été nommée ambassadrice d'un jour par l'[[ONU]] en 2012 pour promouvoir les droits des femmes et l'égalité des sexes, un honneur rare pour une personnalité de la télévision française. 
 
 Outre ses activités à l'écran, elle a publié en 2011 un livre intitulé "Une idée de la France, interview croisée", coécrit avec le politologue [[Alain Duhamel]], qui explore les attentes des Français envers leur société.

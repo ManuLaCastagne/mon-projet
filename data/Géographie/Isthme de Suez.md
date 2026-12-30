@@ -33,7 +33,7 @@ Quel est le nom de la bande de terre qui a été coupée par la construction du 
 
 ###### Description
 
-L'[[Isthme de Suez]] est une étroite bande de terre située en [[Géographie/Égypte]], qui relie l'[[Afrique]] et l'[[Asie]], séparant la mer [[Méditerranée]] de la [[Mer Rouge]].
+L'[[Isthme de Suez]] est une étroite bande de terre située en [[Égypte]], qui relie l'[[Afrique]] et l'[[Asie]], séparant la mer [[Méditerranée]] de la [[Mer Rouge]].
 
 Au centre de cet isthme se trouve le célèbre [[canal de Suez]], inauguré en 1869, qui permet de raccourcir la route maritime entre l'[[Europe]] et l'[[Asie]], réduisant ainsi le voyage d'environ 7 000 kilomètres. 
 

@@ -40,4 +40,4 @@ Elle s'est conclue par une victoire décisive de la Prusse à la bataille de [[S
 
 Fait étonnant, c'est durant cette guerre que la [[Prusse]] a utilisé l'un des premiers chemins de fer militaires de l'histoire pour déplacer rapidement ses troupes, illustrant combien l'innovation technologique pouvait influencer l'issue des conflits. 
 
-Après la guerre, la [[Prusse]] a pu établir la [[Confédération d'Allemagne du Nord]], unifiant de nombreux États allemands sous son contrôle et posant les bases de la future [[unification allemande]] en [[1871]].
+Après la guerre, la [[Prusse]] a pu établir la [[Confédération d'Allemagne du Nord]], unifiant de nombreux États allemands sous son contrôle et posant les bases de la future unification allemande en [[1871]].

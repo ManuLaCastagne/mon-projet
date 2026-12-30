@@ -30,14 +30,14 @@ Quel oiseau légendaire, associé à la résurrection, se consume par le feu tou
 
 Quel symbole de renaissance et d'immortalité, mentionné dans le texte de [[Hérodote]] au Ve siècle avant J.-C., est également associé aux cycles de la mort et de la renaissance à la fin de chaque période de 1 461 ans, correspondant au cycle solaire appelé "[[Année de Sothis]]" ?
 
-Quelle créature mythologique, décrite pour la première fois par [[Hésiode]] dans la littérature antique, est souvent associée à une longévité remarquable et à un lien avec le [[soleil]], représentant le feu purificateur et la régénération spirituelle ?
+Quelle créature mythologique, décrite pour la première fois par [[Hésiode]] dans la littérature antique, est souvent associée à une longévité remarquable et à un lien avec le soleil, représentant le feu purificateur et la régénération spirituelle ?
 
 ###### Description
 
 Dans la mythologie, le [[Phénix]] est un oiseau légendaire associé au feu et au renouveau, qui a la capacité de renaître de ses cendres après s'être consumé par les flammes. 
 
-Ce mythe trouve ses origines dans l'[[Géographie/Égypte]] ancienne, où il était connu sous le nom de [[Bennu]], et a également été repris par les [[Grecs]] et les [[Romains]].
+Ce mythe trouve ses origines dans l'[[Égypte]] ancienne, où il était connu sous le nom de [[Bennu]], et a également été repris par les [[Grecs]] et les [[Romains]].
 
-Un fait étonnant est que le cycle de vie du [[Phénix]] était parfois décrit comme durant exactement 500 ans, bien que certaines sources mentionnent également des durées allant jusqu'à 1 461 ans, une durée correspondant au grand cycle de l'[[Géographie/Égypte]] lié au calendrier sothiaque. 
+Un fait étonnant est que le cycle de vie du [[Phénix]] était parfois décrit comme durant exactement 500 ans, bien que certaines sources mentionnent également des durées allant jusqu'à 1 461 ans, une durée correspondant au grand cycle de l'[[Égypte]] lié au calendrier sothiaque. 
 
 Dans la littérature, le [[Phénix]] a souvent été utilisé par des auteurs comme [[Hérodote]] au Ve siècle av. J.-C., renforçant l'idée de renaissance et d'immortalité à travers les âges.

@@ -43,4 +43,4 @@ Il est principalement connu pour ses rôles de "méchant" dans les westerns spag
 
 Parmi ses performances les plus mémorables, on compte son rôle de [[La Brute]] dans "[[Le Bon, la Brute et le Truand]]" sorti en 1966, où il interprète la brute redoutable [[Angel Eyes]]. 
 
-Van Cleef est décédé le 16 décembre 1989 à [[Oxnard]], en [[Sport/Californie]], laissant derrière lui une carrière qui a marqué l'histoire du cinéma de western.
+Van Cleef est décédé le 16 décembre 1989 à [[Oxnard]], en [[Californie]], laissant derrière lui une carrière qui a marqué l'histoire du cinéma de western.

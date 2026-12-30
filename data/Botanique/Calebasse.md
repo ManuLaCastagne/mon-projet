@@ -7,4 +7,4 @@ revue_claude: 2026-12-28
 
 ###### Questions
 
-Quel fruit d'un arbre de [[l'Amérique]] tropicale est traditionnellement utilisé pour fabriquer le "[[guiro]]" latino-américain?
+Quel fruit d'un arbre de l'[[Amérique]] tropicale est traditionnellement utilisé pour fabriquer le "guiro" latino-américain?

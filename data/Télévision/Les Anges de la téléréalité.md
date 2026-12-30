@@ -34,7 +34,7 @@ Quel programme, diffusé pour la première fois en [[2011]], a offert à ses par
 
 [[Les Anges de la téléréalité]] est une émission de télévision française diffusée pour la première fois en [[2011]] sur [[NRJ12]]. 
 
-Le concept réunit d'anciens candidats de télé-réalité venus vivre ensemble dans une villa, tout en poursuivant leurs rêves professionnels à l'international, comme à [[Miami]], [[Los Angeles]], ou encore à [[Géographie/Hawaï]]. 
+Le concept réunit d'anciens candidats de télé-réalité venus vivre ensemble dans une villa, tout en poursuivant leurs rêves professionnels à l'international, comme à [[Miami]], [[Los Angeles]], ou encore à [[Hawaï]]. 
 
 Fait étonnant : la cinquième saison, tournée à [[Miami]] en [[2013]], a atteint des records d'audience avec un pic à 1,3 million de téléspectateurs, ce qui reste l'une des meilleures performances de l'histoire de l'émission. 
 

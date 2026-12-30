@@ -32,7 +32,7 @@ revue_claude: 2026-12-03
 
 Quel film réalisé par [[Dany Boon]], sorti en 2018, explore les différences culturelles entre un designer parisien et sa famille du [[Nord-Pas-de-Calais]] ?
 
-Quel long-métrage français de 2018 rassemble [[Dany Boon]] et [[Laurence Arné]], et met en scène les retrouvailles humoristiques avec une famille [[ch'ti]] ?
+Quel long-métrage français de 2018 rassemble [[Dany Boon]] et [[Laurence Arné]], et met en scène les retrouvailles humoristiques avec une famille ch'ti ?
 
 ###### Description
 

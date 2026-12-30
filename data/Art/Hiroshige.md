@@ -37,7 +37,7 @@ revue_claude: 2026-12-23
 
 Quel artiste japonais, né en 1797 à Edo, est l'auteur des « [[Les Cinquante-trois Stations du Tōkaidō|Cinquante-trois Stations du Tōkaidō]] » ?
 
-Quel maître de l'[[ukiyo-e]], mort à Edo en 1858, est l'auteur des « [[Les Soixante-neuf Stations du Kiso Kaidō|Soixante-neuf Stations du Kiso Kaidō]] » ?
+Quel maître de l'ukiyo-e, mort à Edo en 1858, est l'auteur des « [[Les Soixante-neuf Stations du Kiso Kaidō|Soixante-neuf Stations du Kiso Kaidō]] » ?
 
 Quel artiste réalise « Averse à Ohashi », 52e vue de sa série des « [[Cent vues d'Edo]] » ?
 

@@ -26,7 +26,7 @@ Quel végétal, formé par la réunion d'un champignon et d'une algue, serait ap
 
 ###### Description
 
-Le "Lichen," de son nom scientifique "Lichen planus" appartient à une variété de familles, mais les lichens sont souvent formés d'une symbiose entre une [[algue]] et un [[champignon]], ce qui les distingue des autres plantes. 
+Le "Lichen," de son nom scientifique "Lichen planus" appartient à une variété de familles, mais les lichens sont souvent formés d'une symbiose entre une algue et un champignon, ce qui les distingue des autres plantes. 
 
 Ils sont présents partout dans le monde, des régions arctiques aux forêts tropicales, et sont particulièrement connus pour leur capacité à survivre dans des environnements extrêmes, comme ceux explorés par le biologiste [[Alexander von Humboldt]].  
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-12
 
 ###### Questions
 
-Quel ministre de l'Éducation nationale a instauré en [[1975]] le [[collège unique]] en France, réformant ainsi le système éducatif français ?
+Quel ministre de l'Éducation nationale a instauré en [[1975]] le collège unique en France, réformant ainsi le système éducatif français ?
 
 Quel ministre, présenté par [[Valéry Giscard d'Estaing]] comme un technicien de l'éducation, devient député de [[Meurthe-et-Moselle]] de 1978 à 1986 ?
 

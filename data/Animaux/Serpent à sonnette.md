@@ -23,9 +23,9 @@ culture_g_justification: "Reptile emblématique d’Amérique, facilement identi
 
 ###### Questions
 
-Quel animal est capable d'ajuster sa production de [[venin]] en fonction de la taille de sa proie, une adaptation étudiée par des chercheurs en 2014 ?
+Quel animal est capable d'ajuster sa production de venin en fonction de la taille de sa proie, une adaptation étudiée par des chercheurs en 2014 ?
 
-Quel reptile utilise son [[hochement]] de queue bruyant pour avertir les prédateurs, un mécanisme d'alerte documenté dès le [[XIXe siècle]] ?
+Quel reptile utilise son hochement de queue bruyant pour avertir les prédateurs, un mécanisme d'alerte documenté dès le [[XIXe siècle]] ?
 
 Selon une étude publiée en 2020, quel animal peut prolonger son jeûne jusqu'à deux ans grâce à une gestion métabolique exceptionnelle ?
 

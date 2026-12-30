@@ -38,10 +38,10 @@ Dans quelle ville le quartier de Russian Hill est-il traversé par le tronçon s
 
 ###### Description
 
-[[San Francisco]] est située sur la côte ouest des [[États-Unis]], dans l'État de [[Géographie/Californie]], et s'étend sur une superficie d'environ 121 kilomètres carrés, entourée par l'océan [[Pacifique]] et la baie de [[San Francisco]].  
+[[San Francisco]] est située sur la côte ouest des [[États-Unis]], dans l'État de [[Californie]], et s'étend sur une superficie d'environ 121 kilomètres carrés, entourée par l'océan [[Pacifique]] et la baie de [[San Francisco]].  
 
 Un de ses symboles les plus emblématiques, le [[Golden Gate Bridge]], a été achevé en 1937 et s'étend sur environ 2,7 kilomètres, offrant une vue panoramique saisissante.  
 
-Peu de gens savent que [[San Francisco]] a été le site de la première case postale de l'histoire en 1850, due à son importance croissante pendant la ruée vers l'or en [[Géographie/Californie]].  
+Peu de gens savent que [[San Francisco]] a été le site de la première case postale de l'histoire en 1850, due à son importance croissante pendant la ruée vers l'or en [[Californie]].  
 
 Enfin, [[Alcatraz]], l'île tristement célèbre pour sa prison fédérale, a fonctionné de 1934 à 1963, et aujourd'hui, elle est une destination touristique prisée, accessible en ferry depuis le [[Pier 39]].

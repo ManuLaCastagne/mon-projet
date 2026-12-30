@@ -45,6 +45,6 @@ Quelle ville de l'[[Ain]] est la capitale de la région naturelle dont la volail
 
 Le monument le plus emblématique de la ville est sans doute le [[Monastère royal de Brou]], construit entre 1506 et 1532, qui se distingue par ses magnifiques vitraux et son impressionnante architecture gothique tardif. 
 
-Ce qui est étonnant, c'est que [[Bourg-en-Bresse]] détient le record du plus grand nombre de [[poulets]] de Bresse certifiés, un met gourmand bénéficiant d'une appellation d'origine contrôlée (AOC) depuis 1957, conférant à cette volaille une renommée internationale. 
+Ce qui est étonnant, c'est que [[Bourg-en-Bresse]] détient le record du plus grand nombre de poulets de Bresse certifiés, un met gourmand bénéficiant d'une appellation d'origine contrôlée (AOC) depuis 1957, conférant à cette volaille une renommée internationale. 
 
 Par ailleurs, la ville est idéalement située à proximité des montagnes du [[Jura]], offrant un accès facile aux activités de plein air dans une nature préservée.

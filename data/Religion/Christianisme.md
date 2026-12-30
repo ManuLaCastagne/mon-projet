@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel mouvement religieux a commencé au Ier siècle après J.-C. au sein de [[l'Empire romain]] et est devenu l'une des plus grandes religions du monde ? 
+Quel mouvement religieux a commencé au Ier siècle après J.-C. au sein de l'[[Empire romain]] et est devenu l'une des plus grandes religions du monde ? 
 
 Quelle religion l'empereur Constantin Ier a-t-il autorisée par l'édit de Milan en 313 ?
 

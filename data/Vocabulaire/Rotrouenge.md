@@ -28,7 +28,7 @@ Quel nom donne-t-on à la forme poétique médiévale française de la [[Normand
 
 Comment appelle-t-on le type de poème narratif qui prend son origine autour du 12ème siècle en [[Angleterre]] et [[Normandie]] ?  
 
-Quel est le genre littéraire médiéval qui partage ses racines avec les [[chansons de geste]], et qui est rarement utilisé depuis la [[Renaissance]] ?
+Quel est le genre littéraire médiéval qui partage ses racines avec les chansons de geste, et qui est rarement utilisé depuis la [[Renaissance]] ?
 
 ###### Description
 

@@ -29,7 +29,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel saint missionnaire, fêté le [[17 mars]], est réputé pour avoir utilisé un [[trèfle]] pour expliquer la [[Sainte Trinité]] aux [[Irlandais]] au [[Vᵉ siècle]] ?
+Quel saint missionnaire, fêté le [[17 mars]], est réputé pour avoir utilisé un trèfle pour expliquer la [[Sainte Trinité]] aux [[Irlandais]] au [[Vᵉ siècle]] ?
 
 Par la bénédiction de quel saint, selon la tradition, tous les serpents furent-ils chassés d'Irlande ?
 ###### Description

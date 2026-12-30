@@ -28,7 +28,7 @@ revue_claude: 2026-12-12
 
 Quel animal préhistorique à plumes, intermédiaire entre les dinosaures et les oiseaux, a été découvert pour la première fois en [[1861]] en [[Bavière]] ?
 
-Quel fossile emblématique, datant du [[Jurassique]] supérieur il y a environ [[150 millions d'années]], est considéré comme l'une des premières formes d'oiseaux primordiaux?
+Quel fossile emblématique, datant du [[Jurassique]] supérieur il y a environ 150 millions d'années, est considéré comme l'une des premières formes d'oiseaux primordiaux?
 
 Quel animal, découvert dans les carrières de calcaire de [[Solnhofen]] en [[Allemagne]], est célèbre pour ses plumes et ses caractéristiques à la fois aviaires et reptiliennes?
 

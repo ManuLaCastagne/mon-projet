@@ -33,7 +33,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel [[politicien luxembourgeois]], né en [[1954]], a servi comme président de la [[Commission européenne]] de [[2014]] à [[2019]] ?
+Quel politicien luxembourgeois, né en [[1954]], a servi comme président de la [[Commission européenne]] de [[2014]] à [[2019]] ?
 
 Quel homme politique luxembourgeois est ministre des Finances de son pays de 1989 à 2009, puis premier président de l'[[Eurogroupe]] de 2005 à 2013 ?
 

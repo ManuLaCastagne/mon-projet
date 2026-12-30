@@ -37,7 +37,7 @@ revue_claude: 2026-12-21
 
 Quel écrivain vit en Grèce, sur l'île de Spetsaï, puis en Irlande, à Tynagh, lorsqu'il est élu à l'[[Académie française]] ?
 
-Quel membre de [[l'Académie française]], élu en 1978, était également un auteur renommé des [[Hussards]] ? <!-- score: 4 -->
+Quel membre de l'[[Académie française]], élu en 1978, était également un auteur renommé des [[Hussards]] ? <!-- score: 4 -->
 
 Quel écrivain reçoit le [[prix Interallié]] pour « Les Poneys sauvages » (1970) ?
 

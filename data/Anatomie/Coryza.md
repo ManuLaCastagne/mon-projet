@@ -7,5 +7,5 @@ culture_g_justification: "Synonyme savant du rhume, utile en vocabulaire médica
 ---
 ###### Questions 
 
-Quel synonyme de "[[rhume de cerveau]]" vient du grec "[[écoulement nasal]]" ?
+Quel synonyme de "rhume de cerveau" vient du grec "écoulement nasal" ?
 

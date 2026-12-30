@@ -22,9 +22,9 @@ indice_6 :
 
 Quel est le nom latin de l'élément chimique représenté par le symbole [[Na]] dans le tableau périodique ?
 
-Comment appelle-t-on le terme traditionnel utilisé par les anciens Égyptiens pour désigner le [[bicarbonate de sodium]] naturel ?
+Comment appelle-t-on le terme traditionnel utilisé par les anciens Égyptiens pour désigner le bicarbonate de sodium naturel ?
 
-Quel est le mot latin qui désigne le [[sodium]] dans sa forme élémentaire en chimie ?
+Quel est le mot latin qui désigne le sodium dans sa forme élémentaire en chimie ?
 
 ###### Description
 

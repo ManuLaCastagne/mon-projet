@@ -40,7 +40,7 @@ Dans quel film de [[Blake Edwards]], sur une musique d'[[Henry Mancini]], le mah
 
 La première apparition de [[La Panthère rose]] date de 1963 dans le film éponyme réalisé par [[Blake Edwards]], où la célèbre panthère stylisée est originellement conçue pour le générique d'ouverture. 
 
-Le personnage de [[l'Inspecteur Clouseau]], joué par [[Peter Sellers]], devient la figure centrale de la série, avec une première performance notoire dans le même film de 1963. 
+Le personnage de l'[[Inspecteur Clouseau]], joué par [[Peter Sellers]], devient la figure centrale de la série, avec une première performance notoire dans le même film de 1963. 
 
 La musique emblématique, composée par [[Henry Mancini]], a contribué à forger l'identité sonore unique de la série et a été reconnue par de nombreux prix, dont trois [[Grammy Awards]] en 1964. 
 

@@ -5,5 +5,5 @@ culture_g_justification: "Fromage européen identifiable, mais moins fréquent e
 
 ###### Questions 
 
-Fromage également appelé "[[mambolène]]" ou "[[katzenkof]]", j'ai une consistance assez ferme et granuleuse exempte de trous.
+Fromage également appelé "mambolène" ou "katzenkof", j'ai une consistance assez ferme et granuleuse exempte de trous.
 

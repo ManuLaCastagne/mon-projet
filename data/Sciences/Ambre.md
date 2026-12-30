@@ -6,5 +6,5 @@ revue_claude: 2026-12-14
 
 ###### Questions 
 
-[[Résine]] provenant notamment des côtes de la [[Baltique]], transparente à [[translucide]], qui renferme parfois des fossiles d'insecte ou de plante. Résine végétale fossile de couleur jaune, je suis…
+[[Résine]] provenant notamment des côtes de la [[Baltique]], transparente à translucide, qui renferme parfois des fossiles d'insecte ou de plante. Résine végétale fossile de couleur jaune, je suis…
 

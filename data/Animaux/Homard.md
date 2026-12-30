@@ -27,7 +27,7 @@ Quel crustacé s'est vu attribuer, selon une hypothèse contestée, une enzyme, 
 
 ###### Description
 
-Le [[homard]] est un [[crustacé]] décapode appartenant à l'ordre des [[Decapoda]] et à la famille des [[Nephropidae]] ; son nom scientifique est [[Homarus gammarus]] pour le homard européen, et il est souvent appelé le "roi des crustacés".
+Le [[homard]] est un crustacé décapode appartenant à l'ordre des [[Decapoda]] et à la famille des [[Nephropidae]] ; son nom scientifique est [[Homarus gammarus]] pour le homard européen, et il est souvent appelé le "roi des crustacés".
 
 Ce crustacé est principalement présent dans les eaux froides et rocheuses de l'[[Atlantique Nord]], notamment le long des côtes de l'Europe et de l'est de l'Amérique du Nord.
 

@@ -34,7 +34,7 @@ revue_claude: 2026-12-23
 
 ###### Questions
 
-Quel artiste majeur du [[pop art]] américain s'inspire de la publicité et des bandes dessinées ?
+Quel artiste majeur du pop art américain s'inspire de la publicité et des bandes dessinées ?
 
 Quel artiste du pop art américain est l'auteur du tableau « [[Whaam!]] » ?
 

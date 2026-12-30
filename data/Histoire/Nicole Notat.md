@@ -32,7 +32,7 @@ revue_claude: 2026-12-26
 
 Qui devient en [[1992]] la [[première femme]] à diriger la [[Confédération française démocratique du travail|CFDT]] ?
 
-Qui a fondé [[Vigeo Eiris]], une agence spécialisée dans le [[rating social]] et la [[responsabilité d'entreprise]], en [[2002]] ?
+Qui a fondé [[Vigeo Eiris]], une agence spécialisée dans le rating social et la responsabilité d'entreprise, en [[2002]] ?
 
 ###### Description
 

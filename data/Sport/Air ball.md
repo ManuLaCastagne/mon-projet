@@ -26,7 +26,7 @@ Quel terme est utilisé en [[Basket-ball|Basketball]] lorsqu'un tir n'atteint ni
 
 Lors d'un match de [[NBA]] en [[1978]], quel terme a été employé pour la première fois par les commentateurs pour un tir complètement manqué ? <!-- score: 6 -->
 
-Comment appelle-t-on dans le [[streetball]] des années [[1990]] un tir raté qui ne touche aucune partie du panier, un terme qui est devenu populaire sur les terrains urbains ?
+Comment appelle-t-on dans le streetball des années [[1990]] un tir raté qui ne touche aucune partie du panier, un terme qui est devenu populaire sur les terrains urbains ?
 
 ###### Description
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-28
 ![[Carte_Guadeloupe.png]]
 ###### Questions
 
-Quel archipel des Antilles voit l'évacuation de 73 600 personnes lors de l'éruption de [[la Soufrière (Guadeloupe)|la Soufrière]] en 1976 ?
+Quel archipel des Antilles voit l'évacuation de 73 600 personnes lors de l'éruption de [[Soufrière (Guadeloupe)|la Soufrière]] en 1976 ?
 
 ###### Description
 

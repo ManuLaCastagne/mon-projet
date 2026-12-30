@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quel est le terme utilisé en [[français]] pour décrire quelqu'un qui est étourdi ou abasourdi par un coup?
+Quel est le terme utilisé en français pour décrire quelqu'un qui est étourdi ou abasourdi par un coup?
 
-Quel mot du [[vieux français]] décrit une personne qui semble hébétée ou confusionnée après une découverte surprenante?
+Quel mot du vieux français décrit une personne qui semble hébétée ou confusionnée après une découverte surprenante?
 
-Comment appelle-t-on quelqu'un qui est abasourdi, comme frappé par la stupeur, selon les termes du [[langage familier]] français?
+Comment appelle-t-on quelqu'un qui est abasourdi, comme frappé par la stupeur, selon les termes du langage familier français?
 
 ###### Description
 

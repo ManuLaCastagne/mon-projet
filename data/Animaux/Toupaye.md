@@ -26,7 +26,7 @@ Quel petit mammifère arboricole d'Asie du Sud-Est, à l'allure d'écureuil, app
 
 ###### Description
 
-Le [[toupaye]], ou [[alfourien]], est un petit primate arboricole vivant principalement en [[Asie du Sud-Est]], notamment dans les forêts de [[Bornéo]], de [[Sumatra]] et des [[Philippines]]. 
+Le [[toupaye]], ou alfourien, est un petit primate arboricole vivant principalement en [[Asie du Sud-Est]], notamment dans les forêts de [[Bornéo]], de [[Sumatra]] et des [[Philippines]]. 
 
 Malgré sa taille modeste, qui ne dépasse généralement pas les 15 centimètres, le toupaye possède un record étonnant : selon une étude publiée en [[2005]], il a été découvert que les toupayes des [[Philippines]] sont capables de bondir entre les arbres tout en se propulsant sur plus de 40 fois la longueur de leur corps. 
 

@@ -39,7 +39,7 @@ Jouée aux tambours et aux claves, quelle musique est née à Cuba à la fin du 
 
 ###### Description
 
-La rumba, un style de musique et de danse, puise ses racines à la fois dans les cultures africaines et [[latino-américaines]], ayant émergé principalement à [[Géographie/Cuba]] au cours du 19ème siècle. 
+La rumba, un style de musique et de danse, puise ses racines à la fois dans les cultures africaines et latino-américaines, ayant émergé principalement à [[Cuba]] au cours du 19ème siècle. 
 
 Bien que souvent associée à une danse sensuelle, la rumba trouve une partie de son charme dans ses rythmes complexes, qui sont intégrés dans les œuvres de célèbres compositeurs tels que [[Enrique Jorrín]]. 
 

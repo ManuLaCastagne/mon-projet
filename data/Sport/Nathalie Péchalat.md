@@ -35,7 +35,7 @@ Quel est le nom de la patineuse artistique française qui a remporté deux champ
 
 Qui est devenue présidente de la [[Fédération française des sports de glace]] en [[2020]] ?
 
-Quel est le nom de la patineuse ayant participé aux [[Jeux olympiques]] d'[[hiver]] de [[2010]] à [[Vancouver]] et de [[2014]] à [[Sotchi]] ?
+Quel est le nom de la patineuse ayant participé aux [[Jeux olympiques]] d'hiver de [[2010]] à [[Vancouver]] et de [[2014]] à [[Sotchi]] ?
 
 ###### Description
 

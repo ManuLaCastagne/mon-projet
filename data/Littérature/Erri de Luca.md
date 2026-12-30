@@ -32,7 +32,7 @@ revue_claude: 2026-12-21
 
 Quel écrivain italien, ancien ouvrier et militant, a remporté le [[Prix Fémina Étranger]] en 2002 pour son livre « Montedidio » ?
 
-Quel écrivain napolitain apprend l'[[hébreu]] pour traduire chaque matin des passages de l'[[Ancien Testament]] ?
+Quel écrivain napolitain apprend l'hébreu pour traduire chaque matin des passages de l'[[Ancien Testament]] ?
 
 Quel écrivain italien est chauffeur de camion dans des convois humanitaires pendant la guerre de [[Bosnie-Herzégovine]] ?
 

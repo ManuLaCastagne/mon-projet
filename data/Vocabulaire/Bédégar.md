@@ -33,4 +33,4 @@ Ce phénomène fascinant a souvent intrigué les botanistes et naturalistes, not
 
 L'apparition de bédégars, principalement visible sur le rosier sauvage appelé [[Rosa canina]], a également inspiré certaines références dans la littérature romantique, notamment chez les écrivains du XIXe siècle. 
 
-Par ailleurs, ces galles ont été historiquement utilisées en [[médecine traditionnelle]] pour leurs propriétés curatives, bien que leur efficacité ne soit pas scientifiquement prouvée.
+Par ailleurs, ces galles ont été historiquement utilisées en médecine traditionnelle pour leurs propriétés curatives, bien que leur efficacité ne soit pas scientifiquement prouvée.

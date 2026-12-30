@@ -33,7 +33,7 @@ revue_claude: 2026-12-10
 
 Quel peintre et lithographe romantique réalise de 1818 à 1819 « [[Le Radeau de la Méduse]] » ?
 
-Quel peintre français, célèbre pour sa fascination pour les sujets de folie et de souffrance, a marqué l'[[art romantique]] avec des œuvres comme [[Le Radeau de la Méduse]] ?
+Quel peintre français, célèbre pour sa fascination pour les sujets de folie et de souffrance, a marqué l'art romantique avec des œuvres comme [[Le Radeau de la Méduse]] ?
 
 Quel peintre romantique, né à Rouen en 1791, meurt à Paris en 1824 ?
 

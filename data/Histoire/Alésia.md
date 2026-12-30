@@ -42,4 +42,4 @@ Cette bataille est connue pour le siège impressionnant mis en place par les [[R
 
 Un fait étonnant est que l'emplacement exact d'[[Alésia]] fut longtemps disputé; cependant, des preuves archéologiques au XIXe siècle ont confirmé sa situation à [[Alise-Sainte-Reine]] en [[Bourgogne-Franche-Comté]]. 
 
-La reddition de [[Vercingétorix]] y marqua la fin de la résistance gauloise, scellant ainsi le destin de la Gaule sous la domination [[romaine]] et changeant le cours de l'histoire européenne.
+La reddition de [[Vercingétorix]] y marqua la fin de la résistance gauloise, scellant ainsi le destin de la Gaule sous la domination romaine et changeant le cours de l'histoire européenne.

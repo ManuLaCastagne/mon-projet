@@ -24,6 +24,6 @@ revue_claude: 2026-12-19
 Quel album de [[Bob Marley and the Wailers]], sorti le 3 juin 1977, a été désigné en 1998 meilleur album du XXe siècle par ''[[Time (magazine)|Time]]'' ?
 ###### Description
 
-[[Exodus]] est un groupe de thrash metal formé en 1980 à [[Richmond]], en [[Sport/Californie]], par [[Gary Holt]], souvent reconnu comme l'un des pionniers du genre. 
+[[Exodus]] est un groupe de thrash metal formé en 1980 à [[Richmond]], en [[Californie]], par [[Gary Holt]], souvent reconnu comme l'un des pionniers du genre. 
 
 C'est aussi le nom d'un album de [[Bob Marley]] lorsqu'il chantait avec les [[Wailers]].

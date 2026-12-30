@@ -32,9 +32,9 @@ revue_claude: 2026-12-14
 
 Quel super-héros de Marvel, créé par Stan Lee et Steve Ditko, a été incarné au cinéma par Tobey Maguire, Andrew Garfield puis [[Tom Holland]] ?
 
-Quel personnage de l'univers [[Marvel]] a été incarné par trois acteurs différents, [[Tobey Maguire]], [[Andrew Garfield]] et [[Tom Holland]], dans trois séries de films distinctes entre 2002 et 2021 au [[cinéma]] ?
+Quel personnage de l'univers [[Marvel]] a été incarné par trois acteurs différents, [[Tobey Maguire]], [[Andrew Garfield]] et [[Tom Holland]], dans trois séries de films distinctes entre 2002 et 2021 au cinéma ?
 
-Quel film, sorti en 2002 et réalisé par [[Sam Raimi]], a déclenché une trilogie à succès, propulsant le personnage de [[Peter Parker]] dans le cœur du public du [[cinéma]] à travers le monde ?
+Quel film, sorti en 2002 et réalisé par [[Sam Raimi]], a déclenché une trilogie à succès, propulsant le personnage de [[Peter Parker]] dans le cœur du public du cinéma à travers le monde ?
 
 ###### Description
 

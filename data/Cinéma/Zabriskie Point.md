@@ -39,7 +39,7 @@ Dans quel film de 1970 [[Mark Frechette]] et [[Daria Halprin]], deux acteurs non
 
 ###### Description
 
-[[Zabriskie Point]] est une formation géologique spectaculaire située dans la vallée de la Mort en [[Sport/Californie]], aux [[États-Unis]]. 
+[[Zabriskie Point]] est une formation géologique spectaculaire située dans la vallée de la Mort en [[Californie]], aux [[États-Unis]]. 
 
 Elle est renommée non seulement pour ses paysages arides et ses couleurs chatoyantes, mais également pour sa présence dans le film homonyme réalisé par [[Michelangelo Antonioni]] en 1970. 
 

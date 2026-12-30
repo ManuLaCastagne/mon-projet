@@ -37,4 +37,4 @@ Connue pour sa capacité à transporter de lourdes charges, la [[mule]] est éga
 
 Un fait étonnant est que la [[mule]] a un record de saut en hauteur, ayant atteint 1,47 mètre en 1997, un exploit réalisé par une mule nommée [[Smoky Joe]] en Californie, surprenant pour un animal souvent considéré comme têtu et peu agile. 
 
-Les [[mules]] sont généralement stériles en raison du nombre impair de chromosomes, mais des cas exceptionnels de fécondité ont été observés, notamment une naissance rare en Chine en 1984.
+Les mules sont généralement stériles en raison du nombre impair de chromosomes, mais des cas exceptionnels de fécondité ont été observés, notamment une naissance rare en Chine en 1984.

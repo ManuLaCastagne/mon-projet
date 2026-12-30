@@ -27,7 +27,7 @@ revue_claude: 2026-11-24
 
 Quelle institution spécialisée de l'[[ONU]] a son siège, un bâtiment en étoile à trois branches inauguré en 1958, place de Fontenoy à [[Paris]] ?
 
-Quelle organisation tient la liste du [[patrimoine mondial]], créée par une convention adoptée en 1972 ?
+Quelle organisation tient la liste du patrimoine mondial, créée par une convention adoptée en 1972 ?
 
 Quelle agence de l'[[ONU]] a vu son acte constitutif signé à [[Londres]] en novembre 1945 ?
 
@@ -37,4 +37,4 @@ L'[[UNESCO]] (Organisation des Nations unies pour l'éducation, la science et la
 
 Son siège est installé à [[Paris]], place de Fontenoy, dans un bâtiment en forme d'étoile à trois branches inauguré en 1958.
 
-Elle est surtout connue pour la liste du [[patrimoine mondial]], issue de la convention de 1972, qui recense des sites culturels et naturels d'une valeur universelle exceptionnelle, ainsi que pour sa liste du patrimoine culturel immatériel.
+Elle est surtout connue pour la liste du patrimoine mondial, issue de la convention de 1972, qui recense des sites culturels et naturels d'une valeur universelle exceptionnelle, ainsi que pour sa liste du patrimoine culturel immatériel.

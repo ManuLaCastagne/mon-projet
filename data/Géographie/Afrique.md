@@ -45,6 +45,6 @@ Sur quel continent a été découvert en 1974 le squelette d'[[Australopithecus 
 
 On y trouve le [[Sahara]], le plus grand désert chaud du monde qui couvre environ 9,2 millions de kilomètres carrés, s'étendant sur une douzaine de pays dont l'[[Algérie]], la [[Libye]] et le [[Tchad]].
 
-Une caractéristique surprenante de l'Afrique est le [[fleuve Nil]], reconnu comme le plus long du monde avec une longueur approximative de 6 650 kilomètres, traversant notamment [[l'Ouganda]], le [[Soudan]] et l'[[Géographie/Égypte]], et seulement dépassé par l'[[Amazonie]] pour son volume d'eau. 
+Une caractéristique surprenante de l'Afrique est le [[fleuve Nil]], reconnu comme le plus long du monde avec une longueur approximative de 6 650 kilomètres, traversant notamment l'[[Ouganda]], le [[Soudan]] et l'[[Égypte]], et seulement dépassé par l'[[Amazonie]] pour son volume d'eau. 
 
 En matière de records, l'Afrique abrite [[Lac Assal]] à [[Djibouti]], le point le plus bas du continent à -155 mètres sous le niveau de la mer, un fait surprenant souvent méconnu.

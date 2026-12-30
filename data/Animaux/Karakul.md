@@ -30,4 +30,4 @@ Il appartient à l'ordre des [[Artiodactyla]] et à la famille des [[Bovidae]].
 
 Originaire de l'[[Asie centrale]], plus précisément de la région du [[Karakul]] au [[Turkménistan]], il est célèbre pour sa laine bouclée utilisée dans les tapis et les vêtements. 
 
-Fait intéressant, avant leur naissance, les agneaux possèdent une toison extrêmement douce et brillante, très prisée sous le nom de peau d'[[astrakan]], souvent utilisée en haute couture.
+Fait intéressant, avant leur naissance, les agneaux possèdent une toison extrêmement douce et brillante, très prisée sous le nom de peau d'astrakan, souvent utilisée en haute couture.

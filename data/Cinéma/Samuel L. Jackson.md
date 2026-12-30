@@ -41,7 +41,7 @@ Quel acteur accepte que Marvel dessine le personnage de [[Nick Fury]] à ses tra
 Quel acteur, né en 1948 à Washington, tourne pour [[Quentin Tarantino]] dans « [[Pulp Fiction]] », « [[Jackie Brown]] » et « [[Les Huit Salopards]] » ?
 ###### Description
 
-[[Samuel L. Jackson]], acteur emblématique du [[cinéma]] américain, a été découvert par le public dans les années 1990 grâce à ses rôles marquants dans des films tels que [[Pulp Fiction]] en 1994, réalisé par [[Quentin Tarantino]]. 
+[[Samuel L. Jackson]], acteur emblématique du cinéma américain, a été découvert par le public dans les années 1990 grâce à ses rôles marquants dans des films tels que [[Pulp Fiction]] en 1994, réalisé par [[Quentin Tarantino]]. 
 
 Avant de connaître un succès mondial, il a joué dans de nombreux films de [[Spike Lee]], y compris [[Do the Right Thing]] en 1989, ce qui a contribué à affiner son style d'acteur distinctif. 
 

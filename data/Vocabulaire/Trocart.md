@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quel instrument chirurgical est utilisé pour drainer du liquide ou du gaz d'une cavité corporelle et est souvent employé en [[laparoscopie]] ?
+Quel instrument chirurgical est utilisé pour drainer du liquide ou du gaz d'une cavité corporelle et est souvent employé en laparoscopie ?
 
 Quel outil médical, inventé par le chirurgien [[Joseph-Frédéric-Benoît Charrière]], est essentiel pour introduire des instruments dans l'abdomen durant une intervention ?
 
-Quelle canule rigide appelée en anglais "[[trocar]]" est insérée dans le corps à travers une incision pour effectuer certaines procédures médicales ?
+Quelle canule rigide appelée en anglais "trocar" est insérée dans le corps à travers une incision pour effectuer certaines procédures médicales ?
 
 ###### Description
 

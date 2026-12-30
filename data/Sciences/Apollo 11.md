@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 Quel est le nom de la mission spatiale qui a permis aux astronautes [[Neil Armstrong]] et [[Buzz Aldrin]] de marcher sur la [[Lune]] pour la première fois en [[1969]] ?
 
-Quelle mission de la [[NASA]] a effectué le premier alunissage habité avec succès le [[20 juillet 1969]] ?
+Quelle mission de la [[NASA]] a effectué le premier alunissage habité avec succès le 20 juillet [[1969]] ?
 
 ###### Description
 

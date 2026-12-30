@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel matériau est couramment utilisé dans le domaine de la biomédecine pour stabiliser et protéger [[les os fracturés]], une technologie qui remonte au moins à l'Égypte ancienne ?
+Quel matériau est couramment utilisé dans le domaine de la biomédecine pour stabiliser et protéger les os fracturés, une technologie qui remonte au moins à l'Égypte ancienne ?
 
 ###### Description
 

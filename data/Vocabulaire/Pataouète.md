@@ -21,11 +21,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom de l'argot utilisé par les [[pieds-noirs]] d'[[Algérie]] jusqu'aux années 1960 ?
+Quel est le nom de l'argot utilisé par les pieds-noirs d'[[Algérie]] jusqu'aux années 1960 ?
 
-Quelle langue mêlant [[français]], [[espagnol]], [[arabe]] et [[italien]] était parlée par les [[Européens]] d'[[Afrique du Nord]] au XXe siècle ?
+Quelle langue mêlant français, [[espagnol]], [[arabe]] et [[italien]] était parlée par les [[Européens]] d'[[Afrique du Nord]] au XXe siècle ?
 
-Quel patois était couramment utilisé par la communauté d'origine [[européenne]] d'[[Oran]] et d'[[Alger]] avant leur rapatriement en [[France]] ?
+Quel patois était couramment utilisé par la communauté d'origine européenne d'[[Oran]] et d'[[Alger]] avant leur rapatriement en [[France]] ?
 
 ###### Description
 

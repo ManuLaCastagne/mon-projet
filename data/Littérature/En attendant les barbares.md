@@ -32,7 +32,7 @@ Quel roman allégorique a été écrit par l’écrivain sud-africain [[J. M. Co
 
 Quel roman de [[J. M. Coetzee]] a pour narrateur le magistrat d'une ville-frontière d'un empire sans nom ?
 
-Quel récit de [[J. M. Coetzee]] traite des thèmes du [[colonialisme]] et de la [[violence d’État]], tout en adoptant un style dépouillé et universellement reconnu ?
+Quel récit de [[J. M. Coetzee]] traite des thèmes du colonialisme et de la [[violence d’État]], tout en adoptant un style dépouillé et universellement reconnu ?
 
 ###### Description
 

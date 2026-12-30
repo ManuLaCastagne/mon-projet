@@ -37,7 +37,7 @@ Dans quelle ville de [[Maine-et-Loire]] se trouve l'école de cavalerie du [[Cad
 
 Dans quelle ville eut lieu, le 20 juin 1828, sur la place du Chardonnet, le premier carrousel de l'école de cavalerie ?
 
-Quelle ville traversée par la [[Loire]] est au cœur d'une terre de [[tuffeau]] riche de près de 1 200 km de galeries souterraines et troglodytes ?
+Quelle ville traversée par la [[Loire]] est au cœur d'une terre de tuffeau riche de près de 1 200 km de galeries souterraines et troglodytes ?
 
 ###### Description
 

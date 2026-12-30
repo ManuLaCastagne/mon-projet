@@ -23,7 +23,7 @@ indice_6 :
 
 Quel est le nom de la membrane transparente qui entoure l'humeur vitrée dans l'œil humain, aussi connue sous le terme de [[Membrane de Cloquet]]? <!-- score: 4 -->
 
-Comment appelle-t-on la structure qui sépare l'humeur vitrée du reste de l'œil, jouant un rôle important pendant le développement embryonnaire de l'[[œil]]?
+Comment appelle-t-on la structure qui sépare l'humeur vitrée du reste de l'œil, jouant un rôle important pendant le développement embryonnaire de l'œil?
 
 Comment se nomme la tunique fine, principalement présente chez les vertébrés, qui intervient dans le développement rétinal et vitréen au cours de la période embryonnaire?
 

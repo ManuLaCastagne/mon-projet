@@ -35,7 +35,7 @@ revue_claude: 2026-11-25
 
 Quel pays, le plus petit d'Amérique centrale, est le seul de la région sans côte sur la mer des Caraïbes ?
 
-Quel pays d'[[Amérique centrale]] a adopté le dollar américain en [[2001]], puis le [[bitcoin]] comme monnaie légale en [[2021]] ?
+Quel pays d'[[Amérique centrale]] a adopté le dollar américain en [[2001]], puis le bitcoin comme monnaie légale en [[2021]] ?
 
 ###### Description
 

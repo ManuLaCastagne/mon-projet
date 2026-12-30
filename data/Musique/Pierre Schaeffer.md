@@ -44,7 +44,7 @@ Quel ingénieur et compositeur a fondé en 1958 le [[Groupe de Recherches Musica
 
 ###### Description
 
-[[Pierre Schaeffer]] est un compositeur et théoricien français, reconnu comme le père de la [[musique concrète]]. 
+[[Pierre Schaeffer]] est un compositeur et théoricien français, reconnu comme le père de la musique concrète. 
 
 En 1948, il révolutionne le paysage musical en utilisant des sons préenregistrés et manipulés, une approche radicale pour l'époque qui influence des générations d'artistes se lançant dans l'exploration sonore. 
 

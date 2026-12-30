@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 Quel devin grec aveugle a été transformé en femme pendant sept ans après avoir séparé des serpents en train de s'accoupler ?
 
-Quel célèbre prophète de la mythologie [[grecque]] a vécu une querelle divine entre [[Héra]] et [[Zeus]] sur la question de qui, entre l'homme et la femme, éprouve le plus de plaisir pendant l'acte sexuel ? <!-- score: 6 -->
+Quel célèbre prophète de la mythologie grecque a vécu une querelle divine entre [[Héra]] et [[Zeus]] sur la question de qui, entre l'homme et la femme, éprouve le plus de plaisir pendant l'acte sexuel ? <!-- score: 6 -->
 
 Quel personnage mythologique a été invoqué par [[Ulysse]] pour obtenir des conseils lors de sa descente aux Enfers dans l'[[Odyssée]] d'[[Homère]] ? <!-- score: 4 -->
 

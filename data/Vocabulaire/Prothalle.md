@@ -23,11 +23,11 @@ indice_6 :
 
 ###### Questions
 
-Quel est le terme botanique qui désigne la structure haploïde formée après la germination des spores de [[fougères]] et qui porte les organes reproducteurs ?
+Quel est le terme botanique qui désigne la structure haploïde formée après la germination des spores de fougères et qui porte les organes reproducteurs ?
 
-Quel élément du cycle de vie des plantes vasculaires sans graines, comme les [[lycopodes]] et les [[fougères]], sert d'organe autotrophe et joue un rôle crucial dans la reproduction sexuée ?
+Quel élément du cycle de vie des plantes vasculaires sans graines, comme les lycopodes et les fougères, sert d'organe autotrophe et joue un rôle crucial dans la reproduction sexuée ?
 
-Comment appelle-t-on la structure végétative indépendante appartenant à la génération gamétophyte qui produit les gamètes dans le cycle vital des [[ptéridophytes]] ? <!-- score: 5 -->
+Comment appelle-t-on la structure végétative indépendante appartenant à la génération gamétophyte qui produit les gamètes dans le cycle vital des ptéridophytes ? <!-- score: 5 -->
 
 ###### Description
 

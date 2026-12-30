@@ -5,5 +5,5 @@ culture_g_justification: "Sauce française traditionnelle associée au gibier, m
 
 ###### Questions 
 
-Quelle sauce poivrade, additionnée d'un fonds de gibier et à laquelle on ajoute de la [[gelée de groseilles]], est également appelée venaison ?
+Quelle sauce poivrade, additionnée d'un fonds de gibier et à laquelle on ajoute de la gelée de groseilles, est également appelée venaison ?
 

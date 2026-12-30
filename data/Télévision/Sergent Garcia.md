@@ -33,7 +33,7 @@ revue_claude: 2026-12-05
 
 Quel militaire bedonnant, joué par [[Henry Calvin]], poursuit Zorro sans jamais l'attraper dans la série de [[Walt Disney]] ?
 
-Quel personnage de [[fiction]], qui a été la cible des farces du justicier masqué, est devenu populaire pour son rôle comique dans la série diffusée sur [[ABC]] à partir de [[1957]] ?
+Quel personnage de fiction, qui a été la cible des farces du justicier masqué, est devenu populaire pour son rôle comique dans la série diffusée sur [[ABC]] à partir de [[1957]] ?
 
 ###### Description
 

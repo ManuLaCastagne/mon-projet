@@ -37,7 +37,7 @@ Quel roi de France, né en [[1214]], est célèbre pour avoir été canonisé pa
 
 Quel roi de France fait construire la [[Sainte-Chapelle]] à [[Paris]] pour abriter les reliques de la Passion ?
 
-Quel roi de France, parti pour la [[septième croisade]], est capturé en Égypte et retenu prisonnier pendant un mois ?
+Quel roi de France, parti pour la septième croisade, est capturé en Égypte et retenu prisonnier pendant un mois ?
 
 ###### Description
 

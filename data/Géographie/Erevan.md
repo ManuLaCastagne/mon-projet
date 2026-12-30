@@ -37,9 +37,9 @@ revue_claude: 2026-12-28
 
 Quelle capitale du [[Caucase]] fête en 2018 ses 2 800 ans ?
 
-Dans quelle ville se trouve le mémorial de Tsitsernakaberd, dédié aux victimes du [[génocide arménien]] ?
+Dans quelle ville se trouve le mémorial de Tsitsernakaberd, dédié aux victimes du génocide arménien ?
 
-Quelle ville est désignée [[capitale mondiale du livre]] par l'UNESCO en 2012 ?
+Quelle ville est désignée capitale mondiale du livre par l'UNESCO en 2012 ?
 
 ###### Description
 

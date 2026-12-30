@@ -30,7 +30,7 @@ revue_claude: 2026-12-22
 
 Quel est le titre de la série télévisée diffusée pour la première fois en [[1967]] qui met en scène deux pilotes de l'[[Armée de l'air]] française?
 
-Quelle série télévisée, basée sur la bande dessinée de [[Jean-Michel Charlier]] et [[Albert Uderzo]], met en vedette deux aviateurs français et a été diffusée dans le programme de [[l'ORTF]]? <!-- score: 4 -->
+Quelle série télévisée, basée sur la bande dessinée de [[Jean-Michel Charlier]] et [[Albert Uderzo]], met en vedette deux aviateurs français et a été diffusée dans le programme de l'[[ORTF]]? <!-- score: 4 -->
 
 Quel duo d'aviateurs, dessiné par [[Albert Uderzo]], inspire une série en 39 épisodes diffusée jusqu'en mars 1970 ?
 

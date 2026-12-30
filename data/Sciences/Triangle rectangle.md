@@ -6,5 +6,5 @@ revue_claude: 2026-12-27
 
 ###### Questions 
 
-Je suis une figure géométrique,  évoquée par le poète [[Eugène Guillevic]], dans son recueil "[[Euclidiennes]]"  "[[avec un angle ouvert en grand sur l'aventure]]". [[Polygone]]...
+Je suis une figure géométrique,  évoquée par le poète [[Eugène Guillevic]], dans son recueil "[[Euclidiennes]]"  "avec un angle ouvert en grand sur l'aventure". [[Polygone]]...
 

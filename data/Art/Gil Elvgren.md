@@ -43,6 +43,6 @@ Quel peintre, formé à l'American Academy of Art et inspiré par son mentor [[H
 
 Cet artiste américain est surtout connu pour ses illustrations de pin-ups des années 1940 et 1950, souvent considérées comme emblématiques de l'esthétique de l'époque.
 
-Un fait étonnant et peu connu à son sujet est qu'il a créé des œuvres pour [[Coca-Cola]], incluant certaines des publicités de Noël les plus célèbres mettant en scène le Père Noël. Ses [[pin-up]] sont également présentes dans le générique de [[Desperate Housewives]].
+Un fait étonnant et peu connu à son sujet est qu'il a créé des œuvres pour [[Coca-Cola]], incluant certaines des publicités de Noël les plus célèbres mettant en scène le Père Noël. Ses pin-up sont également présentes dans le générique de [[Desperate Housewives]].
 
 Gil Elvgren est décédé le 29 février 1980, ce qui est particulièrement remarquable puisque cette date n'apparaît que tous les quatre ans, coïncidant ainsi avec une année bissextile.

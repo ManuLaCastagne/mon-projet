@@ -36,7 +36,7 @@ Quel homme d'État a lancé le 25 août 1944 : « Paris outragé ! Paris brisé 
 
 Quel président de la République a retiré la France du commandement militaire intégré de l'[[OTAN]] en 1966 ?
 
-Quel général français a lancé depuis [[Londres]] l'appel du [[18 juin 1940]] à poursuivre le combat ?
+Quel général français a lancé depuis [[Londres]] l'appel du 18 juin [[1940]] à poursuivre le combat ?
 
 ###### Description
 

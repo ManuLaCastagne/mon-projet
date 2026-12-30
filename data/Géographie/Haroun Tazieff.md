@@ -45,6 +45,6 @@ Quel auteur du livre "Cratères en feu", publié en 1951, est reconnu pour ses r
 
 Né en 1914, à [[Varsovie]], il a commencé sa carrière de volcanologue après la [[Seconde Guerre mondiale]] et a rapidement acquis une réputation internationale. 
 
-En 1973, il a dirigé l'équipe qui a exploré le cratère du [[volcan]] [[Nyiragongo]] en République démocratique du Congo, une mission périlleuse qui a dévoilé pour la première fois au monde un [[lac de lave actif]] atteignant des températures extrêmes. 
+En 1973, il a dirigé l'équipe qui a exploré le cratère du [[volcan]] [[Nyiragongo]] en République démocratique du Congo, une mission périlleuse qui a dévoilé pour la première fois au monde un lac de lave actif atteignant des températures extrêmes. 
 
 Fait étonnant, sortant des sentiers battus de la volcanologie, Tazieff a été le premier à présenter au grand public le concept de "volcans froids", des structures atypiques produisant du gaz sans éruption de lave, comme celles observées sur la planète [[Mars]].

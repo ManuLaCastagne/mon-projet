@@ -30,7 +30,7 @@ revue_claude: 2026-12-09
 
 ###### Questions
 
-Quel style de [[jazz]] domine aux États-Unis entre 1935 et 1945, l'époque des grands orchestres ?
+Quel style de jazz domine aux États-Unis entre 1935 et 1945, l'époque des grands orchestres ?
 
 Quel genre musical est à l'origine des succès tels que "[[In the Mood]]" de [[Glenn Miller]], et qui a marqué l'[[ère Big Band]] ?
 

@@ -22,7 +22,7 @@ culture_g_justification: "Le faon est un terme courant renforcé par Bambi, mais
 
 ###### Questions
 
-Dans la nature, quel nom donne-t-on au jeune d'un [[chevreuil]] né habituellement au printemps entre avril et juin ?
+Dans la nature, quel nom donne-t-on au jeune d'un chevreuil né habituellement au printemps entre avril et juin ?
 
 Quel est le terme exact pour désigner un petit [[cerf]] jusqu'à ce qu'il ait environ un an et commence à quitter la protection de sa mère ?
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel écrivain et homme politique martiniquais, né en 1913, a joué un rôle essentiel dans le développement de la théorie de la [[négritude]] ?
+Quel écrivain et homme politique martiniquais, né en 1913, a joué un rôle essentiel dans le développement de la théorie de la négritude ?
 
 Quel poète martiniquais publie en [[1939]] le « Cahier d'un retour au pays natal » ?
 

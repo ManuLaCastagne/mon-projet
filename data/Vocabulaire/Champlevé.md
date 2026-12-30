@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quelle est la technique d'[[émaillage]] utilisée au [[Moyen Âge]] où les cavités sont creusées dans une plaque pour y appliquer de l'émail ?
+Quelle est la technique d'émaillage utilisée au [[Moyen Âge]] où les cavités sont creusées dans une plaque pour y appliquer de l'émail ?
 
 Quel procédé artistique implique l'émaillage de cavités creusées sur une surface métallique, très prisé pendant le [[Moyen Âge]] et la [[Renaissance]] ?
 
-Quelle méthode d'artisanat médiéval combine le [[métier de forgeron]] et l'[[art de l'émailleur]] en creusant des motifs pour orner des objets métalliques ?
+Quelle méthode d'artisanat médiéval combine le métier de forgeron et l'art de l'émailleur en creusant des motifs pour orner des objets métalliques ?
 
 ###### Description
 

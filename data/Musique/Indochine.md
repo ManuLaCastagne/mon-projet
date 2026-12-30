@@ -41,6 +41,6 @@ Quel groupe français est révélé en 1982 par le titre « [[L'Aventurier]] » 
 
 Le groupe a connu un immense succès dès les années 1980, notamment avec leur album "[[L'Aventurier]]" sorti en 1982, qui contient le tube éponyme ayant remporté le prix du meilleur album aux [[Victoires de la musique]] en 1983. 
 
-Un fait étonnant : Indochine détient le record du plus grand concert jamais donné en France pour un groupe de rock français, avec plus de [[97 000]] spectateurs présents au [[Stade de France]] en juin 2014. 
+Un fait étonnant : Indochine détient le record du plus grand concert jamais donné en France pour un groupe de rock français, avec plus de 97 000 spectateurs présents au [[Stade de France]] en juin 2014. 
 
 Bien qu'ils aient traversé des périodes plus difficiles, notamment dans les années 1990, Indochine a su renouveler son public et reste extrêmement populaire, lors de leur 40e anniversaire célébré en 2021.

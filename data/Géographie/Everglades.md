@@ -38,7 +38,7 @@ revue_claude: 2026-12-28
 
 Quel parc national de [[Floride]] est inauguré par le président [[Harry S. Truman|Harry Truman]] le 6 décembre 1947 ?
 
-Quel parc national est le seul endroit au monde où les [[alligators]] et les [[crocodiles]] vivent ensemble à l'état naturel ?
+Quel parc national est le seul endroit au monde où les alligators et les crocodiles vivent ensemble à l'état naturel ?
 
 Quels marais de [[Floride]] la journaliste [[Marjory Stoneman Douglas]] défend-elle dans son livre « River of Grass », paru en 1947 ?
 

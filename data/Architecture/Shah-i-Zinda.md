@@ -44,4 +44,4 @@ Il est réputé pour abriter la tombe présumée de [[Qasim ibn Abbas]], un cous
 
 Un fait étonnant concernant [[Shah-i-Zinda]] est son surnom de "cimetière des vivants", en raison de la légende selon laquelle [[Qasim ibn Abbas]] y serait vivant mais invisible.  
 
-La construction de cet ensemble s'est déroulée principalement aux XIVe et XVe siècles, reflétant l'influence de la [[dynastie timouride]] sur l'art et l'architecture de l'époque.
+La construction de cet ensemble s'est déroulée principalement aux XIVe et XVe siècles, reflétant l'influence de la dynastie timouride sur l'art et l'architecture de l'époque.

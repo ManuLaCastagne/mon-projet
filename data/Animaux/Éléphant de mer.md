@@ -31,7 +31,7 @@ Quel grand phoque du genre Mirounga, dont le mâle peut peser jusqu'à 2 tonnes,
 
 L'[[Éléphant de mer]], connu scientifiquement comme [[Mirounga]], est un mammifère marin appartenant à l'ordre des [[Carnivora]] et à la famille des [[Phocidae]].
 
-Ces impressionnants pinnipèdes habitent principalement les régions subantarctiques pour [[l'Éléphant de mer austral]] et la côte pacifique de [[l'Amérique du Nord]] pour [[l'Éléphant de mer du Nord]].
+Ces impressionnants pinnipèdes habitent principalement les régions subantarctiques pour l'[[Éléphant de mer austral]] et la côte pacifique de l'[[Amérique du Nord]] pour l'[[Éléphant de mer du Nord]].
 
 Incorporé dans divers récits culturels, l'éléphant de mer intrigue par sa capacité à plonger profondément, atteignant parfois plus de 1 500 mètres sous la surface de l'océan.
 

@@ -27,7 +27,7 @@ revue_claude: 2026-12-27
 
 Quel camélidé domestique, cousin du lama et de la vigogne, est élevé dans les Andes pour sa laine ?
 
-Quel animal appartient à la famille des [[camelidés]] et est souvent confondu avec le [[lama]], bien qu'il ait des oreilles plus courtes et une laine plus douce?
+Quel animal appartient à la famille des camelidés et est souvent confondu avec le lama, bien qu'il ait des oreilles plus courtes et une laine plus douce?
 
 ###### Description
 

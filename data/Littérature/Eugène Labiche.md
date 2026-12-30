@@ -40,7 +40,7 @@ Quel dramaturge français, dont 174 pièces sont recensées, a créé ''Le Voyag
 
 Cet écrivain, né en 1815 à [[Paris]], a été élu membre de l'[[Académie française]] en 1880. Qui est-il ?
 
-Quel auteur de [[théâtre de boulevard]] est connu pour la comédie "La Cagnotte", présentée pour la première fois en 1864 ?
+Quel auteur de théâtre de boulevard est connu pour la comédie "La Cagnotte", présentée pour la première fois en 1864 ?
 
 ###### Description
 

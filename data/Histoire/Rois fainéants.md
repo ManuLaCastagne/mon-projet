@@ -28,7 +28,7 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Quel terme désigne les derniers [[rois mérovingiens]] qui, du VIIᵉ au milieu du VIIIᵉ siècle, étaient considérés comme faibles et se reposaient souvent sur le [[maire du palais]] pour exercer le pouvoir ?
+Quel terme désigne les derniers rois mérovingiens qui, du VIIᵉ au milieu du VIIIᵉ siècle, étaient considérés comme faibles et se reposaient souvent sur le maire du palais pour exercer le pouvoir ?
 
 Comment appelle-t-on les souverains mérovingiens qui, après la mort de [[Dagobert Ier]] en 639, laissent le pouvoir aux maires du palais ?
 
@@ -36,7 +36,7 @@ Quel nom est donné aux successeurs de [[Clovis II]], qui ont régné en [[Neust
 
 ###### Description
 
-Les [[Rois fainéants]] sont une série de monarques mérovingiens qui ont régné sur les royaumes francs entre la fin du VIIᵉ et le VIIIᵉ siècle, période durant laquelle le pouvoir réel était surtout exercé par les [[maires du palais]] comme [[Charles Martel]]. 
+Les [[Rois fainéants]] sont une série de monarques mérovingiens qui ont régné sur les royaumes francs entre la fin du VIIᵉ et le VIIIᵉ siècle, période durant laquelle le pouvoir réel était surtout exercé par les maires du palais comme [[Charles Martel]]. 
 
 Le terme "fainéants" ne désigne pas leur paresse, mais plutôt leur rôle passif dans l'administration du royaume, illustrant un changement de dynastie approchant pour donner naissance aux [[Carolingiens]] en 751 avec l'accession au pouvoir de [[Pépin le Bref]].
 

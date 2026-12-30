@@ -5,5 +5,5 @@ culture_g_justification: "Le crépuscule est un phénomène familier et facile �
 
 ###### Questions 
 
-Quelle lueur atmosphérique apparaît lorsque [[le Soleil]] vient de se coucher?
+Quelle lueur atmosphérique apparaît lorsque le [[Soleil]] vient de se coucher?
 

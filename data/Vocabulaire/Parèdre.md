@@ -24,7 +24,7 @@ Dans la mythologie grecque, quel est le terme qui désigne la divinité qui est 
 
 Quel mot désigne le partenaire ou l'équivalent d'une divinité principale dans un panthéon, souvent vu comme associé ou consort, par exemple pour [[Hera]] avec [[Zeus]] ?
 
-Quel est le terme utilisé en [[anthropologie]] et [[mythologie]] pour désigner un dieu ou une déesse qui est le compagnon ou l'associé d'un autre dieu dans une relation complémentaire ?
+Quel est le terme utilisé en anthropologie et mythologie pour désigner un dieu ou une déesse qui est le compagnon ou l'associé d'un autre dieu dans une relation complémentaire ?
 
 ###### Description
 

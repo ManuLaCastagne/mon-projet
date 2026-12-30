@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 Quel club de volley-ball féminin a été champion de France en 2017, puis en 2021 ?
 
-Quel club a accueilli la joueuse de [[volley-ball]] professionnelle [[Héléna Cazaute]] en [[2021]] ?
+Quel club a accueilli la joueuse de volley-ball professionnelle [[Héléna Cazaute]] en [[2021]] ?
 
 ###### Description
 

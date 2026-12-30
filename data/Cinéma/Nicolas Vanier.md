@@ -47,4 +47,4 @@ Quel aventurier emmène sa femme Diane et sa fille Montaine, deux ans, en traîn
 
 ###### Description
 
-[[Cinéma/Nicolas Vanier]] est un réalisateur et aventurier français reconnu pour ses œuvres inspirées par la nature. En 2013, il a réalisé le film "[[Belle et Sébastien]]", qui est une adaptation de la série télévisée française des années 1960. Un autre de ses films notables, "[[Le Dernier Trappeur]]", sorti en 2004, retrace la vie d'un trappeur dans les régions isolées du Canada. Vanier est également connu pour ses expéditions en milieu polaire, dont certaines ont été retracées dans le documentaire "[[L'Odyssée Sauvage]]" en 2014.
+[[Nicolas Vanier]] est un réalisateur et aventurier français reconnu pour ses œuvres inspirées par la nature. En 2013, il a réalisé le film "[[Belle et Sébastien]]", qui est une adaptation de la série télévisée française des années 1960. Un autre de ses films notables, "[[Le Dernier Trappeur]]", sorti en 2004, retrace la vie d'un trappeur dans les régions isolées du Canada. Vanier est également connu pour ses expéditions en milieu polaire, dont certaines ont été retracées dans le documentaire "[[L'Odyssée Sauvage]]" en 2014.

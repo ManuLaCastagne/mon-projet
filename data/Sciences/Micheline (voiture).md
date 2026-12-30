@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel véhicule à la frontière entre [[transport ferroviaire]] et [[transport routier]], créé en [[1931]] par [[Michelin]], utilisait des pneus en caoutchouc sur les voies ferrées ?
+Quel véhicule à la frontière entre transport ferroviaire et transport routier, créé en [[1931]] par [[Michelin]], utilisait des pneus en caoutchouc sur les voies ferrées ?
 
 ###### Description
 

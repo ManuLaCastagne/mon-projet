@@ -31,7 +31,7 @@ Quelle roche peut être associée aux éruptions volcaniques des champs volcaniq
 
 La tephrite est une roche volcanique appartenant à la catégorie des laves alcalines, souvent associée à des activités volcaniques anciennes. 
 
-Elle se caractérise par une faible teneur en silice et est généralement riche en feldspathoïdes, tels que la [[néphéline]], ou en pyroxènes. 
+Elle se caractérise par une faible teneur en silice et est généralement riche en feldspathoïdes, tels que la néphéline, ou en pyroxènes. 
 
 On trouve des exemples notables de tephrite sur l'[[Etna]] en [[Italie]], où elle contribue à la diversité minéralogique du paysage. 
 

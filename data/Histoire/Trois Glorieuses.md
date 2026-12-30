@@ -36,7 +36,7 @@ Quel épisode révolutionnaire du 27 au 29 juillet 1830 voit la maison d'Orléan
 
 ###### Description
 
-Les [[Trois Glorieuses]] désignent les trois journées révolutionnaires du [[27]], [[28]] et [[29 juillet 1830]] qui ont conduit à la chute du roi [[Charles X]] en France et à la fin de la [[Restauration]]. 
+Les [[Trois Glorieuses]] désignent les trois journées révolutionnaires du [[27]], [[28]] et 29 juillet [[1830]] qui ont conduit à la chute du roi [[Charles X]] en France et à la fin de la [[Restauration]]. 
 
 Durant ces journées, les Parisiens se soulevèrent violemment contre les ordonnances réactionnaires du roi, marquant ainsi le début de la [[Monarchie de Juillet]] sous [[Louis-Philippe Ier]]. 
 

@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le lieu mythique où les guerriers tombés au combat sont reçus par [[Odin]] pour festoyer jusqu'au [[Ragnarök]] selon la mythologie [[viking]] ?
+Quel est le lieu mythique où les guerriers tombés au combat sont reçus par [[Odin]] pour festoyer jusqu'au [[Ragnarök]] selon la mythologie viking ?
 
 Dans quel endroit de la [[Mythologie nordique|mythologie nordique]] les [[Einherjar]] s'entraînent-ils pour la bataille finale après leur mort héroïque ?
 

@@ -33,6 +33,6 @@ Dans quel pays le quartier écologique [[Vauban (Fribourg-en-Brisgau)|Vauban]] a
 
 Au sud, les impressionnantes montagnes des [[Alpes]] forment une barrière naturelle avec des sommets culminant à plus de 2 900 mètres, ce qui offre un paysage montagnard unique.
 
-Une particularité étonnante de [[l'Allemagne]] est qu'elle possède le plus grand lac souterrain d'Europe, le [[lac de Wurtemberg]], découvert officiellement en 1969, une information souvent méconnue du grand public.
+Une particularité étonnante de l'[[Allemagne]] est qu'elle possède le plus grand lac souterrain d'Europe, le [[lac de Wurtemberg]], découvert officiellement en 1969, une information souvent méconnue du grand public.
 
-En 2015, [[l'Allemagne]] comptait 80,97 millions d'habitants, en faisant le pays le plus peuplé de l'Union Européenne à cette époque.
+En 2015, l'[[Allemagne]] comptait 80,97 millions d'habitants, en faisant le pays le plus peuplé de l'Union Européenne à cette époque.

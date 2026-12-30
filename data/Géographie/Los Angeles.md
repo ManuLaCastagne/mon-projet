@@ -41,7 +41,7 @@ Quelle ville américaine a accueilli les jeux Olympiques d'été en 1932 et 1984
 
 ###### Description
 
-[[Los Angeles]], située dans l'État de [[Géographie/Californie]], est la deuxième ville la plus peuplée des [[États-Unis]], après [[New York City]]. 
+[[Los Angeles]], située dans l'État de [[Californie]], est la deuxième ville la plus peuplée des [[États-Unis]], après [[New York City]]. 
 
 Fondée en 1781, elle est mondialement connue pour être le berceau de l'industrie cinématographique, notamment avec le quartier de [[Hollywood]]. 
 

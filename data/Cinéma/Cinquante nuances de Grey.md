@@ -44,4 +44,4 @@ Ce long-métrage met en scène [[Dakota Johnson]] et [[Jamie Dornan]] dans les r
 
 La bande originale, qui a également remporté un fort succès, inclut le titre "Love Me Like You Do" interprété par [[Ellie Goulding]], apportant une dimension musicale mémorable au film. 
 
-Avec une recette mondiale de plus de [[570 millions de dollars]], [[Cinquante nuances de Grey]] a également engendré deux suites directes, poursuivant l'histoire captivante d'Anastasia et Christian.
+Avec une recette mondiale de plus de 570 millions de dollars, [[Cinquante nuances de Grey]] a également engendré deux suites directes, poursuivant l'histoire captivante d'Anastasia et Christian.

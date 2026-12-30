@@ -21,9 +21,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel composé chimique, souvent utilisé comme arôme dans les parfums et les cosmétiques, est extrait du poivre noir et connu sous le nom de [[héliotropine]] ?
+Quel composé chimique, souvent utilisé comme arôme dans les parfums et les cosmétiques, est extrait du poivre noir et connu sous le nom de héliotropine ?
 
-Quel composé, dérivé souvent associé à une odeur douce rappelant la vanille, est également présent naturellement dans les gousses de [[vanilla planifolia]] ?
+Quel composé, dérivé souvent associé à une odeur douce rappelant la vanille, est également présent naturellement dans les gousses de vanilla planifolia ?
 
 ###### Description
 

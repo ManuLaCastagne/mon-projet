@@ -37,7 +37,7 @@ Quelle gymnaste française a été championne d'Europe au sol à Glasgow en 2018
 
 Quelle gymnaste est la Française la plus titrée aux championnats d'Europe de gymnastique artistique ?
 
-Qui a remporté la médaille d'or lors de la finale du [[concours général]] individuel féminin aux [[Championnats d'Europe de gymnastic artistique 2019]] ?
+Qui a remporté la médaille d'or lors de la finale du concours général individuel féminin aux [[Championnats d'Europe de gymnastic artistique 2019]] ?
 
 ###### Description
 

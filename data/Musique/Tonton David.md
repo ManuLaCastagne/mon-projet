@@ -37,7 +37,7 @@ revue_claude: 2026-12-28
 
 Quel artiste, décédé en 2021, a sorti le tube « Chacun sa route » pour le film « [[Un indien dans la ville]] » ?
 
-Quel chanteur de reggae voit sa chanson « [[Sûr et certain]] » reprise en 1994 dans les manifestations contre le [[contrat d'insertion professionnelle]] ?
+Quel chanteur de reggae voit sa chanson « [[Sûr et certain]] » reprise en 1994 dans les manifestations contre le contrat d'insertion professionnelle ?
 
 Quel chanteur de reggae interprète avec [[Valérie Lemercier]] « Quand on n'a plus rien à perdre » sur l'album « [[Les Enfoirés chantent Starmania]] » en 1993 ?
 

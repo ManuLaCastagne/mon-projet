@@ -35,7 +35,7 @@ Quel tableau célèbre de [[Pierre Paul Rubens]], peint vers [[1635-1640]], illu
 
 [[L'enlèvement des Sabines]] est une scène mythologique qui a inspiré de nombreux artistes, dont le sculpteur [[Giambologna]], qui a réalisé une célèbre sculpture en marbre entre 1579 et 1583. 
 
-Ce chef-d'œuvre se trouve aujourd'hui à la [[Loggia dei Lanzi]] à [[Florence]], en Italie, et est connu pour sa virtuosité technique de réaliser une haute sculpture en [[hélicoïdal]], une avancée artistique pour son époque. 
+Ce chef-d'œuvre se trouve aujourd'hui à la [[Loggia dei Lanzi]] à [[Florence]], en Italie, et est connu pour sa virtuosité technique de réaliser une haute sculpture en hélicoïdal, une avancée artistique pour son époque. 
 
 Un fait étonnant est que l'œuvre de [[Giambologna]] est souvent attribuée comme la première grande sculpture à être conçue sans un seul point central de vue, offrant ainsi une expérience à 360 degrés, ce qui pourrait surprendre de nombreux amateurs d'art classique. 
 

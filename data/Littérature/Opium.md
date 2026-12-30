@@ -38,7 +38,7 @@ Quelle drogue tirée du pavot [[Thomas De Quincey]] décrit-il dans ses Confessi
 
 ###### Description
 
-L'[[opium]] est une substance extraite de la capsule du [[pavot somnifère]], dont la culture est documentée par les [[Sumériens]] dès 3400 avant [[Jésus Christ]]. 
+L'[[opium]] est une substance extraite de la capsule du pavot somnifère, dont la culture est documentée par les [[Sumériens]] dès 3400 avant [[Jésus Christ]]. 
 
 Au XIXe siècle, l'[[opium]] connaît un essor notable en [[Europe]] grâce notamment au soutien de personnalités littéraires comme [[Charles Baudelaire]] et [[Thomas de Quincey]], qui en explorent les effets hallucinogènes et introspectifs dans leurs œuvres. 
 

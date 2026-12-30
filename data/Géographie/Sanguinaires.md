@@ -37,7 +37,7 @@ Quel archipel situé au large d'[[Ajaccio]] possède un phare de 1870, bâti sur
 
 Quel archipel corse a inspiré à [[Alphonse Daudet]] un récit des « [[Lettres de mon moulin]] » ?
 
-Quel archipel se trouve à l'entrée du [[golfe]] d'[[Ajaccio]] et est composé de quatre îlots, dont le plus grand est [[Mezu Mare]] ?
+Quel archipel se trouve à l'entrée du golfe d'[[Ajaccio]] et est composé de quatre îlots, dont le plus grand est [[Mezu Mare]] ?
 
 ###### Description
 

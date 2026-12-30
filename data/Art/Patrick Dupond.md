@@ -40,7 +40,7 @@ revue_claude: 2026-12-23
 
 Quel danseur français remporte en 1976 la médaille d'or du concours international de ballet de Varna, avant d'être nommé étoile de l'[[Opéra de Paris]] en 1980 ?
 
-Quel artiste a été nommé directeur de la [[danse]] à l'[[Opéra de Paris]] en 1990, succédant à [[Rudolf Noureev]] ?
+Quel artiste a été nommé directeur de la danse à l'[[Opéra de Paris]] en 1990, succédant à [[Rudolf Noureev]] ?
 
 Quel célèbre danseur a fait une apparition remarquée en tant que juré dans l'émission française [[Danse avec les stars]] en 2018 ? <!-- score: 4 -->
 

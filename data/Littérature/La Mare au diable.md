@@ -35,7 +35,7 @@ revue_claude: 2026-12-21
 
 ###### Questions
 
-Dans quel roman publié en 1846 par [[George Sand]] trouve-t-on des éléments inspirés de la vie quotidienne des [[paysans]] du [[Berry]] ?
+Dans quel roman publié en 1846 par [[George Sand]] trouve-t-on des éléments inspirés de la vie quotidienne des paysans du [[Berry]] ?
 
 Quel roman s'achève sur un « Appendice » où la noce de Germain sert de prétexte à consigner des coutumes rurales ?
 

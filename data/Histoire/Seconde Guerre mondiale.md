@@ -31,7 +31,7 @@ Quel conflit mondial, de 1939 à 1945, entraîne la dissolution de la [[Sociét�
 
 Quelle période de conflit a été marquée par l'utilisation du [[Blitzkrieg]] par l'[[Allemagne nazie]] et a vu la première utilisation d'armes nucléaires en [[1945]] ?
 
-Quel conflit mondial a débuté par l'invasion de la [[Pologne]] par l'[[Allemagne]] en [[septembre 1939]] et a impliqué les puissances de l'[[Axe]] et des [[Alliés]] ? <!-- score: 9 -->
+Quel conflit mondial a débuté par l'invasion de la [[Pologne]] par l'[[Allemagne]] en septembre [[1939]] et a impliqué les puissances de l'[[Axe]] et des [[Alliés]] ? <!-- score: 9 -->
 
 ###### Description
 

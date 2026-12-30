@@ -20,15 +20,15 @@ culture_g_justification: Structures animales trop vagues et peu stabilisées com
 
 ###### Questions
 
-Quel outil les [[geckos]] du Sud-Est asiatique utilisent-ils afin de grimper facilement aux parois lisses selon une étude de [[2002]] ?  
+Quel outil les geckos du Sud-Est asiatique utilisent-ils afin de grimper facilement aux parois lisses selon une étude de [[2002]] ?  
 
 De quel organe certains ophidiens sont dépourvues les espèces dites [[aglyphe]] ?
 
 Quel nom générique désigne la dent creuse des serpents venimeux, leur servant à injecter le venin ?
 
-Quelle structure originale est présente chez certaines espèces de serpents comme le [[boa constrictor]] et qui leur permet de s'agripper aux surfaces pour se déplacer, selon une observation détaillée en [[2005]] ?  
+Quelle structure originale est présente chez certaines espèces de serpents comme le boa constrictor et qui leur permet de s'agripper aux surfaces pour se déplacer, selon une observation détaillée en [[2005]] ?  
 
-Quel élément spécifique ont les pattes des [[araignées]] Salticidae pour faciliter leurs mouvements et leur permettre de capturer leur proie, un phénomène observé lors d'une étude en [[2019]] ?
+Quel élément spécifique ont les pattes des araignées Salticidae pour faciliter leurs mouvements et leur permettre de capturer leur proie, un phénomène observé lors d'une étude en [[2019]] ?
 
 ###### Description
 

@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-En Belgique et aux Pays-Bas, quel terme désigne un élu municipal qui assiste le [[bourgmestre]] dans ses fonctions ?
+En Belgique et aux Pays-Bas, quel terme désigne un élu municipal qui assiste le bourgmestre dans ses fonctions ?
 
 ###### Description
 

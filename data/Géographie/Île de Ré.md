@@ -36,7 +36,7 @@ revue_claude: 2026-12-18
 ![[Carte_Île de Ré.png]]
 ###### Questions
 
-Quelle [[île]] française, accessible grâce à un pont de près de trois kilomètres inauguré en 1988, est une destination prisée des touristes pour ses plages et ses paysages pittoresques ?
+Quelle île française, accessible grâce à un pont de près de trois kilomètres inauguré en 1988, est une destination prisée des touristes pour ses plages et ses paysages pittoresques ?
 
 Au nord de quelle île se trouve la réserve naturelle nationale de Lilleau des Niges, où transitent des dizaines de milliers d'oiseaux migrateurs ?
 

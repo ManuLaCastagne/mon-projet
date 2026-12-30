@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel dieu égyptien est considéré comme le [[dieu créateur]] dans la théologie memphite datant de la [[XXVe dynastie égyptienne]] ?
+Quel dieu égyptien est considéré comme le dieu créateur dans la théologie memphite datant de la [[XXVe dynastie égyptienne]] ?
 
 Quel dieu, souvent représenté comme un homme momifié tenant un sceptre, est associé à la création du monde par le pouvoir du verbe selon les croyances de l'[[Égypte antique]] ?
 

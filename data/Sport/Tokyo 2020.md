@@ -28,7 +28,7 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Lors de quels [[Jeux olympiques]] le [[skateboard]] fait-il son entrée comme discipline officielle ?
+Lors de quels [[Jeux olympiques]] le skateboard fait-il son entrée comme discipline officielle ?
 
 ###### Description
 

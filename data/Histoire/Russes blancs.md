@@ -30,7 +30,7 @@ revue_claude: 2026-12-25
 
 Durant la [[Guerre civile russe]], quel groupe anti-bolchévique formé en [[1917]] s'opposait aux [[Rouges]] en faveur du rétablissement de l'ordre ancien ?
 
-Quel nom est donné aux émigrés ayant quitté la [[Russie]] après la Révolution d'[[Octobre 1917]] et ayant soutenu l'armée contre-révolutionnaire lors du conflit civil ?
+Quel nom est donné aux émigrés ayant quitté la [[Russie]] après la Révolution d'Octobre [[1917]] et ayant soutenu l'armée contre-révolutionnaire lors du conflit civil ?
 
 En [[1920]], quel groupe organisé en exil s'est retrouvé principalement dans des pays comme la France et l'[[Allemagne]], tout en maintenant une identité culturelle et politique forte ?
 

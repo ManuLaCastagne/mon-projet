@@ -27,7 +27,7 @@ culture_g_justification: "Grande religion mondiale, le judaïsme ouvre sur l'his
 
 Quel courant religieux utilise le livre sacré connu sous le nom de [[Torah]] depuis environ 500 av. J.-C. ?
 
-Quelle religion célèbre la fête de [[Yom Kippour]] comme le jour le plus saint de l'année depuis l'époque de [[l'Exode]] supposé, soit approximativement 1440 av. J.-C. ?
+Quelle religion célèbre la fête de [[Yom Kippour]] comme le jour le plus saint de l'année depuis l'époque de l'[[Exode]] supposé, soit approximativement 1440 av. J.-C. ?
 
 Quel système de croyances reconnaît [[Moïse]] comme son principal prophète ayant reçu la Loi sur le [[Mont Sinaï]] autour de 1312 av. J.-C. ?
 

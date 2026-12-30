@@ -36,7 +36,7 @@ Quel film de [[Jean-Paul Salomé]] sorti en 2020 met en scène [[Isabelle Hupper
 
 Dans quel film Patience Portefeux, une quinquagénaire, est-elle interprétée par [[Isabelle Huppert]] ?
 
-Quel film de [[Jean-Paul Salomé]] adapte le roman d'[[Hannelore Cayre]] couronné en 2017 par le [[prix du polar européen]] ?
+Quel film de [[Jean-Paul Salomé]] adapte le roman d'[[Hannelore Cayre]] couronné en 2017 par le prix du polar européen ?
 
 ###### Description
 

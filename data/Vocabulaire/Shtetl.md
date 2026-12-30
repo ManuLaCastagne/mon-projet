@@ -22,11 +22,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle est la traduction en [[yiddish]] du mot "petite ville" désignant traditionnellement un village juif d'Europe de l'Est? <!-- score: 4 -->
+Quelle est la traduction en yiddish du mot "petite ville" désignant traditionnellement un village juif d'Europe de l'Est? <!-- score: 4 -->
 
 Quel terme désigne les communautés juives traditionnelles qui existaient principalement dans les zones rurales de [[Pologne]] et de [[Lituanie]] avant la [[Seconde Guerre mondiale]]?
 
-Comment appelle-t-on les villages qui étaient des centres de la culture [[yiddish]] avant leur destruction pendant la [[Shoah]]?
+Comment appelle-t-on les villages qui étaient des centres de la culture yiddish avant leur destruction pendant la [[Shoah]]?
 
 ###### Description
 
@@ -34,6 +34,6 @@ Le mot "Shtetl" désigne une petite ville ou un village avec une importante comm
 
 Ces communautés ont prospéré avant la [[Seconde Guerre mondiale]], offrant un aperçu unique des traditions et de la vie juive en [[Ashkénaze]]. 
 
-Les [[shtetls]] ont souvent été immortalisés dans la littérature yiddish, notamment dans les œuvres de [[Sholem Aleichem]], qui inspira les célèbres histoires à la base de la comédie musicale "[[Un violon sur le toit]]". 
+Les shtetls ont souvent été immortalisés dans la littérature yiddish, notamment dans les œuvres de [[Sholem Aleichem]], qui inspira les célèbres histoires à la base de la comédie musicale "[[Un violon sur le toit]]". 
 
-Aujourd'hui, les [[shtetls]] représentent non seulement un chapitre passé de l'histoire juive, mais aussi un symbole de résilience et de communauté.
+Aujourd'hui, les shtetls représentent non seulement un chapitre passé de l'histoire juive, mais aussi un symbole de résilience et de communauté.

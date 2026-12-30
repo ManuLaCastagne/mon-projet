@@ -36,9 +36,9 @@ revue_claude: 2026-12-14
 
 Quel bactériologiste allemand reçut le [[prix Nobel de physiologie ou médecine]] de 1905 pour la découverte du bacille de la tuberculose ?
 
-Quel médecin allemand fit ses premières découvertes célèbres sur la [[maladie du charbon]], publiées en 1876 par Ferdinand Cohn ?
+Quel médecin allemand fit ses premières découvertes célèbres sur la maladie du charbon, publiées en 1876 par Ferdinand Cohn ?
 
-Quel médecin et microbiologiste allemand a identifié [[Vibrio cholerae]] comme l'agent causal du [[choléra]] en [[1884]]? <!-- score: 4 -->
+Quel médecin et microbiologiste allemand a identifié [[Vibrio cholerae]] comme l'agent causal du choléra en [[1884]]? <!-- score: 4 -->
 
 ###### Description
 

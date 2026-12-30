@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le lieu de résidence des [[dieux olympiens]] selon la [[mythologie grecque]], situé sur une montagne en [[Thessalie]]?
+Quel est le lieu de résidence des dieux olympiens selon la [[mythologie grecque]], situé sur une montagne en [[Thessalie]]?
 
 Quel sommet sert de demeure aux principaux dieux grecs dans les poèmes d'Homère ?
 

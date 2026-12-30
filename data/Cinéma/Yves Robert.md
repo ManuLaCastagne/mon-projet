@@ -36,7 +36,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel réalisateur a dirigé la comédie classique "[[Un éléphant, ça trompe énormément]]", sortie en 1976, qui reste un incontournable du [[cinéma]] français du XXe siècle ?  
+Quel réalisateur a dirigé la comédie classique "[[Un éléphant, ça trompe énormément]]", sortie en 1976, qui reste un incontournable du cinéma français du XXe siècle ?  
 
 Qui a réalisé les adaptations cinématographiques des célèbres romans de [[Marcel Pagnol]], "La Gloire de mon père" et "Le Château de ma mère", sortis respectivement en 1990 ?
 

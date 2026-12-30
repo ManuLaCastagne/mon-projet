@@ -37,7 +37,7 @@ Quelle ville des [[Pyrénées-Atlantiques]] accueille un [[Grand Prix automobile
 
 Dans quelle ville du sud-ouest de la France est né, le 13 décembre 1553, au château royal, le futur roi [[Henri IV]] ?
 
-Quelle ville a vu s'installer en 1908 un [[funiculaire]] reliant sa gare à la ville haute ?
+Quelle ville a vu s'installer en 1908 un funiculaire reliant sa gare à la ville haute ?
 
 ###### Description
 

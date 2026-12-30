@@ -32,7 +32,7 @@ revue_claude: 2026-11-26
 
 Quel détective enquête sur le meurtre de Ratchett dans « [[Le Crime de l'Orient-Express]] », roman d'[[Agatha Christie]] paru en 1934 ?
 
-Quel célèbre détective belge de fiction, apparu pour la première fois en 1920 dans le roman "[[La Mystérieuse Affaire de Styles]]", utilise souvent ses "[[petites cellules grises]]" pour résoudre des enquêtes complexes ?
+Quel célèbre détective belge de fiction, apparu pour la première fois en 1920 dans le roman "[[La Mystérieuse Affaire de Styles]]", utilise souvent ses "petites cellules grises" pour résoudre des enquêtes complexes ?
 
 Quel personnage [[David Suchet]] a-t-il incarné dans 70 épisodes d'une série britannique diffusée de 1989 à 2013 ?
 

@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel est le mot utilisé en [[Indonésie]] pour désigner le buffle d'eau domestique, un animal souvent employé dans l'agriculture et la riziculture?
 
-Quel bovidé est essentiel dans les rituels et traditions de certaines cultures [[indonésiennes]], notamment lors des cérémonies de [[Tana Toraja]]?
+Quel bovidé est essentiel dans les rituels et traditions de certaines cultures indonésiennes, notamment lors des cérémonies de [[Tana Toraja]]?
 
 ###### Description
 

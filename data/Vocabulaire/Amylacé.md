@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel adjectif décrit une substance qui contient de l'[[amidon]], souvent présente dans les aliments comme les pommes de terre et le riz ?
+Quel adjectif décrit une substance qui contient de l'amidon, souvent présente dans les aliments comme les pommes de terre et le riz ?
 
 ###### Description
 

@@ -29,7 +29,7 @@ Avec quel poisson plat confond-on souvent la barbue, dont la chair est pourtant 
 
 Quel poisson plat gaucher, qui repose sur sa face droite, porte sur sa face supérieure des tubercules osseux épars ?
 
-Quel poisson au corps plat, pas si "rapide", et appelé "[[faisan de la mer]]", cuit dans une poissonnière allongée ? <!-- score: 3 -->
+Quel poisson au corps plat, pas si "rapide", et appelé "faisan de la mer", cuit dans une poissonnière allongée ? <!-- score: 3 -->
 
 ###### Description
 

@@ -30,9 +30,9 @@ revue_claude: 2026-12-24
 
 Quel nom de code anglais a-t-on donné à l'opération ayant conduit au débarquement de Normandie le 6 juin 1944 ?
 
-Quel était le nom de code de l'opération militaire alliée lancée le [[6 juin 1944]] pour libérer l'Europe de l'Ouest de l'occupation nazie pendant la [[Seconde Guerre mondiale]] ?
+Quel était le nom de code de l'opération militaire alliée lancée le 6 juin [[1944]] pour libérer l'Europe de l'Ouest de l'occupation nazie pendant la [[Seconde Guerre mondiale]] ?
 
-Quelle opération a commencé avec le [[Débarquement de Normandie]], qui est une partie emblématique de l'histoire militaire du XXe siècle, marquant le tournant décisif en faveur des Alliés pendant [[la Seconde Guerre mondiale]] ?
+Quelle opération a commencé avec le [[Débarquement de Normandie]], qui est une partie emblématique de l'histoire militaire du XXe siècle, marquant le tournant décisif en faveur des Alliés pendant la [[Seconde Guerre mondiale]] ?
 
 Quel est le nom associé à l'opération comprenant des campagnes comme [[Operation Neptune]], qui faisait partie d'un plan stratégique pour libérer la France et repousser les forces de l'Axe en [[1944]] ?
 

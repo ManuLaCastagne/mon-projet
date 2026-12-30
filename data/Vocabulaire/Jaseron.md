@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom du [[terme]] utilisé en [[bijouterie]] pour désigner une chaîne constituée de mailles rondes ?
+Quel est le nom du terme utilisé en bijouterie pour désigner une chaîne constituée de mailles rondes ?
 
-Quelle est l'appellation d'un [[style]] de chaîne standard souvent utilisée pour des bijoux comme les bracelets et les colliers ?
+Quelle est l'appellation d'un style de chaîne standard souvent utilisée pour des bijoux comme les bracelets et les colliers ?
 
-Quel type de [[chaîne]] est traditionnellement utilisé pour sa simplicité et sa fonctionnalité dans la [[joaillerie]] ?
+Quel type de chaîne est traditionnellement utilisé pour sa simplicité et sa fonctionnalité dans la joaillerie ?
 
 ###### Description
 

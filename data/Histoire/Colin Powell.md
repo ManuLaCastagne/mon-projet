@@ -33,7 +33,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel [[général]] est devenu le premier [[Conseiller à la sécurité nationale afro-américain]] des [[États-Unis]] en [[1987]] sous l'administration [[Reagan]] ?
+Quel général est devenu le premier [[Conseiller à la sécurité nationale afro-américain]] des [[États-Unis]] en [[1987]] sous l'administration [[Reagan]] ?
 
 Qui a été le premier [[Afro-Américain]] à servir comme [[secrétaire d'État]] des [[États-Unis]] sous le président [[George W. Bush]] de [[2001]] à [[2005]] ?
 

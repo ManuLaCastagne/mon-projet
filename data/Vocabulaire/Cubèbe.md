@@ -21,11 +21,11 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quelle espèce de ''Piper'' originaire d'Asie du Sud-Est donne une épice au goût plus fort que le [[poivre]] ?
+Quelle espèce de ''Piper'' originaire d'Asie du Sud-Est donne une épice au goût plus fort que le poivre ?
 
 Quelle épice, obtenue de baies récoltées avant maturité puis séchées et moulues, porte aussi le nom de poivre de Java ?
 
-Quelle épice, aussi appelée poivre à queue ou poivre du Kissi, entre souvent dans les poudres de [[curry]] ?
+Quelle épice, aussi appelée poivre à queue ou poivre du Kissi, entre souvent dans les poudres de curry ?
 
 ###### Description
 

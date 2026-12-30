@@ -28,7 +28,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quelle paire de soeurs françaises a marqué l'histoire en remportant l'or et l'argent en [[ski alpin]] lors des [[Jeux olympiques d'hiver]] de [[1964]] à [[Innsbruck]] ?
+Quelle paire de soeurs françaises a marqué l'histoire en remportant l'or et l'argent en ski alpin lors des [[Jeux olympiques d'hiver]] de [[1964]] à [[Innsbruck]] ?
 
 ###### Description
 

@@ -32,7 +32,7 @@ Quel ministre de [[Louis XV]], qui a joué un rôle clé dans la politique étra
 
 Quel noble a orchestré le [[Pacte de Famille]] de 1761 entre la France et l'Espagne ? <!-- score: 5 -->
 
-Quel duc célèbre pour ses réformes militaires, a travaillé à la modernisation de la [[marine française]] au milieu du XVIIIe siècle ? <!-- score: 5 -->
+Quel duc célèbre pour ses réformes militaires, a travaillé à la modernisation de la marine française au milieu du XVIIIe siècle ? <!-- score: 5 -->
 ###### Description
 
 [[Étienne François, duc de Choiseul]] (1719-1785) fut un homme d'État influent sous le règne de [[Louis XV]], jouant un rôle clé dans la politique extérieure de la France au XVIIIe siècle. 

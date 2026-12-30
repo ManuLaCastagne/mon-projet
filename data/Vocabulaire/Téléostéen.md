@@ -24,7 +24,7 @@ indice_6 :
 
 Dans quelle catégorie de poissons retrouve-t-on la majorité des espèces connues, qui incluent la carpe et le thon ?
 
-Quel est le [[groupe]] zoologique qui représente environ 96 % de toutes les espèces de poissons osseux vivants, également appelé [[Osteichthyes]] ?
+Quel est le groupe zoologique qui représente environ 96 % de toutes les espèces de poissons osseux vivants, également appelé [[Osteichthyes]] ?
 
 Quel est le nom donné au vaste groupe de poissons caractérisés par des squelettes largement osseux et un processus évolutif explosif durant le [[Crétacé]] ? <!-- score: 4 -->
 

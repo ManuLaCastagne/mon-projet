@@ -42,7 +42,7 @@ Quel réalisateur a lui-même interprété [[Noé]] dans [[La Bible (film)]] de 
 Quel cinéaste a dirigé sa fille Anjelica dans « [[L'Honneur des Prizzi]] » (1985), rôle qui lui valut l'Oscar du meilleur second rôle féminin ?
 ###### Description
 
-[[John Huston]] était un réalisateur emblématique du [[cinéma]] américain, connu pour sa vision unique et son style narratif marquant. 
+[[John Huston]] était un réalisateur emblématique du cinéma américain, connu pour sa vision unique et son style narratif marquant. 
 
 C'est **John Huston** qui a l'idée originale de demander à [[Charlie Chaplin]] de jouer le rôle de Noé. Chaplin a refusé, n'aimant pas l'idée d'apparaître dans un film dirigé par un autre réalisateur. Le rôle a également été offert à [[Alec Guinness]]. John Huston décide finalement d'interpréter lui-même le rôle de Noé.
 

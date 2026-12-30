@@ -38,7 +38,7 @@ Quelle top-model brésilienne des années 2000-2010 a épousé [[Tom Brady]], st
 
 ###### Description
 
-[[Gisele Bündchen]], née en 1980 au [[Brésil]], est une personnalité influente de la mode ayant également marqué le monde de la [[télévision]] grâce à ses multiples apparitions dans des émissions et des talk-shows internationaux. 
+[[Gisele Bündchen]], née en 1980 au [[Brésil]], est une personnalité influente de la mode ayant également marqué le monde de la télévision grâce à ses multiples apparitions dans des émissions et des talk-shows internationaux. 
 
 En 2004, elle est devenue l’un des "Anges" les plus célèbres de [[Victoria's Secret]], ce qui a puissamment accru sa notoriété à l'écran. 
 

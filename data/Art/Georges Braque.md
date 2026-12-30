@@ -36,7 +36,7 @@ revue_claude: 2026-12-23
 
 ###### Questions
 
-Quel peintre, cofondateur du [[cubisme]] avec [[Pablo Picasso]], est grièvement blessé le 11 mai 1915 à [[Neuville-Saint-Vaast]] ?
+Quel peintre, cofondateur du cubisme avec [[Pablo Picasso]], est grièvement blessé le 11 mai 1915 à [[Neuville-Saint-Vaast]] ?
 
 Quel peintre est en 1961 le premier à être exposé de son vivant au [[musée du Louvre]] ?
 

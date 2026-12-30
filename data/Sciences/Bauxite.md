@@ -28,11 +28,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le minerai principalement utilisé pour l'extraction de l'[[aluminium]], découvert en [[1821]] par le géologue français [[Pierre Berthier]] dans les [[Baux-de-Provence]] ?
+Quel est le minerai principalement utilisé pour l'extraction de l'aluminium, découvert en [[1821]] par le géologue français [[Pierre Berthier]] dans les [[Baux-de-Provence]] ?
 
-Quel minerai a été nommé d'après le village des [[Baux-de-Provence]] et constitue la principale source de production mondiale d'[[aluminium]] ?
+Quel minerai a été nommé d'après le village des [[Baux-de-Provence]] et constitue la principale source de production mondiale d'aluminium ?
 
-Quel minerai, crucial pour l'industrie de l'[[aluminium]], a été découvert au début du XIXe siècle et dont les principaux producteurs sont [[Australie]], [[Guinée]] et [[Jamaïque]] ?
+Quel minerai, crucial pour l'industrie de l'aluminium, a été découvert au début du XIXe siècle et dont les principaux producteurs sont [[Australie]], [[Guinée]] et [[Jamaïque]] ?
 
 ###### Description
 

@@ -21,9 +21,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom donné à la région radiale perforée de certains [[échinodermes]], comme les [[oursins]] et les [[étoiles de mer]] ?
+Quel est le nom donné à la région radiale perforée de certains échinodermes, comme les oursins et les étoiles de mer ?
 
-Quel terme spécifique désigne les lignes régulières de plaques perforées servant de support aux [[podia]] chez les [[échinodermes]] ?
+Quel terme spécifique désigne les lignes régulières de plaques perforées servant de support aux podia chez les échinodermes ?
 
 ###### Description
 

@@ -40,6 +40,6 @@ L'[[Empire inca]], également appelé [[Tahuantinsuyo]], fut l'une des civilisat
 
 Son célèbre réseau de routes, connu sous le nom de [[Qhapaq Ñan]], s'étendait sur environ 40 000 kilomètres, illustrant une maîtrise impressionnante de la gestion territoriale et de l'ingénierie, sans avoir recours à la roue ou à des bêtes de trait.
 
-Un fait étonnant est que l'[[Empire inca]], bien qu'étant une société sans système d'écriture formel, était capable de conserver des informations complexes grâce aux [[quipus]], un ingénieux système de cordes nouées.
+Un fait étonnant est que l'[[Empire inca]], bien qu'étant une société sans système d'écriture formel, était capable de conserver des informations complexes grâce aux quipus, un ingénieux système de cordes nouées.
 
 L'empereur [[Atahualpa]], le dernier grand souverain inca, fut capturé par le conquistador espagnol [[Francisco Pizarro]] lors de leur fameuse rencontre à [[Cajamarca]] en 1532, menant à la chute rapide de cet empire autrefois florissant.

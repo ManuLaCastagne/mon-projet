@@ -35,7 +35,7 @@ Quelle série de [[Jean Van Hamme]] et [[William Vance]], lancée en 1984, suit 
 
 Quel héros amnésique, tatoué d'un nombre en chiffres romains, a été adapté en série télévisée en 2008 ?
 
-Quel [[thriller politico-espionnage]] introduit un personnage en quête de vérité après avoir été accusé d'avoir assassiné le président des [[États-Unis]] ?
+Quel thriller politico-espionnage introduit un personnage en quête de vérité après avoir été accusé d'avoir assassiné le président des [[États-Unis]] ?
 
 ###### Description
 

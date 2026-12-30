@@ -41,7 +41,7 @@ Quelle est la capitale du [[Brésil]] qui a été inaugurée en 1960 après avoi
 Quelle ville, dont la construction débute en 1956, devait mettre fin à la rivalité entre [[Rio de Janeiro]] et [[São Paulo]] ?
 ###### Description
 
-[[Géographie/Brasilia]], la capitale du [[Brésil]], a été inaugurée en 1960 et est le fruit de l'imagination audacieuse de l'architecte [[Oscar Niemeyer]] et de l'urbaniste [[Lucio Costa]]. 
+[[Brasilia]], la capitale du [[Brésil]], a été inaugurée en 1960 et est le fruit de l'imagination audacieuse de l'architecte [[Oscar Niemeyer]] et de l'urbaniste [[Lucio Costa]]. 
 
 Inscrite au patrimoine mondial de l'[[UNESCO]] depuis 1987, elle est reconnue pour son architecture moderniste et ses bâtiments emblématiques tels que le [[Palácio da Alvorada]], résidence officielle du président du Brésil. 
 

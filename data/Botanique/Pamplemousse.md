@@ -19,7 +19,7 @@ culture_g_justification: "Agrume courant et souvent confondu avec le pomélo, in
 ![[Pasted image 20250419221701.png]]
 ###### Questions
 
-Quel fruit très prisé en Asie, est nommé "[[shadock]]" en anglais et produit par un arbre nommé citrus maxima ? <!-- score: 6 -->
+Quel fruit très prisé en Asie, est nommé "shadock" en anglais et produit par un arbre nommé citrus maxima ? <!-- score: 6 -->
 ###### Description
 
 Le "Pamplemousse", connu scientifiquement sous le nom de [[Citrus maxima]], appartient à la famille botanique des [[Rutacées]] et trouve son origine dans l'Asie du Sud-Est.  

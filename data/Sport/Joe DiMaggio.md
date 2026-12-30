@@ -33,11 +33,11 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quel joueur de [[baseball]] a porté les couleurs des Yankees de New York de 1936 à 1951 et remporté neuf fois les Séries mondiales ?
+Quel joueur de baseball a porté les couleurs des Yankees de New York de 1936 à 1951 et remporté neuf fois les Séries mondiales ?
 
 Quel joueur de baseball américain détient le record de 56 matchs consécutifs avec au moins un coup sûr ?
 
-Quel célèbre joueur de [[baseball]] était marié à [[Marilyn Monroe]] en [[1954]] ?
+Quel célèbre joueur de baseball était marié à [[Marilyn Monroe]] en [[1954]] ?
 
 ###### Description
 

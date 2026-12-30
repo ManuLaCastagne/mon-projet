@@ -32,9 +32,9 @@ Quelle entité fascinante, prédite par la théorie de la relativité générale
 
 ###### Description
 
-Les [[trous noirs]] sont des régions de l'espace où la gravité est si intense que rien, pas même la lumière, ne peut s'en échapper, un concept qui a fasciné de nombreux scientifiques depuis le début du XXe siècle. 
+Les trous noirs sont des régions de l'espace où la gravité est si intense que rien, pas même la lumière, ne peut s'en échapper, un concept qui a fasciné de nombreux scientifiques depuis le début du XXe siècle. 
 
-L'astrophysicien [[Albert Einstein]], né à [[Ulm]] en 1879, a contribué à la théorie des [[trous noirs]] par le biais de sa théorie de la relativité générale, publiée en 1915. 
+L'astrophysicien [[Albert Einstein]], né à [[Ulm]] en 1879, a contribué à la théorie des trous noirs par le biais de sa théorie de la relativité générale, publiée en 1915. 
 
 Un fait étonnant à noter est que le trou noir nommé [[TON 618]], découvert en 1957, est l'un des plus massifs jamais identifiés, avec une masse d'environ 66 milliards de fois celle du Soleil, un record qui pourrait surprendre lors d'un quiz. 
 

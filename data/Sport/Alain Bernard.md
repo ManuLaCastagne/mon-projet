@@ -34,7 +34,7 @@ culture_g_justification: "Nageur français associé aux Jeux de Pékin et aux re
 
 Quel nageur français a remporté trois médailles lors des [[Jeux olympiques de Pékin]] en [[2008]] ?
 
-Quel sportif a détenu le record du monde du 100 mètres nage libre en [[grand bassin]] en [[2008]] ?
+Quel sportif a détenu le record du monde du 100 mètres nage libre en grand bassin en [[2008]] ?
 
 Quel nageur a obtenu une médaille d'or à l'épreuve du relais 4x100 mètres nage libre aux [[Jeux olympiques de Londres]] en [[2012]] ?
 

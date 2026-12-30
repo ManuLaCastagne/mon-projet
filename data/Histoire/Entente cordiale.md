@@ -28,7 +28,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel accord historique a été signé le 8 avril 1904 entre [[la France]] et [[le Royaume-Uni]] pour régler les différends coloniaux en [[Afrique]] et [[Asie]] et qui a contribué à l'alignement des deux puissances européennes avant la [[Première Guerre mondiale]] ? <!-- score: 4 -->
+Quel accord historique a été signé le 8 avril 1904 entre la [[France]] et le [[Royaume-Uni]] pour régler les différends coloniaux en [[Afrique]] et [[Asie]] et qui a contribué à l'alignement des deux puissances européennes avant la [[Première Guerre mondiale]] ? <!-- score: 4 -->
 ###### Description
 
 L'[[Entente cordiale]] est un accord diplomatique conclu en [[1904]] entre le [[Royaume-Uni]] et la France, principalement pour apaiser les tensions coloniales entre les deux nations. 

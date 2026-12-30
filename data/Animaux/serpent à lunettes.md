@@ -4,4 +4,4 @@ culture_g_justification: "Serpent célèbre dans le monde indien, il peut appara
 ---
 ###### Questions
 
-Sous quelle locution désigne-t-on également le [[cobra indien]] ou [[naja]] ?
+Sous quelle locution désigne-t-on également le cobra indien ou naja ?

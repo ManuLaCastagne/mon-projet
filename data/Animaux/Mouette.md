@@ -25,10 +25,10 @@ revue_claude: 2026-12-27
 
 ###### Description
 
-Les [[mouettes]] sont des [[Oiseaux|oiseaux]] de mer appartenant principalement à la famille des laridés et sont souvent observées sur les côtes, les ports et aux abords des plans d'eau douce. 
+Les mouettes sont des [[Oiseaux|oiseaux]] de mer appartenant principalement à la famille des laridés et sont souvent observées sur les côtes, les ports et aux abords des plans d'eau douce. 
 
-Parmi les espèces les plus connues se trouve la [[mouette rieuse]], qui est facilement identifiable par sa tête brun chocolat durant la saison de reproduction. 
+Parmi les espèces les plus connues se trouve la mouette rieuse, qui est facilement identifiable par sa tête brun chocolat durant la saison de reproduction. 
 
 En termes de longévité, il est notable que certaines espèces de mouettes peuvent vivre plus de 30 ans, un chiffre étonnant pour des oiseaux de cette taille. 
 
-En 1989, une [[mouette rieuse]] a été baguée au Royaume-Uni, et elle a établi un record d'âge en étant observée vivante et en bonne santé en 2012, soit 23 ans plus tard.
+En 1989, une mouette rieuse a été baguée au Royaume-Uni, et elle a établi un record d'âge en étant observée vivante et en bonne santé en 2012, soit 23 ans plus tard.

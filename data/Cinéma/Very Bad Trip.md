@@ -40,6 +40,6 @@ Dans quelle comédie [[Bradley Cooper]], [[Ed Helms]] et [[Zach Galifianakis]] c
 
 ###### Description
 
-Le film [[Very Bad Trip]], dont le titre original est [[The Hangover]], est une comédie américaine sortie en 2009, réalisée par [[Todd Phillips]]. L'histoire suit les mésaventures de quatre amis - [[Phil]], [[Stu]], [[Alan]] et [[Doug]] - lors d'un enterrement de vie de garçon à [[Sport/Las Vegas]], où ils se réveillent après une nuit de fête sans se rappeler ce qui s'est passé, alors que Doug, le futur marié, a disparu. 
+Le film [[Very Bad Trip]], dont le titre original est [[The Hangover]], est une comédie américaine sortie en 2009, réalisée par [[Todd Phillips]]. L'histoire suit les mésaventures de quatre amis - [[Phil]], [[Stu]], [[Alan]] et [[Doug]] - lors d'un enterrement de vie de garçon à [[Las Vegas]], où ils se réveillent après une nuit de fête sans se rappeler ce qui s'est passé, alors que Doug, le futur marié, a disparu. 
 
-Le film a connu un immense succès au box-office, rapportant plus de [[467 millions de dollars]] dans le monde entier, ce qui a conduit à la création de deux suites, sorties en 2011 et 2013. [[Very Bad Trip]] a également remporté le [[Golden Globe]] de la meilleure comédie ou comédie musicale en 2010, renforçant son statut culte dans la culture populaire.
+Le film a connu un immense succès au box-office, rapportant plus de 467 millions de dollars dans le monde entier, ce qui a conduit à la création de deux suites, sorties en 2011 et 2013. [[Very Bad Trip]] a également remporté le [[Golden Globe]] de la meilleure comédie ou comédie musicale en 2010, renforçant son statut culte dans la culture populaire.

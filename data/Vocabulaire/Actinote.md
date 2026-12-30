@@ -21,7 +21,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel minéral vert grisâtre, de la famille des silicates, appartient au groupe des [[amphibole]]s calciques ferromagnésiennes ?
+Quel minéral vert grisâtre, de la famille des silicates, appartient au groupe des amphiboles calciques ferromagnésiennes ?
 
 Quel minéral des roches métamorphiques tire son nom du grec ''aktis'', « rayon », en allusion à ses cristaux fibreux et radiés ?
 

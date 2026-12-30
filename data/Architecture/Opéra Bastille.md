@@ -37,7 +37,7 @@ Quel bâtiment a été inauguré le 13 juillet 1989 pour célébrer le bicentena
 
 Quel édifice parisien conçu par l'architecte [[Carlos Ott]] a été sélectionné parmi 744 projets lors d'un concours international en 1983 ?
 
-Quel lieu parisien abrite une scène de 750 m², l'une des plus grandes de France, et a coûté environ 2,8 milliards de [[francs français]] à sa construction ?
+Quel lieu parisien abrite une scène de 750 m², l'une des plus grandes de France, et a coûté environ 2,8 milliards de francs français à sa construction ?
 
 ###### Description
 

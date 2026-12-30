@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quelle structure en forme de portail, typique de l'architecture [[indienne]], souvent ornée de sculptures élaborées et utilisée précisément comme entrée monumentale dans les stupas ?
+Quelle structure en forme de portail, typique de l'architecture indienne, souvent ornée de sculptures élaborées et utilisée précisément comme entrée monumentale dans les stupas ?
 
 ###### Description
 
-Le mot "Torana" désigne en [[Inde]] une structure en forme de portail, typique de l'architecture [[indienne]], souvent ornée de sculptures élaborées et utilisée précisément comme entrée monumentale dans les stupas du [[Bouddhisme]] et temples de l'[[Hindouisme]]. 
+Le mot "Torana" désigne en [[Inde]] une structure en forme de portail, typique de l'architecture indienne, souvent ornée de sculptures élaborées et utilisée précisément comme entrée monumentale dans les stupas du [[Bouddhisme]] et temples de l'[[Hindouisme]]. 
 
 Au site de [[Sanchi]], l'un des exemples les plus célèbres de toranas peut être trouvé, où ces portes sculptées se dressent harmonieusement autour du grand [[stupa]], inscrites au patrimoine mondial de l'[[UNESCO]]. 
 

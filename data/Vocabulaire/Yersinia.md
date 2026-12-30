@@ -21,9 +21,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le genre de bactéries, dont certaines espèces provoquent la [[peste bubonique]] ?
+Quel est le genre de bactéries, dont certaines espèces provoquent la peste bubonique ?
 
-Quel micro-organisme, nommé en l'honneur du bactériologiste [[Alexandre Yersin]], inclut des pathogènes connus pour causer la [[gastro-entérite]] et autres infections intestinales ?
+Quel micro-organisme, nommé en l'honneur du bactériologiste [[Alexandre Yersin]], inclut des pathogènes connus pour causer la gastro-entérite et autres infections intestinales ?
 
 ###### Description
 

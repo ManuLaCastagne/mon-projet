@@ -48,4 +48,4 @@ Malgré sa petite taille, Guernesey jouit d'une grande autonomie sous le statut 
 
 Un fait étonnant à propos de Guernesey est qu'elle était l'un des rares territoires britanniques occupés par l'Allemagne nazie pendant la [[Seconde Guerre mondiale]] de 1940 à 1945, laissant derrière elle de nombreux vestiges défensifs qui attirent encore aujourd'hui les passionnés d'histoire.
 
-En outre, l'île est célèbre pour son climat doux, qui permet à des plantes méditerranéennes comme le [[geranium maderense]] de fleurir, un spectacle atypique pour une île située à cette latitude.
+En outre, l'île est célèbre pour son climat doux, qui permet à des plantes méditerranéennes comme le geranium maderense de fleurir, un spectacle atypique pour une île située à cette latitude.

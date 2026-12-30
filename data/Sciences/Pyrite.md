@@ -27,7 +27,7 @@ culture_g_justification: "Minéral célèbre par son surnom d’or des fous, ave
 
 ###### Questions
 
-Ce minéral surnommé "l'or des fous" a souvent été confondu avec de l'or véritable par les chercheurs de [[l'Eldorado]] au [[XVIe siècle]], quelle est sa composition principale?
+Ce minéral surnommé "l'or des fous" a souvent été confondu avec de l'or véritable par les chercheurs de l'[[Eldorado]] au [[XVIe siècle]], quelle est sa composition principale?
 
 Quel est le minéral qui génère des étincelles lorsqu'il est heurté contre de l'acier, propriété largement utilisée dans les amorces d'armes à feu au [[XVIIe siècle]]?
 

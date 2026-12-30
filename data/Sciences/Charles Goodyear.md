@@ -37,7 +37,7 @@ Quel inventeur a découvert le procédé de vulcanisation du caoutchouc en [[183
 
 Quel est le nom de l'inventeur américain ayant breveté la technique de la vulcanisation du caoutchouc en [[1844]] ?
 
-Quel scientifique est associé à la découverte qui a permis d'améliorer la durabilité du caoutchouc, changeant ainsi l'industrie des [[pneus]] et des [[bottes en caoutchouc]] ?
+Quel scientifique est associé à la découverte qui a permis d'améliorer la durabilité du caoutchouc, changeant ainsi l'industrie des pneus et des bottes en caoutchouc ?
 
 ###### Description
 

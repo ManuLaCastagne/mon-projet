@@ -46,6 +46,6 @@ L'océan [[Pacifique]] est le plus vaste de la planète, couvrant environ 63 mil
 
 Entouré par des pays comme [[Japon]], [[Chili]] et [[Australie]], il abrite le [[Point Nemo]], également connu sous le nom de "Point d'inaccessibilité", qui est situé à environ 2 688 kilomètres de toute terre émergée et souvent utilisé comme cimetière pour les satellites.
 
-Un des faits étonnants concernant l'océan [[Pacifique]] est qu'il est le théâtre de la plus haute montagne du monde lorsqu'on mesure depuis sa base océanique jusqu'à son sommet : le [[Mauna Kea]] à [[Géographie/Hawaï]] mesure plus de 10 000 mètres de hauteur, surpassant même l'[[Mont Everest]], mais seuls 4 205 mètres s'élèvent au-dessus du niveau de la mer.
+Un des faits étonnants concernant l'océan [[Pacifique]] est qu'il est le théâtre de la plus haute montagne du monde lorsqu'on mesure depuis sa base océanique jusqu'à son sommet : le [[Mauna Kea]] à [[Hawaï]] mesure plus de 10 000 mètres de hauteur, surpassant même l'[[Mont Everest]], mais seuls 4 205 mètres s'élèvent au-dessus du niveau de la mer.
 
 Découvert en 1513 par l'explorateur espagnol [[Vasco Núñez de Balboa]], l'océan a été baptisé "Pacifique" par le navigateur [[Ferdinand Magellan]] en 1521, en raison de la sérénité relative de ses eaux par rapport aux tempêtes de l'océan Atlantique qu'il venait de traverser.

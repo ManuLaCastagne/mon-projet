@@ -28,13 +28,13 @@ revue_claude: 2026-12-06
 
 Quel nom de code a été donné à l'invasion alliée de la [[Normandie]] le 6 juin [[1944]] ?
 
-Quelle opération militaire alliée a marqué le début de la libération de l'Europe occidentale occupée par les [[nazis]] pendant la [[Seconde Guerre mondiale]] ?
+Quelle opération militaire alliée a marqué le début de la libération de l'Europe occidentale occupée par les nazis pendant la [[Seconde Guerre mondiale]] ?
 
 Quel est le nom de l'opération qui a débuté par le débarquement en [[Normandie]] et a impliqué cinq plages principales nommées [[Utah]], [[Omaha]], [[Gold]], [[Juno]] et [[Sword]] ?
 
 ###### Description
 
-L'[[Opération Overlord]] est le nom de code désignant le débarquement allié en [[Normandie]], qui a commencé le [[6 juin 1944]], marquant le début de la libération de l'Europe occidentale occupée par l'Allemagne nazie pendant la [[Seconde Guerre mondiale]].
+L'[[Opération Overlord]] est le nom de code désignant le débarquement allié en [[Normandie]], qui a commencé le 6 juin [[1944]], marquant le début de la libération de l'Europe occidentale occupée par l'Allemagne nazie pendant la [[Seconde Guerre mondiale]].
 
 Sous le commandement du général [[Dwight D. Eisenhower]], cette opération militaire fut la plus grande invasion amphibie de l'histoire, mobilisant plus de 156 000 soldats des nations alliées, notamment les États-Unis, le Royaume-Uni et le Canada.
 

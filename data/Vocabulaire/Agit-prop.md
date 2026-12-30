@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Comment nomme-t-on la pratique soviétique combinant [[agitation]] et [[propagande]] pour influencer l'opinion publique ?
+Comment nomme-t-on la pratique soviétique combinant agitation et propagande pour influencer l'opinion publique ?
 
 Quel terme désigne une approche théâtrale militante particulièrement utilisée par le [[Parti communiste soviétique]] dans les années 1920 pour diffuser des idées révolutionnaires ?
 

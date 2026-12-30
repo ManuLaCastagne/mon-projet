@@ -32,7 +32,7 @@ Quel homme politique français, devenu en 1829, pour le plaisir, président du C
 
 Quel président du Conseil de [[Charles X]] contribue au lancement de l'[[Expédition d'Alger]] en 1830 ?
 
-Quel [[ministre]] est resté célèbre pour avoir rédigé les [[Ordonnances de Juillet]] qui ont conduit à la chute de la [[Restauration française]] en [[1830]] ?  
+Quel ministre est resté célèbre pour avoir rédigé les [[Ordonnances de Juillet]] qui ont conduit à la chute de la [[Restauration française]] en [[1830]] ?  
 
 Quel ministre de [[Charles X]], fait prince romain par le pape [[Pie VII]] en 1820, est aussi ambassadeur de France à Londres ?
 

@@ -20,9 +20,9 @@ indice_6:
 
 ###### Questions
 
-Dans le contexte de la musique [[baroque]], comment appelle-t-on la section d'un orchestre qui contraste avec le [[concertino]], constitué généralement d'un petit groupe de musiciens ?
+Dans le contexte de la musique [[baroque]], comment appelle-t-on la section d'un orchestre qui contraste avec le concertino, constitué généralement d'un petit groupe de musiciens ?
 
-Quel mot italien, signifiant "plein" ou "complet", est utilisé pour désigner le tutti orchestral qui joue lors des passages non solistes dans un [[concerto grosso]] ?
+Quel mot italien, signifiant "plein" ou "complet", est utilisé pour désigner le tutti orchestral qui joue lors des passages non solistes dans un concerto grosso ?
 
 ###### Description
 

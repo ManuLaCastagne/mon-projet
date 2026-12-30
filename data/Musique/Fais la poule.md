@@ -39,4 +39,4 @@ Sortie en 1998, cette chanson a rapidement gagné en popularité grâce à son r
 
 Un fait étonnant est que [[Fais la poule]] est restée l'un des titres les plus demandés lors des émissions spéciales et des compilations de [[Les Minikeums]], même plusieurs années après l'arrêt initial de la diffusion en 2002. 
 
-En 2018, pour célébrer les [[30 ans]] de l'émission, la chanson a été reprise par une nouvelle génération de marionnettes, renouant ainsi avec un public nostalgique tout en captivant une nouvelle audience.
+En 2018, pour célébrer les 30 ans de l'émission, la chanson a été reprise par une nouvelle génération de marionnettes, renouant ainsi avec un public nostalgique tout en captivant une nouvelle audience.

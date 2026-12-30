@@ -33,7 +33,7 @@ Dans quel sport le club féminin de Nantes Atlantique a-t-il remporté la Ligue 
 
 Quel sport collectif, disputé en salle aux [[Jeux Olympiques|Jeux olympiques]] depuis 1972, oppose deux équipes de sept joueurs ?
 
-Quel sport a vu son championnat du monde masculin être remporté par [[la France]] en 1995 avec [[Les Barjots]] ?
+Quel sport a vu son championnat du monde masculin être remporté par la [[France]] en 1995 avec [[Les Barjots]] ?
 
 Quel sport collectif a donné à [[Nikola Karabatic]], l'un des athlètes les plus titrés de sa génération, l'occasion de remporter trois médailles d'or olympiques avec son équipe, dont la première aux [[Jeux olympiques]] de [[Pékin]] en 2008 ?
 

@@ -35,7 +35,7 @@ revue_claude: 2026-12-30
 
 ###### Questions
 
-Dans quel film de [[Quentin Tarantino]], sorti en 1994, retrouve-t-on une célèbre scène de [[danse]] entre [[John Travolta]] et [[Uma Thurman]] ?
+Dans quel film de [[Quentin Tarantino]], sorti en 1994, retrouve-t-on une célèbre scène de danse entre [[John Travolta]] et [[Uma Thurman]] ?
 
 Quel film emblématique a relancé la carrière de [[John Travolta]] grâce à son rôle de [[Vincent Vega]] en 1994 ?
 

@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quel ancient genre de [[moustique]] est vecteur de [[fièvres tropicales]] avant leur reclassement dans le genre Aedes ?
+Quel ancient genre de [[moustique]] est vecteur de fièvres tropicales avant leur reclassement dans le genre Aedes ?
 
 ###### Description
 
-Le mot "Stegomyia" est un ancien nom de genre qui a été utilisé pour décrire des espèces de moustiques, notamment l'espèce [[Aedes aegypti]], connue pour être un vecteur de maladies telles que la [[dengue]], le [[zika]] et la fièvre jaune. 
+Le mot "Stegomyia" est un ancien nom de genre qui a été utilisé pour décrire des espèces de moustiques, notamment l'espèce [[Aedes aegypti]], connue pour être un vecteur de maladies telles que la dengue, le zika et la fièvre jaune. 
 
 Le genre Stegomyia a été initialement décrit par l'entomologiste britannique [[Frederick Vincent Theobald]] dans ses travaux sur les insectes suceurs de sang. 
 

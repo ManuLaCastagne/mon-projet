@@ -27,7 +27,7 @@ culture_g_justification: "Pape contemporain très médiatisé, associé à l'éc
 
 Quel est le nom choisi par [[Jorge Mario Bergoglio]] lors de son élection au pontificat en [[2013]] ?
 
-Quel pontife a été le premier [[pape]] jésuite de l'histoire de l'[[Église catholique]] ?
+Quel pontife a été le premier pape jésuite de l'histoire de l'[[Église catholique]] ?
 
 Quel souverain pontife a publié l'encyclique [[Laudato si']] en [[2015]] sur l'écologie et le climat ?
 

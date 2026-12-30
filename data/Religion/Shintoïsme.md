@@ -26,7 +26,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quelle religion, pratiquée principalement au [[Japon]], intègre des pratiques animistes et vénère les [[kami]], des esprits associés aux éléments naturels?
+Quelle religion, pratiquée principalement au [[Japon]], intègre des pratiques animistes et vénère les kami, des esprits associés aux éléments naturels?
 
 Quelle religion a influencé la création de nombreux festivals tels que le [[Matsuri]], qui inclut souvent des processions et des rituels destinés à honorer des divinités locales?
 

@@ -31,7 +31,7 @@ Quel félin, aussi appelé once ou irbis, serait capable de bonds de quinze mèt
 
 ###### Description
 
-La [[Panthère des neiges]], également connue sous le nom d'[[uncia uncia]], est un grand félin qui vit dans les montagnes glacées d'[[Asie centrale]], notamment dans les régions de la [[Chine]], du [[Népal]], de l'[[Inde]], du [[Bhoutan]], de l'[[Afghanistan]], et du [[Pakistan]].
+La [[Panthère des neiges]], également connue sous le nom d'uncia uncia, est un grand félin qui vit dans les montagnes glacées d'[[Asie centrale]], notamment dans les régions de la [[Chine]], du [[Népal]], de l'[[Inde]], du [[Bhoutan]], de l'[[Afghanistan]], et du [[Pakistan]].
 
 Un fait étonnant à propos de ce majestueux animal est qu'il peut sauter jusqu'à 15 mètres en une seule fois, une prouesse d'agilité remarquable pour un mammifère de sa taille. 
 

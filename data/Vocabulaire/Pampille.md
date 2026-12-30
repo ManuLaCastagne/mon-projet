@@ -22,7 +22,7 @@ indice_6 :
 
 Quel est le nom de ces ornements pendants, souvent utilisés en bijouterie pour agrémenter des colliers, des lustres ou d'autres accessoires, dont l'étymologie provient d'un mot latin signifiant "petit pendentif" ?
 
-Comment appelle-t-on ces éléments décoratifs que l'on retrouve parfois en verre ou en cristal, associés à des objets tels que les chandeliers ou les [[lustres]], introduits en [[France]] au XVIIIe siècle ?
+Comment appelle-t-on ces éléments décoratifs que l'on retrouve parfois en verre ou en cristal, associés à des objets tels que les chandeliers ou les lustres, introduits en [[France]] au XVIIIe siècle ?
 
 Quel terme désigne ces pièces souvent en verre ciselé qui, accrochées à un [[lustre]], permettent de réfléchir et diffuser la lumière d'une manière esthétique ?
 

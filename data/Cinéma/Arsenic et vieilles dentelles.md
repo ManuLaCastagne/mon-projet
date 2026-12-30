@@ -32,7 +32,7 @@ Quel film réalisé par [[Frank Capra]] en 1944 met en scène deux vieilles dame
 
 Quel film de [[Frank Capra]] adapte la pièce de [[Joseph Kesselring]] d'abord intitulée « Bodies in Our Cellar » ?
 
-Dans quel film d'[[humour noir]] l'acteur [[Cary Grant]] joue-t-il le rôle d'un critique dramatique découvrant que sa famille est impliquée dans des meurtres ?
+Dans quel film d'humour noir l'acteur [[Cary Grant]] joue-t-il le rôle d'un critique dramatique découvrant que sa famille est impliquée dans des meurtres ?
 
 ###### Description
 

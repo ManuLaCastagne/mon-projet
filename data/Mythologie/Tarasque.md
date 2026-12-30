@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 Quel monstre légendaire, associé à [[Sainte Marthe]], fut apprivoisé dans la région de [[Tarascon]] selon des récits du XIIe siècle ? <!-- score: 4 -->
 
-Quelle créature, décrite comme un mélange de [[tortue]], [[lion]] et [[dragon]], est liée à des événements de légende autour de l'année 48 ap. J.-C. ?
+Quelle créature, décrite comme un mélange de [[tortue]], lion et dragon, est liée à des événements de légende autour de l'année 48 ap. J.-C. ?
 
 Quel être mythique, ayant donné son nom à la ville de [[Tarascon]], est souvent associé aux récits hagiographiques de [[Provence]] ?
 

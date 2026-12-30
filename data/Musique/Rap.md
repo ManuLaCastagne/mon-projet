@@ -30,7 +30,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Quel genre musical, dont le chant scandé du MC évoque le [[griot]] africain, a pour ancêtre le plus proche le ''spoken word'' ?
+Quel genre musical, dont le chant scandé du MC évoque le griot africain, a pour ancêtre le plus proche le ''spoken word'' ?
 
 Quel genre musical a été largement influencé par le style et les performances de [[DJ Kool Herc]] durant les block parties dans le [[Bronx]] au début des années 1970 ?
 

@@ -26,7 +26,7 @@ culture_g_justification: "Légume mondialement consommé, utile pour des questio
 
 ###### Description
 
-Le nom scientifique de l'aubergine est [[Solanum melongena]], et elle appartient à la famille botanique des [[Botanique/Solanacées]], connue pour inclure d'autres légumes comme la tomate et la pomme de terre ; cette plante est principalement originaire d'[[Inde]] et a été domestiquée en [[Asie du Sud-Est]].  
+Le nom scientifique de l'aubergine est [[Solanum melongena]], et elle appartient à la famille botanique des [[Solanacées]], connue pour inclure d'autres légumes comme la tomate et la pomme de terre ; cette plante est principalement originaire d'[[Inde]] et a été domestiquée en [[Asie du Sud-Est]].  
 
 Reconnaissable à son apparence ovoïde et sa couleur variant du violet profond au blanc, elle est parfois surnommée "œuf de jardin" et fleurit généralement pendant les mois d'été.  
 

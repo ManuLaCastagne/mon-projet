@@ -44,7 +44,7 @@ Quel écrivain publie en 1958 « [[La Semaine sainte (livre)|La Semaine sainte]]
 
 ###### Description
 
-[[Louis Aragon]], né en 1897 à [[Paris]], est une figure éminente de la littérature du XXe siècle, membre fondateur du mouvement littéraire [[surréaliste]] aux côtés de [[André Breton]] et [[Philippe Soupault]]. 
+[[Louis Aragon]], né en 1897 à [[Paris]], est une figure éminente de la littérature du XXe siècle, membre fondateur du mouvement littéraire surréaliste aux côtés de [[André Breton]] et [[Philippe Soupault]]. 
 
 En 1950, il épouse [[Elsa Triolet]], une écrivaine d'origine russe, qui devient sa muse et à qui il dédie plusieurs de ses œuvres poétiques les plus célèbres.
 

@@ -20,14 +20,14 @@ indice_6 :
 
 ###### Questions
 
-Quel est le terme médical pour désigner une douleur osseuse en [[médecine]] ?  
+Quel est le terme médical pour désigner une douleur osseuse en médecine ?  
 
 Quel mot décrit une sensation douloureuse ressentie dans les [[os]] ?  
 
-Comment nomme-t-on une douleur osseuse dans le domaine de la [[santé]] ?
+Comment nomme-t-on une douleur osseuse dans le domaine de la santé ?
 
 ###### Description
 
-L'ostéalgie est un terme médical qui désigne une douleur localisée dans les [[os]]. Cette douleur peut être le symptôme de diverses affections, allant de l'[[arthrite]] à des maladies plus graves comme l'[[ostéoporose]].
+L'ostéalgie est un terme médical qui désigne une douleur localisée dans les [[os]]. Cette douleur peut être le symptôme de diverses affections, allant de l'arthrite à des maladies plus graves comme l'ostéoporose.
 
 Le mot est dérivé du grec "osteon" qui signifie os, et "algos" qui signifie douleur, mettant en évidence son ancienneté et son utilisation dans divers cadres médicaux. 

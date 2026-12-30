@@ -4,7 +4,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle plante, reconnue pour ses propriétés médicinales et appréciée en [[herboristerie]], est souvent appelée "[[manteau de Notre-Dame]]" ?
+Quelle plante, reconnue pour ses propriétés médicinales et appréciée en herboristerie, est souvent appelée "[[manteau de Notre-Dame]]" ?
 
 Quelle plante est souvent utilisée dans les pratiques de médecine traditionnelle pour ses vertus en gynécologie, notamment pour soulager les symptômes menstruels ?
 

@@ -39,8 +39,8 @@ Quel monastère l'abbé de Rancé a-t-il réformé au XVIIe siècle selon une le
 
 L'[[Abbaye de la Trappe]], fondée en 1122, est un monastère cistercien situé en [[Normandie]], en France, plus précisément dans le département de l'[[Orne]]. 
 
-Elle est réputée pour être le berceau du mouvement [[trappiste]], initié au XVIIe siècle, qui prône un retour à l'austérité et à la rigueur monastique. 
+Elle est réputée pour être le berceau du mouvement trappiste, initié au XVIIe siècle, qui prône un retour à l'austérité et à la rigueur monastique. 
 
-Un fait étonnant est que l'[[Abbaye de la Trappe]] a été à un moment l'unique abbaye au monde à avoir sa propre brasserie produisant la célèbre [[bière trappiste]], avant que la production ne s'étende à d'autres abbayes à travers le monde. 
+Un fait étonnant est que l'[[Abbaye de la Trappe]] a été à un moment l'unique abbaye au monde à avoir sa propre brasserie produisant la célèbre bière trappiste, avant que la production ne s'étende à d'autres abbayes à travers le monde. 
 
 En 1880, la communauté de moines de [[La Trappe]] a dû s'exiler en raison de lois anticléricales, ce qui les a conduit à fonder d'autres abbayes notamment en [[Algérie]].

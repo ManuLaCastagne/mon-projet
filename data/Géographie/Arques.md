@@ -42,10 +42,10 @@ Quelle commune du [[Pas-de-Calais]], voisine de [[Saint-Omer]], abrite une grand
 
 ###### Description
 
-[[Géographie/Arques]], une commune située dans le département du [[Pas-de-Calais]], se distingue par sa proximité avec la majestueuse forêt d'[[Éperlecques]]. 
+[[Arques]], une commune située dans le département du [[Pas-de-Calais]], se distingue par sa proximité avec la majestueuse forêt d'[[Éperlecques]]. 
 
-En 1823, [[Géographie/Arques]] a vu l'établissement de la prestigieuse usine de verre [[Verrerie Cristallerie d'Arques]], qui est devenue l'une des plus grandes au monde, renforçant la renommée internationale de la ville. 
+En 1823, [[Arques]] a vu l'établissement de la prestigieuse usine de verre [[Verrerie Cristallerie d'Arques]], qui est devenue l'une des plus grandes au monde, renforçant la renommée internationale de la ville. 
 
-Un fait étonnant à propos d'[[Géographie/Arques]] est qu'elle abrite le [[Lac d'Arques]], qui détient le record de la plus grande profondeur pour un lac artificiel du [[Pas-de-Calais]], atteignant jusqu'à 9 mètres. 
+Un fait étonnant à propos d'[[Arques]] est qu'elle abrite le [[Lac d'Arques]], qui détient le record de la plus grande profondeur pour un lac artificiel du [[Pas-de-Calais]], atteignant jusqu'à 9 mètres. 
 
-Enfin, [[Géographie/Arques]] est également traversée par le célèbre canal de [[Neufossé]], qui relie la ville à [[Saint-Omer]] depuis 1769, jouant un rôle crucial dans le développement économique régional.
+Enfin, [[Arques]] est également traversée par le célèbre canal de [[Neufossé]], qui relie la ville à [[Saint-Omer]] depuis 1769, jouant un rôle crucial dans le développement économique régional.

@@ -31,7 +31,7 @@ Quelle édition des [[Jeux Olympiques]] d'été a été la première à être or
 
 Dans quelle ville a eu lieu la première apparition du maillot de l'équipe nationale de [[Pakistan]] lors des [[Jeux Olympiques]] ?
 
-Lors de quelle édition des [[Jeux Olympiques]] d'été a été introduite pour la première fois l'épreuve du [[pentathlon moderne féminin]] ?
+Lors de quelle édition des [[Jeux Olympiques]] d'été a été introduite pour la première fois l'épreuve du pentathlon moderne féminin ?
 
 ###### Description
 

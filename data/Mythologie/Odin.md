@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel dieu [[nordique]] a offert l'un de ses yeux pour boire à la source de la sagesse, [[Mimir]], afin d'acquérir une connaissance inégalée dans la mythologie [[viking]] ?
+Quel dieu nordique a offert l'un de ses yeux pour boire à la source de la sagesse, [[Mimir]], afin d'acquérir une connaissance inégalée dans la mythologie viking ?
 
 Quel personnage de la [[Mythologie nordique|mythologie nordique]] est à la fois le père de [[Thor]] et le dieu des dieux, connu pour sa demeure [[Valhalla]] où les guerriers morts au combat sont amenés ? <!-- score: 2 -->
 

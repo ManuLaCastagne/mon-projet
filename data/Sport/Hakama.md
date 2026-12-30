@@ -31,7 +31,7 @@ revue_claude: 2026-12-17
 
 Quel pantalon traditionnel japonais, porté au Moyen Âge par les nobles et les samouraïs, a pris sa forme actuelle à l'époque d'Edo ?
 
-Quel vêtement traditionnel japonais, un pantalon large à sept plis muni d'un dosseret rigide, est porté par les pratiquants de [[kendo]] ou de [[kyudo]] ?
+Quel vêtement traditionnel japonais, un pantalon large à sept plis muni d'un dosseret rigide, est porté par les pratiquants de kendo ou de kyudo ?
 
 ###### Description
 

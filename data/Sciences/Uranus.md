@@ -28,11 +28,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Découverte en [[1781]] par [[William Herschel]], quelle planète est la septième du [[système solaire]] en partant du [[Soleil]] ? <!-- score: 8 -->
+Découverte en [[1781]] par [[William Herschel]], quelle planète est la septième du système solaire en partant du [[Soleil]] ? <!-- score: 8 -->
 
-Quelle planète fut la première à être découverte à l'aide d'un [[télescope]], changeant ainsi la vision humaine du [[système solaire]] ?
+Quelle planète fut la première à être découverte à l'aide d'un télescope, changeant ainsi la vision humaine du système solaire ?
 
-À quelle planète associe-t-on l'[[axe de rotation]] le plus incliné du [[système solaire]], donnant l'impression qu'elle "roule" sur son [[orbite]] ?
+À quelle planète associe-t-on l'axe de rotation le plus incliné du système solaire, donnant l'impression qu'elle "roule" sur son orbite ?
 
 ###### Description
 

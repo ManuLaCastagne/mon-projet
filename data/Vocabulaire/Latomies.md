@@ -25,7 +25,7 @@ Quel est l'ancien site d'extraction de pierres situé à [[Syracuse]] et célèb
 
 Quel est le nom des carrières qui servaient aussi de prison dans l'Antiquité, en particulier à [[Syracuse]] ?
 
-Quel est le terme utilisé pour désigner les carrières de pierre calcaire dans le [[monde grec antique]], notamment dans l'île de [[Sicile]] ?
+Quel est le terme utilisé pour désigner les carrières de pierre calcaire dans le monde grec antique, notamment dans l'île de [[Sicile]] ?
 
 ###### Description
 

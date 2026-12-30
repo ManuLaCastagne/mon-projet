@@ -42,10 +42,10 @@ Quel designer espagnol, qui a établi sa maison de mode à [[Paris]] en 1965, é
 
 ###### Description
 
-[[Histoire/Paco Rabanne]], de son vrai nom Francisco Rabaneda Cuervo, est un couturier espagnol né en [[1934]] à [[Pasaia]] avant de s'exiler en France pendant la guerre civile espagnole. 
+[[Paco Rabanne]], de son vrai nom Francisco Rabaneda Cuervo, est un couturier espagnol né en [[1934]] à [[Pasaia]] avant de s'exiler en France pendant la guerre civile espagnole. 
 
 Dans les années [[1960]], il se démarque par ses créations avant-gardistes en utilisant des matériaux peu conventionnels comme le métal et le plastique. 
 
 Un fait étonnant est qu'il a conçu une robe entièrement réalisée à partir de plaques métalliques pour la chanteuse [[Françoise Hardy]] en [[1968]], marquant l'histoire de la mode grâce à cette originalité. 
 
-En dépit de ses succès dans la mode, [[Histoire/Paco Rabanne]] est aussi connu pour ses prédictions apocalyptiques, affirmant en [[1999]] que l'humanité serait détruite par une station spatiale russe tombant sur Paris, ce qui, bien sûr, ne s’est jamais produit.
+En dépit de ses succès dans la mode, [[Paco Rabanne]] est aussi connu pour ses prédictions apocalyptiques, affirmant en [[1999]] que l'humanité serait détruite par une station spatiale russe tombant sur Paris, ce qui, bien sûr, ne s’est jamais produit.

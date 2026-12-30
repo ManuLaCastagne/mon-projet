@@ -39,7 +39,7 @@ Quel écrivain de la Renaissance a écrit l'ouvrage influent intitulé [[Utopia]
 
 Quel humaniste anglais, à qui son ami [[Érasme]] dédie « L'Éloge de la folie », est canonisé en 1935 ?
 
-Quel conseiller d’[[Henri VIII d'Angleterre]] a rédigé un livre important en [[latin]] qui a donné naissance au concept d’utopie en tant qu'idée de perfection sociale ?
+Quel conseiller d’[[Henri VIII d'Angleterre]] a rédigé un livre important en latin qui a donné naissance au concept d’utopie en tant qu'idée de perfection sociale ?
 
 Quel humaniste anglais, [[chancelier]] d'[[Henri VIII]] et auteur de « L'Utopie », fut exécuté en 1535 ?
 

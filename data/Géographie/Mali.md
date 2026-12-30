@@ -61,4 +61,4 @@ Un fait étonnant est qu'en 1988, le [[Mali]] est devenu la première nation au 
 
 Étonnamment, la région de [[Timbuktu]], autrefois un centre d'érudition islamique, abritait au [[XIVe siècle]] des bibliothèques prospères, avec des manuscrits anciens encore préservés aujourd'hui.
 
-Question : Quel [[empire d']][[Afrique]] occidentale allant de l'[[Atlantique]] au [[Niger]] a été fondé au [[XIIIe]] par [[Soundiata Keita]] ?
+Question : Quel empire d'[[Afrique]] occidentale allant de l'[[Atlantique]] au [[Niger]] a été fondé au [[XIIIe]] par [[Soundiata Keita]] ?

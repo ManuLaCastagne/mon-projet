@@ -30,4 +30,4 @@ La pollinisation, connue scientifiquement sous le terme de "syngamie", n'apparti
 
 Originaire des premières plantes à fleurs apparues au [[Crétacé]], la pollinisation peut être assurée par divers agents tels que le vent, les insectes ou encore l'eau, avec la période de floraison variant largement selon les espèces, par exemple, le cerisier fleurit au printemps, attirant les abeilles pour un ballet nuptial. 
 
-Quant aux anecdotes fascinantes, mentionnons les [[orchidées]], dont certaines se sont adaptées pour imiter l'apparence et l'odeur des insectes afin de tromper leurs pollinisateurs, et mythologiquement, la fleur est souvent associée à l'amour et à la fertilité, renforçant son rôle symbolique dans le langage des fleurs.
+Quant aux anecdotes fascinantes, mentionnons les orchidées, dont certaines se sont adaptées pour imiter l'apparence et l'odeur des insectes afin de tromper leurs pollinisateurs, et mythologiquement, la fleur est souvent associée à l'amour et à la fertilité, renforçant son rôle symbolique dans le langage des fleurs.

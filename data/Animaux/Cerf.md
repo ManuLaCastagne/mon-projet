@@ -31,8 +31,8 @@ Quel animal, prisé des rois pour sa symbolique de piété, figure ailé dans l'
 
 Le [[cerf]] est un mammifère ruminant appartenant à la famille des [[Cervidés]] que l'on trouve principalement dans les forêts de l'hémisphère nord. 
 
-Un des [[cerfs]] les plus célèbres est le [[cerf élaphe]], également connu sous le nom de cerf rouge, qui est l'une des plus grandes espèces de cerfs en Europe. 
+Un des cerfs les plus célèbres est le cerf élaphe, également connu sous le nom de cerf rouge, qui est l'une des plus grandes espèces de cerfs en Europe. 
 
-Un fait étonnant sur le [[cerf élaphe]] est qu'en 1891, un spécimen a développé le plus grand bois jamais enregistré mesurant 2,54 mètres de long, un record remarquable pour cette espèce. 
+Un fait étonnant sur le cerf élaphe est qu'en 1891, un spécimen a développé le plus grand bois jamais enregistré mesurant 2,54 mètres de long, un record remarquable pour cette espèce. 
 
 Les bois des cerfs, qui poussent et tombent chaque année, peuvent croître à un rythme exceptionnel, atteignant parfois jusqu'à 2,5 centimètres par jour dans des conditions optimales.

@@ -21,9 +21,9 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel terme désigne la piraterie pratiquée dans les [[Caraïbes]] durant le [[XVIIe]] siècle, souvent associée aux [[corsaires]] opérant sous l'autorité d'une [[lettre de marque]] ?
+Quel terme désigne la piraterie pratiquée dans les [[Caraïbes]] durant le [[XVIIe]] siècle, souvent associée aux corsaires opérant sous l'autorité d'une lettre de marque ?
 
-Quel nom est utilisé pour décrire les opérations de piraterie menées contre les navires espagnols dans la région des [[Antilles]] à l'époque des [[colonies européennes]] ?
+Quel nom est utilisé pour décrire les opérations de piraterie menées contre les navires espagnols dans la région des [[Antilles]] à l'époque des colonies européennes ?
 
 Quelle activité, illustrée par François l'Olonnais et [[Henry Morgan]], eut le bassin caribéen pour haut-lieu aux XVIe et XVIIe siècles ?
 

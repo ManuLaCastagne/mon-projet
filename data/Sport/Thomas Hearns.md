@@ -33,7 +33,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel boxeur est devenu en [[1987]] le premier de l'histoire à remporter des titres mondiaux dans quatre catégories de poids différentes, passant de [[poids welters]] à [[poids mi-lourds]] ?
+Quel boxeur est devenu en [[1987]] le premier de l'histoire à remporter des titres mondiaux dans quatre catégories de poids différentes, passant de poids welters à poids mi-lourds ?
 
 Quel athlète a combattu contre [[Sugar Ray Leonard]] dans le célèbre match surnommé "The Showdown" en [[1981]], un des affrontements emblématiques de l'histoire de la boxe professionnelle ?
 

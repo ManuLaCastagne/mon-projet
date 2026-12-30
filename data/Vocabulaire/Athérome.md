@@ -20,11 +20,11 @@ revue_claude: 2026-12-27
 ---
 ###### Questions
 
-Quel terme médical désigne une lésion de la paroi interne d'une [[artère]], souvent associée à l'[[athérosclérose]] ?
+Quel terme médical désigne une lésion de la paroi interne d'une artère, souvent associée à l'athérosclérose ?
 
-Comment appelle-t-on un dépôt de lipides qui peut provoquer un épaississement de la tunique interne d'un [[vaisseau sanguin]] ?
+Comment appelle-t-on un dépôt de lipides qui peut provoquer un épaississement de la tunique interne d'un vaisseau sanguin ?
 
-Quel mot est utilisé pour décrire une accumulation de matières graisseuses dans la paroi des [[artères]], pouvant mener à des maladies cardiovasculaires ?
+Quel mot est utilisé pour décrire une accumulation de matières graisseuses dans la paroi des artères, pouvant mener à des maladies cardiovasculaires ?
 
 ###### Description
 

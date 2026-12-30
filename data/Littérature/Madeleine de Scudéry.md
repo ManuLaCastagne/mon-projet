@@ -48,6 +48,6 @@ Quelle romancière a introduit la « [[Carte du Tendre]] » dans « [[Clélie, h
 
 Elle est surtout connue pour ses romans-fleuves, notamment [[Artamène ou le Grand Cyrus]], qui est l'un des plus longs romans français jamais écrits, publié en dix volumes entre 1649 et 1653. 
 
-Fait étonnant : Madeleine de Scudéry est l'une des rares femmes de son époque à avoir animé un salon littéraire, où elle a influencé de nombreuses figures littéraires tout en promouvant le concept de la « [[préciosité]] ». 
+Fait étonnant : Madeleine de Scudéry est l'une des rares femmes de son époque à avoir animé un salon littéraire, où elle a influencé de nombreuses figures littéraires tout en promouvant le concept de la « préciosité ». 
 
 Elle est décédée à l'âge de 93 ans, en 1701, ce qui était exceptionnellement long pour cette époque, témoignant ainsi de la vigueur intellectuelle qu'elle a su maintenir tout au long de sa vie.

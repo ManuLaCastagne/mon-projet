@@ -28,7 +28,7 @@ revue_claude: 2026-12-11
 
 Quel terme désigne la période de gouvernance temporaire en France sous [[Philippe d'Orléans]] entre [[1715]] et [[1723]], après la mort de [[Louis XIV]] ?
 
-Quelle période de l'histoire de France, de 1715 à 1723, est marquée par la [[polysynodie]] et le « système de Law » ?
+Quelle période de l'histoire de France, de 1715 à 1723, est marquée par la polysynodie et le « système de Law » ?
 
 Quel terme désigne aussi, en Angleterre, la période où le futur George IV, fils de [[George III du Royaume-Uni|George III]], exerce le pouvoir comme prince de Galles ?
 

@@ -36,7 +36,7 @@ revue_claude: 2026-12-27
 
 Quel champion d'haltérophilie français a remporté la médaille d'or aux [[Jeux olympiques]] de [[1924]] à [[Paris]] ?
 
-Quel athlète célèbre a utilisé sa force phénoménale pour plier les barreaux d'une cellule et s'évader d'un camp de prisonniers pendant [[la Seconde Guerre mondiale]] ?
+Quel athlète célèbre a utilisé sa force phénoménale pour plier les barreaux d'une cellule et s'évader d'un camp de prisonniers pendant la [[Seconde Guerre mondiale]] ?
 
 Quel haltérophile, champion olympique en 1924, est aussi devenu catcheur, chanteur et acteur ?
 

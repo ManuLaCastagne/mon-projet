@@ -32,7 +32,7 @@ Quel dieu des vents, époux de la nymphe [[Chloris]], figure dans « Le Printemp
 
 ###### Description
 
-Dans la mythologie [[grecque]], [[Zéphyr]] est le dieu du vent d'ouest, souvent décrit comme le vent doux et bienveillant qui apporte le printemps. 
+Dans la mythologie grecque, [[Zéphyr]] est le dieu du vent d'ouest, souvent décrit comme le vent doux et bienveillant qui apporte le printemps. 
 
 Fils de [[Astrée]] et [[Éos]], il est fréquemment associé aux jardins et à la floraison, et il est souvent représenté dans des œuvres d'art, comme la célèbre peinture de [[Sandro Botticelli]], "La Naissance de [[Vénus]]", réalisée en 1485. 
 

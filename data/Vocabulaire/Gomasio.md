@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quel mélange japonais traditionnel est composé de [[sésame]] grillé et de [[sel marin]] ?
+Quel mélange japonais traditionnel est composé de [[sésame]] grillé et de sel marin ?
 
-Quel condiment populaire du Japon en [[macrobiotique]] est utilisé pour assaisonner les plats tout en ajoutant une touche de croquant ?
+Quel condiment populaire du Japon en macrobiotique est utilisé pour assaisonner les plats tout en ajoutant une touche de croquant ?
 
-Comment appelle-t-on l'assaisonnement souvent utilisé dans la cuisine japonaise qui équilibre les goûts grâce à son contenu en [[minéraux]] et [[oligo-éléments]] ?
+Comment appelle-t-on l'assaisonnement souvent utilisé dans la cuisine japonaise qui équilibre les goûts grâce à son contenu en minéraux et oligo-éléments ?
 
 ###### Description
 

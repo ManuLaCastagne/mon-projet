@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le terme utilisé en [[géographie]] pour décrire un type de sol qui n'est pas déterminé par le climat de sa région, mais par des facteurs locaux spécifiques comme la topographie ou l'activité humaine ?
+Quel est le terme utilisé en géographie pour décrire un type de sol qui n'est pas déterminé par le climat de sa région, mais par des facteurs locaux spécifiques comme la topographie ou l'activité humaine ?
 
 Comment appelle-t-on un type de sol qui se trouve dans diverses zones climatiques mais qui est influencé par des facteurs spécifiques tels que la composition minérale ou la présence d'eau ?
 

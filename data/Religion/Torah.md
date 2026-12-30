@@ -31,7 +31,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le texte sacré composé de cinq livres, appelé [[Pentateuque]] dans le christianisme, qui est fondamental dans la tradition [[juive]] ?
+Quel est le texte sacré composé de cinq livres, appelé [[Pentateuque]] dans le christianisme, qui est fondamental dans la tradition juive ?
 
 Comment appelle-t-on le texte central de la loi juive, formé de la Genèse, de l'Exode, du Lévitique, des Nombres et du Deutéronome ?
 

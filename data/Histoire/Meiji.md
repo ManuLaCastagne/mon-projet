@@ -31,7 +31,7 @@ Quel est le nom de l'ère japonaise qui a commencé avec l'accession au trône d
 
 Quel est le nom de l'ère pendant laquelle la Constitution de 1889 a été promulguée, instaurant une monarchie constitutionnelle au [[Japon]] ?
 
-Comment s'appelle l'ère qui a vu la fin du système des [[shogunats]] et l'ouverture économique du [[Japon]] au monde après la restauration de 1868 ?
+Comment s'appelle l'ère qui a vu la fin du système des shogunats et l'ouverture économique du [[Japon]] au monde après la restauration de 1868 ?
 
 ###### Description
 

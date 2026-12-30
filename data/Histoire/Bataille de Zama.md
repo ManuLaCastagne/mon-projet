@@ -27,7 +27,7 @@ revue_claude: 2026-12-24
 
 ###### Questions
 
-Dans quelle bataille célèbre de [[202 av. J.-C.]] les troupes de [[Scipion l'Africain]] ont-elles vaincu celles de [[Hannibal]], mettant fin à la [[deuxième guerre punique]] ?
+Dans quelle bataille célèbre de [[202 av. J.-C.]] les troupes de [[Scipion l'Africain]] ont-elles vaincu celles de [[Hannibal]], mettant fin à la deuxième guerre punique ?
 
 Quelle bataille a abouti à la défaite décisive de [[Carthage]] face à [[Rome]], marquant le début de la suprématie romaine en [[Méditerranée occidentale]] ? <!-- score: 1 -->
 

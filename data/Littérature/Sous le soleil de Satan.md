@@ -33,7 +33,7 @@ revue_claude: 2026-12-21
 
 ###### Questions
 
-Quel [[roman]] publié en 1926 par [[Georges Bernanos]] raconte le combat spirituel d'un jeune prêtre nommé [[Donissan]] dans un village rural français? <!-- score: 4 -->
+Quel roman publié en 1926 par [[Georges Bernanos]] raconte le combat spirituel d'un jeune prêtre nommé [[Donissan]] dans un village rural français? <!-- score: 4 -->
 
 Quelle œuvre majeure de la littérature française aborde les thèmes de la foi, de la tentation et du mal, et fut adaptée en 1987 au cinéma par [[Maurice Pialat]]?
 

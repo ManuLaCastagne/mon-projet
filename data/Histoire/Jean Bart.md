@@ -40,10 +40,10 @@ Quel héros maritime a joué un rôle crucial en 1694 lors de la bataille de [[T
 
 ###### Description
 
-[[Histoire/Jean Bart]] était un célèbre corsaire dunkerquois né le 21 octobre [[1650]], et il est principalement connu pour ses exploits au service du roi de France [[Louis XIV]] pendant les guerres de la Ligue d'Augsbourg et de Succession d'Espagne. 
+[[Jean Bart]] était un célèbre corsaire dunkerquois né le 21 octobre [[1650]], et il est principalement connu pour ses exploits au service du roi de France [[Louis XIV]] pendant les guerres de la Ligue d'Augsbourg et de Succession d'Espagne. 
 
 En 1694, l'un de ses faits d'armes les plus mémorables fut la capture d'un important convoi de soixante-quinze navires de ravitaillement hollandais, sauvant ainsi la France d'une disette imminente. 
 
-Un fait étonnant sur [[Histoire/Jean Bart]] est que malgré ses nombreuses victoires en mer, il n'apprit jamais à lire ni à écrire, ce qui était inhabituel pour une personne de son rang pendant cette période. 
+Un fait étonnant sur [[Jean Bart]] est que malgré ses nombreuses victoires en mer, il n'apprit jamais à lire ni à écrire, ce qui était inhabituel pour une personne de son rang pendant cette période. 
 
-[[Histoire/Jean Bart]] est décédé le 27 avril [[1702]], laissant derrière lui un héritage de bravoure et d'audace qui continue d'alimenter de nombreux ouvrages historiques et inspirer des quiz captivants.
+[[Jean Bart]] est décédé le 27 avril [[1702]], laissant derrière lui un héritage de bravoure et d'audace qui continue d'alimenter de nombreux ouvrages historiques et inspirer des quiz captivants.

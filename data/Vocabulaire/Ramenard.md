@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quel est le terme familier en [[argot français]] pour désigner quelqu'un qui se vante ou se montre prétentieux?
+Quel est le terme familier en argot français pour désigner quelqu'un qui se vante ou se montre prétentieux?
 
-Comment appelle-t-on souvent une personne qui aime se faire remarquer par ses réussites ou ses possessions, en [[langage familier]]?
+Comment appelle-t-on souvent une personne qui aime se faire remarquer par ses réussites ou ses possessions, en langage familier?
 
-Quel mot d'[[argot]] français désigne quelqu'un qui a tendance à trop se mettre en avant, souvent avec une connotation [[péjorative]]?
+Quel mot d'argot français désigne quelqu'un qui a tendance à trop se mettre en avant, souvent avec une connotation péjorative?
 
 ###### Description
 

@@ -32,7 +32,7 @@ Quelle chanson, reprise par [[Dick Dale]] en 1963, a retrouvé une nouvelle popu
 
 Quel air enregistré en 1927 a été repris par [[The Beach Boys]] puis remixé par les [[Black Eyed Peas]] dans ''Pump It'' ?
 
-Quelle composition datant de 1927 a été enregistrée par le [[musicien]] et compositeur grec [[Nikos Roubanis]] avant de devenir un classique dans divers styles musicaux à travers le monde ?
+Quelle composition datant de 1927 a été enregistrée par le musicien et compositeur grec [[Nikos Roubanis]] avant de devenir un classique dans divers styles musicaux à travers le monde ?
 
 ###### Description
 

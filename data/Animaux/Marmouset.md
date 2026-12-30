@@ -19,7 +19,7 @@ revue_claude: 2026-12-27
 
 Quel ancien nom français désigne les petits singes de la famille des Callitrichidés, comme les ouistitis ?
 
-Quel est le nom du plus petit primate [[diurne]], souvent vu dans les forêts d'[[Amérique du Sud]] et pesant entre 100 et 150 grammes?
+Quel est le nom du plus petit primate diurne, souvent vu dans les forêts d'[[Amérique du Sud]] et pesant entre 100 et 150 grammes?
 
 Quel nom polysémique désigne une figurine grotesque ainsi qu'un ouistiti ?
 

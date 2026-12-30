@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel est le nom du vêtement traditionnel porté dans la [[Grèce antique]] qui se drape autour du corps par-dessus le chitôn ?
 
-Quel vêtement, souvent associé aux représentations de [[philosophes grecs]], servait à se protéger des intempéries et était usité par les citoyens dans la [[Grèce antique]] ?
+Quel vêtement, souvent associé aux représentations de philosophes grecs, servait à se protéger des intempéries et était usité par les citoyens dans la [[Grèce antique]] ?
 
 Comment appelle-t-on le grand manteau rectangulaire, généralement sans coutures, porté comme un accessoire de distinction sociale par les hommes dans l'[[Athènes classique]] ?
 

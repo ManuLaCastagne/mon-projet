@@ -23,7 +23,7 @@ culture_g_justification: "Plante ornementale courante et visuellement reconnaiss
 Quelle plante ornementale dont le nom est formé sur un terme latin signifiant "[[tabac]]" possède des fleurs violettes, roses ou blanches et a une forme de trompette ?
 ###### Description
 
-Le [[Pétunia]], connu scientifiquement sous le nom de Petunia x hybrida, appartient à la famille botanique des [[Botanique/Solanacées]] et est originaire des régions tropicales d'[[Amérique du Sud]].  
+Le [[Pétunia]], connu scientifiquement sous le nom de Petunia x hybrida, appartient à la famille botanique des [[Solanacées]] et est originaire des régions tropicales d'[[Amérique du Sud]].  
 
 Cette plante ornementale aux couleurs vives fleurit principalement durant les mois d'été et est parfois appelée "trompette des jardins" en raison de la forme caractéristique de ses fleurs.  
 

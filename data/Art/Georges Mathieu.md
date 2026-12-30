@@ -31,7 +31,7 @@ revue_claude: 2026-12-23
 
 ###### Questions
 
-Quel peintre de l'[[abstraction lyrique]] a dessiné la pièce de dix francs de 1974 ?
+Quel peintre de l'abstraction lyrique a dessiné la pièce de dix francs de 1974 ?
 
 Quel peintre dessine en 1975 le logotype de la chaîne de télévision [[Antenne 2]] ?
 

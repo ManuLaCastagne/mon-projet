@@ -8,5 +8,5 @@ revue_claude: 2026-12-27
 ---
 ###### Questions 
 
-[[Boisson]] chaude très appréciée en [[Argentine]], je suis préparée et bue dans une petite calebasse à l'aide d'une pipe en métal appelée "[[bombilla]]".
+[[Boisson]] chaude très appréciée en [[Argentine]], je suis préparée et bue dans une petite calebasse à l'aide d'une pipe en métal appelée "bombilla".
 

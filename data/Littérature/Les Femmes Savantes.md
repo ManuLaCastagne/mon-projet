@@ -30,7 +30,7 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Dans quelle pièce de [[Molière]], présentée pour la première fois en 1672, trouve-t-on une critique des excès de l'intellectualisme et des prétentions littéraires parmi les [[classes sociales]] élevées de l'époque ?
+Dans quelle pièce de [[Molière]], présentée pour la première fois en 1672, trouve-t-on une critique des excès de l'intellectualisme et des prétentions littéraires parmi les classes sociales élevées de l'époque ?
 
 Quelle comédie en cinq actes et en vers de [[Molière]] met en scène [[Trissotin]] et la pédante [[Philaminte]] ?
 

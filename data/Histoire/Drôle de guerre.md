@@ -28,7 +28,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel est le nom de la période initiale de la [[Seconde Guerre mondiale]], entre septembre [[1939]] et mai [[1940]], marquée par un manque d'importantes opérations militaires sur le [[front ouest]] ?
+Quel est le nom de la période initiale de la [[Seconde Guerre mondiale]], entre septembre [[1939]] et mai [[1940]], marquée par un manque d'importantes opérations militaires sur le front ouest ?
 
 Quel terme utilise-t-on pour décrire la phase de la guerre durant laquelle la [[ligne Maginot]] reste inactive en raison d'une absence de combats majeurs entre la France et l'[[Allemagne]] ?
 
@@ -40,4 +40,4 @@ Un fait étonnant de cette période est que, malgré l'absence de grandes batail
 
 Au cours de la Drôle de guerre, les belligérants redoutaient une reprise des hostilités massives, ce qui amena, par exemple, le commandement français à tenter une offensive en [[Sarre]] en septembre 1939, qui fut rapidement abandonnée. 
 
-Cette période précède immédiatement l'attaque allemande sur [[les Pays-Bas]], la [[Belgique]], et finalement la France, à partir du 10 mai 1940, marquant ainsi la fin de la Drôle de guerre et le début des hostilités intenses connues sous le nom de la bataille de France.
+Cette période précède immédiatement l'attaque allemande sur les [[Pays-Bas]], la [[Belgique]], et finalement la France, à partir du 10 mai 1940, marquant ainsi la fin de la Drôle de guerre et le début des hostilités intenses connues sous le nom de la bataille de France.

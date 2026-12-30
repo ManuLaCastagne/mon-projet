@@ -37,7 +37,7 @@ Dans quel film de [[Jean-Jacques Annaud]] [[Ron Perlman]] a fait ses débuts au 
 
 ###### Description
 
-[[Cinéma/La Guerre du feu]] est un film d'aventure sorti en 1981, réalisé par [[Jean-Jacques Annaud]]. L'histoire se déroule il y a 80 000 ans et suit trois membres d'une tribu préhistorique en quête du feu après que leur source ait été éteinte. 
+[[La Guerre du feu]] est un film d'aventure sorti en 1981, réalisé par [[Jean-Jacques Annaud]]. L'histoire se déroule il y a 80 000 ans et suit trois membres d'une tribu préhistorique en quête du feu après que leur source ait été éteinte. 
 
 Basé sur le roman de [[J.-H. Rosny aîné]] publié en 1909, le film a remporté l'Oscar du meilleur maquillage en 1983, une catégorie qui venait juste d'être créée l'année précédente. 
 

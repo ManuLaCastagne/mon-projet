@@ -30,7 +30,7 @@ Dans quelle ville se sont déroulés les premiers [[Jeux olympiques]] d'hiver ap
 
 Quels [[Jeux olympiques d'hiver]], organisés en Bavière en 1936, ont été les derniers avant la [[Seconde Guerre mondiale]] ?
 
-Où ont eu lieu les premiers [[Jeux olympiques]] d'hiver où le [[ski alpin]] a été inclus comme discipline olympique pour la première fois en 1936 ?
+Où ont eu lieu les premiers [[Jeux olympiques]] d'hiver où le ski alpin a été inclus comme discipline olympique pour la première fois en 1936 ?
 
 ###### Description
 

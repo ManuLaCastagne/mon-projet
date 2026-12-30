@@ -29,7 +29,7 @@ Quel type d'animaux microscopiques vivent en abondance dans les poussières de n
 
 Les [[Acariens]], connus scientifiquement sous le nom d'[[Acarina]], sont un vaste groupe d'arachnides souvent classés dans l'ordre zoologique des [[Sarcoptiformes]] et des [[Trombidiformes]], et sont présents dans des familles variées telles que les [[Sarcoptidae]] et les [[Trombiculidae]].
 
-Ils se trouvent dans presque toutes les régions du monde, de la [[toundra]] arctique aux [[forêts tropicales]], jouant un rôle crucial dans la décomposition de la matière organique et la chaîne alimentaire.
+Ils se trouvent dans presque toutes les régions du monde, de la [[toundra]] arctique aux forêts tropicales, jouant un rôle crucial dans la décomposition de la matière organique et la chaîne alimentaire.
 
 Dans plusieurs cultures, les acariens ont été symboliquement associés à la poussière et aux allergies, ce qui en fait des créatures notoires dans le contexte de la santé humaine.
 

@@ -26,9 +26,9 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Quelle joueuse de tennis a remporté neuf fois le [[simple dames]] à [[Wimbledon]] entre [[1978]] et [[1990]] ?
+Quelle joueuse de tennis a remporté neuf fois le simple dames à [[Wimbledon]] entre [[1978]] et [[1990]] ?
 
-Quelle légende du tennis a acquis la nationalité américaine en [[1981]] après avoir quitté [[la Tchécoslovaquie]] ?
+Quelle légende du tennis a acquis la nationalité américaine en [[1981]] après avoir quitté la [[Tchécoslovaquie]] ?
 
 ###### Description
 

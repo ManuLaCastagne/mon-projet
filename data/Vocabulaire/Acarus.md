@@ -24,7 +24,7 @@ Quel est le genre d'arachnides microscopiques responsable de la poussière de ma
   
 Quel est le nom latin du genre d'acariens souvent liés aux allergies et découvert grâce au microscope ?  
   
-Quel est le terme scientifique pour désigner des acariens qui furent parmi les premiers à être observés sous un [[microscope]] ?
+Quel est le terme scientifique pour désigner des acariens qui furent parmi les premiers à être observés sous un microscope ?
 
 ###### Description
 

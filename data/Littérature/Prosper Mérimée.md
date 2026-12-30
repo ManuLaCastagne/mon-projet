@@ -46,7 +46,7 @@ Quel auteur de la nouvelle fantastique « [[La Vénus d'Ille]] » (1837) a tradu
 
 ###### Description
 
-[[Prosper Mérimée]] est un écrivain français renommé du XIXe siècle, notamment pour ses [[nouvelles]]. 
+[[Prosper Mérimée]] est un écrivain français renommé du XIXe siècle, notamment pour ses nouvelles. 
 
 Né le 28 septembre 1803, il a également occupé le poste d'inspecteur général des monuments historiques en 1834, où il a joué un rôle essentiel dans la préservation du patrimoine architectural en France. 
 

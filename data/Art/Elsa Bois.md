@@ -44,4 +44,4 @@ Elle a commencé à apprendre la danse à l'âge de quatre ans et a depuis perfe
 
 Fait étonnant, peu connu, [[Elsa Bois]] a remporté un concours international de danse à [[Blackpool]], renommé pour son exigence, quand elle avait seulement 18 ans. 
 
-En dehors de sa carrière de danseuse, [[Elsa Bois]] poursuit également des études en [[psychologie]] à l'université, témoignant ainsi d'une capacité remarquable à allier passion artistique et académique.
+En dehors de sa carrière de danseuse, [[Elsa Bois]] poursuit également des études en psychologie à l'université, témoignant ainsi d'une capacité remarquable à allier passion artistique et académique.

@@ -25,7 +25,7 @@ revue_claude: 2026-12-27
 
 Quel insecte utilise des matériaux comme la boue pour construire ses nids dans la nature, semblable à la technique utilisée par certains [[oiseaux]] ?
 
-Quel animal utilise le [[venin]] pour paralyser ses proies, généralement des [[arachnides]], afin de nourrir ses larves ?
+Quel animal utilise le venin pour paralyser ses proies, généralement des arachnides, afin de nourrir ses larves ?
 
 ###### Description
 

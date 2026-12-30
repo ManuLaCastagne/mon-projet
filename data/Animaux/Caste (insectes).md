@@ -23,7 +23,7 @@ revue_claude: 2026-12-23
 
 ###### Questions
 
-Quel terme est utilisé pour décrire l'organisation sociale des [[insectes]], tels que chez certaines espèces de [[fourmis]] et d'[[abeilles]], où des groupes spécialisés remplissent différentes fonctions dans la société animale ?
+Quel terme est utilisé pour décrire l'organisation sociale des [[insectes]], tels que chez certaines espèces de [[fourmis]] et d'abeilles, où des groupes spécialisés remplissent différentes fonctions dans la société animale ?
 
 ###### Description
 

@@ -33,11 +33,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Dans quel film de [[James Bond]], sorti en 1979, l'intrigue principale se déroule-t-elle à bord d'une [[station spatiale]] ?
+Dans quel film de [[James Bond]], sorti en 1979, l'intrigue principale se déroule-t-elle à bord d'une station spatiale ?
 
 Quel film de la franchise [[007]] a introduit la célèbre scène de poursuite en gondole à travers les canaux de [[Venise]] ?
 
-Quel long métrage a vu le personnage de [[Hugo Drax]] concevoir un plan pour éliminer la population terrestre avec un [[gaz neurotoxique]] ? <!-- score: 4 -->
+Quel long métrage a vu le personnage de [[Hugo Drax]] concevoir un plan pour éliminer la population terrestre avec un gaz neurotoxique ? <!-- score: 4 -->
 
 ###### Description
 

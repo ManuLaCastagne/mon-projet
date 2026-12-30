@@ -22,7 +22,7 @@ indice_6 :
 
 Quel est le terme utilisé dans l'ancienne architecture khmère pour désigner un temple ou une tour reliquaire centrée souvent par une salle unique, typiquement trouvée dans des sites comme [[Angkor]] ?
 
-Quel mot désigne une structure souvent ornée et sacrée, réalisée en matériaux tels que la brique ou la pierre, servant de reliquaire pour abriter des divinités dans les constructions religieuses de la civilisation [[khmère]] ?
+Quel mot désigne une structure souvent ornée et sacrée, réalisée en matériaux tels que la brique ou la pierre, servant de reliquaire pour abriter des divinités dans les constructions religieuses de la civilisation khmère ?
 
 Comment appelle-t-on une construction architecturale, souvent point central d'un complexe bouddhiste ou hindouiste, fréquemment rencontré dans l'art et l'architecture de l'[[Empire khmer]] ?
 

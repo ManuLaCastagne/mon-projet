@@ -43,7 +43,7 @@ Dans quelle île se trouve la [[réserve naturelle de Scandola]], incluse dans l
 
 [[La Corse]] est une île méditerranéenne rattachée à la France, célèbre pour ses paysages montagneux spectaculaires et ses plages idylliques. 
 
-Coincée entre [[la France]] et [[l'Italie]], son point culminant est le [[Monte Cinto]], qui s'élève à 2 706 mètres, faisant d'elle le département français le plus montagneux. 
+Coincée entre la [[France]] et l'[[Italie]], son point culminant est le [[Monte Cinto]], qui s'élève à 2 706 mètres, faisant d'elle le département français le plus montagneux. 
 
 Un fait étonnant concernant la Corse est qu'elle a été un royaume indépendant de 1736 à 1743 sous le règne éphémère de [[Théodore de Neuhoff]], un aventurier allemand qui s'autoproclama roi. 
 

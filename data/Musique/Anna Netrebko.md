@@ -41,7 +41,7 @@ Quelle soprano russe, née à [[Krasnodar]] en 1971, débute au [[Metropolitan O
 
 Quelle soprano russe reçoit le [[Prix Polar Music]] en 2020 ?
 
-Quelle soprano russe interprète l'[[hymne olympique]] lors de la cérémonie d'ouverture des [[Jeux olympiques d'hiver de 2014]] à [[Sotchi]] ?
+Quelle soprano russe interprète l'hymne olympique lors de la cérémonie d'ouverture des [[Jeux olympiques d'hiver de 2014]] à [[Sotchi]] ?
 
 ###### Description
 

@@ -33,6 +33,6 @@ Le [[Dogue argentin]] est une race de chien originaire d'[[Argentine]], dévelop
 
 Singulièrement, le Dogue argentin détient le record du "mors le plus puissant" de tous les [[Chiens|chiens]], avec une force pouvant atteindre plus de 500 psi (livres par pouce carré). 
 
-Ce chien a été historiquement utilisé pour la chasse au gros gibier, comme le [[puma]] et le [[sanglier]], sur les vastes territoires argentins. 
+Ce chien a été historiquement utilisé pour la chasse au gros gibier, comme le [[puma]] et le sanglier, sur les vastes territoires argentins. 
 
 En [[1964]], la [[Fédération Cynologique Internationale]] (FCI) a officiellement reconnu la race, soulignant ses origines uniques et ses aptitudes remarquables.

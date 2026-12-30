@@ -24,8 +24,8 @@ Quel est le terme utilisé pour désigner un volant ou une pièce de tissu ajout
 
 Quel élément de costume porté par certaines religieuses pour couvrir le haut du col et les épaules est aussi associé aux chapeaux de femme du XVIIIe siècle ?
 
-Comment appelle-t-on la partie d'un [[chapeau]] qui était autrefois utilisée au XIXe siècle pour ajouter une touche décorative aux capelines et bonnets, tout en fournissant une certaine protection contre les intempéries ?
+Comment appelle-t-on la partie d'un chapeau qui était autrefois utilisée au XIXe siècle pour ajouter une touche décorative aux capelines et bonnets, tout en fournissant une certaine protection contre les intempéries ?
 
 ###### Description
 
-Le terme "bavolet" désigne une petite partie d'un vêtement, souvent en tissu, qui sert à protéger le col de la transpiration ou à décorer un chapeau. Historiquement, il trouvait sa place dans les vêtements féminins au XVIIIe siècle, notamment avec les bonnets à bavolet qui étaient des accessoires prisés pour leur élégance. Dans la littérature, [[Colette]], célèbre écrivaine française, a décrit dans certains de ses ouvrages des scènes où des femmes portaient des bonnets agrémentés de bavolets, reflétant ainsi les modes de son temps. Aujourd'hui, bien que cet élément vestimentaire soit tombé en désuétude, il reste un sujet d'intérêt pour les amateurs d'histoire de la mode et les costumés de [[théâtre]].
+Le terme "bavolet" désigne une petite partie d'un vêtement, souvent en tissu, qui sert à protéger le col de la transpiration ou à décorer un chapeau. Historiquement, il trouvait sa place dans les vêtements féminins au XVIIIe siècle, notamment avec les bonnets à bavolet qui étaient des accessoires prisés pour leur élégance. Dans la littérature, [[Colette]], célèbre écrivaine française, a décrit dans certains de ses ouvrages des scènes où des femmes portaient des bonnets agrémentés de bavolets, reflétant ainsi les modes de son temps. Aujourd'hui, bien que cet élément vestimentaire soit tombé en désuétude, il reste un sujet d'intérêt pour les amateurs d'histoire de la mode et les costumés de théâtre.

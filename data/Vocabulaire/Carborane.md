@@ -22,7 +22,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel type de composé, développé principalement au [[XXe]] siècle, est particulièrement remarquable dans le domaine des [[superacides]] et possède une structure moléculaire composée de [[bore]], [[carbone]], et [[hydrogène]] ? <!-- score: 4 -->
+Quel type de composé, développé principalement au [[XXe]] siècle, est particulièrement remarquable dans le domaine des superacides et possède une structure moléculaire composée de [[bore]], [[carbone]], et [[hydrogène]] ? <!-- score: 4 -->
 
 ###### Description
 

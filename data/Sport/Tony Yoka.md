@@ -31,7 +31,7 @@ culture_g_justification: "Champion olympique français médiatisé, mais dont le
 
 ###### Questions
 
-Quel [[boxeur]] français est devenu champion du monde des super-lourds (moins de 91 kg) chez les [[amateurs]] en 2015 ?
+Quel boxeur français est devenu champion du monde des super-lourds (moins de 91 kg) chez les amateurs en 2015 ?
 
 ###### Description
 

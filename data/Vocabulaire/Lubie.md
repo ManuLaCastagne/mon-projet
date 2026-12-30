@@ -5,5 +5,5 @@ tags:
 ---
 ###### Questions 
 
-Quel terme tiré du latin "[[lubere]]", signifiant plaire, désigne une fantaisie soudaine ?
+Quel terme tiré du latin "lubere", signifiant plaire, désigne une fantaisie soudaine ?
 

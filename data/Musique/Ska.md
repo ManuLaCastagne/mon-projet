@@ -26,11 +26,11 @@ revue_claude: 2026-12-09
 
 ###### Questions
 
-Quel genre musical né en Jamaïque à la fin des années 1950 précède le [[rocksteady]] et le [[reggae]] ?
+Quel genre musical né en Jamaïque à la fin des années 1950 précède le rocksteady et le reggae ?
 
 Quel genre musical connaît un renouveau en Angleterre à la fin des années 1970 avec le mouvement [[2-tone]] ?
 
-Quel genre musical jamaïcain, mêlant [[jazz]] et [[rhythm and blues]], est joué par les [[Skatalites]] ?
+Quel genre musical jamaïcain, mêlant jazz et rhythm and blues, est joué par les [[Skatalites]] ?
 
 ###### Description
 

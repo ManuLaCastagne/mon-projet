@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est l'adjectif utilisé pour décrire une substance ou une surface qui résiste au passage d'un fluide, comme dans les propriétés des matériaux polymères étudiés dans [[la science des matériaux]] ?
+Quel est l'adjectif utilisé pour décrire une substance ou une surface qui résiste au passage d'un fluide, comme dans les propriétés des matériaux polymères étudiés dans la science des matériaux ?
 
 ###### Description
 

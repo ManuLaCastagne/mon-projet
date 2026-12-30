@@ -31,7 +31,7 @@ Quel événement sportif a été marqué par la participation pour la première 
 
 Durant quelle édition des [[Jeux Olympiques]] a-t-on observé le retour de la discipline controversée du [[Pentathlon moderne]] ?
 
-Quel événement sportif a introduit les épreuves de [[boxe féminine]] pour la première fois dans son histoire en 2012 ?
+Quel événement sportif a introduit les épreuves de boxe féminine pour la première fois dans son histoire en 2012 ?
 
 ###### Description
 

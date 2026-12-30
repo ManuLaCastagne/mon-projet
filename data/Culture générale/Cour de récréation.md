@@ -27,7 +27,7 @@ questions:
 
 ###### Questions
 
-Quel endroit a souvent été conçu comme un espace central ouvert entouré de bâtiments scolaires dès [[le XIXe siècle]], favorisant le développement de la sociabilité et de l'autonomie des enfants ?
+Quel endroit a souvent été conçu comme un espace central ouvert entouré de bâtiments scolaires dès le [[XIXe siècle]], favorisant le développement de la sociabilité et de l'autonomie des enfants ?
 
 Dans quel espace extérieur, dès 1881, les élèves en France ont-ils bénéficié du droit de jouer librement entre les cours ?
 

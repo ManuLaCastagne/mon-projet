@@ -7,5 +7,5 @@ culture_g_justification: "Concept transversal de conception et d’innovation, m
 ---
 ###### Questions 
 
-Objet dont le nom vient d'un mot latin signifiant "[[forme primitive]]", je peux être fabriqué avec une imprimante 3D.
+Objet dont le nom vient d'un mot latin signifiant "forme primitive", je peux être fabriqué avec une imprimante 3D.
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-13
 
 Quel bâtiment, conçu par l'architecte [[Le Corbusier]] et inauguré en 1952, est également connu sous le nom de [[Unité d'habitation de Marseille]] ?
 
-Quel exemple emblématique d'[[architecture moderne]] se situe dans le quartier de [[Sainte-Anne à Marseille]] et est souvent surnommé "la [[Maison du Fada]]" ? <!-- score: 8 -->
+Quel exemple emblématique d'architecture moderne se situe dans le quartier de [[Sainte-Anne à Marseille]] et est souvent surnommé "la [[Maison du Fada]]" ? <!-- score: 8 -->
 
 Quel immeuble d'habitation de [[Le Corbusier]], bâti de 1947 à 1952 boulevard Michelet à [[Marseille]], fut surnommé « la maison du fada » ?
 

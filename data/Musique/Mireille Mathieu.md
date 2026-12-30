@@ -43,11 +43,11 @@ Quelle chanteuse a fait sa première apparition à la télévision le 21 novembr
 
 ###### Description
 
-[[Musique/Mireille Mathieu]] est une chanteuse française emblématique, née le 22 juillet 1946 à [[Avignon]], reconnue pour sa voix puissante et son célèbre carré de cheveux courts. 
+[[Mireille Mathieu]] est une chanteuse française emblématique, née le 22 juillet 1946 à [[Avignon]], reconnue pour sa voix puissante et son célèbre carré de cheveux courts. 
 
 Découverte grâce à l'émission de télévision "[[Télé-Dimanche]]" en 1965, elle a conquis le public mondial en enregistrant des chansons [[polyglotte]], dont l'allemand, le russe et le japonais. 
 
-Fait étonnant, [[Musique/Mireille Mathieu]] détient le record de présences féminines au [[Palais des congrès de Paris]], avec plus de 200 représentations depuis le début de sa carrière. 
+Fait étonnant, [[Mireille Mathieu]] détient le record de présences féminines au [[Palais des congrès de Paris]], avec plus de 200 représentations depuis le début de sa carrière. 
 
 En 1974, elle réussit l'exploit de se produire au mythique [[Olympia (salle)]], confirmant ainsi sa place incontournable dans le paysage musical français et international.
 

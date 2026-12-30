@@ -33,7 +33,7 @@ En [[2017]], quel athlète a remporté la médaille d'or du [[800 mètres]] aux 
 
 ###### Description
 
-[[Pierre-Ambroise Bosse]] est un athlète français spécialisé dans la course de [[demi-fond]], plus précisément sur 800 mètres, et est né à [[Nantes]] le 11 mai 1992. 
+[[Pierre-Ambroise Bosse]] est un athlète français spécialisé dans la course de demi-fond, plus précisément sur 800 mètres, et est né à [[Nantes]] le 11 mai 1992. 
 
 Il a réalisé un exploit mémorable en remportant le titre de champion du monde du 800 mètres aux Championnats du monde d'athlétisme de [[Londres]] en 2017, devenant ainsi le premier Français à décrocher ce titre dans cette discipline. 
 

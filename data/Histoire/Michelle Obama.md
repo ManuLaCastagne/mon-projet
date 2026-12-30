@@ -41,7 +41,7 @@ Quel est le nom de la femme ayant créé le programme [[Let's Move!]] en [[2010]
 
 Qui a écrit le livre à succès [[Becoming]] publié en [[2018]], un ouvrage autobiographique qui est devenu un bestseller mondial ? <!-- score: 3 -->
 
-Quelle ancienne [[Première Dame des États-Unis]], devenue une figure inspirante pour les jeunes filles, est née le [[17 janvier 1964]] à [[Chicago]] ?
+Quelle ancienne [[Première Dame des États-Unis]], devenue une figure inspirante pour les jeunes filles, est née le 17 janvier [[1964]] à [[Chicago]] ?
 
 ###### Description
 

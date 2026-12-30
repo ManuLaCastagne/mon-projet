@@ -43,6 +43,6 @@ Le roman [[Mas Théotime]] a été écrit par [[Henri Bosco]], un auteur frança
 
 Publié en 1945, ce livre captivant décrit avec richesse la Provence, un paysage cher à l'auteur, où se dévoile l'histoire d'un mas abandonné chargé de secrets. 
 
-Fait étonnant, [[Mas Théotime]] a remporté le prix des [[critique]]s littéraires en 1946, une distinction qui souligne la profondeur et l'originalité de son récit. 
+Fait étonnant, [[Mas Théotime]] a remporté le prix des critiques littéraires en 1946, une distinction qui souligne la profondeur et l'originalité de son récit. 
 
 Peu de gens savent que ce roman a également influencé le célèbre réalisateur [[Jean Renoir]], qui a avoué s'en être inspiré pour certains aspects de ses films.

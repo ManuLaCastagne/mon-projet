@@ -29,7 +29,7 @@ Quel animal, originaire d'[[Inde]] et du [[Sri Lanka]], a été défini pour la 
 
 ###### Description
 
-L'[[Ours à longues lèvres]], également connu sous le nom d'[[ours lippu]] ou [[ours paresseux]], est une espèce originaire des forêts tropicales et subtropicales de [[l'Inde]] et du [[Sri Lanka]]. 
+L'[[Ours à longues lèvres]], également connu sous le nom d'ours lippu ou ours paresseux, est une espèce originaire des forêts tropicales et subtropicales de l'[[Inde]] et du [[Sri Lanka]]. 
 
 Contrairement à d'autres ours, sa queue est relativement longue, pouvant mesurer jusqu'à 18 centimètres, ce qui est assez inhabituel pour des ursidés. 
 

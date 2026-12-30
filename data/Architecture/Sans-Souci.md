@@ -31,7 +31,7 @@ revue_claude: 2026-12-27
 
 Quel ancien palais d'été de Frédéric II a été construit au XVIIIe siècle à [[Potsdam]] dans un style proche de celui du [[Petit Trianon]] de Versailles ?
 
-Quel est le nom du palais [[prussien]] construit par [[Frédéric II de Prusse]] entre 1745 et 1747, situé à [[Potsdam]] et souvent comparé au [[Château de Versailles]] pour son architecture majestueuse? 
+Quel est le nom du palais prussien construit par [[Frédéric II de Prusse]] entre 1745 et 1747, situé à [[Potsdam]] et souvent comparé au [[Château de Versailles]] pour son architecture majestueuse? 
 
 Comment s'appelle le complexe architectural conçu dans le style rococo qui a servi de résidence d'été à la royauté prussienne, en particulier célèbre pour ses magnifiques jardins en terrasses construites dans les années 1740?
 

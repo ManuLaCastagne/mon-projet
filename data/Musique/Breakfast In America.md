@@ -37,7 +37,7 @@ Quel album de [[Supertramp]] a remporté en 1980 le Grammy de la meilleure poche
 
 L'album [[Breakfast In America]] a été créé par le groupe britannique [[Supertramp]] et est sorti en 1979, marquant un tournant majeur dans leur carrière musicale.
 
-Enregistré entre mai et décembre 1978, cet album se distingue par ses mélodies accrocheuses et ses paroles introspectives, et a contribué à définir le son du [[rock progressif]] de la fin des années 70.
+Enregistré entre mai et décembre 1978, cet album se distingue par ses mélodies accrocheuses et ses paroles introspectives, et a contribué à définir le son du rock progressif de la fin des années 70.
 
 Un fait étonnant : [[Breakfast In America]] a remporté le [[Grammy Award]] de la meilleure production non classique en 1980, et il détient le record du nombre de semaines consécutives en tête des charts français pour un album étranger, avec un total de 22 semaines.
 

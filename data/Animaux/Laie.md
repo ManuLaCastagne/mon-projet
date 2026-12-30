@@ -22,9 +22,9 @@ culture_g_justification: "Terme zoologique précis désignant la femelle du sang
 
 ###### Questions
 
-Quel est le terme utilisé pour désigner une femelle de [[sanglier]] ?
+Quel est le terme utilisé pour désigner une femelle de sanglier ?
 
-Quel est le parent qui veille principalement sur les petits dans la culture du [[sanglier européen]] ?
+Quel est le parent qui veille principalement sur les petits dans la culture du sanglier européen ?
 
 Quel est le nom de l'animal qui a causé la controverse en 1984 au [[parc national de Doñana]] en [[Espagne]] en raison de son comportement protecteur envers ses petits ?
 

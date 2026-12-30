@@ -37,7 +37,7 @@ Quel pasteur a reçu en 1964, à 35 ans, le [[prix Nobel de la paix]] ?
 
 Quel pasteur a mené en 1955 le boycott des bus de Montgomery, après l'arrestation de [[Rosa Parks]] ?
 
-Qui est le leader du mouvement des [[droits civiques]], assassiné en [[1968]], à qui l'on attribue un rôle clé dans la fin de la ségrégation raciale aux [[États-Unis]] ? <!-- score: 8 -->
+Qui est le leader du mouvement des droits civiques, assassiné en [[1968]], à qui l'on attribue un rôle clé dans la fin de la ségrégation raciale aux [[États-Unis]] ? <!-- score: 8 -->
 
 ###### Description
 

@@ -21,9 +21,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle fleur est fréquemment utilisée comme plante compagne dans les jardins pour repousser certains [[Insectes|insectes]] nuisibles grâce à ses propriétés insectifuges, notamment face aux [[nématodes]] ?
+Quelle fleur est fréquemment utilisée comme plante compagne dans les jardins pour repousser certains [[Insectes|insectes]] nuisibles grâce à ses propriétés insectifuges, notamment face aux nématodes ?
 
-Quelle est cette plante aux fleurs colorées, souvent utilisée pour orner les jardins et connue pour sa capacité à améliorer la santé des sols en sécrétant des substances chimiques qui dissuadent les [[nématodes]] ?
+Quelle est cette plante aux fleurs colorées, souvent utilisée pour orner les jardins et connue pour sa capacité à améliorer la santé des sols en sécrétant des substances chimiques qui dissuadent les nématodes ?
 
 ###### Description
 

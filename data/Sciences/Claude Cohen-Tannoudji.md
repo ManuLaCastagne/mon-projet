@@ -33,9 +33,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel scientifique français a reçu le [[prix Nobel de physique]] en [[1997]] pour le développement de méthodes de refroidissement et de piégeage d'atomes à l'aide de [[lasers]] ?
+Quel scientifique français a reçu le [[prix Nobel de physique]] en [[1997]] pour le développement de méthodes de refroidissement et de piégeage d'atomes à l'aide de lasers ?
 
-Quel est le nom du physicien qui a été professeur au [[Collège de France]] et a reçu la [[médaille d'or]] du [[CNRS]] en [[1996]] ?
+Quel est le nom du physicien qui a été professeur au [[Collège de France]] et a reçu la médaille d'or du [[CNRS]] en [[1996]] ?
 
 ###### Description
 

@@ -28,6 +28,6 @@ culture_g_justification: "Le cotonnier est surtout connu indirectement à traver
 
 Le [[cotonnier]], scientifiquement connu sous le nom de *Gossypium*, appartient à la famille des [[Malvacées]]. 
 
-Originaire des régions tropicales et subtropicales telles que l'[[Inde]] et [[l'Afrique]], il est reconnu pour ses fleurs blanc-crème ou jaunâtres qui fleurissent généralement au début de l'été. 
+Originaire des régions tropicales et subtropicales telles que l'[[Inde]] et l'[[Afrique]], il est reconnu pour ses fleurs blanc-crème ou jaunâtres qui fleurissent généralement au début de l'été. 
 
 Souvent surnommé "l'arbre à coton", le cotonnier symbolise la prospérité et la pureté dans le langage des fleurs, et il est principalement cultivé pour sa fibre naturelle utilisée dans l'industrie textile depuis des siècles.

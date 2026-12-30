@@ -30,7 +30,7 @@ revue_claude: 2026-12-15
 
 ###### Questions
 
-Quel réalisateur japonais place sa caméra presque au niveau du sol, dans ce qu'on appelle le « plan [[tatami]] » ?
+Quel réalisateur japonais place sa caméra presque au niveau du sol, dans ce qu'on appelle le « plan tatami » ?
 
 Quel réalisateur japonais n'abandonne le muet pour le parlant qu'en 1936 ?
 

@@ -24,7 +24,7 @@ culture_g_justification: "Mollusque associé à la longévité et aux perles, ma
 
 Quel animal a été découvert en 2006 et était vivant depuis le règne de [[Louis XIV]], le monarque français mort en 1715 ?
 
-Quel type de mollusque présente la capacité unique de produire des perles, bien que moins prisé que celles provenant des [[huîtres]] ?
+Quel type de mollusque présente la capacité unique de produire des perles, bien que moins prisé que celles provenant des huîtres ?
 
 Quel est le type de coquillage dont certaines espèces peuvent vivre plusieurs siècles, un fait mis en évidence par la découverte de [[Ming]], né environ en 1499 ?
 

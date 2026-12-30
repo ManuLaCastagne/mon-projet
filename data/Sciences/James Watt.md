@@ -34,7 +34,7 @@ revue_claude: 2026-12-14
 
 Quel ingénieur écossais eut en 1765, en se promenant à [[Glasgow Green]], l'idée d'une chambre de condensation séparée pour les machines à vapeur ?
 
-Quel ingénieur introduisit le [[cheval-vapeur]] pour comparer la puissance fournie par les machines à vapeur ?
+Quel ingénieur introduisit le cheval-vapeur pour comparer la puissance fournie par les machines à vapeur ?
 
 Quel ingénieur, né en 1736 à [[Greenock]], en Écosse, mourut en 1819 à Heathfield Hall ?
 

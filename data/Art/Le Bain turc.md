@@ -35,7 +35,7 @@ Quel tableau [[Jean-Auguste-Dominique Ingres]] a-t-il achevé en 1862, représen
 
 Quel tableau d'Ingres, rendu par son premier acheteur, un parent de [[Napoléon III]], est acheté en 1865 par Khalil Bey ?
 
-Quel tableau d'Ingres, transformé en tondo après un premier état, montre un groupe de femmes nues dans un [[harem]] ?
+Quel tableau d'Ingres, transformé en tondo après un premier état, montre un groupe de femmes nues dans un harem ?
 
 ###### Description
 

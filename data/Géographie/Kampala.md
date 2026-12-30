@@ -37,7 +37,7 @@ revue_claude: 2026-12-18
 ![[Carte_Kampala.png]]
 ###### Questions
 
-Quelle ville située sur les rives du [[Lac Victoria]] est la capitale de [[l'Ouganda]] depuis 1962 ? <!-- score: 4 -->
+Quelle ville située sur les rives du [[Lac Victoria]] est la capitale de l'[[Ouganda]] depuis 1962 ? <!-- score: 4 -->
 
 Quelle ville abrite les tombes Kasubi des rois du [[Buganda]], construites en 1881 ?
 

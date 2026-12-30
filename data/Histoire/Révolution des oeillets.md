@@ -27,7 +27,7 @@ revue_claude: 2026-12-25
 ![[Pasted image 20261205184059.png]]
 ###### Questions
 
-Quel événement historique a eu lieu au [[Portugal]] en [[1974]], mettant fin à la dictature de [[l'Estado Novo]] sans effusion de sang ?
+Quel événement historique a eu lieu au [[Portugal]] en [[1974]], mettant fin à la dictature de l'[[Estado Novo]] sans effusion de sang ?
 
 Quel mouvement a conduit à l'indépendance des anciennes colonies portugaises telles que le [[Mozambique]] et l'[[Angola]] à partir de 1975 ?
 

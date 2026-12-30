@@ -11,4 +11,4 @@ identite: a_verifier
 
 ###### Questions
 
-En 2020, quel top-modèle russe, surnommée [[SuperNova]], a écrit le mot "[[oui]]" sous la photo de son mariage, postée sur un réseau social?
+En 2020, quel top-modèle russe, surnommée [[SuperNova]], a écrit le mot "oui" sous la photo de son mariage, postée sur un réseau social?

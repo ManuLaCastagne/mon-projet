@@ -32,7 +32,7 @@ Dans quel film de [[Marvel Cinematic Universe]], sorti en 2008, voit-on [[Robert
 
 Quel film de super-héros, sorti aux États-Unis le 2 mai 2008 après une avant-première à Sydney, a rapporté plus de 585 millions de dollars ?
 
-Dans quel film de [[Jon Favreau]] sorti le [[2 mai 2008]] a-t-on pu découvrir la chanson "Back In Black" d'[[AC/DC]] lors de sa scène d'ouverture ? <!-- score: 4 -->
+Dans quel film de [[Jon Favreau]] sorti le 2 mai [[2008]] a-t-on pu découvrir la chanson "Back In Black" d'[[AC/DC]] lors de sa scène d'ouverture ? <!-- score: 4 -->
 
 ###### Description
 

@@ -31,7 +31,7 @@ questions:
 
 Comment appelle-t-on l'ensemble des lames de bois profilées et rainées, utilisées pour couvrir les murs intérieurs des habitations ?
 
-Quel élément d'[[architecture]] a été particulièrement en vogue dans les intérieurs des châteaux français pendant le [[Renaissance]], et désigne un type de revêtement mural en bois ou en autre matériau ?
+Quel élément d'architecture a été particulièrement en vogue dans les intérieurs des châteaux français pendant le [[Renaissance]], et désigne un type de revêtement mural en bois ou en autre matériau ?
 
 Quel terme architectural français, désignant d’abord un ornement mural, est devenu courant lors de la construction du [[Château de Versailles|Palais de Versailles]] au [[XVIIe siècle]] ?
 

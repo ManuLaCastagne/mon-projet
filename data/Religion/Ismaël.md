@@ -28,7 +28,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Dans la religion [[islamique]], quel fils d'[[Abraham]] est considéré comme un ancêtre important et souvent associé à la construction de la [[Kaaba]] ?
+Dans la religion islamique, quel fils d'[[Abraham]] est considéré comme un ancêtre important et souvent associé à la construction de la [[Kaaba]] ?
 
 Quel fils d'[[Abraham]] et de sa servante [[Agar (Bible)|Agar]] fut envoyé avec elle au désert ?
 

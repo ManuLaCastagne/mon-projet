@@ -30,7 +30,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Quel groupe de [[disco]], formé en 1977 par les producteurs français [[Jacques Morali]] et [[Henri Belolo]], était originaire de Manhattan, à New York ?
+Quel groupe de disco, formé en 1977 par les producteurs français [[Jacques Morali]] et [[Henri Belolo]], était originaire de Manhattan, à New York ?
 
 Quel ensemble musical américain a popularisé le titre "In the Navy" en 1979, qui a ensuite été utilisé par la [[United States Navy]] dans sa campagne de recrutement ?
 

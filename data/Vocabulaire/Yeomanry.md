@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 Quel est le terme utilisé pour désigner la force de cavalerie volontaire britannique établie à la fin du [[XVIIIe siècle]] ? <!-- score: 3 -->
 
-Comment appelle-t-on l'unité militaire qui a été historiquement mobilisée pour soutenir l'armée régulière britannique, notamment lors des guerres [[napoléoniennes]] et la guerre des [[boers]] ?
+Comment appelle-t-on l'unité militaire qui a été historiquement mobilisée pour soutenir l'armée régulière britannique, notamment lors des guerres napoléoniennes et la guerre des [[boers]] ?
 
 Quel mot désigne la cavalerie de volontaires en [[Grande-Bretagne]] qui était dirigée principalement par des membres de la classe terrienne et rurale ? <!-- score: 4 -->
 

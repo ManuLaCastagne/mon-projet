@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom du jeu de fléchettes belge similaire aux [[fléchettes]] traditionnelles, mais utilisé avec des fléchettes sans pointe, qui se joue principalement en Flandre ?
+Quel est le nom du jeu de fléchettes belge similaire aux fléchettes traditionnelles, mais utilisé avec des fléchettes sans pointe, qui se joue principalement en Flandre ?
 
-Quel jeu, similaire au [[jeu d'adresse]] traditionnel, utilise une cible en liège et des fléchettes sans pointe, et est particulièrement populaire en [[Belgique]] ?
+Quel jeu, similaire au jeu d'adresse traditionnel, utilise une cible en liège et des fléchettes sans pointe, et est particulièrement populaire en [[Belgique]] ?
 
 Sous quel nom est connu le jeu d'adresse de [[Flandre]] qui se pratique avec des fléchettes sans pointe sur une cible en liège ?
 

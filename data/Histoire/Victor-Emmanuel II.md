@@ -34,7 +34,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel monarque est devenu le premier roi de [[l'Italie]] unifiée en [[1861]] ?
+Quel monarque est devenu le premier roi de l'[[Italie]] unifiée en [[1861]] ?
 
 Qui a gouverné le [[royaume de Sardaigne]] avant de devenir le roi d'[[Italie]] ?
 

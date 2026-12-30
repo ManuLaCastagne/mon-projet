@@ -41,7 +41,7 @@ Sur quelle île les avions frôlent-ils la plage de [[Maho Beach]] avant d'atter
 
 ###### Description
 
-[[Saint-Martin]] est une île partagée entre deux pays, [[la France]] et [[les Pays-Bas]], avec une courte frontière de 10,2 km la divisant en deux : la partie française, [[Saint-Martin]], et la partie néerlandaise, [[Sint-Maarten]]. 
+[[Saint-Martin]] est une île partagée entre deux pays, la [[France]] et les [[Pays-Bas]], avec une courte frontière de 10,2 km la divisant en deux : la partie française, [[Saint-Martin]], et la partie néerlandaise, [[Sint-Maarten]]. 
 
 Située dans les [[Petites Antilles]], [[Saint-Martin]] est le territoire le plus septentrional de l'arc antillais et est connue pour sa magnifique plage de [[Maho Beach]], où les avions passent à très basse altitude au-dessus des touristes. 
 

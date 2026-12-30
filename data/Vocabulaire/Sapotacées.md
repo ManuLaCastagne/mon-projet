@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom de la famille de plantes à laquelle appartient le fruit appelé [[sapotille]] produit par le [[Manilkara zapota]] ?
+Quel est le nom de la famille de plantes à laquelle appartient le fruit appelé sapotille produit par le [[Manilkara zapota]] ?
 
 À quelle famille botanique appartenait l'espèce [[Pouteria sapota]], connue pour son fruit charnu et comestible, originaire de [[Mesoamérica]] ?
 

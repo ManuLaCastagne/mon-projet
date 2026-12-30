@@ -38,11 +38,11 @@ Dans quelle chaîne de Californie se trouve le [[Mont Whitney]], plus haut somme
 
 Quel massif montagneux est connu pour son parc national, [[Yosemite]], qui a été officiellement protégé en 1890 et qui accueille des millions de visiteurs chaque année ?
 
-Où se trouve le célèbre site du [[Lake Tahoe]], la plus grande masse d'eau alpine d'[[Amérique du Nord]], partagé entre les États américains du [[Nevada]] et de la [[Géographie/Californie]] ?
+Où se trouve le célèbre site du [[Lake Tahoe]], la plus grande masse d'eau alpine d'[[Amérique du Nord]], partagé entre les États américains du [[Nevada]] et de la [[Californie]] ?
 
 ###### Description
 
-La [[Sierra Nevada]], une chaîne de montagnes située principalement en [[Géographie/Californie]], s'étend sur environ 640 kilomètres du nord au sud et abrite le point culminant des [[États-Unis]] contigus, le [[Mont Whitney]], avec ses 4 421 mètres d'altitude.  
+La [[Sierra Nevada]], une chaîne de montagnes située principalement en [[Californie]], s'étend sur environ 640 kilomètres du nord au sud et abrite le point culminant des [[États-Unis]] contigus, le [[Mont Whitney]], avec ses 4 421 mètres d'altitude.  
 
 Dans les années 1860, la découverte d'or dans cette région a provoqué la célèbre [[Ruée vers l'or]], transformant profondément l'économie et la démographie de l'époque.  
 

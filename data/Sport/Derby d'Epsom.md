@@ -34,11 +34,11 @@ Quelle course hippique anglaise a donné son titre à un tableau de [[Théodore 
 
 ###### Description
 
-Le [[Sport/Derby d'Epsom]] est une prestigieuse course hippique qui a lieu chaque année à [[Epsom Downs]], dans le comté de [[Surrey]], en [[Angleterre]]. 
+Le [[Derby d'Epsom]] est une prestigieuse course hippique qui a lieu chaque année à [[Epsom Downs]], dans le comté de [[Surrey]], en [[Angleterre]]. 
 
 Créé en [[1780]] par [[Edward Smith-Stanley]], le 12e comte de [[Derby]], ce derby est devenu l'une des courses les plus célèbres et influentes du monde grâce à sa longue histoire et aux performances d'exception de nombreux [[Chevaux|chevaux]]. 
 
-Un fait étonnant sur le [[Sport/Derby d'Epsom]] est que le record du temps le plus rapide a été établi par le cheval [[Workforce]] en [[2010]], qui a terminé la course en seulement 2 minutes et 31,33 secondes. 
+Un fait étonnant sur le [[Derby d'Epsom]] est que le record du temps le plus rapide a été établi par le cheval [[Workforce]] en [[2010]], qui a terminé la course en seulement 2 minutes et 31,33 secondes. 
 
 Autre fait peu connu, le jockey [[Lester Piggott]] détient le record du plus grand nombre de victoires dans cette course, ayant remporté le Derby [[neuf]] fois entre [[1954]] et [[1983]].
 
@@ -46,7 +46,7 @@ Autre fait peu connu, le jockey [[Lester Piggott]] détient le record du plus gr
 
 <!-- fusion 2026-12-22 : description de « Derby d'Epsom » -->
 
-[[Art/Derby d'Epsom]] est une célèbre course de chevaux qui se déroule depuis 1780 sur l'hippodrome d'[[Epsom Downs]], en Angleterre. 
+[[Derby d'Epsom]] est une célèbre course de chevaux qui se déroule depuis 1780 sur l'hippodrome d'[[Epsom Downs]], en Angleterre. 
 
 Créé par le [[12e comte de Derby]], ce derby est l'une des courses les plus prestigieuses, constituant la deuxième étape de la [[Triple Couronne]] britannique. 
 

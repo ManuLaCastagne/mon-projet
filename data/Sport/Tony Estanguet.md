@@ -31,7 +31,7 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Quel athlète français a remporté trois médailles d'or en [[canoë slalom]] aux [[Jeux olympiques]] de [[Sydney]] en [[2000]], [[Athènes]] en [[2004]] et [[Londres]] en [[2012]] ?
+Quel athlète français a remporté trois médailles d'or en canoë slalom aux [[Jeux olympiques]] de [[Sydney]] en [[2000]], [[Athènes]] en [[2004]] et [[Londres]] en [[2012]] ?
 
 Quel sportif a été nommé à la tête du [[Comité d'organisation des Jeux olympiques et paralympiques de Paris 2024]], après avoir participé activement dans le processus de candidature de la ville ?
 

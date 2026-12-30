@@ -30,9 +30,9 @@ revue_claude: 2026-12-27
 
 Quel sport de glisse sur glace, né aux Pays-Bas au XIIIe siècle, est olympique depuis 1924 ?
 
-Quel sport se déroule sur une piste de 400 mètres similaire à celles utilisées pour l'[[athlétisme]] ?  
+Quel sport se déroule sur une piste de 400 mètres similaire à celles utilisées pour l'athlétisme ?  
 
-Quel sport a vu l'[[athlète]] [[Eric Heiden]] remporter cinq médailles d'or lors des [[Jeux olympiques d'hiver|Jeux Olympiques d'hiver]] de [[1980]] à [[Lake Placid]] ?
+Quel sport a vu l'athlète [[Eric Heiden]] remporter cinq médailles d'or lors des [[Jeux olympiques d'hiver|Jeux Olympiques d'hiver]] de [[1980]] à [[Lake Placid]] ?
 
 ###### Description
 

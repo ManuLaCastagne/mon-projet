@@ -25,7 +25,7 @@ Quel colorant synthétique désigné comme le premier de son genre a été déco
 
 Quel pigment, utilisé initialement pour la teinture des tissus, a marqué le début de l'industrie des colorants synthétiques au XIXe siècle ?
 
-Quel composé a également été connu sous le nom de violet de [[Perkin]] après sa découverte accidentelle lors d'études sur la [[quinine]] ?
+Quel composé a également été connu sous le nom de violet de [[Perkin]] après sa découverte accidentelle lors d'études sur la quinine ?
 
 ###### Description
 

@@ -31,7 +31,7 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-Quel type de peinture illusionniste, souvent utilisé pour créer l'effet de [[fausses fenêtres]] ou de [[fausses portes]], fut largement populaire à travers l'histoire de l'art ?
+Quel type de peinture illusionniste, souvent utilisé pour créer l'effet de fausses fenêtres ou de fausses portes, fut largement populaire à travers l'histoire de l'art ?
 
 Quel genre pictural cherche à faire croire au spectateur qu'il voit des objets réels en relief, et non une surface peinte ?
 

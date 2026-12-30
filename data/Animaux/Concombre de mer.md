@@ -32,6 +32,6 @@ Quel animal, étudié par les chercheurs depuis les années [[1990]] pour ses in
 
 Le [[Concombre de mer]], de son nom scientifique ''Holothuroidea'', est un animal marin appartenant à la classe des [[Holothuroidea]] dans l'ordre zoologique des [[Echinodermes]], qui inclut également les étoiles de mer. Ces formes de vie aquatiques se retrouvent principalement dans les océans tropicaux et tempérés du monde entier, jouant un rôle crucial dans l'écosystème marin en recyclant les nutriments marins.
 
-Appartenant à la famille des [[Holothuriidae]], le concombre de mer est souvent perçu comme un mets délicat dans certaines cultures asiatiques, notamment en Chine et au Japon, où il est connu sous le nom de [[namako]]. Dans plusieurs traditions, ils sont également considérés comme des symboles de longévité et de fertilité.
+Appartenant à la famille des [[Holothuriidae]], le concombre de mer est souvent perçu comme un mets délicat dans certaines cultures asiatiques, notamment en Chine et au Japon, où il est connu sous le nom de namako. Dans plusieurs traditions, ils sont également considérés comme des symboles de longévité et de fertilité.
 
 Un fait étonnant à propos du concombre de mer est sa capacité à éjecter une partie de ses organes internes à travers son anus pour distraire les prédateurs, un processus appelé éviscération, avant de les régénérer entièrement en quelques semaines.

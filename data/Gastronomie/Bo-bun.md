@@ -9,5 +9,5 @@ revue_claude: 2026-12-27
 
 ###### Questions 
 
-Quelle spécialité vietnamienne à base de vermicelles de riz et de [[boeuf sauté]] est notamment préparée avec de la menthe fraîche? <!-- score: 4 -->
+Quelle spécialité vietnamienne à base de vermicelles de riz et de boeuf sauté est notamment préparée avec de la menthe fraîche? <!-- score: 4 -->
 

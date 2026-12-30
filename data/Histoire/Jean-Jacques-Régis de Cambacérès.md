@@ -37,7 +37,7 @@ Quel conventionnel, né à [[Montpellier]] en 1753, devient deuxième consul apr
 
 Quel juriste rédige entre 1793 et 1796 trois projets qui aboutissent à la création du [[Code civil (France)|Code civil]] de 1804 ?
 
-Quel homme politique devient [[archichancelier]] de l'Empire le 18 mai 1804 ?
+Quel homme politique devient archichancelier de l'Empire le 18 mai 1804 ?
 
 ###### Description
 

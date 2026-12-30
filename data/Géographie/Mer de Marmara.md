@@ -38,7 +38,7 @@ revue_claude: 2026-12-18
 
 Quelle mer, connectant [[la mer Égée]] à [[la mer Noire]] via le [[détroit du Bosphore]] et le [[détroit des Dardanelles]], était autrefois connue sous le nom de [[Propontide]] dans l'Antiquité grecque ? <!-- score: 3 -->
 
-Quelle mer de 11 500 km², entre la [[Thrace orientale]] et l'[[Anatolie]], est située sur la [[faille nord-anatolienne]] ?
+Quelle mer de 11 500 km², entre la [[Thrace orientale]] et l'[[Anatolie]], est située sur la faille nord-anatolienne ?
 
 Quelle mer doit son nom au marbre de l'île de Proconnèse ?
 

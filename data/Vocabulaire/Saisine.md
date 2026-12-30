@@ -23,9 +23,9 @@ culture_g_justification: "Vocabulaire juridique français utile pour les institu
 
 Dans le cadre d'une procédure juridique, quel terme désigne l'action de saisir une autorité pour qu'elle intervienne ou prenne une décision, souvent utilisée dans le contexte du [[Conseil constitutionnel]] ?
 
-Quel est le mot utilisé pour désigner l'acte de porter une question, un différend ou une demande pour examen devant une institution ou un organe compétent, tel que le [[Conseil d'État]] ou les [[juridictions administratives]] ?
+Quel est le mot utilisé pour désigner l'acte de porter une question, un différend ou une demande pour examen devant une institution ou un organe compétent, tel que le [[Conseil d'État]] ou les juridictions administratives ?
 
-Comment appelle-t-on en [[droit français]] l'acte par lequel un justiciable ou un avocat adresse formellement une requête à un tribunal ou à une institution pour qu'une affaire soit examinée ?
+Comment appelle-t-on en droit français l'acte par lequel un justiciable ou un avocat adresse formellement une requête à un tribunal ou à une institution pour qu'une affaire soit examinée ?
 
 ###### Description
 

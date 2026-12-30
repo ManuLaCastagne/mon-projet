@@ -36,7 +36,7 @@ Quelle guerre s'est terminée par le traité d'[[Aix-la-Chapelle]] en [[1748]], 
 
 La [[Guerre de la Succession d'Autriche]] a eu lieu de [[1740]] à [[1748]], déclenchée par la mort de l'empereur [[Charles VI (empereur du Saint-Empire)]] et la montée sur le trône de sa fille, [[Marie-Thérèse]]. 
 
-Cette guerre a vu s'opposer une coalition de puissances européennes, y compris [[la France]], [[la Prusse]], et [[l'Espagne]], contre l'[[Autriche]] et ses alliés comme la [[Grande-Bretagne]] et les [[Provinces-Unies]]. 
+Cette guerre a vu s'opposer une coalition de puissances européennes, y compris la [[France]], la [[Prusse]], et l'[[Espagne]], contre l'[[Autriche]] et ses alliés comme la [[Grande-Bretagne]] et les [[Provinces-Unies]]. 
 
 Un fait étonnant est que la [[Guerre de la Succession d'Autriche]] a permis à [[Marie-Thérèse]] de prouver sa capacité à gouverner, même si elle n'a jamais été couronnée [[empereur du Saint-Empire]]. 
 

@@ -25,7 +25,7 @@ Quel est le plus grand rongeur du monde, souvent associé aux [[rivières d'Amé
 
 Quel animal est parfois appelé [[Capybara]] en anglais et appartient à la famille des [[Caviidae]] ? <!-- score: 4 -->
 
-Quel mammifère semi-aquatique est connu pour sa capacité à vivre autant dans l'eau que sur terre, principalement dans les [[marais et plaines inondées]] ?
+Quel mammifère semi-aquatique est connu pour sa capacité à vivre autant dans l'eau que sur terre, principalement dans les marais et plaines inondées ?
 
 ###### Description
 

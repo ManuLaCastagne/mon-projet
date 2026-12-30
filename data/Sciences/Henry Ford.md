@@ -33,9 +33,9 @@ culture_g_justification: "Henry Ford est un classique des quiz sur l’automobil
 
 ###### Questions
 
-Quel inventeur a introduit le concept du [[salaire minimum]] de 5 dollars pour une journée de travail en [[1914]] ?
+Quel inventeur a introduit le concept du salaire minimum de 5 dollars pour une journée de travail en [[1914]] ?
 
-Qui a popularisé le système de [[production en chaîne]] pour la fabrication d'automobiles en [[1908]] ?
+Qui a popularisé le système de production en chaîne pour la fabrication d'automobiles en [[1908]] ?
 
 Quel homme a fait produire une automobile révolutionnaire appelée [[Modèle T]] qui a été lancée en [[1908]] ?
 

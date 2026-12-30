@@ -34,7 +34,7 @@ revue_claude: 2026-12-23
 
 ###### Questions
 
-Quel peintre, l'un des fondateurs de l'[[impressionnisme]] et auteur des « [[Nymphéas]] », naît en 1840 à [[Paris]] ?
+Quel peintre, l'un des fondateurs de l'impressionnisme et auteur des « [[Nymphéas]] », naît en 1840 à [[Paris]] ?
 
 Quel peintre impressionniste est l'auteur de « [[La Rue Montorgueil (Monet)|La Rue Montorgueil]] », conservée au [[musée d'Orsay]] ?
 
@@ -44,7 +44,7 @@ Quel peintre s'installe définitivement à [[Giverny]] en 1883, avec ses deux en
 
 ###### Description
 
-[[Claude Monet]] fut un maître incontesté du mouvement [[impressionniste]], un style artistique qu'il a aidé à définir et populariser à la fin du XIXe siècle. 
+[[Claude Monet]] fut un maître incontesté du mouvement impressionniste, un style artistique qu'il a aidé à définir et populariser à la fin du XIXe siècle. 
 
 Né en 1840, Monet a marqué l'histoire de l'art avec ses célèbres séries de peintures, dont les emblématiques "Nymphéas" qu'il a commencé à travailler dans son jardin de [[Giverny]] à partir de 1899. 
 

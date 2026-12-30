@@ -26,10 +26,10 @@ Quel terme utilise-t-on pour désigner un tapis sans poil, souvent orné de moti
 
 ###### Description
 
-Le terme "Kilim" désigne un type de tapis d'origine [[Turquie]] et [[perse]], caractérisé par son tissage à plat sans poils et ses motifs géométriques distinctifs. 
+Le terme "Kilim" désigne un type de tapis d'origine [[Turquie]] et perse, caractérisé par son tissage à plat sans poils et ses motifs géométriques distinctifs. 
 
 Ces tapis, très populaires en [[Anatolie]], au [[Caucase]] et en [[Iran]], sont souvent utilisés comme éléments décoratifs grâce à leurs combinaisons de couleurs vives. 
 
-Les [[nomades]] de la région les confectionnent traditionnellement avec de la laine et des teintures naturelles, chaque motif racontant une histoire ou représentant un symbole culturel. 
+Les nomades de la région les confectionnent traditionnellement avec de la laine et des teintures naturelles, chaque motif racontant une histoire ou représentant un symbole culturel. 
 
 Certaines pièces historiques, comme celles provenant de [[Konya]] ou d'[[Istanbul]], sont aujourd'hui exposées dans des musées ou recherchées par les collectionneurs du monde entier pour leur valeur artistique et historique inestimable.

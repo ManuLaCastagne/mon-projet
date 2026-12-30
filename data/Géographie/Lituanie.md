@@ -31,7 +31,7 @@ revue_claude: 2026-12-28
 
 Quelle république soviétique est la première à proclamer son indépendance, le 11 mars 1990 ?
 
-Quel pays a pour capitale [[Vilnius]], [[capitale européenne de la culture]] en 2009 ?
+Quel pays a pour capitale [[Vilnius]], capitale européenne de la culture en 2009 ?
 
 ###### Description
 

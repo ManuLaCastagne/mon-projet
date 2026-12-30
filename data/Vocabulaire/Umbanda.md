@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Dans quelle religion afro-brésilienne, fondée au début du [[XXe siècle]], trouve-t-on un mélange de croyances issues du [[candomblé]], du [[catholicisme]] et de l'[[espiritisme]]?
+Dans quelle religion afro-brésilienne, fondée au début du [[XXe siècle]], trouve-t-on un mélange de croyances issues du [[candomblé]], du [[catholicisme]] et de l'espiritisme?
 
 Quel mouvement spirituel, qui est reconnu pour ses rituels avec des chants et des danses invoquant les esprits, a pris naissance à [[Rio de Janeiro]] dans les années 1900?
 

@@ -36,7 +36,7 @@ Quel gouvernement exécutif composé de cinq membres a été mis en place pour t
 
 Le [[Directoire]] est un régime politique qui a été instauré en France après la chute de la [[Terreur]], durant la [[Révolution française]], et a duré de [[1795]] à [[1799]].
 
-Il a été formalisé par la Constitution de l'an III, et était dirigé par cinq directeurs, assurant le pouvoir exécutif, ce qui faisait de lui un système pluriel unique dans [[l'histoire]] des régimes politiques français.
+Il a été formalisé par la Constitution de l'an III, et était dirigé par cinq directeurs, assurant le pouvoir exécutif, ce qui faisait de lui un système pluriel unique dans l'histoire des régimes politiques français.
 
 Un fait étonnant concernant le Directoire est que c'est durant cette période que le général [[Napoléon Bonaparte]], encore jeune et relativement inconnu du grand public, se forgea une réputation suite à sa campagne d'[[Italie]], posant ainsi les bases de son futur empire.
 

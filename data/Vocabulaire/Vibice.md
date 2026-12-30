@@ -22,7 +22,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel aspect clinique du [[purpura]] avec la [[pétéchie]] et l'[[ecchymose]] est visible par des stries cutanées ?
+Quel aspect clinique du purpura avec la pétéchie et l'ecchymose est visible par des stries cutanées ?
 
 ###### Description
 

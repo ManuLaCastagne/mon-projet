@@ -34,7 +34,7 @@ revue_claude: 2026-11-25
 ![[Carte_Skopje.png]]
 ###### Questions
 
-Quelle est la [[capitale]] et plus grande ville de la [[Macédoine du Nord]], située sur les rives de la rivière [[Vardar]] ?
+Quelle est la capitale et plus grande ville de la [[Macédoine du Nord]], située sur les rives de la rivière [[Vardar]] ?
 
 En 1963, quelle ville a été dévastée par un tremblement de terre qui a détruit environ 80 % de ses bâtiments, entraînant une vaste opération de reconstruction ?
 

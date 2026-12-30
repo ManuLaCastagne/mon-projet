@@ -29,7 +29,7 @@ revue_claude: 2026-12-27
 
 Dans quel livre de la Bible hébraïque trouve-t-on l'histoire de Joseph, vendu par ses frères en Égypte ?
 
-Quel est le premier livre du [[Pentateuque]] qui décrit la création du [[monde]] et de l'[[humanité]] par [[Dieu]] ? <!-- score: 8 -->
+Quel est le premier livre du [[Pentateuque]] qui décrit la création du monde et de l'humanité par [[Dieu]] ? <!-- score: 8 -->
 
 Quel livre de la [[Torah]] présente les récits des [[Patriarches]] comme [[Abraham]], [[Isaac]], et [[Jacob]] ?
 

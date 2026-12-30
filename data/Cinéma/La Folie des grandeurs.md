@@ -48,4 +48,4 @@ Quelle comédie de 1971 avec [[Louis de Funès]], vue par plus de 5,5 millions d
 
 Inspiré librement de la pièce [[Ruy Blas]] de [[Victor Hugo]], ce long-métrage se déroule au [[XVIIe siècle]] à la cour d'Espagne. Avec une musique composée par [[Michel Polnareff]], le film est devenu un classique du cinéma français.
 
-Il a été tourné en partie à Talamanca de Jarama, en Espagne, où de nombreux décors ont été utilisés pour reconstituer l'ambiance de l'époque. [[La Folie des grandeurs]] a connu un succès retentissant, attirant plus de [[5,5 millions]] de spectateurs lors de sa sortie en salles.
+Il a été tourné en partie à Talamanca de Jarama, en Espagne, où de nombreux décors ont été utilisés pour reconstituer l'ambiance de l'époque. [[La Folie des grandeurs]] a connu un succès retentissant, attirant plus de 5,5 millions de spectateurs lors de sa sortie en salles.

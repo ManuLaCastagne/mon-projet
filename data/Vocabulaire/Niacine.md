@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom de la vitamine B3, qui est essentielle pour le métabolisme énergétique et qui est également appelée [[acide nicotinique]] ?
+Quel est le nom de la vitamine B3, qui est essentielle pour le métabolisme énergétique et qui est également appelée acide nicotinique ?
 
-Quelle est la vitamine, aussi connue sous le nom de vitamine B3, qui peut être synthétisée à partir du [[tryptophane]] dans le corps humain ?
+Quelle est la vitamine, aussi connue sous le nom de vitamine B3, qui peut être synthétisée à partir du tryptophane dans le corps humain ?
 
 Quelle substance est utilisée pour traiter la pellagre, une maladie causée par une carence en vitamine B3 ?
 

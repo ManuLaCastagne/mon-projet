@@ -29,7 +29,7 @@ Quel terme désigne la prudence religieuse chez les musulmans chiites, permettan
 
 Le terme "Taqiya" est d'origine arabe et signifie littéralement "prudence" ou "dissimulation." 
 
-C'est un concept important dans l'Islam, particulièrement mis en avant par certains groupes [[chiites]] pour justifier la dissimulation de leur foi en cas de persécution. 
+C'est un concept important dans l'Islam, particulièrement mis en avant par certains groupes chiites pour justifier la dissimulation de leur foi en cas de persécution. 
 
 Historiquement, la taqiya a été pratiquée par des communautés comme les [[Alawites]] et les [[Ismaéliens]] pour se protéger dans des contextes hostiles. 
 

@@ -33,9 +33,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel physicien français, récompensé par le [[Prix Nobel de physique]] en [[1991]], a été reconnu pour sa découverte concernant les phénomènes d'ordre dans la matière condensée, en particulier pour ses travaux sur les [[cristaux liquides]] et les [[polymères]]?
+Quel physicien français, récompensé par le [[Prix Nobel de physique]] en [[1991]], a été reconnu pour sa découverte concernant les phénomènes d'ordre dans la matière condensée, en particulier pour ses travaux sur les cristaux liquides et les polymères?
 
-Qui a été le directeur de l'École supérieure de physique et de chimie industrielles de la ville de [[Paris]] (ESPCI) de [[1976]] à [[2002]], institution renommée pour ses recherches interdisciplinaires en [[sciences physiques]] et [[ingénierie]]?
+Qui a été le directeur de l'École supérieure de physique et de chimie industrielles de la ville de [[Paris]] (ESPCI) de [[1976]] à [[2002]], institution renommée pour ses recherches interdisciplinaires en sciences physiques et ingénierie?
 
 ###### Description
 

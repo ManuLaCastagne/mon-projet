@@ -66,7 +66,7 @@ Le travail de [[Friedrich Engels]] en soutien à [[Marx]], tant financièrement 
 
 Dans quelle ville [[Karl Marx]] a-t-il terminé la rédaction du [[Manifeste du Parti communiste]] publié pour la première fois en 1848 ?
 
-En [[quelle langue]] [[Karl Marx]] a-t-il initialement écrit [[Le Capital]], son ouvrage majeur publié pour la première fois en 1867 ?
+En quelle langue [[Karl Marx]] a-t-il initialement écrit [[Le Capital]], son ouvrage majeur publié pour la première fois en 1867 ?
 
 [[Karl Marx]] a co-écrit le [[Manifeste du Parti communiste]] avec [[Friedrich Engels]], mais combien de jours a-t-il fallu à [[Marx]] pour rédiger ce document en 1847 ?
 
@@ -74,7 +74,7 @@ En [[quelle langue]] [[Karl Marx]] a-t-il initialement écrit [[Le Capital]], so
 
 [[Karl Marx]], né en 1818 à [[Trêves]], en [[Prusse occidentale]], est surtout connu comme un philosophe, économiste et journaliste qui a profondément influencé la pensée politique mondiale avec son ouvrage "[[Le Capital]]". 
 
-Avant sa renommée internationale, il a étudié le droit et la philosophie à [[l'Université de Bonn]] et à celle de [[Berlin]], où il s'est intéressé aux théories des [[Jeunes Hégéliens]]. 
+Avant sa renommée internationale, il a étudié le droit et la philosophie à l'[[Université de Bonn]] et à celle de [[Berlin]], où il s'est intéressé aux théories des [[Jeunes Hégéliens]]. 
 
 En 1845, Marx et son collaborateur et ami [[Friedrich Engels]], ont été expulsés de [[Paris]], ce qui les a conduits à vivre brièvement à [[Bruxelles]] avant de s'installer à [[Londres]], où il a passé la majorité de sa vie. 
 

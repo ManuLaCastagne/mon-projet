@@ -47,4 +47,4 @@ Sa capitale, [[Madrid]], perchée à environ 646 mètres d'altitude, est la plus
 
 Le pays comprend également les îles [[Baléares]] dans la mer Méditerranée et les îles [[Canaries]] dans l'océan Atlantique, qui constituent des destinations touristiques populaires.
 
-Un fait étonnant est que la [[Espagne]] abrite le [[plus ancien restaurant du monde ]]encore en fonctionnement depuis 1725.
+Un fait étonnant est que la [[Espagne]] abrite le plus ancien restaurant du monde encore en fonctionnement depuis 1725.

@@ -25,7 +25,7 @@ Quel est le nom de la pièce traditionnelle suisse où l'on partage souvent des 
 
 Quel type d'endroit, souvent situé en sous-sol, est réputé pour être chaleureux et accueillant lors de soirées entre amis dans certaines régions de [[Suisse]]?
 
-Comment appelle-t-on les petits espaces voûtés typiques des [[caves]] valaisannes, souvent utilisés pour des dégustations de [[vin]]?
+Comment appelle-t-on les petits espaces voûtés typiques des caves valaisannes, souvent utilisés pour des dégustations de [[vin]]?
 
 ###### Description
 

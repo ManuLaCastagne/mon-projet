@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel service inédit de [[covoiturage]] a été créé en 2006 par [[Frédéric Mazzella]], [[Francis Nappez]] et [[Nicolas Brusson]] en France ?
+Quel service inédit de covoiturage a été créé en 2006 par [[Frédéric Mazzella]], [[Francis Nappez]] et [[Nicolas Brusson]] en France ?
 ###### Description
 
 [[BlaBlaCar]] est une plateforme de covoiturage créée en 2006 par [[Frédéric Mazzella]], [[Francis Nappez]] et [[Nicolas Brusson]]. 

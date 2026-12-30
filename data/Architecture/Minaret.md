@@ -31,7 +31,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel symbole architectural est souvent associé à la diffusion de l'appel à la prière dans les sociétés musulmanes et a acquis son style distinctif avec le développement des mosquées pendant la période du [[califat abbasside]] ?  
+Quel symbole architectural est souvent associé à la diffusion de l'appel à la prière dans les sociétés musulmanes et a acquis son style distinctif avec le développement des mosquées pendant la période du califat abbasside ?  
 
 ###### Description
 

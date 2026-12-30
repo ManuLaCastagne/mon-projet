@@ -44,7 +44,7 @@ Sur quelle plage californienne, associée à une série télé où [[Pamela Ande
 
 ###### Description
 
-[[Malibu]] est une ville côtière située dans le [[comté de Los Angeles]], en [[Géographie/Californie]], réputée pour ses 34 kilomètres de plages pittoresques. 
+[[Malibu]] est une ville côtière située dans le [[comté de Los Angeles]], en [[Californie]], réputée pour ses 34 kilomètres de plages pittoresques. 
 
 Ce lieu est connu pour être le sanctuaire de nombreuses célébrités hollywoodiennes, ainsi que pour son célèbre point de surf, [[Malibu Surfrider Beach]], qui a été désigné comme la première [[World Surfing Reserve]] en 2010. 
 

@@ -25,7 +25,7 @@ Quel est le terme médical utilisé pour désigner une sensation douloureuse et 
 
 Comment appelle-t-on la symptomatologie rectale qui peut survenir lors de maladies inflammatoires de l'intestin, comme la [[maladie de Crohn]], entraînant une envie constante d'évacuer les selles? <!-- score: 4 -->
 
-Quel terme médical désigne une sensation douloureuse fréquente pour évacuer les selles, parfois associée à une [[dysenterie]] amibienne, causée par [[Entamoeba histolytica]] ?
+Quel terme médical désigne une sensation douloureuse fréquente pour évacuer les selles, parfois associée à une dysenterie amibienne, causée par [[Entamoeba histolytica]] ?
 
 ###### Description
 

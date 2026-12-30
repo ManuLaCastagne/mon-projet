@@ -5,5 +5,5 @@ culture_g_justification: "Processus fondamental et très transversal, permettant
 
 ###### Questions 
 
-Processus physiologique, je mets d'abord en action un mécanisme involontaire appelé "[[péristaltisme]]".
+Processus physiologique, je mets d'abord en action un mécanisme involontaire appelé "péristaltisme".
 

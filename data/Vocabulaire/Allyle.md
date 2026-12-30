@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Dans la chimie organique, quel [[monomère]], souvent ajouté pour modifier les propriétés des molécules, est composé d'un groupement vinyle lié à un atome de carbone?
+Dans la chimie organique, quel monomère, souvent ajouté pour modifier les propriétés des molécules, est composé d'un groupement vinyle lié à un atome de carbone?
 
 ###### Description
 

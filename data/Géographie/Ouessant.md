@@ -33,7 +33,7 @@ revue_claude: 2026-11-25
 ![[Carte_Ouessant.png]]
 ###### Questions
 
-Quelle île est le point le plus occidental de [[la France]] métropolitaine ?
+Quelle île est le point le plus occidental de la [[France]] métropolitaine ?
 
 Sur quelle île bretonne se dresse le phare du [[Créac'h]], mis en service en [[1863]] ?
 

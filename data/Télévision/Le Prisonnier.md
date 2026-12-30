@@ -31,7 +31,7 @@ revue_claude: 2026-12-10
 
 Dans quelle série britannique culte diffusée pour la première fois en [[1967]], un ancien agent secret est-il détenu dans un mystérieux Village d'où il ne peut s'échapper ?
 
-Quelle série britannique, mêlant thèmes de la [[contre-culture]] des années 1960 et mise en scène surréaliste, a pour héros le « Numéro 6 » incarné par [[Patrick McGoohan]] ?
+Quelle série britannique, mêlant thèmes de la contre-culture des années 1960 et mise en scène surréaliste, a pour héros le « Numéro 6 » incarné par [[Patrick McGoohan]] ?
 
 ###### Description
 

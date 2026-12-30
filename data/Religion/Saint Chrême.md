@@ -31,7 +31,7 @@ Quel mélange d'huiles consacrées est utilisé dans les rites de confirmation e
 
 Quelle huile sainte est mentionnée lors de la consécration de la cathédrale de [[Reims]] en 816?
 
-Quel mélange sacré est traditionnellement préparé le [[Jeudi Saint]] dans la [[liturgie catholique]]?
+Quel mélange sacré est traditionnellement préparé le [[Jeudi Saint]] dans la liturgie catholique?
 
 ###### Description
 

@@ -31,7 +31,7 @@ Quel phénomène météorologique peut être comparé au [[Sirocco]] mais se man
 
 Le terme "Chergui" fait référence à un vent chaud et sec provenant du [[Sahara]] qui souffle vers l'est au Maroc. 
 
-Ce phénomène météorologique est particulièrement courant durant les mois d'été, notamment en [[juillet]] et [[août]], et il peut provoquer des hausses de température spectaculaires, affectant la vie quotidienne et les cultures agricoles. 
+Ce phénomène météorologique est particulièrement courant durant les mois d'été, notamment en juillet et [[août]], et il peut provoquer des hausses de température spectaculaires, affectant la vie quotidienne et les cultures agricoles. 
 
 Une anecdote intéressante est que le Chergui a inspiré de nombreux artistes, dont le réalisateur [[Martin Scorsese]] pour certaines scènes du film "Kundun", tourné près de [[Marrakech]]. 
 

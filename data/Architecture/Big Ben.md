@@ -33,7 +33,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle cloche construite en 1858 est située au sommet de [[l'Elizabeth Tower]] du [[Palais de Westminster]] à [[Londres]] ?
+Quelle cloche construite en 1858 est située au sommet de l'[[Elizabeth Tower]] du [[Palais de Westminster]] à [[Londres]] ?
 
 Quel monument londonien, souvent confondu avec sa tour, a fêté son 150ème anniversaire en 2009 ?
 

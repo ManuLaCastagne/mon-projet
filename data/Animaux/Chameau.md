@@ -27,7 +27,7 @@ Grâce à ses paupières bordées de longs cils, quel mammifère ruminant peut �
 
 Quel animal a été introduit en [[Australie]] en 1840 pour aider au transport dans le désert et a maintenant une population sauvage importante ?
 
-Quel animal possède des corpuscules de [[Paccini]] dans ses pieds, lui permettant de détecter les vibrations du sol pour anticiper les tempêtes de sable dans les [[déserts]] ?
+Quel animal possède des corpuscules de [[Paccini]] dans ses pieds, lui permettant de détecter les vibrations du sol pour anticiper les tempêtes de sable dans les déserts ?
 
 Quel animal, en 1902, a servi de modèle à [[Wright]] pour développer le système de contrôle d'altitude de son célèbre avion grâce à sa capacité à abaisser un seul côté de son dos ?
 

@@ -49,4 +49,4 @@ En 1913, il devient l'un des premiers artistes européens à exposer au célèbr
 
 Un fait étonnant, souvent méconnu, est qu'en plus de sa carrière artistique, [[Francis Picabia]] s'est essayé à la littérature en publiant des pièces de théâtre et des poèmes, défiant les conventions comme lorsqu'il publie réellement une revue Dada, "391", qui a été censurée. 
 
-Décédé en 1953, sa polyvalence et son influence sur des mouvements variés tels que le [[surréalisme]] et l'[[abstraction]] font de lui une figure incontournable et intrigante de l'art moderne.
+Décédé en 1953, sa polyvalence et son influence sur des mouvements variés tels que le [[surréalisme]] et l'abstraction font de lui une figure incontournable et intrigante de l'art moderne.

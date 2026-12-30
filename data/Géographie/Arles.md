@@ -43,7 +43,7 @@ Dans quelle ville des [[Bouches-du-Rhône]] l'amphithéâtre romain fait-il part
 
 [[Arles]], située dans le département des [[Bouches-du-Rhône]], est une ville empreinte d'histoire et de culture, nichée au cœur de la [[Camargue]]. 
 
-Datant de 46 avant J.-C., son célèbre [[amphithéâtre romain]], qui pouvait accueillir environ 20 000 spectateurs, témoigne de l'importance de la ville durant l'Empire romain. 
+Datant de 46 avant J.-C., son célèbre amphithéâtre romain, qui pouvait accueillir environ 20 000 spectateurs, témoigne de l'importance de la ville durant l'Empire romain. 
 
 Un fait étonnant à propos de [[Arles]] est qu'elle détient le titre de la plus grande commune de France métropolitaine par sa superficie, s'étendant sur 758,93 km². 
 

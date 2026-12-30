@@ -33,7 +33,7 @@ Quel roman, écrit de l'été 1914 à janvier 1915, contient la « [[parabole de
 
 Quel roman posthume de [[Franz Kafka]], publié en 1925 par son ami [[Max Brod]], relate les mésaventures de [[Joseph K.]] ?
 
-Quel roman a été adapté au cinéma par [[Cinéma/Orson Welles|Orson Welles]] en 1962, avec [[Anthony Perkins]] ?
+Quel roman a été adapté au cinéma par [[Orson Welles|Orson Welles]] en 1962, avec [[Anthony Perkins]] ?
 
 ###### Description
 

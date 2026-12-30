@@ -34,7 +34,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel scientifique écossais a découvert la [[pénicilline]] en [[1928]] tout en observant des cultures de [[staphylocoques]]?
+Quel scientifique écossais a découvert la [[pénicilline]] en [[1928]] tout en observant des cultures de staphylocoques?
 
 Quel bactériologiste a remarqué l'effet antibactérien d'un champignon de type [[Penicillium]] sur des cultures, révolutionnant ainsi le traitement des infections bactériennes?
 

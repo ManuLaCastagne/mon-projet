@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom de la célèbre [[flûte]] provençale souvent jouée avec le [[tambourin]] lors des fêtes traditionnelles ?
+Quel est le nom de la célèbre [[flûte]] provençale souvent jouée avec le tambourin lors des fêtes traditionnelles ?
 
 Comment appelle-t-on la petite flûte à trois trous, emblématique des événements culturels provençaux, semblable au [[Fifre]] occitan ?
 ###### Description

@@ -33,7 +33,7 @@ revue_claude: 2026-12-14
 
 ###### Questions
 
-Quel philosophe [[allemand]], né à [[Königsberg]] en 1724, est célèbre pour son œuvre sur la théorie de la connaissance intitulée "Critique de la raison pure" publiée en 1781 ?
+Quel philosophe allemand, né à [[Königsberg]] en 1724, est célèbre pour son œuvre sur la théorie de la connaissance intitulée "Critique de la raison pure" publiée en 1781 ?
 
 Quel penseur a proposé le concept révolutionnaire de l'impératif catégorique dans son ouvrage "Fondements de la métaphysique des mœurs" publié en 1785 ?
 

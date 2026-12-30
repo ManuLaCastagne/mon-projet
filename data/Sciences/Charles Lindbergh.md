@@ -37,7 +37,7 @@ revue_claude: 2026-11-25
 
 Quel célèbre aviateur américain a été le premier à traverser l'Atlantique en solitaire et sans escale à bord du [[Spirit of Saint-Louis]] en [[1927]] ?
 
-Quel pionnier de l'aviation a travaillé dans les années 1930 avec le chirurgien [[Alexis Carrel]] à la mise au point d'une pompe de perfusion, ancêtre de la [[circulation extra-corporelle]] ?
+Quel pionnier de l'aviation a travaillé dans les années 1930 avec le chirurgien [[Alexis Carrel]] à la mise au point d'une pompe de perfusion, ancêtre de la circulation extra-corporelle ?
 
 Quel aviateur américain, surnommé « l'Aigle solitaire », a reçu en 1927 le [[prix Orteig]] pour son vol sans escale entre New York et Paris ?
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Dans quel événement sportif, organisé pour la première fois en [[1922]], des skieurs parcourent-ils environ [[90 kilomètres]] entre [[Sälen]] et [[Mora]] en [[Suède]] ?
+Dans quel événement sportif, organisé pour la première fois en [[1922]], des skieurs parcourent-ils environ 90 kilomètres entre [[Sälen]] et [[Mora]] en [[Suède]] ?
 
 Quel nom porte la plus ancienne course de ski de fond longue distance du monde, inspirée par un événement historique datant de l'année [[1521]] sous le règne de [[Gustave Vasa]] ? <!-- score: 6 -->
 

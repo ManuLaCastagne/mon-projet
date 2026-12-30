@@ -26,8 +26,8 @@ Quel est le nom du réservoir extensible que les oiseaux comme le [[pélican]] u
 
 Comment s'appelle la poche gonflable, présente chez certaines espèces de poissons, qui leur permet de produire des sons complexes pendant les parades nuptiales, observée pour la première fois en 1984 ?
 
-Quel est le terme utilisé pour désigner la poche de la [[dinde]], qui devient particulièrement proéminente lorsque le mâle cherche à impressionner une femelle pendant la saison de reproduction découverte en 1936 ?
+Quel est le terme utilisé pour désigner la poche de la dinde, qui devient particulièrement proéminente lorsque le mâle cherche à impressionner une femelle pendant la saison de reproduction découverte en 1936 ?
 
 ###### Description
 
-Le [[jabot]], une poche extensible située à la base du cou chez de nombreux oiseaux, sert principalement de zone de stockage temporaire pour la nourriture avant sa digestion. Il est particulièrement développé chez certains oiseaux granivores, comme les pigeons, mais on le retrouve aussi chez les [[colibris]] qui l'utilisent pour stocker le nectar des fleurs. Fait étonnant, le [[lijkea]], un oiseau découvert en [[Éthiopie]] en [[1931]], détient le record du jabot le plus grand proportionnellement à sa taille corporelle, pouvant contenir jusqu'à 30 % du poids total de l'oiseau. Cela fait du jabot une partie essentielle du tableau fascinant de la diversité anatomique aviaire.
+Le [[jabot]], une poche extensible située à la base du cou chez de nombreux oiseaux, sert principalement de zone de stockage temporaire pour la nourriture avant sa digestion. Il est particulièrement développé chez certains oiseaux granivores, comme les pigeons, mais on le retrouve aussi chez les colibris qui l'utilisent pour stocker le nectar des fleurs. Fait étonnant, le lijkea, un oiseau découvert en [[Éthiopie]] en [[1931]], détient le record du jabot le plus grand proportionnellement à sa taille corporelle, pouvant contenir jusqu'à 30 % du poids total de l'oiseau. Cela fait du jabot une partie essentielle du tableau fascinant de la diversité anatomique aviaire.

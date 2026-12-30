@@ -38,4 +38,4 @@ Elle a pour mission principale de démocratiser l'achat de produits reconditionn
 
 Un fait étonnant sur [[Back Market]] est qu'en 2022, elle a réussi à lever 510 millions d'euros lors d'un tour de financement, atteignant ainsi une valorisation totale de 5,7 milliards d'euros, ce qui en fait l'une des rares licornes françaises dans le secteur du reconditionnement. 
 
-Cette entreprise a également réussi à s'étendre à l'international, opérant dans une quinzaine de pays à travers le monde, dont [[l'Allemagne]], [[l'Espagne]], et les [[États-Unis]].
+Cette entreprise a également réussi à s'étendre à l'international, opérant dans une quinzaine de pays à travers le monde, dont l'[[Allemagne]], l'[[Espagne]], et les [[États-Unis]].

@@ -36,7 +36,7 @@ revue_claude: 2026-11-25
 
 Quelle ville [[Timour Shah Durrani]] choisit-il en [[1776]] comme capitale de l'[[Afghanistan]], à la place de [[Kandahar]] ?
 
-Dans quelle ville les [[talibans]] sont-ils entrés le 15 août [[2021]], reprenant le pouvoir en Afghanistan ?
+Dans quelle ville les talibans sont-ils entrés le 15 août [[2021]], reprenant le pouvoir en Afghanistan ?
 
 Dans quelle capitale les forces spéciales soviétiques prirent-elles d'assaut le palais présidentiel le 27 décembre [[1979]] ?
 

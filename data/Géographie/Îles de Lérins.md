@@ -33,7 +33,7 @@ revue_claude: 2026-12-28
 ![[Carte_Îles de Lérins.png]]
 ###### Questions
 
-Dans quel archipel le fort de l'île Sainte-Marguerite aurait-il abrité l'[[homme au masque de fer]] ?
+Dans quel archipel le fort de l'île Sainte-Marguerite aurait-il abrité l'homme au masque de fer ?
 
 Dans quel archipel l'île [[Saint-Honorat]] abrite-t-elle un monastère fondé au début du Ve siècle ?
 

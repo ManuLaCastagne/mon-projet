@@ -35,7 +35,7 @@ Quel château bavarois a inspiré le château de la Belle au bois dormant de Dis
 
 Quel édifice, situé près de [[Füssen]] et construit en 1869, a été commandé par le roi [[Louis II de Bavière]] mais terminé après sa mort en 1886 ?  
 
-Quel monument est considéré comme un chef-d'œuvre de l'[[architecture néo-romantique]] et attire environ 1,4 million de touristes chaque année dans le sud de l'[[Allemagne]] ?
+Quel monument est considéré comme un chef-d'œuvre de l'architecture néo-romantique et attire environ 1,4 million de touristes chaque année dans le sud de l'[[Allemagne]] ?
 
 ###### Description
 

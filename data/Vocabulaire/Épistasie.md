@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel terme désigne la situation où un seul [[gène]] peut modifier ou influencer l'expression de plusieurs autres [[gènes]], un concept étudié en [[biologie moléculaire]] et en [[génétique]] ?
+Quel terme désigne la situation où un seul gène peut modifier ou influencer l'expression de plusieurs autres gènes, un concept étudié en biologie moléculaire et en [[génétique]] ?
 ###### Description
 
 L'[[épistasie]] est un phénomène en génétique où l'effet d'un gène est masqué ou modifié par un ou plusieurs gènes situés à différents loci. 

@@ -30,7 +30,7 @@ culture_g_justification: "Discipline olympique reconnaissable et liée à la dan
 
 Quel est le sport qui est devenu une discipline olympique officielle lors des Jeux d'été de [[Los Angeles]] en [[1984]] ?
 
-Quel sport associe des éléments de danse, de [[ballet]] et de manipulation d'engins tels que le cerceau et le ruban ?
+Quel sport associe des éléments de danse, de ballet et de manipulation d'engins tels que le cerceau et le ruban ?
 
 Quel sport est caractérisé par des performances en musique, avec cinq engins différents, et est jugé à la fois pour la technique et l'expression artistique ?
 

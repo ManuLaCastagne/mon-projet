@@ -32,7 +32,7 @@ En 1999, dans quel film de [[David Fincher]] avec [[Edward Norton]] et [[Brad Pi
 
 Dans quel film de [[David Fincher]] le générique, une séquence de 90 secondes, représente-t-il l'intérieur du cerveau du narrateur à l'échelle microscopique ?
 
-Dans quel film le narrateur se fait-il inviter chez un inconnu après une discussion sur le [[consumérisme]] au bar Lou's Tavern ?
+Dans quel film le narrateur se fait-il inviter chez un inconnu après une discussion sur le consumérisme au bar Lou's Tavern ?
 
 Quel film est adapté du roman de [[Chuck Palahniuk]] publié en 1996, où le narrateur et [[Tyler Durden]] fondent un club de combats clandestins ?
 

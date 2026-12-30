@@ -36,6 +36,6 @@ Quelle plante de bord d'étang, pourvue d'un épi de fleur terminal, est notamme
 
 Le [[roseau]] est une plante vivace généralement trouvée dans les zones humides et les marais à travers le monde, avec une dominance dans des régions comme les bords du [[Nil]] et la [[Camargue]]. 
 
-Utilisée depuis l'Antiquité, notamment par les [[Égyptiens]] pour fabriquer des [[papyrus]] vers 3000 av. J.-C., cette plante joue un rôle écologique majeur en servant de refuge et de nidification pour diverses espèces aquatiques. 
+Utilisée depuis l'Antiquité, notamment par les [[Égyptiens]] pour fabriquer des papyrus vers 3000 av. J.-C., cette plante joue un rôle écologique majeur en servant de refuge et de nidification pour diverses espèces aquatiques. 
 
 Le roseau commun, également connu sous le nom de [[Phragmites australis]], peut atteindre une hauteur impressionnante allant jusqu'à 4 mètres, ce qui en fait une espèce végétale remarquable pour sa taille et son adaptabilité. 

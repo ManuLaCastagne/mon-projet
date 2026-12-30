@@ -22,11 +22,11 @@ culture_g_justification: "Notion biologique utile pour comparer les modes de rep
 
 ###### Questions
 
-Quel est le mode de reproduction des [[ancêtres des dinosaures]] il y a 230 millions d'années dans le [[Trias]] ?
+Quel est le mode de reproduction des ancêtres des dinosaures il y a 230 millions d'années dans le [[Trias]] ?
 
-Quel type de reproduction utilisent la plupart des espèces de [[requins]], à l'exception de certaines espèces vivipares comme [[le requin-marteau]] ?
+Quel type de reproduction utilisent la plupart des espèces de requins, à l'exception de certaines espèces vivipares comme le requin-marteau ?
 
-Quel est le mode de reproduction des [[pangolins]], malgré leur apparence unique et inhabituelle ?
+Quel est le mode de reproduction des pangolins, malgré leur apparence unique et inhabituelle ?
 
 ###### Description
 

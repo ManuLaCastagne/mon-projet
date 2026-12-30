@@ -38,7 +38,7 @@ revue_claude: 2026-12-20
 
 ###### Questions
 
-Quel anthropologue et philosophe, nommé à la chaire d'[[anthropologie sociale]] au [[Collège de France]] en 1959, a été l'un des fondateurs du [[structuralisme]] en sciences sociales ?
+Quel anthropologue et philosophe, nommé à la chaire d'anthropologie sociale au [[Collège de France]] en 1959, a été l'un des fondateurs du structuralisme en sciences sociales ?
 
 Quel anthropologue, élu à l'[[Académie française]] en 1973, est entré de son vivant dans la [[Bibliothèque de la Pléiade]] en 2008 ?
 ###### Description

@@ -31,7 +31,7 @@ Dans le mythe raconté par Ovide, la tisserande qui défia Minerve fut changée 
 
 ###### Description
 
-L'arachnéen est plus communément connu sous le nom de [[araignée]], appartenant à l'ordre zoologique des [[Araneae]] et à la famille des [[Araneidae]]. Son nom scientifique varie selon les espèces, mais un exemple célèbre est l'[[Argiope bruennichi]], souvent appelée "Épeire fasciée". Les araignées sont présentes sur tous les continents, à l'exception de [[l'Antarctique]], et jouent un rôle crucial dans la régulation des populations d'insectes.
+L'arachnéen est plus communément connu sous le nom de [[araignée]], appartenant à l'ordre zoologique des [[Araneae]] et à la famille des [[Araneidae]]. Son nom scientifique varie selon les espèces, mais un exemple célèbre est l'[[Argiope bruennichi]], souvent appelée "Épeire fasciée". Les araignées sont présentes sur tous les continents, à l'exception de l'[[Antarctique]], et jouent un rôle crucial dans la régulation des populations d'insectes.
 
 Dans de nombreuses cultures, l'araignée est symboliquement associée à la création et à la patience, comme illustré par la légende grecque d'[[Arachné]], une tisserande transformée en araignée par la déesse [[Athéna]]. 
 

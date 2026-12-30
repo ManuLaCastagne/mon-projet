@@ -21,11 +21,11 @@ culture_g_justification: "Instrument important en histologie, mais assez spécia
 
 ###### Questions
 
-Quel instrument de laboratoire est utilisé pour couper des tranches extrêmement fines de tissu biologique, souvent en accompagnement de la [[microscopie]] ?
+Quel instrument de laboratoire est utilisé pour couper des tranches extrêmement fines de tissu biologique, souvent en accompagnement de la microscopie ?
 
-Quel outil est employé en [[histologie]] et en [[pathologie]] pour obtenir des coupes précises de tissus afin d'étudier leur morphologie cellulaire ?
+Quel outil est employé en histologie et en pathologie pour obtenir des coupes précises de tissus afin d'étudier leur morphologie cellulaire ?
 
-Comment s'appelle l'appareil clé dans la technique de préparation d'échantillons pour l'analyse détaillée en [[microscopie]] optique et électronique ?
+Comment s'appelle l'appareil clé dans la technique de préparation d'échantillons pour l'analyse détaillée en microscopie optique et électronique ?
 
 ###### Description
 

@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom de l'oiseau aquatique souvent confondu avec la [[poule d'eau]], mais qui est en réalité d'une espèce différente, vivant principalement en [[Europe]] et en [[Asie]]?  
+Quel est le nom de l'oiseau aquatique souvent confondu avec la poule d'eau, mais qui est en réalité d'une espèce différente, vivant principalement en [[Europe]] et en [[Asie]]?  
 
 Quel oiseau d'eau noir se reconnaît à la plaque frontale blanche qui surmonte son bec ?
 

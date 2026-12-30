@@ -19,11 +19,11 @@ indice_6:
 
 ###### Questions
 
-Quelle est la poudre jaune, directement tiré du latin « lupulus » qui signifie houblon, qui est présente dans les cônes de [[houblon]] qui est utilisée dans la fabrication de la [[bière]] pour ajouter de l'amertume et du parfum ?
+Quelle est la poudre jaune, directement tiré du latin « lupulus » qui signifie houblon, qui est présente dans les cônes de houblon qui est utilisée dans la fabrication de la [[bière]] pour ajouter de l'amertume et du parfum ?
 
-Quel est le nom de la substance qui contient des huiles essentielles et des résines contribuant aux propriétés aromatiques et conservatrices du [[houblon]] ?
+Quel est le nom de la substance qui contient des huiles essentielles et des résines contribuant aux propriétés aromatiques et conservatrices du houblon ?
 
-Quel composant du [[houblon]] est souvent étudié pour ses effets potentiels sur le stress et le sommeil en raison de ses qualités apaisantes ?
+Quel composant du houblon est souvent étudié pour ses effets potentiels sur le stress et le sommeil en raison de ses qualités apaisantes ?
 
 ###### Description
 

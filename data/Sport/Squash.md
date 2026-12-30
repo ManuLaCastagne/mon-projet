@@ -36,6 +36,6 @@ Le [[squash]] est un sport de raquette qui se joue à deux ou quatre joueurs dan
 
 Un fait étonnant est que le record du plus long match de squash jamais joué est de 38 heures et 33 minutes, réalisé en 2015 par les joueurs [[Jamie Barnett]] et [[Damo Puttergill]] en [[Australie]]. 
 
-Le jeu a été initialement popularisé dans les [[écoles]] britanniques avant de se répandre à échelle mondiale, devenant un sport de compétition international. 
+Le jeu a été initialement popularisé dans les écoles britanniques avant de se répandre à échelle mondiale, devenant un sport de compétition international. 
 
 Malgré sa popularité croissante, le squash n'est pas encore inclus dans les [[Jeux Olympiques]], bien qu'il ait été proposé pour la première fois en tant que sport olympique en 2005.

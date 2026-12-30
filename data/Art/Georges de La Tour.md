@@ -31,7 +31,7 @@ revue_claude: 2026-12-23
 
 ###### Questions
 
-Quel peintre [[français]] du XVIIe siècle, né en 1593, est connu pour ses jeux de lumière caractéristiques dans les scènes nocturnes, souvent éclairées à la bougie ?
+Quel peintre français du XVIIe siècle, né en 1593, est connu pour ses jeux de lumière caractéristiques dans les scènes nocturnes, souvent éclairées à la bougie ?
 
 Quel peintre, redécouvert en 1915 par Hermann Voss, est révélé au public par l'exposition « Les Peintres de la Réalité » au [[musée de l'Orangerie]] en 1934-1935 ?
 

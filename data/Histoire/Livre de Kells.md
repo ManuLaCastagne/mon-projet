@@ -25,7 +25,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel manuscrit enluminé médiéval, créé vers l'an [[800]], est souvent considéré comme l'un des plus précieux trésors de [[l'Irlande]] et est conservé au [[Trinity College]] ? <!-- score: 6 -->
+Quel manuscrit enluminé médiéval, créé vers l'an [[800]], est souvent considéré comme l'un des plus précieux trésors de l'[[Irlande]] et est conservé au [[Trinity College]] ? <!-- score: 6 -->
 
 Quel manuscrit enluminé, contenant les quatre Évangiles, est exposé en permanence à la bibliothèque du [[Trinity College (Dublin)|Trinity College]] de [[Dublin]] ?
 

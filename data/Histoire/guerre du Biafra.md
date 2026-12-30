@@ -36,7 +36,7 @@ Quel conflit, survenu en [[Afrique]], est souvent cité comme exemple typique de
 
 La [[guerre du Biafra]] est un conflit qui s'est déroulé de [[1967]] à [[1970]] au sein de l'actuel [[Nigeria]], suite à la sécession de la région majoritairement igbo du [[Biafra]] sous la direction du colonel [[Odumegwu Ojukwu]].  
 
-Malgré un soutien initial de quelques pays et une mobilisation significative de la communauté internationale à travers l'une des premières grandes opérations humanitaires mondiales, le blocus économique et militaire nigérian a conduit à une famine dévastatrice touchant près de deux millions de civils [[biafrais]].  
+Malgré un soutien initial de quelques pays et une mobilisation significative de la communauté internationale à travers l'une des premières grandes opérations humanitaires mondiales, le blocus économique et militaire nigérian a conduit à une famine dévastatrice touchant près de deux millions de civils biafrais.  
 
 Un fait étonnant est que le célèbre musicien [[John Lennon]] aurait retourné la médaille de l'[[Ordre de l'Empire britannique]] en 1969 partiellement en signe de protestation contre l'implication britannique dans le conflit.  
 

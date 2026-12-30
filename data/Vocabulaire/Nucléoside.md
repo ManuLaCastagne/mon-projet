@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le constituant de base des [[acides nucléiques]] qui est formé par l'union d'une base azotée et d'un sucre, sans groupe phosphate ?
+Quel est le constituant de base des acides nucléiques qui est formé par l'union d'une base azotée et d'un sucre, sans groupe phosphate ?
 
 ###### Description
 

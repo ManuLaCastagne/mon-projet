@@ -48,7 +48,7 @@ Quel sigle désigne la fédération de boxe qui regroupe entre autres la [[New Y
 
 ###### Description
 
-La World Boxing Council (WBC) est une fédération internationale de [[boxe anglaise]] professionnelle. Créée le 14 février 1963 à [[Mexico]] par onze pays sur la proposition du président mexicain [[Adolfo López Mateos]], elle regroupe la [[New York State Athletic Commission]], la National Boxing Association, l'[[European Boxing Union]] et le [[British Boxing Board of Control]]. Elle forme, avec la [[World Boxing Association]], l'[[International Boxing Federation]] et la [[World Boxing Organization]], les quatre principales organisations internationales de boxe professionnelle. Son président élu en 1975, le Mexicain [[José Sulaimán]], est à l'origine de la réduction des combats de championnat de 15 à 12 rounds et de la pesée officielle des boxeurs 24 heures avant chaque combat.
+La World Boxing Council (WBC) est une fédération internationale de boxe anglaise professionnelle. Créée le 14 février 1963 à [[Mexico]] par onze pays sur la proposition du président mexicain [[Adolfo López Mateos]], elle regroupe la [[New York State Athletic Commission]], la National Boxing Association, l'[[European Boxing Union]] et le [[British Boxing Board of Control]]. Elle forme, avec la [[World Boxing Association]], l'[[International Boxing Federation]] et la [[World Boxing Organization]], les quatre principales organisations internationales de boxe professionnelle. Son président élu en 1975, le Mexicain [[José Sulaimán]], est à l'origine de la réduction des combats de championnat de 15 à 12 rounds et de la pesée officielle des boxeurs 24 heures avant chaque combat.
 
 ###### Archives description
 

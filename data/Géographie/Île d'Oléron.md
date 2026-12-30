@@ -38,7 +38,7 @@ revue_claude: 2026-12-04
 
 Quelle île de l'archipel charentais est reliée au continent par un pont depuis 1966 ?
 
-Quelle [[île]] de la [[Charente-Maritime]], connue pour ses [[Marais salants]] et la production de l'[[huître Marennes-Oléron]], est la plus grande de la [[France métropolitaine]] après la [[Corse]] ?
+Quelle île de la [[Charente-Maritime]], connue pour ses [[Marais salants]] et la production de l'[[huître Marennes-Oléron]], est la plus grande de la [[France métropolitaine]] après la [[Corse]] ?
 
 ###### Description
 

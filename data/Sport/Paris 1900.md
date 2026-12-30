@@ -25,7 +25,7 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Quelle ville accueille en 1900 les deuxièmes [[Jeux Olympiques|Jeux olympiques]] modernes, marqués par la première participation des femmes et par une épreuve de [[cricket]] ?
+Quelle ville accueille en 1900 les deuxièmes [[Jeux Olympiques|Jeux olympiques]] modernes, marqués par la première participation des femmes et par une épreuve de cricket ?
 
 ###### Description
 

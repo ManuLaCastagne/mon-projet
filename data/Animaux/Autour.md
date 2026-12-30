@@ -24,15 +24,15 @@ culture_g_justification: "Rapace de chasse identifiable, mais le terme et ses es
 
 Quel est le terme utilisé pour décrire la disposition des yeux du [[caméléon]], capable de voir dans des directions opposées simultanément ?
 
-Quel mot est associé à la technique de communication des [[dauphins]] lorsqu'ils émettent des clics sonores et des sifflements pour créer une image mentale de leur environnement ?
+Quel mot est associé à la technique de communication des dauphins lorsqu'ils émettent des clics sonores et des sifflements pour créer une image mentale de leur environnement ?
 
-Quelle technique de détection est pratiquée par les [[chauves-souris]] pour éviter les obstacles en vol durant la nuit ?
+Quelle technique de détection est pratiquée par les chauves-souris pour éviter les obstacles en vol durant la nuit ?
 
 ###### Description
 
 L'[[Autour]], un rapace connu pour ses talents de chasseur, appartient à la famille des accipitridés et se distingue par sa capacité à capturer des proies en vol grâce à sa vision perçante. 
 
-Parmi les espèces les plus célèbres, l'[[Autour des palombes]] est particulièrement notable et se trouve souvent dans les forêts de [[l'Europe]] et de l'[[Asie]]. 
+Parmi les espèces les plus célèbres, l'[[Autour des palombes]] est particulièrement notable et se trouve souvent dans les forêts de l'[[Europe]] et de l'[[Asie]]. 
 
 En 1788, l'ornithologiste allemand [[Johann Friedrich Gmelin]] fut le premier à en nommer plusieurs espèces, contribuant ainsi à leur classification moderne. 
 

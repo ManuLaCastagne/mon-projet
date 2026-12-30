@@ -33,7 +33,7 @@ Quelle gare TGV, dessinée par [[Santiago Calatrava]], a été inaugurée en 199
 
 ###### Description
 
-La [[gare de Lyon-Saint-Exupéry]] est une œuvre emblématique de l'[[architecture]] moderne, conçue par l'architecte espagnol [[Santiago Calatrava]] et inaugurée en 1994. 
+La [[gare de Lyon-Saint-Exupéry]] est une œuvre emblématique de l'architecture moderne, conçue par l'architecte espagnol [[Santiago Calatrava]] et inaugurée en 1994. 
 
 Située à proximité de l'[[Aéroport de Lyon-Saint-Exupéry]], elle se distingue par son impressionnante structure en forme d'oiseau, qui semble prête à prendre son envol et symbolise le mouvement et la fluidité. 
 

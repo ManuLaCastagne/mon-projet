@@ -30,7 +30,7 @@ culture_g_justification: "Épreuve de marche historique mais très confidentiell
 
 ###### Questions
 
-Quelle compétition mythique de [[marche athlétique]] relie chaque année la capitale française à une ville d'Alsace depuis [[1926]] ?
+Quelle compétition mythique de marche athlétique relie chaque année la capitale française à une ville d'Alsace depuis [[1926]] ?
 
 Quel événement sportif, appelé autrefois la [[Marche de Strasbourgeoise]], a été réintroduit en [[1981]] après avoir été suspendu pendant quelques années ?
 

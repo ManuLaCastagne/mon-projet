@@ -24,7 +24,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel [[dieu de la mort]] de la [[mythologie égyptienne]], représenté avec une tête de [[Chacal]], introduit les morts dans l'autre monde et veille sur les tombes ?
+Quel dieu de la mort de la [[mythologie égyptienne]], représenté avec une tête de [[Chacal]], introduit les morts dans l'autre monde et veille sur les tombes ?
 
 Quel dieu égyptien, ayant une tête de [[Chacal]], était associé à la momification et à la vie après la mort dans l'[[Égypte antique]] ?
 

@@ -28,7 +28,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quelle impératrice douairière soutient le [[mouvement d'auto-renforcement]] technologique et militaire de la Chine ?
+Quelle impératrice douairière soutient le mouvement d'auto-renforcement technologique et militaire de la Chine ?
 
 Quelle ancienne concubine de l'empereur [[Xianfeng]] exerce la réalité du pouvoir en Chine pendant 47 ans, de 1861 à sa mort ?
 

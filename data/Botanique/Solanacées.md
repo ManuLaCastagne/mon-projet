@@ -26,6 +26,6 @@ culture_g_justification: "Famille riche reliant tomate, pomme de terre, aubergin
 
 ###### Description
 
-[[Botanique/Solanacées]], communément appelée la famille des [[Botanique/Solanacées]], est une famille botanique d'origine majoritairement tropicale et subtropicale qui comprend environ 98 genres et plus de 2700 espèces, telles que la tomate, l'aubergine et le piment.  
+[[Solanacées]], communément appelée la famille des [[Solanacées]], est une famille botanique d'origine majoritairement tropicale et subtropicale qui comprend environ 98 genres et plus de 2700 espèces, telles que la tomate, l'aubergine et le piment.  
 Ces plantes aux formes variées peuvent être herbacées, arbustives ou grimpantes, et fleurissent généralement à la fin du printemps jusqu'à l'automne, ajoutant une touche de beauté exotique aux jardins.  
-En langage des fleurs, les [[Botanique/Solanacées]] symbolisent souvent l'ambiguïté à cause de leur diversité d'espèces, certaines étant comestibles et d'autres réputées pour leurs propriétés toxiques ou médicinales, comme l'utilisation de la [belladone]] en médecine traditionnelle.
+En langage des fleurs, les [[Solanacées]] symbolisent souvent l'ambiguïté à cause de leur diversité d'espèces, certaines étant comestibles et d'autres réputées pour leurs propriétés toxiques ou médicinales, comme l'utilisation de la [belladone]] en médecine traditionnelle.

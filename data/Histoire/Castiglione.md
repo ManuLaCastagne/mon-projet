@@ -51,7 +51,7 @@ Né le 6 décembre 1478 à [[Casatico]], dans le marquisat de [[Mantoue]], il se
 
 Écrit en langue vulgaire et non en latin, le livre décrit sous forme de dialogues la cour d'Urbino et le courtisan idéal ; traduit en français dès 1537, puis en espagnol, en anglais, en allemand et en latin, il devient un manuel de savoir-vivre dans les cours européennes. 
 
-Envoyé en 1524 par le pape [[Clément VII]] comme [[nonce apostolique]] à Madrid auprès de [[Charles Quint]], il meurt de la peste à [[Tolède]] le 8 février 1529 ; son portrait par [[Raphaël (peintre)|Raphaël]] est conservé au [[musée du Louvre]].
+Envoyé en 1524 par le pape [[Clément VII]] comme nonce apostolique à Madrid auprès de [[Charles Quint]], il meurt de la peste à [[Tolède]] le 8 février 1529 ; son portrait par [[Raphaël (peintre)|Raphaël]] est conservé au [[musée du Louvre]].
 
 ###### Archives description
 

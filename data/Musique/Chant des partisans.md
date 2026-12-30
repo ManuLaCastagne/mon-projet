@@ -27,7 +27,7 @@ revue_claude: 2026-12-09
 
 ###### Questions
 
-Quel hymne de [[la Résistance française]] pendant [[la Seconde Guerre mondiale]], a été écrit par [[Joseph Kessel]] et [[Maurice Druon]] avec une musique de [[Anna Marly]] en 1943 ?
+Quel hymne de la [[Résistance française]] pendant la [[Seconde Guerre mondiale]], a été écrit par [[Joseph Kessel]] et [[Maurice Druon]] avec une musique de [[Anna Marly]] en 1943 ?
 
 Quel chant devient en 1943 l'indicatif de l'émission « Honneur et Patrie », diffusée par la [[BBC]] ?
 

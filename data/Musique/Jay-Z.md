@@ -34,7 +34,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Quel [[rappeur]] a acquis en 2015 la plateforme de streaming [[Tidal (musique)|Tidal]] ?
+Quel rappeur a acquis en 2015 la plateforme de streaming [[Tidal (musique)|Tidal]] ?
 
 Quelle icône de la musique, née sous le nom de Shawn Corey Carter, a épousé la chanteuse [[Beyoncé]] en 2008 ?
 

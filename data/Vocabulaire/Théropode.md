@@ -25,7 +25,7 @@ Quel groupe de dinosaures carnivores comprend des espèces célèbres comme le [
 
 À quelle sous-division des [[Saurischiens]] appartiennent les plus grands prédateurs terrestres, connus pour avoir prospéré durant l'ère mésozoïque?
 
-Quel type de dinosaure, principalement bipède, a vu certains de ses membres évoluer en [[Oiseaux|oiseaux]], illustrant une transition fascinante dans l'évolution des [[vertébrés]]?
+Quel type de dinosaure, principalement bipède, a vu certains de ses membres évoluer en [[Oiseaux|oiseaux]], illustrant une transition fascinante dans l'évolution des vertébrés?
 
 ###### Description
 

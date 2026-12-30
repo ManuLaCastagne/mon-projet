@@ -30,7 +30,7 @@ revue_claude: 2026-12-21
 
 ###### Questions
 
-Quel super-héros parodique défendant [[la France]] a été créé en 1972 par [[Marcel Gotlib]], [[Jacques Lob]] et [[Alexis]] ? 
+Quel super-héros parodique défendant la [[France]] a été créé en 1972 par [[Marcel Gotlib]], [[Jacques Lob]] et [[Alexis]] ? 
 
 Quel super-héros parodique, apparu dans le numéro 672 de [[Pilote (périodique)|Pilote]] le 21 septembre 1972, défend son pays contre l'« Anti-France » ?
 ###### Description

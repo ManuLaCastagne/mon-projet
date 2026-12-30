@@ -26,7 +26,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel dieu de l'[[Olympe]], fils de [[Héra]], fut expulsé du ciel par sa propre mère selon certaines traditions mythologiques, mais devint plus tard le divin forgeron des [[dieux]] ?
+Quel dieu de l'[[Olympe]], fils de [[Héra]], fut expulsé du ciel par sa propre mère selon certaines traditions mythologiques, mais devint plus tard le divin forgeron des dieux ?
 
 Quel dieu envoya à sa mère [[Héra]] un trône d'or aux bras articulés pour se venger ?
 

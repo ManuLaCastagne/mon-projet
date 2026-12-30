@@ -27,7 +27,7 @@ Quel canard marin des régions arctiques fournit un duvet très recherché ?
 
 ###### Description
 
-L'[[Eider]], sous son nom scientifique *[[Somateria mollissima]]* et connu communément sous le nom de [[eider à duvet]], est un oiseau aquatique appartenant à l'ordre des [[Anseriformes]] et à la famille des [[Anatidés]]. 
+L'[[Eider]], sous son nom scientifique *[[Somateria mollissima]]* et connu communément sous le nom de eider à duvet, est un oiseau aquatique appartenant à l'ordre des [[Anseriformes]] et à la famille des [[Anatidés]]. 
 
 Cet animal majestueux est fréquemment trouvé dans les régions côtières de l'[[Arctique]] et du nord de l'[[Europe]]. 
 

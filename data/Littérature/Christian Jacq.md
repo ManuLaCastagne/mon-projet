@@ -45,4 +45,4 @@ Il est principalement célèbre pour sa série romanesque sur [[Ramsès II]], qu
 
 Fait étonnant et peu connu : en 1995, il a reçu le Grand Prix de la Francophonie de l'[[Académie française]], un honneur prestigieux décerné aux auteurs dont l'œuvre contribue au rayonnement de la langue française, et qui traditionnellement ne récompense pas le genre romanesque qu'il incarne. 
 
-En dehors de l'écriture, [[Christian Jacq]] a également cofondé [[l’Institut Ramsès]], une association dédiée à la préservation des monuments égyptiens, témoignant de son profond engagement pour la culture égyptienne.
+En dehors de l'écriture, [[Christian Jacq]] a également cofondé l’[[Institut Ramsès]], une association dédiée à la préservation des monuments égyptiens, témoignant de son profond engagement pour la culture égyptienne.

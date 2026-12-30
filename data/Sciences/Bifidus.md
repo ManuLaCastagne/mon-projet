@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le terme marketing utilisé par [[Danone]] pour désigner certaines souches de [[bactéries lactiques]] introduites dans ses produits laitiers depuis 1987 ?
+Quel est le terme marketing utilisé par [[Danone]] pour désigner certaines souches de bactéries lactiques introduites dans ses produits laitiers depuis 1987 ?
 
 Quel mot latin désigne la bactérie présente dans la flore intestinale des nourrissons, est utilisée comme ferment lactique ?
 

@@ -40,7 +40,7 @@ Quel acteur joue dans « [[37°2 le matin]] » de [[Jean-Jacques Beineix]] en 19
 Quel acteur, né en 1955 à [[Thouars]], tient le rôle principal de la série « [[Braquo]] » ?
 ###### Description
 
-[[Jean-Hugues Anglade]], acteur polyvalent connu pour ses rôles marquants au cinéma, a également marqué le monde de la [[télévision]]. 
+[[Jean-Hugues Anglade]], acteur polyvalent connu pour ses rôles marquants au cinéma, a également marqué le monde de la télévision. 
 
 En 2008, il obtient le rôle principal de l'inspecteur [[Eddy Caplan]] dans la série [[Braquo]], qui remporte un [[International Emmy Award]] en 2012, un exploit rare pour une production française. 
 

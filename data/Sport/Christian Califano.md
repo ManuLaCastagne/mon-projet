@@ -37,7 +37,7 @@ Quel pilier né à Toulon en 1972 a réussi le Grand Chelem avec le XV de France
 
 Quel pilier, passé par le [[Stade toulousain]], a été le premier joueur français à disputer le Super 12 avec les [[Blues (rugby à XV)|Blues]] ?
 
-Quelle personnalité du [[rugby français]] a été sélectionnée 72 fois pour représenter [[la France]] entre [[1994]] et [[2007]] ?
+Quelle personnalité du rugby français a été sélectionnée 72 fois pour représenter la [[France]] entre [[1994]] et [[2007]] ?
 
 ###### Description
 

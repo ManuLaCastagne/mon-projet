@@ -23,9 +23,9 @@ culture_g_justification: "Instrument représentatif de la musique persane, perme
 
 Quel instrument de musique à cordes frappées est souvent utilisé dans la musique traditionnelle iranienne et ressemble à un [[Cymbalum]] ?
 
-Quel est le nom de l'instrument joué avec des mailloches, qui est la version persane du [[dulcimer]], utilisé fréquemment dans la musique du [[Moyen-Orient]] ?
+Quel est le nom de l'instrument joué avec des mailloches, qui est la version persane du dulcimer, utilisé fréquemment dans la musique du [[Moyen-Orient]] ?
 
-Quel instrument à cordes de la famille des [[zithers]], prisé dans les musiques classiques perses et indiennes, se joue avec deux baguettes légères en bois ?
+Quel instrument à cordes de la famille des zithers, prisé dans les musiques classiques perses et indiennes, se joue avec deux baguettes légères en bois ?
 
 ###### Description
 

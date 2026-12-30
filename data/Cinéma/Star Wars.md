@@ -30,7 +30,7 @@ revue_claude: 2026-12-14
 
 Quel film de science-fiction sorti en [[1977]] a été réalisé par [[George Lucas]] et a révolutionné l'industrie des effets spéciaux ?
 
-Dans quelle saga cinématographique les [[stormtroopers]] et le [[faucon millenium]] apparaissent-ils pour la première fois ?
+Dans quelle saga cinématographique les stormtroopers et le faucon millenium apparaissent-ils pour la première fois ?
 
 Quel film a introduit les personnages de [[Dark Vador]] et [[Luke Skywalker]] et est devenu un phénomène culturel mondial ?
 

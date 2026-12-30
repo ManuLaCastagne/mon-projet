@@ -24,7 +24,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Ce mammifère possède une langue capable de mesurer jusqu'à environ 50 cm, ce qui lui permet de saisir les branches les plus élevées des [[acacias]] dans la savane africaine.
+Ce mammifère possède une langue capable de mesurer jusqu'à environ 50 cm, ce qui lui permet de saisir les branches les plus élevées des acacias dans la savane africaine.
 
 Quel mammifère possède, comme presque tous les mammifères, sept vertèbres cervicales, mais extrêmement allongées ?
 

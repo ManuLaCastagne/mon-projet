@@ -34,7 +34,7 @@ Quel film de 1989 a eu pour scripte [[Jane Birkin]] et pour musique les « David
 
 ###### Description
 
-"La Fille de 15 ans" est un film de [[cinéma français]] réalisé par [[Jacques Doillon]], sorti en [[1989]]. 
+"La Fille de 15 ans" est un film de cinéma français réalisé par [[Jacques Doillon]], sorti en [[1989]]. 
 
 L'histoire se concentre sur [[Juliette]], une jeune adolescente de 15 ans, incarnée par [[Mélodie Collin]], qui tente de naviguer les complexités de l'amour et des attentes sociétales. 
 

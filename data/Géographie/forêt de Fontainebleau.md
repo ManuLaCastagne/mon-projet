@@ -33,7 +33,7 @@ Dans quelle forêt [[Claude-François Denecourt]] publie-t-il en 1839 son premie
 
 Quelle forêt voit, dès 1853, des « réserves artistiques » soustraites aux forestiers sous l'influence des peintres de l'[[école de Barbizon]] ?
 
-Quel massif forestier d'Île-de-France forme, avec le Gâtinais, une [[réserve de biosphère]] de l'UNESCO ?
+Quel massif forestier d'Île-de-France forme, avec le Gâtinais, une réserve de biosphère de l'UNESCO ?
 
 ###### Description
 

@@ -26,9 +26,9 @@ revue_claude: 2026-12-27
 
 Quel monstre marin de la mythologie phénicienne, surtout connu par la Bible, est décrit comme un "serpent tortueux" dans le livre d'[[Isaïe]] ?
 
-Quel est le nom du [[monstre marin]] mentionné dans le Livre de [[Job]], qui est souvent interprété comme un symbole des forces du chaos dans la mythologie de l'[[Ancien Testament]] ?
+Quel est le nom du monstre marin mentionné dans le Livre de [[Job]], qui est souvent interprété comme un symbole des forces du chaos dans la mythologie de l'[[Ancien Testament]] ?
 
-Comment s'appelle la créature gigantesque évoquée dans le livre de [[Job]] qui aurait été créée le cinquième jour selon la [[Genèse]], et est souvent comparée au [[crocodile]] ou au [[dragon]] dans diverses interprétations bibliques ? <!-- score: 6 -->
+Comment s'appelle la créature gigantesque évoquée dans le livre de [[Job]] qui aurait été créée le cinquième jour selon la [[Genèse]], et est souvent comparée au crocodile ou au dragon dans diverses interprétations bibliques ? <!-- score: 6 -->
 
 Quel est le nom du monstre qui, selon la tradition juive, sera servi aux justes lors du banquet messianique, un événement eschatologique mentionné dans le [[Talmud]] et d'autres textes juifs ?
 

@@ -22,9 +22,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel type de cycle viral décrit une intégration du génome viral dans le chromosome de la cellule hôte, notamment étudié dans les cours de [[microbiologie]] ? <!-- score: 4 -->
+Quel type de cycle viral décrit une intégration du génome viral dans le chromosome de la cellule hôte, notamment étudié dans les cours de microbiologie ? <!-- score: 4 -->
 
-Quel terme scientifique est utilisé pour décrire le processus par lequel l'ADN du [[bactériophage]] est incorporé dans l'ADN de l'hôte sans provoquer de lyse immédiate ?
+Quel terme scientifique est utilisé pour décrire le processus par lequel l'ADN du bactériophage est incorporé dans l'ADN de l'hôte sans provoquer de lyse immédiate ?
 
 Quelle est la caractéristique des cycles d'infection des bactéries par les phages où le virus entre en phase inactive, étudié par [[François Jacob]] et [[André Lwoff]] ?
 

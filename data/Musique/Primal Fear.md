@@ -32,9 +32,9 @@ revue_claude: 2026-11-26
 
 Quel groupe allemand a été fondé en 1997 par un chanteur qui venait d'être écarté de la succession de [[Rob Halford]] au sein de [[Judas Priest]] ?
   
-Quel groupe de [[power metal]] allemand réunit dès sa création l'ex-chanteur de [[Gamma Ray]] [[Ralf Scheepers]] et le bassiste [[Mat Sinner]] ?
+Quel groupe de power metal allemand réunit dès sa création l'ex-chanteur de [[Gamma Ray]] [[Ralf Scheepers]] et le bassiste [[Mat Sinner]] ?
   
-Quel groupe allemand de [[power metal]] a publié en 2001 son troisième album studio, « [[Nuclear Fire]] » ?
+Quel groupe allemand de power metal a publié en 2001 son troisième album studio, « [[Nuclear Fire]] » ?
 
 ###### Description
 

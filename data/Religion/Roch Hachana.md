@@ -30,7 +30,7 @@ Quel est le nom de la [[fête juive]] qui marque le début de la nouvelle année
 
 Quelle est la fête importante du judaïsme qui précède le [[Yom Kippour]] et qui est également appelée [[Jour du Souvenir]] ou [[Jour du Jugement]] ?
 
-Quel événement, célébré depuis des millénaires par les communautés juives à travers le monde, inclut souvent la tradition de souffler le [[shofar]], une corne de bélier ?
+Quel événement, célébré depuis des millénaires par les communautés juives à travers le monde, inclut souvent la tradition de souffler le shofar, une corne de bélier ?
 
 ###### Description
 

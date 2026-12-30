@@ -35,9 +35,9 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Quel compositeur français a écrit la [[Symphonie Fantastique|Symphonie fantastique]] en 1830, une œuvre considérée comme une des premières grandes représentations musicales du [[romantisme]] ?
+Quel compositeur français a écrit la [[Symphonie Fantastique|Symphonie fantastique]] en 1830, une œuvre considérée comme une des premières grandes représentations musicales du romantisme ?
 
-Quel musicien est reconnu pour avoir publié un grand traité d'[[instrumentation]] et d'[[orchestration]] modernes en 1844, influençant considérablement l'art de l'orchestration ?
+Quel musicien est reconnu pour avoir publié un grand traité d'instrumentation et d'orchestration modernes en 1844, influençant considérablement l'art de l'orchestration ?
 
 Quel compositeur a vu son ''[[Te Deum (Berlioz)|Te Deum]]'' exécuté à l'inauguration de l'[[exposition universelle de Paris de 1855|Exposition universelle]], le 30 avril 1855 ?
 

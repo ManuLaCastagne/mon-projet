@@ -36,9 +36,9 @@ revue_claude: 2026-12-03
 
 Dans quel film de [[Jean-Pierre Melville]], sorti en 1961, [[Jean-Paul Belmondo]] incarne-t-il un prêtre aux côtés d'[[Emmanuelle Riva]] ?
 
-Quel [[film français]] de 1961, réalisé par [[Jean-Pierre Melville]], est adapté du roman éponyme récompensé par le [[Prix Goncourt]] en 1952 ?
+Quel film français de 1961, réalisé par [[Jean-Pierre Melville]], est adapté du roman éponyme récompensé par le [[Prix Goncourt]] en 1952 ?
 
-Quel long-métrage tourné en [[noir et blanc]] par [[Jean-Pierre Melville]] a été sélectionné pour le [[Lion d'Or]] à la [[Mostra de Venise]] en 1961 ?
+Quel long-métrage tourné en noir et blanc par [[Jean-Pierre Melville]] a été sélectionné pour le [[Lion d'Or]] à la [[Mostra de Venise]] en 1961 ?
 
 ###### Description
 

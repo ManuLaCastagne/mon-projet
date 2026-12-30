@@ -32,7 +32,7 @@ Quel gaz noble, découvert en 1898 par [[William Ramsay]] et [[Morris William Tr
 
 Quel gaz noble est le carburant le plus couramment utilisé dans les moteurs ioniques ?
 
-Quel gaz noble, le plus rare et le plus cher après le radon, peut être employé en [[anesthésie]] ?
+Quel gaz noble, le plus rare et le plus cher après le radon, peut être employé en anesthésie ?
 
 ###### Description
 

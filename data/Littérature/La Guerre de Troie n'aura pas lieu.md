@@ -44,4 +44,4 @@ Elle met en scène des personnages légendaires comme [[Hélène]] et [[Hector]]
 
 Un fait étonnant est que cette œuvre a été adaptée en plusieurs versions à travers le monde et a même influencé des mouvements pacifistes durant les années précédant la [[Seconde Guerre mondiale]], un signe de son impact culturel durable. 
 
-La première représentation de la pièce a eu lieu au [[Théâtre de l'Athénée]] à Paris le [[22 novembre 1935]], et elle soulève des questions intemporelles sur l'inévitabilité de la guerre, ce qui en fait un sujet idéal pour des quiz sur les œuvres littéraires influentes du XXe siècle.
+La première représentation de la pièce a eu lieu au [[Théâtre de l'Athénée]] à Paris le 22 novembre [[1935]], et elle soulève des questions intemporelles sur l'inévitabilité de la guerre, ce qui en fait un sujet idéal pour des quiz sur les œuvres littéraires influentes du XXe siècle.

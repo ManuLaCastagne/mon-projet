@@ -1,6 +1,6 @@
 ###### Questions
 
-Quelle mot [[mnémotechnique]] permet de retenir les [[sept péchés capitaux]] ?
+Quelle mot [[mnémotechnique]] permet de retenir les sept péchés capitaux ?
 
 ###### Description
 

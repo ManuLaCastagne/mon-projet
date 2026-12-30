@@ -24,7 +24,7 @@ Quel tissu léger et transparent est souvent utilisé pour confectionner des rob
 
 Quel tissu se distingue de l'[[organza]] du fait qu'il est constitué de fibres et non de filaments ?
 
-Comment appelle-t-on ce matériau, fréquemment employé en [[couture haute]] pour apporter volume et structure, tout en restant diaphane?
+Comment appelle-t-on ce matériau, fréquemment employé en couture haute pour apporter volume et structure, tout en restant diaphane?
 
 ###### Description
 

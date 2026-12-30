@@ -48,6 +48,6 @@ Le [[Mont Athos]], situé dans la péninsule de Chalcidique en [[Grèce]], est u
 
 Fondé en [[963]], il abrite vingt monastères orthodoxes où seul un petit nombre d'hommes, notamment des moines, sont autorisés à résider, tandis que l'accès des femmes est strictement interdit depuis plus de mille ans. 
 
-Un fait étonnant est que le [[Mont Athos]] possède sa propre méthode de calcul du temps, appelée l'[[heure byzantine]], où la journée commence au coucher du soleil, une pratique unique dans le monde chrétien.
+Un fait étonnant est que le [[Mont Athos]] possède sa propre méthode de calcul du temps, appelée l'heure byzantine, où la journée commence au coucher du soleil, une pratique unique dans le monde chrétien.
 
-En 1988, cet ensemble monastique a été inscrit au [[patrimoine mondial]] de l'[[UNESCO]], soulignant son importance historique et spirituelle unique.
+En 1988, cet ensemble monastique a été inscrit au patrimoine mondial de l'[[UNESCO]], soulignant son importance historique et spirituelle unique.

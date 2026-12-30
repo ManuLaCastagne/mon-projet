@@ -31,7 +31,7 @@ Quel oiseau, importé d'Inde dès l'Antiquité, a été domestiqué en Grèce et
 
 ###### Description
 
-Le [[Paon]], connu pour ses magnifiques plumes et sa roue spectaculaire, est originaire de la région de [[l'Inde]] et du [[Sri Lanka]]. 
+Le [[Paon]], connu pour ses magnifiques plumes et sa roue spectaculaire, est originaire de la région de l'[[Inde]] et du [[Sri Lanka]]. 
 
 En 1963, un paon nommé [[Mrs. Tailor]] a été considéré comme le paon ayant le plus grand nombre d'yeux sur sa queue, avec un total de 294 motifs "ocellés", un fait étonnant qui lui a valu une place dans le [[Livre Guinness des records]]. 
 

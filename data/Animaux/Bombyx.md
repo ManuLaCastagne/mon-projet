@@ -29,7 +29,7 @@ Quel papillon domestique, inconnu à l'état sauvage, a pour chenille le ver à 
 
 Le [[Bombyx]], connu scientifiquement sous le nom de *Bombyx mori*, est un insecte de l'ordre des [[Lepidoptera]] et de la famille des [[Bombycidae]].
 
-Originaire de [[Chine]], cet animal joue un rôle crucial dans la sériciculture, étant la principale source de [[soie]].
+Originaire de [[Chine]], cet animal joue un rôle crucial dans la sériciculture, étant la principale source de soie.
 
 Symboliquement, il a tenu une place importante dans les cultures asiatiques, incarnant la prospérité et la douceur grâce à sa production de soie.
 

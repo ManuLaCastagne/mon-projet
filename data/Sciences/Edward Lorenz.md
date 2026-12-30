@@ -34,7 +34,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel chercheur a découvert en 1963 que des systèmes déterministes peuvent produire des comportements imprévisibles, jetant ainsi les bases pour la théorie moderne du [[chaos]] ? 
+Quel chercheur a découvert en 1963 que des systèmes déterministes peuvent produire des comportements imprévisibles, jetant ainsi les bases pour la théorie moderne du chaos ? 
 
 Quel pionnier de la météorologie numérique est crédité du développement du modèle météorologique qui a conduit à la découverte des phénomènes chaotiques en utilisant l'ordinateur [[LGP-30]] en 1960 ?
 

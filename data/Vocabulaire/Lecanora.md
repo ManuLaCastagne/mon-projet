@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom scientifique d'un taxon de [[lichens crustacés]] qui joue un rôle écologique crucial dans la formation de sols par la décomposition des roches ?
+Quel est le nom scientifique d'un taxon de lichens crustacés qui joue un rôle écologique crucial dans la formation de sols par la décomposition des roches ?
 
 ###### Description
 

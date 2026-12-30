@@ -24,7 +24,7 @@ Quel accessoire d'armure médiévale protège le coude des chevaliers?
 
 Quel terme désigne la pièce d'armure utilisée dans des reconstitutions historiques pour protéger l'articulation centrale du bras?
 
-Comment appelle-t-on la protection métallique articulée fixée au niveau du coude dans un costume de [[chevalier]]?
+Comment appelle-t-on la protection métallique articulée fixée au niveau du coude dans un costume de chevalier?
 
 ###### Description
 

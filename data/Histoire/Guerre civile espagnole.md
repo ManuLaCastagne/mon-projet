@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 Durant quel événement historique, qui s'est déroulé entre [[1936]] et [[1939]], des puissances étrangères telles que l'[[Allemagne nazie]] et l'[[Union soviétique]] ont soutenu des factions opposées, marquant une implication internationale significative ? <!-- score: 4 -->
 
-Quel conflit, éclatant en [[1936]], a vu s'opposer les [[républicains]] et les [[nationalistes]] sous la direction du général [[Francisco Franco]], aboutissant à l'établissement d'une dictature pendant près de quatre décennies ? <!-- score: 7 -->
+Quel conflit, éclatant en [[1936]], a vu s'opposer les républicains et les nationalistes sous la direction du général [[Francisco Franco]], aboutissant à l'établissement d'une dictature pendant près de quatre décennies ? <!-- score: 7 -->
 
 Pendant quel conflit [[Pablo Picasso]] peint-il « Guernica », en 1937, après le bombardement de la ville basque par l'aviation allemande ?
 

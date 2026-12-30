@@ -24,7 +24,7 @@ Quel mot désigne une branche spécifique de l'administration dans la [[Rome ant
 
 Dans l'[[Église catholique]], comment désigne-t-on une division administrative officielle du [[Vatican]]?
 
-Quel terme est utilisé pour nommer les départements du [[gouvernement]] dans certains pays, inspiré par l'organisation de la [[Rome antique]]?
+Quel terme est utilisé pour nommer les départements du gouvernement dans certains pays, inspiré par l'organisation de la [[Rome antique]]?
 
 ###### Description
 

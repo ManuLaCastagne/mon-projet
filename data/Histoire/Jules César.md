@@ -34,7 +34,7 @@ revue_claude: 2026-12-17
 
 Quel leader romain a été nommé dictateur à vie en [[44 av. J.-C.]], avant d'être assassiné par une faction de sénateurs ?
 
-Quel général romain a mené la [[Guerre des Gaules]] entre [[58 av. J.-C.]] et [[50 av. J.-C.]], consolidant ainsi le contrôle de [[Rome]] sur [[la Gaule]] ?
+Quel général romain a mené la [[Guerre des Gaules]] entre [[58 av. J.-C.]] et [[50 av. J.-C.]], consolidant ainsi le contrôle de [[Rome]] sur la [[Gaule]] ?
 
 Quel général romain rédige vraisemblablement ses « [[Commentaires sur la guerre des Gaules]] » après sa victoire au [[siège d'Alésia]] en 52 av. J.-C. ?
 

@@ -21,8 +21,8 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le terme utilisé pour qualifier ce qui est relatif à la [[navigation]] à voile ou à la [[voile]] elle-même, souvent employé en [[nautisme]]? <!-- score: 3 -->
+Quel est le terme utilisé pour qualifier ce qui est relatif à la navigation à voile ou à la voile elle-même, souvent employé en nautisme? <!-- score: 3 -->
 
 ###### Description
 
-Le terme "vélique" est un adjectif qui se rapporte à la voile, notamment dans le contexte maritime. Il est utilisé pour décrire tout ce qui est en lien avec l'art de la navigation à voile, une discipline qui a connu un développement significatif grâce à des explorateurs tels que [[Christophe Colomb]] et [[Ferdinand Magellan]]. Historiquement, la maîtrise des techniques véliques a permis aux grandes puissances navales comme [[l'Espagne]] et [[le Portugal]] de dominer les océans et de découvrir de nouveaux mondes à partir du 15ème siècle. Aujourd'hui, dans le cadre des compétitions nautiques ou des loisirs marins, l'adjectif "vélique" reste courant pour évoquer les stratégies de navigation et les performances des voiliers modernes.
+Le terme "vélique" est un adjectif qui se rapporte à la voile, notamment dans le contexte maritime. Il est utilisé pour décrire tout ce qui est en lien avec l'art de la navigation à voile, une discipline qui a connu un développement significatif grâce à des explorateurs tels que [[Christophe Colomb]] et [[Ferdinand Magellan]]. Historiquement, la maîtrise des techniques véliques a permis aux grandes puissances navales comme l'[[Espagne]] et le [[Portugal]] de dominer les océans et de découvrir de nouveaux mondes à partir du 15ème siècle. Aujourd'hui, dans le cadre des compétitions nautiques ou des loisirs marins, l'adjectif "vélique" reste courant pour évoquer les stratégies de navigation et les performances des voiliers modernes.

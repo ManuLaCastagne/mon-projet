@@ -29,9 +29,9 @@ revue_claude: 2026-12-25
 
 Dès la fin du 15e siècle, quelle dynastie restaura la prospérité en Angleterre grâce à son fondateur Henri VII ?
 
-Quel est le nom de la [[dynastie]] britannique qui a commencé avec l'accession au trône de [[Henri VII]] après la [[bataille de Bosworth]] en [[1485]] ?
+Quel est le nom de la dynastie britannique qui a commencé avec l'accession au trône de [[Henri VII]] après la [[bataille de Bosworth]] en [[1485]] ?
 
-Quel est le nom de la célèbre [[maison royale]] qui a vu le règne de [[Henri VIII]] et a considérablement influencé la [[Réforme anglaise]] au XVIe siècle ? <!-- score: 4 -->
+Quel est le nom de la célèbre maison royale qui a vu le règne de [[Henri VIII]] et a considérablement influencé la [[Réforme anglaise]] au XVIe siècle ? <!-- score: 4 -->
 
 ###### Description
 

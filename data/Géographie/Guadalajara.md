@@ -33,7 +33,7 @@ revue_claude: 2026-12-28
 
 Quelle métropole est la capitale de l'État de [[Jalisco]] au [[Mexique]] ? <!-- score: 3 -->
 
-De quelle ville mexicaine, dont les habitants sont appelés tapatíos, le [[jarabe tapatío]] tire-t-il son nom ?
+De quelle ville mexicaine, dont les habitants sont appelés tapatíos, le jarabe tapatío tire-t-il son nom ?
 
 ###### Description
 

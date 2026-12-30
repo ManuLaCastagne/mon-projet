@@ -45,6 +45,6 @@ Dans quelle ville, dont la médina est inscrite au patrimoine mondial depuis 200
 
 Fondée en 1765 par le sultan [[Mohammed ben Abdallah]], la ville est un exemple remarquable d'architecture européenne influencée par l'urbanisme arabe et est inscrite au patrimoine mondial de l'[[UNESCO]] depuis 2001. 
 
-Un fait étonnant sur Essaouira est que le film culte "Othello" d'[[Cinéma/Orson Welles]] y a été tourné en 1952, ce qui a contribué à faire connaître la ville sur le plan international bien avant l'engouement touristique actuel. 
+Un fait étonnant sur Essaouira est que le film culte "Othello" d'[[Orson Welles]] y a été tourné en 1952, ce qui a contribué à faire connaître la ville sur le plan international bien avant l'engouement touristique actuel. 
 
 La médina d'Essaouira est également célèbre pour son festival annuel de [[Gnaoua et Musiques du Monde]], qui attire chaque année des milliers de visiteurs depuis sa création en 1998.

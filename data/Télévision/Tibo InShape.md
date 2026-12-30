@@ -39,7 +39,7 @@ Quel youtubeur est devenu en mai 2024 le youtubeur francophone le plus suivi ?
 
 ###### Description
 
-[[Tibo InShape]], de son vrai nom [[Thibaud Delapart]], est un youtubeur français spécialisé dans le fitness, né le [[19 janvier 1992]], à [[Toulouse]]. 
+[[Tibo InShape]], de son vrai nom [[Thibaud Delapart]], est un youtubeur français spécialisé dans le fitness, né le 19 janvier [[1992]], à [[Toulouse]]. 
 
 Il a commencé sa chaîne [[YouTube]] en 2013 et a rapidement gagné en popularité grâce à ses vidéos motivantes et ses conseils pour se mettre en forme. 
 

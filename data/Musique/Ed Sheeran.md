@@ -46,7 +46,7 @@ Quel artiste a remporté le prix de l'[[Artiste de l'année]] aux [[MTV Video Mu
 
 [[Ed Sheeran]], né en 1991, est un auteur-compositeur-interprète britannique qui a conquis le monde avec son mélange unique de pop acoustique, folk et soul. 
 
-L'album "[[÷]]" sorti en 2017, a été un succès phénoménal, se classant en tête des ventes dans de nombreux pays, et comprenant le titre iconique "[[Shape of You]]".
+L'album "÷" sorti en 2017, a été un succès phénoménal, se classant en tête des ventes dans de nombreux pays, et comprenant le titre iconique "[[Shape of You]]".
 
 Fait surprenant, [[Ed Sheeran]] a été crédité pour avoir joué devant la plus grande foule payante pour un artiste seul, rassemblant en 2019 environ 1,1 million de spectateurs lors de son [[Divide Tour]], un record impressionnant dans l'industrie musicale.
 

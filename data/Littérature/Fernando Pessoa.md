@@ -46,7 +46,7 @@ Quel poète portugais entre dans le groupe Orpheu avec Mário de Sá-Carneiro ?
 
 [[Fernando Pessoa]], né en 1888, est un écrivain et poète portugais, considéré comme l'une des figures littéraires majeures du XXe siècle. 
 
-Il est particulièrement célèbre pour avoir écrit sous plusieurs [[hétéronymes]], des alter ego littéraires possédant chacun leur propre style et biographie, parmi lesquels [[Alberto Caeiro]], [[Ricardo Reis]] et [[Álvaro de Campos]].
+Il est particulièrement célèbre pour avoir écrit sous plusieurs hétéronymes, des alter ego littéraires possédant chacun leur propre style et biographie, parmi lesquels [[Alberto Caeiro]], [[Ricardo Reis]] et [[Álvaro de Campos]].
 
 En 1934, il publie sous son propre nom "[[Mensagem]]", une œuvre qui lui vaudra d'être finaliste pour le prestigieux prix littéraire portugais [[Prémio Antero de Quental]].
 

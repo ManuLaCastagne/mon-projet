@@ -33,7 +33,7 @@ Quel dieu égyptien, scribe des dieux, est crédité par la mythologie d'avoir i
 
 Quel dieu égyptien à tête d'ibis est associé à la Lune et au calcul du temps ?
 
-Dans la [[mythologie égyptienne]], qui est le dieu représenté avec une tête d'ibis, considéré comme le patron des scribes et des érudits, et vénéré dès l'époque de [[l'Ancien Empire égyptien]] ?
+Dans la [[mythologie égyptienne]], qui est le dieu représenté avec une tête d'ibis, considéré comme le patron des scribes et des érudits, et vénéré dès l'époque de l'[[Ancien Empire égyptien]] ?
 
 ###### Description
 

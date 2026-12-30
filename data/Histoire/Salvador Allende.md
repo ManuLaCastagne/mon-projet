@@ -38,9 +38,9 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel est le nom du président [[chilien]] qui a été renversé lors du coup d'État militaire du 11 septembre [[1973]] ?
+Quel est le nom du président chilien qui a été renversé lors du coup d'État militaire du 11 septembre [[1973]] ?
 
-Qui fut le premier président [[marxiste]] élu démocratiquement en [[Amérique latine]] ?
+Qui fut le premier président marxiste élu démocratiquement en [[Amérique latine]] ?
 
 Quel leader politique a nationalisé l'industrie du cuivre au [[Chili]] dans les années [[1970]] ? <!-- score: 3 -->
 

@@ -24,7 +24,7 @@ Quel est le terme pour désigner l'état d'une personne ayant perdu son conjoint
 
 Quel mot décrit la période de deuil selon certaines traditions après la perte d'un époux ou d'une épouse, souvent mentionné dans la littérature classique ?
 
-Comment appelle-t-on la condition sociale et émotionnelle d'une personne en situation de [[deuil]] suite au décès de leur partenaire, sujet souvent abordé dans la poésie et les études sociologiques ?
+Comment appelle-t-on la condition sociale et émotionnelle d'une personne en situation de deuil suite au décès de leur partenaire, sujet souvent abordé dans la poésie et les études sociologiques ?
 
 ###### Description
 

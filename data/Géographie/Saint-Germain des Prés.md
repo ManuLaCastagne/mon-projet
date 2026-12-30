@@ -33,7 +33,7 @@ revue_claude: 2026-12-18
 ![[Carte_Saint-Germain des Prés.png]]
 ###### Questions
 
-Dans quel quartier de Paris la philosophie existentialiste a-t-elle côtoyé le jazz américain dans les caves fréquentées par [[Boris Vian]] et les [[zazou]]s ?
+Dans quel quartier de Paris la philosophie existentialiste a-t-elle côtoyé le jazz américain dans les caves fréquentées par [[Boris Vian]] et les zazous ?
 
 Quel quartier parisien s'est constitué autour de l'abbaye Saint-Vincent, consacrée vers 558 par l'évêque de Paris ?
 

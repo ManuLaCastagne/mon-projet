@@ -22,7 +22,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le bois prisé pour la fabrication de manches d'outils et de meubles, réputé pour sa robustesse et ses propriétés élastiques, souvent utilisé dans le [[baseball]] pour faire des battes aux [[États-Unis]] ?
+Quel est le bois prisé pour la fabrication de manches d'outils et de meubles, réputé pour sa robustesse et ses propriétés élastiques, souvent utilisé dans le baseball pour faire des battes aux [[États-Unis]] ?
 
 Quel est le nom de la ville située en [[Caroline du Nord]], qui est reconnue pour ses industries de meubles et ses liens étroits avec la culture des [[Appalaches]] ?
 

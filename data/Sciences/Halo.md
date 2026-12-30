@@ -7,5 +7,5 @@ culture_g_justification: "Phénomène atmosphérique classique, reconnaissable d
 ---
 ###### Questions 
 
-Quel cercle lumineux légèrement irisé, portant un nom issu du terme grec signifiant aire, entoure quelquefois [[le Soleil]] ou la Lune?
+Quel cercle lumineux légèrement irisé, portant un nom issu du terme grec signifiant aire, entoure quelquefois le [[Soleil]] ou la Lune?
 

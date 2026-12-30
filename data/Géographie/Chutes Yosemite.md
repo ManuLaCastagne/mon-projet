@@ -34,7 +34,7 @@ revue_claude: 2026-12-04
 
 ###### Description
 
-Les [[Chutes Yosemite]], situées dans le [[Parc national de Yosemite]] en [[Géographie/Californie]], sont l'une des chutes d'eau les plus emblématiques du monde. 
+Les [[Chutes Yosemite]], situées dans le [[Parc national de Yosemite]] en [[Californie]], sont l'une des chutes d'eau les plus emblématiques du monde. 
 
 Séparée en trois sections distinctes - la [[Lower Yosemite Fall]], la [[Middle Cascades]], et la [[Upper Yosemite Fall]] - cette chute d'eau mesure un impressionnant 739 mètres, ce qui en fait la chute d'eau la plus haute d'Amérique du Nord. 
 

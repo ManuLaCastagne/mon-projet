@@ -32,7 +32,7 @@ culture_g_justification: "Président de la IIIe République associé à son assa
 
 En 1932, quel Président français a été assassiné par un émigré russe lors d'une foire littéraire à [[Paris]] ?
 
-Quel Président de la [[IIIe République]] française a également été gouverneur général de [[l'Indochine française]] de 1897 à 1902 ?
+Quel Président de la [[IIIe République]] française a également été gouverneur général de l'[[Indochine française]] de 1897 à 1902 ?
 
 Quel chef de l'État français, élu en 1931, est le plus âgé à avoir jamais accédé à la présidence à l'époque, ayant 74 ans ?
 

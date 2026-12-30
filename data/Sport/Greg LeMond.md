@@ -39,7 +39,7 @@ Quel coureur américain, voûté sur son guidon de triathlète, prend le maillot
 
 ###### Description
 
-[[Greg LeMond]] est un cycliste professionnel américain né le 26 juin 1961 à [[Lakewood]], en [[Géographie/Californie]]. 
+[[Greg LeMond]] est un cycliste professionnel américain né le 26 juin 1961 à [[Lakewood]], en [[Californie]]. 
 
 En 1986, il devient le premier Américain à remporter le [[Tour de France]], marquant ainsi une page historique du cyclisme. 
 

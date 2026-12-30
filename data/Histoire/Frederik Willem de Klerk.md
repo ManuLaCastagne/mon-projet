@@ -36,7 +36,7 @@ Quel président sud-africain a reçu le [[prix Nobel de la paix]] en [[1993]] av
 
 Qui a officiellement annoncé la libération de [[Nelson Mandela]] après 27 ans de détention en [[1990]], marquant un tournant majeur dans la politique sud-africaine ?
 
-Quel homme politique a été le dernier président blanc de [[l'Afrique du Sud]], exerçant son mandat de 1989 à [[1994]] avant l'élection de [[Nelson Mandela]] ?
+Quel homme politique a été le dernier président blanc de l'[[Afrique du Sud]], exerçant son mandat de 1989 à [[1994]] avant l'élection de [[Nelson Mandela]] ?
 
 ###### Description
 

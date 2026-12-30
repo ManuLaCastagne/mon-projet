@@ -37,7 +37,7 @@ Dans quelle ville, capitale de son État, naît [[Barack Obama]] en 1961 ?
 
 ###### Description
 
-[[Honolulu]], la capitale de l'État d'[[Géographie/Hawaï]], est située sur la côte sud-est de l'île d'[[Oahu]] et est connue pour sa plage emblématique, [[Waikiki]], qui attire des millions de touristes chaque année.  
+[[Honolulu]], la capitale de l'État d'[[Hawaï]], est située sur la côte sud-est de l'île d'[[Oahu]] et est connue pour sa plage emblématique, [[Waikiki]], qui attire des millions de touristes chaque année.  
 
 En 1941, [[Honolulu]] a été le théâtre de l'attaque surprise sur la base militaire de [[Pearl Harbor]], un événement clé qui a précipité l'entrée des États-Unis dans la [[Seconde Guerre mondiale]].  
 

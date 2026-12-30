@@ -42,7 +42,7 @@ Quelle structure célèbre change ses lumières pour des occasions spéciales et
 
 ###### Description
 
-L'[[Architecture/Empire State Building]], situé à [[New York]], est un emblème de l'architecture de style Art déco construit entre 1930 et 1931. 
+L'[[Empire State Building]], situé à [[New York]], est un emblème de l'architecture de style Art déco construit entre 1930 et 1931. 
 
 Lors de son achèvement, le gratte-ciel de 102 étages était le plus haut du monde avant d'être dépassé en 1971 par la [[Tour Willis]] de [[Chicago]]. 
 

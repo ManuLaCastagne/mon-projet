@@ -32,7 +32,7 @@ revue_claude: 2026-12-19
 
 Quel instrument à clavier et à [[Instrument à cordes pincées|cordes pincées]] utilise un dispositif nommé sautereau pour pincer chaque corde ?
 
-Quel instrument à clavier et à cordes pincées les compositeurs ont-ils délaissé au profit du [[piano-forte]], plus adapté au style du classicisme puis au romantisme ?
+Quel instrument à clavier et à cordes pincées les compositeurs ont-ils délaissé au profit du piano-forte, plus adapté au style du classicisme puis au romantisme ?
 
 Quel instrument est célèbre pour avoir été privilégié par le compositeur [[François Couperin]] dans ses œuvres du début du [[XVIIIe siècle]] ?
 

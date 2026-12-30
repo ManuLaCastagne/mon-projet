@@ -43,7 +43,7 @@ Quelle poétesse, née au [[Le Caire|Caire]] en 1920, est la grand-mère du chan
 
 ###### Description
 
-[[Andrée Chedid]] était une écrivaine prolifique et poétesse d'origine [[libano-égyptienne]], née le 20 mars 1920 au [[Caire]]. 
+[[Andrée Chedid]] était une écrivaine prolifique et poétesse d'origine libano-égyptienne, née le 20 mars 1920 au [[Caire]]. 
 
 S'établissant en France en 1946, son œuvre explore fréquemment les thèmes de l'altérité, de l'exil et de la quête identitaire, mêlant souvent plusieurs cultures et langues dans ses écrits. 
 

@@ -24,7 +24,7 @@ culture_g_justification: "Chauve-souris commune utile pour des questions sur l�
 
 Quel est le nom de la plus petite espèce de [[chauve-souris]] découverte en [[Europe]] ?
 
-Quel animal a été utilisé en [[2009]] dans une étude pour mieux comprendre le comportement de vol des [[micromammifères]] ?
+Quel animal a été utilisé en [[2009]] dans une étude pour mieux comprendre le comportement de vol des micromammifères ?
 
 Quelle espèce de [[chauve-souris]] commune, observée lors de la balade de la Nuit de la Chauve-souris, effectue des vols en zigzag pour capturer des insectes ?
 

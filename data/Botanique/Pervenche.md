@@ -25,6 +25,6 @@ Quel est cette fleur qui vit dans les sous-bois, et qui possède 5 pétales bleu
 
 La [[Pervenche]], scientifiquement nommée *Vinca*, appartient à la famille des [[Apocynacées]]. 
 
-Originaire d'[[Europe]], elle est largement reconnue pour ses jolies fleurs bleues ou violettes qui apparaissent au printemps, et est parfois appelée "[[violette des sorciers]]" en raison de son réseau de tiges rampantes qui semble tisser un sortilège au sol. 
+Originaire d'[[Europe]], elle est largement reconnue pour ses jolies fleurs bleues ou violettes qui apparaissent au printemps, et est parfois appelée "violette des sorciers" en raison de son réseau de tiges rampantes qui semble tisser un sortilège au sol. 
 
 En langage des fleurs, la pervenche symbolise le souvenir tendre, et elle est traditionnellement utilisée pour ses propriétés médicinales, notamment en infusion pour apaiser les douleurs.

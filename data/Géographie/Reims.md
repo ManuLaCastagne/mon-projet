@@ -41,7 +41,7 @@ Dans quelle ville [[Jeanne d'Arc]] fit-elle sacrer [[Charles VII]] le 17 juillet
 
 ###### Description
 
-[[Reims]] se situe dans le département de la [[Géographie/Marne]] en région [[Grand Est]] en France, et est souvent surnommée la "cité des sacres". 
+[[Reims]] se situe dans le département de la [[Marne]] en région [[Grand Est]] en France, et est souvent surnommée la "cité des sacres". 
 
 Elle est célèbre pour sa [[Cathédrale Notre-Dame de Reims]], un chef-d'œuvre de l'architecture gothique, où 33 [[Rois de France|rois de France]] ont été couronnés, dont le premier fut [[Louis VIII le Lion]] en 1223. 
 

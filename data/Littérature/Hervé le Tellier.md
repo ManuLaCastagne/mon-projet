@@ -30,7 +30,7 @@ revue_claude: 2026-12-21
 
 ###### Questions
 
-Quel auteur français, membre de [[l'Oulipo]], a remporté le [[Prix Goncourt]] en 2020 pour son roman [[L'Anomalie]] ?
+Quel auteur français, membre de l'[[Oulipo]], a remporté le [[Prix Goncourt]] en 2020 pour son roman [[L'Anomalie]] ?
 
 Quel écrivain a participé de 1991 à 2018 à l'émission « Des Papous dans la tête » sur [[France Culture]] ?
 

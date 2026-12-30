@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 Dans quelle fête religieuse musulmane célèbre-t-on la naissance du prophète [[Mahomet]] chaque année depuis le XIIe siècle ?
 
-Comment appelle-t-on la célébration islamique qui, introduite par les dynasties [[fatimides]], met en lumière la vie et les enseignements du prophète [[Mahomet]] et a lieu le 12 [[Rabi' al-awwal]] selon le calendrier islamique ?
+Comment appelle-t-on la célébration islamique qui, introduite par les dynasties fatimides, met en lumière la vie et les enseignements du prophète [[Mahomet]] et a lieu le 12 [[Rabi' al-awwal]] selon le calendrier islamique ?
 
 ###### Description
 

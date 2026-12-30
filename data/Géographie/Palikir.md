@@ -32,7 +32,7 @@ revue_claude: 2026-12-19
 ![[Carte_Palikir.png]]
 ###### Questions
 
-Quelle est la [[capitale]] des [[États fédérés de Micronésie]] depuis 1989, située sur l'île de [[Pohnpei]] ? <!-- score: 4 -->
+Quelle est la capitale des [[États fédérés de Micronésie]] depuis 1989, située sur l'île de [[Pohnpei]] ? <!-- score: 4 -->
 
 Quelle capitale micronésienne, dans la municipalité de [[Sokehs]], abrite les bâtiments du gouvernement et du Congrès fédéral ?
 

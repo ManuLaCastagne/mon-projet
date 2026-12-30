@@ -28,7 +28,7 @@ Quel poisson plat est souvent confondu avec le [[saumon]] en raison de sa couleu
 
 Quel est le nom du poisson dont la capture massive en [[Méditerranée]] a mené à des préoccupations concernant la surpêche en 2013 ?
 
-Quel poisson de la famille des [[Sparidés]] est prisé dans la cuisine marocaine et est souvent comparé aux [[fruits de mer]] en raison de sa chair fine et délicate ?
+Quel poisson de la famille des [[Sparidés]] est prisé dans la cuisine marocaine et est souvent comparé aux fruits de mer en raison de sa chair fine et délicate ?
 
 ###### Description
 

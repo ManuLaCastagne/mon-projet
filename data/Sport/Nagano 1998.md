@@ -25,11 +25,11 @@ culture_g_justification: "Édition olympique d’hiver identifiable par son lieu
 
 ###### Questions
 
-Dans quelle ville [[japonaise]] ont eu lieu les [[Jeux olympiques d'hiver]] pour la première fois en 1998 ? <!-- score: 6 -->
+Dans quelle ville japonaise ont eu lieu les [[Jeux olympiques d'hiver]] pour la première fois en 1998 ? <!-- score: 6 -->
 
-Quelle édition des [[Jeux olympiques d'hiver]] a vu le [[hockey sur glace féminin]] être ajouté pour la première fois au programme olympique ?
+Quelle édition des [[Jeux olympiques d'hiver]] a vu le hockey sur glace féminin être ajouté pour la première fois au programme olympique ?
 
-En quelle année [[Tara Lipinski]] est-elle devenue la plus jeune championne olympique en [[patinage artistique]] à l'âge de 15 ans ? <!-- score: 4 -->
+En quelle année [[Tara Lipinski]] est-elle devenue la plus jeune championne olympique en patinage artistique à l'âge de 15 ans ? <!-- score: 4 -->
 
 ###### Description
 

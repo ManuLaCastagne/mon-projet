@@ -42,7 +42,7 @@ Qui a réalisé mais a également joué dans "[[Danse avec les loups]]" qui a re
 
 ###### Description
 
-[[Kevin Costner]] est un acteur, réalisateur et producteur américain né le 18 janvier 1955 à [[Lynwood]], en [[Géographie/Californie]]. 
+[[Kevin Costner]] est un acteur, réalisateur et producteur américain né le 18 janvier 1955 à [[Lynwood]], en [[Californie]]. 
 
 Il a remporté deux [[Oscars]] en 1991 pour son travail sur le film "[[Dances with Wolves]]" ([[Danse avec les loups]]), dont il était à la fois le réalisateur et l'acteur principal. 
 

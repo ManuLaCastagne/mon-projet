@@ -34,7 +34,7 @@ Dans quelle ville du Lot le [[pont Valentré]], du XIVe siècle, est-il inscrit 
 
 Quelle ville du Quercy s'appelait Divona Cadurcorum à l'époque gallo-romaine ?
 
-Quelle ville a donné son nom à un vin rouge très sombre du Sud-Ouest, issu majoritairement du cépage [[malbec]] ?
+Quelle ville a donné son nom à un vin rouge très sombre du Sud-Ouest, issu majoritairement du cépage malbec ?
 
 ###### Description
 

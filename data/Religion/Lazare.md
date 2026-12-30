@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 Dans le [[Nouveau Testament]], quel ami de [[Jésus]] a été ressuscité après quatre jours selon l'[[Évangile de Jean]] ?
 
-Quel personnage biblique mentionné dans la tradition de [[l'Islam]], les [[Évangiles]] et [[la littérature chrétienne]], partage son nom avec une parabole de l'[[Évangile selon Luc]] ?
+Quel personnage biblique mentionné dans la tradition de l'[[Islam]], les [[Évangiles]] et la littérature chrétienne, partage son nom avec une parabole de l'[[Évangile selon Luc]] ?
 
 ###### Description
 

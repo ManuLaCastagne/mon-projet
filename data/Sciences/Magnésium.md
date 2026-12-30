@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel élément chimique, découvert en [[1808]] par [[Humphry Davy]], est crucial pour la photosynthèse dans les plantes en raison de sa présence au cœur de la molécule de [[chlorophylle]] ?
+Quel élément chimique, découvert en [[1808]] par [[Humphry Davy]], est crucial pour la photosynthèse dans les plantes en raison de sa présence au cœur de la molécule de chlorophylle ?
 
 Quel métal léger, souvent utilisé dans les alliages pour l'industrie automobile et aéronautique grâce à sa résistance et légèreté, a une abondance crustale mesurée à 2 % de la croûte terrestre ?
 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-12
 
 Quel club argentin, fondé le 25 mai 1901, tirerait son nom d'une expression anglaise lue sur un chantier du port de [[Buenos Aires]] ?
 
-Quel club sud-américain célèbre pour son [[superclásico]] contre les [[Boca Juniors]] a remporté pour la première fois la [[Copa Libertadores]] en [[1986]]? <!-- score: 4 -->
+Quel club sud-américain célèbre pour son superclásico contre les [[Boca Juniors]] a remporté pour la première fois la [[Copa Libertadores]] en [[1986]]? <!-- score: 4 -->
 
 À quel club appartient le stade Monumental, inauguré le 25 mai 1938 dans le quartier de Belgrano, à [[Buenos Aires]] ?
 

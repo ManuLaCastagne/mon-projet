@@ -44,7 +44,7 @@ Quel rappeur, membre du collectif [[Time Bomb]], a publié en 1998 un premier al
 
 ###### Description
 
-[[Oxmo Puccino]], de son vrai nom [[Abdoulaye Diarra]], est un artiste incontournable de la scène [[rap français]] depuis la sortie de son premier album, "Opéra Puccino" en 1998. 
+[[Oxmo Puccino]], de son vrai nom [[Abdoulaye Diarra]], est un artiste incontournable de la scène rap français depuis la sortie de son premier album, "Opéra Puccino" en 1998. 
 
 Il est souvent surnommé "le [[Black Jacques Brel]]" en raison de son talent unique pour manier les mots, créant des ponts entre le rap et la chanson française. 
 

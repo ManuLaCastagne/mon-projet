@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel peuple légendaire de la mythologie [[nordique]] est décrit dans les [[Eddas]], compilées au 13ème siècle, comme des êtres parfois assimilés aux dieux et vivant à [[Álfheim]] ? <!-- score: 6 -->
+Quel peuple légendaire de la mythologie nordique est décrit dans les [[Eddas]], compilées au 13ème siècle, comme des êtres parfois assimilés aux dieux et vivant à [[Álfheim]] ? <!-- score: 6 -->
 
 Quels êtres de la mythologie scandinave, appelés « álfar » en vieux norrois, recevaient des sacrifices pour la fertilité ?
 
@@ -34,8 +34,8 @@ Quels êtres de la mythologie scandinave, appelés « álfar » en vieux norrois
 
 Les [[Elfes]], créatures mythologiques souvent associées à une apparence gracieuse et longiligne, sont originaires de la [[Mythologie nordique|mythologie nordique]] et germanique, où ils sont appelés [[Álfar]] ou [[Alben]]. 
 
-On les retrouve également dans les récits médiévaux comme ceux de [[Chrétien de Troyes]], où ils sont parfois confondus avec les [[fées]] en raison de leurs pouvoirs magiques. 
+On les retrouve également dans les récits médiévaux comme ceux de [[Chrétien de Troyes]], où ils sont parfois confondus avec les fées en raison de leurs pouvoirs magiques. 
 
-Dans la mythologie nordique, il existe deux types d'elfes : les [[elfes de lumière]] ([[Ljósálfar]]) habitant [[Álfheimr]], et les [[elfes noirs]] ([[Dökkálfar]]) vivant sous terre, dans une dimension sombre et mystérieuse. 
+Dans la mythologie nordique, il existe deux types d'elfes : les elfes de lumière ([[Ljósálfar]]) habitant [[Álfheimr]], et les elfes noirs ([[Dökkálfar]]) vivant sous terre, dans une dimension sombre et mystérieuse. 
 
-Fait étonnant peu connu : les [[elves de lumière]] ont inspiré [[J.R.R. Tolkien]] pour la création de ses propres elfes dans "Le Seigneur des Anneaux", publié pour la première fois en 1954, et selon certaines sagas, ils seraient immortels tant qu'ils restent dans leur royaume.
+Fait étonnant peu connu : les elves de lumière ont inspiré [[J.R.R. Tolkien]] pour la création de ses propres elfes dans "Le Seigneur des Anneaux", publié pour la première fois en 1954, et selon certaines sagas, ils seraient immortels tant qu'ils restent dans leur royaume.

@@ -29,11 +29,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-En quelle discipline [[sportive]] l'athlète américain [[Al Oerter]] a-t-il remporté quatre médailles d'or consécutives aux [[Jeux olympiques]] de [[1956]], [[1960]], [[1964]] et [[1968]] ? <!-- score: 4 -->
+En quelle discipline sportive l'athlète américain [[Al Oerter]] a-t-il remporté quatre médailles d'or consécutives aux [[Jeux olympiques]] de [[1956]], [[1960]], [[1964]] et [[1968]] ? <!-- score: 4 -->
 
 Quel est le sport pratiqué par [[Gerd Kanter]], qui lui a permis de devenir champion olympique lors des [[Jeux olympiques de Pékin]] en [[2008]] ?
 
-Dans quelle épreuve [[sportive]] le record mondial a-t-il été établi par l'Allemand [[Jürgen Schult]] avec un lancer mesuré à [[74,08 mètres]] en [[1986]] ?
+Dans quelle épreuve sportive le record mondial a-t-il été établi par l'Allemand [[Jürgen Schult]] avec un lancer mesuré à 74,08 mètres en [[1986]] ?
 
 Quelle épreuve d'athlétisme, celle du Discobole antique, est remportée par l'Américain [[Robert Garrett]] aux Jeux d'Athènes en 1896 ?
 
@@ -53,4 +53,4 @@ Un autre exploit remarquable est que la [[Soviétique]] [[Nina Ponomareva]] a é
 
 <!-- fusion 2026-12-22 : description de « Lancer de disque » -->
 
-Le [[lancer de disque]] est une épreuve emblématique de l'athlétisme, présente aux [[Jeux olympiques]] modernes depuis leur renaissance en [[1896]]. Originaire de l'Antiquité grecque, cette discipline se pratique sur un terrain circulaire où les athlètes doivent lancer un disque le plus loin possible. Un fait étonnant est le record du monde actuel établi par [[Jürgen Schult]] en [[1986]], avec un lancer à 74,08 mètres, toujours inégalé et qui suscite l'admiration des passionnés de ce sport. Bien que ce sport ne soit pas lié à une ville en particulier, la ville de [[Berlin]] est souvent associée à l'athlétisme en raison des somptueux [[Jeux olympiques de 1936]], où cette discipline a captivé l'attention du public mondial.
+Le lancer de disque est une épreuve emblématique de l'athlétisme, présente aux [[Jeux olympiques]] modernes depuis leur renaissance en [[1896]]. Originaire de l'Antiquité grecque, cette discipline se pratique sur un terrain circulaire où les athlètes doivent lancer un disque le plus loin possible. Un fait étonnant est le record du monde actuel établi par [[Jürgen Schult]] en [[1986]], avec un lancer à 74,08 mètres, toujours inégalé et qui suscite l'admiration des passionnés de ce sport. Bien que ce sport ne soit pas lié à une ville en particulier, la ville de [[Berlin]] est souvent associée à l'athlétisme en raison des somptueux [[Jeux olympiques de 1936]], où cette discipline a captivé l'attention du public mondial.

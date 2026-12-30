@@ -36,7 +36,7 @@ Quel accident tectonique long de 30 km sépare le plateau des Dômes de la plain
 
 Quelle structure géologique, formée il y a 35 millions d'années par un effondrement du socle, est visible depuis le parc Montjuzet, à [[Clermont-Ferrand]] ?
 
-Quel accident tectonique du [[Puy-de-Dôme]], inscrite au patrimoine mondial en 2018 avec la [[chaîne des Puys]], fait partie du [[rift ouest-européen]] ?
+Quel accident tectonique du [[Puy-de-Dôme]], inscrite au patrimoine mondial en 2018 avec la [[chaîne des Puys]], fait partie du rift ouest-européen ?
 
 ###### Description
 

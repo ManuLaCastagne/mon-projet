@@ -40,7 +40,7 @@ Quel monument romain construit entre [[70]] et [[80]] apr. J.-C. pouvait accueil
 
 Quel édifice emblématique, symbole de l'[[Empire romain]], a été partiellement détruit par un tremblement de terre en 1349?
 
-Quel amphithéâtre, situé à [[Rome]], est reconnu comme l'une des plus grandes œuvres d'[[ingénierie romaine]] et a été inscrit au patrimoine mondial de l'[[UNESCO]] en 1980?
+Quel amphithéâtre, situé à [[Rome]], est reconnu comme l'une des plus grandes œuvres d'ingénierie romaine et a été inscrit au patrimoine mondial de l'[[UNESCO]] en 1980?
 
 ###### Description
 

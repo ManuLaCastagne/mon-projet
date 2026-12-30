@@ -39,7 +39,7 @@ Quelle œuvre musicale de 1897 évoque les mésaventures d'un jeune étudiant en
 
 L'œuvre musicale [[L'Apprenti sorcier]] a été composée par [[Paul Dukas]] en 1897 et s'inspire du poème homonyme de [[Johann Wolfgang von Goethe]], écrit en 1797. 
 
-Ce poème et cette composition musicale ont acquis une notoriété mondiale grâce au film [[Cinéma/Fantasia]] de [[Walt Disney]] sorti en 1940, où [[Mickey Mouse]] incarne l'apprenti. 
+Ce poème et cette composition musicale ont acquis une notoriété mondiale grâce au film [[Fantasia]] de [[Walt Disney]] sorti en 1940, où [[Mickey Mouse]] incarne l'apprenti. 
 
 Fait étonnant, [[L'Apprenti sorcier]] a été l'une des premières œuvres musicales à voir sa partition orchestrale publiée par la prestigieuse maison d'édition [[Durand]], un an après sa création en 1898. 
 

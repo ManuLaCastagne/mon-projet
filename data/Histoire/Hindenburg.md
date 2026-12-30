@@ -34,7 +34,7 @@ Quel est le nom du dirigeable allemand qui a explosé lors de son atterrissage e
 
 Quel dirigeable allemand, doté d'un piano à queue ultra-léger conçu par [[Blüthner]], est utilisé en 1936 lors de la cérémonie d'ouverture des [[Jeux olympiques d'été de 1936|Jeux olympiques de Berlin]] ?
 
-Quel est le nom de l'incident qui a été une catastrophe médiatisée, survenue le 6 mai [[1937]], impliquant un immense [[zeppelin]] en flammes à [[Lakehurst]], [[New Jersey]] ?
+Quel est le nom de l'incident qui a été une catastrophe médiatisée, survenue le 6 mai [[1937]], impliquant un immense zeppelin en flammes à [[Lakehurst]], [[New Jersey]] ?
 
 ###### Description
 

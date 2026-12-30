@@ -25,7 +25,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Dans quel opéra, créé le [[6 mars 1853]] au [[Teatro La Fenice]] de [[Venise]], une courtisane chante le célèbre brindisi « Libiamo ne’ lieti calici » ?
+Dans quel opéra, créé le 6 mars [[1853]] au [[Teatro La Fenice]] de [[Venise]], une courtisane chante le célèbre brindisi « Libiamo ne’ lieti calici » ?
 
 Quel opéra italien est basé sur le roman [[La Dame aux camélias]] d’[[Alexandre Dumas fils]] avec un livret de [[Francesco Maria Piave]] ?
 

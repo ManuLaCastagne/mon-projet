@@ -29,7 +29,7 @@ Quel maréchal français, devenu le premier président de la [[Troisième Répub
 
 Qui a prononcé en [[1875]] la célèbre phrase « Que d'eau ! Que d'eau ! » en constatant les inondations de la [[Garonne]] lors d'une visite officielle ? 
 
-Quel président français a été en poste lors de la crise du [[16 mai 1877]], où il dissolut l'[[Assemblée Nationale]] ?
+Quel président français a été en poste lors de la crise du 16 mai [[1877]], où il dissolut l'[[Assemblée Nationale]] ?
 
 ###### Description
 

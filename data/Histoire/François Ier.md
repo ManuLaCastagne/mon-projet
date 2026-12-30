@@ -28,9 +28,9 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel roi de France a initié l'usage officiel du [[français]] dans les actes juridiques avec l'ordonnance de [[Villers-Cotterêts]] en [[1539]] ?
+Quel roi de France a initié l'usage officiel du français dans les actes juridiques avec l'ordonnance de [[Villers-Cotterêts]] en [[1539]] ?
 
-Quel roi de France scelle avec le sultan [[Soliman le Magnifique]] l'[[alliance franco-ottomane]] contre [[Charles Quint]] ?
+Quel roi de France scelle avec le sultan [[Soliman le Magnifique]] l'alliance franco-ottomane contre [[Charles Quint]] ?
 
 Quel roi de France, vaincu et blessé à la [[bataille de Pavie]] le 24 février 1525, reste prisonnier jusqu'au [[traité de Madrid (1526)|traité de Madrid]] ?
 

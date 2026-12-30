@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel terme médical, proche de la [[Catatonie]], désigne un état caractérisé par une rigidité musculaire et une insensibilité apparente, souvent associé à des troubles neurologiques tels que la [[schizophrénie]] ou l'épilepsie ?
+Quel terme médical, proche de la [[Catatonie]], désigne un état caractérisé par une rigidité musculaire et une insensibilité apparente, souvent associé à des troubles neurologiques tels que la schizophrénie ou l'épilepsie ?
 
 ###### Description
 

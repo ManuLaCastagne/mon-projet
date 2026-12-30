@@ -44,7 +44,7 @@ Quel cinéaste a remporté la [[Palme d'or]] au [[Festival de Cannes]] pour « U
 
 [[Claude Lelouch]] est un réalisateur, scénariste, et producteur français, né à Paris en 1937. 
 
-Il atteint la renommée internationale avec son film [[Cinéma/Un homme et une femme]], qui remporte la [[Palme d'Or]] au [[Festival de Cannes]] en 1966, ainsi que deux [[Oscars]] en 1967. 
+Il atteint la renommée internationale avec son film [[Un homme et une femme]], qui remporte la [[Palme d'Or]] au [[Festival de Cannes]] en 1966, ainsi que deux [[Oscars]] en 1967. 
 
 Un fait étonnant est que, en 1980, [[Claude Lelouch]] a filmé une folle course en voiture à travers les rues de Paris à l'aube, sans aucune autorisation officielle, ce qui est devenu le court-métrage culte intitulé [[C'était un rendez-vous]]. 
 

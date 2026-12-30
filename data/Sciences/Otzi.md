@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 Quel est le nom du corps humain naturellement conservé retrouvé en [[1991]] dans les [[Alpes de l'Ötztal]] ?
 
-Comment s'appelle l'[[homme des glaces]] vieux de plus de [[5 300 ans]] découvert à la frontière entre l'[[Autriche]] et l'[[Italie]] ?
+Comment s'appelle l'homme des glaces vieux de plus de 5 300 ans découvert à la frontière entre l'[[Autriche]] et l'[[Italie]] ?
 
 ###### Description
 

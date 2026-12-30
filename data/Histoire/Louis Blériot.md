@@ -52,7 +52,7 @@ En plus de ses exploits en vol, [[Blériot]] a contribué significativement à l
 
 <!-- fusion 2026-12-22 : description de « Louis Blériot » -->
 
-[[Louis Blériot]], né à [[Cambrai]] en [[1872]], est un pionnier de l'aviation française qui a marqué l'histoire en réalisant la première traversée en avion de la Manche le [[25 juillet 1909]]. 
+[[Louis Blériot]], né à [[Cambrai]] en [[1872]], est un pionnier de l'aviation française qui a marqué l'histoire en réalisant la première traversée en avion de la Manche le 25 juillet [[1909]]. 
 
 Ce vol audacieux a été effectué à bord du [[Blériot XI]], un monoplan de sa propre conception, reliant [[Calais]] à [[Douvres]] en seulement 37 minutes. 
 

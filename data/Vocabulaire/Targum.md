@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle est la traduction en [[araméen]] des parties de la [[Bible hébraïque]] réalisée pour les [[juifs]] de langue araméenne au cours de l'Antiquité ? 
+Quelle est la traduction en [[araméen]] des parties de la [[Bible hébraïque]] réalisée pour les juifs de langue araméenne au cours de l'Antiquité ? 
 
 Quel est le terme utilisé pour désigner les traductions orales en [[araméen]] qui étaient récitées dans les synagogues en complément de la lecture de la [[Torah]] ?
 

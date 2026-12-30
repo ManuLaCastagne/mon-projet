@@ -35,7 +35,7 @@ Quel pays des [[Balkans]] proclame son indépendance le 3 juin 2006, mettant fin
 
 Quel pays abrite le parc national du [[Durmitor]], inscrit au patrimoine mondial de l'UNESCO en 1980 ?
 
-Quel pays, dont la capitale est [[Podgorica]], utilise l'euro sans être membre de la [[zone euro]] ?
+Quel pays, dont la capitale est [[Podgorica]], utilise l'euro sans être membre de la zone euro ?
 
 ###### Description
 

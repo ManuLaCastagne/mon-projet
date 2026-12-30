@@ -7,5 +7,5 @@ culture_g_justification: "Herbe aromatique mondiale, liée à de nombreuses cuis
 ---
 ###### Questions 
 
-Quelle plante aromatique est appelée "[[persil arabe]]" ou "[[persil chinois]]" ?
+Quelle plante aromatique est appelée "persil arabe" ou "persil chinois" ?
 

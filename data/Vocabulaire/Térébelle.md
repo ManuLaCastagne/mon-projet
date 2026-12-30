@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom du type de ver marin qui possède des branchies sous forme de panaches plumeux et fait partie des [[polychètes]] dans le milieu aquatique ?  
+Quel est le nom du type de ver marin qui possède des branchies sous forme de panaches plumeux et fait partie des polychètes dans le milieu aquatique ?  
   
 Quel nom porte ce ver dont les sédiments servent souvent dans l'alimentation d'autres espèces marines ?  
   

@@ -44,7 +44,7 @@ Dans quel État se trouve [[Salt Lake City]], ville hôte des [[Jeux olympiques 
 
 [[L’Utah]], un État situé dans l’Ouest des [[États-Unis]], est connu pour ses vastes paysages désertiques et ses montagnes spectaculaires qui attirent de nombreux touristes chaque année. 
 
-La capitale, [[Salt Lake City]], a été fondée en 1847 par un groupe de pionniers mormons dirigé par [[Brigham Young]], et elle joue un rôle central dans l’histoire des [[mormons]] aux États-Unis. 
+La capitale, [[Salt Lake City]], a été fondée en 1847 par un groupe de pionniers mormons dirigé par [[Brigham Young]], et elle joue un rôle central dans l’histoire des mormons aux États-Unis. 
 
 Un fait étonnant et peu connu est que l’Utah abrite le [[Great Salt Lake]], le plus grand lac salé de l’hémisphère occidental, dont la superficie a atteint environ 8 547 kilomètres carrés à son pic en 1966.
 

@@ -27,11 +27,11 @@ culture_g_justification: "Saint très identifiable grâce à sa légende et à s
 
 ###### Questions
 
-Quel saint, connu pour avoir porté [[l'Enfant Jésus]] sur ses épaules à travers une rivière, est souvent invoqué par les voyageurs pour leur protection ?
+Quel saint, connu pour avoir porté l'[[Enfant Jésus]] sur ses épaules à travers une rivière, est souvent invoqué par les voyageurs pour leur protection ?
 
-Quel saint, fêté le 25 juillet, est connu sous le nom de [[Christophorus]] dans les [[églises orthodoxes]] et a été retiré du calendrier liturgique en 1969 en raison du manque de preuves historiques de son existence ?
+Quel saint, fêté le 25 juillet, est connu sous le nom de [[Christophorus]] dans les églises orthodoxes et a été retiré du calendrier liturgique en 1969 en raison du manque de preuves historiques de son existence ?
 
-Quel saint, souvent représenté avec une massue dans l'iconographie chrétienne, a été l'un des [[quatorze saints auxiliaires]] invoqués pour leur protection spéciale contre les maladies soudaines et imprévues ?
+Quel saint, souvent représenté avec une massue dans l'iconographie chrétienne, a été l'un des quatorze saints auxiliaires invoqués pour leur protection spéciale contre les maladies soudaines et imprévues ?
 
 ###### Description
 

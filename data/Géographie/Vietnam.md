@@ -39,7 +39,7 @@ Quel pays d'[[Asie du Sud-Est]] a une frontière commune avec [[Chine]], [[Laos]
 
 ###### Description
 
-[[Le Vietnam]], situé en Asie du Sud-Est, est bordé par la mer de Chine méridionale et partage ses frontières avec [[la Chine]], le [[Laos]] et le [[Cambodge]].  
+[[Le Vietnam]], situé en Asie du Sud-Est, est bordé par la mer de Chine méridionale et partage ses frontières avec la [[Chine]], le [[Laos]] et le [[Cambodge]].  
   
 Sa capitale est [[Hanoï]], mais la plus grande ville du pays est [[Hô Chi Minh-Ville]], autrefois appelée [[Saïgon]], qui a été renommée ainsi en 1976 après la réunification du Vietnam.  
 

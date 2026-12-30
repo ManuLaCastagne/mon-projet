@@ -26,7 +26,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel texte législatif promulgué en [[1539]] sous le règne de [[François Ier]] impose l'utilisation exclusive du [[français]] pour tous les actes officiels et administratifs dans le royaume de France ?
+Quel texte législatif promulgué en [[1539]] sous le règne de [[François Ier]] impose l'utilisation exclusive du français pour tous les actes officiels et administratifs dans le royaume de France ?
 
 Quel texte de 1539 oblige les curés à tenir des registres des baptêmes ?
 

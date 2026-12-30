@@ -7,5 +7,5 @@ culture_g_justification: "Famille de pâtisseries salées très répandue dans l
 ---
 ###### Questions 
 
-Nom donné au beignet turc au [[fromage]] de [[brebis servi]] en amuse-gueule ?
+Nom donné au beignet turc au [[fromage]] de brebis servi en amuse-gueule ?
 

@@ -22,9 +22,9 @@ indice_6:
 
 Quel est le terme utilisé en [[viticulture]] pour désigner un cep ayant plusieurs tiges issues d'un même pied-mère ?
 
-Dans le domaine de la [[botanique]], quel mot désigne le fait qu'une plante se reproduit par greffes plutôt que par semis ?
+Dans le domaine de la botanique, quel mot désigne le fait qu'une plante se reproduit par greffes plutôt que par semis ?
 
-Quel est le nom technique dans le jargon viticole pour une structure de vigne liée à la [[reproduction végétative]] ?
+Quel est le nom technique dans le jargon viticole pour une structure de vigne liée à la reproduction végétative ?
 
 ###### Description
 

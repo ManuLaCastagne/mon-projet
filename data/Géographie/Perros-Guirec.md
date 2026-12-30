@@ -37,7 +37,7 @@ Dans quelle station balnéaire des Côtes-d'Armor se trouvent les plages de Tres
 
 Quelle ville bretonne a pour emblème le macareux, dont la plus grande colonie de France niche dans l'archipel voisin des [[Sept-Îles (Côtes-d'Armor)|Sept-Îles]] ?
 
-Quelle commune de la [[côte de granit rose]], où se dresse le [[phare de Ploumanac'h]], fut la première de Bretagne dotée d'une route en corniche ?
+Quelle commune de la côte de granit rose, où se dresse le [[phare de Ploumanac'h]], fut la première de Bretagne dotée d'une route en corniche ?
 ###### Description
 
 Perros-Guirec, charmante station balnéaire située en [[Bretagne]], fait partie intégrante de la célèbre Côte de Granit Rose, reconnue pour ses formations rocheuses spectaculaires et ses plages idylliques. 

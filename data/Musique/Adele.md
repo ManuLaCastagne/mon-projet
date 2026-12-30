@@ -33,7 +33,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Quel artiste a remporté l'[[Oscar]] de la [[meilleure chanson originale]] en 2013 pour [[Skyfall]] ?
+Quel artiste a remporté l'[[Oscar]] de la meilleure chanson originale en 2013 pour [[Skyfall]] ?
 
 Qui est la chanteuse britannique qui a sorti l'album intitulé [[21]] en 2011, devenant l'un des albums les plus vendus de tous les temps ? <!-- score: 4 -->
 

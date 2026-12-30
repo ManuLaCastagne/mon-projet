@@ -24,4 +24,4 @@ Quel minéral est aussi appelé [[mica]] commun ?
 
 ###### Description
 
-Le muscovite est un minéral de [[silicate]].
+Le muscovite est un minéral de silicate.

@@ -26,7 +26,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quelle période de l'histoire de France commence en [[1814]] et marque la tentative de rétablissement de la [[monarchie]] après la chute de [[Napoléon Bonaparte]]?
+Quelle période de l'histoire de France commence en [[1814]] et marque la tentative de rétablissement de la monarchie après la chute de [[Napoléon Bonaparte]]?
 
 Comment appelle-t-on en [[Angleterre]] la période débutant en [[1660]] qui a vu le retour de [[Charles II Stuart]] sur le trône après le régime du [[Commonwealth d'Angleterre]]? <!-- score: 4 -->
 

@@ -35,7 +35,7 @@ revue_claude: 2026-12-04
 
 Quel État américain abrite le [[Gateway Arch]], une icône architectural de 192 mètres de haut située dans la ville de [[Saint-Louis]] ?
 
-Dans quel État américain a eu lieu la bataille de [[Wilson's Creek]] le [[10 août 1861]], l'une des premières batailles majeures de la [[Guerre de Sécession]] ?
+Dans quel État américain a eu lieu la bataille de [[Wilson's Creek]] le 10 août [[1861]], l'une des premières batailles majeures de la [[Guerre de Sécession]] ?
 
 ###### Description
 
@@ -43,6 +43,6 @@ Dans quel État américain a eu lieu la bataille de [[Wilson's Creek]] le [[10 a
 
 La capitale du Missouri est [[Jefferson City]], cependant, c'est la ville de [[Kansas City]] qui est la plus peuplée, célèbre pour son barbecue et sa scène musicale jazz.
 
-Un fait étonnant est que le Missouri abrite le plus grand réseau de grottes des États-Unis, surnommé la "[[terre des grottes]]", avec plus de 7,500 structures naturelles répertoriées.
+Un fait étonnant est que le Missouri abrite le plus grand réseau de grottes des États-Unis, surnommé la "terre des grottes", avec plus de 7,500 structures naturelles répertoriées.
 
-Depuis 1904, année où il a accueilli l'Exposition universelle à [[Géographie/Saint-Louis]], le Missouri est également connu pour avoir introduit pour la première fois les [[Jeux Olympiques d'été]] sur le sol américain [[Saint-Louis 1904]], marquant une étape majeure dans l'histoire sportive du pays.
+Depuis 1904, année où il a accueilli l'Exposition universelle à [[Saint-Louis]], le Missouri est également connu pour avoir introduit pour la première fois les [[Jeux Olympiques d'été]] sur le sol américain [[Saint-Louis 1904]], marquant une étape majeure dans l'histoire sportive du pays.

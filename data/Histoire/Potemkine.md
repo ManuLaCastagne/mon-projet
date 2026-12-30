@@ -48,11 +48,11 @@ Quel fut le nom du ministre favori de l'[[Impératrice Catherine II]], devenu l�
 
 Grigori Aleksandrovitch Potemkine, né le 11 octobre 1739 à Tchijovo, près de [[Smolensk]], et mort le 16 octobre 1791 en [[Principauté de Moldavie|Moldavie]], est un militaire et homme d'État russe, amant puis favori de l'impératrice [[Catherine II]]. 
 
-Président du conseil militaire de 1774 à 1791, il colonise la [[steppe pontique]] du sud de l'Ukraine et fonde les villes de [[Kherson]], de [[Mykolaïv|Nikolaïev]], de [[Sébastopol]] et d'Iekaterinoslav ; en 1787, Catherine II le fait prince de [[Tauride]]. 
+Président du conseil militaire de 1774 à 1791, il colonise la steppe pontique du sud de l'Ukraine et fonde les villes de [[Kherson]], de [[Mykolaïv|Nikolaïev]], de [[Sébastopol]] et d'Iekaterinoslav ; en 1787, Catherine II le fait prince de [[Tauride]]. 
 
 L'expression « [[village Potemkine]] », qui l'accuse d'avoir fait bâtir de faux villages pour plaire à sa souveraine, vient d'un pamphlet du diplomate saxon Georg von Helbig ; Potemkine reconnaissait avoir fait fleurir les villages visités, mais niait ces décors. 
 
-Sergent-major de la garde à cheval, il participe au coup d'État de 1762 qui porte [[Catherine II]] au pouvoir ; il devient son favori après la [[guerre russo-turque de 1768-1774]] et reste le personnage le plus influent de Russie pendant dix-sept ans. Son nom a été donné au [[Potemkine (cuirassé)|cuirassé Potemkine]].
+Sergent-major de la garde à cheval, il participe au coup d'État de 1762 qui porte [[Catherine II]] au pouvoir ; il devient son favori après la guerre russo-turque de [[1768]]-1774 et reste le personnage le plus influent de Russie pendant dix-sept ans. Son nom a été donné au [[Potemkine (cuirassé)|cuirassé Potemkine]].
 
 ###### Archives description
 

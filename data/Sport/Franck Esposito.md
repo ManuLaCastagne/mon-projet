@@ -36,7 +36,7 @@ revue_claude: 2026-12-27
 
 Quel nageur, spécialiste du [[papillon]], a détenu le record d'[[Europe]] du 200 mètres en [[1997]]?
 
-Quelle personnalité du [[sport français]] détient le plus grand nombre de titres de champion de [[France]] au [[200 mètres papillon]]?
+Quelle personnalité du sport français détient le plus grand nombre de titres de champion de [[France]] au [[200 mètres papillon]]?
 
 Qui a remporté la médaille de bronze au [[200 mètres papillon]] aux [[Jeux Olympiques de Barcelone]] en [[1992]]?
 

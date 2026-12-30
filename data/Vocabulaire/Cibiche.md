@@ -22,9 +22,9 @@ indice_6 :
 
 Quel mot argotique du [[Québec]] désigne une cigarette ?  
 
-Dans le langage familier, comment appelle-t-on communément une [[cigarette]] au [[Québec]] ?  
+Dans le langage familier, comment appelle-t-on communément une cigarette au [[Québec]] ?  
 
-Comment surnomme-t-on une [[clope]] dans le jargon québécois ?
+Comment surnomme-t-on une clope dans le jargon québécois ?
 
 ###### Description
 

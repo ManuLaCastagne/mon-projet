@@ -25,9 +25,9 @@ revue_claude: 2026-12-27
 
 Quel lévrier anglais de taille moyenne est issu de croisements entre greyhounds et terriers ?
 
-Quel animal, souvent utilisé dans les courses de vitesse sur courte distance grâce à ses incroyables capacités de sprint, a été surnommé le "[[cheval de course du pauvre]]" dans l'[[Angleterre victorienne]] ?
+Quel animal, souvent utilisé dans les courses de vitesse sur courte distance grâce à ses incroyables capacités de sprint, a été surnommé le "cheval de course du pauvre" dans l'[[Angleterre victorienne]] ?
 
-Quel type de chien, apprécié des classes ouvrières britanniques du [[19ème siècle]] pour sa capacité à capturer les [[lapins]] et les [[lièvres]], est particulièrement reconnu pour son pelage fin et sa morphologie aérodynamique ?
+Quel type de chien, apprécié des classes ouvrières britanniques du [[19ème siècle]] pour sa capacité à capturer les lapins et les lièvres, est particulièrement reconnu pour son pelage fin et sa morphologie aérodynamique ?
 
 ###### Description
 

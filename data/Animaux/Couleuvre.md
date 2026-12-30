@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel [[colubridé]] aime se chauffer au soleil, mesure parfois 2 m, est un serpent à écailles lisses et pupilles rondes à la différence de la [[vipère]] ?
+Quel colubridé aime se chauffer au soleil, mesure parfois 2 m, est un serpent à écailles lisses et pupilles rondes à la différence de la vipère ?
 
 ###### Description
 

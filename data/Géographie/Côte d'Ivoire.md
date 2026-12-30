@@ -37,7 +37,7 @@ Quel pays africain abrite la basilique [[Notre-Dame de la paix|Notre-Dame de la 
 
 Dans quel pays se trouve le [[parc national de Taï]], inscrit au patrimoine mondial en 1982 ?
 
-Quel pays est le premier producteur mondial de [[cacao]] ?
+Quel pays est le premier producteur mondial de cacao ?
 
 ###### Description
 

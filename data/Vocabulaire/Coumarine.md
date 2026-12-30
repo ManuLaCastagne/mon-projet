@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel composé chimique, souvent utilisé en parfumerie pour son odeur douce et vanillée, est présent dans le [[tonka]] et la [[lavande]] ?
+Quel composé chimique, souvent utilisé en parfumerie pour son odeur douce et vanillée, est présent dans le tonka et la [[lavande]] ?
 
 Quel élément chimique découvert par [[A. Vogel]] et [[F.G. Woehler]] en 1820 est également utilisé pour donner une saveur particulière à certains aliments et boissons, malgré des régulations strictes à son encontre ?
 

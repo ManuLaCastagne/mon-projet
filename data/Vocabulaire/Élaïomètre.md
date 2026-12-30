@@ -22,7 +22,7 @@ indice_6 :
 
 Quel est l'instrument utilisé pour mesurer la teneur en huile d'une substance dans l'industrie alimentaire et chimique?
 
-Quel outil est parfois utilisé dans l'analyse de la composition des olives lors de la production d'[[huile d'olive]]?
+Quel outil est parfois utilisé dans l'analyse de la composition des olives lors de la production d'huile d'olive?
 
 Quel appareil permet de tester la qualité d'une huile en déterminant sa pureté et sa densité?
 

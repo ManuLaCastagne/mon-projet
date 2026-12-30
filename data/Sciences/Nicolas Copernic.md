@@ -42,7 +42,7 @@ Quel chanoine polonais donna en 1500 à [[Rome]] une conférence sur l'astronomi
 
 [[Nicolas Copernic]], né le 19 février 1473 à [[Toruń]], alors en [[Prusse royale]] (aujourd'hui en [[Pologne]]), est célèbre pour sa théorie héliocentrique révolutionnaire qui a défié le géocentrisme alors dominant. 
 
-Ce savant a passé la majeure partie de sa vie en tant que chanoine dans [[la Cathédrale de Frauenburg]], où il a mené ses observations et finalement publié "De revolutionibus orbium coelestium" en 1543, année de sa mort.
+Ce savant a passé la majeure partie de sa vie en tant que chanoine dans la [[Cathédrale de Frauenburg]], où il a mené ses observations et finalement publié "De revolutionibus orbium coelestium" en 1543, année de sa mort.
 
 Un fait étonnant sur [[Nicolas Copernic]] est qu'il a été formé à la médecine et a même servi comme médecin personnel pour son oncle, l'évêque [[Lucas Watzenrode]].
 

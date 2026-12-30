@@ -24,11 +24,11 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom qui désigne une école de chant rattachée à une [[cathédrale]] ou une [[collégiale]] pour la formation des jeunes chanteurs de chœurs ?  
+Quel est le nom qui désigne une école de chant rattachée à une cathédrale ou une collégiale pour la formation des jeunes chanteurs de chœurs ?  
   
-Quel mot désigne historiquement l'ensemble des chanteurs et musiciens attachés au service liturgique d'une église, formant une partie importante de la musique [[sacrée]] au Moyen Âge ?  
+Quel mot désigne historiquement l'ensemble des chanteurs et musiciens attachés au service liturgique d'une église, formant une partie importante de la musique sacrée au Moyen Âge ?  
   
-Comment appelle-t-on l'institution où des jeunes garçons apprenaient autrefois la musique vocale et instrumentale pour animer les offices religieux dans l'[[église]] ? <!-- score: 3 -->
+Comment appelle-t-on l'institution où des jeunes garçons apprenaient autrefois la musique vocale et instrumentale pour animer les offices religieux dans l'église ? <!-- score: 3 -->
 
 ###### Description
 

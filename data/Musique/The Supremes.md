@@ -31,7 +31,7 @@ Quel célèbre groupe féminin fondé en 1959 à Détroit a popularisé la chans
 
 Dans les années 60, quel groupe vocal [[Diana Ross]] a-t-elle formé avec notamment Mary Wilson, disparue en février 2021 ?
 
-Quel [[groupe féminin]] a interprété "Baby Love" ?
+Quel groupe féminin a interprété "Baby Love" ?
 ###### Description
 
 [[The Supremes]], formé en 1959 à [[Détroit]], est l'un des groupes les plus emblématiques de l'âge d'or de [[Motown Records]]. 

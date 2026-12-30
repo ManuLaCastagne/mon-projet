@@ -22,7 +22,7 @@ culture_g_justification: "L’émeu est connu notamment grâce à la guerre des 
 
 Quel animal a remporté la [[Grande Course aux Oiseaux]] de [[Paris]] contre un cheval en 1932?
 
-Quel animal a été reconnu avion non homologué par l'[[armée australienne]] pendant une guerre en 1932 ?
+Quel animal a été reconnu avion non homologué par l'armée australienne pendant une guerre en 1932 ?
 
 Quel animal est incapable de voler malgré ses ailes et constitue une menace pour les récoltes australiennes depuis les années 1930 ?
 

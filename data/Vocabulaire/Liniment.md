@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel produit dermatologique traditionnel est couramment utilisé pour les soins des bébés, notamment pour prévenir les rougeurs d'[[érythème]] fessier ? <!-- score: 4 -->
+Quel produit dermatologique traditionnel est couramment utilisé pour les soins des bébés, notamment pour prévenir les rougeurs d'érythème fessier ? <!-- score: 4 -->
 
 ###### Description
 

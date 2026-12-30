@@ -29,7 +29,7 @@ culture_g_justification: "Organisation essentielle pour comprendre la Résistanc
 
 Dans quel groupe créé en [[1943]] en France durant la [[Seconde Guerre mondiale]] se sont engagés de nombreux résistants français pour lutter contre l'occupation nazie ?
 
-Quel était le nom des forces combattantes intérieures constituées en [[juin 1944]] sous le [[Conseil national de la Résistance]] pour unifier la Résistance en France ?
+Quel était le nom des forces combattantes intérieures constituées en juin [[1944]] sous le [[Conseil national de la Résistance]] pour unifier la Résistance en France ?
 
 Avec quel sigle était désignée l'organisation paramilitaire née à la suite de l'appel du [[18 juin]] et officialisée par [[Jean Moulin]] pour la libération de la France ?
 

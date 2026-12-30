@@ -5,5 +5,5 @@ culture_g_justification: "Découpe de viande et terme de boucherie trop spécial
 
 ###### Questions 
 
-Quelle partie antérieure de la longe de porc, donnant une viande grasse, est également appelée "[[épinaie]]" ?
+Quelle partie antérieure de la longe de porc, donnant une viande grasse, est également appelée "épinaie" ?
 

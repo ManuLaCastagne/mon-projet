@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom de la plante vénéneuse de la famille des [[Apiacées]], souvent confondue avec le [[persil]] et donc appelée [[faux persil]] ? <!-- score: 5 -->
+Quel est le nom de la plante vénéneuse de la famille des [[Apiacées]], souvent confondue avec le persil et donc appelée faux persil ? <!-- score: 5 -->
 ###### Description
 
 Le terme "Aethuse" renvoie principalement à [[Aethusa cynapium]], une plante herbacée de la famille des Apiacées, connue sous le nom vernaculaire de "petite ciguë". 
@@ -30,4 +30,4 @@ Dans le monde botanique, [[Carl von Linné]], le célèbre naturaliste suédois,
 
 Cette plante est souvent confondue avec d'autres plantes comestibles comme le persil, et elle peut causer des intoxications sévères si elle est ingérée, ce qui en fait un sujet d'étude pour les spécialistes de la flore toxique, tels que [[Pierre-Joseph Buc'hoz]], un médecin et botaniste du XVIIIe siècle qui s'est intéressé aux plantes vénéneuses. 
 
-Dans l'histoire de la phytothérapie, l'[[homéopathie]], développée par [[Samuel Hahnemann]], a parfois utilisé des dilutions d’Aethusa cynapium, soulignant l'intérêt persistant pour cette plante malgré ses dangers.
+Dans l'histoire de la phytothérapie, l'homéopathie, développée par [[Samuel Hahnemann]], a parfois utilisé des dilutions d’Aethusa cynapium, soulignant l'intérêt persistant pour cette plante malgré ses dangers.

@@ -45,4 +45,4 @@ Elle abrite des îles riches en histoire, notamment l'[[île de Délos]], qui es
 
 Un fait étonnant concernant cette mer est qu'en 1900, des pêcheurs d'éponges ont découvert le mécanisme d'[[Anticythère]], un ancien dispositif d'astronomie, sur l'épave d'un navire au large des côtes de l'île d'[[Anticythère]], et ce mécanisme est souvent décrit comme l'un des premiers "ordinateurs" analogiques du monde.  
 
-De plus, le record de la plus profonde plongée sous-marine sans assistance en mer Égée fut réalisé en 2007 par l'[[apnéiste]] français [[Guillaume Néry]], atteignant une profondeur impressionnante de 113 mètres, ce qui en fait l'un des exploits remarquables de l'histoire de la plongée en apnée.
+De plus, le record de la plus profonde plongée sous-marine sans assistance en mer Égée fut réalisé en 2007 par l'apnéiste français [[Guillaume Néry]], atteignant une profondeur impressionnante de 113 mètres, ce qui en fait l'un des exploits remarquables de l'histoire de la plongée en apnée.

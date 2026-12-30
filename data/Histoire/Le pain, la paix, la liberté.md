@@ -30,7 +30,7 @@ revue_claude: 2026-12-25
 
 ###### Description
 
-[[Le pain, la paix, la liberté]] est un slogan emblématique de la [[Révolution russe]] de [[1917]], utilisé par les [[bolcheviks]] pour rallier un large soutien populaire en promettant des réformes radicales. 
+[[Le pain, la paix, la liberté]] est un slogan emblématique de la [[Révolution russe]] de [[1917]], utilisé par les bolcheviks pour rallier un large soutien populaire en promettant des réformes radicales. 
 
 Il symbolisait la fin de la famine par l'accès alimentaire, l'aspiration à la paix après les souffrances de la [[Première Guerre mondiale]], et la promesse de droits et de libertés accrues pour le peuple russe. 
 

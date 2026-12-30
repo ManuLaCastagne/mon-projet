@@ -32,9 +32,9 @@ revue_claude: 2026-12-10
 
 ###### Questions
 
-Quel écrivain et poète a publié en 1924 le [[Manifeste du surréalisme]], posant les fondements théoriques du mouvement [[surréaliste]] ?
+Quel écrivain et poète a publié en 1924 le [[Manifeste du surréalisme]], posant les fondements théoriques du mouvement surréaliste ?
 
-Quel artiste, né en 1896, est considéré comme le fondateur du mouvement [[surréaliste]] et a écrit le roman [[Nadja]] en 1928 ?
+Quel artiste, né en 1896, est considéré comme le fondateur du mouvement surréaliste et a écrit le roman [[Nadja]] en 1928 ?
 
 Quel écrivain organise en 1938 la première Exposition internationale du surréalisme à Paris ?
 

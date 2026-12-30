@@ -47,4 +47,4 @@ Sa ville principale, [[Lons-le-Saunier]], est non seulement célèbre pour sa so
 
 Un fait étonnant peu connu est que le [[Lac de Chalain]], situé dans cette région, a été le site de découverte de villages néolithiques submergés, datant d'environ [[4000 av. J.-C.]], ce qui en fait l'un des plus importants vestiges préhistoriques de l'Europe occidentale. 
 
-Le [[Jura]] est également célèbre pour la [[vache montbéliarde]], dont le lait est utilisé dans la fabrication du [[comté]], un fromage d'appellation d'origine contrôlée depuis 1958.
+Le [[Jura]] est également célèbre pour la vache montbéliarde, dont le lait est utilisé dans la fabrication du comté, un fromage d'appellation d'origine contrôlée depuis 1958.

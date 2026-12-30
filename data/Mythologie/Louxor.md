@@ -43,4 +43,4 @@ Ce site archéologique impressionnant est constitué de temples, de chapelles et
 
 Un fait étonnant à connaître est que le [[Temple de Louxor]] est aligné avec le [[Temple de Karnak]] selon un axe qui est parfaitement rectiligne sur une distance de près de trois kilomètres, un exploit architectural remarquable pour l'époque. 
 
-En 1989, une découverte surprenante fut faite lorsque des archéologues mirent au jour un grand nombre de statues enfouies sous l'[[allée des sphinx]] reliant les deux temples, qui avaient été soigneusement enterrées par les prêtres de l'époque pour les protéger.
+En 1989, une découverte surprenante fut faite lorsque des archéologues mirent au jour un grand nombre de statues enfouies sous l'allée des sphinx reliant les deux temples, qui avaient été soigneusement enterrées par les prêtres de l'époque pour les protéger.

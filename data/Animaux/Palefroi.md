@@ -25,7 +25,7 @@ revue_claude: 2026-12-27
 
 Comment appelait-on au Moyen Âge le cheval de parade et de voyage des nobles, par opposition au destrier de combat ?
 
-Quel type de cheval, mentionné dans des textes médiévaux du [[XIIIe siècle]], était réputé pour son élégance et était souvent utilisé par les [[nobles]] pour les parades et les déplacements ?
+Quel type de cheval, mentionné dans des textes médiévaux du [[XIIIe siècle]], était réputé pour son élégance et était souvent utilisé par les nobles pour les parades et les déplacements ?
 
 ###### Description
 

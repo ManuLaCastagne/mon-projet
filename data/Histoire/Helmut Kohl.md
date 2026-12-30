@@ -35,7 +35,7 @@ revue_claude: 2026-12-24
 
 Quel [[chancelier]] allemand a supervisé la [[Réunification allemande]] en [[1990]] ?
 
-Quel dirigeant politique a été élu président du parti de [[l'Union chrétienne-démocrate d'Allemagne]] ([[CDU]]) en [[1973]] et est resté en fonction pendant 25 ans ?
+Quel dirigeant politique a été élu président du parti de l'[[Union chrétienne-démocrate d'Allemagne]] ([[CDU]]) en [[1973]] et est resté en fonction pendant 25 ans ?
 
 Qui était le [[chancelier]] de [[RFA]] le plus longtemps en fonction, de [[1982]] à [[1998]] ?
 

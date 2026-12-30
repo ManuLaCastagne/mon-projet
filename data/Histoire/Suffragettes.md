@@ -38,6 +38,6 @@ Quel surnom désigne les membres de la Women's Social and Political Union, cré�
 
 Les [[Suffragettes]] étaient un mouvement militant en faveur du droit de vote des femmes, principalement actif au Royaume-Uni à partir de la fin du XIXe siècle. Dirigé par des figures emblématiques telles que [[Emmeline Pankhurst]], fondatrice de la [[Women's Social and Political Union (WSPU)]] en 1903, ce mouvement a employé des tactiques radicales, y compris des manifestations et des actes de désobéissance civile.
 
-En 1913, [[Emily Davison]], une fervente militante, a choqué le public en se jetant délibérément sous le cheval du roi [[George V]] lors du [[Sport/Derby d'Epsom]], acte qui a mené à sa mort et galvanisé le mouvement suffragiste. Les [[Suffragettes]] ont joué un rôle crucial dans l'obtention du droit de vote pour les femmes de plus de 30 ans au Royaume-Uni en 1918, une étape déterminante vers l'égalité des sexes.
+En 1913, [[Emily Davison]], une fervente militante, a choqué le public en se jetant délibérément sous le cheval du roi [[George V]] lors du [[Derby d'Epsom]], acte qui a mené à sa mort et galvanisé le mouvement suffragiste. Les [[Suffragettes]] ont joué un rôle crucial dans l'obtention du droit de vote pour les femmes de plus de 30 ans au Royaume-Uni en 1918, une étape déterminante vers l'égalité des sexes.
 
 Un fait peu connu est que certaines militantes ont utilisé le code Morse pour communiquer discrètement pendant leur détention en prison, exploitant la plomberie pour transmettre des messages à travers les cellules.

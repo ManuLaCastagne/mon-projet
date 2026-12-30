@@ -32,6 +32,6 @@ Le mot "microbus" désigne un véhicule conçu pour transporter un petit nombre 
 
 Le microbus trouve ses origines dans les années 1950, avec des modèles emblématiques comme le [[Volkswagen Kombi]], qui est devenu un symbole de la culture hippie et nomade dans les années 60. 
 
-Dans certains pays, des microbus sont utilisés pour des services de transport en commun informels, comme les [[collectivos]] en [[Amérique latine]], permettant de relier des zones difficiles d'accès par les transports traditionnels. 
+Dans certains pays, des microbus sont utilisés pour des services de transport en commun informels, comme les collectivos en [[Amérique latine]], permettant de relier des zones difficiles d'accès par les transports traditionnels. 
 
 Avec l'émergence des questions environnementales, des versions électriques de microbus, telles que l'[[ID.Buzz]] conçu par [[Volkswagen]], sont en développement pour offrir des solutions de transport plus durables.

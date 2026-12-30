@@ -21,7 +21,7 @@ culture_g_justification: "Poisson proche de la bonite et du thon, intéressant e
 
 ###### Questions
 
-Quel poisson migrateur, voisin du thon, apprécié pour sa chair est parfois confondu avec le [[thazard]] ?
+Quel poisson migrateur, voisin du thon, apprécié pour sa chair est parfois confondu avec le thazard ?
 
 Quel terme désigne un poisson proche du thon et un serpent de mer venimeux de grande taille ?
 

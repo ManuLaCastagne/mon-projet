@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Dans la [[mythologie grecque]], quelle déesse, représentée souvent avec des gerbes de blé, est associée à l'[[automne]] et à la moisson, et est la mère de [[Perséphone]] ?
+Dans la [[mythologie grecque]], quelle déesse, représentée souvent avec des gerbes de blé, est associée à l'automne et à la moisson, et est la mère de [[Perséphone]] ?
 ###### Description
 
 [[Déméter]] est une déesse de l'[[Olympien|Olympe]], connue dans la [[mythologie grecque]] comme la déesse de l'agriculture, des moissons et de la fertilité. 

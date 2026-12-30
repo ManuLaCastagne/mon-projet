@@ -36,7 +36,7 @@ Quel feuilleton américain d'ABC, centré sur la famille Carrington de Denver, s
 
 ###### Description
 
-[[Dynasty]] est une série télévisée dramatique américaine qui a été diffusée sur [[ABC]] du [[12 janvier 1981]] au [[11 mai 1989]]. 
+[[Dynasty]] est une série télévisée dramatique américaine qui a été diffusée sur [[ABC]] du 12 janvier [[1981]] au 11 mai [[1989]]. 
 
 Créée par [[Richard]] et [[Esther Shapiro]], elle suit les intrigues et rivalités au sein de la riche famille [[Carrington]] à [[Denver]], au [[Colorado]]. 
 

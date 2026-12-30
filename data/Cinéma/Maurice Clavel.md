@@ -47,7 +47,7 @@ Quel écrivain a coadapté et codialogué « [[Les Mariés de l'an II]] » (1971
 
 [[Maurice Clavel]] était un homme de lettres et de médias français, né le 10 novembre 1920 à [[Frontignan]] et mort le 23 avril 1979 à [[Asquins]]. 
 
-En tant que critique de cinéma, il a souvent partagé ses réflexions sur l'industrie cinématographique au sein de l'émission [[Littérature/Le Masque et la Plume]], diffusée sur [[France Inter]]. 
+En tant que critique de cinéma, il a souvent partagé ses réflexions sur l'industrie cinématographique au sein de l'émission [[Le Masque et la Plume]], diffusée sur [[France Inter]]. 
 
 En 1971, Clavel s'est fait remarquer lors du [[Festival de Cannes]] en quittant la cérémonie en protestation contre la censure, marquant ainsi son engagement pour la liberté d'expression. 
 

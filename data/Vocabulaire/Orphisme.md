@@ -21,7 +21,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel courant artistique, nommé par [[Guillaume Apollinaire]] en 1912 et pratiqué surtout par [[Robert Delaunay]], dérive du [[cubisme]] ?
+Quel courant artistique, nommé par [[Guillaume Apollinaire]] en 1912 et pratiqué surtout par [[Robert Delaunay]], dérive du cubisme ?
 
 Quel courant religieux grec, lié à [[Orphée]], croit à la transmigration des âmes et se soucie de leur purification après la mort ?
 

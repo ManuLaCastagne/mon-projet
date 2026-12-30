@@ -33,7 +33,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle [[tenniswoman]] française a remporté le [[Roland-Garros]] en [[double féminin]] en [[2019]] et [[2020]] ?
+Quelle tenniswoman française a remporté le [[Roland-Garros]] en double féminin en [[2019]] et [[2020]] ?
 
 Qui a joué un rôle clé dans la victoire de l'équipe française de [[Fed Cup]] en [[2019]] ?
 

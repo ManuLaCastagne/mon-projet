@@ -32,7 +32,7 @@ Quel groupe amérindien a mené une résistance prolongée contre les colons et 
 
 Quel nom la presse parisienne donnait-elle vers 1900 aux voyous de Belleville, comme ceux de l'affaire de [[Casque d'or]] ?
 
-Quel peuple amérindien du sud-ouest des États-Unis parle des langues de la famille [[athapascanes|athapascane]], comme les [[Navajos]] ?
+Quel peuple amérindien du sud-ouest des États-Unis parle des langues de la famille athapascane, comme les [[Navajos]] ?
 
 ###### Description
 

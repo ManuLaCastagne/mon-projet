@@ -22,7 +22,7 @@ indice_6 :
 
 Quel est le titre du poème écrit par [[Paul-Jean Toulet]] qui fait partie des [[Contrerimes]] ?
 
-Quel terme du [[grec ancien]] désigne une conversation amoureuse ou intime ?
+Quel terme du grec ancien désigne une conversation amoureuse ou intime ?
 
 Quel mot poétique est utilisé pour décrire un échange amoureux et figurait dans les œuvres de la [[Renaissance]] ?
 

@@ -44,6 +44,6 @@ Comment s'appelle la scientifique qui, avant de travailler sur l'[[ADN]], avait 
 
 Peu de gens savent que [[Rosalind Franklin]] a également joué un rôle clé dans l'étude de la structure moléculaire du virus de la mosaïque du tabac, un fait marquant pour son époque.
 
-Elle a obtenu son doctorat en chimie physique à l'âge de 25 ans à [[l'Université de Cambridge]], démontrant ainsi son précoce talent pour les sciences.
+Elle a obtenu son doctorat en chimie physique à l'âge de 25 ans à l'[[Université de Cambridge]], démontrant ainsi son précoce talent pour les sciences.
 
 Malheureusement, [[Rosalind Franklin]] est décédée prématurément d'un cancer de l'ovaire en 1958, avant que son travail sur l'ADN ne reçoive la reconnaissance méritée avec le prix Nobel en 1962, attribué à [[Francis Crick]], [[James Watson]] et [[Maurice Wilkins]].

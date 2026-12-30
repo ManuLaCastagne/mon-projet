@@ -40,6 +40,6 @@ Dans quelle ville des Pyrénées-Atlantiques [[Louis XIV]] réside-t-il en 1660 
 
 Elle fait partie de la province historique du [[Labourd]] et est à proximité immédiate des montagnes des [[Pyrénées]], offrant un contraste saisissant entre la mer et la montagne. 
 
-Un fait étonnant peu connu est que Saint-Jean-de-Luz a été le théâtre du mariage du roi [[Louis XIV]] avec [[Marie-Thérèse d'Autriche]] le 9 juin 1660, un événement qui a scellé une alliance importante entre la France et [[l'Espagne]].
+Un fait étonnant peu connu est que Saint-Jean-de-Luz a été le théâtre du mariage du roi [[Louis XIV]] avec [[Marie-Thérèse d'Autriche]] le 9 juin 1660, un événement qui a scellé une alliance importante entre la France et l'[[Espagne]].
 
 À l'époque, la célèbre église [[Saint-Jean-Baptiste]], où a eu lieu le mariage, a été décorée de splendeur et constitue à ce jour un exemple remarquable du patrimoine religieux de la région.

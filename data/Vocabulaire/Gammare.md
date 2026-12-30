@@ -23,7 +23,7 @@ culture_g_justification: "Petit crustacé écologiquement intéressant, mais peu
 
 Comment appelle-t-on ce petit crustacé utilisé comme nourriture vivante dans les élevages d'animaux aquatiques ?
 
-Quel petit organisme aquatique, qui peut parfois être retrouvé parmi le [[plancton]] ?
+Quel petit organisme aquatique, qui peut parfois être retrouvé parmi le plancton ?
 
 ###### Description
 

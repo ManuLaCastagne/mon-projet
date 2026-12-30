@@ -34,7 +34,7 @@ revue_claude: 2026-12-18
 ![[Carte_Île de Baffin.png]]
 ###### Questions
 
-Quelle est la plus grande [[île]] du [[Canada]], située au nord du [[détroit d'Hudson]] et appartenant au [[territoire du Nunavut]] ?
+Quelle est la plus grande île du [[Canada]], située au nord du [[détroit d'Hudson]] et appartenant au [[territoire du Nunavut]] ?
 
 Sur quelle île arctique se trouve la calotte glaciaire de Barnes, qui renferme la plus ancienne glace du Canada ?
 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-25
 
 Quel ministre de la Guerre sous le règne de [[Louis XIV]] a contribué à la modernisation de l'armée française à la fin du XVIIe siècle, notamment en 1677 ?
 
-Quel personnage historique est connu pour avoir supervisé les dragonnades de 1681, une série de persécutions contre les [[protestants]] en France ?
+Quel personnage historique est connu pour avoir supervisé les dragonnades de 1681, une série de persécutions contre les protestants en France ?
 
 ###### Description
 

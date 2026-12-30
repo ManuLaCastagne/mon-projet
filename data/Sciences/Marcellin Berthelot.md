@@ -40,7 +40,7 @@ Quel pionnier de la chimie a démontré en [[1861]] que les matières grasses so
 
 ###### Description
 
-[[Marcellin Berthelot]], né le [[25 octobre 1827]] à [[Paris]], est une figure emblématique de la chimie et de l'histoire des sciences en France. 
+[[Marcellin Berthelot]], né le 25 octobre [[1827]] à [[Paris]], est une figure emblématique de la chimie et de l'histoire des sciences en France. 
 
 Il est surtout connu pour ses travaux révolutionnaires en synthèse chimique, ayant réussi à synthétiser l'alcool méthylique, le benzène et l'acétylène à partir d'éléments simples, sans recours à des organismes vivants. 
 

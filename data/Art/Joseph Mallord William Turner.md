@@ -35,7 +35,7 @@ Quel célèbre peintre, dont les œuvres sont exposées à la [[Tate Britain]], 
 
 Quel peintre britannique, né vers 1775 à Londres, gagne le surnom de « peintre de la lumière » ?
 
-Quel peintre, dont la technique prolifique a inspiré le mouvement [[impressionniste]], a été élu membre de la [[Royal Academy]] à l'âge de [[26 ans]] en 1802 ?
+Quel peintre, dont la technique prolifique a inspiré le mouvement impressionniste, a été élu membre de la [[Royal Academy]] à l'âge de 26 ans en 1802 ?
 
 ###### Description
 

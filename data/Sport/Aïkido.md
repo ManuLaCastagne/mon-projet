@@ -31,7 +31,7 @@ Dans quel art martial d'origine japonaise, fondé par [[Morihei Ueshiba]] en 194
 
 Quel art martial, dont le fondateur s'est inspiré des philosophies du [[Shinto]] et du [[Zen]], encourage la non-violence et l'harmonie, rendant l'entraînement universellement accessible à tout âge ?
 
-Dans quel sport, souvent confondu avec le [[judo]] et le [[karaté]], enseigne-t-on des pratiques de défense précises et pacifiques sans emploi d'armes ?
+Dans quel sport, souvent confondu avec le [[judo]] et le karaté, enseigne-t-on des pratiques de défense précises et pacifiques sans emploi d'armes ?
 
 ###### Description
 

@@ -5,4 +5,4 @@ culture_g_justification: "Ancêtre sauvage des bovins domestiques, utile en hist
 
 ###### Questions
 
-Quel terme issu de l'[[allemand]] désigne un grand boeuf noir dont l'espèce est éteinte ?
+Quel terme issu de l'allemand désigne un grand boeuf noir dont l'espèce est éteinte ?

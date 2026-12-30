@@ -27,7 +27,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle athlète allemande a remporté des médailles olympiques à la fois aux [[Jeux olympiques d'hiver]] de [[Calgary 1988]] en [[patinage de vitesse]] et aux [[Jeux olympiques d'été]] de la même année en [[cyclisme sur piste]] ? 
+Quelle athlète allemande a remporté des médailles olympiques à la fois aux [[Jeux olympiques d'hiver]] de [[Calgary 1988]] en [[patinage de vitesse]] et aux [[Jeux olympiques d'été]] de la même année en cyclisme sur piste ? 
 
 Qui est la première et unique personne à avoir remporté des médailles olympiques aux [[Jeux olympiques d'hiver et d'été]] la même année en 1988 ? 
 

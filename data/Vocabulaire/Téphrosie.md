@@ -28,4 +28,4 @@ La [[Téphrosie]] est un genre de plantes appartenant à la famille des Fabacée
 
 Cette plante tire son nom du grec "tephros", signifiant "cendré", en référence à la couleur de ses feuilles.
 
-Elle est également impliquée dans des études scientifiques pour ses potentiels bienfaits médicinaux, suscitant l'intérêt des chercheurs de divers instituts, notamment à [[l'Université de Californie]].
+Elle est également impliquée dans des études scientifiques pour ses potentiels bienfaits médicinaux, suscitant l'intérêt des chercheurs de divers instituts, notamment à l'[[Université de Californie]].

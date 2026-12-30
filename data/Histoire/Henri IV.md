@@ -31,7 +31,7 @@ Lorsqu'il était bébé, quel roi de France, né à [[Pau]] en 1553 dormait dans
 
 Quel souverain français a été assassiné par [[François Ravaillac]] en [[1610]] ?
 
-Quel roi de France a émis l'[[édit de Nantes]] en [[1598]] pour garantir la liberté religieuse aux [[protestants]] ?
+Quel roi de France a émis l'[[édit de Nantes]] en [[1598]] pour garantir la liberté religieuse aux protestants ?
 
 Qui fut le premier roi de la branche [[Bourbon]] de la dynastie des [[Capétiens]] à accéder au trône en [[1589]] ?
 

@@ -32,9 +32,9 @@ revue_claude: 2026-12-12
 
 ###### Questions
 
-Quel [[gardien de but]] a remporté la [[Coupe du Monde]] de football avec l'[[équipe nationale d'Italie]] en 2006 ? <!-- score: 9 -->
+Quel gardien de but a remporté la [[Coupe du Monde]] de football avec l'[[équipe nationale d'Italie]] en 2006 ? <!-- score: 9 -->
 
-Quel joueur a intégré l'équipe de [[Juventus]] en 2001 pour un montant record pour un [[gardien de but]] à l'époque ?
+Quel joueur a intégré l'équipe de [[Juventus]] en 2001 pour un montant record pour un gardien de but à l'époque ?
 
 Quel gardien de but est élu cinq fois meilleur gardien de l'année par l'IFFHS, un record qu'il partage avec Iker Casillas et Manuel Neuer ?
 

@@ -34,7 +34,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel philosophe romain, connu pour sa contribution au [[stoïcisme]], fut le précepteur de l'empereur [[Néron]] à partir de l'année [[49 ap. J.-C.]] ?
+Quel philosophe romain, connu pour sa contribution au stoïcisme, fut le précepteur de l'empereur [[Néron]] à partir de l'année [[49 ap. J.-C.]] ?
 
 Quel auteur dramatique et philosophe a succombé à un ordre de suicide, donné par [[Néron]], son ancien élève, en [[65 ap. J.-C.]] ?
 

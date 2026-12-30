@@ -33,11 +33,11 @@ culture_g_justification: "Littoral touristique célèbre, mais dont les question
 
 Questions
 
-Quel est le nom de la [[côte méditerranéenne espagnole]] qui a enregistré une transformation fulgurante avec le développement du tourisme à partir des années 1950 ?
+Quel est le nom de la côte méditerranéenne espagnole qui a enregistré une transformation fulgurante avec le développement du tourisme à partir des années 1950 ?
 
 Quelle région de villégiature populaire en [[Andalousie]] a été propulsée sur le devant de la scène internationale grâce à l'ouverture de l'aéroport international de [[Malaga]] en 1965 ?
 
-Comment s'appelle la région espagnole qui a vu l'allongement de son [[front de mer]] avec le développement de marinas comme [[Puerto Banús]] fondée en 1970 ?
+Comment s'appelle la région espagnole qui a vu l'allongement de son front de mer avec le développement de marinas comme [[Puerto Banús]] fondée en 1970 ?
 
 ###### Description
 

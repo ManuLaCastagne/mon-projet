@@ -21,7 +21,7 @@ culture_g_justification: "Terme littéraire et intellectuel utile pour qualifier
 
 ###### Questions
 
-Quel mot utilise-t-on pour qualifier quelqu'un qui se montre réticent ou résistant aux pratiques nouvelles, telle que l'[[intelligence artificielle]] ?
+Quel mot utilise-t-on pour qualifier quelqu'un qui se montre réticent ou résistant aux pratiques nouvelles, telle que l'intelligence artificielle ?
 
 ###### Description
 

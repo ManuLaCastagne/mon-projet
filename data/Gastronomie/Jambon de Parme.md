@@ -8,5 +8,5 @@ revue_claude: 2026-12-27
 ---
 ###### Questions 
 
-Produit italien auquel le village de [[Langhirano]] consacre un festival annuel, je suis fabriqué entre les vallées de [[l'Enza]] et du [[Stirone]]. Produit de charcuterie... <!-- score: 4 -->
+Produit italien auquel le village de [[Langhirano]] consacre un festival annuel, je suis fabriqué entre les vallées de l'[[Enza]] et du [[Stirone]]. Produit de charcuterie... <!-- score: 4 -->
 

@@ -26,15 +26,15 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel [[dieu]] est représenté conduisant un [[char de feu]] à travers le ciel, symbolisant le [[soleil]] dans la [[mythologie grecque]] ?
+Quel dieu est représenté conduisant un char de feu à travers le ciel, symbolisant le soleil dans la [[mythologie grecque]] ?
 
-Qui est le frère de [[Séléné]], la déesse de la [[Lune]], dans la [[mythologie grecque]], connu pour conduire le char du [[soleil]] ?
+Qui est le frère de [[Séléné]], la déesse de la [[Lune]], dans la [[mythologie grecque]], connu pour conduire le char du soleil ?
 
 Quel fils d'[[Hypérion (mythologie)|Hypérion]] et de [[Théia]] était vénéré comme divinité majeure à [[Rhodes]] ?
 
 ###### Description
 
-[[Hélios]], le [[dieu]] grec du [[Soleil]], était souvent représenté conduisant un char tiré par des chevaux flamboyants à travers le ciel, apportant ainsi la lumière du jour à la Terre.
+[[Hélios]], le dieu grec du [[Soleil]], était souvent représenté conduisant un char tiré par des chevaux flamboyants à travers le ciel, apportant ainsi la lumière du jour à la Terre.
 
 Issu de la lignée des [[Titans]], il était le fils d'[[Hypérion]] et de [[Théia]], et possédait la capacité de tout voir depuis sa position élevée, ce qui en faisait un témoin redouté des serments pris par les dieux.
 

@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom de ce [[lichen]] souvent trouvé sur les sols acides et qui joue un rôle important dans l'écosystème en fournissant de la nourriture à certains [[mammifères]] en zones froides ?
+Quel est le nom de ce [[lichen]] souvent trouvé sur les sols acides et qui joue un rôle important dans l'écosystème en fournissant de la nourriture à certains mammifères en zones froides ?
 
 ###### Description
 

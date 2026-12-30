@@ -42,6 +42,6 @@ La [[Côte d'Émeraude]] est une région côtière du nord de la [[Bretagne]], e
 
 Cette partie du littoral est célèbre pour les nuances vert-émeraude de ses eaux, qui révèlent toute leur beauté à l’ombre des falaises sauvages et des plages paisibles. 
 
-Un fait étonnant concernant la [[Côte d'Émeraude]] est la construction du barrage de [[la Rance]] en 1966, le premier au monde à utiliser l'énergie marémotrice, exploitant ainsi les puissantes marées pour produire de l'électricité. 
+Un fait étonnant concernant la [[Côte d'Émeraude]] est la construction du barrage de la [[Rance]] en 1966, le premier au monde à utiliser l'énergie marémotrice, exploitant ainsi les puissantes marées pour produire de l'électricité. 
 
 Le site touristique de [[Saint-Malo]], avec ses remparts historiques datant du XIIe siècle, attire chaque année des millions de visiteurs fascinés par son patrimoine maritime.

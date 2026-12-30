@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel adjectif est utilisé en médecine pour décrire un phénomène se produisant après l'accouchement chez une femme en période [[post-partum]] ?
 
-Quel est le terme médical qui qualifie des complications pouvant survenir après une [[naissance]] chez la mère, telles que la fièvre ou une infection ?
+Quel est le terme médical qui qualifie des complications pouvant survenir après une naissance chez la mère, telles que la fièvre ou une infection ?
 
 ###### Description
 

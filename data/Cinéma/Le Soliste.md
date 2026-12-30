@@ -39,7 +39,7 @@ Quel film de [[Joe Wright]] reçoit le Grand Prix spécial du Festival du film d
 
 Quel long métrage basé sur une histoire vraie explore la relation entre [[Steve Lopez]] et un musicien vivant dans la rue à [[Los Angeles]]? <!-- score: 4 -->
 
-Dans quelle œuvre cinématographique le personnage incarné par [[Jamie Foxx]] est-il inspiré par la vie de [[Nathaniel Ayers]], un musicien afro-américain souffrant de [[schizophrénie]]?
+Dans quelle œuvre cinématographique le personnage incarné par [[Jamie Foxx]] est-il inspiré par la vie de [[Nathaniel Ayers]], un musicien afro-américain souffrant de schizophrénie?
 
 ###### Description
 

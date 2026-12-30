@@ -22,11 +22,11 @@ culture_g_justification: "Mot de vocabulaire courant mais relativement peu renta
 
 ###### Questions
 
-Quel est le terme utilisé pour désigner l'habitat où sont élevés des [[lapins]] en captivité ?
+Quel est le terme utilisé pour désigner l'habitat où sont élevés des lapins en captivité ?
 
-Comment nomme-t-on une structure dédiée à l'élevage intensif de [[rabbits]], principalement en [[Europe]] depuis le XIXe siècle ?
+Comment nomme-t-on une structure dédiée à l'élevage intensif de rabbits, principalement en [[Europe]] depuis le XIXe siècle ?
 
-Quel est le mot employé pour décrire l'enceinte domestique où sont gardés les [[lapins]] communs depuis leur domestication reconnue à partir du XIVe siècle ?
+Quel est le mot employé pour décrire l'enceinte domestique où sont gardés les lapins communs depuis leur domestication reconnue à partir du XIVe siècle ?
 
 ###### Description
 

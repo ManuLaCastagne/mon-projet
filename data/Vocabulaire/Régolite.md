@@ -21,11 +21,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom du matériau qui recouvre la surface de la [[Lune]] et d'autres corps célestes comme [[Mars]] et certains [[astéroïdes]] ?
+Quel est le nom du matériau qui recouvre la surface de la [[Lune]] et d'autres corps célestes comme [[Mars]] et certains astéroïdes ?
 
 Comment appelle-t-on le sol meuble composé de poussières et de débris qui se forme par l'impact des météorites et l'altération d'origine physique ou chimique sur des surfaces planétaires ?
 
-Quelle est la couche de poussière composée de fragments de minéraux et de verre, créée par l'érosion et l'impact météoritique, que l'on trouve sur [[la Lune]] et d'autres planètes rocheuses ?
+Quelle est la couche de poussière composée de fragments de minéraux et de verre, créée par l'érosion et l'impact météoritique, que l'on trouve sur la [[Lune]] et d'autres planètes rocheuses ?
 
 ###### Description
 

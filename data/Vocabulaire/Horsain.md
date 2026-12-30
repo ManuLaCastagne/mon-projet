@@ -21,11 +21,11 @@ indice_6 :
 
 ###### Questions
 
-Dans le contexte culturel [[normand]], quel terme est utilisé pour désigner une personne qui vient de l'extérieur de la région ?
+Dans le contexte culturel normand, quel terme est utilisé pour désigner une personne qui vient de l'extérieur de la région ?
 
 Quel mot d'origine normande décrit un étranger ou un voyageur qui n'est pas natif de [[Rouen]] ? <!-- score: 1 -->
 
-Dans les [[arts]] et la [[littérature]] française, comment appelle-t-on communément quelqu'un qui n'est pas d'une localité donnée ?
+Dans les arts et la littérature française, comment appelle-t-on communément quelqu'un qui n'est pas d'une localité donnée ?
 
 ###### Description
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel [[pilote canadien]] a remporté le [[Championnat du monde de Formule 1]] en [[1997]] ?
+Quel pilote canadien a remporté le [[Championnat du monde de Formule 1]] en [[1997]] ?
 
 Quel pilote canadien, fils d'un pilote de [[Formule 1]] mort en 1982, a remporté les [[500 miles d'Indianapolis]] en 1995 ?
 

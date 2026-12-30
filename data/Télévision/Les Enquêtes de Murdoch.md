@@ -45,4 +45,4 @@ L'histoire suit le détective [[William Murdoch]], joué par [[Yannick Bisson]],
 
 Un fait étonnant peu connu est que la série a intégré de nombreux personnages historiques réels dans ses intrigues, tels qu'[[Arthur Conan Doyle]] et [[Nikola Tesla]], et même un épisode où [[Harry Houdini]] apparaît. 
 
-En [[2021]], "Les Enquêtes de Murdoch" a atteint sa [[quinzième saison]], ce qui en fait l'une des séries télévisées les plus longues et les plus appréciées du divertissement canadien.
+En [[2021]], "Les Enquêtes de Murdoch" a atteint sa quinzième saison, ce qui en fait l'une des séries télévisées les plus longues et les plus appréciées du divertissement canadien.

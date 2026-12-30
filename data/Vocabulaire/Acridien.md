@@ -25,7 +25,7 @@ Quel est le terme qui désigne un insecte de l'ordre des [[Orthoptères]] souven
 
 Quel est le mot utilisé pour décrire un insecte herbivore, principalement représenté par les criquets, présent dans de nombreuses régions du globe et sujet à des phénomènes migratoires ?
 
-Quel adjectif qualifie un insecte appartenant à une sous-famille largement étudiée en entomologie pour ses impacts environnementaux et économiques, notamment lors de [[pluies de sauterelles]] dans certaines régions du monde ?
+Quel adjectif qualifie un insecte appartenant à une sous-famille largement étudiée en entomologie pour ses impacts environnementaux et économiques, notamment lors de pluies de sauterelles dans certaines régions du monde ?
 
 ###### Description
 

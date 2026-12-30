@@ -32,7 +32,7 @@ Quel film de 2005, avec [[Donald Sutherland]] en Mr Bennet et [[Rosamund Pike]] 
 
 ###### Description
 
-[[Pride & Prejudice]] est un [[film]] réalisé par [[Joe Wright]] en [[2005]], basé sur le roman de [[Jane Austen]] et mettant en vedette [[Keira Knightley]] et [[Matthew Macfadyen]]. 
+[[Pride & Prejudice]] est un film réalisé par [[Joe Wright]] en [[2005]], basé sur le roman de [[Jane Austen]] et mettant en vedette [[Keira Knightley]] et [[Matthew Macfadyen]]. 
 
 Produit au [[Royaume-Uni]], il se distingue par ses paysages somptueux et sa reconstitution fidèle de l'époque géorgienne. 
 

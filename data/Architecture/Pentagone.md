@@ -35,7 +35,7 @@ Quel bâtiment érigé entre 1941 et 1943, situé en [[Virginie]] aux États-Uni
 
 Quel bâtiment d'Arlington, achevé en 1943, compte environ 28 kilomètres de couloirs ?
 
-Quel édifice a été l'objectif d'une attaque terroriste le [[11 septembre 2001]], en même temps que les tours du [[World Trade Center]], causant la mort de 189 personnes ce jour-là ?
+Quel édifice a été l'objectif d'une attaque terroriste le 11 septembre [[2001]], en même temps que les tours du [[World Trade Center]], causant la mort de 189 personnes ce jour-là ?
 
 ###### Description
 

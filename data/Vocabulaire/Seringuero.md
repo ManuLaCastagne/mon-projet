@@ -22,7 +22,7 @@ indice_6 :
 
 Quel est le terme utilisé pour désigner les récolteurs de latex en [[Amazonie]] ?
 
-Comment appelle-t-on les travailleurs qui collectent du [[caoutchouc]] à partir des hévéas dans la forêt [[amazonienne]] ?
+Comment appelle-t-on les travailleurs qui collectent du [[caoutchouc]] à partir des hévéas dans la forêt amazonienne ?
 
 Quel est le nom des personnes qui produisent du caoutchouc naturel dans la région de l'[[Acre]] au [[Brésil]] ?
 

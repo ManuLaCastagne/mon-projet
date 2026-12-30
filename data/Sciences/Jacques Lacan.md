@@ -33,7 +33,7 @@ revue_claude: 2026-12-14
 
 ###### Questions
 
-Quel psychanalyste s'intéressa au [[stade du miroir]] à partir de 1936, avec l'aide d'Henri Wallon ?
+Quel psychanalyste s'intéressa au stade du miroir à partir de 1936, avec l'aide d'Henri Wallon ?
 
 Quel théoricien, né en [[1901]] à [[Paris]], est connu pour avoir influencé le champ de la psychanalyse avec ses séminaires qui se sont tenus de [[1953]] à [[1981]] ?
 

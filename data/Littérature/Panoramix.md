@@ -30,7 +30,7 @@ revue_claude: 2026-12-20
 
 ###### Questions
 
-Quel personnage de [[bande dessinée]] est le druide du village d'[[Astérix le Gaulois]], reconnu pour préparer une potion magique dotant d'une force surhumaine ?
+Quel personnage de bande dessinée est le druide du village d'[[Astérix le Gaulois]], reconnu pour préparer une potion magique dotant d'une force surhumaine ?
 
 Quel druide, dans ''[[Le Domaine des dieux]]'', fournit à Astérix des glands qui font pousser des arbres ?
 

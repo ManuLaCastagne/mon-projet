@@ -29,4 +29,4 @@ La [[Fantasia (cavalerie)|Fantasia]] est une tradition équestre spectaculaire o
 
 Elle met en scène des cavaliers exécutant des charges au galop tout en maniant des fusils traditionnels, sous le regard admiratif des spectateurs. Cette cérémonie, souvent associée aux festivités culturelles et religieuses, a été popularisée en Occident par des peintres et écrivains comme [[Eugène Delacroix]] et [[Pierre Loti]]. 
 
-La [[Cinéma/Fantasia]] est aujourd'hui un symbole de fierté et d'identité culturelle, incarnant l'héritage et les valeurs ancestrales des tribus berbères et arabes.
+La [[Fantasia]] est aujourd'hui un symbole de fierté et d'identité culturelle, incarnant l'héritage et les valeurs ancestrales des tribus berbères et arabes.

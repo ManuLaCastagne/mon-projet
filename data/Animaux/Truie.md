@@ -33,4 +33,4 @@ En moyenne, une [[truie]] peut mettre bas de 10 à 12 porcelets à la fois, et c
 
 Un fait étonnant est qu'en 1961, une [[truie]] dénommée [[Big Bill]] a donné naissance à une portée record de 37 porcelets, ce qui reste un exploit exceptionnel dans le domaine de l'élevage porcin. 
 
-Les [[truies]], tout comme les [[cochons]], possèdent un grand potentiel intellectuel, étant capable de résoudre des problèmes complexes et d'apprendre de nouvelles tâches, ce qui leur permet de reconnaître leur nom lorsqu'elles y sont habituées.
+Les truies, tout comme les cochons, possèdent un grand potentiel intellectuel, étant capable de résoudre des problèmes complexes et d'apprendre de nouvelles tâches, ce qui leur permet de reconnaître leur nom lorsqu'elles y sont habituées.

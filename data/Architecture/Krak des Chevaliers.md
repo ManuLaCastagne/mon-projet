@@ -48,4 +48,4 @@ Le [[Krak des Chevaliers]] est une forteresse médiévale située en [[Syrie]], 
 
 Un fait étonnant concernant le [[Krak des Chevaliers]] est que la forteresse pouvait abriter jusqu'à 3 000 soldats, un des plus grands effectifs de garnison pour un château-fort de cette période. 
 
-En 2006, il a été inscrit au [[patrimoine mondial]] de l'[[UNESCO]], soulignant son importance historique et architecturale.
+En 2006, il a été inscrit au patrimoine mondial de l'[[UNESCO]], soulignant son importance historique et architecturale.

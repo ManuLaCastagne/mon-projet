@@ -38,7 +38,7 @@ Quel baryton-basse belge, interprète favori d'[[Herbert von Karajan]], a enregi
 En 1989, dans le film "[[Le Maître de musique]]" de [[Gérard Corbiau]], quel baryton-basse belge interprète le rôle principal ?
 ###### Description
 
-[[José Van Dam]], né le 25 août 1940 à [[Bruxelles]], est un [[baryton]] belge de renommée internationale qui a marqué le monde de l'opéra par sa voix puissante et son interprétation poignante des rôles dramatiques. 
+[[José Van Dam]], né le 25 août 1940 à [[Bruxelles]], est un baryton belge de renommée internationale qui a marqué le monde de l'opéra par sa voix puissante et son interprétation poignante des rôles dramatiques. 
 
 En 1983, il a été acclamé pour son interprétation du personnage-titre dans l'opéra "[[Le Voyage à Reims]]" de [[Gioachino Rossini]].
 

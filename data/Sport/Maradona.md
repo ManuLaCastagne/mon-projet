@@ -30,7 +30,7 @@ revue_claude: 2026-12-12
 
 Quel footballeur argentin rejoint le SSC [[Naples]] le 5 juillet 1984 ?
 
-Quel joueur de légende a subi une suspension de quinze mois en [[1991]] après avoir échoué à un test anti-dopage pour [[cocaïne]] ?
+Quel joueur de légende a subi une suspension de quinze mois en [[1991]] après avoir échoué à un test anti-dopage pour cocaïne ?
 
 Quel meneur argentin, bien muselé par le milieu allemand Guido Buchwald, dispute la finale de la Coupe du monde 1990 ?
 

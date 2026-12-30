@@ -45,7 +45,7 @@ Quelle ville russe, siège de la [[Flotte du Pacifique]], est située à proximi
 
 [[Vladivostok]] est une ville portuaire située à l'extrême est de la [[Russie]], sur la côte du [[Pacifique]], et elle est le terminus du célèbre [[Transsibérien]], inauguré en 1916. 
 
-Entourée par les collines de la chaîne de [[Sikhote-Aline]], elle est le centre administratif du [[kraï du Primorié]] et joue un rôle clé dans le commerce maritime russe avec l'Asie, notamment avec [[la Chine]] et [[la Corée du Sud]]. 
+Entourée par les collines de la chaîne de [[Sikhote-Aline]], elle est le centre administratif du [[kraï du Primorié]] et joue un rôle clé dans le commerce maritime russe avec l'Asie, notamment avec la [[Chine]] et la [[Corée du Sud]]. 
 
 Un fait étonnant est que Vladivostok possède le pont record [[Russky Bridge]], qui a été inauguré en 2012 et détient le titre du plus long pont à haubans de portée principale au monde, atteignant 1 104 mètres. 
 

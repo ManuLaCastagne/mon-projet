@@ -5,5 +5,5 @@ culture_g_justification: "Procédé industriel et alimentaire classique, mais g�
 
 ###### Questions 
 
-Quel procédé de déshydratation par [[sublimation]] se déroule sous vide ?
+Quel procédé de déshydratation par sublimation se déroule sous vide ?
 

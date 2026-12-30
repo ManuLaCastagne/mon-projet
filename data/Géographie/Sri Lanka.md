@@ -41,7 +41,7 @@ Dans quel pays se trouve [[Kandy]], ancienne capitale royale qui abrite le templ
 
 ###### Description
 
-[[Sri Lanka]], située dans l'océan Indien au sud de [[l'Inde]], est une île réputée pour sa biodiversité et ses paysages époustouflants. 
+[[Sri Lanka]], située dans l'océan Indien au sud de l'[[Inde]], est une île réputée pour sa biodiversité et ses paysages époustouflants. 
 
 La capitale législative, [[Sri Jayawardenepura Kotte]], se trouve dans la banlieue de [[Colombo]], qui est souvent confondue comme la capitale du pays. 
 

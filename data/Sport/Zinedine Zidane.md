@@ -41,4 +41,4 @@ Il a marqué l'histoire du football en permettant à l'équipe de France de remp
 
 En 2001, [[Zidane]] est devenu le joueur de football le plus cher de l'histoire à l'époque lorsque le [[Real Madrid]] l'a recruté pour un montant de 77,5 millions d'euros. 
 
-Un fait étonnant est qu'il est l'un des rares joueurs à avoir reçu deux fois un [[carton rouge]] lors de matchs de [[Coupe du Monde]], dont son dernier match en finale de 2006 contre l'[[Italie]], ce qui reste un événement emblématique et dramatique du sport.
+Un fait étonnant est qu'il est l'un des rares joueurs à avoir reçu deux fois un carton rouge lors de matchs de [[Coupe du Monde]], dont son dernier match en finale de 2006 contre l'[[Italie]], ce qui reste un événement emblématique et dramatique du sport.

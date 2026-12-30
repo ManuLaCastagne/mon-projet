@@ -28,9 +28,9 @@ revue_claude: 2026-12-24
 
 ###### Questions
 
-Quel [[leader militaire]] britannique a remporté la célèbre victoire contre [[Napoléon Bonaparte]] lors de la [[Bataille de Waterloo]] en [[1815]] ? 
+Quel leader militaire britannique a remporté la célèbre victoire contre [[Napoléon Bonaparte]] lors de la [[Bataille de Waterloo]] en [[1815]] ? 
 
-Quel [[aristocrate britannique]], de son vrai nom [[Arthur Wellesley]], a exercé les fonctions de [[Premier ministre du Royaume-Uni]] à partir de [[1828]] ?
+Quel aristocrate britannique, de son vrai nom [[Arthur Wellesley]], a exercé les fonctions de [[Premier ministre du Royaume-Uni]] à partir de [[1828]] ?
 
 ###### Description
 

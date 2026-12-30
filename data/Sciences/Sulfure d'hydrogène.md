@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel gaz à l'odeur caractéristique d'œuf pourri est libéré par les [[volcans]] lors d'une éruption ? 
+Quel gaz à l'odeur caractéristique d'œuf pourri est libéré par les volcans lors d'une éruption ? 
 
 ###### Description
 

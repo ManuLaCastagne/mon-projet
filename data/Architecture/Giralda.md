@@ -34,7 +34,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quelle ancienne tour du [[XIIe siècle]], servant de minaret à la [[mosquée almohade]] de [[Séville]], est devenue un clocher de la [[cathédrale]] après la [[Reconquista]] en 1248 ?
+Quelle ancienne tour du [[XIIe siècle]], servant de minaret à la mosquée almohade de [[Séville]], est devenue un clocher de la cathédrale après la [[Reconquista]] en 1248 ?
 
 Quelle tour de [[Séville]] doit son nom à une statue-girouette tournant au gré des vents ?
 

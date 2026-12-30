@@ -31,7 +31,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel boyard est élu tsar en 1598 par un [[zemski sobor]], après la mort sans héritier de [[Fédor Ier]] ?
+Quel boyard est élu tsar en 1598 par un zemski sobor, après la mort sans héritier de [[Fédor Ier]] ?
 
 Quel tsar inspire une tragédie d'[[Alexandre Pouchkine]] (1831), elle-même à l'origine d'un opéra de [[Modeste Moussorgski]] ?
 

@@ -40,6 +40,6 @@ Quel officier de liaison britannique organise avec les forces d'[[Auda Abu Tayi]
 
 ###### Description
 
-Thomas Edward Lawrence, dit Lawrence d'Arabie, est un officier et écrivain britannique né le 16 août 1888 à Tremadoc, dans le nord du pays de Galles, et mort le 19 mai 1935 près de [[Wareham]], dans le Dorset. Pendant la [[Première Guerre mondiale]], les reportages du journaliste américain [[Lowell Thomas]] font sa notoriété d'officier de liaison britannique durant la [[grande révolte arabe de 1916-1918]] ; il organise notamment, avec les forces d'[[Auda Abu Tayi]], l'action contre le port d'[[Aqaba]].
+Thomas Edward Lawrence, dit Lawrence d'Arabie, est un officier et écrivain britannique né le 16 août 1888 à Tremadoc, dans le nord du pays de Galles, et mort le 19 mai 1935 près de [[Wareham]], dans le Dorset. Pendant la [[Première Guerre mondiale]], les reportages du journaliste américain [[Lowell Thomas]] font sa notoriété d'officier de liaison britannique durant la grande révolte arabe de [[1916]]-1918 ; il organise notamment, avec les forces d'[[Auda Abu Tayi]], l'action contre le port d'[[Aqaba]].
 
 Après la guerre, la version abrégée de son témoignage, « [[Les Sept Piliers de la sagesse]] », est un succès de librairie. Le 13 mai 1935, il est victime d'un accident sur sa moto [[Brough Superior]], non loin de son cottage de Clouds Hill. En 1962, [[David Lean]] réalise « [[Lawrence d'Arabie]] », avec [[Peter O'Toole]] dans le rôle-titre ; le film remporte sept oscars. <!-- cm043 enrichissement 2026-12-26 -->

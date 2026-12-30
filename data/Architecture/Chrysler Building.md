@@ -34,7 +34,7 @@ revue_claude: 2026-12-07
 
 ###### Questions
 
-Quel gratte-ciel fut brièvement le plus haut bâtiment du monde en 1930 avant d'être surpassé par l'[[Architecture/Empire State Building]] ?
+Quel gratte-ciel fut brièvement le plus haut bâtiment du monde en 1930 avant d'être surpassé par l'[[Empire State Building]] ?
 
 Quel gratte-ciel new-yorkais, achevé en 1930, a reçu une flèche en acier inoxydable assemblée en secret à l'intérieur de la tour ?
 
@@ -44,7 +44,7 @@ Quel gratte-ciel Art déco de New York, dessiné par [[William Van Alen]], est o
 
 Le [[Chrysler Building]], situé à [[New York City]], est un chef-d'œuvre d'architecture de style Art déco conçu par l'architecte [[William Van Alen]] et achevé en 1930.  
 
-Avec ses 77 étages et une hauteur de 319 mètres (antenne incluse), il a détenu le titre de plus haut bâtiment du monde pendant 11 mois avant d'être surpassé par l'[[Architecture/Empire State Building]] en 1931.  
+Avec ses 77 étages et une hauteur de 319 mètres (antenne incluse), il a détenu le titre de plus haut bâtiment du monde pendant 11 mois avant d'être surpassé par l'[[Empire State Building]] en 1931.  
 
 Un fait étonnant est que les pièces d'acier de la flèche du Chrysler Building ont été fabriquées en secret et installées en seulement 90 minutes, permettant à l'édifice de surpasser la hauteur prévue et d'obtenir temporairement le record du monde.  
 

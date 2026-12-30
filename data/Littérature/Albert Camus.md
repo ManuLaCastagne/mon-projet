@@ -46,4 +46,4 @@ Il publie [[L’Étranger]] et [[Le Mythe de Sisyphe]] en 1942, deux œuvres maj
 
 En 1957, l’[[Académie suédoise]] lui attribue le [[prix Nobel de littérature]], faisant de lui, à 44 ans, le deuxième plus jeune lauréat de cette distinction.
 
-[[Albert Camus]] meurt le 4 janvier 1960 dans un [[accident de voiture]] à [[Villeblevin]], dans l’[[Yonne]], aux côtés de [[Michel Gallimard]].
+[[Albert Camus]] meurt le 4 janvier 1960 dans un accident de voiture à [[Villeblevin]], dans l’[[Yonne]], aux côtés de [[Michel Gallimard]].

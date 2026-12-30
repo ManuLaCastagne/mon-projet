@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel type de thé, originaire de [[Chine]] et souvent appelé "[[thé bleu]]", subit une oxydation partielle située entre celle du [[thé vert]] et du [[thé noir]] ?
+Quel type de thé, originaire de [[Chine]] et souvent appelé "[[thé bleu]]", subit une oxydation partielle située entre celle du [[thé vert]] et du thé noir ?
 
 ###### Description
 

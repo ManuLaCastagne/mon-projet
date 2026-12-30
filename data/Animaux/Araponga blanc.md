@@ -25,11 +25,11 @@ revue_claude: 2026-12-27
 
 Quel oiseau d'[[Amazonie]] possède le cri le plus puissant mesuré chez un oiseau, environ 125 décibels ?
 
-Quel est le nom de l'espèce d'oiseau originaire de la [[forêt amazonienne]] connu pour son plumage d'un blanc pur et son cri assourdissant ?
+Quel est le nom de l'espèce d'oiseau originaire de la forêt amazonienne connu pour son plumage d'un blanc pur et son cri assourdissant ?
 
 ###### Description
 
-L'[[Araponga blanc]], également connu sous le nom de [[procnias alba]], est un oiseau reconnaissable à son plumage entièrement blanc chez le mâle, contrastant avec la couleur verdâtre de la femelle. 
+L'[[Araponga blanc]], également connu sous le nom de procnias alba, est un oiseau reconnaissable à son plumage entièrement blanc chez le mâle, contrastant avec la couleur verdâtre de la femelle. 
 
 Cet oiseau, vivant principalement dans les forêts du nord du [[Brésil]], du [[Guyana]] et du [[Venezuela]], possède un cri étrangement puissant et unique qui est considéré comme le plus fort du règne animal, atteignant jusqu'à 125 décibels. 
 

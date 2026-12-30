@@ -32,7 +32,7 @@ revue_claude: 2026-12-18
 
 Quelle est la nation insulaire des [[Caraïbes]] qui a obtenu son indépendance de la [[Royaume-Uni]] en [[1974]] ?
 
-Quel État des Caraïbes est surnommé « l'île aux épices », surtout pour son macis et sa [[noix de muscade]] ?
+Quel État des Caraïbes est surnommé « l'île aux épices », surtout pour son macis et sa noix de muscade ?
 
 Quel État des Antilles, gouverné par un régime révolutionnaire depuis 1979, est envahi par les États-Unis en 1983 ?
 

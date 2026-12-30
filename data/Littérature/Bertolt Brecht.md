@@ -35,7 +35,7 @@ revue_claude: 2026-12-29
 
 Quel dramaturge allemand a écrit la pièce « [[La Vie de Galilée]] » en 1938?
 
-Quel dramaturge allemand théorise le « [[théâtre épique]] » et l'effet de distanciation ?
+Quel dramaturge allemand théorise le « théâtre épique » et l'effet de distanciation ?
 
 Quel écrivain a collaboré avec le compositeur [[Kurt Weill]] pour créer « [[L'Opéra de quat'sous]] » en 1928?
 

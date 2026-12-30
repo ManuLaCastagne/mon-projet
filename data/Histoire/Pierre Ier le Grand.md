@@ -38,7 +38,7 @@ Quel réformateur russe a fondé la ville de [[Saint-Pétersbourg]] en [[1703]] 
 
 Quel tsar a voyagé incognito en Europe occidentale en 1697, lors de la Grande Ambassade, pour étudier la construction navale ?
 
-Quel tsar instaure en 1704 un impôt spécial sur le port de la [[barbe]], pour occidentaliser la Russie ?
+Quel tsar instaure en 1704 un impôt spécial sur le port de la barbe, pour occidentaliser la Russie ?
 
 ###### Description
 

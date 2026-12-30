@@ -21,11 +21,11 @@ culture_g_justification: "Opération technique liée au terrassement ou à l’e
 
 ###### Questions
 
-Quel terme désigne la technique utilisée principalement dans le [[milieu agricole]] pour retirer la terre qui recouvre les [[racines]] des arbres ?
+Quel terme désigne la technique utilisée principalement dans le milieu agricole pour retirer la terre qui recouvre les racines des arbres ?
 
-Comment appelle-t-on l'opération réalisée pour préparer un terrain avant la récolte des [[betteraves sucrières]], consistant à éliminer une partie superficielle du sol ?
+Comment appelle-t-on l'opération réalisée pour préparer un terrain avant la récolte des betteraves sucrières, consistant à éliminer une partie superficielle du sol ?
 
-Quel est le processus utilisé dans certaines régions pour limiter l'effondrement de sols autour des [[jeunes plantations]] en enlevant les premières couches de terre ?
+Quel est le processus utilisé dans certaines régions pour limiter l'effondrement de sols autour des jeunes plantations en enlevant les premières couches de terre ?
 
 ###### Description
 

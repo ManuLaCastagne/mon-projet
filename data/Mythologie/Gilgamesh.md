@@ -36,8 +36,8 @@ Quel héros membre pour deux tiers de la race des dieux a établi des liens avec
 
 [[Gilgamesh]], roi légendaire de la cité [[d'Uruk]], aurait régné autour de 2700 avant J.-C. et est le protagoniste de l'une des épopées mythologiques les plus anciennes connues.  
 
-Ce récit mésopotamien, appelé [[l'Épopée de Gilgamesh]], dépeint ses quêtes pour l'immortalité et inclut des aventures avec son ami sauvage et incontournable, [[Enkidu]].  
+Ce récit mésopotamien, appelé l'[[Épopée de Gilgamesh]], dépeint ses quêtes pour l'immortalité et inclut des aventures avec son ami sauvage et incontournable, [[Enkidu]].  
 
-Fait étonnant : l'épopée mentionne pour la première fois dans la littérature l'existence d'un [[déluge universel]], une histoire semblable à celle de [[Noé]] dans la Bible, prouvant l'impact culturel de ce mythe.  
+Fait étonnant : l'épopée mentionne pour la première fois dans la littérature l'existence d'un déluge universel, une histoire semblable à celle de [[Noé]] dans la Bible, prouvant l'impact culturel de ce mythe.  
 
 Un enregistrement ancien de cette épopée, écrit en écriture cunéiforme sur des tablettes d'argile, aurait été découvert dans la bibliothèque d'[[Assurbanipal]] à [[Ninive]] vers 612 avant J.-C.

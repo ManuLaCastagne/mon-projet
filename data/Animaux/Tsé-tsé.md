@@ -25,7 +25,7 @@ revue_claude: 2026-12-27
 
 Quel insecte, vecteur de la maladie du sommeil en [[Afrique]], est connu pour sa piqûre qui peut transmettre le parasite [[Trypanosoma]]?
 
-Quel insecte, découvert pour son impact sur la santé humaine au XIXe siècle, tire son nom d’un mot d’origine [[tswana]] signifiant « mouche »?
+Quel insecte, découvert pour son impact sur la santé humaine au XIXe siècle, tire son nom d’un mot d’origine tswana signifiant « mouche »?
 
 ###### Description
 

@@ -35,7 +35,7 @@ revue_claude: 2026-12-15
 
 Quel film de [[Michael Cimino]], réalisé en 1978, met en scène la guerre du [[Viêt Nam]] et explore les effets psychologiques de celle-ci sur trois ouvriers sidérurgistes américains ? 
 
-Dans quel film [[Robert De Niro]], [[Christopher Walken]] et [[Meryl Streep]] traversent-ils une histoire marquée par des scènes de [[roulette russe]] au Viêt Nam ?
+Dans quel film [[Robert De Niro]], [[Christopher Walken]] et [[Meryl Streep]] traversent-ils une histoire marquée par des scènes de roulette russe au Viêt Nam ?
 
 Quel film a remporté cinq Oscars en 1979, dont ceux du meilleur film et du meilleur acteur dans un second rôle pour [[Christopher Walken]] ?
 

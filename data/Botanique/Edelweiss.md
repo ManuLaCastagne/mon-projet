@@ -24,8 +24,8 @@ Quel terme allemand désigne la plante des montagnes d'[[Europe]], aux feuilles 
 
 ###### Description
 
-[[Leontopodium alpinum]], plus communément connu sous le nom d'[[Botanique/Edelweiss]], appartient à la famille botanique des [[Astéracées]].  
+[[Leontopodium alpinum]], plus communément connu sous le nom d'[[Edelweiss]], appartient à la famille botanique des [[Astéracées]].  
 
 Cette plante emblématique trouve principalement son origine dans les régions montagneuses d'Europe, notamment les Alpes et les Carpates.  
 
-Avec ses feuilles argentées et duveteuses, l'[[Botanique/Edelweiss]] ne fleurit qu'en été, et en langage des fleurs, il symbolise l'amour et la dévotion ; on l'appelle parfois aussi l'"étoile des Alpes" et il a été utilisé traditionnellement pour traiter les douleurs abdominales.
+Avec ses feuilles argentées et duveteuses, l'[[Edelweiss]] ne fleurit qu'en été, et en langage des fleurs, il symbolise l'amour et la dévotion ; on l'appelle parfois aussi l'"étoile des Alpes" et il a été utilisé traditionnellement pour traiter les douleurs abdominales.

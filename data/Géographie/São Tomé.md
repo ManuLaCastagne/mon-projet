@@ -35,7 +35,7 @@ Quelle est la capitale de l'archipel indépendant du [[Portugal]] depuis 1975, d
 
 Sur quelle île du [[golfe de Guinée]] s'élève le pic culminant de l'archipel, à plus de 2 000 mètres ?
 
-Quelle île fut au début du XXe siècle le premier producteur mondial de [[cacao]], avant le boycott lancé en 1909 par le chocolatier [[Cadbury]] contre le travail forcé ?
+Quelle île fut au début du XXe siècle le premier producteur mondial de cacao, avant le boycott lancé en 1909 par le chocolatier [[Cadbury]] contre le travail forcé ?
 
 ###### Description
 

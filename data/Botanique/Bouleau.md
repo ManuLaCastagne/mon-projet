@@ -24,11 +24,11 @@ revue_claude: 2026-12-28
 
 Quel arbre de la famille des [[bétulacées]], est représenté par l'espèce dite à canot dont les Indiens du Canada prélevaient l'écorce blanche pour leurs embarcations ?
 
-Quel arbre est également surnommé "[[arbre de la sagesse]]" en langage des fleurs ?
+Quel arbre est également surnommé "arbre de la sagesse" en langage des fleurs ?
 ###### Description
 
 Le [[Bouleau]], dont le nom scientifique est [[Betula]], appartient à la famille botanique des [[Betulacées]]. 
 
 Originaire principalement des régions tempérées de l'hémisphère nord, ce bel arbre se distingue par son écorce blanche et lisse, parfois marquée de stries horizontales noires, et il fleurit généralement au printemps. 
 
-Surnommé "[[arbre de la sagesse]]" en langage des fleurs, le bouleau est également apprécié pour ses usages variés, allant de la fabrication de meubles à la production de sève utilisée en phytothérapie.
+Surnommé "arbre de la sagesse" en langage des fleurs, le bouleau est également apprécié pour ses usages variés, allant de la fabrication de meubles à la production de sève utilisée en phytothérapie.

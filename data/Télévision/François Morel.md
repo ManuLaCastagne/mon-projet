@@ -40,6 +40,6 @@ Quel comédien et humoriste a été révélé au grand public en faisant partie 
 
 En plus de son talent d'acteur, il s'est distingué dans la série culte [[Kaamelott]], créée par [[Alexandre Astier]], où il incarnait le rôle mémorable de l'illustre [[Jean-Robert]], maître d'école du roi [[Arthur]], bien que ce soit un personnage mineur. 
 
-Un fait étonnant concernant [[François Morel]] est sa participation inattendue à l'émission télévisée de records [[Qui sera le meilleur... ce soir ?]], en 2009, où il a impressionné le public en récitant, de manière comique, la liste des stations du [[métro parisien]] sans aucune interruption. 
+Un fait étonnant concernant [[François Morel]] est sa participation inattendue à l'émission télévisée de records [[Qui sera le meilleur... ce soir ?]], en 2009, où il a impressionné le public en récitant, de manière comique, la liste des stations du métro parisien sans aucune interruption. 
 
 En outre, il continue d'enchanter le public avec ses chroniques hebdomadaires sur [[France Inter]], où il se montre souvent critique et poétique tout en abordant divers sujets d'actualité.

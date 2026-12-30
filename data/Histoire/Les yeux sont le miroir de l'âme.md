@@ -27,7 +27,7 @@ culture_g_justification: "Proverbe très connu, mais offrant peu d’angles de q
 
 ###### Questions
 
-Quel proverbe français célèbre, dont l'origine remonte au [[Moyen Âge]], était souvent utilisé par les philosophes et écrivains de [[la Renaissance]] pour signifier que les émotions et les vérités d'une personne peuvent être perçues dans son regard?
+Quel proverbe français célèbre, dont l'origine remonte au [[Moyen Âge]], était souvent utilisé par les philosophes et écrivains de la [[Renaissance]] pour signifier que les émotions et les vérités d'une personne peuvent être perçues dans son regard?
 
 Cette expression souvent attribuée à [[Cicéron]], orateur et homme d'État romain du Ier siècle av. J.-C., s'est popularisée à travers les siècles pour signifier que les intentions profondes d'une personne peuvent être perçues par l'observation attentive de quelle partie du corps humain?
 

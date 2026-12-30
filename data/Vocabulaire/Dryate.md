@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom des [[nymphes]] des forêts dans la [[mythologie grecque]] ?
+Quel est le nom des nymphes des forêts dans la [[mythologie grecque]] ?
 
-Quelle est la désignation spécifique des nymphes associées aux [[chênes]] et aux autres arbres dans les croyances de l'[[Antiquité]] ?
+Quelle est la désignation spécifique des nymphes associées aux chênes et aux autres arbres dans les croyances de l'[[Antiquité]] ?
 
 ###### Description
 

@@ -44,7 +44,7 @@ Quelle romancière américaine publie en 2015 « [[Go Set a Watchman]] », un ma
 
 [[Harper Lee]] est une écrivaine américaine, célèbre pour son roman « [[To Kill a Mockingbird]] », publié en 1960, qui explore les thèmes de la justice et des préjugés raciaux dans le sud des [[États-Unis]]. 
 
-Elle est née à [[Monroeville]], en [[Alabama]], le [[28 avril 1926]], et son œuvre a remporté le [[Prix Pulitzer de la fiction]] en 1961. 
+Elle est née à [[Monroeville]], en [[Alabama]], le 28 avril [[1926]], et son œuvre a remporté le [[Prix Pulitzer de la fiction]] en 1961. 
 
 Un fait étonnant est qu’après la publication de ce premier roman, Harper Lee est restée presque silencieuse pendant plus de cinquante ans avant de publier « [[Go Set a Watchman]] » en 2015, ce qui est l'un des plus longs intervalles entre deux romans d'un même auteur. 
 

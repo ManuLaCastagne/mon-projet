@@ -31,9 +31,9 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel artefact découvert en [[1799]] par des soldats de l'armée de [[Napoléon Bonaparte]] en [[Égypte]] a permis de déchiffrer les [[hiéroglyphes égyptiens]] grâce aux travaux de [[Jean-François Champollion]] ?
+Quel artefact découvert en [[1799]] par des soldats de l'armée de [[Napoléon Bonaparte]] en [[Égypte]] a permis de déchiffrer les hiéroglyphes égyptiens grâce aux travaux de [[Jean-François Champollion]] ?
 
-Quel objet contient le même texte inscrit en trois écritures différentes, notamment en [[grec ancien]], en [[égyptien démotique]] et en [[hiéroglyphique]], facilitant ainsi la compréhension des langues anciennes au début du [[19e siècle]] ?
+Quel objet contient le même texte inscrit en trois écritures différentes, notamment en grec ancien, en égyptien démotique et en hiéroglyphique, facilitant ainsi la compréhension des langues anciennes au début du [[19e siècle]] ?
 
 Quelle stèle, désormais exposée au [[British Museum]] de [[Londres]] depuis [[1802]], a joué un rôle crucial dans l'étude de la civilisation égyptienne antique et constitue l'un des trésors les plus célèbres des collections archéologiques mondiales ?
 

@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel animal rare, parfois appelé "[[rat-kangourou]]", est souvent associé à la forêt denses et aux heures crépusculaires ? <!-- score: 4 -->
+Quel animal rare, parfois appelé "rat-kangourou", est souvent associé à la forêt denses et aux heures crépusculaires ? <!-- score: 4 -->
 ###### Description
 
 Le "Potorou" est un petit marsupial de la famille des [[Potoroidae]], vivant principalement en [[Australie]]. 

@@ -22,9 +22,9 @@ indice_6 :
 
 ###### Questions
 
-Quel est le mot utilisé pour désigner une enzyme présente dans la salive qui commence la digestion de l’[[amidon]] ? <!-- score: 2 -->
+Quel est le mot utilisé pour désigner une enzyme présente dans la salive qui commence la digestion de l’amidon ? <!-- score: 2 -->
 
-Quelle enzyme est responsable de la conversion du [[glucide]] en maltose dans la salive humaine ?
+Quelle enzyme est responsable de la conversion du glucide en maltose dans la salive humaine ?
 
 ###### Description
 

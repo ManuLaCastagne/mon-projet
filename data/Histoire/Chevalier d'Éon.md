@@ -28,7 +28,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel espion et diplomate [[français]] du XVIIIe siècle a vécu sous l'identité de femme pendant 33 ans à partir de [[1777]] ?
+Quel espion et diplomate français du XVIIIe siècle a vécu sous l'identité de femme pendant 33 ans à partir de [[1777]] ?
 
 Quelle personnalité a servi comme agent secret pour le roi [[Louis XV]], nouant des premiers liens diplomatiques entre la France et la [[Russie]] ?
 

@@ -38,4 +38,4 @@ revue_claude: 2026-12-28
 Quel est le plus haut sommet de la cordillère des Andes, culminant à 6 961 mètres ?
 ###### Description
 
-[[Aconcagua]] est le plus haut sommet du continent sud-américain, culminant à [[6961 mètres]] dans la [[Cordillère des Andes]], en [[Argentine]]. Sa première ascension réussie a été réalisée le [[14 janvier 1897]] par le Suisse [[Matthias Zurbriggen]], marquant une étape importante dans l’histoire de l’alpinisme. Faisant partie des [[Seven Summits]], il est une destination prisée des alpinistes du monde entier et constitue un défi majeur en raison de ses conditions climatiques extrêmes.
+[[Aconcagua]] est le plus haut sommet du continent sud-américain, culminant à 6961 mètres dans la [[Cordillère des Andes]], en [[Argentine]]. Sa première ascension réussie a été réalisée le 14 janvier [[1897]] par le Suisse [[Matthias Zurbriggen]], marquant une étape importante dans l’histoire de l’alpinisme. Faisant partie des [[Seven Summits]], il est une destination prisée des alpinistes du monde entier et constitue un défi majeur en raison de ses conditions climatiques extrêmes.

@@ -34,7 +34,7 @@ Quel chef militaire, célèbre pour avoir uni les tribus [[Huns]], a mené des i
 
 Quel roi des Huns la tradition française surnomme-t-elle le « fléau de Dieu », traduction du latin ''flagellum Dei'' ?
 
-Qui est mort en [[453]] après s'être effondré mystérieusement le soir de ses noces avec la jeune princesse [[ildico]] ?
+Qui est mort en [[453]] après s'être effondré mystérieusement le soir de ses noces avec la jeune princesse ildico ?
 
 ###### Description
 

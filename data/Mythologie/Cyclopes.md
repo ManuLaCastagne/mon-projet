@@ -28,7 +28,7 @@ Dans la [[mythologie grecque]], quels êtres fabuleux pouvant être forgerons, b
 
 Quels géants à l'œil unique ne sont cités par [[Homère]] que sous deux races, les ouraniens et les pasteurs ?
 
-Quel groupe de créatures de la [[mythologie grecque]] était connu pour avoir aidé [[Zeus]] en forgeant ses [[foudres]] et qui, selon [[Hésiode]], étaient considérés comme les enfants d'[[Ouranos]] et de [[Gaïa]] ? <!-- score: 4 -->
+Quel groupe de créatures de la [[mythologie grecque]] était connu pour avoir aidé [[Zeus]] en forgeant ses foudres et qui, selon [[Hésiode]], étaient considérés comme les enfants d'[[Ouranos]] et de [[Gaïa]] ? <!-- score: 4 -->
 
 Quels êtres nés du Ciel et de la Terre deviennent, dans l'[[Odyssée]], des monstres asociaux ?
 

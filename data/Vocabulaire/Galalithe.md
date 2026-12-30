@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel matériau, inventé à la fin du [[19ème siècle]], est fabriqué à partir de [[caséine de lait]] et de [[formaldéhyde]] et a été remplacé par la [[bakélite]] ou le [[plexiglas]] ?
+Quel matériau, inventé à la fin du [[19ème siècle]], est fabriqué à partir de caséine de lait et de formaldéhyde et a été remplacé par la [[bakélite]] ou le [[plexiglas]] ?
 
 ###### Description
 

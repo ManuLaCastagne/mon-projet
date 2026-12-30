@@ -35,7 +35,7 @@ Quel fils du roi [[Priam]], abandonné à sa naissance sur le mont Ida, y fut é
 
 ###### Description
 
-[[Pâris]], fils du roi [[Priam]] et de la reine [[Hécube]], est célèbre dans la [[mythologie grecque]] pour avoir déclenché la guerre de [[Troie]] en enlevant [[Mythologie/Hélène]], la plus belle femme du monde. 
+[[Pâris]], fils du roi [[Priam]] et de la reine [[Hécube]], est célèbre dans la [[mythologie grecque]] pour avoir déclenché la guerre de [[Troie]] en enlevant [[Hélène]], la plus belle femme du monde. 
 
 Avant sa naissance, sa mère eut un cauchemar prophétique annonçant qu'il causerait la destruction de [[Troie]], ce qui conduisit ses parents à l'abandonner sur le mont [[Ida]] où il fut recueilli et élevé par des bergers.
 

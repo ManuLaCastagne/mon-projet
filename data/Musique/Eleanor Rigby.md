@@ -32,7 +32,7 @@ revue_claude: 2026-12-19
 
 Quelle chanson des [[Beatles]], parue en 1966, dépeint une femme solitaire qui ramasse le riz dans une église après un mariage et un prêtre, le père McKenzie, qui écrit un sermon que personne n'entendra ?
 
-Quel morceau, comprenant un arrangement de [[musique de chambre]], a été enregistré par [[Paul McCartney]] et un double quatuor à cordes pour l'album [[Revolver]] ?
+Quel morceau, comprenant un arrangement de musique de chambre, a été enregistré par [[Paul McCartney]] et un double quatuor à cordes pour l'album [[Revolver]] ?
 
 Quelle chanson des [[Beatles]] porte le nom d'une femme dont une tombe fut découverte dans les années 1980 au cimetière de l'église Saint-Pierre de Woolton ?
 
@@ -42,6 +42,6 @@ Quelle chanson des [[Beatles]] porte le nom d'une femme dont une tombe fut déco
 
 C'est une des premières chansons des [[Beatles]] à intégrer des instruments classiques, utilisant un quatuor à cordes au lieu d'une guitare, ce qui était révolutionnaire pour un groupe de rock à l'époque. 
 
-Fait étonnant, le nom [[Eleanor Rigby]] a été découvert sur une tombe dans le cimetière de [[St. Peter's Church]] à [[Woolton]], près de [[Musique/Liverpool]], bien que [[Paul McCartney]] ait affirmé avoir inventé le nom sans rapport direct avec cette personne réelle. 
+Fait étonnant, le nom [[Eleanor Rigby]] a été découvert sur une tombe dans le cimetière de [[St. Peter's Church]] à [[Woolton]], près de [[Liverpool]], bien que [[Paul McCartney]] ait affirmé avoir inventé le nom sans rapport direct avec cette personne réelle. 
 
 En 1984, un sac contenant des documents bancaires appartenant à une [[E. Rigby]] a été mis aux enchères et s'est vendu pour environ 250 000 livres, suscitant un intérêt certain dans le cadre du mystère entourant l'origine du nom.

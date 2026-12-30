@@ -35,9 +35,9 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Quel compositeur romantique allemand a souffert de troubles mentaux qui l'ont conduit à tenter de se suicider et à être interné en [[asile psychiatrique]] en 1854 ?
+Quel compositeur romantique allemand a souffert de troubles mentaux qui l'ont conduit à tenter de se suicider et à être interné en asile psychiatrique en 1854 ?
 
-Quel compositeur a écrit l'œuvre pour [[piano solo]] intitulée [[Carnaval, Op. 9]], comprenant des morceaux évocateurs de personnages de [[commedia dell'arte]], en 1835 ?
+Quel compositeur a écrit l'œuvre pour piano solo intitulée [[Carnaval, Op. 9]], comprenant des morceaux évocateurs de personnages de commedia dell'arte, en 1835 ?
 
 Quel compositeur a écrit le [[Concerto pour piano en la mineur]], op. 54, créé en 1845 par son épouse, la pianiste Clara ?
 

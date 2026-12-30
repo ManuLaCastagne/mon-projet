@@ -31,7 +31,7 @@ revue_claude: 2026-12-27
 
 Quelle pionnière de la physique a été la [[première femme]] à remporter un [[Prix Nobel]], recevant celui de physique en [[1903]]?
 
-Quel scientifique, ayant découvert les éléments [[polonium]] et [[radium]], a reçu le prix [[Nobel de chimie]] en [[1911]]? <!-- score: 4 -->
+Quel scientifique, ayant découvert les éléments polonium et radium, a reçu le prix [[Nobel de chimie]] en [[1911]]? <!-- score: 4 -->
 
 Qui est la seule femme à avoir été inhumée au [[Panthéon de Paris]] pour ses propres mérites scientifiques en [[1995]]?
 

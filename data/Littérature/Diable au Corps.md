@@ -38,7 +38,7 @@ Quel roman de [[Raymond Radiguet]] paraît en 1923 chez Grasset, dans la collect
 
 ###### Description
 
-[[Le Diable au Corps]], écrit par [[Raymond Radiguet]], est un roman français publié en 1923. Ce qui rend ce livre particulièrement remarquable est que son auteur n'avait que [[20 ans]] lors de sa publication, soulignant ainsi son incroyable précocité littéraire. 
+[[Le Diable au Corps]], écrit par [[Raymond Radiguet]], est un roman français publié en 1923. Ce qui rend ce livre particulièrement remarquable est que son auteur n'avait que 20 ans lors de sa publication, soulignant ainsi son incroyable précocité littéraire. 
 
 Le roman, qui explore les complexités de l'amour adolescent durant la [[Première Guerre mondiale]], a remporté un succès à la fois critique et commercial, jetant les bases de la carrière prometteuse que [[Radiguet]] n'aura malheureusement pas le temps de développer, puisqu'il décède la même année de la grippe à l'âge de 20 ans.
 

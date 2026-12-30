@@ -22,9 +22,9 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Quel terme désigne la partie haute et feuillue d'un arbre, souvent étudiée en [[sylviculture]] pour sa biodiversité et sa structure?
+Quel terme désigne la partie haute et feuillue d'un arbre, souvent étudiée en sylviculture pour sa biodiversité et sa structure?
 
-Comment appelle-t-on la zone d'un arbre qui joue un rôle crucial dans la photosynthèse et est souvent le sujet central des disciplines comme l'[[arboriculture]]?
+Comment appelle-t-on la zone d'un arbre qui joue un rôle crucial dans la photosynthèse et est souvent le sujet central des disciplines comme l'arboriculture?
 
 Dans le domaine des écosystèmes forestiers, quel mot est utilisé pour désigner la couche supérieure de la forêt, importante pour l'habitat de la faune et la régulation du climat?
 

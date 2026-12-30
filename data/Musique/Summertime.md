@@ -30,7 +30,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Quelle chanson de [[George Gershwin]], sortie en 1935, est devenue un standard du [[jazz]] et a été reprise par de nombreux artistes, y compris [[Ella Fitzgerald]] et [[Louis Armstrong]]?
+Quelle chanson de [[George Gershwin]], sortie en 1935, est devenue un standard du jazz et a été reprise par de nombreux artistes, y compris [[Ella Fitzgerald]] et [[Louis Armstrong]]?
 
 Quelle composition iconique, introduite dans l'opéra [[Porgy and Bess]] en 1935, est souvent interprétée dans une variété de styles musicaux, des versions classiques aux adaptations modernes?
 

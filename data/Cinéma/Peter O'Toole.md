@@ -44,7 +44,7 @@ Quel acteur irlandais renommé a écrit deux volumes de mémoires à succès, in
 
 ###### Description
 
-[[Peter O'Toole]], acteur irlandais de renom mais aussi [[écrivain]], est principalement reconnu pour son rôle emblématique dans le film [[Lawrence d'Arabie]] de [[David Lean]] en 1962, qui lui a valu sa première nomination aux [[Academy Awards]]. 
+[[Peter O'Toole]], acteur irlandais de renom mais aussi écrivain, est principalement reconnu pour son rôle emblématique dans le film [[Lawrence d'Arabie]] de [[David Lean]] en 1962, qui lui a valu sa première nomination aux [[Academy Awards]]. 
 
 Remarquablement, O'Toole détient le record du plus grand nombre de nominations (huit) aux Oscars sans remporter la statuette, une série de nominations qui commence en 1963 pour [[Lawrence d'Arabie]] et se termine en 2007 avec [[Venus]], et ce n'est qu'en 2003 qu'il reçoit un Oscar d'honneur pour l'ensemble de sa carrière.
 

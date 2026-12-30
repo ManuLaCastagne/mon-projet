@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel dispositif, principalement utilisé dans les industries des [[métaux]] et de la [[céramique]], permet d'estimer la température en analysant le rayonnement thermique, technique qui a été rendue plus précise dans les [[années 1930]] ?
+Quel dispositif, principalement utilisé dans les industries des métaux et de la céramique, permet d'estimer la température en analysant le rayonnement thermique, technique qui a été rendue plus précise dans les [[années 1930]] ?
 
 ###### Description
 

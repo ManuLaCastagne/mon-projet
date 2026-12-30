@@ -30,9 +30,9 @@ revue_claude: 2026-12-12
 
 Quel attaquant a remporté la Coupe de France avec l'[[Olympique lyonnais]] en 1964, 1967 et 1973 ?
 
-Quel attaquant français a inscrit 222 buts pour [[l'Olympique Lyonnais]] entre [[1960]] et [[1974]], faisant de lui le meilleur buteur de l'histoire du [[club]] ?
+Quel attaquant français a inscrit 222 buts pour l'[[Olympique Lyonnais]] entre [[1960]] et [[1974]], faisant de lui le meilleur buteur de l'histoire du club ?
 
-Qui a été surnommé le "Petit Prince de [[Gerland]]" en raison de ses performances exceptionnelles avec [[l'Olympique Lyonnais]] dans les années [[1960]] ? <!-- score: 9 -->
+Qui a été surnommé le "Petit Prince de [[Gerland]]" en raison de ses performances exceptionnelles avec l'[[Olympique Lyonnais]] dans les années [[1960]] ? <!-- score: 9 -->
 
 ###### Description
 

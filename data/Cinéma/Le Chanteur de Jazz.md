@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel film, sorti en 1927, est considéré comme le tout premier long métrage parlant de l'histoire du [[cinéma]] ? 
+Quel film, sorti en 1927, est considéré comme le tout premier long métrage parlant de l'histoire du cinéma ? 
 
 Dans quel film [[Al Jolson]] a-t-il prononcé la célèbre réplique : « You ain't heard nothin' yet » en 1927 ? 
 
@@ -38,4 +38,4 @@ Quel film a été réalisé par [[Alan Crosland]] et marque la transition entre 
 
 ###### Description
 
-[[Le Chanteur de Jazz]], sorti en 1927, est considéré comme le premier film parlant de l'histoire du cinéma, marquant une révolution technique et artistique. Réalisé par [[Alan Crosland]], ce film met en scène [[Al Jolson]] dans le rôle principal, un acteur célèbre pour ses performances musicales dynamiques. Le film, produit par [[Warner Bros.]], utilise un système innovant de son synchrone appelé [[Vitaphone]], permettant l'intégration de chansons et de dialogues, ce qui était inédit à l'époque. Bien que [[Le Chanteur de Jazz]] ait ouvert la voie au cinéma sonore, il est aussi controversé aujourd'hui pour son usage du maquillage de type [[blackface]], soulignant un aspect de la représentation raciale à l'époque.
+[[Le Chanteur de Jazz]], sorti en 1927, est considéré comme le premier film parlant de l'histoire du cinéma, marquant une révolution technique et artistique. Réalisé par [[Alan Crosland]], ce film met en scène [[Al Jolson]] dans le rôle principal, un acteur célèbre pour ses performances musicales dynamiques. Le film, produit par [[Warner Bros.]], utilise un système innovant de son synchrone appelé [[Vitaphone]], permettant l'intégration de chansons et de dialogues, ce qui était inédit à l'époque. Bien que [[Le Chanteur de Jazz]] ait ouvert la voie au cinéma sonore, il est aussi controversé aujourd'hui pour son usage du maquillage de type blackface, soulignant un aspect de la représentation raciale à l'époque.

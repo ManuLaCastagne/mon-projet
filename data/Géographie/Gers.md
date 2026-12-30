@@ -45,6 +45,6 @@ Le [[Gers]] est un département situé dans la région [[Occitanie]] dans le sud
 
 La préfecture du [[Gers]] est [[Auch]], une ville historique dotée d'une cathédrale impressionnante, la [[Cathédrale Sainte-Marie]], classée au patrimoine mondial de l'[[UNESCO]] en 1998. 
 
-Fait peu connu, le [[Gers]] est le plus grand producteur de canards gras en France, un record national qui contribue largement à la production de [[foie gras]], un mets emblématique de la gastronomie française. 
+Fait peu connu, le [[Gers]] est le plus grand producteur de canards gras en France, un record national qui contribue largement à la production de foie gras, un mets emblématique de la gastronomie française. 
 
 Enfin, le [[Gers]] est aussi célèbre pour ses festivals, notamment le festival de [[Jazz in Marciac]], fondé en 1978, qui attire chaque année des milliers d'amateurs de musique du monde entier.

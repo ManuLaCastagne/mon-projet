@@ -39,7 +39,7 @@ Quel compositeur est, avec [[Jean Cocteau]], le père spirituel du [[Les Six|gro
 
 Quel musicien est connu pour sa pièce inhabituelle, composée en 1893, intitulée [[Vexations]], qui doit être répétée 840 fois de suite pour être interprétée comme il l'avait envisagé ?
 
-Quel compositeur a imaginé la « [[musique d'ameublement]] », avec des pièces comme ''Tapisserie en fer forgé'' ?
+Quel compositeur a imaginé la « musique d'ameublement », avec des pièces comme ''Tapisserie en fer forgé'' ?
 
 ###### Description
 

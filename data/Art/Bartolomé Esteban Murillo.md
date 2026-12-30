@@ -47,7 +47,7 @@ Quel peintre, né à [[Séville]] en 1617, a peint de nombreuses Immaculées Con
 
 [[Bartolomé Esteban Murillo]] est un peintre espagnol né en 1617 à [[Séville]], connu pour ses représentations délicates et émouvantes de thèmes religieux ainsi que pour ses scènes de genre. 
 
-Bien qu'il soit souvent associé à l'[[art baroque]], ses œuvres se distinguent par une douceur particulière et l'utilisation magistrale de la lumière. 
+Bien qu'il soit souvent associé à l'art baroque, ses œuvres se distinguent par une douceur particulière et l'utilisation magistrale de la lumière. 
 
 Fait étonnant, Murillo est l'un des rares artistes de son époque à avoir formé un grand nombre d'élèves et d'assistants, contribuant ainsi de manière significative à l'école sévillane de peinture, et l'année de sa mort en 1682, il était le peintre le plus célèbre d'Espagne. 
 

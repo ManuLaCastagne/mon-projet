@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel engin de siège ressemblant à une tour mobile, utilisé par [[Démétrios Ier Poliorcète]] pour assiéger la ville de [[Rhodes]], est connu pour sa grande taille et sa structure complexe ?
 
-Comment appelle-t-on l'équipement militaire antique, principalement une tour de siège gigantesque, utilisé pour franchir les murs de forteresses pendant les batailles de l'époque [[hellénistique]] ?
+Comment appelle-t-on l'équipement militaire antique, principalement une tour de siège gigantesque, utilisé pour franchir les murs de forteresses pendant les batailles de l'époque hellénistique ?
 
 ###### Description
 

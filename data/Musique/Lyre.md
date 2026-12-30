@@ -32,7 +32,7 @@ revue_claude: 2026-12-19
 
 Quel instrument à cordes de la Grèce antique est l'attribut d'[[Apollon]] musagète, d'[[Orphée]] et de la muse [[Érato (Muse)|Érato]] ?
 
-De quel instrument à cordes de la Grèce antique la [[phorminx]] est-elle l'ancêtre ?
+De quel instrument à cordes de la Grèce antique la phorminx est-elle l'ancêtre ?
 
 Selon la mythologie grecque, quel instrument le dieu [[Hermès]] créa-t-il à partir d'une carapace de tortue ?
 

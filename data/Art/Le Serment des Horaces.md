@@ -33,7 +33,7 @@ revue_claude: 2026-12-23
 
 Quel tableau de [[Jacques-Louis David]], commandé par [[Louis XVI]] et peint en partie à Rome, est achevé en 1785 ?
 
-Quel tableau de [[Jacques-Louis David]], chef-d'œuvre du [[néoclassicisme]], montre trois frères romains s'engageant à combattre les champions de la cité d'Albe ?
+Quel tableau de [[Jacques-Louis David]], chef-d'œuvre du néoclassicisme, montre trois frères romains s'engageant à combattre les champions de la cité d'Albe ?
 
 Quel tableau commandé par le roi [[Louis XVI]] fut initialement présenté au [[Salon de 1785]] et est aujourd'hui conservé au musée du [[Louvre]] ?
 

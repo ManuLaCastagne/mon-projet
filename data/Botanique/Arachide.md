@@ -20,7 +20,7 @@ culture_g_justification: "La cacahuète est très familière et permet des quest
 
 ###### Questions
 
-De quelle plante la [[cacahuète]] est-elle la graine ?
+De quelle plante la cacahuète est-elle la graine ?
 ###### Description
 
 L'[[Arachide]], connue scientifiquement sous le nom d'[[Arachis hypogaea]], appartient à la famille des [[Fabacées]]. 

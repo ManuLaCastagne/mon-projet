@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 Quel courant religieux a été fondé en [[1534]] par une séparation de l'[[Église catholique]] sous l'impulsion d'un roi d'[[Angleterre]]?
 
-À quel mouvement religieux appartient la [[Communion anglicane]], qui compte environ [[85 millions]] de fidèles à travers le monde?
+À quel mouvement religieux appartient la [[Communion anglicane]], qui compte environ 85 millions de fidèles à travers le monde?
 
 Quel courant chrétien inclut des églises originaires de la Réforme anglaise, telle que l'[[Église d'Angleterre]]? <!-- score: 4 -->
 

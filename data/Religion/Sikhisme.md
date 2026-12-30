@@ -31,7 +31,7 @@ Quel est le nom de la religion monothéiste fondée par [[Guru Nanak]] au [[Punj
 
 Quelle religion interdit la coupe des cheveux pour ses fidèles et favorise le port du [[turban]] comme symbole d'égalité et de courage ?
 
-Dans quel courant religieux la langue sacrée utilisée pour rédiger leurs textes est-elle le [[gurmukhi]], une écriture développée au cours du 16ème siècle ?
+Dans quel courant religieux la langue sacrée utilisée pour rédiger leurs textes est-elle le gurmukhi, une écriture développée au cours du 16ème siècle ?
 
 ###### Description
 

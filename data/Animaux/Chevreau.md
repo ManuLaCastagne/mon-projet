@@ -22,17 +22,17 @@ culture_g_justification: "Le terme est compréhensible mais rarement interrogé 
 
 ###### Questions
 
-Quel est le nom donné au petit de la [[chèvre]] ?
+Quel est le nom donné au petit de la chèvre ?
 
 Quel nom était donné aux jeunes membres des [[Chevreaux de Lorraine]], le groupe musical populaire des années [[1960]] ?
 
-Quel terme désigne un jeune [[bouc]] qui figure dans les légendes de [[la Haute-Savoie]] permettant de voyager dans le temps ? <!-- score: 4 -->
+Quel terme désigne un jeune bouc qui figure dans les légendes de la [[Haute-Savoie]] permettant de voyager dans le temps ? <!-- score: 4 -->
 
 ###### Description
 
 Le [[Chevreau]] est le petit de la chèvre, dont le nom scientifique est *Capra aegagrus hircus*, et appartient à l'ordre des [[Artiodactyla]] et à la famille des [[Bovidae]].
 
-Originaire des régions montagneuses de [[l'Asie Mineure]] et du [[Moyen-Orient]], il est désormais présent dans le monde entier.
+Originaire des régions montagneuses de l'[[Asie Mineure]] et du [[Moyen-Orient]], il est désormais présent dans le monde entier.
 
 Dans de nombreuses cultures, le chevreau est souvent associé à l'innocence et au renouveau, symbolisant parfois la prospérité et la fertilité.
 

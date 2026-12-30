@@ -21,11 +21,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom du cartilage impliqué dans la modulation de la tension des [[cordes vocales]] et essentiel à la [[phonation]] humaine ?
+Quel est le nom du cartilage impliqué dans la modulation de la tension des cordes vocales et essentiel à la phonation humaine ?
 
-Quel type de cartilage joue un rôle crucial dans les mouvements des [[cordes vocales]] et dans la production de la voix chez les [[mammifères]] ?
+Quel type de cartilage joue un rôle crucial dans les mouvements des cordes vocales et dans la production de la voix chez les mammifères ?
 
-Comment appelle-t-on le cartilage situé sur la face dorsale du [[larynx]], servant au soutien des [[cordes vocales]] et intervenant dans l'ouverture et la fermeture de la [[glotte]] ?
+Comment appelle-t-on le cartilage situé sur la face dorsale du larynx, servant au soutien des cordes vocales et intervenant dans l'ouverture et la fermeture de la glotte ?
 
 ###### Description
 

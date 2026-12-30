@@ -47,7 +47,7 @@ Quelle penseuse a publié ''[[Les Origines du totalitarisme]]'' en 1951, l'anné
 
 [[Hannah Arendt]] était une philosophe et théoricienne politique allemande, naturalisée américaine, qui a profondément marqué le XXe siècle par ses réflexions audacieuses sur le totalitarisme, le jugement et la liberté. 
 
-Elle est surtout connue pour son œuvre majeure, "[[Les Origines du totalitarisme]]", publiée en 1951, qui analyse les systèmes politiques de [[l'Allemagne nazie]] et de l'[[Union soviétique]] sous [[Joseph Staline]]. 
+Elle est surtout connue pour son œuvre majeure, "[[Les Origines du totalitarisme]]", publiée en 1951, qui analyse les systèmes politiques de l'[[Allemagne nazie]] et de l'[[Union soviétique]] sous [[Joseph Staline]]. 
 
 Un fait étonnant concerne son relation avec le philosophe [[Martin Heidegger]] : bien qu'il ait adhéré au parti nazi en 1933, Arendt a maintenu une relation intellectuelle complexe et controversée avec lui, ignorant en partie ses affiliations politiques.
 

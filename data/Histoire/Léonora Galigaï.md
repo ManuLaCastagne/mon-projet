@@ -29,7 +29,7 @@ culture_g_justification: "Personnage de cour surtout connu pour son procès et s
 
 Quelle célèbre dame de compagnie, exécutée en [[1617]], était l'amie intime de [[Marie de Médicis]] ?
 
-Quel personnage, accusé de [[sorcellerie]] et d'avoir comploté contre le jeune [[Louis XIII]], a vu sa fortune confisquée avant son exécution ?
+Quel personnage, accusé de sorcellerie et d'avoir comploté contre le jeune [[Louis XIII]], a vu sa fortune confisquée avant son exécution ?
 
 Quelle personnalité historique, mariée à [[Concino Concini]], a joué un rôle influent à la cour de France avant d'être exécutée sur l'ordre de [[Louis XIII]] ?
 

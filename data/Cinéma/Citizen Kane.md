@@ -35,7 +35,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel film, réalisé par [[Cinéma/Orson Welles]] en 1941, est souvent mentionné comme le plus grand film de tous les temps selon plusieurs critiques et classements, notamment celui de l'[[American Film Institute]] ?
+Quel film, réalisé par [[Orson Welles]] en 1941, est souvent mentionné comme le plus grand film de tous les temps selon plusieurs critiques et classements, notamment celui de l'[[American Film Institute]] ?
 
 Quel long métrage a utilisé une technique innovante de narration en utilisant des flashbacks pour explorer la vie d'un magnat de la presse fictif nommé [[Charles Foster Kane]] ?
 
@@ -43,4 +43,4 @@ Quel film a provoqué la controverse à sa sortie en étant perçu comme une att
 
 ###### Description
 
-[[Citizen Kane]], réalisé par [[Cinéma/Orson Welles]] et sorti en 1941, est souvent considéré comme l'un des plus grands films de l'histoire du cinéma. Le film raconte l'ascension et la chute de [[Charles Foster Kane]], un magnat de la presse, personnage inspiré par le véritable éditeur [[William Randolph Hearst]]. La structure narrative innovante du film, qui utilise de multiples points de vue et un montage non linéaire, était révolutionnaire pour l'époque. [[Citizen Kane]] a été nominé pour neuf Oscars et a remporté celui du meilleur scénario original lors de la cérémonie de 1942.
+[[Citizen Kane]], réalisé par [[Orson Welles]] et sorti en 1941, est souvent considéré comme l'un des plus grands films de l'histoire du cinéma. Le film raconte l'ascension et la chute de [[Charles Foster Kane]], un magnat de la presse, personnage inspiré par le véritable éditeur [[William Randolph Hearst]]. La structure narrative innovante du film, qui utilise de multiples points de vue et un montage non linéaire, était révolutionnaire pour l'époque. [[Citizen Kane]] a été nominé pour neuf Oscars et a remporté celui du meilleur scénario original lors de la cérémonie de 1942.

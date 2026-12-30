@@ -37,7 +37,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel plasticien d'origine hongroise, né Győző Vásárhelyi en 1906 à [[Pécs]], passe pour le père de l'[[art optique]] ?
+Quel plasticien d'origine hongroise, né Győző Vásárhelyi en 1906 à [[Pécs]], passe pour le père de l'art optique ?
 
 Quel artiste dessine en 1972, avec son fils [[Yvaral]], le logotype de [[Renault]] ?
 

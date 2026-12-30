@@ -36,7 +36,7 @@ revue_claude: 2026-12-27
 
 Quel athlète est devenu le premier homme à courir le 100 mètres en moins de dix secondes lors des [[Jeux Olympiques|Jeux olympiques]] de [[1968]] à [[Mexico]] ?
 
-Quel sprinteur américain a remporté la médaille d'or du 100 mètres aux [[Jeux Olympiques|Jeux olympiques]] d'[[été 1968]] ?
+Quel sprinteur américain a remporté la médaille d'or du 100 mètres aux [[Jeux Olympiques|Jeux olympiques]] d'été [[1968]] ?
 
 Quel sprinteur américain détient le record du monde du 100 m de 1968 à 1983, avec 9 s 95 ?
 

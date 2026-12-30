@@ -21,11 +21,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel composé chimique est utilisé dans le traitement de la [[vitiligo]] et du [[psoriasis]] à travers la [[thérapie PUVA]] ?
+Quel composé chimique est utilisé dans le traitement de la vitiligo et du psoriasis à travers la [[thérapie PUVA]] ?
 
-Quel est le nom du produit chimique présent dans certaines [[plantes]] qui augmente la sensibilité de la [[peau]] à la lumière [[ultraviolet]]e ?
+Quel est le nom du produit chimique présent dans certaines plantes qui augmente la sensibilité de la peau à la lumière ultraviolete ?
 
-Quel agent actif retrouvé dans la graine de [[Psoralea corylifolia]] est étudié pour ses applications en [[dermatologie]] ?
+Quel agent actif retrouvé dans la graine de [[Psoralea corylifolia]] est étudié pour ses applications en dermatologie ?
 
 ###### Description
 

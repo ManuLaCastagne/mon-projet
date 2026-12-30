@@ -5,4 +5,4 @@ culture_g_justification: "Le korrigan appartient au folklore breton et peut appa
 
 ###### Questions
 
-Dans la [[mythologie bretonne]], quel mot venu de "[[nain]]" désigne un lutin espiègle ?
+Dans la mythologie bretonne, quel mot venu de "nain" désigne un lutin espiègle ?

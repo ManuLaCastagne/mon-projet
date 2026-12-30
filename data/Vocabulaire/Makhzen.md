@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel est le terme utilisé pour désigner l’administration traditionnelle du [[Maroc]], souvent associée à la monarchie marocaine ? <!-- score: 2 -->
 
-Quel mot est utilisé pour décrire l’influence centrale du [[gouvernement]] marocain, notamment dans le contexte contemporain ?  
+Quel mot est utilisé pour décrire l’influence centrale du gouvernement marocain, notamment dans le contexte contemporain ?  
 
 ###### Description
 

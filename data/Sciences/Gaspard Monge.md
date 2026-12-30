@@ -37,7 +37,7 @@ revue_claude: 2026-12-14
 
 Quel mathématicien est, avec Lamblardie et [[Lazare Carnot]], l'un des fondateurs de l'[[École polytechnique (France)|École polytechnique]] ?
 
-Quel mathématicien, fait comte de Péluse, travailla sur la théorie des [[équations aux dérivées partielles]] ?
+Quel mathématicien, fait comte de Péluse, travailla sur la théorie des équations aux dérivées partielles ?
 
 Quel mathématicien fut engagé en 1765 comme dessinateur à l'[[École royale du génie de Mézières]] ?
 

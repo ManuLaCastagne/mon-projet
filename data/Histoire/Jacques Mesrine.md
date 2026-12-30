@@ -35,7 +35,7 @@ revue_claude: 2026-12-01
 
 Quel braqueur a été abattu par la police le 2 novembre 1979, porte de Clignancourt, à [[Paris]] ?
 
-Quel célèbre criminel français, surnommé "l'homme aux [[mille visages]]", a publié son [[autobiographie]] en [[1977]] intitulée "L'Instinct de mort" ?
+Quel célèbre criminel français, surnommé "l'homme aux mille visages", a publié son autobiographie en [[1977]] intitulée "L'Instinct de mort" ?
 
 Qui a été l'un des criminels les plus recherchés de France dans les années [[1970]], connu pour ses multiples évasions spectaculaires, dont celle de la [[prison de la Santé]] en [[1978]] ?
 

@@ -34,7 +34,7 @@ Quel western de 1969, avec [[Paul Newman]] et [[Robert Redford]], vaut à [[Will
 
 ###### Description
 
-[[Butch Cassidy et le Kid]] est un [[film]] sorti en [[1969]], réalisé par [[George Roy Hill]].
+[[Butch Cassidy et le Kid]] est un film sorti en [[1969]], réalisé par [[George Roy Hill]].
 
 Les interprètes principaux incluent [[Paul Newman]] (Butch Cassidy), [[Robert Redford]] (Sundance Kid) et [[Katharine Ross]] (Etta Place).
 

@@ -45,6 +45,6 @@ La commune de [[La Chaise-Dieu]] se situe dans le département de la [[Haute-Loi
 
 Réputée pour son abbaye bénédictine fondée en 1043 par [[Robert de Turlande]], [[La Chaise-Dieu]] abrite également un festival de musique classique de renommée internationale créé en 1966. 
 
-Un fait étonnant est que la [[dalle funéraire]] de [[Clement VI]], Pape français originaire de la région, est conservée ici, ce qui en fait l'une des rares tombes papales situées hors de [[Vatican]].
+Un fait étonnant est que la dalle funéraire de [[Clement VI]], Pape français originaire de la région, est conservée ici, ce qui en fait l'une des rares tombes papales situées hors de [[Vatican]].
 
 Par ailleurs, l'église abbatiale de [[La Chaise-Dieu]] possède une mystérieuse fresque de la [[Danse Macabre]], bien conservée malgré les ravages du temps, qui date du [[XVe siècle]].

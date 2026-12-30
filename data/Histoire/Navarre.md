@@ -41,4 +41,4 @@ Le royaume atteignit son apogée sous le règne de [[Sancho III]], dit le Grand,
 
 Fait étonnant, en 1512, la partie sud de la [[Navarre]], alors sous contrôle du royaume de [[Castille]], a échappé à l'annexion par la France contrairement à ce qui est souvent cru, restant ainsi séparée de la [[Basse-Navarre]] qui devint française. 
 
-De nos jours, la [[Navarre]] est une communauté autonome d'[[Espagne]] avec sa propre langue régionale, le [[basque]], préservant ainsi son identité culturelle unique.
+De nos jours, la [[Navarre]] est une communauté autonome d'[[Espagne]] avec sa propre langue régionale, le basque, préservant ainsi son identité culturelle unique.

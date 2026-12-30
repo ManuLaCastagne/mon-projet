@@ -31,7 +31,7 @@ Dans quelle ville et en quelle année ont eu lieu les [[Jeux olympiques]] d'ét�
 
 Quelle édition des [[Jeux olympiques d'été]] a eu la particularité d'être la dernière avant une interruption de 12 ans à cause de la [[Seconde Guerre mondiale]] ?
 
-À quelle occasion la France a-t-elle accueilli pour la première fois des épreuves de [[paris hippiques]] aux [[Jeux olympiques]] ?
+À quelle occasion la France a-t-elle accueilli pour la première fois des épreuves de paris hippiques aux [[Jeux olympiques]] ?
 
 ###### Description
 

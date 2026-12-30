@@ -33,7 +33,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quel ancien champion de [[boxe]] a remporté le titre mondial des poids lourds pour la deuxième fois en 1994 à l'âge de 45 ans ? <!-- score: 4 -->
+Quel ancien champion de boxe a remporté le titre mondial des poids lourds pour la deuxième fois en 1994 à l'âge de 45 ans ? <!-- score: 4 -->
    
 Quel boxeur a prêté son nom à un gril électrique dégraissant, vendu à des millions d'exemplaires à partir de 1994 ?
 

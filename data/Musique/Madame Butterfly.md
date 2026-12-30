@@ -33,7 +33,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Quel [[opéra]] de [[Giacomo Puccini]], créé en 1904, raconte l'histoire tragique de [[Cio-Cio-San]], une [[geisha]] japonaise ?
+Quel opéra de [[Giacomo Puccini]], créé en 1904, raconte l'histoire tragique de [[Cio-Cio-San]], une geisha japonaise ?
 
 Quel est le titre de l'œuvre lyrique où le personnage principal attend en vain le retour de son époux [[Pinkerton]], un officier de la marine américaine ? <!-- score: 3 -->
 

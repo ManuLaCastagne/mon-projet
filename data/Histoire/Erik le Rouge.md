@@ -40,6 +40,6 @@ Qui est le père de [[Leif Erikson]], celui qui nomma le Groenland « Pays vert 
 
 Chassé d'[[Islande]] pour avoir commis plusieurs homicides, il découvrit et nomma le [[Groenland]] en 982, croyant que ce nom attrayant encouragerait les gens à s'y installer.
 
-Fait incroyable mais peu connu, il est le père de [[Leif Erikson]], qui est souvent crédité pour avoir découvert [[l'Amérique]] bien avant [[Christophe Colomb]].
+Fait incroyable mais peu connu, il est le père de [[Leif Erikson]], qui est souvent crédité pour avoir découvert l'[[Amérique]] bien avant [[Christophe Colomb]].
 
 Erik le Rouge a établi la première colonie permanente sur le Groenland en 986, qui demeura peuplée pendant près de 500 ans malgré les conditions climatiques extrêmes.

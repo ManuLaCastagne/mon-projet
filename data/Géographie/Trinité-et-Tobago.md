@@ -45,6 +45,6 @@ Quel pays avait pour Premier ministre l'historien Eric Williams, de 1962 à 1981
 
 Un fait étonnant est que [[Trinité-et-Tobago]] est devenue en 1962 la première nation des Caraïbes à explorer et exploiter activement le potentiel pétrolier de ses côtes, contribuant ainsi de manière significative à son PIB. 
 
-Le pays est aussi connu pour son [[carnaval]] coloré qui attire des milliers de visiteurs chaque année, particulièrement célèbre pour la musique [[calypso]], et l'invention du [[steelpan]], un instrument de musique fait de bidons de pétrole recyclés. 
+Le pays est aussi connu pour son carnaval coloré qui attire des milliers de visiteurs chaque année, particulièrement célèbre pour la musique [[calypso]], et l'invention du steelpan, un instrument de musique fait de bidons de pétrole recyclés. 
 
 En 2006, [[Trinité-et-Tobago]] a marqué l'histoire sportive en devenant le plus petit pays, par population, à se qualifier pour la [[Coupe du Monde de la FIFA]] en Allemagne, une réalisation inédite pour les amateurs de football de cette nation insulaire.

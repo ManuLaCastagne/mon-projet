@@ -33,11 +33,11 @@ revue_claude: 2026-12-12
 
 ###### Questions
 
-Quel joueur de [[tennis]] a remporté son premier tournoi de [[Grand Chelem]] à l'[[US Open]] en [[1990]] à seulement 19 ans, devenant ainsi le plus jeune vainqueur masculin de l'histoire de ce tournoi à l'époque ?
+Quel joueur de tennis a remporté son premier tournoi de [[Grand Chelem]] à l'[[US Open]] en [[1990]] à seulement 19 ans, devenant ainsi le plus jeune vainqueur masculin de l'histoire de ce tournoi à l'époque ?
 
 Quel joueur de tennis termine six saisons consécutives à la première place mondiale, de 1993 à 1998, un record de l'ère Open jusqu'en 2021 ?
 
-Quel joueur de [[tennis]] a remporté le dernier de ses 14 titres du [[Grand Chelem]] à l'[[US Open]] en [[2002]], marquant ainsi la fin de sa carrière avec une victoire en finale contre [[Andre Agassi]] ?
+Quel joueur de tennis a remporté le dernier de ses 14 titres du [[Grand Chelem]] à l'[[US Open]] en [[2002]], marquant ainsi la fin de sa carrière avec une victoire en finale contre [[Andre Agassi]] ?
 
 ###### Description
 

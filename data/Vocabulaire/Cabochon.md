@@ -5,5 +5,5 @@ tags:
 ---
 ###### Questions 
 
-Quel terme dérivé du latin "[[caput]]" désigne une [[Pierre précieuse]] non taillée ?
+Quel terme dérivé du latin "caput" désigne une [[Pierre précieuse]] non taillée ?
 

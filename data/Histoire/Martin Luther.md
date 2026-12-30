@@ -32,11 +32,11 @@ revue_claude: 2026-12-24
 
 ###### Questions
 
-Quel moine [[allemand]] a affiché ses [[95 thèses]] sur la porte de l'église de [[Wittenberg]] en [[1517]] ?
+Quel moine allemand a affiché ses [[95 thèses]] sur la porte de l'église de [[Wittenberg]] en [[1517]] ?
 
 Quel réformateur né à [[Eisleben]] en 1483 entreprend, réfugié sous le pseudonyme de « chevalier Georges », une traduction de la Bible en allemand ?
 
-Quel théologien a été excommunié par le pape [[Léon X]] en [[1521]] après avoir défié l'autorité de l'Église [[catholique]] ? <!-- score: 4 -->
+Quel théologien a été excommunié par le pape [[Léon X]] en [[1521]] après avoir défié l'autorité de l'Église catholique ? <!-- score: 4 -->
 
 ###### Description
 

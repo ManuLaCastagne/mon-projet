@@ -28,7 +28,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel régime politique instauré en [[Grèce]] a notamment été marqué par le coup d'État militaire du [[21 avril 1967]] ?
+Quel régime politique instauré en [[Grèce]] a notamment été marqué par le coup d'État militaire du 21 avril [[1967]] ?
 
 Quel nom donne-t-on au gouvernement autoritaire qui a régné sur la [[Grèce]] de [[1967]] à [[1974]] ?
 

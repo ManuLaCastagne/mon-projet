@@ -22,7 +22,7 @@ indice_6 :
 
 Dans le domaine de l'[[équitation]], quel terme désigne un mouvement acrobatique où le cheval détend brusquement ses postérieurs tout en restant sur place ?
 
-Quel mot, souvent utilisé dans les présentations de [[haute école]], décrit un saut du cheval où les antérieurs restent au sol tandis que les postérieurs exécutent une détente énergique ?
+Quel mot, souvent utilisé dans les présentations de haute école, décrit un saut du cheval où les antérieurs restent au sol tandis que les postérieurs exécutent une détente énergique ?
 
 Comment appelle-t-on le mouvement spectaculaire parfois utilisé dans les démonstrations équestres des spectacles classiques comme ceux de [[l'école espagnole de Vienne]] ?
 

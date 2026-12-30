@@ -35,7 +35,7 @@ revue_claude: 2026-12-27
 
 Dans quel film de 1993, réalisé par [[Harold Ramis]], un présentateur météo est coincé dans une boucle temporelle, vivant la même journée encore et encore ?
 
-Dans quelle comédie culte, mettant en vedette [[Bill Murray]], le personnage principal apprend-il à jouer du [[piano]] au fil des répétitions d'une journée répétée éternellement ?
+Dans quelle comédie culte, mettant en vedette [[Bill Murray]], le personnage principal apprend-il à jouer du piano au fil des répétitions d'une journée répétée éternellement ?
 
 ###### Description
 

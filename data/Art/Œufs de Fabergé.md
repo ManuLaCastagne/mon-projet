@@ -37,7 +37,7 @@ Quels objets précieux, offerts à Pâques par les tsars [[Alexandre III]] puis 
 
 Quelles pièces d'orfèvrerie impériale renferment une « surprise », comme la petite poule en or du premier exemplaire de 1885 ?
 
-Quels joyaux impériaux russes comptent l'exemplaire du [[transsibérien]], offert en 1900, qui contient un train miniature en or ?
+Quels joyaux impériaux russes comptent l'exemplaire du transsibérien, offert en 1900, qui contient un train miniature en or ?
 
 ###### Description
 

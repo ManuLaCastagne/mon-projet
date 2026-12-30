@@ -34,7 +34,7 @@ revue_claude: 2026-12-27
 
 Quel pionnier de l'informatique a publié en [[1843]] un article qui est considéré comme le premier programme informatique de l'histoire ?
 
-Quelle mathématicienne et collaboratrice de [[Charles Babbage]] est reconnue pour sa contribution significative à la conception de la [[machine analytique]] ? <!-- score: 4 -->
+Quelle mathématicienne et collaboratrice de [[Charles Babbage]] est reconnue pour sa contribution significative à la conception de la machine analytique ? <!-- score: 4 -->
 
 Quelle personnalité britannique née en [[1815]], fille du poète [[Lord Byron]], est connue pour son rôle dans l'avènement de l'informatique ? <!-- score: 6 -->
 ###### Description

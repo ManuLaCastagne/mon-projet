@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel terme désigne un organisme dont toutes les cellules sont dans un état [[haploïde]], comme chez certaines espèces de [[plantes]] et [[champignons]]?
+Quel terme désigne un organisme dont toutes les cellules sont dans un état haploïde, comme chez certaines espèces de plantes et champignons?
 
 ###### Description
 

@@ -58,7 +58,7 @@ Il ne doit pas être confondu avec le [[Padel|padel]], sport de raquette imagin�
 
 ###### Archives description
 
-Le [[paddle]], également connu sous le nom de [[stand up paddle]], est un sport de glisse nautique qui trouve ses origines à [[Honolulu]], à [[Hawaï]], où il a été popularisé dans les années 1940. <!-- cm034 corrigée 2026-11-25 -->
+Le [[paddle]], également connu sous le nom de stand up paddle, est un sport de glisse nautique qui trouve ses origines à [[Honolulu]], à [[Hawaï]], où il a été popularisé dans les années 1940. <!-- cm034 corrigée 2026-11-25 -->
 
 Un fait étonnant est que le [[paddle]] a connu une croissance fulgurante dans les années 2000, et en 2013, il a été reconnu comme l'activité nautique ayant la plus forte progression mondiale. <!-- cm034 corrigée 2026-11-25 -->
 

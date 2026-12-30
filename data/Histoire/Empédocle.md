@@ -35,7 +35,7 @@ Quel philosophe présocratique serait mort, selon une légende déjà réfutée 
 
 Qui a proposé la théorie des quatre éléments, à savoir la terre, l'eau, l'air et le feu, au Ve siècle av. J.-C. ?
 
-Quel penseur grec, né vers 490 av. J.-C. à [[Agrigente]], croit en la [[transmigration des âmes]] ?
+Quel penseur grec, né vers 490 av. J.-C. à [[Agrigente]], croit en la transmigration des âmes ?
 
 ###### Description
 

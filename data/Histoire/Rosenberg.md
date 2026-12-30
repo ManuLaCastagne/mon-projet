@@ -43,7 +43,7 @@ Ethel Rosenberg, née Greenglass le 28 septembre 1915, et son époux Julius, né
 
 Ingénieur au service des transmissions de l'armée américaine, Julius est recruté par le [[NKVD]] en 1942 ; l'enquête sur l'espionnage atomique de [[Los Alamos]] remonte en 1950 à [[David Greenglass]], frère d'Ethel, qui accuse son beau-frère d'être le cerveau de l'affaire. 
 
-Jugés coupables le 5 avril 1951 lors d'un procès présidé par le juge [[Irving Kaufman]], ils clament leur innocence et sont exécutés sur la [[chaise électrique]] le 19 juin 1953 à la [[prison de Sing Sing]] ; leurs deux fils sont adoptés par [[Abel Meeropol]], auteur de la chanson « [[Strange Fruit]] ». 
+Jugés coupables le 5 avril 1951 lors d'un procès présidé par le juge [[Irving Kaufman]], ils clament leur innocence et sont exécutés sur la chaise électrique le 19 juin 1953 à la [[prison de Sing Sing]] ; leurs deux fils sont adoptés par [[Abel Meeropol]], auteur de la chanson « [[Strange Fruit]] ». 
 
 Ce sont les seules personnes condamnées à mort puis exécutées pour espionnage dans le monde occidental après la [[Seconde Guerre mondiale]]. Ils ne doivent pas être confondus avec l'idéologue nazi [[Alfred Rosenberg]].
 

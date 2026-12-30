@@ -32,7 +32,7 @@ Quelle créature a inspiré les mécanismes d'ajustement focal des lentilles dan
 
 Le [[Caméléon]] est un reptile de l'ordre des [[Squamata]] et appartient à la famille des [[Chamaeleonidae]].
 
-Son nom scientifique est [[Chamaeleonidae]], et il est couramment trouvé sur l'île de [[Madagascar]] ainsi que dans des parties de [[l'Afrique]] et de [[l'Asie]] du Sud.
+Son nom scientifique est [[Chamaeleonidae]], et il est couramment trouvé sur l'île de [[Madagascar]] ainsi que dans des parties de l'[[Afrique]] et de l'[[Asie]] du Sud.
 
 Dans de nombreuses cultures, le caméléon symbolise le changement et l'adaptabilité en raison de sa capacité unique à modifier la couleur de sa peau.
 

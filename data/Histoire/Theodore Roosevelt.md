@@ -45,4 +45,4 @@ Avant sa présidence, il s'illustre par son engagement dans la [[Guerre hispano-
 
 Un fait peu connu à propos de [[Theodore Roosevelt]] est qu'il a été le plus jeune président des [[États-Unis]] en prenant ses fonctions à l'âge de 42 ans, un record qu'il détient toujours en ce qui concerne quelqu'un devenant président par succession. 
 
-De plus, en 1906, il a reçu le [[Prix Nobel de la Paix]] pour son rôle de médiateur dans la fin de la [[guerre russo-japonaise]], devenant ainsi le premier Américain à recevoir cette prestigieuse récompense.
+De plus, en 1906, il a reçu le [[Prix Nobel de la Paix]] pour son rôle de médiateur dans la fin de la guerre russo-japonaise, devenant ainsi le premier Américain à recevoir cette prestigieuse récompense.

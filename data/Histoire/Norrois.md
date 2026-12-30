@@ -25,11 +25,11 @@ culture_g_justification: "Notion linguistique utile pour les Vikings et les lang
 ![Image de Pierre de Rök](https://upload.wikimedia.org/wikipedia/commons/d/d6/R%C3%B6kstenen_2.jpg)
 ###### Questions
 
-Quel était le groupe linguistique utilisé par les [[Vikings]] islandais dans les [[sagas]] du XIIe siècle ?  
+Quel était le groupe linguistique utilisé par les [[Vikings]] islandais dans les sagas du XIIe siècle ?  
 
 Quelle langue était parlée par les colons nordiques établis au [[Groenland]] lors de sa découverte en [[986]] ? <!-- score: 4 -->
 
-Quel est le nom de la langue ancestrale dont dérive le [[férosien]], parlé aux [[Îles Féroé]] ?
+Quel est le nom de la langue ancestrale dont dérive le férosien, parlé aux [[Îles Féroé]] ?
 
 ###### Description
 

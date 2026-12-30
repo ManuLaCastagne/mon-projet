@@ -28,7 +28,7 @@ revue_claude: 2026-12-13
 
 Quel Père de l'Église, né en [[354]] à [[Thagaste]], a rédigé les [[Confessions]], considéré comme l'un des premiers ouvrages autobiographiques de l'histoire ?
 
-Quel philosophe et théologien, dont les écrits ont profondément influencé la pensée chrétienne médiévale, a établi la doctrine du [[péché originel]] ?
+Quel philosophe et théologien, dont les écrits ont profondément influencé la pensée chrétienne médiévale, a établi la doctrine du péché originel ?
 
 Quel saint fut évêque d'[[Hippone]] de 395 jusqu'à sa mort en 430 ?
 

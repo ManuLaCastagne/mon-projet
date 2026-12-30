@@ -44,6 +44,6 @@ Quel penseur du début du [[XVIIIe siècle]], associé au mouvement empiriste, a
 
 Contrairement à la croyance populaire qui associe plus souvent cette approche à [[David Hume]], c'est [[Berkeley]] qui a avancé l'idée que les objets n'existent que dans la mesure où ils sont perçus par un esprit. 
 
-Fait étonnant, [[George Berkeley]] a laissé une marque durable dans le domaine académique et géographique avec la ville américaine de [[Berkeley]], en [[Géographie/Californie]], qui porte son nom et héberge l'université de [[University of California]], l'une des plus prestigieuses au monde. 
+Fait étonnant, [[George Berkeley]] a laissé une marque durable dans le domaine académique et géographique avec la ville américaine de [[Berkeley]], en [[Californie]], qui porte son nom et héberge l'université de [[University of California]], l'une des plus prestigieuses au monde. 
 
 En [[1734]], il est nommé évêque de [[Cloyne]], en [[Irlande]], où il a passé la dernière partie de sa vie à écrire et à peaufiner ses théories philosophiques.

@@ -47,4 +47,4 @@ Né en 1788 à [[Londres]], il a laissé une empreinte indélébile en littérat
 
 Un fait étonnant, mais peu connu sur [[Lord Byron]], est qu'il était passionné par les animaux exotiques et possédait un ours apprivoisé alors qu'il étudiait à l'[[Université de Cambridge]], car les chiens étaient interdits dans les dortoirs.
 
-En dehors de sa carrière littéraire, il a également joué un rôle important dans l'[[indépendance grecque]], mourant en 1824 à Missolonghi après avoir soutenu activement la lutte contre l'Empire ottoman.
+En dehors de sa carrière littéraire, il a également joué un rôle important dans l'indépendance grecque, mourant en 1824 à Missolonghi après avoir soutenu activement la lutte contre l'Empire ottoman.

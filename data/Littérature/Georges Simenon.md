@@ -44,7 +44,7 @@ Quel romancier s'est installé en 1963 à Épalinges, au nord de [[Lausanne]] ?
 
 [[Georges Simenon]] est un écrivain belge renommé, connu principalement pour avoir créé le célèbre personnage de [[Jules Maigret]]. 
 
-Né à [[Géographie/Liège]] le 13 février 1903, il commence sa carrière littéraire dès l'âge de 16 ans sous divers pseudonymes avant de s'imposer sous son vrai nom. 
+Né à [[Liège]] le 13 février 1903, il commence sa carrière littéraire dès l'âge de 16 ans sous divers pseudonymes avant de s'imposer sous son vrai nom. 
 
 Fait étonnant, [[Simenon]] détient le record du nombre de romans écrits par un seul auteur, avec plus de 400 titres à son actif, dont 75 mettant en scène le commissaire [[Maigret]]. 
 
