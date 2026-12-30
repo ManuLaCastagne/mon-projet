@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Peintre régionaliste américain dont American Gothic est l'un des tableaux les plus reproduits et parodiés au monde, présent dans les quiz d'art."
 creation: cm033
-revue_claude: 2026-12-06
+revue_claude: 2026-12-30
 ---
 
 ###### Questions

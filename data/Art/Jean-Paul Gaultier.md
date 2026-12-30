@@ -28,16 +28,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Créateur français mondialement identifié par la marinière, Madonna et Le Cinquième Élément, Jean-Paul Gaultier est surtout utile dans les thèmes mode et culture populaire."
+revue_claude: 2026-12-30
 ---
 ![Image de Jean-Paul Gaultier](https://upload.wikimedia.org/wikipedia/commons/4/41/Jean_Paul_Gaultier_im_Schwuz_am_17-Mar-2015_arte_2.jpg)
 
 ###### Questions
 
-Quel célèbre créateur de mode français a conçu les costumes du film [[Le Cinquième Élément]] réalisé par [[Luc Besson]] en 1997 ?
+Quel créateur de mode français a dessiné les costumes du film « [[Le Cinquième Élément]] » de [[Luc Besson]], sorti en 1997 ?
 
 Quel designer a présenté sa première collection de haute couture en 1997 après avoir été reconnu pour ses créations avant-gardistes en prêt-à-porter ?
 
-Quel styliste a été juge dans l'émission de télévision française [[Danse avec les stars]] en 2019, partageant son expertise artistique avec le public ?
+Quel couturier devient en 2021 juré de la onzième saison de [[Danse avec les stars]] ?
 
 ###### Description
 

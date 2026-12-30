@@ -33,14 +33,14 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Peintre notable des Nabis, Vuillard demeure cependant une connaissance spécialisée, avec une fréquence limitée dans les quiz généralistes."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-30
 ---
 ![Image de Édouard Vuillard](https://upload.wikimedia.org/wikipedia/commons/b/b2/%C3%89douard_Vuillard_001.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/07/%28Albi%29_Romain_Coolus_%281906%29_-_Edouard_Vuillard_-_Mus%C3%A9e_d%27Orsay.jpg -->
 
 ###### Questions
 
-Quel peintre nabi a vécu presque toute sa vie auprès de sa mère, corsetière, dont l'atelier a inspiré nombre de ses intérieurs ?
+Quel peintre nabi a vécu auprès de sa mère, qui vivait de la couture, jusqu'à la mort de celle-ci en 1928, et l'a peinte dans de nombreux intérieurs ?
 
 Quel peintre nabi était le beau-frère de [[Ker-Xavier Roussel]], qui avait épousé sa sœur Marie ?
 

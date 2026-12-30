@@ -30,14 +30,14 @@ nationalite:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Miss Tic est une figure identifiable du street art parisien, mais ses apparitions dans les quiz restent occasionnelles et centrées sur quelques faits."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-30
 ---
 ![Image de Miss.Tic](https://upload.wikimedia.org/wikipedia/commons/f/f1/Miss.Tic_2012.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/c2/Lille_23_rue_voltaire_miss_tic.jpg -->
 
 ###### Questions
 
-Quelle pochoiriste a été arrêtée et condamnée en 1997 pour avoir peint ses figures et ses jeux de mots sur les murs de Paris ?
+Quelle pochoiriste est arrêtée en 1997 pour avoir peint ses figures et ses jeux de mots sur les murs de Paris ?
 
 Quelle pochoiriste, née à [[Paris]] en 1956, a investi dès 1985 les murs de Ménilmontant, de [[Montmartre]] et de la Butte-aux-Cailles ?
 

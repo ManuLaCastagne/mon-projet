@@ -10,21 +10,22 @@ date:
 debut: 1945
 fin: 
 indice_1 : 
-  - Jean Dubuffet
-indice_2 : 
   - créations d'institutions non conventionnelles
-indice_3 : 
+indice_2 : 
   - art des marges
+indice_3 : 
+  - œuvres de patients psychiatriques
 indice_4 : 
   - absence de formation artistique traditionnelle
 indice_5 : 
-  - œuvres de patients psychiatriques
-indice_6 : 
   - auto-didactes
+indice_6 : 
+  - Jean Dubuffet
 questions:
  - Synonyme de spontané,  je dois mon nom à Jean Dubuffet qui répertoria mes productions.
 culture_g_score: 68
 culture_g_justification: "Notion bien identifiée de l’art moderne, reliée à Dubuffet, à l’autodidaxie, à la psychiatrie et aux formes marginales de création."
+revue_claude: 2026-12-30
 ---
 ![Image de Art brut](https://upload.wikimedia.org/wikipedia/commons/f/f2/Art_Brut_biennale_Hengelo_2023.jpg)
 
@@ -32,9 +33,9 @@ culture_g_justification: "Notion bien identifiée de l’art moderne, reliée à
 
 Quel courant artistique, initié par [[Jean Dubuffet]] en 1945, désigne des œuvres réalisées par des personnes exemptes de culture artistique traditionnelle ?
 
-Comment appelle-t-on le mouvement artistique dont les créations sont souvent attribuées à des artistes autodidactes ou marginalisés, concept formalisé par [[Jean Dubuffet]] peu après [[la Seconde Guerre mondiale]] ?
+À quel art est consacrée la collection de l'association l'Aracine, reçue en 1999 par le musée de Villeneuve-d'Ascq, agrandi de 2006 à 2010 pour la présenter ?
 
-Quelle approche artistique, développée dans les années 1940, englobe des travaux souvent produits dans des contextes psychiatriques ou sociaux, et a été nommée par [[Jean Dubuffet]] ? <!-- score: 6 -->
+Quel art est défendu par la Compagnie fondée en 1948 à l'initiative de [[Jean Dubuffet]], dont [[André Breton]] démissionne en 1951 ?
 
 ###### Description
 

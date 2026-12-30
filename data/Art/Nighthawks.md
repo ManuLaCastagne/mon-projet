@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Tableau le plus célèbre d'Edward Hopper, très reproduit et cité dans la culture populaire."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-30
 ---
 
 ###### Questions

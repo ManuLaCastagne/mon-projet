@@ -10,29 +10,30 @@ date:
 debut: 1470
 fin: 1528
 indice_1 : 
-  - Retable d'Issenheim
-indice_2 : 
-  - peintre allemand de la Renaissance
-indice_3 : 
-  - Isenheim Altarpiece
-indice_4 : 
   - influence sur les surréalistes
-indice_5 : 
-  - Musée Unterlinden
-indice_6 : 
+indice_2 : 
   - spiritualité chrétienne
+indice_3 : 
+  - peintre allemand de la Renaissance
+indice_4 : 
+  - Musée Unterlinden
+indice_5 : 
+  - Isenheim Altarpiece
+indice_6 : 
+  - Retable d'Issenheim
 questions:
  - Entre 1512 et 1516, quel peintre allemand réalise son chef-d'œuvre en exécutant la partie peinte du retable "Antonin d'Issenheim" ?
 culture_g_score: 48
 culture_g_justification: "Grünewald est surtout interrogé pour le retable d'Issenheim et sa peinture religieuse, ce qui limite sa fréquence auprès du grand public."
+revue_claude: 2026-12-30
 ---
 ![Image de Matthias Grunwald](https://upload.wikimedia.org/wikipedia/commons/7/7c/Joachim_von_Sandrart-Teutsche_Academie_der_Edlen_Bau_Bild_und_Mahlerey-Kuenste-Matthias_Gruenewald-1679.jpg)
 
 ###### Questions
 
-En 1515, qui a illustré de manière saisissante la crucifixion du [[Christ]], reflétant le style expressionniste avant l'heure ? <!-- score: 5 -->
+Quel peintre allemand, de son vrai nom Mathis Gothart Nithart, doit le nom sous lequel il est connu à [[Joachim von Sandrart]] ?
 
-Qui a réalisé le retable d'[[Issenheim]] ? <!-- score: 5 -->
+Quel peintre a réalisé vers 1512-1516 le retable d'[[Issenheim]], conservé au musée Unterlinden de Colmar ?
 ###### Description
 
 [[Matthias Grunwald]], mieux connu sous le nom de [[Matthias Grünewald]], était un peintre et graveur allemand du début du XVIe siècle, actif principalement entre 1500 et 1528. 

@@ -8,7 +8,7 @@ tags:
 date: 1964
 culture_g_score: 44
 culture_g_justification: "Fondation importante de l’art moderne et contemporain à Saint-Paul-de-Vence, mais relativement peu fréquente dans les quiz généralistes."
-revue_claude: 2026-12-24
+revue_claude: 2026-12-30
 ---
 
 ###### Questions

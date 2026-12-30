@@ -20,16 +20,17 @@ indice_6 :
   - La Bohème
 culture_g_score: 31
 culture_g_justification: "Tableau classique de Poussin, L’Inspiration du Poète reste néanmoins une œuvre précise et peu sollicitée dans les quiz généralistes."
+revue_claude: 2026-12-30
 ---
 ![Image de L'Inspiration du Poète](https://upload.wikimedia.org/wikipedia/commons/4/44/L%27Inspiration_du_po%C3%A8te_-_circa_1629_-_Nicolas_Poussin_-_Louvre_-_RF_1774.jpg)
 
 ###### Questions
 
-Dans quel tableau célèbre de [[René Magritte]] de 1939 trouve-t-on une pipe bien que l'œuvre affirme que cette pipe n'est pas une pipe ?
+Quel tableau de [[Nicolas Poussin]] montre [[Apollon]] assis entre une muse et un poète, peut-être [[Virgile]] ?
 
-Quelle œuvre de [[Marcel Duchamp]] créée en 1917 a défié les conventions artistiques en utilisant un objet du quotidien transformé par l'imagination de l'artiste ?
+Quel tableau de Poussin le [[Musée du Louvre]] acquiert-il en 1911, après un passage dans la galerie de la comtesse de Verrue ?
 
-Quel terme fiscal a été inventé par [[Heinrich Heine]] pour décrire l'élan créatif irrépressible qui saisit un poète en présence d'une muse inspirante ?
+Quelle toile de Poussin a une version voisine à [[Hanovre]], où un poète boit à la coupe que lui tend Apollon ?
 
 ###### Description
 
