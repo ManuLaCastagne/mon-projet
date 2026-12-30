@@ -6,28 +6,28 @@ tags:
 debut: 1982
 fin: 
 indice_1 : 
-  - Roger Hanin
-indice_2 : 
   - film français
-indice_3 : 
-  - gangsters et mafia
-indice_4 : 
+indice_2 : 
   - années 1980
+indice_3 : 
+  - règlement de comptes
+indice_4 : 
+  - gangsters et mafia
 indice_5 : 
   - réalisateur Alexandre Arcady
 indice_6 : 
-  - règlement de comptes
+  - Roger Hanin
 pays:
   - "France"
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film français marquant des années 1980, mais principalement mobilisé dans des questions de cinéma national et de gangster."
-revue_claude: 2026-11-24
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261229190228.png]]
 ###### Questions
 
-Quel film français de [[1982]], réalisé par [[Alexandre Arcady]], met en scène un patriarche mafieux nommé [[Raymond Bettoun]] aux côtés de son fils joué par [[Richard Berry]] ?
+Dans quel film d'[[Alexandre Arcady]] sorti en 1982 [[Richard Berry]] joue-t-il Maurice, le fils du patriarche du clan Bettoun ?
 
 Dans quel film de gangsters d'[[Alexandre Arcady]] [[Jean-Louis Trintignant]] joue-t-il le commissaire Duche ?
 

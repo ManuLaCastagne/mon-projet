@@ -31,14 +31,15 @@ metier:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Figure française connue de la danse et de la télévision, mais dont les apparitions en quiz généralistes restent limitées."
+revue_claude: 2026-12-30
 ---
 ![Image de Marie-Claude Pietragalla](https://upload.wikimedia.org/wikipedia/commons/c/c5/Marie-Claude-Pietragalla_2015.jpg)
 
 ###### Questions
 
-Quelle personnalité télévisuelle est devenue danseuse étoile au [[Ballet de l'Opéra national de Paris]] ? <!-- score: 5 -->
+Quelle danseuse est nommée étoile du [[Ballet de l'Opéra national de Paris]] en décembre 1990, après avoir dansé Kitri dans « [[Don Quichotte]] » ?
 
-Qui a  co-fondé la compagnie de danse [[Le Théâtre du Corps]] avec [[Julien Derouault]] ? <!-- score: 5 -->
+Quelle danseuse étoile fonde en 2005 la compagnie [[Le Théâtre du Corps]] avec [[Julien Derouault]] ?
 ###### Description
 
 [[Marie-Claude Pietragalla]] est une danseuse et chorégraphe française reconnue pour son influence dans le monde de la danse contemporaine. Elle a intégré le [[Ballet de l'Opéra de Paris]] en 1979, devenant première danseuse en 1988, puis danseuse étoile en 1990 sous la direction de [[Rudolf Noureev]].

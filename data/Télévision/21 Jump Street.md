@@ -7,22 +7,23 @@ tags:
 debut: 1987
 fin: 
 indice_1 : 
-  - Johnny Depp
-indice_2 : 
-  - Tom Hanson
-indice_3 : 
-  - Captain Fuller
-indice_4 : 
   - Holly Robinson Peete
+indice_2 : 
+  - Captain Fuller
+indice_3 : 
+  - Tom Hanson
+indice_4 : 
+  - Infiltration
 indice_5 : 
   - Lycée
 indice_6 : 
-  - Infiltration
+  - Johnny Depp
 pays:
   - "États-Unis"
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Série connue pour avoir révélé Johnny Depp et pour son concept policier, mais d’importance télévisuelle modérée."
+revue_claude: 2026-12-30
 ---
 ![Image de 21 Jump Street](https://upload.wikimedia.org/wikipedia/commons/e/e8/21_Jump_Street.svg)
 

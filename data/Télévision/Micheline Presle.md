@@ -25,7 +25,7 @@ metier:
 culture_g_score: 62
 culture_g_justification: "Grande actrice française des années 1940, devenue populaire à la télévision avec Les Saintes Chéries ; repère utile du cinéma et de la télévision français."
 creation: cm033
-revue_claude: 2026-12-28
+revue_claude: 2026-12-30
 ---
 
 ###### Questions
@@ -36,7 +36,7 @@ Quelle actrice joue en 1947 la femme mariée qui cède aux avances d'un lycéen,
 
 Quelle actrice française, née en 1922 et morte en 2024, est la mère de la réalisatrice [[Tonie Marshall]] ?
 
-Quelle actrice épouse le 3 septembre 1949 à Santa Barbara le réalisateur américain [[William Marshall (réalisateur)|William Marshall]], tout juste divorcé de [[Michèle Morgan]] ? <!-- cm043 enrichissement 2026-12-28 -->
+Quelle actrice épouse le 3 septembre 1949 à [[Santa Barbara]] le réalisateur américain [[William Marshall (réalisateur)|William Marshall]], tout juste divorcé de [[Michèle Morgan]] ? <!-- cm043 enrichissement 2026-12-28 -->
 
 ###### Description
 
@@ -44,4 +44,4 @@ Micheline Presle, de son vrai nom Micheline Chassagne, est une actrice français
 
 Partie aux États-Unis avec son second mari, le réalisateur [[William Marshall (réalisateur)|Bill Marshall]], elle voit sa carrière décliner avant de retrouver une grande popularité au milieu des années 1960 grâce à la série « [[Les Saintes Chéries]] », où elle incarne Ève Lagarde aux côtés de [[Daniel Gélin]]. Sa fille [[Tonie Marshall]] la dirige entre autres dans « [[Vénus Beauté (Institut)]] » (1999).
 
-À la fin des années 1940, elle rencontre le réalisateur [[William Marshall (réalisateur)|William Marshall]], récemment divorcé de [[Michèle Morgan]], dont il a eu un fils, [[Mike Marshall]]. Elle divorce de son premier mari, le joueur de tennis Michel Lefort, le 8 janvier 1949 et épouse Marshall le 3 septembre suivant à Santa Barbara ; ils divorcent en 1955. <!-- cm043 enrichissement 2026-12-28 -->
+À la fin des années 1940, elle rencontre le réalisateur [[William Marshall (réalisateur)|William Marshall]], récemment divorcé de [[Michèle Morgan]], dont il a eu un fils, [[Mike Marshall]]. Elle divorce de son premier mari, le joueur de tennis Michel Lefort, le 8 janvier 1949 et épouse Marshall le 3 septembre suivant à [[Santa Barbara]] ; ils divorcent en 1955. <!-- cm043 enrichissement 2026-12-28 -->

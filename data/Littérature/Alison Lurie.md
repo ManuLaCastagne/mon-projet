@@ -9,17 +9,17 @@ date:
 debut: 1926
 fin: 2020
 indice_1:
-  - Prix Pulitzer
-indice_2:
-  - Foreign Affairs
-indice_3:
-  - romancière américaine
-indice_4:
-  - satire de la société
-indice_5:
   - The War Between the Tates
-indice_6:
+indice_2:
   - enseignante à l'université de Cornell
+indice_3:
+  - satire de la société
+indice_4:
+  - Foreign Affairs
+indice_5:
+  - Prix Pulitzer
+indice_6:
+  - romancière américaine
 nationalite:
   - "États-Unis"
 metier:
@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Romancière américaine récompensée par le Pulitzer, Alison Lurie reste une référence relativement spécialisée dans les quiz francophones."
+revue_claude: 2026-12-30
 ---
 ![Image de Alison Lurie](https://upload.wikimedia.org/wikipedia/en/1/15/Alison_Lurie%2C_1981.jpg)
 
@@ -35,9 +36,9 @@ culture_g_justification: "Romancière américaine récompensée par le Pulitzer,
 
 En 1985, quelle romancière reçoit le prix Pulitzer pour "[[Liaisons étrangères]]" qui met en scène deux universitaires américains en congé à Londres? <!-- score: 2 -->
 
-Qui est l'auteure du livre intime de 1984, "[[The Truth About Lorin Jones]]", qui explore la vie d'une femme artiste fictive et a été salué pour son exploration des rôles de genre ?
+Quelle romancière américaine reçoit le prix Femina étranger pour « [[La Vérité sur Lorin Jones]] » (1988), sur les difficultés d'une biographe ?
 
-Quelle professeure de littérature à [[Cornell University]] a été largement reconnue pour ses travaux sur la littérature pour enfants, publiant "[[Don't Tell the Grown-Ups]]" en 1990 ?
+Quelle romancière situe « Conflits de famille » (1974) dans une université de Corinth inspirée de l'[[Université Cornell]], où elle enseigne ?
 
 ###### Description
 

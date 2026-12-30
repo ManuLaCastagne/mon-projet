@@ -7,21 +7,23 @@ tags:
 debut: 1950
 fin: 
 indice_1 : 
-  - organisation de médias
-indice_2 : 
   - fondée en 1950
-indice_3 : 
-  - réseau Eurovision
-indice_4 : 
-  - association professionnelle de radiodiffusion
-indice_5 : 
+indice_2 : 
   - Genève
-indice_6 : 
+indice_3 : 
+  - association professionnelle de radiodiffusion
+indice_4 : 
+  - organisation de médias
+indice_5 : 
   - concours annuel de chanson
+indice_6 : 
+  - réseau Eurovision
 questions:
- - En 1954, à quelle organisation nouvellement créée, regroupant différentes chaînes étrangères, la télévision française adhère-t-elle?
 culture_g_score: 68
 culture_g_justification: "Organisation moins connue sous son nom que l'Eurovision, mais très rentable grâce à ses liens avec la radio, la télévision et les échanges européens."
+questions_tv_archivees:
+  - En 1954, à quelle organisation nouvellement créée, regroupant différentes chaînes étrangères, la télévision française adhère-t-elle?
+revue_claude: 2026-12-30
 ---
 ![Image de Union européenne de radio-télévision](https://upload.wikimedia.org/wikipedia/commons/e/ee/Batiment_de_l%27Union_europ%C3%A9enne_de_radio-t%C3%A9l%C3%A9vision_-_Le_Grand-Saconnex.jpg)
 
@@ -31,7 +33,9 @@ Quelle organisation créée en [[1950]] à [[Torquay]] avait pour objectif initi
 
 Quel groupement est responsable de l'organisation et de la diffusion du [[Concours Eurovision de la chanson]], événement qui a débuté en [[1956]] ? <!-- score: 3 -->
 
-Quel organisme international a négocié l'un des premiers accords pour la mise en place du [[réseau Eurovision]], facilitant la diffusion simultanée de contenus télévisuels à travers l'Europe en [[1954]] ?
+Quelle organisation de radiodiffuseurs publics a son siège au [[Grand-Saconnex]], dans le canton de [[Genève]] ?
+
+En 1954, quelle organisation de radiodiffuseurs, fondée quatre ans plus tôt à Torquay, met en service le réseau Eurovision ? <!-- source: tv -->
 
 ###### Description
 

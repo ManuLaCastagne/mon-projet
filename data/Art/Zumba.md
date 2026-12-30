@@ -28,16 +28,15 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Activité mondiale très reconnaissable, mais principalement exploitable pour des questions de loisirs, de danse et de culture populaire."
+revue_claude: 2026-12-30
 ---
 ![Image de Zumba](https://upload.wikimedia.org/wikipedia/commons/3/38/US_Army_52862_Zumba_adds_Latin_dance_to_fitness_routine.jpg)
 
 ###### Questions
 
-En quelle discipline artistique, créée en 1999 en [[Colombie]] par l'entraîneur [[Alberto "Beto" Pérez]], mélange-t-on fitness et danses latines pour offrir un programme d'exercices accessible et divertissant ? <!-- score: 6 -->
+Quel programme de fitness sur musiques latines a été inventé dans les années 1990 par le chorégraphe colombien [[Beto Pérez]] ?
 
-Quel programme d'activité physique, souvent pratiqué en groupe sur des musiques dynamiques, a gagné en popularité mondiale depuis les années 2000 et est devenu une marque déposée avec des millions de pratiquants ?
-
-Comment nomme-t-on le phénomène international qui, dès 2001, s'est répandu rapidement aux [[États-Unis]] puis dans le monde, combinant des mouvements de danse et d'aérobie sur des musiques comme la salsa, le merengue et la cumbia ?
+Quel concept de fitness dansé arrive à Miami en 2001, quand son créateur quitte sa Colombie natale pour l'y développer ?
 
 ###### Description
 

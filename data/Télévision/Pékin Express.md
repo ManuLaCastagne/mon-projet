@@ -26,12 +26,13 @@ pays:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Émission d’aventure durable et très connue, ouvrant sur les animateurs, les pays traversés, les règles et les stratégies."
+revue_claude: 2026-12-30
 ---
 ![Image de Pékin Express](https://upload.wikimedia.org/wikipedia/commons/c/ca/P%C3%A9kin_Express_S14_%28Gr%C3%A8ce%29.png)
 
 ###### Questions
 
-Quel programme télévisé a vu sa première saison tournée entre [[Pékin]] et [[Bombay]] en 2006, mettant en avant des défis de vitesse et d'endurance pour les participants ?
+Quelle course de [[M6]] présentée par [[Stéphane Rotenberg]] emprunte en 2006, pour sa première saison, la route du Transsibérien depuis le pied de la tour Eiffel ?
 
 ###### Description
 

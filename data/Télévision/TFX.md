@@ -7,21 +7,22 @@ tags:
 debut: 2018
 fin: 
 indice_1 : 
-  - chaîne de télévision française
-indice_2 : 
-  - groupe TF1
-indice_3 : 
-  - anciennement NT1
-indice_4 : 
-  - audience jeune adulte
-indice_5 : 
   - lancée en 2005
-indice_6 : 
+indice_2 : 
+  - audience jeune adulte
+indice_3 : 
   - télé-réalité et divertissement
+indice_4 : 
+  - chaîne de télévision française
+indice_5 : 
+  - groupe TF1
+indice_6 : 
+  - anciennement NT1
 questions:
  - Quelle chaîne, anciennement appelée NT1, diffuse des émissions de téléréalité comme "Mamans et célèbres" et "10 couples parfaits"?
 culture_g_score: 32
 culture_g_justification: "Chaîne de la TNT identifiable par son ancien nom NT1, mais peu importante et peu fréquente dans les quiz généralistes."
+revue_claude: 2026-12-30
 ---
 ![Image de TFX](https://upload.wikimedia.org/wikipedia/commons/d/d3/TFX_logo.svg)
 
@@ -29,9 +30,7 @@ culture_g_justification: "Chaîne de la TNT identifiable par son ancien nom NT1,
 
 Quelle chaîne de télévision française a remplacé [[NT1]] en janvier 2018 ?
 
-Quelle chaîne a diffusé le programme américain [[Are You the One?]] dès sa version française en 2019 ?
-
-Sur quelle chaîne a été diffusée la série musicale [[Les Mystères de l'Amour]] à partir de 2011 avant de changer de réseau ?
+Quelle chaîne gratuite du groupe [[TF1]], destinée aux jeunes adultes, a été lancée le 31 mars 2005 par [[AB Groupe]] ?
 
 ###### Description
 

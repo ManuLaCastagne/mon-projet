@@ -9,17 +9,17 @@ date:
 debut: 1994
 fin: 
 indice_1:
-  - Jean Reno
-indice_2:
-  - Natalie Portman
-indice_3:
-  - film de Luc Besson
-indice_4:
-  - tueur à gages
-indice_5:
-  - Mathilda
-indice_6:
   - plante verte
+indice_2:
+  - Mathilda
+indice_3:
+  - tueur à gages
+indice_4:
+  - Natalie Portman
+indice_5:
+  - film de Luc Besson
+indice_6:
+  - Jean Reno
 questions:
   - En 1994, dans quel film de Luc Besson un tueur à gages, incarné par Jean Reno...
 realisateur:
@@ -29,6 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Thriller culte de Luc Besson, fréquemment associé à Jean Reno, Natalie Portman, Gary Oldman et au cinéma des années 1990."
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261229132353.png]]
 
@@ -36,7 +37,7 @@ culture_g_justification: "Thriller culte de Luc Besson, fréquemment associé à
 
 En 1994, dans quel film de [[Luc Besson]] un tueur à gages est incarné par Jean Reno ?
 
-En 1994, quel film met en scène Mathilda, une jeune fille de 14 ans ?
+Dans quel film de 1994 [[Natalie Portman]] fait-elle ses débuts à l'écran dans le rôle de Mathilda, une fillette de douze ans ?
 
 ###### Description
 

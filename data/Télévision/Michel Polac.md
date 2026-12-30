@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 50
 culture_g_justification: "Figure de la radio et de la télévision françaises, associée au Masque et la Plume et à Droit de réponse."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-30
 ---
 
 ###### Questions

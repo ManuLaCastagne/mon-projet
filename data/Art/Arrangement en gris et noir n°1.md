@@ -1,8 +1,9 @@
 ---
 culture_g_score: 60
 culture_g_justification: "Œuvre célèbre de Whistler, principalement utile pour connaître son titre alternatif et son rapport singulier à la musique."
+revue_claude: 2026-12-30
 ---
 
 ###### Questions
 
-Quel est l'autre nom de la peinture "[[Portrait de la mère de Whistler]]" peinte en 1871 par [[James Abbott McNeill Whistler]] qui aimait faire des analogies avec la musique ?
+Quel titre musical [[James Abbott McNeill Whistler]] a-t-il donné au portrait de sa mère, peint en 1871 et conservé au [[Musée d'Orsay]] ?

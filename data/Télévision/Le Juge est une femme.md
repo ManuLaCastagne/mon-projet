@@ -9,19 +9,20 @@ date:
 debut: 1993
 fin: 
 indice_1:
-  - Juge Alice Nevers
-indice_2:
   - Procureur Jacques Moreau
-indice_3:
-  - Actrice Marine Delterme
-indice_4:
-  - Enquêtes criminelles
-indice_5:
-  - Série policière française
-indice_6:
+indice_2:
   - Tribunal et justice
+indice_3:
+  - Enquêtes criminelles
+indice_4:
+  - Série policière française
+indice_5:
+  - Actrice Marine Delterme
+indice_6:
+  - Juge Alice Nevers
 culture_g_score: 53
 culture_g_justification: "Série policière française durable et identifiable par Alice Nevers, mais relativement limitée à l’univers des fictions judiciaires."
+revue_claude: 2026-12-30
 ---
 ![Image de Le Juge est une femme](https://upload.wikimedia.org/wikipedia/commons/c/c1/Stevenson_-_Herminston%2C_le_juge_pendeur.djvu)
 
@@ -29,13 +30,13 @@ culture_g_justification: "Série policière française durable et identifiable p
 
 Dès 2002, dans quelle série télé Marine Delterme a-t-elle incarné [[Alice Nevers]], une magistrate enquêtant avec les forces de police ?
 
-De 1993 à 2002, dans quelle série [[Florence Pernelle]] a-t-elle incarné un juge aux côtés de [[Frédéric Diefenthal]] ?
+De 1993 à 2002, dans quelle série [[Florence Pernel]] incarne-t-elle la magistrate Florence Larrieu, secondée par le lieutenant Colas ([[Frédéric Diefenthal]]) ?
 
-Quel est le titre de la série télévisée française dans laquelle [[Marine Delterme]] joue le rôle principal depuis 2009, succédant à [[Nathalie Besançon]] ?
+Quelle série télévisée française est adaptée d'une trilogie de romans de [[Noëlle Loriot]] ?
 
-Quel est l'intitulé de la série policière française créée par [[Élisabeth Rappeneau]] et diffusée pour la première fois en 1993 sur [[France 2]] ?
+Quelle série policière française a été diffusée pour la première fois sur [[TF1]] le 11 novembre 1993 ?
 
-Comment s'appelle la série télévisée française qui compte plus de [[120 épisodes]] et qui se concentre sur les affaires traitées par des magistrates françaises ? <!-- score: 4 -->
+Quelle série française compte 138 épisodes, dont 17 consacrés à la magistrate Florence Larrieu ?
 
 ###### Description
 

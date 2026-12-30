@@ -8,17 +8,17 @@ date:
   - 1990/03/27
 annee: 1990
 indice_1 : 
-  - Cyril Hanouna
-indice_2 : 
-  - Touche Pas à Mon Poste
-indice_3 : 
-  - chroniqueuse
-indice_4 : 
-  - DJ
-indice_5 : 
-  - mannequin
-indice_6 : 
   - blonde
+indice_2 : 
+  - mannequin
+indice_3 : 
+  - DJ
+indice_4 : 
+  - chroniqueuse
+indice_5 : 
+  - Cyril Hanouna
+indice_6 : 
+  - Touche Pas à Mon Poste
 nationalite:
   - "France"
 metier:
@@ -27,12 +27,13 @@ metier:
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Chroniqueuse de téléréalité et de télévision contemporaine, avec une faible importance et peu d'angles de quiz indépendants."
+revue_claude: 2026-12-30
 ---
 ![Image de Kelly Vedovelli](https://upload.wikimedia.org/wikipedia/commons/3/32/The_automobile%2C_its_construction_and_management%3B_%28IA_automobileitscon00lave%29.pdf)
 
 ###### Questions
 
-Qui a joué le rôle de la maîtresse de cérémonie dans le clip « [[Bella]] » de [[Gims]], sorti en 2013 ?
+Quelle chroniqueuse de télévision s'est fait connaître en 2013 en dansant le flamenco dans le clip « [[Bella]] » de [[Gims|Maître Gims]] ?
 ###### Description
 
 [[Kelly Vedovelli]], née en 1990, est une personnalité française connue principalement pour son rôle de chroniqueuse dans l'émission de télévision [[Touche pas à mon poste]] animée par [[Cyril Hanouna]] sur [[C8]]. 

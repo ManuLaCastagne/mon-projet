@@ -10,31 +10,32 @@ date:
 debut: 1333
 fin: 
 indice_1 : 
-  - Japon
+  - tradition
 indice_2 : 
-  - masques
+  - drame
 indice_3 : 
   - chant
 indice_4 : 
   - danse
 indice_5 : 
-  - drame
+  - masques
 indice_6 : 
-  - tradition
+  - Japon
 questions:
  - Terme court qui définit le théâtre japonais…
 culture_g_score: 68
 culture_g_justification: "Le théâtre nô est une forme majeure du patrimoine japonais, exploitable en théâtre, rituel, musique, masques et histoire culturelle."
+revue_claude: 2026-12-30
 ---
 ![Image de No (théâtre)](https://upload.wikimedia.org/wikipedia/commons/6/6e/Sheldonian_Theatre_Interior%2C_Oxford%2C_UK_-_Diliff.jpg)
 
 ###### Questions
 
-Est-ce que [[Molière]] a remporté le [[Prix Goncourt]] pour une de ses pièces de théâtre ?
+Quelle forme de drame lyrique japonais a été fondée au XIVe siècle par l'acteur [[Kan'ami]] et son fils [[Zeami]] ?
 
-Le [[Théâtre de l'Odéon]] a-t-il été inauguré au [[XXe siècle]] ?
+Quel art dramatique japonais repose sur le yūgen, que René Sieffert traduit par « charme subtil » ?
 
-Le dramaturge [[William Shakespeare]] a-t-il écrit des pièces de théâtre après l'année 1616 ?
+Quel art dramatique japonais, joué en alternance avec le kyōgen, a été proclamé en 2001 patrimoine immatériel par l'[[UNESCO]] ?
 
 ###### Description
 

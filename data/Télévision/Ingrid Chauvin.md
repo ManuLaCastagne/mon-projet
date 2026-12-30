@@ -7,17 +7,17 @@ tags:
 debut: 1973
 fin: 
 indice_1 : 
-  - Demain nous appartient
+  - Dolmen
 indice_2 : 
-  - actrice française
+  - Les Toqués
 indice_3 : 
   - TF1
 indice_4 : 
-  - Dolmen
-indice_5 : 
-  - Les Toqués
-indice_6 : 
   - télévision française
+indice_5 : 
+  - actrice française
+indice_6 : 
+  - Demain nous appartient
 nationalite:
   - "France"
 metier:
@@ -25,14 +25,13 @@ metier:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Actrice populaire des séries françaises, régulièrement associée à Demain nous appartient, Dolmen et à son parcours télévisuel."
+revue_claude: 2026-12-30
 ---
 ![Image de Ingrid Chauvin](https://upload.wikimedia.org/wikipedia/commons/f/fb/Ingrid_Chauvin.jpg)
 
 ###### Questions
 
-Quelle actrice joue le rôle principal avec son personnage de [[Chloé Delcourt]] dans [[Demain nous appartient]] ? <!-- score: 5 -->
-
-Qui a réalisé cet autobiographique et touchant, diffusé en [[2015]] sur [[Téva]], met en lumière le parcours personnel et les épreuves traversées par après la perte de sa fille Jade ?
+Quelle actrice incarne depuis 2017 Chloé Delcourt dans le feuilleton « [[Demain nous appartient]] » de [[TF1]] ?
 
 ###### Description
 

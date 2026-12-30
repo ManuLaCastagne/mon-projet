@@ -7,17 +7,17 @@ tags:
 debut: 1953
 fin: 
 indice_1 : 
-  - Canal+
-indice_2 : 
-  - Nulle Part Ailleurs
-indice_3 : 
   - Les Enfants du Rock
-indice_4 : 
+indice_2 : 
   - présentateur
-indice_5 : 
+indice_3 : 
   - humour
-indice_6 : 
+indice_4 : 
   - Les Guignols de l'info
+indice_5 : 
+  - Canal+
+indice_6 : 
+  - Nulle Part Ailleurs
 nationalite:
   - "France"
 metier:
@@ -26,16 +26,17 @@ metier:
 identite: a_verifier
 culture_g_score: 76
 culture_g_justification: "Animateur emblématique de Canal+, exploitable via plusieurs émissions, la radio, le cinéma et la culture télévisuelle française."
+revue_claude: 2026-12-30
 ---
 ![Image de Antoine de Caunes](https://upload.wikimedia.org/wikipedia/commons/d/d0/Antoine_de_Caunes_2013.jpg)
 
 ###### Questions
 
-Quel célèbre animateur a présenté l'émission de [[Canal+]] "[[Nulle Part Ailleurs]]" de 1990 à 1997 ? <!-- score: 5 -->
+Quel humoriste de « [[Nulle part ailleurs]] » anime de 1987 à 1995 l'arrivée des invités, interviewés ensuite par [[Philippe Gildas]] ?
 
-Qui a incarné le personnage du journaliste décalé Rapido dans l'émission musicale diffusée sur [[BBC Two]] en 1988 ?
+Quel animateur français présente à partir de 1993 l'émission « Eurotrash » sur [[Channel 4]], d'abord avec [[Jean-Paul Gaultier]] ?
 
-Quel animateur a succédé à [[Philippe Gildas]] pour présenter "Le Grand Journal" sur [[Canal+]] en 2013 ?
+Quel animateur succède en août 2013 à [[Michel Denisot]] à la présentation du « Grand Journal » ?
 
 ###### Description
 

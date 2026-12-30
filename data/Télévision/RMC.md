@@ -7,29 +7,28 @@ tags:
 debut: 2001
 fin: 
 indice_1 : 
-  - radio d'information
-indice_2 : 
-  - station créée en 1943 à Monaco
-indice_3 : 
   - change de format en 2001
+indice_2 : 
+  - popularité en France
+indice_3 : 
+  - radio d'information
 indice_4 : 
   - actualités sportives
 indice_5 : 
-  - Les Grandes Gueules
+  - station créée en 1943 à Monaco
 indice_6 : 
-  - popularité en France
+  - Les Grandes Gueules
 culture_g_score: 76
 culture_g_justification: "Marque médiatique française importante, à la fois radio et télévision, régulièrement liée à l’information, au sport et à l’actualité."
+revue_claude: 2026-12-30
 ---
 ![Image de RMC](https://upload.wikimedia.org/wikipedia/commons/3/3a/Logo_RMC_Sport_2_2018.svg)
 
 ###### Questions
 
-Quel média français, originellement une station de radio fondée en [[1943]], a élargi son offre en créant une chaîne de télévision en [[1997]] ? <!-- score: 4 -->
+Quelle radio, inaugurée le 1er juillet 1943 à [[Monaco]] par une allocution de [[Maurice Chevalier]], a toujours émis vers la France ?
 
-Quel groupe a lancé en [[2005]] la chaîne de télévision 100 % information continue portant le même nom que son réseau de radio ?  
-
-Sous quel sigle est connu le média qui a diffusé en exclusivité le projet "Back to [[Hellfest]]" en [[2021]] ?
+Quelle radio, reprise en 2001 par [[Alain Weill]], se recentre sur le format « Info, Talk, Sport » ?
 
 ###### Description
 

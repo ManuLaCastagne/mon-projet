@@ -27,16 +27,17 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure significative de la Révolution française, de l’abolition des discriminations et de la protection du patrimoine, mais moins incontournable que les grands révolutionnaires."
+revue_claude: 2026-12-30
 ---
 ![Image de Abbé Grégoire](https://upload.wikimedia.org/wikipedia/commons/5/56/Henri_Gregoire.jpg)
 
 ###### Questions
 
-Quel prêtre et homme politique a dénoncé le concept de [[vandalisme]] de ceux qui détruisaient le patrimoine artistique et architectural pendant la [[Révolution]] ?
+Quel prêtre révolutionnaire dénonce, dans un rapport à la Convention du 31 août 1794, les destructions opérées par le « [[vandalisme]] » ?
 
 ###### Description
 
-[[Abbé Grégoire]], de son vrai nom [[Henri Grégoire]], est né en 1750 et a été l'une des figures emblématiques de la Révolution française en défendant l'abolition des privilèges et l'émancipation des Juifs. 
+[[Abbé Grégoire]], de son vrai nom [[Henri Grégoire]], est né en 1750 et a été l'une des figures emblématiques de la [[Révolution française]] en défendant l'abolition des privilèges et l'émancipation des Juifs. 
 
 En tant que fervent promoteur de l'éducation pour tous, il a joué un rôle crucial dans la création du Conservatoire des arts et métiers en 1794, une institution dédiée à la formation technique et scientifique.
 

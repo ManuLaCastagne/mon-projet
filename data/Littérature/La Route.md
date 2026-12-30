@@ -6,7 +6,8 @@ tags:
   - États-Unis
 date:
   - 1927/00/00
-debut: 1927
+debut: 2006
+debut_archive_cm030: 1927
 fin: 
 indice_1 : 
   - La Comédie humaine
@@ -24,7 +25,7 @@ questions:
  - Dans quel roman de Cormac McCarthy, publié en France en 2008, un jeune garçon accompagne-t-il...
 culture_g_score: 80
 culture_g_justification: "Roman post-apocalyptique majeur de Cormac McCarthy, régulièrement identifié par le Pulitzer, son adaptation et son intrigue père-fils."
-revue_claude: 2026-12-29
+revue_claude: 2026-12-30
 ---
 ![Image de La Route](https://upload.wikimedia.org/wikipedia/commons/7/7a/Amboy_%28California%2C_USA%29%2C_Hist._Route_66_--_2012_--_1.jpg)
 

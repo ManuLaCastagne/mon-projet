@@ -8,17 +8,17 @@ date:
   - 1993/10/29
 annee: 1993
 indice_1 : 
-  - Les Marseillais
+  - livre Glow Up
 indice_2 : 
-  - télé-réalité
+  - make-up artist
 indice_3 : 
   - influenceuse
 indice_4 : 
-  - make-up artist
-indice_5 : 
-  - livre Glow Up
-indice_6 : 
   - réseaux sociaux
+indice_5 : 
+  - télé-réalité
+indice_6 : 
+  - Les Marseillais
 nationalite:
   - "France"
 metier:
@@ -26,16 +26,17 @@ metier:
 identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Personnalité de téléréalité connue dans un public ciblé, mais très peu rentable pour une culture générale généraliste."
+revue_claude: 2026-12-30
 ---
 ![Image de Alix Desmoineaux](https://upload.wikimedia.org/wikipedia/commons/2/29/Arnaud_Chiche.jpg)
 
 ###### Questions
 
-Quel est le nom complet de la candidate de téléréalité qui a participé à l'émission [[Les Marseillais]] en 2020 ? <!-- score: 4 -->
+Quelle candidate des [[Les Marseillais aux Caraïbes|Marseillais aux Caraïbes]] avait débuté en téléréalité en 2018 dans l'émission « Zéro Complexe » ?
 
-Quelle influenceuse, née en 1993, a gagné en notoriété après avoir participé à l'émission [[Les Princes et les Princesses de l'Amour]] sur [[W9]] ?
+Quelle influenceuse, passée par [[Les Princes et les Princesses de l'Amour|Les Princes et Princesses de l'amour]], a coécrit le livre « Glow Up » sur la confiance en soi ?
 
-Qui a incarné le rôle de [[Margot]] dans la web-série [[Les Aventureuses]], diffusée pour la première fois en 2021 ? <!-- score: 4 -->
+Quelle ancienne candidate de téléréalité a fait ses débuts au cinéma en 2025 dans « [[Mercato]] » aux côtés de [[Jamel Debbouze]] ?
 
 ###### Description
 

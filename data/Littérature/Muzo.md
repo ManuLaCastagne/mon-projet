@@ -22,6 +22,7 @@ indice_6:
   - humour belge
 culture_g_score: 40
 culture_g_justification: "Personnage secondaire de la bande dessinée Placid et Muzo, reconnaissable par les amateurs mais peu rentable pour un généraliste."
+revue_claude: 2026-12-30
 ---
 ![Image de Muzo](https://upload.wikimedia.org/wikipedia/commons/b/be/Muzo%2C_Colombia_%28aerial_view%29.jpg)
 

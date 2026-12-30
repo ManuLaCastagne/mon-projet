@@ -10,17 +10,17 @@ date:
 debut: 1912
 fin: 1971
 indice_1 : 
-  - Festival d'Avignon
+  - figure du théâtre français
 indice_2 : 
-  - TNP (Théâtre National Populaire)
+  - acteur et réalisateur
 indice_3 : 
   - mise en scène
 indice_4 : 
   - popularisation du théâtre
 indice_5 : 
-  - acteur et réalisateur
+  - TNP (Théâtre National Populaire)
 indice_6 : 
-  - figure du théâtre français
+  - Festival d'Avignon
 nationalite:
   - "France"
 metier:
@@ -29,7 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 67
 culture_g_justification: "Jean Vilar est un repère important du théâtre français grâce au Festival d’Avignon, au TNP et à la démocratisation culturelle."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-30
 ---
 
 

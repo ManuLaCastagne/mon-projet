@@ -18,6 +18,7 @@ indice_6:
 culture_g_score: 40
 culture_g_justification: "Muse des Sonnets pour Hélène de Ronsard, utile en poésie de la Renaissance."
 creation: cm033
+revue_claude: 2026-12-30
 ---
 
 ###### Questions
@@ -32,4 +33,4 @@ Quelle muse de Ronsard, en deuil d'un amant tué à la guerre, [[Catherine de M�
 
 Fille d'honneur de la reine [[Catherine de Médicis]], elle est la dernière grande muse de [[Pierre de Ronsard]]. La reine demande au poète de consoler par des vers la jeune femme, qui a perdu son amant à la guerre.
 
-Ronsard, bien plus âgé qu'elle, lui consacre les Sonnets pour Hélène, publiés en 1578 dans une nouvelle édition des Amours. Le recueil compare la jeune femme à Hélène de Troie et contient le célèbre sonnet « Quand vous serez bien vieille ».
+Ronsard, bien plus âgé qu'elle, lui consacre les [[Sonnets pour Hélène]], publiés en 1578 dans une nouvelle édition des Amours. Le recueil compare la jeune femme à Hélène de Troie et contient le célèbre sonnet « Quand vous serez bien vieille ».

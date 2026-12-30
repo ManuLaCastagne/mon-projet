@@ -23,16 +23,15 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Émission patrimoniale très connue en France, mais principalement interrogée sous l’angle du patrimoine et de la télévision."
+revue_claude: 2026-12-30
 ---
 ![Image de Des racines et des ailes](https://upload.wikimedia.org/wikipedia/commons/b/bf/Le_fort_Lib%C3%A9ria_-_Des_Racines_et_des_Ailes_-_YouTube.webm)
 
 ###### Questions
 
-Quelle émission, débutée en [[1997]], explore le patrimoine culturel et architectural à travers des documentaires immersifs ?
+Quel magazine de reportages sur le patrimoine est présenté par [[Carole Gaessler]] depuis 2014 ?
 
-Quel programme télévisé diffusé sur [[France 3]] et créé par [[Patrick de Carolis]] met en avant l'héritage français grâce à des reportages approfondis ? <!-- score: 6 -->
-
-Quelle émission, dont le titre évoque à la fois l'idée de stabilité et d'évasion, continue d'attirer les téléspectateurs depuis plus de 25 ans ?
+Quel magazine de [[France 3]], créé par [[Patrick de Carolis]] et Patrick Charles, est diffusé pour la première fois le 26 novembre 1997 ?
 
 ###### Description
 

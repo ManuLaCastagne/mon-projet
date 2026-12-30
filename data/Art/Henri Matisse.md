@@ -10,17 +10,17 @@ date:
 debut: 1869
 fin: 1954
 indice_1:
-  - fauvisme
-indice_2:
-  - La Danse
-indice_3:
-  - peintre français
-indice_4:
-  - couleurs vives
-indice_5:
-  - papiers découpés
-indice_6:
   - Nice
+indice_2:
+  - papiers découpés
+indice_3:
+  - couleurs vives
+indice_4:
+  - peintre français
+indice_5:
+  - fauvisme
+indice_6:
+  - La Danse
 questions:
   - Quel peintre français auteur de "La Danse" a réalisé "Portes-fenêtres à Collioure" ?
 nationalite:
@@ -31,18 +31,18 @@ metier:
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Matisse est une figure fondamentale de l’art moderne, avec le fauvisme, la peinture, les papiers découpés, Jazz et de nombreuses œuvres célèbres."
+revue_claude: 2026-12-30
 ---
-
 
 ![Image de Henri Matisse](https://upload.wikimedia.org/wikipedia/commons/b/b1/Portrait_of_Henri_Matisse_1933_May_20.jpg)
 
 ###### Questions
 
-Quel artiste a découvert l'[[art]] après avoir reçu un coffret de peintures pendant sa convalescence en 1890 ?
+Quel peintre, alors clerc de notaire à Saint-Quentin, a commencé à peindre en 1890 avec une boîte de peinture offerte par sa mère pendant une appendicite ?
 
-Quel peintre français a été l'un des principaux représentants du mouvement du [[Fauvisme]], courant artistique ayant émergé au début du [[XXe siècle]] ? <!-- score: 6 -->
+Quel peintre a été le chef de file du [[fauvisme]], né du scandale du [[Salon d'automne]] de 1905 ?
 
-Quel célèbre artiste a réalisé d'importantes œuvres de découpage, dont la série "Jazz" publiée en 1947 ? <!-- score: 2 -->
+Quel artiste a publié en 1947 « Jazz », un livre illustré de papiers gouachés et découpés ?
 ###### Description
 
 [[Henri Matisse]] est un peintre et sculpteur français, considéré comme l'un des plus grands artistes du XXe siècle, né en 1869 à [[Cateau-Cambrésis]]. 

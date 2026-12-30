@@ -10,17 +10,17 @@ date:
 debut: 1977
 fin: 
 indice_1 : 
-  - danseur étoile né à Bordeaux
-indice_2 : 
-  - chorégraphe pour Black Swan
-indice_3 : 
-  - mari de Natalie Portman
-indice_4 : 
-  - directeur de la danse à l'Opéra de Paris
-indice_5 : 
-  - fondateur de la compagnie L.A. Dance Project
-indice_6 : 
   - musique et poésie dans ses créations
+indice_2 : 
+  - fondateur de la compagnie L.A. Dance Project
+indice_3 : 
+  - directeur de la danse à l'Opéra de Paris
+indice_4 : 
+  - danseur étoile né à Bordeaux
+indice_5 : 
+  - chorégraphe pour Black Swan
+indice_6 : 
+  - mari de Natalie Portman
 questions:
  - Quel danseur et chorégraphe a été directeur de la danse à l'Opéra de Paris de 2014 à 2016?
 nationalite:
@@ -31,6 +31,7 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Sa direction de la danse à l’Opéra de Paris et son lien avec Black Swan donnent quelques questions, sans importance générale majeure."
+revue_claude: 2026-12-30
 ---
 ![Image de Benjamin Millepied](https://upload.wikimedia.org/wikipedia/commons/0/0e/Benjamin_Millepied_2015.jpg)
 
@@ -38,7 +39,7 @@ culture_g_justification: "Sa direction de la danse à l’Opéra de Paris et son
 
 Quel chorégraphe français, né à [[Bordeaux]] en 1977, a été directeur de la danse au [[Ballet de l'Opéra national de Paris]] en 2014 ?
 
-Quel époux de [[Natalie Portman]] a participé à la création des chorégraphies du film [[Black Swan]] en 2010 ?
+Quel danseur, futur époux de [[Natalie Portman]], a signé les chorégraphies du film [[Black Swan]] en 2010 ?
 
 Quel danseur a cofondé la compagnie de danse [[LA Dance Project]] à [[Los Angeles]] en 2012 ?
 

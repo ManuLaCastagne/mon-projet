@@ -30,17 +30,15 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Animateur et musicien associé à une émission yé-yé majeure, utile pour les questions sur la télévision musicale française."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-30
 ---
 ![Image de Albert Raisner](https://upload.wikimedia.org/wikipedia/commons/8/8a/TrioRaisner-1953.png)
 
 ###### Questions
 
-Quel animateur a créé la célèbre émission de musique à la télévision française, [[Âge tendre et tête de bois]], diffusée pour la première fois en [[1961]] ?
+Quel animateur crée l'émission de variétés « [[Âge tendre et tête de bois]] », diffusée pour la première fois en 1961 ?
 
-Dans les années [[1970]], quel présentateur de télévision fut également reconnu comme un talentueux joueur d'harmonica ?
-
-Qui a été un pionnier de la télévision musicale française, au point d'accueillir des stars telles que [[Johnny Hallyday]] et [[Sylvie Vartan]] dans ses émissions ?
+Quel harmoniciste, futur animateur de télévision, forme en 1943 son premier trio d'harmonicas ?
 
 ###### Description
 

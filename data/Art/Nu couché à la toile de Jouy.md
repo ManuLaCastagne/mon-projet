@@ -23,16 +23,17 @@ indice_6 :
   - peinture du XXe siècle
 culture_g_score: 27
 culture_g_justification: "Cette œuvre précise est très peu connue et ne constitue qu'une référence ponctuelle de l'histoire de la peinture."
+revue_claude: 2026-12-30
 ---
 ![Image de Nu couché à la toile de Jouy](https://upload.wikimedia.org/wikipedia/commons/c/c4/Jouy_-_Les_Chansons_de_l%E2%80%99ann%C3%A9e%2C_1888.djvu)
 
 ###### Questions
 
-Quelle œuvre de [[Pierre-Antoine Mongin]], réalisée en 1791, combine des motifs de [[toile de Jouy]] et la représentation d'une figure allongée inspirée de l'art néoclassique ?
+Quel tableau de [[Léonard Foujita]] montre [[Kiki de Montparnasse]] en odalisque alanguie ?
 
-Quel tableau unique de la fin du XVIIIe siècle associe l'art textile français à l'influence de [[François Boucher]] dans sa représentation d'une figure féminine ?
+Quel tableau de 1922 Foujita a-t-il donné en 1961 au [[Musée d'art moderne de Paris|musée d'art moderne de la ville de Paris]] ?
 
-Quelle œuvre d'art illustre la fusion entre une impression textile typique de la fin du XVIIIe siècle et une interprétation du nu artistique, marquant une innovation dans l'art décoratif de l'époque des [[Lumières]] ?
+Quelle toile de Foujita fait sensation au Salon d'automne de 1922, où elle se vend 8 000 francs ?
 
 ###### Description
 

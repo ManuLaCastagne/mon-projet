@@ -7,17 +7,17 @@ tags:
 debut: 1962
 fin: 
 indice_1:
-  - Faites entrer l'accusé
-indice_2:
-  - journaliste
-indice_3:
-  - animateur
-indice_4:
   - criminologie
-indice_5:
-  - documentaires
-indice_6:
+indice_2:
   - affaires judiciaires
+indice_3:
+  - documentaires
+indice_4:
+  - journaliste
+indice_5:
+  - animateur
+indice_6:
+  - Faites entrer l'accusé
 nationalite:
   - "France"
 metier:
@@ -26,6 +26,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Journaliste associé à Faites entrer l’accusé et à plusieurs médias, avec une présence correcte mais surtout télévisuelle."
+revue_claude: 2026-12-30
 ---
 ![Image de Christophe Hondelatte](https://upload.wikimedia.org/wikipedia/commons/4/41/Christophe_Hondelatte.jpg)
 
@@ -33,9 +34,9 @@ culture_g_justification: "Journaliste associé à Faites entrer l’accusé et �
 
 Quel journaliste et animateur a présenté l'émission « [[Faites entrer l'accusé]] » sur [[France 2]] de 2000 à 2011 ?
 
-Quel animateur de Télévision a connu un succès inattendu en 2011 avec la chanson « [[Dr House]] » ? <!-- score: 10 -->
+Quel journaliste, également violoncelliste, sort en septembre 2011 son premier album, « Ou pas » ?
 
-Quel présentateur a animé la première saison de « [[On refait le monde]] » sur [[RTL]] en 2003 ?
+Quel journaliste crée en septembre 2003 sur [[RTL]] le débat quotidien « [[On refait le monde]] » ?
 
 ###### Description
 

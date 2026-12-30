@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Interprète du capitaine Kirk, figure de la culture populaire liée à Star Trek."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-30
 ---
 
 ###### Questions

@@ -26,9 +26,10 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: Champion du monde de Formule 1 en 2016 et fils de Keke Rosberg, il constitue une référence régulière mais assez circonscrite.
-revue_claude: 2026-12-06
+revue_claude: 2026-12-30
 ---
-![Image de Nico Rosberg](https://upload.wikimedia.org/wikipedia/commons/2/2a/Heidfeld_and_Rosberg_-_2008_Melb_GP.jpg)
+![Image de Nico Rosberg](https://upload.wikimedia.org/wikipedia/commons/3/31/Nico_Rosberg_2016.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/2/2a/Heidfeld_and_Rosberg_-_2008_Melb_GP.jpg -->
 
 ###### Questions
 

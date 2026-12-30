@@ -29,7 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 55
 culture_g_justification: Jean-Marie Périer est très utile pour la photographie des années yé-yé et Salut les copains, mais son champ reste principalement musical et générationnel.
-revue_claude: 2026-12-05
+revue_claude: 2026-12-30
 ---
 
 ![Image de Jean-Marie Périer](https://upload.wikimedia.org/wikipedia/commons/6/69/Jean-Marie_P%C3%A9rier_2024.jpg)

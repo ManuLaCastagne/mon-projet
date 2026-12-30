@@ -10,15 +10,15 @@ date:
 debut: 1879
 fin: 1974
 indice_1:
-  - Aventures en mer Rouge
+  - Ethiopie
 indice_2:
-  - marchand de perles
-indice_3:
   - contes d'aventure
+indice_3:
+  - marchand de perles
 indice_4:
   - écrivain et explorateur
 indice_5:
-  - Ethiopie
+  - Aventures en mer Rouge
 indice_6:
   - Secrets de la Mer Rouge
 nationalite:
@@ -29,6 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Aventurier et écrivain associé à la mer Rouge, sujet pittoresque mais peu fréquent et faiblement structurant."
+revue_claude: 2026-12-30
 ---
 ![Image de Henry de Monfreid](https://upload.wikimedia.org/wikipedia/commons/2/24/Henry_de_Monfreid_NYT_cropped.jpg)
 
@@ -36,7 +37,7 @@ culture_g_justification: "Aventurier et écrivain associé à la mer Rouge, suje
 
 Qui publie en 1931 ses aventures en [[Mer Rouge]], impliquant trafic de perles et contrebande, dans [[Les Secrets de la Mer Rouge]] ?
 
-Quel auteur, explorateur et trafiquant de drogue de nationalité française, né en 1879, a inspiré le personnage principal du film [[Les Secrets de la Mer Rouge]] sorti en 1937 ?
+Quel aventurier français achète à [[Djibouti]], fin 1913, un boutre avec lequel il se livre au trafic d'armes et de haschisch en mer Rouge ?
 
 ###### Description
 

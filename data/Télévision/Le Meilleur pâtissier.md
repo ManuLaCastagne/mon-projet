@@ -7,31 +7,33 @@ tags:
 debut: 2012
 fin: 
 indice_1 : 
-  - première émission diffusée en 2012
-indice_2 : 
-  - concours de pâtisserie
-indice_3 : 
-  - Cyril Lignac et Mercotte
-indice_4 : 
-  - épreuves techniques et créatives
-indice_5 : 
   - adaptation d'une émission britannique
-indice_6 : 
+indice_2 : 
+  - première émission diffusée en 2012
+indice_3 : 
+  - épreuves techniques et créatives
+indice_4 : 
   - des amateurs passionnés de pâtisserie
+indice_5 : 
+  - concours de pâtisserie
+indice_6 : 
+  - Cyril Lignac et Mercotte
 questions:
- - Dans quel concours culinaire les préparations sucrées sont-elles jugées par le chef Cyril Lignac et la blogueuse Mercotte ?
 culture_g_score: 68
 culture_g_justification: "Concours culinaire très populaire et fréquemment cité, mais d’importance culturelle plus limitée que les grandes émissions historiques."
+questions_tv_archivees:
+  - Dans quel concours culinaire les préparations sucrées sont-elles jugées par le chef Cyril Lignac et la blogueuse Mercotte ?
+revue_claude: 2026-12-30
 ---
 ![Image de Le Meilleur pâtissier](https://upload.wikimedia.org/wikipedia/commons/0/09/Le_Temps_retrouv%C3%A9_%28c%29.pdf)
 
 ###### Questions
 
-Quel concours culinaire présenté par [[Julia Vignali]] en 2016 a connu une adaptation au Royaume-Uni sous le titre [[The Great British Bake Off]] ? 
+Quel concours culinaire de [[M6]], lancé en 2012, est l'adaptation française de « [[The Great British Bake Off]] » ?
 
-Quel programme de pâtisserie a vu le jour sur [[M6]] en 2012 et met en compétition des pâtissiers amateurs autour de différentes épreuves thématiques chaque semaine ? 
+Quelle émission culinaire est présentée par [[Faustine Bollaert]] lors de ses cinq premières saisons, avant [[Julia Vignali]] ?
 
-Sous quel titre le célèbre chef [[Cyril Lignac]] et la blogueuse [[Mercotte]] jugent-ils les créations culinaires de candidats dans une émission diffusée depuis 2012 ?
+Dans quel concours culinaire les préparations sucrées ont-elles été jugées de 2012 à 2025 par le chef Cyril Lignac et la blogueuse Mercotte ? <!-- source: tv -->
 
 ###### Description
 

@@ -7,19 +7,19 @@ tags:
 debut: 1950
 fin: 2022
 indice_1 : 
-  - présentateur emblématique du journal de 13 heures de TF1
-indice_2 : 
   - "École de journalisme de Lille"
+indice_2 : 
+  - décédé en 2022
 indice_2_archive_cm102:
   - "carrière de plus de 30 ans à la télévision"
 indice_3 : 
   - reportage sur les régions françaises
 indice_4 : 
-  - décédé en 2022
+  - "Combien ça coûte ? (1991-2010)"
 indice_5 : 
   - marié à Nathalie Marquay
 indice_6 : 
-  - "Combien ça coûte ? (1991-2010)"
+  - présentateur emblématique du journal de 13 heures de TF1
 indice_6_archive_cm102:
   - "auteur de plusieurs livres"
 questions:
@@ -32,7 +32,7 @@ metier:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Présentateur emblématique du 13 heures de TF1 pendant plus de trente ans, fréquemment mobilisable dans les questions sur les médias français."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-30
 ---
 ![Image de Jean-Pierre Pernaut](https://upload.wikimedia.org/wikipedia/commons/4/42/Jean-Pierre_Pernaut_%28cropped%29.jpg)
 

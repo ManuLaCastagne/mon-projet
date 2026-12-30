@@ -22,6 +22,7 @@ questions:
   - Dans quelle série policière américaine, diffusée en France à partir de 2007, le héros, lui-même tueur en série, est-il un expert en médecine légale?
 culture_g_score: 76
 culture_g_justification: "Série policière très connue dont le héros, les acteurs, l’univers et le concept reviennent régulièrement dans les quiz."
+revue_claude: 2026-12-30
 ---
 ![Image de Dexter](https://upload.wikimedia.org/wikipedia/commons/e/e6/Dexter%2C_Minnesota.jpg)
 
@@ -29,11 +30,11 @@ culture_g_justification: "Série policière très connue dont le héros, les act
 
 Dans quelle série policière américaine, diffusée en France à partir de 2007, le héros, lui-même tueur en série, est-il un expert en médecine légale?
 
-Dans quelle série télévisée diffuée à partir de [[2006]] suit-on les aventures d'un expert en médecine légale de la police de [[Miami]], qui utilise ses compétences pour traquer et tuer d'autres criminels échappant à la justice ?
+Dans quelle série de [[Showtime]], diffusée de 2006 à 2013, le héros incarné par [[Michael C. Hall]] analyse-t-il les traces de sang pour la police de [[Miami]] ?
 
-Quel personnage principal de la série télévisée diffusée sur [[Showtime]] est interprété par [[Michael C. Hall]] et travaille comme analyste en éclaboussures de sang tout en menant une double vie de tueur en série justicier ?
+Dans quelle série, adaptée d'un roman de [[Jeff Lindsay]], le héros ne tue-t-il que des criminels ayant échappé à la justice, selon le code de son père adoptif Harry ?
 
-Dans quelle série, basée sur un roman de [[Jeff Lindsay]] et ayant remporté plusieurs [[Emmy Awards]], suit-on un protagoniste qui respecte un code strict transmis par son père adoptif pour éviter d'être capturé ?
+Dans quelle série [[John Lithgow]] incarne-t-il le « tueur de la Trinité », rôle qui lui vaut un [[Golden Globe]] en 2010 ?
 
 ###### Description
 

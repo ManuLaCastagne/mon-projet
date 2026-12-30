@@ -28,16 +28,17 @@ metier:
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Homme politique, écrivain et ministre important de la Ve République, mais son lien spécifique avec la télévision est secondaire."
+revue_claude: 2026-12-30
 ---
 ![Image de Alain Peyrefitte](https://upload.wikimedia.org/wikipedia/commons/7/79/Alain_Peyrefitte.jpg)
 
 ###### Questions
 
-Quel homme politique et écrivain français a interviewé [[Charles de Gaulle]] pour la célèbre série télévisée "C'était de Gaulle", diffusée en 1994 ?   
+Quel ministre de l'Information est venu en 1963 présenter en direct, face à [[Léon Zitrone]], la nouvelle formule du journal télévisé ?
 
-Qui a été à l'origine du concept et de la présentation de la série documentaire télévisée "La France en questions" diffusée pour la première fois à la télévision en 1986 ?   
+Quel ancien ministre a publié à partir de 1994 « [[C'était de Gaulle]] », recueil de ses entretiens particuliers avec le chef de l'État ?
 
-Quel ancien ministre a présenté et animé l'émission télévisée "Les paroles et les actes" sur [[France 2]] au début des années 1990 ?
+Quel homme politique a publié en 1973 l'essai « [[Quand la Chine s'éveillera… le monde tremblera]] », après une mission parlementaire en Chine ?
 
 ###### Description
 

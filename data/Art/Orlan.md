@@ -10,17 +10,17 @@ date:
 debut: 1947
 fin: 
 indice_1 : 
-  - Body modification
+  - identité culturelle
 indice_2 : 
-  - performance artistique
+  - féminisme
 indice_3 : 
-  - Saint-Orlan
+  - performance artistique
 indice_4 : 
   - chirurgie esthétique
 indice_5 : 
-  - féminisme
+  - Body modification
 indice_6 : 
-  - identité culturelle
+  - Saint-Orlan
 questions:
  - Dans les années 90, quelle artiste stéphanoise fit de son corps le matériau de son travail à travers différentes opérations de chirurgie esthétique?
 nationalite:
@@ -28,15 +28,15 @@ nationalite:
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Orlan est une artiste contemporaine marquante pour l'art corporel et la performance, mais demeure une référence spécialisée."
+revue_claude: 2026-12-30
 ---
-
 
 ![Image de Orlan](https://upload.wikimedia.org/wikipedia/commons/5/59/ORLAN_par_Claude_Truong-Ngoc_2013.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a8/Portrait_ORLAN.jpg -->
 
 ###### Questions
 
-Quelle artiste a réalisé en 1981 son œuvre intitulée [[« L'Art Charnel »]], qui explore le corps et l'identité ? <!-- score: 5 -->
+Quelle artiste stéphanoise propose en 1977, à la FIAC du [[Grand Palais]], la performance « Le Baiser de l'artiste », où elle monnaye ses baisers ?
 ###### Description
 
 [[Orlan]] est une artiste française contemporaine, née en 1947, qui s'est fait connaître grâce à ses performances et ses œuvres provocatrices qui interrogent les normes esthétiques et culturelles. 

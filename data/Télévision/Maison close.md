@@ -22,16 +22,17 @@ questions:
  - Quelle série, dont la 1re saison était diffusée en octobre 2010, met en scène des prostituées dans le Paris des années 1870?
 culture_g_score: 44
 culture_g_justification: "Série historique française identifiable par Canal+ et son sujet, mais peu fréquente dans les quiz généralistes."
+revue_claude: 2026-12-30
 ---
 ![Image de Maison close](https://upload.wikimedia.org/wikipedia/commons/e/ee/Maison_Close_MET_DP112704.jpg)
 
 ###### Questions
 
-Dans quelle série télévisée, diffusée sur [[Canal+]] en [[2010]], explore-t-on la vie et les défis des femmes travaillant dans un bordel parisien du XIXe siècle ?
+Dans quelle série de [[Canal+]] la jeune Rose, jouée par [[Jemima West]], est-elle enrôlée de force dans un bordel de luxe baptisé le Paradis ?
 
-Quel programme dramatique, créé par [[Mabrouk El Mechri]], s'attache à dépeindre la réalité quotidienne des femmes de joie dans le Paris de [[1871]] ?
+Quelle série créée par [[Jacques Ouaniche]] suit des prostituées dans un établissement de luxe parisien à la fin de 1871 ?
 
-Quelle production française, mêlant historique et fiction, a captivé le public en illustrant les dessous d'un établissement de plaisir sous la [[Troisième République]] ?
+Quelle série française s'inspire du [[Le Chabanais|Chabanais]], établissement de luxe parisien jusqu'à la [[loi Marthe Richard]] de 1946 ?
 
 ###### Description
 

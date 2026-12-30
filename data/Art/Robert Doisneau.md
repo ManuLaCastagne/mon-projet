@@ -10,17 +10,17 @@ date:
 debut: 1912
 fin: 1994
 indice_1 : 
-  - Photographe français
-indice_2 : 
-  - Paris
-indice_3 : 
-  - Le baiser de l'hôtel de ville
-indice_4 : 
   - Humanisme
-indice_5 : 
+indice_2 : 
   - Scènes de rue
-indice_6 : 
+indice_3 : 
   - Noir et blanc
+indice_4 : 
+  - Paris
+indice_5 : 
+  - Photographe français
+indice_6 : 
+  - Le baiser de l'hôtel de ville
 questions:
  - A quel photographe parisien doit-on "Le baiser de l'Hôtel de ville" ?
 nationalite:
@@ -30,6 +30,7 @@ metier:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Doisneau est une référence incontournable de la photographie française, associée à des images, des lieux et des thèmes sociaux facilement mobilisables."
+revue_claude: 2026-12-30
 ---
 ![Image de Robert Doisneau](https://upload.wikimedia.org/wikipedia/commons/4/41/Robert_Doisneau_photographed_by_Bracha_L._Ettinger_in_his_studio_in_Montrouge%2C_1992.jpg)
 
@@ -37,9 +38,9 @@ culture_g_justification: "Doisneau est une référence incontournable de la phot
 
 Quel photographe français est célèbre pour avoir capturé l'image emblématique "[[Le Baiser de l'hôtel de ville]]" en 1950 ?
 
-Quel artiste a réalisé la célèbre série de photographies "[[Les petits métiers]]" dans le [[Paris]] d'après-guerre, qui sont devenues des témoignages historiques et culturels significatifs ?
+Quel photographe a publié en 1949 l'album « La Banlieue de Paris » avec des textes de [[Blaise Cendrars]] ?
 
-Qui, en 1949, a effectué un reportage photographique sur la vie quotidienne des habitants de [[Valence]] en [[Drôme]], révélant son talent pour capturer l'authenticité des scènes urbaines et rurales ?
+Quel photographe, embauché en 1934 par [[Renault]] à Billancourt, a été renvoyé en 1939 pour ses retards ?
 
 ###### Description
 

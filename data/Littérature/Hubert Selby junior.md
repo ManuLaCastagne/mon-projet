@@ -11,31 +11,32 @@ date:
 debut: 1928
 fin: 2004
 indice_1 : 
-  - Auteur de Last Exit to Brooklyn
+  - influence importante sur la littérature underground
 indice_2 : 
-  - a exploré les bas-fonds de la société américaine
+  - thèmes de la violence et de la dépendance
 indice_3 : 
   - célèbre pour son style brutal et provocateur
 indice_4 : 
-  - a écrit Requiem for a Dream
+  - a exploré les bas-fonds de la société américaine
 indice_5 : 
-  - thèmes de la violence et de la dépendance
+  - Auteur de Last Exit to Brooklyn
 indice_6 : 
-  - influence importante sur la littérature underground
+  - a écrit Requiem for a Dream
 questions:
  - Disparu en 2004, auteur de "Last Exit to Brooklyn" et du "Démon", je suis…
 culture_g_score: 40
 culture_g_justification: "Auteur américain reconnu pour des œuvres radicales comme Last Exit to Brooklyn et Requiem for a Dream, mais de portée quiz limitée."
+revue_claude: 2026-12-30
 ---
 ![Image de Hubert Selby junior](https://upload.wikimedia.org/wikipedia/commons/3/3c/Hubert%27s_wife%3B_a_story_for_you_%28IA_hubertswifestory00leem%29.pdf)
 
 ###### Questions
 
-Quel écrivain américain, auteur du roman [[Last Exit to Brooklyn]] en 1964, a vu son livre interdit dans plusieurs pays pour obscénité avant d'être reconnu comme un chef-d'œuvre littéraire?
+Quel écrivain américain subit un procès pour obscénité après la publication en 1964 de « [[Last Exit to Brooklyn]] », vendu à près de deux millions d'exemplaires ?
 
-Quel auteur de [[Requiem for a Dream]], publié en 1978, a initialement travaillé comme docker et a étudié l'écriture alors qu'il était en convalescence d'une maladie grave?
+Quel romancier coécrit avec [[Darren Aronofsky]] le scénario de « [[Requiem for a Dream]] », adapté en 2000 de son roman de 1978 ?
 
-Quel romancier américain, né le 23 juillet 1928 à [[Brooklyn]], a surmonté une dépendance à la drogue pour devenir une figure marquante de la littérature contemporaine?
+Quel romancier américain, né à [[Brooklyn]] en 1928, s'engage à quinze ans dans la marine marchande avant de contracter la tuberculose ?
 
 ###### Description
 

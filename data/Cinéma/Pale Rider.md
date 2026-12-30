@@ -27,7 +27,7 @@ pays:
 culture_g_score: 55
 culture_g_justification: "Western majeur de Clint Eastwood dans les années 1980, présenté à Cannes, mais moins cité que Impitoyable ou la trilogie du dollar."
 creation: cm033
-revue_claude: 2026-12-29
+revue_claude: 2026-12-30
 ---
 
 ###### Questions
@@ -42,4 +42,4 @@ Quel western de [[Clint Eastwood]] reprend la trame de « [[L'Homme des vallées
 
 Pale Rider, le cavalier solitaire est un western américain réalisé par [[Clint Eastwood]], qui en tient le rôle principal, et sorti en 1985. Les derniers chercheurs d'or indépendants de LaHood, bourgade minière de [[Californie]], sont harcelés par les hommes de main du puissant Coy LaHood, qui veut leurs parcelles ; surgit alors un cavalier tout de noir vêtu, un pasteur dont nul ne connaît le nom. Le film, présenté en compétition officielle au [[Festival de Cannes]] 1985, reprend la trame de « [[L'Homme des vallées perdues]] » de [[George Stevens]] (1953), en remplaçant les fermiers par des mineurs.
 
-Le titre renvoie aux [[Cavaliers de l'Apocalypse]] : le quatrième monte un cheval pâle et se nomme « Mort ». La musique est de Lennie Niehaus ; le tournage a lieu dans l'Idaho, dans la forêt nationale de Sawtooth, et en Californie. Avec plus de 41 millions de dollars de recettes aux États-Unis, c'est le plus grand succès d'un western au box-office des années 1980.
+Le titre renvoie aux [[Cavaliers de l'Apocalypse]] : le quatrième monte un cheval pâle et se nomme « Mort ». La musique est de Lennie Niehaus ; le tournage a lieu dans l'[[Idaho]], dans la forêt nationale de Sawtooth, et en Californie. Avec plus de 41 millions de dollars de recettes aux États-Unis, c'est le plus grand succès d'un western au box-office des années 1980.

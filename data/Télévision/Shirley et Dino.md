@@ -22,14 +22,15 @@ questions:
  - Sous quel nom de scène connaît-on mieux Gilles Benizio qui forme un duo comique avec son épouse, prénommée Corinne?
 culture_g_score: 40
 culture_g_justification: "Duo comique français apprécié mais relativement niche, principalement mobilisable dans des questions sur l’humour et la télévision des années 2000."
+revue_claude: 2026-12-30
 ---
 ![Image de Shirley et Dino](https://upload.wikimedia.org/wikipedia/commons/5/52/Shirley_et_Dino_C%C3%A9sars.jpg)
 
 ###### Questions
 
-Quel duo comique a remporté le concours de [[Graine de Star]] en [[1997]] ? <!-- score: 6 -->
+Quel duo comique a reçu en 2003 le Molière du meilleur spectacle de sketches pour « Le Duo » ?
 
-Quel duo comique a conquis le public grâce à leurs spectacles humoristiques Marie et [[Bertrand Fournel]], dans les années [[2000]] ? <!-- score: 5 -->
+Quel duo comique a réalisé le film « [[Cabaret Paradis]] », sorti en salle en 2006 ?
 ###### Description
 
 [[Shirley et Dino]], de leurs vrais noms [[Corinne]] et [[Gilles Benizio]], sont un célèbre duo comique français qui s'est fait connaître au milieu des années 1990 grâce à leurs apparitions régulières dans l'émission de variétés "[[Le Plus Grand Cabaret du Monde]]" de [[Patrick Sébastien]].  

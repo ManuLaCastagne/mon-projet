@@ -22,16 +22,17 @@ questions:
  - Dans quel jeu des années 60-70, animé notamment par Pierre Bellemare, un candidat en difficulté pouvait-il se faire aider par un sportif?
 culture_g_score: 43
 culture_g_justification: "Ancien jeu télévisé français intéressant pour l’histoire de la télévision, mais désormais peu connu du grand public."
+revue_claude: 2026-12-30
 ---
 ![Image de La Tête et les jambes](https://upload.wikimedia.org/wikipedia/commons/f/fd/La_t%C3%AAte_et_les_jambes.png)
 
 ###### Questions
 
-Quel jeu télévisé français diffusé pour la première fois en [[1960]] combinait des épreuves intellectuelles et des défis physiques animés par [[Pierre Bellemare]] ?
+Quel jeu télévisé, créé par [[Jacques Antoine]] comme séquence de « [[Télé Match]] », devient une émission à part entière présentée par [[Pierre Bellemare]] en 1960 ?
 
-Quel programme culte de [[ORTF]] a été le premier en [[France]] à exiger des participants qu'ils démontrent à la fois leur savoir et leurs compétences athlétiques ?
+Dans quel jeu d'[[Antenne 2]] la sauteuse [[Marie-Christine Debourse]] a-t-elle franchi 1,91 m le 2 mai 1977, record non homologué ?
 
-Dans quelle émission télévisée française le candidat devait-il d'abord répondre à des questions de culture générale avant de réaliser un parcours en juillet [[1978]] lors de sa dernière diffusion ?
+Quel jeu télévisé, repris de 1975 à 1978, était présenté par [[Philippe Gildas]] avec [[Thierry Roland]] pour la partie sportive ?
 
 ###### Description
 

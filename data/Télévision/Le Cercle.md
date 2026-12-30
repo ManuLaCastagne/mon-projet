@@ -22,13 +22,14 @@ questions:
  - Quelle émission, créée en 2004, a été présentée successivement par Daphné Roulier, Frédéric Beigbeder et Augustin Trapenard?
 culture_g_score: 27
 culture_g_justification: "Émission française de critique cinématographique relativement confidentielle et facilement confondue avec d’autres titres."
+revue_claude: 2026-12-30
 ---
 
 ###### Questions
 
 Dans quelle émission de Canal+, lancée en mars 2004, des chroniqueurs cinéphiles débattent-ils des films sortis en salle ?
 
-Quelle émission de critique de cinéma de Canal+ a été animée par Augustin Trapenard de 2016 à 2020 ?
+Quelle émission de critique de cinéma de Canal+ a été animée par [[Augustin Trapenard]] de 2016 à 2020 ?
 
 Quelle émission de Canal+ a lancé en 2019 une déclinaison consacrée aux séries ?
 

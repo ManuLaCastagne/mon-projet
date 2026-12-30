@@ -27,22 +27,23 @@ metier:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Louis XVI est incontournable pour la Révolution française, la monarchie, l’indépendance américaine, les sciences et la chute de l’Ancien Régime."
+revue_claude: 2026-12-30
 ---
 ![Image de Louis XVI](https://upload.wikimedia.org/wikipedia/commons/a/af/Mus%C3%A9e_Ingres-Bourdelle_-_Portrait_de_Louis_XVI_-_Joseph-Siffred_Duplessis_-_Joconde06070000102.jpg)
 
 ###### Questions
 
-Quel roi de France a été exécuté par guillotine le 21 janvier [[1793]] ?
+Quel roi de France a été guillotiné le 21 janvier 1793 ?
 
-Quel souverain français a financé l'expédition qui a conduit à l'indépendance des [[États-Unis d'Amérique]] en [[1783]] ?
+Quel roi de France signe en 1778 avec les Insurgents un traité par lequel la France reconnaît l'indépendance des [[États-Unis d'Amérique]] ?
 
-Quel monarque est à l'origine de l'établissement de l'[[Système métrique]] en [[1791]] ?
+Quel roi de France confie à [[Jean-François de La Pérouse]] l'expédition autour du monde partie de Brest le 1er août 1785 ?
 
 ###### Description
 
 [[Louis XVI]], né en 1754 et mort en 1793, est devenu roi de France en 1774 suite au décès de son grand-père, [[Louis XV]]. 
 
-Il est surtout connu pour avoir été le dernier monarque de l'[[Ancien Régime]] avant la Révolution française, ayant été guillotiné le 21 janvier 1793. 
+Il est surtout connu pour avoir été le dernier monarque de l'[[Ancien Régime]] avant la [[Révolution française]], ayant été guillotiné le 21 janvier 1793. 
 
 Un fait étonnant à son sujet est qu'il a appris à lire à l'âge de quatre ans, ce qui était exceptionnellement tôt pour un prince de son époque. 
 

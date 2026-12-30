@@ -20,12 +20,13 @@ indice_6:
   - Café-théâtre des années 1970
 culture_g_score: 60
 culture_g_justification: "Acteur et doubleur français important, exploitable via le théâtre, le doublage et la télévision, mais rarement incontournable."
+revue_claude: 2026-12-30
 ---
 ![Image de Michel Roux](https://upload.wikimedia.org/wikipedia/commons/1/15/Michel_Roux.jpg)
 
 ###### Questions
 
-Quel comédien souvent présent dans les pièces dans "[[Au théâtre ce soir]]" était la VF de [[Tony Curtis]] ?
+Quel comédien, pilier d'« [[Au théâtre ce soir]] », était la voix française de [[Tony Curtis]] dans « [[Amicalement vôtre]] » ?
 ###### Description
 
 [[Michel Roux]] était un célèbre acteur et doubleur français, connu pour avoir prêté sa voix iconique au personnage d'[[Hercule Poirot]] dans la série télévisée britannique de 1989 à 2013. 

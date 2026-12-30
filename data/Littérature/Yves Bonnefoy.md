@@ -9,17 +9,17 @@ date:
 debut: 1923
 fin: 2016
 indice_1 : 
-  - poète français
-indice_2 : 
-  - traduction de Shakespeare
-indice_3 : 
-  - Prix Goncourt de la poésie
-indice_4 : 
-  - 20e siècle
-indice_5 : 
   - L'Arrière-pays
-indice_6 : 
+indice_2 : 
+  - Prix Goncourt de la poésie
+indice_3 : 
   - professeur au Collège de France
+indice_4 : 
+  - traduction de Shakespeare
+indice_5 : 
+  - 20e siècle
+indice_6 : 
+  - poète français
 questions:
  - Quel poète français disparu en 2016, auteur du recueil "Dans le leurre du seuil", a été professeur au Collège de France de 1981 à 1993?
 nationalite:
@@ -30,12 +30,13 @@ metier:
 identite: a_verifier
 culture_g_score: 36
 culture_g_justification: "Poète français reconnu par les spécialistes et les prix littéraires, mais peu fréquent dans les quiz généralistes et difficilement transversal."
+revue_claude: 2026-12-30
 ---
 ![Image de Yves Bonnefoy](https://upload.wikimedia.org/wikipedia/commons/2/26/Yves_Bonnefoy_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel poète et traducteur français prénommé Yves a remporté le [[Prix Goncourt]] de la poésie en 1987 pour l’ensemble de son œuvre ? <!-- score: 5 -->
+Quel poète français, traducteur de [[William Shakespeare|Shakespeare]], reçoit en 1987 le [[Prix Goncourt de la poésie|prix Goncourt de la poésie]] ?
 ###### Description
 
 [[Yves Bonnefoy]], né en 1923 à [[Tours]], est considéré comme l'un des plus grands poètes français contemporains, connu pour sa quête incessante du sens dans le langage et son exploration des thèmes de l'absence et de la présence. 

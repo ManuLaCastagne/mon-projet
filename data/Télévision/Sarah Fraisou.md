@@ -21,12 +21,11 @@ indice_6 :
   - influenceuse
 culture_g_score: 24
 culture_g_justification: "Personnalité de télé-réalité connue d’un public ciblé, dont les références offrent peu d’utilité au-delà de sa biographie."
+revue_claude: 2026-12-30
 ---
 ![Image de Sarah Fraisou]()
 
 ###### Questions
-
-Qui a épousé Ahmed Harroun lors d'une cérémonie spectaculaire à [[Dubaï]] en 2020, capturant l'attention des médias de télé-réalité ?
 
 ###### Description
 

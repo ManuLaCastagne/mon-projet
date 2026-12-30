@@ -24,16 +24,15 @@ questions:
  - Dans quelle bande dessinée, créée en 1941 par Maurice Cuvillier, 2 enfants, frère et soeur, ont-ils pour ennemis un loup, un ours, un renard, un sanglier ?
 culture_g_score: 40
 culture_g_justification: "Série classique de la bande dessinée jeunesse française, identifiable par quelques questions sur sa création et ses personnages, mais d'importance limitée."
+revue_claude: 2026-12-30
 ---
 ![Image de Sylvain et Sylvette](https://upload.wikimedia.org/wikipedia/commons/8/81/49_Juvardeil_plaque_de_rue_Sylvain_et_Sylvette.jpg)
 
 ###### Questions
 
-Quel duo de personnages, créé par [[Maurice Cuvillier]], a fait sa première apparition dans le magazine [[Fripounet et Marisette]] en 1941 ?
+Quel duo de bande dessinée créé par [[Maurice Cuvillier]] paraît pour la première fois en 1941 dans l'édition rurale de [[Cœurs vaillants]] ?
 
-Quel duo célèbre a été repris et popularisé par l'éditeur [[Jean Dupuis]] à partir de 1948 dans des séries de bandes dessinées françaises ?
-
-Quel duo de héros a été adapté en marionnettes pour la télévision française dans la série [[Ludo]] en 1961 ?
+Quel frère et quelle sœur de bande dessinée, vivant dans une chaumière en lisière de forêt, sont dessinés par [[Jean-Louis Pesch]] de 1957 à 2022 ?
 
 ###### Description
 

@@ -20,7 +20,7 @@ indice_6:
   - crime réel
 culture_g_score: 53
 culture_g_justification: Anime nostalgique bien implanté dans la culture télévisuelle française, mais ses questions restent assez spécialisées.
-revue_claude: 2026-11-30
+revue_claude: 2026-12-30
 ---
 ![Image de Candy](https://upload.wikimedia.org/wikipedia/commons/4/45/Ambigram_Candy_icon_-_pink_vector.svg)
 
@@ -30,7 +30,7 @@ Quel dessin animé japonais, choisi par [[Jacqueline Joubert]], arrive dans [[R�
 
 Quel anime de 115 épisodes, diffusé au Japon de 1976 à 1979, a pour héroïne une orpheline blonde ?
 
-Quel dessin animé diffusée dès 1978 dans l'émission "Récré A2" entend-on "il y a des méchants et des gentils" ?
+Dans quel dessin animé l'héroïne perd-elle son premier amour, Anthony, mort d'une chute de cheval lors d'une chasse au renard ?
 
 Quelle héroïne de manga, de son nom complet Candice White Ardley, a été créée par [[Kyōko Mizuki]] et [[Yumiko Igarashi]] ?
 

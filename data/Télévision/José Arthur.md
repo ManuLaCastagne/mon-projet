@@ -22,16 +22,17 @@ questions:
  - Quel homme de radio et de télévision fut animateur du "Pop club" pendant près de 40 ans sur France Inter, disparu en 2015 à 87 ans ?
 culture_g_score: 47
 culture_g_justification: "Animateur radiophonique important dans l’histoire de France Inter, mais peu présent dans les quiz généralistes contemporains."
+revue_claude: 2026-12-30
 ---
 ![Image de José Arthur](https://upload.wikimedia.org/wikipedia/commons/e/e0/Jos%C3%A9_Arthur_Rios_%281961%29.tif)
 
 ###### Questions
 
-Quel animateur a été le visage de l'émission "Le [[Pop Club]]" sur [[France Inter]] de 1965 à 2005 ?
+Quel animateur a présenté « Le [[Pop-Club]] » sur [[France Inter]] de 1965 à 2005 ?
 
-Qui a participé à l'animation de l'émission télévisée "[[Age Tendre et Têtes de Bois]]" en 1984 pour célébrer le 20e anniversaire des [[Beatles]] en France ?
+Quel homme de radio a débuté au cinéma à 19 ans dans « [[Le Père tranquille]] » de [[René Clément]] ?
 
-Qui a été récompensé par le prix [[Roland Dorgelès]] en 1997 pour sa contribution à la promotion de la langue française à travers les médias ?
+Quel homme de radio fait une apparition en journaliste dans le film « [[Z (film, 1969)|Z]] » de [[Costa-Gavras]] ?
 
 ###### Description
 

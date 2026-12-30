@@ -25,14 +25,14 @@ questions:
  - A quel peintre naïf, célèbre pour ses tableaux d'inspiration exotique, doit-on la toile...
 culture_g_score: 80
 culture_g_justification: "Le Douanier Rousseau est une référence classique de la peinture naïve, des jungles imaginaires et de l'art moderne français."
+revue_claude: 2026-12-30
 ---
-
 
 ![Image de Douanier Rousseau](https://upload.wikimedia.org/wikipedia/commons/4/40/Henri_Rousseau_-_Myself-_Portrait_%E2%80%93_Landscape_-_Google_Art_Project.jpg)
 
 ###### Questions
 
-Quel ancien fonctionnaire des douanes a créé le célèbre tableau intitulé [[Le Rêve]] en 1910 ?
+Quel peintre naïf, ancien commis de l'octroi de Paris, a peint « [[Le Rêve]] » en 1910, l'année de sa mort ?
 ###### Description
 
 [[Henri Rousseau]], souvent appelé le [[Douanier Rousseau]], est un peintre français autodidacte né en 1844, qui est célèbre pour ses œuvres au style naïf et ses jungles exotiques. 

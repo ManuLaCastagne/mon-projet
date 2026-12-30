@@ -9,17 +9,17 @@ date:
   - 1993/01/25
 annee: 1993
 indice_1 : 
-  - Miss Univers 2016
+  - Chroniqueuse sur TF1
 indice_2 : 
   - Nord-Pas-de-Calais
 indice_3 : 
   - Danse avec les stars
 indice_4 : 
-  - L'écharpe de Miss France
-indice_5 : 
-  - Chroniqueuse sur TF1
-indice_6 : 
   - reine de beauté
+indice_5 : 
+  - L'écharpe de Miss France
+indice_6 : 
+  - Miss Univers 2016
 nationalite:
   - "France"
 metier:
@@ -28,16 +28,17 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Personnalité médiatique connue pour Miss France, Miss Univers et la télévision, mais dont l'importance culturelle demeure limitée."
+revue_claude: 2026-12-30
 ---
 ![Image de Iris Mittenaere](https://upload.wikimedia.org/wikipedia/commons/9/9b/Iris_Mittenaere_2016.05.07_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel est le nom de la personne qui a été élue [[Miss Univers]] en 2016 et qui a apporté la couronne en France pour la première fois en plus de 60 ans ?
+Quelle étudiante en chirurgie dentaire, élue [[Miss Univers]] 2016 à [[Manille]], est la première Française titrée depuis [[Christiane Martel]] en 1953 ?
 
-Qui a remporté la compétition de [[Danse avec les stars]] en 2018 aux côtés de son partenaire de danse [[Anthony Colette]] ?
+Quelle ancienne [[Miss France]] a terminé deuxième de [[Danse avec les stars]] en 2018 avec [[Anthony Colette]], derrière [[Clément Rémiens]] ?
 
-Quel mannequin et animatrice de télévision française a joué dans la comédie musicale [["L'Oiseau Paradis"]] au célèbre cabaret [[Le Paradis Latin]] en 2019 ?
+Quelle ancienne Miss Univers est devenue en 2019 meneuse de la revue « L'Oiseau Paradis » de [[Kamel Ouali]] au [[Paradis latin]] ?
 
 ###### Description
 

@@ -25,16 +25,17 @@ questions:
  - Quel type de gravure venant du latin aqua fortis…
 culture_g_score: 64
 culture_g_justification: "Technique classique de gravure associée à Rembrandt, Goya et Picasso, l’eau-forte est rentable pour relier procédé, artistes et œuvres."
+revue_claude: 2026-12-30
 ---
 ![Image de Eau-forte](https://upload.wikimedia.org/wikipedia/commons/d/d4/Schneider_Postrum_Fischhaus_Trier.jpg)
 
 ###### Questions
 
-Quel procédé artistique, introduit au XVIIe siècle par des artistes comme [[Jacques Callot]] et [[Rembrandt]], utilise un mélange acide pour dessiner sur une plaque métallique afin de créer des impressions détaillées ?
+Quel procédé de gravure en creux, dont [[Rembrandt]] est tenu pour le plus grand maître, a été transformé au début du XVIIe siècle par [[Jacques Callot]] ?
 
-Quelle technique d'impression, popularisée par [[Francisco Goya]] au début du XIXe siècle, a été employée pour produire des œuvres célèbres telles que "Les Désastres de la guerre" ?
+Quelle technique de gravure [[Francisco Goya]] place-t-il au centre de son œuvre, dès sa série d'estampes « Les Caprices » ?
 
-Quel type d'impression a connu un renouveau au début du XXe siècle grâce à des artistes comme [[Pablo Picasso]] et [[Chagall]], marquant une époque de grande innovation artistique ?
+Quel procédé de gravure le Suisse Urs Graf pratique-t-il dès 1513, avant qu'[[Albrecht Dürer]] ne s'y essaie en 1515 ?
 
 ###### Description
 

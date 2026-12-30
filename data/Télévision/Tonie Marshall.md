@@ -27,8 +27,9 @@ metier:
 culture_g_score: 50
 culture_g_justification: "Réalisatrice de Vénus Beauté (Institut), première femme lauréate du César de la meilleure réalisation : un repère de l'histoire des César."
 creation: cm033
-revue_claude: 2026-12-28
+revue_claude: 2026-12-30
 ---
+![Image de Tonie Marshall](https://upload.wikimedia.org/wikipedia/commons/7/70/Tonie_Marshall_2012.jpg)
 
 ###### Questions
 

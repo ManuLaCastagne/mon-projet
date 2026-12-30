@@ -31,18 +31,18 @@ metier:
 identite: a_verifier
 culture_g_score: 84
 culture_g_justification: "Escher est une référence très rentable grâce à ses illusions d'optique, ses œuvres célèbres, les mathématiques, la géométrie et les arts graphiques."
+revue_claude: 2026-12-30
 ---
-
 
 ![Image de Maurits Cornelis Escher](https://upload.wikimedia.org/wikipedia/commons/b/be/Ambigram_Escher_and_tessellation_background_-_photomontage_with_reversible_hands.jpg)
 
 ###### Questions
 
-Qui a publié pour la première fois en 1960 une œuvre où l'on peut observer une cascade d'eau illusoire formant un circuit perpétuel ? <!-- score: 5 -->
+Quel artiste néerlandais a représenté dans l'estampe « Dessiner » deux mains qui se dessinent l'une l'autre ?
 
-Quel artiste néerlandais, reconnu pour ses lithographies et gravures, a créé l'illustre œuvre intitulée [[Relativité]] en 1953, mettant en scène des escaliers défiant les lois de la gravité ?
+Quel graveur néerlandais a créé en 1953 la lithographie « [[Relativité]] », dont les escaliers défient la gravité ?
 
-En 1935, quel artiste né aux [[Pays-Bas]] a conçu une illustration nommée [[Cycle]], qui représente des poissons et des oiseaux s'interpénétrant dans un motif récurrent ?
+Quel graveur a créé l'estampe « Le Ciel et la Mer », où des [[Poissons|poissons]] dans l'eau se transforment en [[Oiseaux|oiseaux]] dans le ciel ?
 ###### Description
 
 [[Maurits Cornelis Escher]], né en 1898 aux [[Pays-Bas]], est un artiste mondialement reconnu pour ses œuvres intrigantes de lithographies, gravures sur bois et mezzotintes. 

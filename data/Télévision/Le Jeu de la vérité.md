@@ -7,31 +7,32 @@ tags:
 debut: 1985
 fin: 1992
 indice_1 : 
-  - émission française
-indice_2 : 
   - années 1980
+indice_2 : 
+  - émission française
 indice_3 : 
-  - Patrick Sabatier
-indice_4 : 
-  - questions indiscrètes
-indice_5 : 
   - plateau en public
-indice_6 : 
+indice_4 : 
   - célébrités invitées
+indice_5 : 
+  - questions indiscrètes
+indice_6 : 
+  - Patrick Sabatier
 questions:
  - En 1985, lors de quelle émission, présentée par Patrick Sabatier, Chantal Goya est-elle déstabilisée par la question d'une institutrice?
 culture_g_score: 76
 culture_g_justification: "Émission culte de la télévision française, fréquemment évoquée pour Patrick Sabatier, ses révélations et l’affaire Gainsbourg-Houston."
+revue_claude: 2026-12-30
 ---
 ![Image de Le Jeu de la vérité](https://upload.wikimedia.org/wikipedia/commons/3/37/Gourmont_-_Le_Puits_de_la_v%C3%A9rit%C3%A9%2C_1922.djvu)
 
 ###### Questions
 
-Dans quelle émission télévisée controversée des années 1980 une personnalité devait répondre honnêtement aux questions des invités sans possibilité de mentir, concept qui a vu parfois ses participants se retrouver en difficulté lors de questions inattendues ? 
+Dans quelle émission de [[TF1]], diffusée en direct en 1985 et 1986, un invité répond-il aux questions du public de la salle ou des téléspectateurs au téléphone ?
 
-Quelle émission française a mis en scène une séquence mémorable où [[Serge Gainsbourg]] a choqué en déclarant à [[Whitney Houston]] qu'il voulait "la baiser" en direct, faisant depuis partie des moments cultes de la télévision française ?
+Dans quelle émission [[Coluche]], invité le 17 mai 1985, utilise-t-il dès le début ses deux « jokers », avant d'y être réinvité en septembre ?
 
-Quelle émission, présentée par [[Patrick Sabatier]] sur [[TF1]] entre 1985 et 1986, a été un précurseur des émissions de talk-show en France centrées sur des révélations personnelles, inspirant de nombreux programmes similaires dans les années suivantes ?
+Quelle émission présentée par [[Patrick Sabatier]], conçue par [[Marie-France Brière]] et Rémy Grumbach, s'inspire d'une scène du film « [[Les Tricheurs (film, 1958)|Les Tricheurs]] » de [[Marcel Carné]] ?
 
 ###### Description
 

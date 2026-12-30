@@ -7,17 +7,17 @@ tags:
 debut: 1967
 fin: 1968
 indice_1 : 
-  - Série télévisée américaine des années 1960
+  - vaisseaux spatiaux
 indice_2 : 
-  - extraterrestres infiltrés sur Terre
+  - science-fiction
 indice_3 : 
-  - David Vincent comme protagoniste
+  - Série télévisée américaine des années 1960
 indice_4 : 
   - thème de l'invasion
 indice_5 : 
-  - science-fiction
+  - extraterrestres infiltrés sur Terre
 indice_6 : 
-  - vaisseaux spatiaux
+  - David Vincent comme protagoniste
 questions:
  - Série américaine créée en 1967, je compte 43 épisodes dont le générique comprend un texte d'introduction dit par Jean Berger dans ma version française.
 pays:
@@ -25,7 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Classique de la science-fiction télévisée, fréquemment identifiable par David Vincent et son intrigue d'invasion extraterrestre."
-revue_claude: 2026-12-24
+revue_claude: 2026-12-30
 ---
 ![Image de Les Envahisseurs](https://upload.wikimedia.org/wikipedia/commons/2/29/Roy_Thinnes_Lee_Farr_The_Invaders_1967.JPG)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/f/f4/Les_Envahisseurs_The_Invaders_%284692784535%29.jpg -->
@@ -34,9 +34,9 @@ revue_claude: 2026-12-24
 
 Dans quelle série télévisée américaine des années [[1960]] le protagoniste [[David Vincent]] découvre-t-il l'existence d'êtres extraterrestres ayant pris forme humaine ? <!-- score: 6 -->
 
-Quel programme télévisé créé par [[Larry Cohen]] en [[1967]] met en scène des extraterrestres infiltrant la société humaine pour préparer une invasion secrète ?
+Quelle série de science-fiction produite par [[Quinn Martin]] est diffusée sur [[American Broadcasting Company|ABC]] du 10 janvier 1967 au 26 mars 1968 ?
 
-Dans quelle série, diffusée pour la première fois entre [[1967]] et [[1968]], un architecte tente-t-il de déjouer un complot extraterrestre visant à envahir la planète Terre ?
+Dans quelle série l'architecte David Vincent, joué par [[Roy Thinnes]], voit-il atterrir une soucoupe volante après s'être assoupi au volant ?
 
 Dans quelle série de science-fiction de [[Larry Cohen]] les créatures venues d'ailleurs trahissent-elles leur nature par un auriculaire impossible à replier ? <!-- cm043 enrichissement 2026-12-24 -->
 

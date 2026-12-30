@@ -9,17 +9,17 @@ date:
 debut: 1860
 fin: 1939
 indice_1:
-  - Affiches art nouveau
+  - Tchécoslovaque
 indice_2:
-  - Sarah Bernhardt
+  - La série Les Saisons
 indice_3:
   - Panneaux décoratifs
 indice_4:
-  - La série Les Saisons
-indice_5:
   - Style ornemental
+indice_5:
+  - Affiches art nouveau
 indice_6:
-  - Tchécoslovaque
+  - Sarah Bernhardt
 questions:
   - Quel artiste tchèque, installé à Paris dès 1888, est connu pour ses affiche publicitaires ?
 nationalite:
@@ -31,7 +31,7 @@ identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Artiste emblématique de l’Art nouveau, associé aux affiches de Sarah Bernhardt, à Paris, aux arts décoratifs et à l’Épopée slave."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-30
 ---
 
 ![Image de Alfons Mucha](https://upload.wikimedia.org/wikipedia/commons/2/29/Alfons_Mucha_LOC_3c05828u.jpg)

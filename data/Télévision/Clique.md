@@ -21,10 +21,11 @@ indice_6 :
   - quête de popularité
 culture_g_score: 36
 culture_g_justification: "Programme culturel contemporain identifiable par Mouloud Achour, mais encore peu installé dans le patrimoine des quiz."
+revue_claude: 2026-12-30
 ---
 ###### Questions
 
-Quel émission est présentée par [[Mouloud Achour]] depuis 2016 ?
+Quelle émission de [[Canal+]], présentée par [[Mouloud Achour]], est diffusée depuis le 14 septembre 2013 ?
 
 ###### Description
 

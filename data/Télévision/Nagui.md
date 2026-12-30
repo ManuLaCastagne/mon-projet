@@ -8,17 +8,17 @@ date:
   - 1961/11/14
 annee: 1961
 indice_1 : 
-  - animateur de télévision
-indice_2 : 
-  - Taratata
-indice_3 : 
   - France Inter
+indice_2 : 
+  - producteur
+indice_3 : 
+  - animateur de télévision
 indice_4 : 
   - Tout le monde veut prendre sa place
 indice_5 : 
-  - N'oubliez pas les paroles
+  - Taratata
 indice_6 : 
-  - producteur
+  - N'oubliez pas les paroles
 nationalite:
   - "France"
 metier:
@@ -26,12 +26,13 @@ metier:
 identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Animateur majeur de la télévision française, associé à Taratata, aux jeux et à une longue carrière très présente dans les quiz."
+revue_claude: 2026-12-30
 ---
 ![Image de Nagui](https://upload.wikimedia.org/wikipedia/commons/0/0a/Nagui_Cannes_2019.jpg)
 
 ###### Questions
 
-Quel animateur français a présenté l'émission [[Taratata]] pour la première fois en 1993 ?
+Quel animateur présente l'émission musicale « [[Taratata]] », lancée le 10 janvier 1993 sur [[France 2]] ?
 ###### Description
 
 [[Nagui]] est un animateur et producteur de télévision française, né le 14 novembre 1961 à [[Alexandrie]]. 

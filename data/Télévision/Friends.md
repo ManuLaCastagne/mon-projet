@@ -11,13 +11,13 @@ indice_1 :
 indice_2 : 
   - Central Perk
 indice_3 : 
-  - six amis
-indice_4 : 
-  - Ross et Rachel
-indice_5 : 
-  - Monica et Chandler
-indice_6 : 
   - Phoebe et Joey
+indice_4 : 
+  - Monica et Chandler
+indice_5 : 
+  - Ross et Rachel
+indice_6 : 
+  - six amis
 questions:
  - Dans le générique de quelle célèbre série américaine créée en 1994 peut-on voir 6 personnages danser autour d'une fontaine?
 pays:
@@ -25,16 +25,17 @@ pays:
 identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Sitcom mondiale extrêmement fréquente, offrant de nombreux repères sur les personnages, acteurs, intrigues, lieux et records d'audience."
+revue_claude: 2026-12-30
 ---
 ![Image de Friends](https://upload.wikimedia.org/wikipedia/commons/7/77/Friends_Towers%2C_Munich%2C_June_2019.jpg)
 
 ###### Questions
 
-Quel est le nom de la série télévisée dont le dernier épisode, diffusé le 6 mai [[2004]], a attiré plus de 52 millions de téléspectateurs aux [[États-Unis]] ?
+Quelle série a vu son dernier épisode, diffusé le 6 mai 2004, réunir plus de 52 millions de téléspectateurs américains ?
 
-Quelle série télévisée a compté 236 épisodes et a été initialement diffusée sur la chaîne [[NBC]] à partir de [[1994]] ?
+Quelle sitcom compte 236 épisodes, diffusés sur [[NBC]] de 1994 à 2004 ?
 
-Dans quelle série les personnages principaux se sont-ils rencontrés pour la première fois dans un café appelé le "[[Central Perk]]" situé à [[New York]] ?
+Dans quelle série six amis new-yorkais se retrouvent-ils dans leur café favori, le [[Central Perk]] ?
 
 ###### Description
 

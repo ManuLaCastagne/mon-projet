@@ -23,6 +23,7 @@ indice_6 :
   - Le Smoking
 culture_g_score: 87
 culture_g_justification: "Couturier mondialement célèbre, transversal à la mode, aux arts, à la société et à l’histoire du prêt-à-porter français."
+revue_claude: 2026-12-30
 ---
 ![Image de Yves Saint-Laurent](https://upload.wikimedia.org/wikipedia/commons/0/08/Yves_Saint_Laurent_by_Reginald_Gray.jpg)
 
@@ -30,7 +31,7 @@ culture_g_justification: "Couturier mondialement célèbre, transversal à la mo
 
 Qui à 21 ans devint le plus jeune directeur artistique de la maison de couture [[Christian Dior]] ? <!-- score: 5 -->
 
-Quel célèbre couturier a collaboré avec [[Piet Mondrian]] en 1965 pour créer une collection inspirée du mouvement artistique [[De Stijl]] ? 
+Quel couturier a rendu hommage en 1965 au peintre [[Piet Mondrian]] avec des robes inspirées de ses tableaux ?
 
 ###### Description
 

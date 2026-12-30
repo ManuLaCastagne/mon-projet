@@ -25,7 +25,7 @@ metier:
 culture_g_score: 55
 culture_g_justification: "Révélation de la Star Academy 2023, numéro un des ventes avec son premier album et lauréate d'une Victoire de la musique : une figure récente de la chanson francophone, surtout connue du jeune public."
 creation: cm033
-revue_claude: 2026-12-29
+revue_claude: 2026-12-30
 ---
 
 ###### Questions
@@ -40,4 +40,4 @@ Quelle chanteuse reçoit en février 2026 la Victoire de la chanson originale au
 
 Héléna Bailly, dite Helena, est une autrice-compositrice-interprète belge née le 19 février 2002 à Uccle et qui a grandi à Braine-l'Alleud. Étudiante en logopédie à l'Université libre de Bruxelles, elle participe à l'édition 2023 de la [[Star Academy]] et atteint les demi-finales, avant d'être éliminée le 27 janvier 2024 face au futur gagnant, [[Pierre Garnier]].
 
-Son premier single, « Aimée pour de vrai », sort le 1er mars 2024 ; le clip de « Summer Body » réunit en août 2024 [[Camille Cerf]], Miss France 2015. Avec « Mauvais garçon », qui dénonce les relations amoureuses toxiques, elle obtient un grand succès en radio et en streaming. Son premier album, « Hélé », coécrit avec Vincha et sorti le 14 mars 2025, entre à la première place des ventes en France et en Belgique francophone. Elle reçoit deux [[NRJ Music Awards]] en octobre 2025, puis en février 2026 la Victoire de la chanson originale pour « Mauvais garçon », et rejoint en 2026 la troupe des [[Les Enfoirés|Enfoirés]].
+Son premier single, « Aimée pour de vrai », sort le 1er mars 2024 ; le clip de « Summer Body » réunit en août 2024 [[Camille Cerf]], [[Miss France]] 2015. Avec « Mauvais garçon », qui dénonce les relations amoureuses toxiques, elle obtient un grand succès en radio et en streaming. Son premier album, « Hélé », coécrit avec Vincha et sorti le 14 mars 2025, entre à la première place des ventes en France et en Belgique francophone. Elle reçoit deux [[NRJ Music Awards]] en octobre 2025, puis en février 2026 la Victoire de la chanson originale pour « Mauvais garçon », et rejoint en 2026 la troupe des [[Les Enfoirés|Enfoirés]].

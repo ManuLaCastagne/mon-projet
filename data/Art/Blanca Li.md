@@ -11,6 +11,7 @@ metier:
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Chorégraphe reconnue dans le monde hispanophone et français, mais rarement interrogée dans un quiz généraliste."
+revue_claude: 2026-12-30
 ---
 
 ###### Questions
