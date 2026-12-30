@@ -507,3 +507,25 @@ renommage possible, donnée non sourcée à trancher…) devient un **nouveau bl
 puis « Ne rien faire (déjà réglé, ou à laisser tel quel) » quand c'est pertinent. Les commentaires de lot et de ticket
 renvoient au ticket d'arbitrage au lieu de laisser des questions en suspens : plus aucun doute ne reste seulement dans une
 PR ou un ticket de signalements.
+
+## Liens utiles seulement (décisions du PO du 30/12/2026)
+
+Avant tout commit de fiches, juste après la purge des archives de questions, lance
+`python3 -I outils/nettoyage/purger_liens.py data --ecrire`. Il ne touche jamais l'en-tête, les listes ni le texte : seuls des
+crochets changent.
+- **Corrigés :**
+  - chemins « Thème/Nom » → [[Nom]] ;
+  - article sorti du lien : [[la France]] → la [[France]] ;
+  - date complète → seule l'année reste liée : [[18 juin 1940]] → 18 juin [[1940]].
+- **Retirés :**
+  - nombres avec unité ([[570 millions de dollars]]) ;
+  - noms communs et adjectifs entièrement en minuscules sans fiche ni alias ([[pape]], [[cinéma]]).
+- **Gardés :**
+  - années, périodes, siècles et décennies (pour de futures fiches d'années) ;
+  - titres commençant par un chiffre ;
+  - personnages de fiction et intitulés de prix ;
+  - tous les noms propres, même cités une seule fois ;
+  - notes de liste (« première femme »).
+
+En rédigeant une fiche (créations, corrections), n'écris pas de lien vers un nom commun, un nombre ou un chemin « Thème/Nom ».
+
