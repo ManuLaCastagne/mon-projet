@@ -38,7 +38,7 @@ revue_claude: 2026-12-11
 
 Quel linguiste suisse, né en 1857 à [[Genève]], est considéré comme le père de la linguistique moderne grâce à son ouvrage posthume "Cours de linguistique générale" publié en 1916 ?
 
-Quel linguiste suisse, mort en 1913, passe pour le précurseur du [[structuralisme]] bien qu'il n'ait jamais employé le mot « structure » ?
+Quel linguiste suisse, mort en 1913, passe pour le précurseur du structuralisme bien qu'il n'ait jamais employé le mot « structure » ?
 ###### Description
 
 [[Ferdinand de Saussure]], né le 26 novembre 1857 à [[Genève]], est largement considéré comme le père de la linguistique moderne, notamment grâce à son œuvre majeure, le "Cours de linguistique générale", publié en 1916 après sa mort en 1913. 

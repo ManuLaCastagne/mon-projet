@@ -31,11 +31,11 @@ revue_claude: 2026-12-28
 
 Quelle structure géologique de [[Californie]], longue d'environ 1 300 kilomètres, est à l'origine du séisme qui ravage [[San Francisco]] en 1906 ?
 
-Quelle limite entre la [[plaque pacifique]] et la [[plaque nord-américaine]] provoque de nombreux tremblements de terre sur la côte ouest des États-Unis ?
+Quelle limite entre la plaque pacifique et la plaque nord-américaine provoque de nombreux tremblements de terre sur la côte ouest des États-Unis ?
 
 ###### Description
 
-La [[faille de San Andreas]] est une faille géologique immense qui s'étend sur environ 1300 kilomètres le long de l'ouest de la [[Géographie/Californie]], séparant la plaque tectonique nord-américaine de la plaque pacifique. 
+La [[faille de San Andreas]] est une faille géologique immense qui s'étend sur environ 1300 kilomètres le long de l'ouest de la [[Californie]], séparant la plaque tectonique nord-américaine de la plaque pacifique. 
 
 Ce phénomène naturel est particulièrement connu pour son rôle dans le [[tremblement de terre de San Francisco]] de 1906, qui a ravagé la ville et marqué l'histoire sismique des [[États-Unis]]. 
 

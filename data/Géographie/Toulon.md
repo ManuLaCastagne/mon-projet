@@ -41,7 +41,7 @@ Après le siège de quelle ville [[Napoléon Bonaparte]] gagna-t-il ses galons d
 Dans quelle ville se dresse la [[Tour royale]], ancienne forteresse construite en 1514 pour défendre la rade ?
 ###### Description
 
-[[Toulon]] est une ville située sur la côte méditerranéenne dans le département du [[Var]], au sud-est de [[la France]], réputée pour son port militaire qui est le premier port militaire français. 
+[[Toulon]] est une ville située sur la côte méditerranéenne dans le département du [[Var]], au sud-est de la [[France]], réputée pour son port militaire qui est le premier port militaire français. 
 
 Entourée du massif de la [[Sainte-Baume]] au nord et de la mer Méditerranée au sud, [[Toulon]] bénéficie d'un microclimat ensoleillé avec plus de 300 jours de soleil par an, une particularité qui la rend particulièrement attrayante. 
 

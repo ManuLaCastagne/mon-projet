@@ -40,7 +40,7 @@ revue_claude: 2026-12-29
 
 ###### Questions
 
-Quel élément d'architecture, qui couronne une [[colonne]], permet de reconnaître au premier coup d'œil les ordres [[Dorique|dorique]], [[Ionique|ionique]] et [[corinthien]] ?
+Quel élément d'architecture, qui couronne une colonne, permet de reconnaître au premier coup d'œil les ordres [[Dorique|dorique]], [[Ionique|ionique]] et [[corinthien]] ?
 
 Quel élément d'architecture, dans le style gothique, est amené à supporter les sommiers des arcs ?
 

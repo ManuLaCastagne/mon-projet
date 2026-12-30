@@ -25,11 +25,11 @@ culture_g_justification: "Titre historique éthiopien associé à Haïlé Sélas
 
 ###### Questions
 
-Quel était le titre porté par les [[empereurs]] d'[[Éthiopie]] de 1270 jusqu'à la chute de la monarchie en 1974 ?
+Quel était le titre porté par les empereurs d'[[Éthiopie]] de 1270 jusqu'à la chute de la monarchie en 1974 ?
 
 Quel mot désignait à la fois le souverain éthiopien et un haut rang de la noblesse dans l'[[Empire d'Abyssinie]] durant le 19ème siècle ? 
 
-Quel terme était utilisé pour la devise éthiopienne avant l'introduction du [[birr éthiopien]] en 1945 ?
+Quel terme était utilisé pour la devise éthiopienne avant l'introduction du birr éthiopien en 1945 ?
 
 ###### Description
 

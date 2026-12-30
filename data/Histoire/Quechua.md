@@ -26,12 +26,12 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel nom donne-t-on à la langue native de [[l'empire inca]] utilisée comme langue officielle par les incas pendant leur expansion au XIVe et XVe siècles ? 
+Quel nom donne-t-on à la langue native de l'empire inca utilisée comme langue officielle par les incas pendant leur expansion au XIVe et XVe siècles ? 
 
 Quel peuple sud-américain a été conquis par [[Francisco Pizarro]] en 1533, connu pour avoir parlé une langue toujours pratiquée aujourd'hui ? <!-- score: 4 -->
 ###### Description
 
-La [[civilisation inca]], qui s'est épanouie principalement du XIIIe siècle à 1572, a utilisé le [[quechua]] comme langue administrative et véhiculaire à travers un vaste empire s'étendant sur l'actuel [[Pérou]], et au-delà, y compris certaines régions de [[Bolivie]], [[Équateur]] et [[Colombie]]. 
+La civilisation inca, qui s'est épanouie principalement du XIIIe siècle à 1572, a utilisé le [[quechua]] comme langue administrative et véhiculaire à travers un vaste empire s'étendant sur l'actuel [[Pérou]], et au-delà, y compris certaines régions de [[Bolivie]], [[Équateur]] et [[Colombie]]. 
 
 En 1532, l'empire [[Incas]] est tombé face aux [[conquistador]] dirigés par [[Francisco Pizarro]], mais la langue quechua a survécu et continue d'être parlée par environ 10 millions de personnes aujourd'hui. 
 

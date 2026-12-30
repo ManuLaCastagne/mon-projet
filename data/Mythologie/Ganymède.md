@@ -27,7 +27,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel jeune [[prince troyen]], réputé pour sa beauté exceptionnelle, fut enlevé par [[Zeus]] pour devenir l'échanson des dieux sur le mont [[Olympe]] pour servir le nectar et l'ambroisie ? <!-- score: 5 -->
+Quel jeune prince troyen, réputé pour sa beauté exceptionnelle, fut enlevé par [[Zeus]] pour devenir l'échanson des dieux sur le mont [[Olympe]] pour servir le nectar et l'ambroisie ? <!-- score: 5 -->
 
 Quel jeune mortel succéda à la déesse [[Hébé]] comme échanson des dieux ?
 ###### Description

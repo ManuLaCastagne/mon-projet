@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 Quel terme polysémique désigne un mât pour maintenir l'équilibre des voiles ou descendre d'une embarcation ?
 
-Quel est le terme pour le dispositif stabilisateur qui optimise l'utilisation du [[spi]] en offrant un point d'appui supplémentaire sur un [[bateau]]?
+Quel est le terme pour le dispositif stabilisateur qui optimise l'utilisation du spi en offrant un point d'appui supplémentaire sur un bateau?
 
 ###### Description
 

@@ -32,7 +32,7 @@ Quelle couleur était associée à la révolte des [[Communards]] de [[1871]] me
 
 ###### Description
 
-[[Histoire/Rouge]] est une couleur hautement symbolique dans de nombreuses cultures à travers l'histoire, marquant son importance dès les premières civilisations humaines. 
+[[Rouge]] est une couleur hautement symbolique dans de nombreuses cultures à travers l'histoire, marquant son importance dès les premières civilisations humaines. 
 
 Par exemple, dans la Chine ancienne, le rouge était synonyme de bonheur et de chance tandis que dans l'Europe médiévale, il représentait à la fois le courage et la puissance royale. 
 

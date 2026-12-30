@@ -30,7 +30,7 @@ revue_claude: 2026-12-25
 
 Quel chef mongol, petit-fils de [[Gengis Khan]], est devenu le premier empereur de la [[dynastie Yuan]] en [[1271]] ? <!-- score: 8 -->
 
-Quel souverain mongol a lancé deux tentatives infructueuses d'invasion du [[Japon]] en [[1274]] et [[1281]], souvent contrecarrées par des tempêtes surnommées [[kamikazes]] ou « vents divins » ?
+Quel souverain mongol a lancé deux tentatives infructueuses d'invasion du [[Japon]] en [[1274]] et [[1281]], souvent contrecarrées par des tempêtes surnommées kamikazes ou « vents divins » ?
 
 Quel souverain mongol accueille à sa cour le voyageur vénitien [[Marco Polo]] et règne jusqu'à sa mort en [[1294]] ?
 

@@ -37,7 +37,7 @@ Quel monument, chef-d'œuvre de l'architecte Hémiounou sous la IVe dynastie, es
 
 ###### Description
 
-La [[pyramide de Khéops]], aussi appelée la [[grande pyramide de Gizeh]], est située sur le plateau de [[Gizeh]] en [[Géographie/Égypte]] et a été construite vers l'an [[2570 avant J.-C.]] sous le règne du pharaon [[Khéops]].
+La [[pyramide de Khéops]], aussi appelée la [[grande pyramide de Gizeh]], est située sur le plateau de [[Gizeh]] en [[Égypte]] et a été construite vers l'an [[2570 avant J.-C.]] sous le règne du pharaon [[Khéops]].
 
 Elle reste la plus grande des trois pyramides, atteignant 146,6 mètres à l'origine, bien qu'aujourd'hui, elle ait perdu quelques mètres à cause de l'érosion.
 

@@ -36,6 +36,6 @@ Quel maréchal de France, tué à la bataille de Pavie en 1525, a donné son nom
 
 [[Jacques II de Chabannes]], connu sous son titre de [[sire de La Palice]], est né en [[1470]] et était un illustre chevalier et seigneur de l'époque de la Renaissance. Sa renommée vient principalement de son rôle pendant les guerres d’Italie sous le règne de [[François Ier]]. 
 
-Il est mort le [[24 février 1525]] lors de la célèbre bataille de Pavie, mais ce qui est peu connu est l'origine du terme "vérité de La Palice", issue d'une chanson écrite en son honneur qui, par une erreur de transcription, contenait des tautologies évidentes le faisant passer pour un homme déclarant des évidences. 
+Il est mort le 24 février [[1525]] lors de la célèbre bataille de Pavie, mais ce qui est peu connu est l'origine du terme "vérité de La Palice", issue d'une chanson écrite en son honneur qui, par une erreur de transcription, contenait des tautologies évidentes le faisant passer pour un homme déclarant des évidences. 
 
 En tant que maréchal de France, [[La Palice]] a notamment servi sous trois rois, [[Charles VIII]], [[Louis XII]] et [[François Ier]], devenant l'une des figures militaires les plus distinguées de son temps.

@@ -30,7 +30,7 @@ En juillet 1212, quelle bataille, remportée par les rois d'Aragon, de Castille 
 
 Dans quelle bataille, survenue en [[1212]], les troupes chrétiennes se sont-elles alliées pour affronter les forces almohades lors de la [[Reconquista]] en [[Espagne]] ?
 
-Quel événement militaire majeur a marqué l'expansion chrétienne en [[Péninsule Ibérique]] et s'est déroulé à proximité de [[Jaén]], le [[16 juillet 1212]] ?
+Quel événement militaire majeur a marqué l'expansion chrétienne en [[Péninsule Ibérique]] et s'est déroulé à proximité de [[Jaén]], le 16 juillet [[1212]] ?
 
 Quelle bataille oppose les troupes d'[[Alphonse VIII de Castille]], de [[Sanche VII de Navarre]] et de [[Pierre II d'Aragon]] aux forces du califat almohade ?
 

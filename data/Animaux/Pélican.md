@@ -29,6 +29,6 @@ Quel oiseau aux capacités étonnantes a un bec qui peut contenir jusqu'à trois
 
 Le [[pélican]], nom vernaculaire désignant plusieurs espèces d'[[Oiseaux|oiseaux]] aquatiques, appartient à la famille des [[Pelecanidae]] et à l'ordre des [[Pelecaniformes]]. Le pélican blanc, une des espèces les plus connues, porte le nom scientifique [[Pelecanus onocrotalus]] et est principalement rencontré en [[Afrique]], en [[Europe du Sud]] et en [[Asie du Sud-Est]]. 
 
-Dans diverses cultures, le pélican symbolise la charité et le sacrifice, notamment en [[iconographie chrétienne]], où il est souvent associé au dévouement parental. 
+Dans diverses cultures, le pélican symbolise la charité et le sacrifice, notamment en iconographie chrétienne, où il est souvent associé au dévouement parental. 
 
 Fait étonnant : le pélican a une capacité impressionnante à retenir de grandes quantités d'eau dans la poche extensible située sous son bec, ce qui peut parfois inspirer des questions lors de quiz de jeux télévisés sur ses capacités de pêche.

@@ -28,9 +28,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le type de [[nuage]] le plus élevé dans l'atmosphère terrestre, souvent trouvé au-dessus de 6 000 mètres et composé de cristaux de glace?
+Quel est le type de nuage le plus élevé dans l'atmosphère terrestre, souvent trouvé au-dessus de 6 000 mètres et composé de cristaux de glace?
 
-Quel type de [[nuage]], mentionné pour la première fois en 1803 par le météorologue [[Luke Howard]], est connu pour ses formations en forme de filaments délicats?
+Quel type de nuage, mentionné pour la première fois en 1803 par le météorologue [[Luke Howard]], est connu pour ses formations en forme de filaments délicats?
 
 ###### Description
 

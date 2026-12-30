@@ -34,7 +34,7 @@ Dans quel film italien de 2008, réalisé par [[Matteo Garrone]], suit-on la [[C
 
 Quel film tiré de l'œuvre de [[Roberto Saviano]] reçoit le [[César du meilleur film étranger]] en 2009 ?
 
-Dans quel film acclamé présenté au [[Festival de Cannes 2008]], qui a remporté le [[Grand Prix du Jury]], se plonge-t-on dans les rouages impitoyables de la [[mafia napolitaine]] ?
+Dans quel film acclamé présenté au [[Festival de Cannes 2008]], qui a remporté le [[Grand Prix du Jury]], se plonge-t-on dans les rouages impitoyables de la mafia napolitaine ?
 
 ###### Description
 

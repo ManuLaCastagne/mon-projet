@@ -48,4 +48,4 @@ La [[cathédrale Saint-Corentin]], œuvre majeure de l'architecture gothique, es
 
 Un fait étonnant et souvent méconnu est que [[Quimper]] détient le record de la ville la plus pluvieuse de France, avec une précipitation moyenne annuelle de 1 200 mm, ce qui pourrait surprendre de nombreux amateurs de quiz.  
 
-Entourée de paysages pittoresques comme la [[vallée de l'Odet]] et les plages de la [[côte atlantique]], [[Quimper]] est également célèbre pour ses faïences, dont la production remonte à 1690.
+Entourée de paysages pittoresques comme la [[vallée de l'Odet]] et les plages de la côte atlantique, [[Quimper]] est également célèbre pour ses faïences, dont la production remonte à 1690.

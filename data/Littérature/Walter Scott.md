@@ -38,7 +38,7 @@ revue_claude: 2026-12-20
 
 Quel écrivain écossais a publié anonymement ''[[Waverley]]'' en juillet 1814 ?
 
-Quel auteur, né à [[Edimbourg]] le [[15 août 1771]], a écrit des œuvres emblématiques telles que [[Ivanhoé]] et [[Rob Roy]] ?
+Quel auteur, né à [[Edimbourg]] le 15 août [[1771]], a écrit des œuvres emblématiques telles que [[Ivanhoé]] et [[Rob Roy]] ?
 
 Quel écrivain a refusé en 1813 la charge de poète lauréat avant d'être anobli en 1820 ?
 

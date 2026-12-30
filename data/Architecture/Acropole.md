@@ -36,7 +36,7 @@ Quel célèbre complexe architectural situé sur une colline à [[Athènes]] a �
 
 Quel site abrite le [[Parthénon]], édifié entre 447 et 432 av. J.-C. du temps de [[Périclès]] ?
 
-Quel ensemble de temples est lié au nom de [[Périclès]], qui a supervisé sa construction pendant l'âge d'or de [[la Grèce antique]] ?
+Quel ensemble de temples est lié au nom de [[Périclès]], qui a supervisé sa construction pendant l'âge d'or de la [[Grèce antique]] ?
 
 ###### Description
 

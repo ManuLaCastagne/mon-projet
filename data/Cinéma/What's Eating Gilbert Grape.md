@@ -40,4 +40,4 @@ Le film "[[What's Eating Gilbert Grape]]", réalisé par [[Lasse Hallström]], e
 
 Parmi les interprètes principaux, [[Johnny Depp]] campe le rôle de [[What's Eating Gilbert Grape]], un jeune homme contraint de jongler entre ses responsabilités familiales oppressantes et ses propres désirs.
 
-On connaît souvent [[Leonardo DiCaprio]] pour son deuxième rôle acclamé par la critique, celui de [[Arnie Grape]], ce qui lui a valu une nomination aux [[Oscars]] à seulement [[19 ans]], un fait étonnant pour un jeune acteur à l'époque.
+On connaît souvent [[Leonardo DiCaprio]] pour son deuxième rôle acclamé par la critique, celui de [[Arnie Grape]], ce qui lui a valu une nomination aux [[Oscars]] à seulement 19 ans, un fait étonnant pour un jeune acteur à l'époque.

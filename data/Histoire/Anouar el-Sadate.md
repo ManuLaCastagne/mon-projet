@@ -35,7 +35,7 @@ revue_claude: 2026-12-24
 
 Quel président égyptien a reçu le [[prix Nobel de la paix]] en [[1978]] pour avoir négocié les [[Accords de Camp David]] avec le [[Premier ministre israélien]] [[Menahem Begin]] ? 
 
-Quel dirigeant égyptien a été assassiné le [[6 octobre 1981]] lors d'un défilé militaire commémorant la [[guerre de Kippour]] de [[1973]] ?
+Quel dirigeant égyptien a été assassiné le 6 octobre [[1981]] lors d'un défilé militaire commémorant la [[guerre de Kippour]] de [[1973]] ?
 
 Qui a succédé à [[Gamal Abdel Nasser]] en tant que président de l'[[Égypte]] en [[1970]] et a joué un rôle clé dans la réorientation des alliances du pays, passant de l'[[Union soviétique]] aux [[États-Unis]] ?
 

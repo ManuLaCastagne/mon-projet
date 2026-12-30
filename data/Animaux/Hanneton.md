@@ -31,7 +31,7 @@ Quel coléoptère est connu pour devenir extrêmement nombreux au [[Printemps]],
 
 Les [[hanneton]]s sont des [[Insectes|insectes]] appartenant à la famille des [[Scarabaeidae]], connus pour leur vol bruyant et leur attirance pour les lumières artificielles durant les mois de printemps et d'été. 
 
-Une espèce bien connue est le [[hanneton commun]], qui a pour nom scientifique [[Melolontha melolontha]], et qui a vu ses populations diminuer de manière significative en [[Europe]] depuis les années [[1970]], en partie à cause de l’utilisation intensive de pesticides en agriculture.
+Une espèce bien connue est le hanneton commun, qui a pour nom scientifique [[Melolontha melolontha]], et qui a vu ses populations diminuer de manière significative en [[Europe]] depuis les années [[1970]], en partie à cause de l’utilisation intensive de pesticides en agriculture.
 
 Un fait étonnant à propos des [[hanneton]]s est leur cycle de vie assez long pour les insectes : les larves peuvent passer jusqu'à quatre ans sous terre avant de se métamorphoser en adultes prêts à voler. 
 

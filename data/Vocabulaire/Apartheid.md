@@ -24,7 +24,7 @@ Quelle politique mise en œuvre par le [[National Party]] en [[Afrique du Sud]] 
 
 Quel système de gouvernance sud-africain a été dénoncé par des sanctions internationales pour sa politique de ségrégation raciale ?
 
-Quelle période historique a pris fin en 1994 avec l'élection de [[Nelson Mandela]] à la présidence de [[l'Afrique du Sud]] ?
+Quelle période historique a pris fin en 1994 avec l'élection de [[Nelson Mandela]] à la présidence de l'[[Afrique du Sud]] ?
 
 ###### Description
 

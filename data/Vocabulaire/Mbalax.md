@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel style musical sénégalais, popularisé par [[Youssou N'Dour]], est caractérisé par un mélange de musique traditionnelle wolof et d'influences latines, jazz et rock?
 
-Comment appelle-t-on la musique de danse sénégalaise qui a évolué à partir des danses rituelles traditionnelles comme le [[sabar]]?
+Comment appelle-t-on la musique de danse sénégalaise qui a évolué à partir des danses rituelles traditionnelles comme le sabar?
 
 ###### Description
 

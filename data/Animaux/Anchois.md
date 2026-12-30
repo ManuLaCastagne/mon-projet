@@ -29,6 +29,6 @@ L'[[Anchois]] est un poisson marin de la famille des [[Engraulididae]], apparten
 
 Il est principalement présent dans les eaux tempérées de l'[[Atlantique]], de la [[Méditerranée]] et de la [[Mer Noire]].
 
-L'anchois est célèbre pour son usage culinaire, notamment en tant que garniture de [[pizza]] ou dans le célèbre "salmorejo", un plat typique du sud de l'[[Espagne]].
+L'anchois est célèbre pour son usage culinaire, notamment en tant que garniture de pizza ou dans le célèbre "salmorejo", un plat typique du sud de l'[[Espagne]].
 
 Un fait étonnant est que les anchois ont la capacité de détecter et de s'orienter grâce au magnétisme terrestre, un talent qui les rend particulièrement compétents pour effectuer de longues migrations.

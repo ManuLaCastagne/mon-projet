@@ -31,7 +31,7 @@ revue_claude: 2026-12-04
 
 Quel trio de chanteuses bretonnes, originaires de [[Treffrin]], anime des festoù-noz à partir de 1956 ?
 
-Quel trio de chanteuses bretonnes a développé une nouvelle technique de [[kan ha diskan]] avant d'être propulsé sur scène en 1972 par la vague folk ?
+Quel trio de chanteuses bretonnes a développé une nouvelle technique de kan ha diskan avant d'être propulsé sur scène en 1972 par la vague folk ?
 
 ###### Description
 

@@ -32,7 +32,7 @@ revue_claude: 2026-12-27
 ![[Carte_Brésil.png]]
 ###### Questions
 
-Quel pays abrite environ 60 % de la [[forêt amazonienne]] ?
+Quel pays abrite environ 60 % de la forêt amazonienne ?
 
 Dans quel pays se dresse la statue du [[Christ Rédempteur]], inaugurée en 1931 au sommet du [[Corcovado]] ?
 

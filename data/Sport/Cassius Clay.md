@@ -28,7 +28,7 @@ revue_claude: 2026-12-12
 
 ###### Questions
 
-Quel est le nom de naissance du boxeur qui a remporté la médaille d'or en [[boxe]] aux [[Jeux olympiques]] de [[Rome]] en [[1960]] avant de devenir un champion du monde emblématique sous le nom de [[Muhammad Ali]] ?
+Quel est le nom de naissance du boxeur qui a remporté la médaille d'or en boxe aux [[Jeux olympiques]] de [[Rome]] en [[1960]] avant de devenir un champion du monde emblématique sous le nom de [[Muhammad Ali]] ?
 
 Quel boxeur, privé de licence pour avoir refusé la conscription pendant la [[guerre du Viêt Nam]], obtient gain de cause devant la Cour suprême des États-Unis en 1971 ?
 
@@ -38,7 +38,7 @@ Quel boxeur, sous son nom de naissance, a été distingué pour sa technique et 
 
 [[Cassius Clay]], plus connu sous le nom de [[Muhammad Ali]], est né le 17 janvier 1942 à [[Louisville]], dans l'État du Kentucky aux États-Unis. 
 
-Avant de devenir l'une des légendes du [[boxe anglaise]], il a remporté la médaille d'or lors des [[Jeux olympiques]] de [[Rome]] en [[1960]] dans la catégorie des poids mi-lourds. 
+Avant de devenir l'une des légendes du boxe anglaise, il a remporté la médaille d'or lors des [[Jeux olympiques]] de [[Rome]] en [[1960]] dans la catégorie des poids mi-lourds. 
 
 Un fait étonnant le concernant est qu'en 1964, à seulement 22 ans, il est devenu le plus jeune boxeur à détrôner un champion en titre pour la ceinture mondiale des poids lourds, battant alors [[Sonny Liston]]. 
 

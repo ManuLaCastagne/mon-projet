@@ -25,11 +25,11 @@ culture_g_justification: "Le cobalt est un élément chimique connu, interrogé 
 
 Quel métal gris clair doit son nom à une légende minière germanique dans laquelle le gnome Kobold le substitue au précieux minerai d'argent ?
 
-Quel élément chimique, dont le nom provient du terme allemand [[kobold]] signifiant "gobelin" ou "esprit malin", a été considéré comme responsable des problèmes rencontrés par les mineurs dans les sociétés médiévales ? 
+Quel élément chimique, dont le nom provient du terme allemand kobold signifiant "gobelin" ou "esprit malin", a été considéré comme responsable des problèmes rencontrés par les mineurs dans les sociétés médiévales ? 
 
 Quel métal, connu depuis 1735 grâce au chimiste suédois [[Georg Brandt]], est associé aux histoires de créatures mythologiques en raison des fumées toxiques qu'il dégageait pendant son extraction ?
 
-Quel élément, utilisé dans l'alliage connu sous le nom de [[koboldstahl]], partage son nom avec une créature mythologique allemande qui hantait les mines et châteaux ?
+Quel élément, utilisé dans l'alliage connu sous le nom de koboldstahl, partage son nom avec une créature mythologique allemande qui hantait les mines et châteaux ?
 
 ###### Description
 

@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le terme utilisé pour désigner la distance entre le centre et le milieu d'un côté d'un [[polygone régulier]] ?
+Quel est le terme utilisé pour désigner la distance entre le centre et le milieu d'un côté d'un polygone régulier ?
 
 ###### Description
 

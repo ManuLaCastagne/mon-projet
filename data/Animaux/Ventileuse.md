@@ -25,7 +25,7 @@ revue_claude: 2026-12-11
 
 ###### Description
 
-La ventileuse, souvent associée aux [[phasmes]], est un insecte remarquable pour sa capacité à imiter son environnement grâce à son incroyable mimétisme, un trait qui a fasciné les scientifiques depuis sa découverte formelle au XIXe siècle. 
+La ventileuse, souvent associée aux phasmes, est un insecte remarquable pour sa capacité à imiter son environnement grâce à son incroyable mimétisme, un trait qui a fasciné les scientifiques depuis sa découverte formelle au XIXe siècle. 
 
 Une espèce en particulier, le [[phasme de l'île Lord Howe]], longtemps considéré comme éteint depuis les années [[1930]], a été redécouvert en 2001 sur une petite île rocheuse près de l'Australie. 
 

@@ -35,7 +35,7 @@ Selon une légende propagée par les conquistadors au [[XVIe]] siècle, quel pay
 
 ###### Description
 
-[[Mythologie/Eldorado]], ce mythe fascinant né au cœur de l’Amérique du Sud, évoque une cité légendaire faite d’or et de richesses inestimables, qui a capturé l’imagination de nombreux explorateurs dès le XVIe siècle. 
+[[Eldorado]], ce mythe fascinant né au cœur de l’Amérique du Sud, évoque une cité légendaire faite d’or et de richesses inestimables, qui a capturé l’imagination de nombreux explorateurs dès le XVIe siècle. 
 
 Les récits sur cette cité ont pris racine avec les récits de [[Francisco Pizarro]] et sa conquête de l'Empire Inca, dont la première mention date de 1535. 
 

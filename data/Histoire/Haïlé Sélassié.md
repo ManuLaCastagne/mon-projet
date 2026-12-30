@@ -40,6 +40,6 @@ Quel souverain éthiopien a laissé son empreinte en modernisant son pays au cou
 
 Il fut l'un des fondateurs de l'[[Organisation de l'unité africaine]] en 1963, une institution prédécesseur de l'actuelle [[Union africaine]]. 
 
-Un fait étonnant est qu'il est considéré par le mouvement [[rastafari]] comme le « roi des rois » et une incarnation de [[Jah]], dieu vivant, après que le prêtre [[Léonard P. Howell]] en 1930 ait prophétisé qu'un roi noir serait couronné en Afrique, suscitant une vénération mondiale. 
+Un fait étonnant est qu'il est considéré par le mouvement rastafari comme le « roi des rois » et une incarnation de [[Jah]], dieu vivant, après que le prêtre [[Léonard P. Howell]] en 1930 ait prophétisé qu'un roi noir serait couronné en Afrique, suscitant une vénération mondiale. 
 
 Pendant son règne, [[Haïlé Sélassié]] a également affronté l'invasion de l'[[Italie]] fasciste en 1935, ce qui le conduit à prononcer un discours historique devant la [[Société des Nations]] en 1936, appelant à l'intervention internationale contre l'agression.

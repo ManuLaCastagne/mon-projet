@@ -44,7 +44,7 @@ Quelle chanteuse britannique voit paraître après sa mort, en décembre 2011, l
 
 ###### Description
 
-[[Amy Winehouse]] était une chanteuse britannique emblématique, connue pour sa voix puissante et ses contributions remarquables au monde de la [[musique]].  
+[[Amy Winehouse]] était une chanteuse britannique emblématique, connue pour sa voix puissante et ses contributions remarquables au monde de la musique.  
 
 Son album "Back to Black", sorti en 2006, a catapulté [[Winehouse]] au rang de superstar mondiale et lui a valu cinq [[Grammy Awards]] en 2008, un record à l'époque pour une artiste britannique.  
 

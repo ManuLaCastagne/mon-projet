@@ -37,7 +37,7 @@ Quel athlète a joué pour [[Arizona State University]] avant d'être sélection
 
 ###### Description
 
-[[James Harden]], né à [[Los Angeles]], en [[Géographie/Californie]], est un joueur professionnel de basketball américain qui évolue dans la [[NBA]]. Il a été sélectionné au [[All-Star Game]] à de nombreuses reprises depuis ses débuts professionnels en 2009 et a remporté le titre de MVP (Most Valuable Player) en 2018, une distinction qui récompense le meilleur joueur de la saison régulière.
+[[James Harden]], né à [[Los Angeles]], en [[Californie]], est un joueur professionnel de basketball américain qui évolue dans la [[NBA]]. Il a été sélectionné au [[All-Star Game]] à de nombreuses reprises depuis ses débuts professionnels en 2009 et a remporté le titre de MVP (Most Valuable Player) en 2018, une distinction qui récompense le meilleur joueur de la saison régulière.
 
 Un fait peu connu à propos de [[James Harden]] est qu'il a enregistré un triple-double avec 60 points, 10 rebonds et 11 passes décisives lors d'un match en 2018, établissant ainsi un record pour le plus grand nombre de points dans un triple-double dans l'histoire de la [[NBA]].
 

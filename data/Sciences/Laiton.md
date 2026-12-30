@@ -28,7 +28,7 @@ revue_claude: 2026-12-14
 
 ###### Questions
 
-Quel matériau est un alliage de [[cuivre]] et de [[zinc]], souvent utilisé dans la fabrication d'instruments de musique et d'objets décoratifs ?
+Quel matériau est un alliage de [[cuivre]] et de zinc, souvent utilisé dans la fabrication d'instruments de musique et d'objets décoratifs ?
 
 Quel alliage jaune, ductile et malléable, est appelé « cuivre jaune » par les plombiers ?
 

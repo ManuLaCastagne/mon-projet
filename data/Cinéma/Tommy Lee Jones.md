@@ -36,7 +36,7 @@ Quel acteur incarne l'agent K aux côtés de [[Will Smith]] dans [[Men in Black]
 
 Quel acteur remporte l'Oscar du meilleur second rôle en 1994 pour le marshal Samuel Gerard dans [[Le Fugitif]] ?
 
-Quel célèbre acteur américain partage sa date de naissance le [[15 septembre 1946]] avec [[Oliver Stone]] ?
+Quel célèbre acteur américain partage sa date de naissance le 15 septembre [[1946]] avec [[Oliver Stone]] ?
 
 ###### Description
 

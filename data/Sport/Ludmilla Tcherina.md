@@ -31,7 +31,7 @@ revue_claude: 2026-12-27
 Quelle danseuse étoile et actrice française, née en 1924, a joué dans ''[[Les Chaussons rouges]]'' ?
 ###### Description
 
-[[Ludmilla Tcherina]] est née à [[Paris]] en [[1924]], bien qu'elle soit principalement reconnue pour ses accomplissements en [[danse]] et [[cinéma]], elle a également marqué l'histoire du [[sport]]. 
+[[Ludmilla Tcherina]] est née à [[Paris]] en [[1924]], bien qu'elle soit principalement reconnue pour ses accomplissements en danse et cinéma, elle a également marqué l'histoire du sport. 
 
 En [[1958]], elle est devenue la première artiste à se produire au Palais de Glace de [[Paris]], un événement marquant qui fusionnait des performances artistiques avec des démonstrations sportives de patinage. 
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-27
 
 Quel architecte a conçu la [[Pyramide du Louvre]] inaugurée en 1989 à Paris ?
 
-Quel célèbre architecte d'origine [[chinoise]] a remporté le [[Prix Pritzker]] en 1983 pour ses réalisations dans le domaine de l'architecture ?
+Quel célèbre architecte d'origine chinoise a remporté le [[Prix Pritzker]] en 1983 pour ses réalisations dans le domaine de l'architecture ?
 
 Quel architecte a conçu le [[Musée d'Art Islamique]] de [[Doha]], inauguré en 2008 au [[Qatar]] ?
 

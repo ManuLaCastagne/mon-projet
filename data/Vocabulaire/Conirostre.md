@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Comment appelle-t-on la forme de bec qui a inspiré son nom à partir du mot latin "cono-", signifiant "cône", et qui se retrouve souvent chez les [[pinsons]] et [[moineaux]] ?
+Comment appelle-t-on la forme de bec qui a inspiré son nom à partir du mot latin "cono-", signifiant "cône", et qui se retrouve souvent chez les pinsons et moineaux ?
 
 ###### Description
 

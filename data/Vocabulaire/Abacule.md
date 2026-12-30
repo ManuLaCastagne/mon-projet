@@ -21,11 +21,11 @@ indice_6 :
 
 ###### Questions
 
-Comment appelle-t-on la plus petite unité de [[verre]] ou d'[[émail]] dans une mosaïque ? <!-- score: 4 -->
+Comment appelle-t-on la plus petite unité de verre ou d'[[émail]] dans une mosaïque ? <!-- score: 4 -->
   
-Quel est le terme utilisé en [[architecture]] pour désigner un petit cube de pâte constituant une [[mosaique]] ?  
+Quel est le terme utilisé en architecture pour désigner un petit cube de pâte constituant une mosaique ?  
   
-Quel mot décrit les tesselles élémentaires dans l'art de la [[mosaïque]] antique ?
+Quel mot décrit les tesselles élémentaires dans l'art de la mosaïque antique ?
 
 ###### Description
 

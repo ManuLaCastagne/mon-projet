@@ -23,7 +23,7 @@ revue_claude: 2026-12-13
 
 Quelle gaufre fine et croustillante, spécialité de Suisse occidentale, était déjà mentionnée dans un écrit du canton de [[Fribourg]] ?
 
-Quelle variante suisse de l'[[oublie]] se cuit dans un moule de fer s'apparentant à un gaufrier ?
+Quelle variante suisse de l'oublie se cuit dans un moule de fer s'apparentant à un gaufrier ?
 
 Quelle spécialité de Suisse, attestée depuis 1552, est probablement liée à la fabrication des hosties ?
 
@@ -31,7 +31,7 @@ Quelle spécialité de Suisse, attestée depuis 1552, est probablement liée à 
 
 Le "Bricelet" est une fine gaufrette traditionnelle originaire de la région de [[Suisse]] romande, particulièrement prisée dans les cantons de [[Vaud]] et de [[Fribourg]]. 
 
-Confectionné à l'aide d'un fer à bricelet, cet appareil spécifique rappelle le savoir-faire artisanal et le patrimoine culinaire régional, proche de celui du [[gaufrier]]. 
+Confectionné à l'aide d'un fer à bricelet, cet appareil spécifique rappelle le savoir-faire artisanal et le patrimoine culinaire régional, proche de celui du gaufrier. 
 
 Traditionnellement, les recettes varient selon les familles, mais incluent souvent un mélange de farine, de beurre, de lait et de sucre, offrant ainsi une saveur douce et une texture croustillante. 
 

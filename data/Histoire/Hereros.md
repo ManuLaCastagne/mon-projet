@@ -33,7 +33,7 @@ En janvier 1904, quel peuple du Sud-Ouest africain, partagé entre les groupes o
 
 Quel peuple africain a été la cible d'un génocide entre [[1904]] et [[1908]] dans la région qui est aujourd'hui [[Namibie]], alors sous contrôle allemand ?
 
-Quel groupe ethnique a combattu contre les forces coloniales allemandes lors de la révolte qui a débuté en [[janvier 1904]], aboutissant à une tragédie humanitaire ?
+Quel groupe ethnique a combattu contre les forces coloniales allemandes lors de la révolte qui a débuté en janvier [[1904]], aboutissant à une tragédie humanitaire ?
 
 ###### Description
 

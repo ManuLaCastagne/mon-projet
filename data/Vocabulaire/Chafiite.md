@@ -31,6 +31,6 @@ Le mot "Chafiite" fait référence à [[Al-Chafii]], un juriste musulman de reno
 
 Né à Gaza en 767, [[Al-Chafii]] a joué un rôle crucial dans le développement du droit islamique en établissant un équilibre méthodique entre le Coran, la Sunna, le consensus communautaire et le raisonnement par analogie. 
 
-Son influence s'étend principalement dans des pays tels que [[l'Indonésie]], [[la Malaisie]], [[Somalie]], et certaines régions du [[Yémen]], où ses enseignements continuent de guider les pratiques religieuses et juridiques.
+Son influence s'étend principalement dans des pays tels que l'[[Indonésie]], la [[Malaisie]], [[Somalie]], et certaines régions du [[Yémen]], où ses enseignements continuent de guider les pratiques religieuses et juridiques.
 
 Une anecdote intéressante à propos de [[Al-Chafii]] est qu'il était connu pour débattre courtoisement avec ses rivaux intellectuels, promouvant ainsi un culture de respect et de tolérance parmi les savants de son époque.

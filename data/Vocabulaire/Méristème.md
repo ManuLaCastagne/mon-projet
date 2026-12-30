@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel est le tissu végétal, situé aux extrémités des racines et des tiges, responsable de la croissance continue des plantes grâce à ses cellules indifférenciées capables de division cellulaire rapide ?
 
-Quel est le terme botanique désignant les zones spécialisées de [[plantes]] où se déroule activement la division cellulaire pour permettre le développement et la formation de nouvelles cellules végétales, notamment au niveau des bourgeons et des apex racinaires ?
+Quel est le terme botanique désignant les zones spécialisées de plantes où se déroule activement la division cellulaire pour permettre le développement et la formation de nouvelles cellules végétales, notamment au niveau des bourgeons et des apex racinaires ?
 
 ###### Description
 

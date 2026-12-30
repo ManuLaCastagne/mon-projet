@@ -9,5 +9,5 @@ culture_g_justification: "Dessert très connu permettant des questions sur la p�
 ---
 ###### Questions 
 
-Quel [[entremets]] froid fut appelé en référence au prénom d'une reine britannique épouse du roi [[George III]] ?
+Quel entremets froid fut appelé en référence au prénom d'une reine britannique épouse du roi [[George III]] ?
 

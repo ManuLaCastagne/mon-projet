@@ -22,7 +22,7 @@ culture_g_justification: "Petit mammifère intéressant pour l’évolution et s
 
 ###### Questions
 
-Quel mammifère, bien que de petite taille, est étonnamment le parent vivant le plus proche des éléphants et des lamantins selon une étude de [[l'Université d'Oxford]] de [[2007]] ?
+Quel mammifère, bien que de petite taille, est étonnamment le parent vivant le plus proche des éléphants et des lamantins selon une étude de l'[[Université d'Oxford]] de [[2007]] ?
 
 Quel animal de la famille des Procaviidae possède des coussinets spécialisés sous ses pieds qui lui permettent de grimper facilement sur des surfaces rocheuses escarpées, un trait qui lui est unique parmi ses proches parents ?
 

@@ -9,5 +9,5 @@ culture_g_justification: "Boisson universellement connue, riche en liens histori
 ---
 ###### Questions 
 
-Figurant sous le nom de "[[sikaru]]"  sur les tablettes retrouvées en [[Mésopotamie]]. En 2019, des chercheurs ont créé celle que l'on buvait...
+Figurant sous le nom de "sikaru"  sur les tablettes retrouvées en [[Mésopotamie]]. En 2019, des chercheurs ont créé celle que l'on buvait...
 

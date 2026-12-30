@@ -29,7 +29,7 @@ Quel est le nom de la ville qui a accueilli les [[Jeux olympiques d'hiver]] pour
 
 Lors de quels [[Jeux olympiques d'hiver]] [[Yukio Kasaya]] a-t-il mené un triplé japonais en saut à ski ?
 
-Dans quelle ville [[japonaise]] le parcours de la flamme olympique des [[Jeux d'hiver]] de 1972 s'est-il terminé ?
+Dans quelle ville japonaise le parcours de la flamme olympique des [[Jeux d'hiver]] de 1972 s'est-il terminé ?
 
 ###### Description
 

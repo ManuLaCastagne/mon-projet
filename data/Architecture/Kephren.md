@@ -33,11 +33,11 @@ revue_claude: 2026-12-27
 
 Quelle pyramide du plateau de Gizeh est légèrement plus petite que sa voisine, la pyramide de [[Khéops]] ?
 
-Quel monument a une statue de [[sphinx]] à son entrée, communément appelé le [[Grand Sphinx]], orienté vers l'est et qui aurait été construit à l'époque du pharaon [[Khéphren]] ?
+Quel monument a une statue de sphinx à son entrée, communément appelé le [[Grand Sphinx]], orienté vers l'est et qui aurait été construit à l'époque du pharaon [[Khéphren]] ?
 
 ###### Description
 
-La pyramide de [[Khéphren]], située sur le plateau de [[Gizeh]] en [[Géographie/Égypte]], a été construite vers [[2520-2494 av. J.-C.]] pendant la IVe dynastie. 
+La pyramide de [[Khéphren]], située sur le plateau de [[Gizeh]] en [[Égypte]], a été construite vers [[2520-2494 av. J.-C.]] pendant la IVe dynastie. 
 
 Bien qu'elle semble de taille similaire à celle de [[Khéops]], elle est en réalité légèrement plus petite, mesurant 143,5 mètres à l'origine, mais elle conserve encore aujourd'hui une partie de son revêtement de calcaire au sommet, ce qui la distingue visuellement. 
 

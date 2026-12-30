@@ -27,7 +27,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel mets mythologique confère l'immortalité et est souvent servi par [[Hébé]], la déesse de la jeunesse, aux dieux de l'[[Olympe]] dans la mythologie [[grecque]] ? <!-- score: 5 -->
+Quel mets mythologique confère l'immortalité et est souvent servi par [[Hébé]], la déesse de la jeunesse, aux dieux de l'[[Olympe]] dans la mythologie grecque ? <!-- score: 5 -->
 ###### Description
 
 Dans la [[mythologie grecque]], l'[[Ambroisie]] est souvent décrite comme la nourriture ou la boisson des dieux de l'[[Olympe]], leur conférant l'immortalité et une beauté éternelle. 

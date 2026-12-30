@@ -27,4 +27,4 @@ La prune, fruit du prunier, est scientifiquement connue sous le nom de [[Prunus 
 
 Originaire des régions d’Europe, d’Asie occidentale et du Caucase, la prune est souvent associée à la fertilité et à l'abondance dans le langage des fleurs. 
 
-Connue également sous d'autres appellations comme damson ou quetsche selon les variétés, la prune est réputée pour sa floraison au printemps et sa riche utilisation en cuisine, notamment dans la confection de confitures, tartes et même de boissons alcoolisées comme la [[slivovitz]].
+Connue également sous d'autres appellations comme damson ou quetsche selon les variétés, la prune est réputée pour sa floraison au printemps et sa riche utilisation en cuisine, notamment dans la confection de confitures, tartes et même de boissons alcoolisées comme la slivovitz.

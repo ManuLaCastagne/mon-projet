@@ -32,7 +32,7 @@ La Femme de ménage (titre original : The Housemaid) est le premier roman d'une 
 
 Publié en anglais en 2022, ce thriller psychologique est traduit en français en 2023 ainsi qu'en espagnol. Roman qualifié de populaire, il est un succès de librairie mondial.
 
-[[La Femme de ménage voit tout]] est un [[film]] de [[thriller psychologique]] réalisé par [[Paul Feig]], sorti en [[2025]]. 
+[[La Femme de ménage voit tout]] est un film de thriller psychologique réalisé par [[Paul Feig]], sorti en [[2025]]. 
 
 Le film met en vedette [[Sydney Sweeney]] dans le rôle de [[Millie]], avec un casting principal composé de [[Amanda Seyfried]], [[Brandon Sklenar]], [[Michele Morrone]], et [[Elizabeth Perkins]]. 
 

@@ -22,9 +22,9 @@ indice_6 :
 
 Quel minéral sulfureux, de couleur rouge-orangé, riche en [[arsenic]], était utilisé dans l'[[Antiquité]] comme pigment ou insecticide ?
 
-Quel composant, dont le nom provient de l'arabe "rahj al-ghār" signifiant "poussière de [[caverne]]", était autrefois employé en [[alchimie]] pour ses propriétés mystiques et médicinales supposées ?
+Quel composant, dont le nom provient de l'arabe "rahj al-ghār" signifiant "poussière de caverne", était autrefois employé en [[alchimie]] pour ses propriétés mystiques et médicinales supposées ?
 
-Quel matériau, autrefois utilisé par les peintres de la Renaissance, était prisé pour sa couleur vive mais également redouté pour sa toxicité élevée en raison de sa composition en [[sulfure d'arsenic]] ?
+Quel matériau, autrefois utilisé par les peintres de la Renaissance, était prisé pour sa couleur vive mais également redouté pour sa toxicité élevée en raison de sa composition en sulfure d'arsenic ?
 
 ###### Description
 

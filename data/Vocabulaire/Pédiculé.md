@@ -21,9 +21,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Dans le monde des [[plantes]], quel terme utilise-t-on pour décrire des fruits ou des feuilles rattachés à la tige par un [[pédoncule]]?
+Dans le monde des plantes, quel terme utilise-t-on pour décrire des fruits ou des feuilles rattachés à la tige par un pédoncule?
 
-Quel adjectif emploie-t-on en [[botanique]] pour qualifier un organe qui est porté par une sorte de pédoncule, par opposition à [[sessile]]?
+Quel adjectif emploie-t-on en botanique pour qualifier un organe qui est porté par une sorte de pédoncule, par opposition à sessile?
 
 ###### Description
 

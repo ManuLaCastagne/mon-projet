@@ -37,7 +37,7 @@ revue_claude: 2026-12-28
 
 ###### Questions
 
-Quel compositeur a écrit en 1868 un [[Requiem]] sur des extraits de la Bible en [[langue allemande]], et non sur le texte latin ?
+Quel compositeur a écrit en 1868 un [[Requiem]] sur des extraits de la Bible en langue allemande, et non sur le texte latin ?
 
 Quel compositeur, né à [[Hambourg]] en 1833, joue du piano dès l'âge de treize ans dans les tavernes de sa ville ?
 

@@ -43,6 +43,6 @@ Quel acteur, vedette de music-hall à ses débuts, meurt le 20 septembre 1946 à
 
 Il est surtout célèbre pour son rôle dans la trilogie marseillaise de [[Marcel Pagnol]], où il incarne le personnage emblématique de [[César]]. 
 
-Fait étonnant, [[Raimu]] est l'un des rares acteurs français dont l'éloge funèbre a été rédigé par le célèbre cinéaste américain [[Cinéma/Orson Welles]], qui a proclamé après la mort de Raimu en 1946 que c'était "le plus grand acteur du monde". 
+Fait étonnant, [[Raimu]] est l'un des rares acteurs français dont l'éloge funèbre a été rédigé par le célèbre cinéaste américain [[Orson Welles]], qui a proclamé après la mort de Raimu en 1946 que c'était "le plus grand acteur du monde". 
 
 En 1929, il commence à filmer "Marius", le premier film parlant en extérieur en France, inaugurant ainsi une nouvelle ère du cinéma français.

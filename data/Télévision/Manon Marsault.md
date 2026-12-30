@@ -32,6 +32,6 @@ Quelle candidate de téléréalité, arrivée en cours d'aventure dans [[Les Mar
 
 [[Manon Marsault]] est une personnalité de la téléréalité française, surtout connue pour sa participation à l'émission [[Les Marseillais]] à partir de 2013, où elle s'est distinguée par son caractère affirmé et ses relations tumultueuses. 
 
-Elle est née le [[4 mars 1989]], à [[Paris]], et avant de se lancer dans la téléréalité, elle avait commencé une carrière de mannequin.
+Elle est née le 4 mars [[1989]], à [[Paris]], et avant de se lancer dans la téléréalité, elle avait commencé une carrière de mannequin.
 
 Elle s'est mariée à [[Julien Tanti]], également star de téléréalité, en 2019, et ensemble, ils ont fondé une famille avec la naissance de leurs enfants, [[Tiago Tanti]] en 2018 et [[Angelina Tanti]] en 2020.

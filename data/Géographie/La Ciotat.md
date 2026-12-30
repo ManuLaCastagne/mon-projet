@@ -34,17 +34,17 @@ Dans la gare de quelle ville les [[frères Lumière]] tournent-ils « L'Arrivée
 
 Quelle commune des [[Bouches-du-Rhône]] possède l'[[Eden Théâtre]], ouvert en 1889, l'une des plus anciennes salles de cinéma du monde ?
 
-Quelle ville revendique l'invention de la [[pétanque]], en 1907 ?
+Quelle ville revendique l'invention de la pétanque, en 1907 ?
 
 ###### Description
 
-[[Géographie/La Ciotat]], située dans le département des [[Bouches-du-Rhône]], est une charmante commune de la région [[Provence-Alpes-Côte d'Azur]]. 
+[[La Ciotat]], située dans le département des [[Bouches-du-Rhône]], est une charmante commune de la région [[Provence-Alpes-Côte d'Azur]]. 
 
 Elle est célèbre pour ses calanques pittoresques et son patrimoine historique, notamment le [[Chantier Naval]] qui date de 1835, un des plus anciens de France. 
 
-Fait étonnant, [[Géographie/La Ciotat]] est le berceau du cinéma avec la première projection publique des films des [[Frères Lumière]] en 1895, un événement qui a révolutionné le monde du divertissement. 
+Fait étonnant, [[La Ciotat]] est le berceau du cinéma avec la première projection publique des films des [[Frères Lumière]] en 1895, un événement qui a révolutionné le monde du divertissement. 
 
-Le port de [[Géographie/La Ciotat]] est également reconnu pour abriter depuis 2018 la porte-à-flot la plus grande du monde, mesurant 40 mètres de hauteur, ce qui en fait un record mondial impressionnant.
+Le port de [[La Ciotat]] est également reconnu pour abriter depuis 2018 la porte-à-flot la plus grande du monde, mesurant 40 mètres de hauteur, ce qui en fait un record mondial impressionnant.
 
 ###### Archives description
 

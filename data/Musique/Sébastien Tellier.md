@@ -46,7 +46,7 @@ Quel chanteur a situé au Brésil son album ''L'Aventura'' (2014), pour « réé
 
 [[Sébastien Tellier]] est un artiste français de musique électronique et pop, né en 1975, reconnu pour son univers musical éclectique et sa voix singulière. 
 
-Il a représenté la France au [[Concours Eurovision de la chanson]] en 2008 avec le titre « [[Divine]] », devenant ainsi le premier artiste de l'évènement à chanter en grande partie en [[anglais]] malgré les critiques. 
+Il a représenté la France au [[Concours Eurovision de la chanson]] en 2008 avec le titre « [[Divine]] », devenant ainsi le premier artiste de l'évènement à chanter en grande partie en anglais malgré les critiques. 
 
 En 2014, son album « [[L'Aventura]] » a été acclamé pour sa tentative audacieuse de recréer une enfance idéalisée dans un [[Brésil]] imaginaire, illustrant son penchant pour le conceptuel et le rêve. 
 

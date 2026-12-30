@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel terme est utilisé pour désigner un chaton dans le sud de [[la France]] ?
+Quel terme est utilisé pour désigner un chaton dans le sud de la [[France]] ?
 
 Comment appelle-t-on familièrement un jeune chat dans le parler méridional ?
 

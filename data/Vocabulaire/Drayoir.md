@@ -18,7 +18,7 @@ indice_6:
 
 ###### Questions
 
-En [[peausserie]], quel ustensile sert à amincir les peaux ?
+En peausserie, quel ustensile sert à amincir les peaux ?
 
 ###### Description
 

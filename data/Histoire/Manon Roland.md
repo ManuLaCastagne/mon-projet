@@ -45,4 +45,4 @@ Mariée à [[Jean-Marie Roland]], elle devient une conseillère avisée du minis
 
 Un fait étonnant est que, lors de son arrestation en 1793, elle a rédigé ses mémoires appelées "[[Appel à l'impartiale postérité]]" qui sont considérées comme un témoignage crucial de l'époque révolutionnaire, rédigées en peu de temps, ce qui constitue un exploit littéraire et historique notable. 
 
-Elle est guillotinée le 8 novembre 1793, célèbre pour ses dernières paroles adressées à la [[liberté]], qu'elle interpelle ainsi : « [[Oh Liberté, que de crimes on commet en ton nom !]] », une phrase restée dans l'histoire pour sa charge dramatique et critique.
+Elle est guillotinée le 8 novembre 1793, célèbre pour ses dernières paroles adressées à la liberté, qu'elle interpelle ainsi : « [[Oh Liberté, que de crimes on commet en ton nom !]] », une phrase restée dans l'histoire pour sa charge dramatique et critique.

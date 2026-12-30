@@ -25,7 +25,7 @@ Quel outil, souvent en métal ou en bois, est utilisé par les géomètres pour 
 
 Comment appelle-t-on la tige graduée qui sert à mesurer des distances en planimétrie et qui est souvent colorée en rouge et blanc ? <!-- score: 3 -->
 
-Quel terme désigne un instrument essentiel en [[arpentage]] pour marquer les lignes droites et les points remarquables lors d'une mission de relevés ?
+Quel terme désigne un instrument essentiel en arpentage pour marquer les lignes droites et les points remarquables lors d'une mission de relevés ?
 
 ###### Description
 

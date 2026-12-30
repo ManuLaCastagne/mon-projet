@@ -43,7 +43,7 @@ Quelles chutes, hautes de 57 m mais larges de 945 m, ont un débit de plus de 2 
 
 Les [[chutes du Niagara]] sont un ensemble de trois chutes d'eau situées à la frontière entre le [[Canada]] et les [[États-Unis]], séparant la ville d'[[Ontario]] de celle de [[New York]]. 
 
-Elles sont constituées des [[chutes du Fer à Cheval]], des [[chutes américaines]] et des [[chutes du voile de la mariée]], et elles ont un débit moyen impressionnant de 2 400 m³/s, ce qui en fait l'une des chutes d'eau les plus puissantes au monde. 
+Elles sont constituées des [[chutes du Fer à Cheval]], des chutes américaines et des chutes du voile de la mariée, et elles ont un débit moyen impressionnant de 2 400 m³/s, ce qui en fait l'une des chutes d'eau les plus puissantes au monde. 
 
 Un fait étonnant est que, depuis 1848, les chutes gèlent entièrement par des conditions climatiques extrêmes seulement lorsque le lac [[Érié]] se glace complètement, ce qui est rare, mais cela s'est produit par exemple en 1932. 
 

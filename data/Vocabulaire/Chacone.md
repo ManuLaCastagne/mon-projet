@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom de la danse instrumentale baroque souvent jouée au [[violon]] ou au [[clavecin]] avec un rythme ternaire répétitif ?
+Quel est le nom de la danse instrumentale baroque souvent jouée au violon ou au [[clavecin]] avec un rythme ternaire répétitif ?
 
 Quelle est la pièce musicale que [[Jean-Sébastien Bach]] a incluse dans sa Partita pour violon n° 2, considérée comme un chef-d'œuvre du répertoire classique ?
 

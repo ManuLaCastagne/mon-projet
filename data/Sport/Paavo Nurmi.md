@@ -37,7 +37,7 @@ revue_claude: 2026-12-26
 
 Quel athlète finlandais remporte neuf médailles d'or olympiques entre [[1920]] et [[1928]] ?
 
-Quel coureur à pied, célèbre pour sa domination en [[athlétisme]] dans les années [[1920]], a été le premier à courir avec un chronomètre à la main pour gérer ses performances en temps réel ?
+Quel coureur à pied, célèbre pour sa domination en athlétisme dans les années [[1920]], a été le premier à courir avec un chronomètre à la main pour gérer ses performances en temps réel ?
 
 Quel sportif légendaire de [[Finlande]] a remporté cinq médailles d'or lors de la même édition des [[Jeux Olympiques d'été]] à [[Paris]] en [[1924]] ?
 

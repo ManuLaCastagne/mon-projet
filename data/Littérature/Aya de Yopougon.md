@@ -40,7 +40,7 @@ Quelle série de bandes dessinées, adaptée en film d'animation sorti en 2013, 
 
 [[Aya de Yopougon]] est une série de bandes dessinées française créée par [[Marguerite Abouet]] et illustrée par [[Clément Oubrerie]], dont le premier tome est paru en 2005. 
 
-L'histoire se déroule dans le quartier populaire de [[Yopougon]] à [[Abidjan]], en [[Côte d'Ivoire]], à la fin des années 1970 et suit les aventures d'[[Aya]], une jeune fille ambitieuse de [[19 ans]] qui rêve de devenir médecin. 
+L'histoire se déroule dans le quartier populaire de [[Yopougon]] à [[Abidjan]], en [[Côte d'Ivoire]], à la fin des années 1970 et suit les aventures d'[[Aya]], une jeune fille ambitieuse de 19 ans qui rêve de devenir médecin. 
 
 Peu connu du grand public, un fait étonnant est que la collection a été adaptée en un film d'animation du même nom en 2013, abordant des thématiques sociales tout en gardant une touche humoristique, ce qui est relativement rare pour une bande dessinée franco-ivoirienne. 
 

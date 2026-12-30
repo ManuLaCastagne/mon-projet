@@ -24,7 +24,7 @@ revue_claude: 2026-12-27
 
 Quel dieu gaulois, des sources, des sanctuaires prophétiques et de la médecine portait un nom signifiant puissant ou resplendissant?
 
-Quel dieu pourrait être comparable à l'[[Apollon]] gréco-romain en raison de son rôle de divinité solaire et guérisseuse dans la croyance [[celtique]], tel que décrit par les [[Romains]] dans des écrits datant d'environ [[50 avant Jésus-Christ]] ? <!-- score: 6 -->
+Quel dieu pourrait être comparable à l'[[Apollon]] gréco-romain en raison de son rôle de divinité solaire et guérisseuse dans la croyance celtique, tel que décrit par les [[Romains]] dans des écrits datant d'environ [[50 avant Jésus-Christ]] ? <!-- score: 6 -->
 
 ###### Description
 

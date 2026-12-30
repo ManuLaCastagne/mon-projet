@@ -38,7 +38,7 @@ revue_claude: 2026-12-20
 
 Quel roman, écrit par [[Nicolas Gogol]] en 1842, est considéré comme un chef-d'œuvre de la littérature russe et dépeint une satire de la société russe à travers les aventures de [[Tchitchikov]]?
 
-Dans quelle œuvre inachevée de [[Nicolas Gogol]], un personnage principal tente-t-il d'acheter les [[âmes]] de serfs [[morts]] afin de s'enrichir? <!-- score: 1 -->
+Dans quelle œuvre inachevée de [[Nicolas Gogol]], un personnage principal tente-t-il d'acheter les âmes de serfs morts afin de s'enrichir? <!-- score: 1 -->
 
 Quel livre, publié en 1842, utilise une structure d'épopée incomplète pour critiquer la corruption sociale en [[Russie impériale]]?
 

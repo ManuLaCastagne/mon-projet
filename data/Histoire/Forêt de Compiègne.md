@@ -31,7 +31,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Dans quelle [[forêt]] située en France a été signée l'[[armistice]] du 11 novembre [[1918]] mettant fin à la [[Première Guerre mondiale]] ?
+Dans quelle forêt située en France a été signée l'armistice du 11 novembre [[1918]] mettant fin à la [[Première Guerre mondiale]] ?
 
 Dans quelle forêt est signé l'armistice du 22 juin 1940 entre la France et le Troisième Reich, dans le wagon déjà utilisé en 1918 ?
 

@@ -36,9 +36,9 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quel philosophe français, fondateur du [[positivisme]], a publié de 1830 à 1842 le « Cours de philosophie positive » ?
+Quel philosophe français, fondateur du positivisme, a publié de 1830 à 1842 le « Cours de philosophie positive » ?
 
-Quel philosophe a forgé à la fin des années 1830 le mot « [[sociologie]] » ?
+Quel philosophe a forgé à la fin des années 1830 le mot « sociologie » ?
 
 De quel philosophe s'inspire la devise « Ordre et Progrès » inscrite sur le drapeau du [[Brésil]] ?
 

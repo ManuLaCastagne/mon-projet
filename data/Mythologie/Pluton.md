@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 Quel est le nom du dieu romain des enfers, équivalent du dieu grec [[Hadès]], qui est également le frère de [[Jupiter]] et de [[Neptune]] ?
 
-Qui est le maître des richesses souterraines, souvent représenté avec une [[bident]] et un [[casque d'invisibilité]], dans la [[mythologie romaine]] depuis la Rome antique ?
+Qui est le maître des richesses souterraines, souvent représenté avec une bident et un casque d'invisibilité, dans la [[mythologie romaine]] depuis la Rome antique ?
 
 ###### Description
 

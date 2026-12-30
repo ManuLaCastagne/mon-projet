@@ -30,7 +30,7 @@ revue_claude: 2026-12-26
 
 Quel érudit anglo-saxon, né vers [[735]] et mort en [[804]], est l'un des principaux conseillers de [[Charlemagne]] ?
 
-Qui fut invité à diriger l'[[école palatine]] de [[Aix-la-Chapelle]] par [[Charlemagne]] en [[782]], contribuant à la formation des élites intellectuelles de l'[[Empire carolingien]] ?
+Qui fut invité à diriger l'école palatine de [[Aix-la-Chapelle]] par [[Charlemagne]] en [[782]], contribuant à la formation des élites intellectuelles de l'[[Empire carolingien]] ?
 
 ###### Description
 

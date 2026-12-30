@@ -34,6 +34,6 @@ La [[Moufette]], membre de la famille des [[Méphitidés]], est principalement c
 
 On la retrouve majoritairement en [[Amérique du Nord]], particulièrement dans les régions boisées du [[Canada]] et des [[États-Unis]]. 
 
-Fait étonnant : en 1999, un individu de moufette nommé [[Stinky]] en [[Géographie/Californie]] a été mesuré à une longueur record de 94 centimètres, ce qui en fait l'une des plus grandes jamais documentées à l'époque. 
+Fait étonnant : en 1999, un individu de moufette nommé [[Stinky]] en [[Californie]] a été mesuré à une longueur record de 94 centimètres, ce qui en fait l'une des plus grandes jamais documentées à l'époque. 
 
 Contrairement à une idée reçue, ce ne sont pas les moufettes elles-mêmes qui dégagent constamment cette odeur désagréable ; en réalité, elles contrôlent cette émission de manière défensive.

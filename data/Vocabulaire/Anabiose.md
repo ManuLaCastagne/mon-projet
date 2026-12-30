@@ -22,7 +22,7 @@ Quel mot venant du grec "retour à la vie" désigne l'état réversible de dimin
 
 L’anabiose est un phénomène biologique fascinant qui désigne la capacité de certains organismes à entrer dans un état de vie ralenti pour survivre à des conditions environnementales extrêmes. 
 
-Cela se perçoit chez le [[nématode]] ou le [[tardigrade]].
+Cela se perçoit chez le nématode ou le tardigrade.
 
 Découverte par le scientifique [[Lazarro Spallanzani]] au XVIIIe siècle, l’anabiose a depuis passionné de nombreux chercheurs en biologie. Ce principe est merveilleusement illustré par les tardigrades, ces minuscules animaux aquatiques connus pour leur résistance incroyable, y compris à l'espace, et étudiés dans des missions spatiales notamment par [[NASA]]. 
 

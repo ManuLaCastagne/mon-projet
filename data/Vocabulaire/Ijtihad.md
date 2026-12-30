@@ -24,7 +24,7 @@ Quel concept islamique désigne l'effort intellectuel pour interpréter les text
 
 Quel terme décrit le processus par lequel les érudits musulmans cherchent à formuler des jugements basés sur le [[Coran]] et la [[Sunnah]] lorsque ceux-ci ne fournissent pas de réponse explicite ?
 
-Comment appelle-t-on la pratique dans la jurisprudence islamique qui permet aux [[oulémas]] de résoudre des problèmes modernes par l'analyse et la déduction indépendante ?
+Comment appelle-t-on la pratique dans la jurisprudence islamique qui permet aux oulémas de résoudre des problèmes modernes par l'analyse et la déduction indépendante ?
 
 ###### Description
 

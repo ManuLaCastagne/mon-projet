@@ -17,7 +17,7 @@ indice_6:
 
 ###### Questions
 
-Quelle plante tient son nom de la [[punaise]] du fait qu'elle les éloigne ?
+Quelle plante tient son nom de la punaise du fait qu'elle les éloigne ?
 
 ###### Description
 

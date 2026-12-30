@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel genre de plante au nom dérivé du [[grec ancien]] signifiant "noir" et "feu", a été étudié pour ses interactions parasitiques avec les racines d'autres plantes ?
+Quel genre de plante au nom dérivé du grec ancien signifiant "noir" et "feu", a été étudié pour ses interactions parasitiques avec les racines d'autres plantes ?
 
 ###### Description
 

@@ -7,5 +7,5 @@ culture_g_justification: "Morceau connu internationalement sous le nom de spare 
 ---
 ###### Questions 
 
-En gastronomie, quels morceaux allongés, plats, étroits,  de la poitrine du porc, sont appelés "[[spare ribs]]"  par les [[Américains]]  lorsqu'ils sont grillés ?
+En gastronomie, quels morceaux allongés, plats, étroits,  de la poitrine du porc, sont appelés "spare ribs"  par les [[Américains]]  lorsqu'ils sont grillés ?
 

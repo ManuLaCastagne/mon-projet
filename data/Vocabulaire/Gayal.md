@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel animal domestiqué, originaire de l’[[Inde]] et l’[[Asie du Sud-Est]], est proche parent du [[gaur]] et est reconnu pour sa force et sa résistance ?
+Quel animal domestiqué, originaire de l’[[Inde]] et l’[[Asie du Sud-Est]], est proche parent du gaur et est reconnu pour sa force et sa résistance ?
 
 ###### Description
 

@@ -35,6 +35,6 @@ La [[Tarentule]], dont le nom scientifique est [[Theraphosidae]], est un arachni
 
 Ces araignées sont principalement présentes dans les régions tropicales d'[[Amérique]], d'[[Afrique]] et d'[[Asie]], et sont célèbres pour leur taille imposante et leur aspect velu. 
 
-Dans certaines cultures, la tarentule est associée à des symboles de puissance et de menace, tandis qu'en [[Italie]], elle est à l'origine de la danse traditionnelle appelée la [[tarentelle]], supposée guérir les morsures par l'exorcisme rythmique. 
+Dans certaines cultures, la tarentule est associée à des symboles de puissance et de menace, tandis qu'en [[Italie]], elle est à l'origine de la danse traditionnelle appelée la tarentelle, supposée guérir les morsures par l'exorcisme rythmique. 
 
 Fait étonnant : contrairement à la peur qu'elles inspirent, les morsures de tarentule sont généralement inoffensives pour les humains, leur venin étant moins puissant que celui d'une abeille.

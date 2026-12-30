@@ -44,10 +44,10 @@ Dans quel site les rayons du soleil éclairent-ils deux fois par an les statues 
 
 ###### Description
 
-[[Abou Simbel]] est un site archéologique majeur situé au sud de [[l'Égypte]], comprenant deux temples monumentaux taillés directement dans la roche sous le règne de [[Ramsès II]] au XIIIe siècle av. J.-C. 
+[[Abou Simbel]] est un site archéologique majeur situé au sud de l'[[Égypte]], comprenant deux temples monumentaux taillés directement dans la roche sous le règne de [[Ramsès II]] au XIIIe siècle av. J.-C. 
 
 Ces temples ont été déplacés dans les années 1960 pour éviter leur immersion due à la création du [[lac Nasser]] résultant de la construction du barrage d'[[Assouan]]. 
 
 Un fait étonnant est que les ingénieurs ont réussi à déplacer les temples d'[[Abou Simbel]] avec une précision telle que le soleil continue à illuminer la statue de [[Ramsès II]] deux fois par an, chaque 22 février et 22 octobre, marquent l'anniversaire de son ascension au trône et son anniversaire. 
 
-Ce site est inscrit sur la liste du [[patrimoine mondial]] de l'UNESCO depuis 1979 et représente une prouesse technique tant antique que moderne.
+Ce site est inscrit sur la liste du patrimoine mondial de l'UNESCO depuis 1979 et représente une prouesse technique tant antique que moderne.

@@ -32,7 +32,7 @@ culture_g_justification: "Roi fréquemment évoqué pour les Templiers, Boniface
 
 Quel roi de France a ordonné l'arrestation de tous les membres de l'[[Ordre du Temple]] le vendredi 13 octobre 1307 ? <!-- score: 3 -->
 
-Quel monarque connu sous le nom de "[[le Roi de Fer]]" a régné sur la France de 1285 à 1314, renforçant le pouvoir royal au détriment de la féodalité ? <!-- score: 4 -->
+Quel monarque connu sous le nom de "le [[Roi de Fer]]" a régné sur la France de 1285 à 1314, renforçant le pouvoir royal au détriment de la féodalité ? <!-- score: 4 -->
 
 Quel roi a affronté le [[Pape Boniface VIII]] lors du conflit qui a conduit à l'[[attentat d'Anagni]] en 1303 ?
 

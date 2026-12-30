@@ -32,7 +32,7 @@ Quel joueur de tennis grec a atteint la finale de Roland-Garros en 2021 ?
 
 Quel joueur grec a remporté son premier Masters 1000 à [[Monte-Carlo]] en 2021 ?
 
-Qui a battu [[Roger Federer]] en huitième de finale à [[l'Open d'Australie]] en [[2019]], devenant un des rares joueurs à le vaincre lors de ce Grand Chelem avant les demi-finales ?
+Qui a battu [[Roger Federer]] en huitième de finale à l'[[Open d'Australie]] en [[2019]], devenant un des rares joueurs à le vaincre lors de ce Grand Chelem avant les demi-finales ?
 
 ###### Description
 

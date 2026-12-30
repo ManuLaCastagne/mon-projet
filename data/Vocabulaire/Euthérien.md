@@ -25,7 +25,7 @@ Quel est le groupe de mammifères dont les membres possèdent un placenta comple
 
 Comment appelle-t-on les mammifères placentaires, par opposition aux marsupiaux et aux monotrèmes ?
 
-Comment appelle-t-on le clade auquel appartiennent des animaux tels que les [[humains]], les [[éléphants]] et les [[chiens]], caractérisés par des modes de reproduction vivipare avec développement intra-utérin ?
+Comment appelle-t-on le clade auquel appartiennent des animaux tels que les humains, les éléphants et les [[chiens]], caractérisés par des modes de reproduction vivipare avec développement intra-utérin ?
 
 ###### Description
 

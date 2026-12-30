@@ -27,7 +27,7 @@ Dans le cadre de la langue française, quel terme péjoratif désigne souvent un
 Par quel mot les [[Français]]
 du XIXème siècle, en 1845, désignaient-ils souvent un cheval de mauvaise qualité ou mal en point ?
 
-Comment appelle-t-on familièrement dans le monde équestre une [[monture]] décrépite employée fréquemment jusqu'au début du XXème siècle ?
+Comment appelle-t-on familièrement dans le monde équestre une monture décrépite employée fréquemment jusqu'au début du XXème siècle ?
 
 ###### Description
 

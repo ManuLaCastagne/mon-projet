@@ -30,7 +30,7 @@ revue_claude: 2026-11-26
 
 ###### Questions
 
-Quelle danse de bal, héritière de la [[contredanse]] française, enchaîne cinq figures appelées le pantalon, l'été, la poule, la pastourelle et la finale ?
+Quelle danse de bal, héritière de la contredanse française, enchaîne cinq figures appelées le pantalon, l'été, la poule, la pastourelle et la finale ?
 
 Quelle danse de salon [[Johann Strauss]] père découvrit-il lors d'un voyage en France en 1837, avant de l'introduire en Autriche au carnaval de 1840 ?
 

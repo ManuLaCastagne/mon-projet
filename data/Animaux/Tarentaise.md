@@ -23,7 +23,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quelle race de vache [[française]], originaire des [[Alpes]] et connue pour sa robe fauve uniforme, est particulièrement associée à la production du fromage [[Beaufort]] depuis le XIXe siècle ?
+Quelle race de vache française, originaire des [[Alpes]] et connue pour sa robe fauve uniforme, est particulièrement associée à la production du fromage [[Beaufort]] depuis le XIXe siècle ?
 
 Quelle race bovine française a ouvert son livre généalogique en 1888 et distingue une souche gris-fauve de la région de Moûtiers ?
 

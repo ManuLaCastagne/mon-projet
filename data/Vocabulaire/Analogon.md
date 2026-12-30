@@ -22,7 +22,7 @@ indice_6 :
 
 Comment appelle-t-on, en [[philosophie]], un objet ou un phénomène qui ressemble à un autre, pouvant être utilisé comme point de comparaison ou de réflexion ? 
 
-Quel terme est utilisé en [[esthétique]] pour décrire une ressemblance entre un objet d'art et son modèle, sans impliquer une imitation parfaite ?
+Quel terme est utilisé en esthétique pour décrire une ressemblance entre un objet d'art et son modèle, sans impliquer une imitation parfaite ?
 
 Dans le cadre des travaux du philosophe [[Maurice Merleau-Ponty]], quel mot désigne un objet perceptuel qui revêt une similarité fonctionnelle ou symbolique avec un autre objet ?
 

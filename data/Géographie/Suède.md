@@ -40,7 +40,7 @@ Dans quel pays [[Ingvar Kamprad]] fonde-t-il l'enseigne [[IKEA]] en 1943 ?
 
 ###### Description
 
-[[La Suède]] est un pays scandinave situé en Europe du Nord, bordé à l'ouest par [[la Norvège]] et au nord-est par [[la Finlande]], et jouissant de longues côtes sur la mer Baltique. 
+[[La Suède]] est un pays scandinave situé en Europe du Nord, bordé à l'ouest par la [[Norvège]] et au nord-est par la [[Finlande]], et jouissant de longues côtes sur la mer Baltique. 
 
 Sa capitale, [[Stockholm]], est bâtie sur 14 îles et est connue pour être l'une des villes les plus propres et écologiques au monde. 
 

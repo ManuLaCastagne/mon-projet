@@ -38,7 +38,7 @@ Quel genre de récit court, apparu à la fin du Moyen Âge, se termine souvent p
 
 ###### Description
 
-La [[nouvelle]] est un genre littéraire qui se caractérise par sa brièveté et sa narration concise, souvent focalisée sur un événement singulier ou un personnage central. 
+La nouvelle est un genre littéraire qui se caractérise par sa brièveté et sa narration concise, souvent focalisée sur un événement singulier ou un personnage central. 
 
 Une anecdote fascinante est que l'une des premières œuvres reconnues comme une nouvelle, le "[[Decameron]]" de [[Giovanni Boccaccio]], a été écrite autour de 1353, et elle compte une centaine d'histoires racontées par dix narrateurs, mais ce recueil est connu pour avoir inspiré l'évolution et la popularité du genre. 
 

@@ -31,9 +31,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle résidence emblématique située à [[Lhassa]] était le palais d'hiver des [[dalaï-lamas]] jusqu'en 1959 ?
+Quelle résidence emblématique située à [[Lhassa]] était le palais d'hiver des dalaï-lamas jusqu'en 1959 ?
 
-Quelle structure massive et monumentale, construite en 1645, servait de centre administratif et spirituel du [[bouddhisme tibétain]] ? 
+Quelle structure massive et monumentale, construite en 1645, servait de centre administratif et spirituel du bouddhisme tibétain ? 
 
 Quel édifice historique inscrit au patrimoine mondial de l'[[UNESCO]] depuis 1994 est réputé pour sa hauteur de 117 mètres et ses treize étages ?
 

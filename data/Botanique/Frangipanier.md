@@ -28,6 +28,6 @@ culture_g_justification: "Fleur tropicale connue par les colliers hawaïens et s
 
 Le [[Frangipanier]], dont le nom scientifique est '''[[Plumeria]]''', appartient à la famille botanique des [[Apocynacées]] et se trouve principalement dans les régions tropicales d'[[Amérique centrale]] et des [[Caraïbes]].  
 
-Connu pour ses fleurs élégantes aux pétales cireux et son parfum envoûtant, le Frangipanier s’épanouit principalement du printemps à l'automne, et est également connu sous le nom d'[[arbre temple]] ou de ''fleur de la paix'' dans certaines cultures.  
+Connu pour ses fleurs élégantes aux pétales cireux et son parfum envoûtant, le Frangipanier s’épanouit principalement du printemps à l'automne, et est également connu sous le nom d'arbre temple ou de ''fleur de la paix'' dans certaines cultures.  
 
 Symbolisant souvent la grâce et la délicatesse dans le langage des fleurs, ses fleurs sont couramment utilisées dans la fabrication des colliers de fleurs hawaïens, ou ''leis'', et en cosmétologie pour leurs propriétés apaisantes et hydratantes.

@@ -31,10 +31,10 @@ Quel grand lézard arboricole d'Amérique, dit aussi « rayé » ou « commun »
 
 ###### Description
 
-Les [[iguanes]] sont des reptiles appartenant à la famille des Iguanidés et se trouvent principalement en [[Amérique centrale]] et en [[Amérique du Sud]]. 
+Les iguanes sont des reptiles appartenant à la famille des Iguanidés et se trouvent principalement en [[Amérique centrale]] et en [[Amérique du Sud]]. 
 
-L'espèce la plus connue est l'[[iguane vert]], qui mesure généralement entre 1,2 et 2 mètres de long, sa queue représentant environ les deux tiers de sa longueur totale. 
+L'espèce la plus connue est l'iguane vert, qui mesure généralement entre 1,2 et 2 mètres de long, sa queue représentant environ les deux tiers de sa longueur totale. 
 
-Un fait étonnant est qu’un [[iguane marin]] des [[Îles Galápagos]], capable de plonger jusqu'à 30 mètres, est le seul lézard marin au monde, une remarquable adaptation observée depuis des milliers d'années. 
+Un fait étonnant est qu’un iguane marin des [[Îles Galápagos]], capable de plonger jusqu'à 30 mètres, est le seul lézard marin au monde, une remarquable adaptation observée depuis des milliers d'années. 
 
 En captivité, la longévité des iguanes peut atteindre 20 ans, bien qu'ils aient été décrits pour la première fois scientifiquement en 1758 par [[Carl von Linné]], provoquant un intérêt scientifique qui ne s'est jamais émoussé.

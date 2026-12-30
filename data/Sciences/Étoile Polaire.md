@@ -32,6 +32,6 @@ Quel astre de la constellation de la [[Petite Ourse]] se trouve presque exacteme
 
 ###### Description
 
-L’[[Étoile Polaire]], actuellement connue sous le nom de [[Polaris]], est située dans la [[constellation]] de la Petite Ourse, à environ 433 années-lumière de la [[Terre]]. Bien qu’elle soit communément perçue comme l’étoile la plus brillante du ciel nocturne, ce titre appartient en réalité à [[Sirius]] de la [[constellation]] du [[Grand Chien]]. 
+L’[[Étoile Polaire]], actuellement connue sous le nom de [[Polaris]], est située dans la constellation de la Petite Ourse, à environ 433 années-lumière de la [[Terre]]. Bien qu’elle soit communément perçue comme l’étoile la plus brillante du ciel nocturne, ce titre appartient en réalité à [[Sirius]] de la constellation du [[Grand Chien]]. 
 
 Fait étonnant : vers l’an 14 000, l’étoile avantagée par la précession des équinoxes pour devenir l’étoile polaire sera [[Vega]] de la [[Lyre]]. L’[[Observatoire Naval des États-Unis]], situé à [[Washington]], emploie l’[[Étoile Polaire]] comme point de référence pour calibrer certains de ses instruments depuis la deuxième moitié du 20ᵉ siècle.

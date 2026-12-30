@@ -33,7 +33,7 @@ revue_claude: 2026-12-26
 
 Quel célèbre joueur de [[Basket-ball|Basketball]], ayant joué pour les [[Chicago Bulls]], a été nommé MVP des [[Finales NBA]] à six reprises entre [[1991]] et [[1998]] ?
 
-Quel basketteur tente une carrière dans le [[baseball]] en [[1994]], avant de revenir en [[NBA]] en [[1995]] ?
+Quel basketteur tente une carrière dans le baseball en [[1994]], avant de revenir en [[NBA]] en [[1995]] ?
 
 Quel joueur de [[Basket-ball|Basketball]] a remporté deux médailles d'or aux [[Jeux olympiques]], en [[1984]] à [[Los Angeles]] et en [[1992]] à [[Barcelone]] avec la [[Dream Team]] ?
 

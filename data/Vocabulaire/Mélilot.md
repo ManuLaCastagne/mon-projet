@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom de la plante herbacée appartenant à la famille des [[Fabaceae]] et souvent utilisée en [[herboristerie]] pour ses propriétés médicinales, notamment pour ses effets bénéfiques sur la circulation sanguine?
+Quel est le nom de la plante herbacée appartenant à la famille des [[Fabaceae]] et souvent utilisée en herboristerie pour ses propriétés médicinales, notamment pour ses effets bénéfiques sur la circulation sanguine?
 
 Quelle plante est parfois utilisée comme arôme dans certains plats et boissons, et est connue pour son parfum de [[vanille]] en séchant?
 

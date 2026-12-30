@@ -31,7 +31,7 @@ revue_claude: 2026-12-21
 
 ###### Questions
 
-Quel duo comique de [[dessin animé]] a remporté le [[Oscar du meilleur court métrage d'animation]] en [[1943]] pour le film "[[The Yankee Doodle Mouse]]" ?
+Quel duo comique de dessin animé a remporté le [[Oscar du meilleur court métrage d'animation]] en [[1943]] pour le film "[[The Yankee Doodle Mouse]]" ?
 
 Quel célèbre dessin animé créé par [[William Hanna]] et [[Joseph Barbera]] en [[1940]] suit les aventures d'un chat et d'une souris en perpétuel conflit ?
 

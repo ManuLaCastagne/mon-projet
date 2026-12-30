@@ -44,7 +44,7 @@ Quel amiral a joué un rôle crucial dans la défaite de l'[[Invincible Armada]]
 
 [[Francis Drake]] est un célèbre navigateur et corsaire anglais du XVIe siècle, né vers 1540, dont l'exploit principal fut d'accomplir le deuxième tour du monde en trois ans, de 1577 à 1580, devenant ainsi le premier capitaine à mener une telle expédition à bord du même navire, le [[Golden Hind]].
 
-En 1588, il joue un rôle crucial dans la défaite de l'[[Armada espagnole]], renforçant la suprématie maritime anglaise et constituant un événement clé dans la rivalité entre [[l'Angleterre]] d'[[Elisabeth Ire]] et l'Espagne de [[Philippe II]].
+En 1588, il joue un rôle crucial dans la défaite de l'[[Armada espagnole]], renforçant la suprématie maritime anglaise et constituant un événement clé dans la rivalité entre l'[[Angleterre]] d'[[Elisabeth Ire]] et l'Espagne de [[Philippe II]].
 
 Un fait étonnant est que lors de son voyage autour du globe, il a revendiqué une partie de la Californie au nom de l'[[Angleterre]], la baptisant "Nouvelle-Albion", un fait souvent méconnu qui souligne l'étendue de ses explorations.
 

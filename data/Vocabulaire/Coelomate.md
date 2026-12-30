@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel type d'organisme possède une cavité corporelle complètement bordée de tissus dérivés du [[mésoderme]] ?  
 
-Quel terme désigne les animaux dont le [[cœlome]] est complètement entouré par le [[mésoderme]] ?  
+Quel terme désigne les animaux dont le cœlome est complètement entouré par le [[mésoderme]] ?  
 
 ###### Description
 

@@ -41,7 +41,7 @@ Dans quelle pièce de [[William Shakespeare]] trois sorcières prédisent-elles 
 
 [[Macbeth]], une tragédie écrite par [[William Shakespeare]], a probablement été rédigée entre 1606 et 1607, et elle est réputée pour être l'une des pièces les plus sombres et les plus puissantes de l'auteur anglais. 
 
-Cette œuvre explore la montée au pouvoir et la chute tragique de [[Macbeth]], un seigneur écossais, encouragé par les prophéties inquiétantes de trois [[sorcières]] et l'ambition insatiable de [[Lady Macbeth]], son épouse. 
+Cette œuvre explore la montée au pouvoir et la chute tragique de [[Macbeth]], un seigneur écossais, encouragé par les prophéties inquiétantes de trois sorcières et l'ambition insatiable de [[Lady Macbeth]], son épouse. 
 
 Un fait étonnant est que "Macbeth" détient le record du rôle féminin le plus complexe à interpréter dans le théâtre, Lady Macbeth étant régulièrement citée comme l'un des personnages les plus exigeants en termes d'intensité psychologique pour les actrices.
 

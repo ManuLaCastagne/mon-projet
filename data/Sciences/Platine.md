@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 Quelle matière fut découverte par [[Antonio de Ulloa]] en [[1735]] et ne fut reconnue comme élément à part entière qu'en [[1748]] ?
 
-Quel élément de la table périodique, de symbole [[Pt]], a été crucial dans le premier [[catalyseur automobile]] conçu en [[1975]] pour réduire les émissions polluantes ?
+Quel élément de la table périodique, de symbole [[Pt]], a été crucial dans le premier catalyseur automobile conçu en [[1975]] pour réduire les émissions polluantes ?
 
 ###### Description
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-12
 
 Dans quelle ville norvégienne s'est déroulée la première victoire terrestre des Alliés contre l'Allemagne nazie en [[1940]] ? 
 
-Quel port norvégien, crucial pour l'approvisionnement en [[minerai de fer]] des [[Allemands]] pendant la [[Seconde Guerre mondiale]], a été le théâtre de combats intenses en [[1940]] ?
+Quel port norvégien, crucial pour l'approvisionnement en minerai de fer des [[Allemands]] pendant la [[Seconde Guerre mondiale]], a été le théâtre de combats intenses en [[1940]] ?
 
 Autour de quel port norvégien le corps expéditionnaire franco-polonais du général [[Antoine Béthouart|Béthouart]] affronte-t-il en 1940 les troupes du général Eduard Dietl ?
 

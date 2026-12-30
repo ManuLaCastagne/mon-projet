@@ -39,10 +39,10 @@ Quel récit autobiographique controversé, souvent remis en question pour sa vé
 
 ###### Description
 
-Le roman "[[Anatomie/Papillon]]", écrit par [[Henri Charrière]] et publié en 1969, est une autobiographie relatant les péripéties de l'auteur après sa condamnation en 1931 pour un meurtre qu'il affirme ne pas avoir commis. 
+Le roman "[[Papillon]]", écrit par [[Henri Charrière]] et publié en 1969, est une autobiographie relatant les péripéties de l'auteur après sa condamnation en 1931 pour un meurtre qu'il affirme ne pas avoir commis. 
 
 Ce livre captivant suit les multiples tentatives d'évasion de Charrière depuis le bagne de Cayenne, détaillant sa détermination et son ingéniosité face à des conditions de détention particulièrement difficiles. 
 
 Un fait étonnant est que le livre a été un succès mondial, se vendant à plus de dix millions d'exemplaires dans le monde entier, devenant ainsi l'un des ouvrages autobiographiques les plus vendus de l'histoire littéraire. 
 
-En 1973, "[[Anatomie/Papillon]]" fut adapté en film avec [[Steve McQueen]] et [[Dustin Hoffman]], assurant encore plus la renommée du livre et de son histoire incroyable.
+En 1973, "[[Papillon]]" fut adapté en film avec [[Steve McQueen]] et [[Dustin Hoffman]], assurant encore plus la renommée du livre et de son histoire incroyable.

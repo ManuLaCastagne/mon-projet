@@ -22,7 +22,7 @@ indice_6 :
 
 Quel outil est utilisé pour attiser les braises dans un foyer ou un barbecue, permettant de contrôler l'intensité de la chaleur ?
 
-Quel ustensile traditionnel, souvent en métal, est associé aux [[métiers de la forge]] et sert à manipuler ou déplacer des charbons ardents ?
+Quel ustensile traditionnel, souvent en métal, est associé aux métiers de la forge et sert à manipuler ou déplacer des charbons ardents ?
 
 ###### Description
 

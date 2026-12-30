@@ -30,9 +30,9 @@ revue_claude: 2026-12-25
 
 Quel est le nom de la politique économique mise en place par [[Napoléon Bonaparte]] en [[1806]] pour affaiblir l'économie du [[Royaume-Uni]] pendant les [[Guerres Napoléoniennes]] ?
 
-Quelle stratégie a été introduite par décret à [[Berlin]] le [[21 novembre 1806]] pour interdire le commerce entre les pays européens et les [[Îles Britanniques]] ? <!-- score: 4 -->
+Quelle stratégie a été introduite par décret à [[Berlin]] le 21 novembre [[1806]] pour interdire le commerce entre les pays européens et les [[Îles Britanniques]] ? <!-- score: 4 -->
 
-Quel embargo a été une réponse directe de la France aux efforts de [[blocage naval]] de la [[Grande-Bretagne]] pendant le règne de [[Napoléon]] ?
+Quel embargo a été une réponse directe de la France aux efforts de blocage naval de la [[Grande-Bretagne]] pendant le règne de [[Napoléon]] ?
 
 ###### Description
 

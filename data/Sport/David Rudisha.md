@@ -32,7 +32,7 @@ culture_g_justification: "Détenteur d'un record du monde emblématique et doubl
 
 ###### Questions
 
-Quel [[athlète kényan]] a établi le record du monde du 800 mètres en [[2012]] lors des [[Jeux olympiques de Londres]] ? <!-- score: 4 -->
+Quel athlète kényan a établi le record du monde du 800 mètres en [[2012]] lors des [[Jeux olympiques de Londres]] ? <!-- score: 4 -->
 
 Quel champion a remporté la médaille d'or du 800 mètres aux [[Jeux olympiques de Londres 2012]] et aux [[Jeux olympiques de Rio 2016]] ?
 

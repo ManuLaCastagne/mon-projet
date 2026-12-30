@@ -30,7 +30,7 @@ revue_claude: 2026-12-14
 
 Quelle fibre textile synthétique fut inventée en 1935 chez [[DuPont|Du Pont de Nemours]] ?
 
-Quelle fibre, devenue synonyme de [[bas]], fut d'abord commercialisée en 1938 sous forme de poils de brosse à dents ?
+Quelle fibre, devenue synonyme de bas, fut d'abord commercialisée en 1938 sous forme de poils de brosse à dents ?
 
 Quel polyamide fut inventé le 28 février 1935 par [[Wallace Carothers]] ?
 

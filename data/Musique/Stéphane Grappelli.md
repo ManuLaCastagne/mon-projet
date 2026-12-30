@@ -49,6 +49,6 @@ Quel violoniste de jazz a joué avec [[Michel Petrucciani]], [[Paul Simon (chant
 
 En dehors de sa carrière en France, Grappelli a également collaboré avec de nombreux artistes internationaux renommés, tel que [[Yehudi Menuhin]], marquant sa prolifique carrière qui s'étendit sur plus de sept décennies. 
 
-Fait étonnant, il est à noter que Grappelli est resté actif sur scène jusqu'à l'âge avancé de [[89 ans]], une longévité exceptionnelle qui témoigne de sa passion indéfectible pour la musique. 
+Fait étonnant, il est à noter que Grappelli est resté actif sur scène jusqu'à l'âge avancé de 89 ans, une longévité exceptionnelle qui témoigne de sa passion indéfectible pour la musique. 
 
 De plus, il est souvent surnommé "le grand-père du violon jazz" car il a réussi à populariser ce style instrumental, autrefois marginalisé, au rang de courant incontournable dans le monde du jazz.

@@ -36,7 +36,7 @@ revue_claude: 2026-12-27
 
 Quel célèbre monument, partiellement détruit par la foudre en 1764, accueille l’un des plus grands tonneaux de vin au monde, surnommé le [[Großes Fass]]?
 
-Quelle structure, située dans le [[land de Bade-Wurtemberg]], est un exemple frappant de [[Renaissance allemande]] et a été le siège des [[princes-électeurs]] du [[Palatinat]] jusqu'au XVIIIe siècle?
+Quelle structure, située dans le [[land de Bade-Wurtemberg]], est un exemple frappant de [[Renaissance allemande]] et a été le siège des princes-électeurs du [[Palatinat]] jusqu'au XVIIIe siècle?
 
 Quel édifice historique s’est effondré partiellement à cause de l’attaque des forces françaises en 1689, lors de la [[guerre de la Ligue d'Augsbourg]]?
 

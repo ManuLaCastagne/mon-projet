@@ -43,7 +43,7 @@ Quel auteur de « Papillon » s'installe en 1945 à [[Caracas]], au [[Venezuela]
 
 ###### Description
 
-L'écrivain français [[Henri Charrière]], également connu sous le pseudonyme de [[Anatomie/Papillon]], est surtout célèbre pour son livre autobiographique publié en 1969, qui raconte son évasion spectaculaire d'un bagne en Guyane française. 
+L'écrivain français [[Henri Charrière]], également connu sous le pseudonyme de [[Papillon]], est surtout célèbre pour son livre autobiographique publié en 1969, qui raconte son évasion spectaculaire d'un bagne en Guyane française. 
 
 Avant de se tourner vers l'écriture, il a été condamné à la réclusion à perpétuité en 1931 pour un meurtre qu'il a toujours nié avoir commis, un fait qui ajoute à la légende et au mystère qui entourent sa vie.
 

@@ -32,7 +32,7 @@ revue_claude: 2026-12-15
 
 Quel film documentaire français, réalisé par [[Luc Jacquet]], a remporté l'Oscar du meilleur documentaire en 2006 ? 
 
-Quel long métrage, présenté en 2005, raconte la vie et le voyage des [[manchots empereurs]] en [[Antarctique]] ?
+Quel long métrage, présenté en 2005, raconte la vie et le voyage des manchots empereurs en [[Antarctique]] ?
 
 Quel documentaire produit par [[Bonne Pioche]] est distribué aux [[États-Unis]] par [[Warner Independent Pictures]] à partir de juin 2005 ?
 

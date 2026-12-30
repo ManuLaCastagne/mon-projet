@@ -34,7 +34,7 @@ Quel écrivain a vu son premier roman, ''[[Le Parfum]]'', édité en 1985 à [[Z
 
 Quel auteur a signé le scénario de la série télévisée "[[Monaco Franze]]" diffusée pour la première fois en 1983 en [[Allemagne]] ?
 
-Quel écrivain allemand, né le [[26 mars 1949]] à [[Ambach]], est également l'auteur de la pièce de théâtre "[[La Contrebasse]]" ?
+Quel écrivain allemand, né le 26 mars [[1949]] à [[Ambach]], est également l'auteur de la pièce de théâtre "[[La Contrebasse]]" ?
 
 ###### Description
 

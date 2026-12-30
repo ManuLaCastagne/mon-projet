@@ -50,7 +50,7 @@ La même année, il participe au single caritatif « [[L'Or de nos vies]] » de 
 
 ###### Archives description
 
-[[Musique/Corneille]] est un chanteur et auteur-compositeur québécois d'origine rwandaise, né le 24 mars 1977 à [[Fribourg]], en [[Allemagne]]. <!-- cm034 corrigée 2026-11-25 -->
+[[Corneille]] est un chanteur et auteur-compositeur québécois d'origine rwandaise, né le 24 mars 1977 à [[Fribourg]], en [[Allemagne]]. <!-- cm034 corrigée 2026-11-25 -->
 
 Il a gagné en popularité au début des années 2000 avec son album «[[Parce qu'on vient de loin]]» en 2002, qui a marqué la scène musicale franco-canadienne grâce à des titres émotionnels et authentiques. <!-- cm034 corrigée 2026-11-25 -->
 

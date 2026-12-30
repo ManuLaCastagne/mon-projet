@@ -38,7 +38,7 @@ Quelle chanson de Gene Vincent fut le premier disque acheté par [[Paul McCartne
 
 ###### Description
 
-[[Be-Bop-A-Lula]] est une chanson iconique de [[Gene Vincent]], sortie en 1956, qui a marqué l'histoire du [[rock 'n' roll]]. 
+[[Be-Bop-A-Lula]] est une chanson iconique de [[Gene Vincent]], sortie en 1956, qui a marqué l'histoire du rock 'n' roll. 
 
 Ce titre a atteint la septième place du Billboard pop chart américain, propulsant [[Gene Vincent]] et son groupe, les [[Blue Caps]], à la célébrité internationale. 
 

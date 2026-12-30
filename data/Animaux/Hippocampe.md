@@ -32,7 +32,7 @@ Quel animal est étudié pour sa capacité à se déplacer dans différentes dir
 
 L'[[hippocampe]], connu scientifiquement sous le nom d'[[Hippocampus]], est un poisson appartenant à l'ordre des [[Syngnathiformes]] et à la famille des [[Syngnathidae]]. 
 
-On le trouve principalement dans les eaux tempérées et tropicales, en grande partie le long des côtes d'[[Europe]], d'[[Asie]], d'[[Australie]] et dans les eaux de [[l'Atlantique]]. 
+On le trouve principalement dans les eaux tempérées et tropicales, en grande partie le long des côtes d'[[Europe]], d'[[Asie]], d'[[Australie]] et dans les eaux de l'[[Atlantique]]. 
 
 Symbole de chance et de protection dans certaines cultures, l'hippocampe est aussi remarquable pour le fait que c'est le mâle qui porte les œufs dans une poche incubatrice jusqu'à l'éclosion. 
 

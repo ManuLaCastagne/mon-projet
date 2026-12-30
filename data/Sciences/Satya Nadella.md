@@ -36,7 +36,7 @@ Quel dirigeant d'origine indienne a succédé à Steve Ballmer à la tête de Mi
 
 Quel dirigeant, né en 1967 à [[Hyderabad, Inde]], a joué un rôle clé lors de la transition de [[Microsoft]] vers une stratégie axée sur le cloud et l'open source depuis sa prise de fonction ?
 
-Qui est l'ingénieur formé à l'[[Université du Wisconsin-Milwaukee]] et titulaire d'un MBA de [[l'Université de Chicago Booth School of Business]] devenu PDG de [[Microsoft]] en 2014 ?
+Qui est l'ingénieur formé à l'[[Université du Wisconsin-Milwaukee]] et titulaire d'un MBA de l'[[Université de Chicago Booth School of Business]] devenu PDG de [[Microsoft]] en 2014 ?
 
 ###### Description
 

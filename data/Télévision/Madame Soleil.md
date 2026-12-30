@@ -34,7 +34,7 @@ Quelle astrologue lance le 14 septembre 1970 sur [[Europe 1]] une émission quot
 
 ###### Description
 
-[[Télévision/Madame Soleil]], de son vrai nom [[Germaine Hanselmann]], est une célèbre astrologue française qui a marqué le monde des médias par ses prédictions à la radio et à la télévision. 
+[[Madame Soleil]], de son vrai nom [[Germaine Hanselmann]], est une célèbre astrologue française qui a marqué le monde des médias par ses prédictions à la radio et à la télévision. 
 
 Née en [[1913]], elle est devenue une figure incontournable des années 1980 avec son apparition régulière sur [[Europe 1]], où elle a captivé les auditeurs par son style distinctif.
 

@@ -28,7 +28,7 @@ Quel mot issu de la langue grecque décrit une addiction ancienne fréquemment a
 
 ###### Description
 
-La dipsomanie (du grec ancien δίψα, dipsa (« soif ») et -mane.) est un terme qui désigne un besoin irrépressible de consommer des boissons alcoolisées, souvent associé à une [[forme de trouble addictif]] pouvant mener à de graves conséquences sociales et sanitaires. On l'appelle aujourd'hui plus communément [[delirium tremens]]. 
+La dipsomanie (du grec ancien δίψα, dipsa (« soif ») et -mane.) est un terme qui désigne un besoin irrépressible de consommer des boissons alcoolisées, souvent associé à une forme de trouble addictif pouvant mener à de graves conséquences sociales et sanitaires. On l'appelle aujourd'hui plus communément [[delirium tremens]]. 
 
 Historiquement, ce terme a été utilisé pour la première fois par [[Christoph Wilhelm Hufeland]], un médecin allemand au XVIIIe siècle, pour décrire ce comportement compulsif. 
 

@@ -34,7 +34,7 @@ Quel héros grec a cueilli les pommes d'or des [[Hespérides]] et chassé le [[l
 
 ###### Description
 
-[[Héraclès]], aussi connu sous son nom romain [[Hercule]], est l'un des héros les plus célèbres de la [[mythologie grecque]], principalement reconnu pour ses [[douze travaux]], des exploits légendaires qui lui ont été imposés par le roi [[Eurysthée]]. 
+[[Héraclès]], aussi connu sous son nom romain [[Hercule]], est l'un des héros les plus célèbres de la [[mythologie grecque]], principalement reconnu pour ses douze travaux, des exploits légendaires qui lui ont été imposés par le roi [[Eurysthée]]. 
 
 Fils de [[Zeus]] et d'une mortelle, [[Alcmène]], il est doté d'une force surhumaine qui lui permet, entre autres, d'accomplir l'exploit de capturer le [[Lion de Némée]] et de tuer l'hydre de [[Lerne]].
 

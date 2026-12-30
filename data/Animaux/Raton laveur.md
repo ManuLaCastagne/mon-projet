@@ -31,9 +31,9 @@ Quel mammifère nord-américain, introduit en Allemagne dans les années 1930, e
 
 ###### Description
 
-Le [[raton laveur]] est un mammifère appartenant à l'ordre des carnivores et à la famille des [[Procyonidae]], connu scientifiquement sous le nom de *[[Procyon lotor]]* et vernaculairement sous le nom de [[raton laveur commun]].
+Le [[raton laveur]] est un mammifère appartenant à l'ordre des carnivores et à la famille des [[Procyonidae]], connu scientifiquement sous le nom de *[[Procyon lotor]]* et vernaculairement sous le nom de raton laveur commun.
 
-Originaire de [[l'Amérique du Nord]], cet animal est reconnu pour sa face masquée de noir et sa queue annelée, et il s'est également bien adapté à diverses régions urbaines et rurales dans le monde.
+Originaire de l'[[Amérique du Nord]], cet animal est reconnu pour sa face masquée de noir et sa queue annelée, et il s'est également bien adapté à diverses régions urbaines et rurales dans le monde.
 
 Dans la culture amérindienne, le [[raton laveur]] est souvent perçu comme un symbole de curiosité et d'adaptabilité, représenté dans de nombreux contes et légendes.
 

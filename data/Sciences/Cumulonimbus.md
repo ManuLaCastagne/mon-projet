@@ -29,9 +29,9 @@ culture_g_justification: "Nuage associé aux orages et à la météorologie gén
 
 Quel type de nuage, capable de s'étendre verticalement sur 12 000 mètres, est associé aux orages les plus puissants dans l'atmosphère terrestre ?
 
-Quel type de nuage peut provoquer de violentes turbulences dangereuses pour l'aviation, selon les études météorologiques menées par [[l'Organisation Météorologique Mondiale]] depuis 1950 ?
+Quel type de nuage peut provoquer de violentes turbulences dangereuses pour l'aviation, selon les études météorologiques menées par l'[[Organisation Météorologique Mondiale]] depuis 1950 ?
 
-Quel type de nuage, souvent observé dans les zones tropicales, est responsable du développement de phénomènes extrêmes tels que les tornades, suite aux recherches publiées par [[la NASA]] en 2012 ?
+Quel type de nuage, souvent observé dans les zones tropicales, est responsable du développement de phénomènes extrêmes tels que les tornades, suite aux recherches publiées par la [[NASA]] en 2012 ?
 
 ###### Description
 

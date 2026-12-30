@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel matériau naturel utilisé dans la fabrication des vestes chaudes provient du sous-plumage des canards et des oies, notamment le [[canard eider]] ?
+Quel matériau naturel utilisé dans la fabrication des vestes chaudes provient du sous-plumage des canards et des oies, notamment le canard eider ?
 
 Quel nom donne-t-on à la fine plume douce et isolante des [[Oiseaux|oiseaux]], plus spécifiquement prisée dans l'industrie du textile depuis le XIXe siècle ?
 

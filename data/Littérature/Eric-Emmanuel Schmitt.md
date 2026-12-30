@@ -30,7 +30,7 @@ revue_claude: 2026-12-29
 
 Quel écrivain a publié son premier roman, [[La Secte des Égoïstes]], en 1994 ?
 
-Quel auteur a signé un cycle romanesque intitulé [[le Cycle de l'invisible]], dont le premier volet, [[Milarepa]], est paru en 1997 ? <!-- score: 4 -->
+Quel auteur a signé un cycle romanesque intitulé le [[Cycle de l'invisible]], dont le premier volet, [[Milarepa]], est paru en 1997 ? <!-- score: 4 -->
 
 Quel écrivain publie en 2002 « [[Oscar et la Dame Rose]] », les lettres d'un enfant malade adressées à Dieu ?
 

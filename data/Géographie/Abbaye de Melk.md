@@ -29,7 +29,7 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Quelle [[abbaye]] autrichienne, fondée en 1089, est devenue un important centre spirituel et culturel en bordure du [[Danube]] ?  
+Quelle abbaye autrichienne, fondée en 1089, est devenue un important centre spirituel et culturel en bordure du [[Danube]] ?  
 
 Quel site religieux, inscrit au [[patrimoine mondial de l'UNESCO]] en 2000, est réputé pour son architecture [[baroque]] époustouflante et sa collection de manuscrits précieux ?  
 

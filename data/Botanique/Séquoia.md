@@ -26,6 +26,6 @@ Quel conifère est un géant du règne végétal par ma hauteur pouvant atteindr
 
 Le [[Sequoia sempervirens]], communément appelé séquoia à toujours vert, appartient à la famille botanique des [[Cupressacées]] et est originaire de la côte pacifique de l'Amérique du Nord.  
 
-Ces arbres majestueux, aussi appelés "géants de [[Géographie/Californie]]", peuvent atteindre jusqu'à 110 mètres de hauteur, avec une écorce rouge brun distinctive, et bien qu'ils ne fleurissent pas de manière traditionnelle, ils produisent de petits cônes brunâtres.  
+Ces arbres majestueux, aussi appelés "géants de [[Californie]]", peuvent atteindre jusqu'à 110 mètres de hauteur, avec une écorce rouge brun distinctive, et bien qu'ils ne fleurissent pas de manière traditionnelle, ils produisent de petits cônes brunâtres.  
 
 Dans le langage des fleurs, le séquoia symbolise la longévité et la persévérance, et en raison de sa longévité impressionnante et de son bois résistant, il est utilisé dans la construction et la menuiserie depuis des siècles.

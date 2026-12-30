@@ -34,7 +34,7 @@ Quel groom de bande dessinée, créé en 1938 par [[Rob-Vel]], a donné son nom 
 
 Quel héros de bande dessinée affronte le savant fou [[Zorglub]] aux côtés de [[Fantasio]] ?
 
-Dans quelle série le héros est-il groom au Moustic Hôtel, son nom signifiant « écureuil » en [[wallon]] ?
+Dans quelle série le héros est-il groom au Moustic Hôtel, son nom signifiant « écureuil » en wallon ?
 
 ###### Description
 

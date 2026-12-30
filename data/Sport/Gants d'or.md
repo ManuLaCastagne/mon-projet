@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 Quel prix annuel des [[Major League Baseball]] honore les meilleurs joueurs défensifs à chaque poste, et a été créé en [[1957]] par [[Rawlings]]? 
 
-Que reçoivent les joueurs de [[baseball]] qui excellent dans le domaine défensif, avec [[Brooks Robinson]] comme l'un des plus titrés avec 16 récompenses?
+Que reçoivent les joueurs de baseball qui excellent dans le domaine défensif, avec [[Brooks Robinson]] comme l'un des plus titrés avec 16 récompenses?
 
 ###### Description
 

@@ -36,7 +36,7 @@ revue_claude: 2026-12-05
 
 Quel musée parisien, géré par Culturespaces depuis 1996, appartient à l'Institut de France ?
 
-Quel [[musée]] à [[Paris]] est installé dans un hôtel particulier que les propriétaires avaient conçu avec pour ambition de faire de leur demeure une salle d'exposition pour leurs collections privées, et qui a ouvert au public en 1913 ?
+Quel musée à [[Paris]] est installé dans un hôtel particulier que les propriétaires avaient conçu avec pour ambition de faire de leur demeure une salle d'exposition pour leurs collections privées, et qui a ouvert au public en 1913 ?
 
 ###### Description
 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-14
 
 ###### Questions
 
-Quel film des [[Wachowski]], sorti en 1999, a popularisé le ''[[bullet time]]'' ?
+Quel film des [[Wachowski]], sorti en 1999, a popularisé le ''bullet time'' ?
 
 Quel film de science-fiction de 1999 a remporté quatre Oscars : effets visuels, montage, son et montage sonore ?
 
@@ -40,4 +40,4 @@ Quel film a introduit le concept de la "pilule rouge" et "pilule bleue" qui est 
 
 [[Matrix]] est un film de science-fiction sorti en [[1999]], réalisé par les sœurs [[Wachowski]]. Il met en scène [[Keanu Reeves]] dans le rôle emblématique de [[Neo]]. 
 
-[[Matrix]] a révolutionné l'usage des effets spéciaux avec la technique du "[[bullet time]]".
+[[Matrix]] a révolutionné l'usage des effets spéciaux avec la technique du "bullet time".

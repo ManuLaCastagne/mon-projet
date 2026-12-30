@@ -21,9 +21,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est l'espace anatomique situé entre les deux poumons dans la [[cavité thoracique]] ?
+Quel est l'espace anatomique situé entre les deux poumons dans la cavité thoracique ?
 
-Comment appelle-t-on la région du corps humain qui contient le [[cœur]], l'[[œsophage]], la [[trachée]] et les vaisseaux sanguins ?
+Comment appelle-t-on la région du corps humain qui contient le cœur, l'[[œsophage]], la [[trachée]] et les vaisseaux sanguins ?
 
 ###### Description
 

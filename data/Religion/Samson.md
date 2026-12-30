@@ -38,7 +38,7 @@ Qui tua 1 000 [[Philistins]] avec une mâchoire d'âne tel que raconté dans la 
 
 ###### Description
 
-[[Samson]] est un personnage biblique, fils de [[Manoach]], de la tribu de Dan, consacré à Dieu comme [[nazir]] dès sa naissance ; selon le [[Livre des Juges]], il fut juge d'Israël pendant vingt ans. 
+[[Samson]] est un personnage biblique, fils de [[Manoach]], de la tribu de Dan, consacré à Dieu comme nazir dès sa naissance ; selon le [[Livre des Juges]], il fut juge d'Israël pendant vingt ans. 
 
 Il est célèbre pour sa force surhumaine, un don qui lui était attribué tant qu'il respectait le vœu de ne jamais couper ses cheveux. 
 

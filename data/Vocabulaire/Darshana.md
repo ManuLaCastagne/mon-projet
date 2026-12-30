@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quel mot désigne la vision spirituelle de la vérité et de la sagesse dans la philosophie [[hindoue]] ?
+Quel mot désigne la vision spirituelle de la vérité et de la sagesse dans la philosophie hindoue ?
 
-Comment s'appelle la pratique qui vise à la perception directe de la réalité ultime, souvent en lien avec la méditation dans les traditions [[indiennes]] ?
+Comment s'appelle la pratique qui vise à la perception directe de la réalité ultime, souvent en lien avec la méditation dans les traditions indiennes ?
 
 Quel est le terme utilisé pour décrire des événements rassemblant musique, danse et art autour de pratiques spirituelles en [[Inde]] ?
 

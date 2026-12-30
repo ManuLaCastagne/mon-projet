@@ -39,7 +39,7 @@ Dans quel pays le [[Niger (fleuve)|Niger]] reçoit-il son affluent la [[Bénoué
 
 ###### Description
 
-[[Nigeria]] est un pays d'Afrique de l'Ouest, bordé par [[le Bénin]], [[le Tchad]], [[le Cameroun]] et [[le Niger]], et il abrite quatre des plus grands fleuves du monde : [[le Niger]] et [[la Bénoué]].
+[[Nigeria]] est un pays d'Afrique de l'Ouest, bordé par le [[Bénin]], le [[Tchad]], le [[Cameroun]] et le [[Niger]], et il abrite quatre des plus grands fleuves du monde : le [[Niger]] et la [[Bénoué]].
 
 La ville de [[Lagos]], ancienne capitale du Nigeria jusqu'en 1991, est l'une des villes les plus peuplées du monde, avec plus de 14 millions d'habitants estimés en 2021.
 

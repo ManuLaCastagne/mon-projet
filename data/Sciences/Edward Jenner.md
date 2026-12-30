@@ -33,9 +33,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-En [[1796]], quel médecin britannique a réalisé la première vaccination contre la [[variole]] en utilisant le virus de la [[vaccine]] ?
+En [[1796]], quel médecin britannique a réalisé la première vaccination contre la [[variole]] en utilisant le virus de la vaccine ?
 
-Quel scientifique a mis en place le premier procédé de [[vaccination]] moderne contre une maladie mortelle au tournant du [[XVIIIe siècle]] ?
+Quel scientifique a mis en place le premier procédé de vaccination moderne contre une maladie mortelle au tournant du [[XVIIIe siècle]] ?
 
 ###### Description
 

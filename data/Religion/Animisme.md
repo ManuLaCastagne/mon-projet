@@ -31,7 +31,7 @@ Quelle pratique religieuse, reconnue en 2008 par l'État du [[Penang]] en [[Mala
 
 Quel système de croyance, influençant les arts et les traditions orales, est central dans la majorité des sociétés autochtones du [[Japon]], en particulier avant l'essor du [[shintoïsme]] vers le 6e siècle ?
 
-Quelle forme de spiritualité, souvent confondue avec le [[totémisme]], est repérée par les anthropologues depuis le 19e siècle comme un terme général pour désigner la perception spirituelle des [[Malgaches]] avant la christianisation au milieu des années 1800 ?
+Quelle forme de spiritualité, souvent confondue avec le totémisme, est repérée par les anthropologues depuis le 19e siècle comme un terme général pour désigner la perception spirituelle des [[Malgaches]] avant la christianisation au milieu des années 1800 ?
 
 ###### Description
 

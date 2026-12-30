@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quelle structure située dans les [[reins]] joue un rôle crucial dans la filtration du [[sang]] en éliminant les déchets et l'excès de liquide ?  
+Quelle structure située dans les [[reins]] joue un rôle crucial dans la filtration du sang en éliminant les déchets et l'excès de liquide ?  
 
-Quel élément fonctionnel du [[néphron]] humain est impliqué dans le processus initial de filtration sous l'effet de la pression sanguine ?  
+Quel élément fonctionnel du néphron humain est impliqué dans le processus initial de filtration sous l'effet de la pression sanguine ?  
 
 Comment appelle-t-on la partie en forme de pelote de capillaires située dans les [[capsules de Bowman]], essentielle au bon fonctionnement du système rénal ?
 

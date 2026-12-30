@@ -33,7 +33,7 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Quel roi [[franc]] a été couronné empereur d'[[Occident]] par le pape [[Jean VIII]] en [[875]], rétablissant temporairement l'Empire carolingien ?
+Quel roi franc a été couronné empereur d'[[Occident]] par le pape [[Jean VIII]] en [[875]], rétablissant temporairement l'Empire carolingien ?
 
 Quel petit-fils de [[Charlemagne]] a hérité de la [[Francia occidentalis]] lors du partage de l'Empire carolingien par le traité de Verdun en [[843]] ?
 

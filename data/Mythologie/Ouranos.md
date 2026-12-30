@@ -28,7 +28,7 @@ revue_claude: 2026-12-13
 
 Dans la [[mythologie grecque]], quel dieu primitif est connu pour avoir été émasculé par son fils [[Cronos]], un événement qui a conduit à la naissance de [[Vénus]] (Aphrodite) selon [[Hésiode]] ?
 
-Quel dieu du ciel dans la [[mythologie grecque]] est considéré comme l'époux de la Terre, également connu sous le nom de [[Gaïa]], et qui a engendré les [[titans]], les [[cyclopes]] et les [[hécatonchires]] ? <!-- score: 4 -->
+Quel dieu du ciel dans la [[mythologie grecque]] est considéré comme l'époux de la Terre, également connu sous le nom de [[Gaïa]], et qui a engendré les [[titans]], les [[cyclopes]] et les hécatonchires ? <!-- score: 4 -->
 
 Quel dieu primordial fut mutilé par [[Cronos]] avec une faucille d'adamant forgée par [[Gaïa]] ?
 

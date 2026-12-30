@@ -36,7 +36,7 @@ revue_claude: 2026-12-27
 
 Quel coureur éthiopien bat de nombreux records du monde, sur des distances allant du 2 000 mètres au marathon ?
 
-Qui a remporté la médaille d'or du [[10 000 mètres]] lors des [[Jeux olympiques de]] [[1996]] et [[2000]]? <!-- score: 4 -->
+Qui a remporté la médaille d'or du 10 000 mètres lors des [[Jeux olympiques de]] [[1996]] et [[2000]]? <!-- score: 4 -->
 
 Quel coureur éthiopien est connu pour sa victoire au [[marathon de Berlin]] où il a battu le record du monde en [[2008]]?
 

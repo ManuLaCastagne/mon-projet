@@ -28,7 +28,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel est le nom du [[prélat]] français ayant joué un rôle clé dans le procès de [[Jeanne d'Arc]] en [[1431]] ? 
+Quel est le nom du prélat français ayant joué un rôle clé dans le procès de [[Jeanne d'Arc]] en [[1431]] ? 
 
 Quel prélat, élu recteur de l'université de Paris à 26 ans, devient évêque de [[Beauvais]] en 1420 ?
 

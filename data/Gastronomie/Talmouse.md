@@ -5,5 +5,5 @@ culture_g_justification: "Pâtisserie historique très spécialisée et rarement
 
 ###### Questions 
 
-Quelle tartelette dite pont-neuf lorsqu'elle est [[garnie]] en pâte feuilletée et de pâte à choux additionnée de béchamel ?
+Quelle tartelette dite pont-neuf lorsqu'elle est garnie en pâte feuilletée et de pâte à choux additionnée de béchamel ?
 

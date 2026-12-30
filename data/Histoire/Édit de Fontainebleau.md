@@ -28,11 +28,11 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quelle décision de [[Louis XIV]], en [[1685]], a révoqué l'[[édit de Nantes]] et intensifié la persécution des [[protestants]] en France ? 
+Quelle décision de [[Louis XIV]], en [[1685]], a révoqué l'[[édit de Nantes]] et intensifié la persécution des protestants en France ? 
 
-Quel document promulgué par [[Louis XIV]] a entraîné l'exil de nombreux [[huguenots]] et a affecté l'économie française à la fin du [[17ème siècle]] ?
+Quel document promulgué par [[Louis XIV]] a entraîné l'exil de nombreux huguenots et a affecté l'économie française à la fin du [[17ème siècle]] ?
 
-Comment appelle-t-on l'édit de [[1685]] qui a supprimé la tolérance religieuse instaurée par [[Henri IV]] en [[1598]] pour les [[protestants]] ?
+Comment appelle-t-on l'édit de [[1685]] qui a supprimé la tolérance religieuse instaurée par [[Henri IV]] en [[1598]] pour les protestants ?
 
 ###### Description
 

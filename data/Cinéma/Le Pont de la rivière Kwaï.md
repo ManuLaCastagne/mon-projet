@@ -43,4 +43,4 @@ Quel film, basé sur un roman de [[Pierre Boulle]], met en scène la constructio
 
 [[Le Pont de la rivière Kwaï]] est un film épique de guerre britannique réalisé par [[David Lean]] et sorti en 1957. Le film est basé sur le roman du même nom écrit par [[Pierre Boulle]] en 1952, et il raconte l'histoire de la construction d'un pont ferroviaire par des prisonniers de guerre britanniques sous la direction des forces japonaises lors de la [[Seconde Guerre mondiale]]. 
 
-La performance de [[Alec Guinness]], qui incarne le colonel Nicholson, a été largement saluée et lui a valu l'[[Oscar du meilleur acteur]] en 1958. Le film a triomphé aux [[30e Academy Awards]] en remportant sept Oscars, dont celui du [[meilleur film]], et est souvent considéré comme un chef-d'œuvre du cinéma classique.
+La performance de [[Alec Guinness]], qui incarne le colonel Nicholson, a été largement saluée et lui a valu l'[[Oscar du meilleur acteur]] en 1958. Le film a triomphé aux [[30e Academy Awards]] en remportant sept Oscars, dont celui du meilleur film, et est souvent considéré comme un chef-d'œuvre du cinéma classique.

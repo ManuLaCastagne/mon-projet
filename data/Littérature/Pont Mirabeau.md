@@ -43,7 +43,7 @@ Quel pont parisien, qui a donné son titre à un poème d'[[Alcools]], est orné
 
 Le [[Pont Mirabeau]], achevé en 1897, est un symbole essentiel de la ville de [[Paris]] et une source d'inspiration pour de nombreux artistes, notamment le poète [[Guillaume Apollinaire]]. 
 
-Ce pont relie les 15e et 16e arrondissements et enjambe la [[Seine]], contribuant à sa renommée dans la [[littérature]] française grâce au poème du même nom inclus dans le recueil "Alcools" publié en 1913. 
+Ce pont relie les 15e et 16e arrondissements et enjambe la [[Seine]], contribuant à sa renommée dans la littérature française grâce au poème du même nom inclus dans le recueil "Alcools" publié en 1913. 
 
 Un fait étonnant est qu’il fut à l’époque le plus long pont métallique de [[Paris]], avec une portée centrale de 93 mètres, ce qui était un exploit technique impressionnant pour la fin du 19e siècle.
 

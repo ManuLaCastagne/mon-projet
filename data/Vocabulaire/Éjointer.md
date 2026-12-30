@@ -16,9 +16,9 @@ indice_6:
 
 Quel terme désigne l'action de couper les jointures des ailes d'un oiseau pour empêcher qu'il s'envole, un geste souvent réalisé sur certains types de volailles ?
 
-Comment appelle-t-on l'action réalisée sur les ailes des oiseaux pour limiter leur capacité de vol, une pratique courante dans le domaine de l'[[aviculture]] ?
+Comment appelle-t-on l'action réalisée sur les ailes des oiseaux pour limiter leur capacité de vol, une pratique courante dans le domaine de l'aviculture ?
 
-Quel est le terme technique utilisé par les professionnels de l'[[ornithologie]] pour indiquer la pratique de raccourcir les ailes d'un oiseau ?
+Quel est le terme technique utilisé par les professionnels de l'ornithologie pour indiquer la pratique de raccourcir les ailes d'un oiseau ?
 
 ###### Description
 

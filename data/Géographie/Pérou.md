@@ -46,7 +46,7 @@ Au [[XVIIIe]] siècle, dans quel pays un descendant des [[Incas]] du nom de [[Tu
 
 Le [[Pérou]], situé sur la côte ouest de l'[[Amérique du Sud]], est bordé par l'[[Océan Pacifique]] à l'ouest et partagé entre la forêt amazonienne, la cordillère des [[Andes]] et le désert côtier. 
 
-La capitale, [[Géographie/Lima]], fondée en 1535, est à la fois la plus grande ville du pays et un point central de la culture péruvienne. 
+La capitale, [[Lima]], fondée en 1535, est à la fois la plus grande ville du pays et un point central de la culture péruvienne. 
 
 Un fait étonnant est que la cité de [[Machu Picchu]], révélée au monde en 1911 par l'explorateur américain [[Hiram Bingham]], a été désignée en 2007 comme l'une des sept nouvelles merveilles du monde. 
 

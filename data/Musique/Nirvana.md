@@ -30,9 +30,9 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Dans quel groupe de [[grunge]] le chanteur [[Kurt Cobain]] a-t-il acquis sa renommée à partir de l'année 1987 ?
+Dans quel groupe de grunge le chanteur [[Kurt Cobain]] a-t-il acquis sa renommée à partir de l'année 1987 ?
 
-Quel groupe de [[grunge]] originaire d'[[Aberdeen (Washington)|Aberdeen]] a sorti l'album ''[[Nevermind]]'' en 1991 ?
+Quel groupe de grunge originaire d'[[Aberdeen (Washington)|Aberdeen]] a sorti l'album ''[[Nevermind]]'' en 1991 ?
 
 Quel groupe a marqué l'histoire en donnant un concert acoustique légendaire pour l'émission "[[MTV Unplugged]]" en 1993 ?
 

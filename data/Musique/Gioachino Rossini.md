@@ -39,7 +39,7 @@ Quel compositeur d'opéras connu pour ses œuvres comiques est né le 29 févrie
 
 Quel compositeur italien a écrit ''[[Guillaume Tell (opéra)|Guillaume Tell]]'' (1829), son dernier opéra, avant une retraite anticipée ?
 
-Quel célèbre compositeur a écrit l'opéra Le Barbier de Séville, créé en 1816, qui est aujourd'hui considéré comme l'un des chefs-d'œuvre du [[bel canto]] ?
+Quel célèbre compositeur a écrit l'opéra Le Barbier de Séville, créé en 1816, qui est aujourd'hui considéré comme l'un des chefs-d'œuvre du bel canto ?
 
 ###### Description
 
@@ -47,6 +47,6 @@ Quel célèbre compositeur a écrit l'opéra Le Barbier de Séville, créé en 1
 
 Fait étonnant, Rossini a pris sa retraite de la composition d'opéras à seulement 37 ans, en 1829, après avoir composé son dernier opéra, [[Guillaume Tell]], ce qui représente une retraite précoce et inhabituelle pour un compositeur de sa renommée. 
 
-Dans les années qui ont suivi, il a vécu principalement à Paris où il s'est consacré à la musique instrumentale et à l'écriture de pièces plus légères, souvent appelées ses "[[péchés de vieillesse]]". 
+Dans les années qui ont suivi, il a vécu principalement à Paris où il s'est consacré à la musique instrumentale et à l'écriture de pièces plus légères, souvent appelées ses "péchés de vieillesse". 
 
 [[Ludwig van Beethoven]] aurait déclaré que Rossini était le seul compositeur à son époque avec une véritable compréhension de l'opéra comique, soulignant l'influence et l'impact de ses œuvres sur ses contemporains.

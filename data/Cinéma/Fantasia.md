@@ -36,7 +36,7 @@ Dans quel long métrage novateur de [[Disney]], sorti en 1940, les œuvres de [[
 
 ###### Description
 
-[[Cinéma/Fantasia]] est un film d'animation produit par [[Walt Disney]] et sorti en 1940, révolutionnaire pour son époque grâce à son concept audacieux de fusionner des images animées avec des morceaux de musique classique. 
+[[Fantasia]] est un film d'animation produit par [[Walt Disney]] et sorti en 1940, révolutionnaire pour son époque grâce à son concept audacieux de fusionner des images animées avec des morceaux de musique classique. 
 
 Un fait étonnant est que le film fut l'un des premiers à utiliser le son stéréophonique, grâce à un système appelé "Fantasound", qui fut spécialement développé pour l'occasion et qui coûtait environ 85 000 dollars par salle de cinéma.
 

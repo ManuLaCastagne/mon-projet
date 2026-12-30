@@ -44,7 +44,7 @@ Quel peintre a travaillé côte à côte avec [[Claude Monet]] à La Grenouillè
 
 Quel peintre impressionniste, né à Limoges en 1841, est le père du cinéaste de « [[La Grande Illusion]] » ?
 
-Qui est le peintre français, membre fondateur du mouvement [[impressionniste]], qui a continué à peindre malgré ses graves douleurs articulaires dues à la polyarthrite rhumatoïde, diagnostiquée vers 1903 ?
+Qui est le peintre français, membre fondateur du mouvement impressionniste, qui a continué à peindre malgré ses graves douleurs articulaires dues à la polyarthrite rhumatoïde, diagnostiquée vers 1903 ?
 
 ###### Description
 

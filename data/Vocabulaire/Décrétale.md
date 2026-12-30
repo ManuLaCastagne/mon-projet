@@ -22,9 +22,9 @@ indice_6 :
 
 Quel est le nom donné aux lettres contenant des décisions pontificales, particulièrement entre le XIIe et XVe siècle, liées au droit canonique et émis par le pape dans l’[[Église catholique]] ?
 
-Comment appelle-t-on les lettres de réponse du pape, diffusées par la Chancellerie pontificale, offrant des clarifications ou interprétations des lois ecclésiastiques dans le cadre du [[droit canonique]] ?
+Comment appelle-t-on les lettres de réponse du pape, diffusées par la Chancellerie pontificale, offrant des clarifications ou interprétations des lois ecclésiastiques dans le cadre du droit canonique ?
 
-Quel est le terme utilisé pour désigner les lettres papales qui, depuis le [[pontificat]] de [[Gélase II]], fournissent aux évêques des instructions ayant force de loi dans des affaires particulières ?
+Quel est le terme utilisé pour désigner les lettres papales qui, depuis le pontificat de [[Gélase II]], fournissent aux évêques des instructions ayant force de loi dans des affaires particulières ?
 
 ###### Description
 

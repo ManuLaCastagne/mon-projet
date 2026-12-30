@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quelle est la substance amère extraite de l'[[écorce]] du [[quassia]] ?
+Quelle est la substance amère extraite de l'écorce du quassia ?
 
 Quel composé est utilisé dans certaines régions comme insecticide naturel contre le [[puceron]] ?
 

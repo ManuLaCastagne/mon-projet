@@ -65,8 +65,8 @@ Un fait étonnant est que c'est la seule émission au monde à avoir été diffu
 
 Au fil des années, elle a vu passer de nombreux chroniqueurs célèbres, y compris [[Pierre Bouteiller]] et [[Michel Ciment]], participant ainsi à l'évolution du paysage culturel français.
 
-[[Littérature/Le Masque et la Plume]], émission phare de [[France Inter]], est diffusée pour la première fois en 1955, ce qui en fait l'une des plus anciennes émissions radiophoniques culturelles toujours en activité. <!-- cm034 corrigée 2026-12-28 -->
+[[Le Masque et la Plume]], émission phare de [[France Inter]], est diffusée pour la première fois en 1955, ce qui en fait l'une des plus anciennes émissions radiophoniques culturelles toujours en activité. <!-- cm034 corrigée 2026-12-28 -->
 
 Ce programme emblématique est animé pendant de nombreuses années par [[François-Régis Bastide]], suivi par [[Jérôme Garcin]], qui prend les commandes en 1989 et dont le charisme et l'esprit critique séduisent tant les invités que les auditeurs. <!-- cm034 corrigée 2026-12-28 -->
 
-Un fait étonnant à propos de [[Littérature/Le Masque et la Plume]] : l'émission détient le record du plus grand nombre de présidents du [[Prix Interallié]] parmi ses critiques réguliers, un prix littéraire prestigieux décerné chaque année depuis 1930. <!-- cm034 corrigée 2026-12-28 -->
+Un fait étonnant à propos de [[Le Masque et la Plume]] : l'émission détient le record du plus grand nombre de présidents du [[Prix Interallié]] parmi ses critiques réguliers, un prix littéraire prestigieux décerné chaque année depuis 1930. <!-- cm034 corrigée 2026-12-28 -->

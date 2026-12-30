@@ -28,9 +28,9 @@ revue_claude: 2026-12-24
 
 Quelle patrie de [[Jean Bart]] a été espagnole le matin, française le midi et anglaise le soir en 1658 ?
 
-Quelle ville française a été le théâtre de l'opération de [[rembarquement militaire]], connue sous le nom d'[[Opération Dynamo]], en [[1940]] pendant la [[Seconde Guerre mondiale]] ?
+Quelle ville française a été le théâtre de l'opération de rembarquement militaire, connue sous le nom d'[[Opération Dynamo]], en [[1940]] pendant la [[Seconde Guerre mondiale]] ?
 
-Quel port du nord de la France a vu une célèbre [[évacuation]] de plus de 330 000 [[soldats alliés]] en [[mai]] et [[juin 1940]] au cours de la [[bataille de France]] ?
+Quel port du nord de la France a vu une célèbre évacuation de plus de 330 000 soldats alliés en mai et juin [[1940]] au cours de la [[bataille de France]] ?
 
 Quel lieu est le cadre principal du film réalisé par [[Christopher Nolan]] et sorti en [[2017]], qui illustre un épisode crucial de la [[Seconde Guerre mondiale]] ? <!-- score: 6 -->
 

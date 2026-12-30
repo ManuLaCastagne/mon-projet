@@ -34,11 +34,11 @@ revue_claude: 2026-12-17
 
 Quel est ce pays spécialiste d'un pain de mie moelleux, le shokupan, fait à partir de farine de l'île d'[[Hokkaido]] ?
 
-De quel pays l'[[okiagari-koboshi]], « petit prêtre se mettant debout », est-il une poupée traditionnelle ?
+De quel pays l'okiagari-koboshi, « petit prêtre se mettant debout », est-il une poupée traditionnelle ?
 
 Quel pays accueille en 1970 à [[Osaka]] une exposition universelle sur le thème « Progrès et harmonie pour l'humanité » ?
 
-Quel pays a vu son [[empereur]] actuel, [[Naruhito]], monter sur le trône en 2019 après l'abdication de son père [[Akihito]] ? <!-- score: 8 -->
+Quel pays a vu son empereur actuel, [[Naruhito]], monter sur le trône en 2019 après l'abdication de son père [[Akihito]] ? <!-- score: 8 -->
 
 Quel pays possède [[Honshū]], septième plus grande île du monde par la superficie ?
 

@@ -31,6 +31,6 @@ Les oursins, membres de la classe des [[Échinodermes]], sont reconnaissables à
 
 Ces créatures marines se trouvent principalement dans les océans, notamment dans les eaux tempérées et tropicales près des récifs coralliens et des rochers sous-marins. 
 
-Un fait étonnant est que l'oursin rouge, une espèce typique des côtes de [[Géographie/Californie]], est l'un des animaux les plus anciens de la planète, pouvant vivre jusqu'à 200 ans. 
+Un fait étonnant est que l'oursin rouge, une espèce typique des côtes de [[Californie]], est l'un des animaux les plus anciens de la planète, pouvant vivre jusqu'à 200 ans. 
 
 En 2006, le génome de l'oursin violet, [[Strongylocentrotus purpuratus]], a été séquencé, révélant des similitudes surprenantes avec le génome humain, notamment des gènes associés au système immunitaire.

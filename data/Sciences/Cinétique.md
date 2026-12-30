@@ -27,11 +27,11 @@ culture_g_justification: "La cinétique intervient en physique, chimie et théor
 
 ###### Questions
 
-Quel domaine de la [[physique]] étudie la vitesse à laquelle une [[réaction chimique]] se déroule ?
+Quel domaine de la physique étudie la vitesse à laquelle une réaction chimique se déroule ?
 
 Comment appelle-t-on la partie de la [[chimie]] qui analyse la vitesse des réactions et l'influence de variables telles que la température et la concentration ?
 
-Quelle branche de la [[scientifique]] examine les variations d'énergie lors de mouvements, telle que définie par [[Isaac Newton]] en 1687 ?
+Quelle branche de la scientifique examine les variations d'énergie lors de mouvements, telle que définie par [[Isaac Newton]] en 1687 ?
 
 ###### Description
 

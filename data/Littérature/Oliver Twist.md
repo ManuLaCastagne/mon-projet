@@ -32,7 +32,7 @@ identite: a_verifier
 
 Dans quel roman, publié initialement en feuilleton entre [[1837]] et [[1839]] dans le [[Bentley’s Miscellany]], découvre-t-on la vie d'un jeune orphelin dans les bas-fonds de [[Londres]] ?
 
-Quelle œuvre de [[Charles Dickens]], parue dans les années [[1830]], critique sévèrement les [[workhouses]] et la pauvreté [[victorienne]] ?
+Quelle œuvre de [[Charles Dickens]], parue dans les années [[1830]], critique sévèrement les workhouses et la pauvreté victorienne ?
 
 Quel livre, qui a donné lieu à de nombreuses adaptations théâtrales et cinématographiques, est centré sur les aventures d'un enfant confronté au monde des jeunes pickpockets sous la direction de [[Fagin]] ?
 

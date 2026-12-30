@@ -20,7 +20,7 @@ indice_6:
 
 ###### Questions
 
-Quel est le symbole floral officiel représenté sur le drapeau de [[Hong Kong]], adopté après sa rétrocession à [[la Chine]] en 1997 ?
+Quel est le symbole floral officiel représenté sur le drapeau de [[Hong Kong]], adopté après sa rétrocession à la [[Chine]] en 1997 ?
 
 ###### Description
 

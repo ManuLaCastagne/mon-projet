@@ -27,13 +27,13 @@ Quel insecte travaille en colonie organisée, chaque membre ayant un rôle spéc
 
 Quel animal social est capable de soulever jusqu'à 50 fois son propre poids, une aptitude qui a fasciné les entomologistes depuis le début du [[XXe siècle]]?
 
-Quel insecte a développé un système de communication chimique sophistiqué par les [[phéromones]], découvert par [[Edward O. Wilson]] en [[1960]]?
+Quel insecte a développé un système de communication chimique sophistiqué par les phéromones, découvert par [[Edward O. Wilson]] en [[1960]]?
 
 ###### Description
 
 Les [[Fourmis]], regroupées sous la famille des [[Formicidae]], sont des [[Insectes|insectes]] eusociaux qui ont évolué il y a environ 140 millions d'années, peu après l'apparition des premières plantes à fleurs. 
 
-Une colonie de fourmis peut compter de quelques dizaines à plusieurs millions d'individus et est souvent dirigée par une ou plusieurs [[reines]]. 
+Une colonie de fourmis peut compter de quelques dizaines à plusieurs millions d'individus et est souvent dirigée par une ou plusieurs reines. 
 
 Un fait étonnant à propos des [[Fourmis]] est le record détenu par la [[Fourmi]] [[Paraponera clavata]] du [[Honduras]], connue pour avoir la piqûre la plus douloureuse de tout le règne animal, comparée à la douleur d'une balle de revolver. 
 

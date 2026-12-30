@@ -34,7 +34,7 @@ Quel homme politique, qui fut tour à tour prêtre, révolutionnaire et ministre
 
 Quel homme d'État français, connu pour sa capacité à changer d'allégeance, a été impliqué dans la répression du soulèvement de [[Lyon]] en [[1793]] avant de devenir un pilier de l'administration de Napoléon Ier ?
 
-Quel personnage historique a joué un rôle ambigu pendant la [[terreur blanche]] de [[1815]], tout en contribuant à la fondation de la première police politique moderne en France ?
+Quel personnage historique a joué un rôle ambigu pendant la terreur blanche de [[1815]], tout en contribuant à la fondation de la première police politique moderne en France ?
 
 ###### Description
 

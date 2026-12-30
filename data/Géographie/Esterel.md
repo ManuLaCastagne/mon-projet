@@ -39,7 +39,7 @@ Quel massif la corniche d'Or longe-t-elle entre Saint-Raphaël et [[Théoule-sur
 
 ###### Description
 
-Le massif de [[l'Esterel]] est une chaîne montagneuse incontournable de la [[Provence-Alpes-Côte d'Azur]], située entre les provinces de [[Saint-Raphaël]] et de [[Mandelieu-la-Napoule]].  
+Le massif de l'[[Esterel]] est une chaîne montagneuse incontournable de la [[Provence-Alpes-Côte d'Azur]], située entre les provinces de [[Saint-Raphaël]] et de [[Mandelieu-la-Napoule]].  
 
 D'une couleur rouge distinctive, cette formation géologique s'étend sur environ 32 000 hectares et offre des panoramas à couper le souffle grâce à ses roches volcaniques qui datent de plus de 250 millions d'années, mélangeant histoire et paysage unique.  
 

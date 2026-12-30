@@ -36,7 +36,7 @@ revue_claude: 2026-12-20
 
 ###### Questions
 
-Quel écrivain d'origine [[roumaine]] a publié en 1949 son premier livre écrit directement en [[français]], le ''Précis de décomposition'' ?
+Quel écrivain d'origine roumaine a publié en 1949 son premier livre écrit directement en français, le ''Précis de décomposition'' ?
 
 Quel auteur a laissé derrière lui un vaste ensemble de cahiers composés de notes et réflexions personnelles, publiés à titre posthume sous le titre de [[« Cahiers »]], révélant ses pensées de 1957 à 1972 ?
 

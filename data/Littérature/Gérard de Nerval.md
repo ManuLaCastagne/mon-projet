@@ -41,7 +41,7 @@ Quel écrivain français a promené un homard en laisse dans les jardins du [[Pa
 
 Quel poète romantique est retrouvé pendu rue de la Vieille-Lanterne, à Paris, le 26 janvier 1855 ?
 
-Quel auteur du courant du [[romantisme]] s'est tragiquement suicidé à l'âge de 46 ans en se pendant dans une rue de [[Paris]] en 1855 ?
+Quel auteur du courant du romantisme s'est tragiquement suicidé à l'âge de 46 ans en se pendant dans une rue de [[Paris]] en 1855 ?
 
 ###### Description
 

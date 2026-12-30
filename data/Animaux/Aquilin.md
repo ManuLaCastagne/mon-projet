@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel terme est utilisé pour décrire un bec en forme de [[crochet]] souvent observé chez les [[Oiseaux|oiseaux]] de proie comme l'[[aigle]] ? 
+Quel terme est utilisé pour décrire un bec en forme de crochet souvent observé chez les [[Oiseaux|oiseaux]] de proie comme l'aigle ? 
 
 Comment appelle-t-on un nez fin et courbé, souvent associé à des visages aristocratiques, en référence à une similarité avec le bec de certains animaux ?
 

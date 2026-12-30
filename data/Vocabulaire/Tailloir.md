@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quel est l'objet utilisé au Moyen Âge pour poser les plats et qui est souvent mentionné dans les banquets des [[châteaux]] ?
+Quel est l'objet utilisé au Moyen Âge pour poser les plats et qui est souvent mentionné dans les banquets des châteaux ?
 
-Quel est le terme architectural désignant une surface en [[pierre]] servant à recevoir la base des arcs dans la construction des [[cathédrales]] gothiques ?
+Quel est le terme architectural désignant une surface en [[pierre]] servant à recevoir la base des arcs dans la construction des cathédrales gothiques ?
 
 Quel nom donne-t-on à la planche de [[bois]] ou de [[marbre]], historiquement utilisée pour présenter et découper les viandes, similaire à une planche à découper ?
 

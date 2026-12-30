@@ -27,14 +27,14 @@ Quel insecte était souvent étudié pour sa rapidité de reproduction et utilis
 
 Quel insecte est capable de marcher à l’envers sur une surface lisse grâce à des coussinets adhésifs microscopiques se trouvant sur ses pattes, une capacité souvent étudiée dans le domaine de la biomimétique ?
 
-Quel insecte est la proie principale de la plante carnivore [[Dionaea muscipula]], plus connue sous le nom de [[venus flytrap]], qui se referme en moins d'une seconde pour capturer son repas ?
+Quel insecte est la proie principale de la plante carnivore [[Dionaea muscipula]], plus connue sous le nom de venus flytrap, qui se referme en moins d'une seconde pour capturer son repas ?
 
 ###### Description
 
 Les mouches, appartenant à l'ordre des [[Diptères]], comptent environ 150 000 espèces différentes, réparties partout dans le monde. 
 
-Une espèce bien connue, la [[mouche domestique]] (Musca domestica), vit généralement autour des habitations humaines et est capable de transmettre diverses maladies. 
+Une espèce bien connue, la mouche domestique (Musca domestica), vit généralement autour des habitations humaines et est capable de transmettre diverses maladies. 
 
-Un fait étonnant est que la [[mouche tsé-tsé]], un vecteur de la maladie du sommeil en Afrique, possède une méthode de reproduction unique : elle donne naissance à une seule larve à la fois, qui se développe à l'intérieur de son abdomen, un processus rare chez les insectes. 
+Un fait étonnant est que la mouche tsé-tsé, un vecteur de la maladie du sommeil en Afrique, possède une méthode de reproduction unique : elle donne naissance à une seule larve à la fois, qui se développe à l'intérieur de son abdomen, un processus rare chez les insectes. 
 
 En 1980, une étude a révélé que la [[Drosophile]], plus connue sous le nom de mouche du vinaigre, était le premier organisme eucaryote à faire l'objet d'une carte génétique, devenant ainsi un modèle essentiel pour la recherche scientifique.

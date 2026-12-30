@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quel est le terme hébreu désignant l'ensemble des règles alimentaires suivies par les personnes de confession [[juive]]?
+Quel est le terme hébreu désignant l'ensemble des règles alimentaires suivies par les personnes de confession juive?
 
-Comment appelle-t-on les lois de la [[Torah]] qui définissent quels aliments sont considérés comme [[kasher]] et quels ne le sont pas?
+Comment appelle-t-on les lois de la [[Torah]] qui définissent quels aliments sont considérés comme kasher et quels ne le sont pas?
 
 Quel est le mot utilisé pour décrire les prescriptions encadrant la préparation et la consommation des repas dans le [[judaïsme]]?
 

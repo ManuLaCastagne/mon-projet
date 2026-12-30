@@ -30,9 +30,9 @@ revue_claude: 2026-12-24
 
 Quel diplomate ghanéen devient le 1er janvier 1997 secrétaire général de l'[[Organisation des Nations unies]] ?
 
-Qui a reçu le [[prix Nobel de la paix]] en [[2001]] conjointement avec [[l'ONU]] pour leur travail pour un monde mieux organisé et plus pacifique ?
+Qui a reçu le [[prix Nobel de la paix]] en [[2001]] conjointement avec l'[[ONU]] pour leur travail pour un monde mieux organisé et plus pacifique ?
 
-Quel ancien Secrétaire général de [[l'ONU]] a joué un rôle crucial dans la mise en place du [[Pacte mondial des Nations unies]] en [[2000]] pour inciter les entreprises à adopter des politiques durables et socialement responsables ?
+Quel ancien Secrétaire général de l'[[ONU]] a joué un rôle crucial dans la mise en place du [[Pacte mondial des Nations unies]] en [[2000]] pour inciter les entreprises à adopter des politiques durables et socialement responsables ?
 
 ###### Description
 

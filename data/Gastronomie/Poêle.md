@@ -9,5 +9,5 @@ revue_claude: 2026-12-27
 ---
 ###### Questions 
 
-[[Ustensile]] de cuisine appelé "[[kwa]]" en [[Malaisie]], "[[chukanabe]]" au [[Gastronomie/Japon]], je suis utilisé dans la méthode de cuisson dite "[[stir frying]]".
+[[Ustensile]] de cuisine appelé "kwa" en [[Malaisie]], "chukanabe" au [[Japon]], je suis utilisé dans la méthode de cuisson dite "stir frying".
 

@@ -30,7 +30,7 @@ Quel est le plus grand membre vivant de la famille des [[Antilopinae]], dont le 
 
 L'éland est un grand mammifère de la famille des [[Bovidae]], appartenant à l'ordre des [[Artiodactyla]], et dont le nom scientifique est [[Tragelaphus oryx]] pour l'éland commun, aussi appelé "[[grand koudou]]".
 
-Il est principalement retrouvé dans les [[savanes]] et les plaines de l'[[Afrique sub-saharienne]], où il joue un rôle important dans les écosystèmes en tant qu'herbivore.
+Il est principalement retrouvé dans les savanes et les plaines de l'[[Afrique sub-saharienne]], où il joue un rôle important dans les écosystèmes en tant qu'herbivore.
 
 Historique et mythique, l'éland est un symbole de fertilité et de grâce dans certaines cultures africaines, notamment dans la culture des [[San]].
 

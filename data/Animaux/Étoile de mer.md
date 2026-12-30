@@ -31,10 +31,10 @@ Quel animal marin carnivore, à cinq bras ou plus rayonnant autour d'un disque c
 
 ###### Description
 
-Les [[étoiles de mer]], également connues sous le nom de [[Astéries]], sont des créatures marines fascinantes qui appartiennent à l'embranchement des [[Échinodermes]].  
+Les étoiles de mer, également connues sous le nom de [[Astéries]], sont des créatures marines fascinantes qui appartiennent à l'embranchement des [[Échinodermes]].  
 
 Un fait étonnant à leur sujet est qu'elles peuvent régénérer leurs membres perdus; si une [[étoile de mer]] perd un bras, elle est capable de le faire repousser, ce qui est un sujet d'étude depuis le XXème siècle, notamment pris en compte dans des recherches menées aux États-Unis dès les années 1950.  
 
-On estime aujourd'hui qu'il existe environ 2 000 espèces d'[[étoiles de mer]] à travers le monde, chacune s'adaptant à des environnements variés, allant des tropiques aux régions polaires.  
+On estime aujourd'hui qu'il existe environ 2 000 espèces d'étoiles de mer à travers le monde, chacune s'adaptant à des environnements variés, allant des tropiques aux régions polaires.  
 
-Les [[étoiles de mer]] se nourrissent principalement de mollusques tels que les moules et peuvent ouvrir leurs coquilles avec leurs bras puissants, un comportement qui intrigue les scientifiques depuis des décennies.
+Les étoiles de mer se nourrissent principalement de mollusques tels que les moules et peuvent ouvrir leurs coquilles avec leurs bras puissants, un comportement qui intrigue les scientifiques depuis des décennies.

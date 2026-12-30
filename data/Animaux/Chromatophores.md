@@ -23,10 +23,10 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel type de cellules permettent aux [[céphalopodes]], comme le [[calamar]] et la [[pieuvre]], de changer de couleur pour se camoufler dans leur environnement ou communiquer entre eux ?
+Quel type de cellules permettent aux céphalopodes, comme le calamar et la [[pieuvre]], de changer de couleur pour se camoufler dans leur environnement ou communiquer entre eux ?
 
 Comment appelle-t-on les cellules pigmentaires qui permettent aux seiches de produire des motifs changeants sur leur peau ?
 
 ###### Description
 
-Les chromatophores sont des cellules pigmentaires présentes chez de nombreux animaux, notamment chez les céphalopodes comme les [[calmars]], les [[seiches]] et les [[poulpes]]. Ces cellules permettent à ces animaux de changer de couleur rapidement en réponse à des stimuli, ce qui peut servir à la communication, la chasse ou le camouflage. Un fait étonnant est que les chromatophores des [[seiches]] peuvent se dilater jusqu'à 55 fois leur taille initiale, un record impressionnant dans le monde animal, leur permettant ainsi de créer des motifs complexes et dynamiques. La capacité d'adaptation des chromatophores a inspiré des technologies en identification visuelle, notamment des recherches menées par des institutions telles que l'[[Institut de Technologie du Massachusetts]] dans les années 2010.
+Les chromatophores sont des cellules pigmentaires présentes chez de nombreux animaux, notamment chez les céphalopodes comme les calmars, les seiches et les poulpes. Ces cellules permettent à ces animaux de changer de couleur rapidement en réponse à des stimuli, ce qui peut servir à la communication, la chasse ou le camouflage. Un fait étonnant est que les chromatophores des seiches peuvent se dilater jusqu'à 55 fois leur taille initiale, un record impressionnant dans le monde animal, leur permettant ainsi de créer des motifs complexes et dynamiques. La capacité d'adaptation des chromatophores a inspiré des technologies en identification visuelle, notamment des recherches menées par des institutions telles que l'[[Institut de Technologie du Massachusetts]] dans les années 2010.

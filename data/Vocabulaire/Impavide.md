@@ -5,5 +5,5 @@ tags:
 ---
 ###### Questions 
 
-Quel adjectif dérivé du latin "[[peur]]" signifie impassible ?
+Quel adjectif dérivé du latin "peur" signifie impassible ?
 

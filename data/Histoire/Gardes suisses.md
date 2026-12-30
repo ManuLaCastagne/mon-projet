@@ -32,7 +32,7 @@ Quel groupe armé a été fondé en [[1506]] pour protéger le [[Pape]] et est c
 
 Quel corps militaire a défendu courageusement le [[Palais des Tuileries]] lors de l'assaut du 10 août [[1792]] pendant la [[Révolution française]] ?  
 
-Quelle unité militaire, servant encore aujourd'hui, est célèbre pour assurer la sécurité de [[la Cité du Vatican]] depuis le début du [[XVIe siècle]] ?
+Quelle unité militaire, servant encore aujourd'hui, est célèbre pour assurer la sécurité de la [[Cité du Vatican]] depuis le début du [[XVIe siècle]] ?
 
 ###### Description
 

@@ -34,7 +34,7 @@ Quelle cité grecque de Béotie était surnommée « la ville aux sept portes »
 
 ###### Description
 
-[[Thèbes]], l'une des cités les plus emblématiques de la [[mythologie grecque]], se situe en [[Béotie]], au nord de [[l'Attique]]. 
+[[Thèbes]], l'une des cités les plus emblématiques de la [[mythologie grecque]], se situe en [[Béotie]], au nord de l'[[Attique]]. 
 
 Elle est souvent associée à la légendaire esplanade des [[Sept Portes]], que le célèbre [[Héraclès]] aurait négocié pour sauver la ville d'une percussion divine. 
 

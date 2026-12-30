@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle structure du [[système nerveux central]], jouant un rôle dans la pathologie de la [[maladie de Parkinson]], se situe près du [[noyau caudé]] et du [[putamen]] et participe à la modulation des mouvements volontaires ?
+Quelle structure du système nerveux central, jouant un rôle dans la pathologie de la [[maladie de Parkinson]], se situe près du noyau caudé et du putamen et participe à la modulation des mouvements volontaires ?
 
 ###### Description
 

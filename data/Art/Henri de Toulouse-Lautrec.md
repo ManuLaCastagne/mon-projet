@@ -41,7 +41,7 @@ revue_claude: 2026-12-23
 
 Quel artiste, auteur de l'affiche « Moulin-Rouge - La Goulue » (1891), est interné en mars 1899 dans une maison de santé de Neuilly pour être sevré de son alcoolisme ?
 
-Quel peintre, né en 1864 à [[Albi]], est atteint de [[pycnodysostose]], une maladie génétique qui affecte le développement des [[os]] ?
+Quel peintre, né en 1864 à [[Albi]], est atteint de pycnodysostose, une maladie génétique qui affecte le développement des [[os]] ?
 
 Quel artiste a créé des portraits intimes et réalistes de la vie parisienne de la fin du XIXe siècle, se concentrant particulièrement sur les cabarets et les dancehalls de [[Montmartre]] ? <!-- score: 4 -->
 

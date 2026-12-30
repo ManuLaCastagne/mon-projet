@@ -31,7 +31,7 @@ La substance qui fut accidentellement inventée en 1846 par le chimiste allemand
 
 Quel matériau hautement inflammable a été utilisé pour la première fois dans les années 1860 pour la production de films cinématographiques, ce qui a entraîné de nombreux incendies dans les salles de cinéma ?
 
-Quelle composition chimique instable a servi de substitut explosif au [[noir de fumée]] dans les munitions pendant la [[guerre de Sécession]] ?
+Quelle composition chimique instable a servi de substitut explosif au noir de fumée dans les munitions pendant la [[guerre de Sécession]] ?
 
 ###### Description
 

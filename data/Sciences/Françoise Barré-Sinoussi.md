@@ -36,7 +36,7 @@ revue_claude: 2026-12-14
 
 Quelle virologue de l'[[Institut Pasteur]] analysa en 1983, avec [[Jean-Claude Chermann]], l'activité rétrotranscriptase des cultures qui menèrent à la découverte du [[VIH]] ?
 
-Quelle scientifique a reçu le [[Prix Nobel de physiologie ou médecine en 2008]] avec [[Luc Montagnier]] pour ses travaux sur la découverte d'un [[rétrovirus]] chez l'homme ?
+Quelle scientifique a reçu le [[Prix Nobel de physiologie ou médecine en 2008]] avec [[Luc Montagnier]] pour ses travaux sur la découverte d'un rétrovirus chez l'homme ?
 
 Quelle virologue française a présidé l'International AIDS Society de 2012 à 2014 ?
 

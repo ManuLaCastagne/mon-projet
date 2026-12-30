@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel composant cellulaire, souvent localisé à proximité du [[noyau cellulaire]], est impliqué dans la duplication des cellules animales ?
+Quel composant cellulaire, souvent localisé à proximité du noyau cellulaire, est impliqué dans la duplication des cellules animales ?
 
 ###### Description
 

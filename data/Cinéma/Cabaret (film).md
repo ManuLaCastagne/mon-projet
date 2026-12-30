@@ -34,7 +34,7 @@ revue_claude: 2026-12-14
 
 En 1973, quel film a remporté huit [[Oscars]], dont ceux de la meilleure actrice et du meilleur réalisateur, sans obtenir celui du meilleur film ?
 
-Quel long-métrage de [[1972]], réalisé par [[Bob Fosse]], a pour toile de fond la montée du [[nazisme]] dans le [[Berlin]] des années 1930 ?
+Quel long-métrage de [[1972]], réalisé par [[Bob Fosse]], a pour toile de fond la montée du nazisme dans le [[Berlin]] des années 1930 ?
 
 Quel film de [[Bob Fosse]], inscrit au [[National Film Registry]] en 1995, est tiré d'une comédie musicale inspirée d'« Adieu à Berlin » de Christopher Isherwood ?
 

@@ -31,8 +31,8 @@ Quelle ville française a accueilli les [[Jeux olympiques d'hiver]] pour la prem
 
 En quelle année [[Jean-Claude Killy]] a-t-il remporté trois médailles d'or en ski alpin aux [[Jeux olympiques]] ?
 
-Quel événement sportif a été marqué par l'utilisation de [[télévision en couleur]] pour la première fois en France en 1968 ?
+Quel événement sportif a été marqué par l'utilisation de télévision en couleur pour la première fois en France en 1968 ?
 
 ###### Description
 
-Le thème des [[Jeux olympiques d'hiver de 1968]] à [[Grenoble]] reste une période emblématique pour le sport français. Cette édition, qui s'est déroulée du [[6]] au [[18 février 1968]], a vu la participation de [[37 nations]] et a été marquée par les performances exceptionnelles du skieur français [[Jean-Claude Killy]], qui a remporté trois médailles d'or. C'était la première fois que des [[Jeux olympiques]] d'hiver étaient diffusés en couleur à la télévision, élargissant ainsi l'audience mondiale. La flamme olympique fut allumée à Olympie puis transportée jusqu'à Grenoble, un voyage symbolique de près de 5000 kilomètres.
+Le thème des [[Jeux olympiques d'hiver de 1968]] à [[Grenoble]] reste une période emblématique pour le sport français. Cette édition, qui s'est déroulée du [[6]] au 18 février [[1968]], a vu la participation de [[37 nations]] et a été marquée par les performances exceptionnelles du skieur français [[Jean-Claude Killy]], qui a remporté trois médailles d'or. C'était la première fois que des [[Jeux olympiques]] d'hiver étaient diffusés en couleur à la télévision, élargissant ainsi l'audience mondiale. La flamme olympique fut allumée à Olympie puis transportée jusqu'à Grenoble, un voyage symbolique de près de 5000 kilomètres.

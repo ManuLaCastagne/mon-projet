@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel événement majeur de [[février 1945]] a réuni les dirigeants [[Franklin Delano Roosevelt]], [[Winston Churchill]] et [[Joseph Staline]] pour discuter de la réorganisation de l'Europe après la [[Seconde Guerre mondiale]] ?
+Quel événement majeur de février [[1945]] a réuni les dirigeants [[Franklin Delano Roosevelt]], [[Winston Churchill]] et [[Joseph Staline]] pour discuter de la réorganisation de l'Europe après la [[Seconde Guerre mondiale]] ?
 
 Quelle conférence des Alliés s'est tenue en [[Crimée]] du 4 au 11 février 1945 ?
 

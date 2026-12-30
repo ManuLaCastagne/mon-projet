@@ -27,7 +27,7 @@ culture_g_justification: "Discipline d'escalade désormais olympique et populair
 
 ###### Questions
 
-Quel type d'escalade se pratique sans corde ni harnais sur des rochers de faible hauteur, souvent avec l'aide d'un [[crash pad]] pour amortir les chutes ?
+Quel type d'escalade se pratique sans corde ni harnais sur des rochers de faible hauteur, souvent avec l'aide d'un crash pad pour amortir les chutes ?
 
 Quel est le sport qui a été inclus pour la première fois aux [[Jeux Olympiques]] de [[Tokyo 2020]], impliquant des épreuves de difficulté, de vitesse, et de type "bloc" ?
 

@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel pays a pour capitale une ville abritant une des plus anciennes universités du monde, [[l'Université Al-Azhar]] ? 
+Quel pays a pour capitale une ville abritant une des plus anciennes universités du monde, l'[[Université Al-Azhar]] ? 
 
 Dans quel pays [[Howard Carter]] découvre-t-il en 1922 la tombe de [[Toutânkhamon]] ?
 

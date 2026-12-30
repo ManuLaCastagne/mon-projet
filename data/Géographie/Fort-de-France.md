@@ -41,6 +41,6 @@ Quelle ville de Martinique l'éruption de la montagne Pelée en 1902, en dévast
 
 La ville est dominée par les pittoresques [[Montagnes du Carbet]], offrant un panorama unique qui en fait un lieu d'intérêt pour les touristes et les amateurs de randonnées. 
 
-Une anecdote peu connue est que [[Fort-de-France]] a abrité un [[zoo]] pendant une courte période entre 1930 et 1932, ce qui n’est plus le cas aujourd'hui, mais a marqué l’histoire locale comme un projet ambitieux de diversification. 
+Une anecdote peu connue est que [[Fort-de-France]] a abrité un zoo pendant une courte période entre 1930 et 1932, ce qui n’est plus le cas aujourd'hui, mais a marqué l’histoire locale comme un projet ambitieux de diversification. 
 
 En 1948, le centre-ville a été reconstruit après un incendie dévastateur qui a détruit de nombreux bâtiments historiques, façonnant l'architecture contemporaine que l'on admire aujourd'hui.

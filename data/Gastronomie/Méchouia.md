@@ -7,5 +7,5 @@ culture_g_justification: "Spécialité tunisienne identifiable dans les question
 ---
 ###### Questions 
 
-Quelle [[salade]], typique de [[la Tunisie]] se compose de tomates, d'ail et de poivrons grillés que l'on arrose d'huile d'olive?
+Quelle [[salade]], typique de la [[Tunisie]] se compose de tomates, d'ail et de poivrons grillés que l'on arrose d'huile d'olive?
 

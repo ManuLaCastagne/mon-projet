@@ -39,7 +39,7 @@ Quelle sprinteuse américaine a établi le record du monde du 100 mètres femmes
 
 ###### Description
 
-[[Florence Griffith-Joyner]], surnommée "Flo-Jo", est née le 21 décembre 1959 à [[Los Angeles]], en [[Géographie/Californie]]. 
+[[Florence Griffith-Joyner]], surnommée "Flo-Jo", est née le 21 décembre 1959 à [[Los Angeles]], en [[Californie]]. 
 
 Elle est surtout connue pour ses performances exceptionnelles aux [[Jeux olympiques]] de 1988 à [[Séoul]], où elle a remporté trois médailles d'or et établi des records mondiaux au 100 mètres (10,49 secondes) et au 200 mètres (21,34 secondes), des records qui tiennent encore aujourd'hui. 
 

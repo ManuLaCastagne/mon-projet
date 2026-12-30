@@ -40,7 +40,7 @@ Quel célèbre réalisateur de [[Manhattan]] a gagné un Oscar du meilleur réal
 
 Quel scénariste et réalisateur new-yorkais a sorti un film nommé [[Midnight in Paris]] en 2011, qui a remporté l'Oscar du meilleur scénario original ?
 
-Quel cinéaste a opté pour ne jamais venir récupérer son propre prix à la cérémonie des Oscars en 1978 malgré sa victoire, car il préférait jouer de la [[clarinette]] lors d'une répétition à [[New York City]] ?
+Quel cinéaste a opté pour ne jamais venir récupérer son propre prix à la cérémonie des Oscars en 1978 malgré sa victoire, car il préférait jouer de la clarinette lors d'une répétition à [[New York City]] ?
 
 ###### Description
 

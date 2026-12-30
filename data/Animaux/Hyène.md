@@ -31,8 +31,8 @@ Quel carnivore au cri semblable à un rire coopère en clan pour la chasse et la
 
 Les [[Hyènes]] appartiennent à la famille des Hyaenidae et se trouvent principalement en [[Afrique]], bien qu'on puisse également en rencontrer en [[Asie]]. 
 
-Contrairement à la croyance populaire qui les décrit comme de simples charognards, de nombreuses espèces de hyènes, comme la [[hyène tachetée]], montrent un comportement de chasse sophistiqué et organisé. 
+Contrairement à la croyance populaire qui les décrit comme de simples charognards, de nombreuses espèces de hyènes, comme la hyène tachetée, montrent un comportement de chasse sophistiqué et organisé. 
 
-Un fait étonnant à leur sujet est que le cri de la [[hyène tachetée]], souvent comparé à un rire humain, est en réalité un moyen de communication complexe qui peut indiquer l'âge, le statut social ou même l'humeur d'un individu au sein du groupe. 
+Un fait étonnant à leur sujet est que le cri de la hyène tachetée, souvent comparé à un rire humain, est en réalité un moyen de communication complexe qui peut indiquer l'âge, le statut social ou même l'humeur d'un individu au sein du groupe. 
 
 En 2020, une étude a révélé que ces vocalisations spécifiques contiennent des informations aussi précises que celles reconnues dans certains échanges de primates, démontrant une intelligence sociale remarquablement avancée.

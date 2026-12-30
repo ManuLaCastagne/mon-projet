@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom donné aux petites sculptures japonaises souvent utilisées comme contrepoids pour les bourses ou objets personnels accrochés au [[kimono]] ?
+Quel est le nom donné aux petites sculptures japonaises souvent utilisées comme contrepoids pour les bourses ou objets personnels accrochés au kimono ?
 
 Comment appelle-t-on les miniatures sculptées souvent en bois, ivoire ou ambre, qui ont pris naissance au Japon durant la période [[Edo]] ?
 

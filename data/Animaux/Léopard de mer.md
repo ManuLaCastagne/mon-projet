@@ -29,6 +29,6 @@ Quel phoque de l'Antarctique tue, pèle puis dépèce les manchots qu'il capture
 
 ###### Description
 
-Le [[Léopard de mer]], aussi connu sous le nom de leopard des mers, est un mammifère marin appartenant à l'ordre des [[Carnivora]] et à la famille des [[Phocidae]]. Son nom scientifique est [[Hydrurga leptonyx]] et il est principalement trouvé autour des eaux glaciales de l'[[Antarctique]]. Connu pour son rôle de prédateur redoutable, il occupe une place importante dans la chaîne alimentaire antarctique, s'attaquant notamment aux [[manchots]] et aux [[phoques]] plus petits. 
+Le [[Léopard de mer]], aussi connu sous le nom de leopard des mers, est un mammifère marin appartenant à l'ordre des [[Carnivora]] et à la famille des [[Phocidae]]. Son nom scientifique est [[Hydrurga leptonyx]] et il est principalement trouvé autour des eaux glaciales de l'[[Antarctique]]. Connu pour son rôle de prédateur redoutable, il occupe une place importante dans la chaîne alimentaire antarctique, s'attaquant notamment aux manchots et aux phoques plus petits. 
 
-Un fait étonnant sur le léopard de mer est sa capacité à imiter le cri des [[manchots]], ce qui lui permet de se rapprocher discrètement de ses proies, un comportement qui pourrait certainement intriguer les participants d'un quiz de jeux télévisés.
+Un fait étonnant sur le léopard de mer est sa capacité à imiter le cri des manchots, ce qui lui permet de se rapprocher discrètement de ses proies, un comportement qui pourrait certainement intriguer les participants d'un quiz de jeux télévisés.

@@ -35,11 +35,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel [[pape]] a signé les [[Accords du Latran]] avec [[Benito Mussolini]] en [[1929]] établissant l'[[indépendance de la Cité du Vatican]] ?
+Quel pape a signé les [[Accords du Latran]] avec [[Benito Mussolini]] en [[1929]] établissant l'[[indépendance de la Cité du Vatican]] ?
 
-Sous quel [[pape]] s'est déroulée la première émission de radio papale, marquant le début de [[Radio Vatican]] en [[1931]] ?
+Sous quel pape s'est déroulée la première émission de radio papale, marquant le début de [[Radio Vatican]] en [[1931]] ?
 
-Quel [[pape]] a mené le [[Jubilé extraordinaire de la Rédemption]] en [[1933]] ?
+Quel pape a mené le [[Jubilé extraordinaire de la Rédemption]] en [[1933]] ?
 
 ###### Description
 

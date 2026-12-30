@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel personnage biblique a construit une [[arche]] pour survivre au [[Déluge]]? <!-- score: 9 -->
+Quel personnage biblique a construit une arche pour survivre au [[Déluge]]? <!-- score: 9 -->
 
 Qui était le père de [[Sem]], [[Cham]], et [[Japhet]] dans la [[Genèse]]?
 

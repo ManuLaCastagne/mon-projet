@@ -33,11 +33,11 @@ culture_g_justification: "Inventeur lié à la machine à vapeur et à l’autoc
 
 ###### Questions
 
-Quel inventeur a créé le [[digesteur]], l'ancêtre de l'autocuiseur, en 1679 ?
+Quel inventeur a créé le digesteur, l'ancêtre de l'autocuiseur, en 1679 ?
 
 Quel scientifique français a imaginé une machine à vapeur en 1690, posant les bases de la [[révolution industrielle]] ?
 
-Quel ingénieur a donné son nom à une [[pompe à vide]] en 1681, qui est une amélioration des innovations précédentes sur la manière de contrôler la pression ?
+Quel ingénieur a donné son nom à une pompe à vide en 1681, qui est une amélioration des innovations précédentes sur la manière de contrôler la pression ?
 
 ###### Description
 

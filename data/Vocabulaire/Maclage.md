@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel mot désigne une technique utilisée en [[orfèvrerie]] consistant à assembler des feuilles de métal de différentes couleurs ?
+Quel mot désigne une technique utilisée en orfèvrerie consistant à assembler des feuilles de métal de différentes couleurs ?
 
 Quel terme est utilisé pour expliquer l'association de plusieurs types de bois dans la fabrication traditionnelle de [[marqueterie]] ?
 

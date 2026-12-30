@@ -39,6 +39,6 @@ Quel programme télévisé lancé en [[2000]] sur [[France 2]], célèbre pour s
 
 Animée initialement par [[Christophe Hondelatte]] et plus tard par [[Frédérique Lantieri]], l'émission explore des affaires judiciaires complexes, souvent célèbres, qui ont marqué l'opinion publique française. 
 
-Un fait étonnant est que l'un des épisodes, diffusé en [[2007]], a attiré plus de [[3 millions]] de téléspectateurs, un record pour un programme de ce genre sur une chaîne publique. 
+Un fait étonnant est que l'un des épisodes, diffusé en [[2007]], a attiré plus de 3 millions de téléspectateurs, un record pour un programme de ce genre sur une chaîne publique. 
 
 En [[2019]], après presque deux décennies à l'antenne, l'émission a temporairement pris fin avant d’être relancée en [[2020]] sur [[RMC Story]].

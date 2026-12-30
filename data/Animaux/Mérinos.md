@@ -31,10 +31,10 @@ Quelle race ovine, créée pour produire une laine de qualité, est recherchée 
 
 ###### Description
 
-Le [[Animaux/Mérinos]] est une race de moutons originaire d'[[Espagne]], renommée pour sa laine extrêmement fine et prisée. 
+Le [[Mérinos]] est une race de moutons originaire d'[[Espagne]], renommée pour sa laine extrêmement fine et prisée. 
 
-Introduits en [[Australie]] au début du [[XIXe siècle]], entre 1804 et 1807, les [[Animaux/Mérinos]] ont contribué à faire de ce vaste pays le principal producteur mondial de laine. 
+Introduits en [[Australie]] au début du [[XIXe siècle]], entre 1804 et 1807, les [[Mérinos]] ont contribué à faire de ce vaste pays le principal producteur mondial de laine. 
 
-Un fait étonnant concernant le [[Animaux/Mérinos]] est l'histoire du mouton nommé [[Shrek]], découvert en [[Nouvelle-Zélande]] en 2004 après avoir vécu six ans dans les montagnes sans être tondu ; il a alors produit 27 kg de laine, soit de quoi fabriquer 20 grands costumes pour homme. 
+Un fait étonnant concernant le [[Mérinos]] est l'histoire du mouton nommé [[Shrek]], découvert en [[Nouvelle-Zélande]] en 2004 après avoir vécu six ans dans les montagnes sans être tondu ; il a alors produit 27 kg de laine, soit de quoi fabriquer 20 grands costumes pour homme. 
 
-Aujourd'hui, le [[Animaux/Mérinos]] est largement élevé dans le monde entier, de l'[[Amérique du Sud]] à l'[[Afrique du Sud]], en raison de la qualité exceptionnelle de sa laine et de sa capacité à s'adapter à des climats très variés.
+Aujourd'hui, le [[Mérinos]] est largement élevé dans le monde entier, de l'[[Amérique du Sud]] à l'[[Afrique du Sud]], en raison de la qualité exceptionnelle de sa laine et de sa capacité à s'adapter à des climats très variés.

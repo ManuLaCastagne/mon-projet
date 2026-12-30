@@ -21,7 +21,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quelle est la partie d'un nombre entier qui divise exactement ce nombre sans laisser de reste, selon les mathématiques, et se trouve souvent mentionnée dans l'étude des [[nombres parfaits]] ?
+Quelle est la partie d'un nombre entier qui divise exactement ce nombre sans laisser de reste, selon les mathématiques, et se trouve souvent mentionnée dans l'étude des nombres parfaits ?
 
 Quel mot, du latin ''aliquot'', « un certain nombre », nomme une suite où chaque terme est la somme des diviseurs propres du précédent ?
 

@@ -35,7 +35,7 @@ revue_claude: 2026-12-27
 
 Quel film sorti en 1975 raconte les aventures d'un peintre en Bretagne, réalisé par [[Joël Séria]] et interprété par [[Jean-Pierre Marielle]] ?
 
-Dans quel film l'acteur [[Jean-Pierre Marielle]] prononce-t-il la célèbre réplique sur sa passion pour [[la peinture]] et les femmes ?
+Dans quel film l'acteur [[Jean-Pierre Marielle]] prononce-t-il la célèbre réplique sur sa passion pour la peinture et les femmes ?
 
 Quel film de [[Joël Séria]] explore les comportements débridés d'un commercial transformé en artiste dans la ville de [[Pont-Aven]] ?
 

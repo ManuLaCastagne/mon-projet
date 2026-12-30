@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel processus en [[vannerie]] consiste à retirer l'écorce des brins d'[[osier]] afin d'obtenir des tiges plus flexibles et plus esthétiques ?
+Quel processus en [[vannerie]] consiste à retirer l'écorce des brins d'osier afin d'obtenir des tiges plus flexibles et plus esthétiques ?
 
 ###### Description
 

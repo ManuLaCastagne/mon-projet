@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le vêtement traditionnel porté par les [[moines]] pour leur tenue de cérémonie qui a une grande capuche ?
+Quel est le vêtement traditionnel porté par les moines pour leur tenue de cérémonie qui a une grande capuche ?
 
 ###### Description
 

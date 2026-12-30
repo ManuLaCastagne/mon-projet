@@ -21,7 +21,7 @@ culture_g_justification: "Famille de mouches utile en lutte biologique, mais tro
 
 ###### Questions
 
-Quel type de mouche est souvent utilisé en [[agriculture]] biologique pour lutter contre des ravageurs en régulant naturellement leur population ?
+Quel type de mouche est souvent utilisé en agriculture biologique pour lutter contre des ravageurs en régulant naturellement leur population ?
 
 ###### Description
 

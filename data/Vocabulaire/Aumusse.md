@@ -22,7 +22,7 @@ indice_6 :
 
 Quel était l'ornement de fourrure porté par les chanoines au Moyen Âge, servant également de couvre-chef dans les églises ?
 
-Quel accessoire liturgique, souvent confectionné en [[vaire]], est utilisé par certains membres du clergé pour se protéger les oreilles ?
+Quel accessoire liturgique, souvent confectionné en vaire, est utilisé par certains membres du clergé pour se protéger les oreilles ?
 
 Comment appelle-t-on la pièce d'habillement en fourrure ayant une fonction religieuse et historique, associée aux chanoines et visible dans certains tableaux de la Renaissance ?
 

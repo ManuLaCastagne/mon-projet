@@ -31,7 +31,7 @@ revue_claude: 2026-12-14
 
 Quel personnage de [[Sigourney Weaver]] dans le film [[Alien]], sorti en 1979, est le seul survivant humain de l'équipage du [[Nostromo]] ?
 
-Quel personnage revient dans « Aliens, le retour » de [[James Cameron]] (1986) pour affronter une horde de [[xénomorphes]] ?
+Quel personnage revient dans « Aliens, le retour » de [[James Cameron]] (1986) pour affronter une horde de xénomorphes ?
 
 Quel personnage est recréé sous forme de clone dans « Alien, la résurrection » (1997) ?
 

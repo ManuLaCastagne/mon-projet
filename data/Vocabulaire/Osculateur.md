@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel terme mathématique est utilisé pour désigner un [[cercle]] qui touche une [[courbe]] en un point tout en ayant la même direction et courbure que cette courbe à cet endroit ?
+Quel terme mathématique est utilisé pour désigner un cercle qui touche une courbe en un point tout en ayant la même direction et courbure que cette courbe à cet endroit ?
 ###### Description
 
 Le terme "Osculateur" provient du latin "osculatus", signifiant "embrasser", et s'utilise principalement dans le domaine des mathématiques, en particulier en géométrie. 

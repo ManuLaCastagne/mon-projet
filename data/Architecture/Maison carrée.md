@@ -45,4 +45,4 @@ La [[Maison carrée]] est un remarquable temple romain antique situé à [[Nîme
 
 Un fait étonnant est que ce monument est l'un des temples les mieux conservés de l'Empire romain, ayant survécu intact à de nombreux siècles et changements d'usage, de temple à église, puis à salle de réunion révolutionnaire.
 
-De manière impressionnante, elle aurait servi de modèle pour la construction du célèbre [[Virginia State Capitol]] aux [[États-Unis]], conçu par [[Histoire/Thomas Jefferson]] en 1785, soulignant son impact durable sur l'architecture néo-classique.
+De manière impressionnante, elle aurait servi de modèle pour la construction du célèbre [[Virginia State Capitol]] aux [[États-Unis]], conçu par [[Thomas Jefferson]] en 1785, soulignant son impact durable sur l'architecture néo-classique.

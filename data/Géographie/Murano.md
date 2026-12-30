@@ -42,10 +42,10 @@ Sur quelle île située au nord-est de [[Venise]], renommée pour ses souffleurs
 
 ###### Description
 
-[[Géographie/Murano]] est une île située dans la [[lagune de Venise]], en [[Italie]], à environ 1,5 kilomètre de la célèbre cité de [[Venise]].  
+[[Murano]] est une île située dans la [[lagune de Venise]], en [[Italie]], à environ 1,5 kilomètre de la célèbre cité de [[Venise]].  
 
-Réputée mondialement pour son artisanat du verre, [[Géographie/Murano]] a accueilli les ateliers de verrerie les plus en vue de la région depuis leur transfert de [[Venise]] en 1291, afin de réduire les risques d'incendie dans la ville.  
+Réputée mondialement pour son artisanat du verre, [[Murano]] a accueilli les ateliers de verrerie les plus en vue de la région depuis leur transfert de [[Venise]] en 1291, afin de réduire les risques d'incendie dans la ville.  
 
-Fait étonnant, [[Géographie/Murano]] a détenu pendant plusieurs siècles le monopole de la production des miroirs de haute qualité en Europe, ce qui a contribué à considérablement enrichir l'île et sa population.  
+Fait étonnant, [[Murano]] a détenu pendant plusieurs siècles le monopole de la production des miroirs de haute qualité en Europe, ce qui a contribué à considérablement enrichir l'île et sa population.  
 
 Aujourd'hui, bien que l'île demeure un haut lieu d'artisanat, elle attire également de nombreux visiteurs désireux de découvrir les secrets de son patrimoine verrier unique en son genre.

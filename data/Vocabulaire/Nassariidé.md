@@ -22,7 +22,7 @@ indice_6 :
 
 Quel est le nom de la famille de [[gastéropodes]] dont les espèces sont aussi connues sous le nom de [[Nasses]] ?
 
-À quelle famille de [[mollusques]] appartient le genre de coquillage utilisé par les [[marins]] comme appât en raison de leur odeur particulière ?
+À quelle famille de [[mollusques]] appartient le genre de coquillage utilisé par les marins comme appât en raison de leur odeur particulière ?
 ###### Description
 
 Les [[Nassariidé]], ou Nassaridés, sont une famille de mollusques gastéropodes marins qui appartiennent à l'ordre des [[Neogastropoda]]. 

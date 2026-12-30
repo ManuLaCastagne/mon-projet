@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle plante, connue pour ses propriétés anti-inflammatoires et son utilisation en [[aromathérapie]], est souvent appelée "thé des bois" ?
+Quelle plante, connue pour ses propriétés anti-inflammatoires et son utilisation en aromathérapie, est souvent appelée "thé des bois" ?
 
 Quel sous-arbrisseau d'Amérique du Nord fournit une huile essentielle riche en salicylate de méthyle, proche de l'aspirine ?
 

@@ -31,7 +31,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel type de structure architecturale, caractérisée par un assemblage de [[Bois]] et de [[torchis]], était couramment utilisée dans les constructions médiévales en [[Europe]] de l'Ouest dès le [[XIIe siècle]] ?
+Quel type de structure architecturale, caractérisée par un assemblage de [[Bois]] et de torchis, était couramment utilisée dans les constructions médiévales en [[Europe]] de l'Ouest dès le [[XIIe siècle]] ?
 
 Quelle technique de construction, consistant en une ossature de bois apparente, était populaire dans les maisons de la [[Renaissance]] française et visible dans des villes comme [[Rouen]] et [[Strasbourg]] ?
 

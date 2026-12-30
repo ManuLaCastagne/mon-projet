@@ -32,7 +32,7 @@ culture_g_justification: "Championne française de handball reconnue dans son sp
 
 Quelle joueuse de [[handball]] française a été élue meilleure gardienne de l'année 2001 après sa performance exceptionnelle à la victoire des Bleues au Championnat du monde ?
 
-Quelle célèbre gardienne de but a remporté le titre de [[meilleure joueuse]] lors des [[Championnats du monde]] de handball de 2003 ?
+Quelle célèbre gardienne de but a remporté le titre de meilleure joueuse lors des [[Championnats du monde]] de handball de 2003 ?
 
 Qui a été désignée meilleure joueuse de [[Champions League]] en 2005-2006 pour sa performance avec le club danois [[Viborg HK]] ?
 

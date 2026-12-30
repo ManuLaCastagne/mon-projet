@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 Quel apôtre, frère de [[Pierre]], a été crucifié sur une croix en forme de X selon la tradition chrétienne en [[60 après Jésus-Christ]] ? <!-- score: 3 -->
 
-Quel saint, honoré le [[30 novembre]] chaque année, est le patron de [[l'Écosse]] et des [[pêcheurs]] ?
+Quel saint, honoré le [[30 novembre]] chaque année, est le patron de l'[[Écosse]] et des pêcheurs ?
 
 Quelle figure religieuse, disciple de [[Jean le Baptiste]], est le premier apôtre à suivre [[Jésus]] selon l'[[Évangile de Jean]] ?
 

@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quel est l'accessoire vestimentaire traditionnel [[occitan]] qui se porte autour de la taille en guise de ceinture ?
+Quel est l'accessoire vestimentaire traditionnel occitan qui se porte autour de la taille en guise de ceinture ?
 
-Quel objet textile est utilisé dans certains costumes régionaux pour maintenir l'habit ou apporter une touche décorative, typique de la [[culture occitane]] ?
+Quel objet textile est utilisé dans certains costumes régionaux pour maintenir l'habit ou apporter une touche décorative, typique de la culture occitane ?
 
-Quel élément du costume traditionnel est figuré par une large bande de tissu souvent ornée de motifs et lié à la [[mode traditionnelle pyrénéenne]] ?
+Quel élément du costume traditionnel est figuré par une large bande de tissu souvent ornée de motifs et lié à la mode traditionnelle pyrénéenne ?
 
 ###### Description
 

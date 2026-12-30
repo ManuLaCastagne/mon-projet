@@ -22,10 +22,10 @@ indice_6 :
 
 Quel terme qualifie les maladies causées par des micro-organismes, souvent trouvées dans les ouvrages médicaux anciens de [[Louis Pasteur]] ?
 
-Comment appelle-t-on des processus de fermentation au cœur des recherches en [[biochimie]] et en microbiologie ?
+Comment appelle-t-on des processus de fermentation au cœur des recherches en biochimie et en microbiologie ?
 
 Quel adjectif, utilisé en médecine avant le XXe siècle, décrit les maladies dites infectieuses qui se propagent à travers des agents pathogènes ?
 
 ###### Description
 
-Le terme "zymotique" fait référence aux processus ou aux maladies qui sont causés par une fermentation d'origine microbienne. Ce mot trouve ses racines dans l'idée que certaines maladies, à l'image de la [[fermentation]], étaient engendrées par des micro-organismes, comme l'a suggéré l'illustre scientifique [[Louis Pasteur]] dans ses travaux sur les germes. Avant les grandes avancées de la microbiologie, le concept de maladies zymotiques était couramment utilisé pour décrire des épidémies telles que le choléra ou la typhoïde. Ainsi, au XIXe siècle, les médecins tentaient d'expliquer ces affections en se référant à la théorie zymotique, avant que les découvertes sur la vaccination et les agents pathogènes ne viennent transformer la compréhension médicale des maladies infectieuses.
+Le terme "zymotique" fait référence aux processus ou aux maladies qui sont causés par une fermentation d'origine microbienne. Ce mot trouve ses racines dans l'idée que certaines maladies, à l'image de la fermentation, étaient engendrées par des micro-organismes, comme l'a suggéré l'illustre scientifique [[Louis Pasteur]] dans ses travaux sur les germes. Avant les grandes avancées de la microbiologie, le concept de maladies zymotiques était couramment utilisé pour décrire des épidémies telles que le choléra ou la typhoïde. Ainsi, au XIXe siècle, les médecins tentaient d'expliquer ces affections en se référant à la théorie zymotique, avant que les découvertes sur la vaccination et les agents pathogènes ne viennent transformer la compréhension médicale des maladies infectieuses.

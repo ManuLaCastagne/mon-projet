@@ -37,7 +37,7 @@ revue_claude: 2026-12-14
 
 Quel film réalisé par [[Akira Kurosawa]] en 1954 a eu une influence majeure sur le cinéma, inspirant des remakes tels que [[Les Sept Mercenaires]] ?
 
-Dans quel film des guerriers, dont un [[rōnin]], sont-ils recrutés à l'époque Sengoku pour protéger un village des bandits ?
+Dans quel film des guerriers, dont un rōnin, sont-ils recrutés à l'époque Sengoku pour protéger un village des bandits ?
 
 Quel film d'[[Akira Kurosawa]], qui compte parmi les films favoris de [[George Lucas]], se déroule en 1586, à l'époque Sengoku ?
 

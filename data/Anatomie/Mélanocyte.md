@@ -5,5 +5,5 @@ culture_g_justification: "Cellule utile pour comprendre la pigmentation et le vi
 
 ###### Questions 
 
-Chez l'être humain, quelle cellule, localisée dans le follicule pileux, [[sécrète la mélanine]] qui détermine la couleur des cheveux?
+Chez l'être humain, quelle cellule, localisée dans le follicule pileux, sécrète la mélanine qui détermine la couleur des cheveux?
 

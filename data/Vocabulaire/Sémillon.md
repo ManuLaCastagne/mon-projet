@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel cépage est principalement cultivé dans les régions viticoles de [[Bordeaux]] et utilisé dans les [[vins liquoreux]] comme ceux de [[Sauternes]] ? <!-- score: 4 -->
+Quel cépage est principalement cultivé dans les régions viticoles de [[Bordeaux]] et utilisé dans les vins liquoreux comme ceux de [[Sauternes]] ? <!-- score: 4 -->
 ###### Description
 
 Le [[Sémillon]] est un cépage blanc réputé, originaire de la région de [[Bordeaux]] en [[France]], et est souvent utilisé dans la production de vins liquoreux prestigieux comme le [[Sauternes]]. 

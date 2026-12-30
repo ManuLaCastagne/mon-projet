@@ -21,11 +21,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le résidu fibreux qui reste après l'extraction du jus de [[canne à sucre]] lors de la production de [[sucre]] et qui est souvent utilisé comme combustible ?
+Quel est le résidu fibreux qui reste après l'extraction du jus de [[canne à sucre]] lors de la production de sucre et qui est souvent utilisé comme combustible ?
 
-Quel matériau renouvelable est fréquemment valorisé pour produire de l'énergie thermique ou électrique, notamment dans les usines de [[production de sucre]] à partir de [[canne à sucre]] ?
+Quel matériau renouvelable est fréquemment valorisé pour produire de l'énergie thermique ou électrique, notamment dans les usines de production de sucre à partir de [[canne à sucre]] ?
 
-Quel sous-produit de l'industrie sucrière peut être utilisé pour la production de papier et comme matériau de base pour fabriquer des [[bioplastiques]] ?
+Quel sous-produit de l'industrie sucrière peut être utilisé pour la production de papier et comme matériau de base pour fabriquer des bioplastiques ?
 
 ###### Description
 

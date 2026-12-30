@@ -41,7 +41,7 @@ Quelle ville du [[Berry]] accueille chaque printemps depuis [[1977]] un grand fe
 
 ###### Description
 
-[[Bourges]], située au cœur de [[la France]], est la préfecture du département du [[Cher]] et est connue pour son riche patrimoine historique et architectural. 
+[[Bourges]], située au cœur de la [[France]], est la préfecture du département du [[Cher]] et est connue pour son riche patrimoine historique et architectural. 
 
 La ville est célèbre pour sa majestueuse [[Cathédrale Saint-Étienne]], classée au patrimoine mondial de l'[[UNESCO]] depuis 1992, et est un exemple remarquable de l'art gothique avec ses magnifiques vitraux datant du XIIIe siècle. 
 

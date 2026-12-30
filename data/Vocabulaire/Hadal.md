@@ -23,7 +23,7 @@ indice_6 :
 
 Quel est le nom de la zone océanique qui s'étend au-delà de 6 000 mètres de profondeur et tire son nom du dieu grec des Enfers, [[Hadès]] ?
 
-Dans quelle zone des [[fonds marins]] peut-on trouver des créatures adaptées à une pression écrasante et à une obscurité totale ?
+Dans quelle zone des fonds marins peut-on trouver des créatures adaptées à une pression écrasante et à une obscurité totale ?
 
 Comment s'appelle la région la plus profonde de l'océan, qui abrite des fosses telles que la fameuse [[fosse des Mariannes]] ? <!-- score: 4 -->
 

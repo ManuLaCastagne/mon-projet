@@ -32,11 +32,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel scientifique mondialement connu a écrit le bestseller [[Une brève histoire du temps]], publié en [[1988]], qui explore les concepts de l'[[espace-temps]] et des [[trous noirs]] ?
+Quel scientifique mondialement connu a écrit le bestseller [[Une brève histoire du temps]], publié en [[1988]], qui explore les concepts de l'espace-temps et des trous noirs ?
 
 Quel physicien, atteint de la maladie de [[Charcot]] depuis [[1963]], a défié les attentes médicales en vivant jusqu'à l'âge de 76 ans et a inspiré le film [[Une merveilleuse histoire du temps]] sorti en [[2014]] ?
 
-Quel cosmologiste a succédé à [[Isaac Newton]] en tant que [[professeur lucasien de mathématiques]] à l'[[Université de Cambridge]] de [[1979]] à [[2009]] ?
+Quel cosmologiste a succédé à [[Isaac Newton]] en tant que professeur lucasien de mathématiques à l'[[Université de Cambridge]] de [[1979]] à [[2009]] ?
 
 ###### Description
 

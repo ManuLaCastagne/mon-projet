@@ -42,7 +42,7 @@ Quel candidat gaulliste à l'élection présidentielle de 1974 fut éliminé au 
 
 [[Jacques Chaban-Delmas]], né en [[1915]] à [[Paris]] et décédé en [[2000]], est une figure emblématique de la politique française, notamment connu pour avoir été [[Premier ministre]] sous la présidence de [[Georges Pompidou]] de [[1969]] à [[1972]]. 
 
-Sa carrière est marquée par sa longévité exceptionnelle en tant que [[maire]] de [[Bordeaux]], poste qu'il a occupé sans discontinuer de [[1947]] à [[1995]], ce qui en fait l'un des mandats les plus longs pour un maire d'une grande ville en France. 
+Sa carrière est marquée par sa longévité exceptionnelle en tant que maire de [[Bordeaux]], poste qu'il a occupé sans discontinuer de [[1947]] à [[1995]], ce qui en fait l'un des mandats les plus longs pour un maire d'une grande ville en France. 
 
 Fait surprenant, avant de se lancer pleinement en politique, il a eu une carrière remarquable en tant que joueur et président de la [[Fédération française de rugby à XV]], ce qui montre la diversité de ses intérêts et talents. 
 

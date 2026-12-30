@@ -29,7 +29,7 @@ revue_claude: 2026-12-09
 
 À quel groupe britannique de hard rock, dont le chanteur est [[Ozzy Osbourne]], doit-on l'album « Paranoid » en 1970 ?
 
-Quel groupe de [[Birmingham]], pionnier du [[heavy metal]], sort son premier album éponyme en 1970 ?
+Quel groupe de [[Birmingham]], pionnier du heavy metal, sort son premier album éponyme en 1970 ?
 
 Quel groupe créé en 1968 à [[Birmingham]], en [[Angleterre]], a influencé des générations de musiciens avec des titres tels que "Paranoid" et "[[Iron Man]]" ? <!-- score: 4 -->
 

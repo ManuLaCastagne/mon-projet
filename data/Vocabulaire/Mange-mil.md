@@ -29,4 +29,4 @@ Cet oiseau grégaire vit en groupes, formant parfois des colonies importantes da
 
 Le régime alimentaire du mange-mil se compose principalement de graines de céréales telles que le millet, le sorgho ou le riz. Il peut également consommer des insectes et des fruits selon la disponibilité des ressources.
 
-Mange-mille (parfois orthographié mange-mil) est aussi une expression populaire qui désigne, dans la zone franc de l'Afrique, un gendarme ou un policier corrompu cherchant n'importe quel prétexte pour verbaliser une voiture afin de monnayer son indulgence. Le [[bakchich]] attendu, habituellement mille francs CFA, est à l'origine de l'expression.
+Mange-mille (parfois orthographié mange-mil) est aussi une expression populaire qui désigne, dans la zone franc de l'Afrique, un gendarme ou un policier corrompu cherchant n'importe quel prétexte pour verbaliser une voiture afin de monnayer son indulgence. Le bakchich attendu, habituellement mille francs CFA, est à l'origine de l'expression.

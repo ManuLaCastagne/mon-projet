@@ -26,8 +26,8 @@ Comment appelle-t-on la plante que l'on retrouve fréquemment dans les jardins d
 
 Le "Pied-de-lion", aussi connu sous le nom d’"[[Alchémille]]", est une plante vivace appartenant à la famille des [[Rosacées]]. 
 
-Très apprécié pour ses vertus médicinales, le "Pied-de-lion" est utilisé en [[phytothérapie]] pour ses propriétés astringentes et anti-inflammatoires. 
+Très apprécié pour ses vertus médicinales, le "Pied-de-lion" est utilisé en phytothérapie pour ses propriétés astringentes et anti-inflammatoires. 
 
 Les alchimistes médiévaux, tels que [[Paracelse]], étaient fascinés par les gouttes d’eau capturées par les feuilles de cette plante, qu’ils considéraient comme des larmes célestes ou de la rosée du matin. 
 
-En [[Angleterre]], ce végétal est souvent trouvé dans les jardins en raison de son feuillage décoratif et est régulièrement mentionné dans les ouvrages de [[jardinage]] de la période victorienne.
+En [[Angleterre]], ce végétal est souvent trouvé dans les jardins en raison de son feuillage décoratif et est régulièrement mentionné dans les ouvrages de jardinage de la période victorienne.

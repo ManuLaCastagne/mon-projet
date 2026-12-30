@@ -35,7 +35,7 @@ revue_claude: 2026-12-19
 
 Quelle œuvre musicale a été composée par [[Igor Stravinsky]] et créée en 1910 à l'[[Opéra de Paris]] pour les [[Ballets russes]] de [[Sergueï Diaghilev]] ?
 
-Quel ballet a propulsé [[Igor Stravinsky]] sur le devant de la scène internationale et a introduit des éléments d'harmonies modernes et de rythmes complexes lorsqu'il a été joué pour la première fois en [[juin 1910]] ?
+Quel ballet a propulsé [[Igor Stravinsky]] sur le devant de la scène internationale et a introduit des éléments d'harmonies modernes et de rythmes complexes lorsqu'il a été joué pour la première fois en juin [[1910]] ?
 
 Quelle œuvre, reposant sur un conte folklorique russe, a contribué à la reconnaissance internationale du compositeur [[Igor Stravinsky]] et est célèbre pour son orchestration innovante et son impact sur la musique du XXe siècle depuis sa première représentation en 1910 ?
 

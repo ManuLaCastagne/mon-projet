@@ -33,7 +33,7 @@ revue_claude: 2026-12-15
 
 Quel film réalisé par [[Henri-Georges Clouzot]] en 1953 a remporté à la fois la [[Palme d'or]] au [[Festival de Cannes]] et l'[[Ours d'or]] au [[Festival de Berlin]] la même année ?
 
-Dans quel film de 1953 quatre chauffeurs convoient-ils de la [[nitroglycérine]] en camion pour éteindre l'incendie d'un puits de pétrole ?
+Dans quel film de 1953 quatre chauffeurs convoient-ils de la nitroglycérine en camion pour éteindre l'incendie d'un puits de pétrole ?
 
 Quel film populaire basé sur un roman de [[Georges Arnaud]] met en vedette les acteurs [[Yves Montand]] et [[Charles Vanel]] dans des rôles principaux ?
 

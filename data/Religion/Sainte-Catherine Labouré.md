@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-À quelle sainte de [[l'Église catholique]] la [[Vierge Marie]] est-elle apparue à [[Rue du Bac]] en [[1830]], demandant la création de la [[Médaille Miraculeuse]] ?
+À quelle sainte de l'[[Église catholique]] la [[Vierge Marie]] est-elle apparue à [[Rue du Bac]] en [[1830]], demandant la création de la [[Médaille Miraculeuse]] ?
 
 Quelle religieuse de la [[Congrégation des Filles de la Charité]] a eu des visions mariales en [[1830]] qui ont conduit à la diffusion d'une médaille célèbre ?
 ###### Description

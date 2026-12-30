@@ -26,7 +26,7 @@ indice_6 :
 
 Quelle expression de la région de [[Touraine]] peut signifier "au revoir" ou "prends soin de toi" ? <!-- score: 4 -->
   
-Quel mot d'origine [[angevine]] est souvent utilisé en guise de salutation ou pour dire au revoir ? <!-- score: 4 -->
+Quel mot d'origine angevine est souvent utilisé en guise de salutation ou pour dire au revoir ? <!-- score: 4 -->
   
 Quel terme est employé par les habitants de la [[Loire-Atlantique]] pour ponctuer une conversation, semblable à "à bientôt" ?
 

@@ -34,7 +34,7 @@ revue_claude: 2026-12-05
 
 ###### Questions
 
-Dans quel [[musée parisien]] peut-on découvrir des objets et documents relatant l'histoire de [[Paris]] du [[Moyen Âge]] à nos jours, fondé en 1880 ?  
+Dans quel musée parisien peut-on découvrir des objets et documents relatant l'histoire de [[Paris]] du [[Moyen Âge]] à nos jours, fondé en 1880 ?  
 
 Quel musée du Marais réunit l'hôtel Le Peletier de Saint-Fargeau et un hôtel voisin, reliés par une galerie ?
 

@@ -29,9 +29,9 @@ revue_claude: 2026-12-30
 
 ###### Questions
 
-Quel type de [[nuage]] composé de couches uniformes a été nommé en 1802 par le météorologue [[Luke Howard]] ?
+Quel type de nuage composé de couches uniformes a été nommé en 1802 par le météorologue [[Luke Howard]] ?
 
-Quel est le terme utilisé pour décrire les formations nuageuses caractérisées par des nappes ou des couches grises qui peuvent provoquer des [[précipitations]] légères et a été intégré dans la classification nuageuse en [[1803]] ?
+Quel est le terme utilisé pour décrire les formations nuageuses caractérisées par des nappes ou des couches grises qui peuvent provoquer des précipitations légères et a été intégré dans la classification nuageuse en [[1803]] ?
 
 Quel niveau de l'atmosphère est généralement associé aux nuages se formant en couches, souvent à une altitude inférieure à 2 000 mètres, selon les classifications établies au début du [[19ème siècle]] ?
 

@@ -34,7 +34,7 @@ revue_claude: 2026-12-12
 
 ###### Questions
 
-Quel footballeur néerlandais incarne à l'[[Ajax Amsterdam]] le « [[football total]] », style mis en place par l'entraîneur [[Rinus Michels]] ?
+Quel footballeur néerlandais incarne à l'[[Ajax Amsterdam]] le « football total », style mis en place par l'entraîneur [[Rinus Michels]] ?
 
 Quel entraîneur remporte en 1992 la Coupe des clubs champions européens avec la « [[Dream Team]] » du [[FC Barcelone]] ?
 

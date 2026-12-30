@@ -28,7 +28,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Dans quelle période historique débute l'usage répandu du [[Fer]] comme métal principal, remplaçant progressivement le [[bronze]] autour de [[-1200]] avant notre ère dans une grande partie de l'[[Europe]] et de l'[[Asie]]? 
+Dans quelle période historique débute l'usage répandu du [[Fer]] comme métal principal, remplaçant progressivement le bronze autour de [[-1200]] avant notre ère dans une grande partie de l'[[Europe]] et de l'[[Asie]]? 
 
 Quel terme historique désigne la période suivant immédiatement l'[[Âge du Bronze]] et précédent l'antiquité classique, et qui s'étend approximativement de [[-1200]] à [[-600]] avant notre ère en [[Grèce]]? 
 

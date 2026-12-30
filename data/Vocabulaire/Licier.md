@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel est le métier traditionnel qui consiste à fabriquer des tapisseries sur des métiers à tisser manuels, souvent associé aux ateliers de [[Gobelins]] et [[Aubusson]] ? <!-- score: 2 -->
 
-Comment appelle-t-on l'artisan spécialisé dans la confection de tapisseries qui doit interpréter un dessin préparatoire appelé [[carton]] ?  
+Comment appelle-t-on l'artisan spécialisé dans la confection de tapisseries qui doit interpréter un dessin préparatoire appelé carton ?  
 
 ###### Description
 

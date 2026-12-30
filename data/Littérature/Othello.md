@@ -38,10 +38,10 @@ Dans quelle pièce de Shakespeare [[Iago]] fait-il croire au héros qu'il a vu l
 
 ###### Description
 
-La tragédie [[Littérature/Othello]], écrite par [[William Shakespeare]], a été présentée pour la première fois en 1604, et elle s’est rapidement imposée comme un chef-d'œuvre de la littérature anglaise.  
+La tragédie [[Othello]], écrite par [[William Shakespeare]], a été présentée pour la première fois en 1604, et elle s’est rapidement imposée comme un chef-d'œuvre de la littérature anglaise.  
 
-Cette œuvre explore les thèmes de la jalousie, de la trahison et du racisme à travers l'histoire d'[[Littérature/Othello]], un général maure de l'armée vénitienne, manipulé par le perfide [[Iago]].  
+Cette œuvre explore les thèmes de la jalousie, de la trahison et du racisme à travers l'histoire d'[[Othello]], un général maure de l'armée vénitienne, manipulé par le perfide [[Iago]].  
 
-Un fait étonnant concernant [[Littérature/Othello]] est qu'elle a été une des rares pièces de [[Shakespeare]] à être basée sur un personnage historique, l’histoire serait inspirée par un récit de [[Giraldi Cinthio]] écrit en 1565 dans ses "Hecatommithi".  
+Un fait étonnant concernant [[Othello]] est qu'elle a été une des rares pièces de [[Shakespeare]] à être basée sur un personnage historique, l’histoire serait inspirée par un récit de [[Giraldi Cinthio]] écrit en 1565 dans ses "Hecatommithi".  
 
-Le personnage d'[[Littérature/Othello]] a été joué pour la première fois par un acteur noir sur scène par [[Ira Aldridge]] en 1833, à une époque où cela était extrêmement rare, ce qui marque un tournant dans la représentation théâtrale.
+Le personnage d'[[Othello]] a été joué pour la première fois par un acteur noir sur scène par [[Ira Aldridge]] en 1833, à une époque où cela était extrêmement rare, ce qui marque un tournant dans la représentation théâtrale.

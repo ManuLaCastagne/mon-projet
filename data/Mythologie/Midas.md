@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel personnage de [[la mythologie grecque]] a reçu le pouvoir de transformer tout ce qu'il touchait en or, un don accordé par le dieu [[Dionysos]] à sa demande ? 
+Quel personnage de la mythologie grecque a reçu le pouvoir de transformer tout ce qu'il touchait en or, un don accordé par le dieu [[Dionysos]] à sa demande ? 
 
 Quel roi légendaire de [[Phrygie]] est célèbre pour sa capacité à changer tout en or, une aptitude qui, selon la légende, lui causera finalement des problèmes alimentaires tragiques ? 
 

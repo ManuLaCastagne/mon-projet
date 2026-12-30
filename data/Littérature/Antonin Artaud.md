@@ -49,6 +49,6 @@ Quel poète fonde avec [[Roger Vitrac]] le [[Théâtre Alfred-Jarry]] ?
 
 Il a été interné pendant près de neuf ans dans divers asiles psychiatriques, une période qui a profondément influencé son œuvre et sa vision radicale du théâtre, principalement développée dans son livre influent "Le Théâtre et son Double" publié en 1938. 
 
-Fait étonnant, [[Antonin Artaud]] a été un pionnier dans l'application de l'usage thérapeutique de la psychanalyse et des traitements au [[lithium]] dès les années 1940, alors que cette molécule n'a été largement reconnue et utilisée en psychiatrie que bien plus tard. 
+Fait étonnant, [[Antonin Artaud]] a été un pionnier dans l'application de l'usage thérapeutique de la psychanalyse et des traitements au lithium dès les années 1940, alors que cette molécule n'a été largement reconnue et utilisée en psychiatrie que bien plus tard. 
 
 Ayant côtoyé des figures artistiques marquantes de son époque, il a laissé une empreinte indélébile sur le mouvement surréaliste, avant de s'en détacher en 1927 après une querelle avec [[André Breton]], renforçant ainsi sa posture de visionnaire solitaire.

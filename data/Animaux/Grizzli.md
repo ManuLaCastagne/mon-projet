@@ -25,13 +25,13 @@ revue_claude: 2026-12-12
 
 Quel ours, sous sa forme californienne aujourd'hui éteinte, figure sur le drapeau de la Californie ?
 
-Quel grand mammifère carnivore, dont le nom scientifique est [[Ursus arctos horribilis]], est souvent associé aux régions sauvages de [[l'Alaska]] et du [[Canada]] ?
+Quel grand mammifère carnivore, dont le nom scientifique est [[Ursus arctos horribilis]], est souvent associé aux régions sauvages de l'[[Alaska]] et du [[Canada]] ?
 
 Quelle sous-espèce nord-américaine de l'ours brun se distingue de l'ours noir par une bosse musculaire sur les épaules et de longues griffes incurvées ?
 
 ###### Description
 
-Les [[Grizzli]], connus scientifiquement sous le nom d'[[Ursus arctos horribilis]], sont une sous-espèce emblématique des [[ours bruns]] vivant principalement en [[Amérique du Nord]]. 
+Les [[Grizzli]], connus scientifiquement sous le nom d'[[Ursus arctos horribilis]], sont une sous-espèce emblématique des ours bruns vivant principalement en [[Amérique du Nord]]. 
 
 Ils possèdent une bosse caractéristique sur le dos, qui est en réalité un amas musculaire leur fournissant une force immense pour creuser et se déplacer. 
 

@@ -36,7 +36,7 @@ revue_claude: 2026-12-06
 
 Quel Premier ministre du Canada, élu en 2015, est le fils d'un autre Premier ministre canadien ?
 
-Quel leader politique a initié la légalisation du [[cannabis]] au [[Canada]] en [[2018]] ?
+Quel leader politique a initié la légalisation du cannabis au [[Canada]] en [[2018]] ?
 
 Qui a présenté les excuses historiques du [[Canada]] pour la discrimination envers les [[Canadiens LGBT]] en [[2017]] ?
 

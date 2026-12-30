@@ -39,7 +39,7 @@ revue_claude: 2026-12-20
 
 Quel écrivain franco-sénégalais a été élu à l'[[Académie française]] en 1983, devenant ainsi le [[premier Africain]] à y siéger ? 
 
-Quel poète, président de la république du Sénégal de 1960 à 1980, a approfondi le concept de [[négritude]] ?
+Quel poète, président de la république du Sénégal de 1960 à 1980, a approfondi le concept de négritude ?
 
 Quel poète né en 1906 à [[Joal]] a publié le recueil ''Chants d'ombre'' en 1945 ?
 

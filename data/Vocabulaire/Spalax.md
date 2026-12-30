@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel est le nom du rongeur fouisseur de la famille des [[spalacidés]], principalement trouvé dans les steppes d'[[Europe de l'Est]] et du [[Moyen-Orient]] ?
 
-Quel animal, souvent appelé "[[rat-taupe]] de [[l'Europe de l'Est]]", est connu pour son mode de vie souterrain et son absence presque totale de vision ?
+Quel animal, souvent appelé "[[rat-taupe]] de l'[[Europe de l'Est]]", est connu pour son mode de vie souterrain et son absence presque totale de vision ?
 
 ###### Description
 

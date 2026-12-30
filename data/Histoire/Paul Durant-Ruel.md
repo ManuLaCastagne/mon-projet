@@ -28,7 +28,7 @@ revue_claude: 2026-12-12
 
 ###### Questions
 
-Quel marchand d'art, réfugié à Londres pendant la [[guerre franco-allemande de 1870]], y fait la connaissance de [[Claude Monet|Monet]] par l'intermédiaire de [[Charles-François Daubigny|Daubigny]] ?
+Quel marchand d'art, réfugié à Londres pendant la guerre franco-allemande de 1870, y fait la connaissance de [[Claude Monet|Monet]] par l'intermédiaire de [[Charles-François Daubigny|Daubigny]] ?
 
 Quel marchand d'art présente en avril 1886 à New York une exposition de 300 toiles, en grande partie impressionnistes ?
 

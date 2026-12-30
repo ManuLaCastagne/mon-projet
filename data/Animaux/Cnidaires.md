@@ -23,11 +23,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel groupe animal inclut les [[méduses]], les [[coraux]] et les [[anémones de mer]] ?
+Quel groupe animal inclut les méduses, les coraux et les anémones de mer ?
 
 ###### Description
 
-Les cnidaires, appartenant au phylum des [[Cnidaria]], sont un groupe fascinant d'animaux aquatiques comprenant environ 11 000 espèces, parmi lesquelles les [[méduses]], [[coraux]] et [[anémones de mer]]. 
+Les cnidaires, appartenant au phylum des [[Cnidaria]], sont un groupe fascinant d'animaux aquatiques comprenant environ 11 000 espèces, parmi lesquelles les méduses, coraux et anémones de mer. 
 
 Dotés de cellules spécialisées appelées cnidocytes, ils peuvent délivrer des piqûres parfois douloureuses, une caractéristique de défense et de chasse ancestrale découverte scientifiquement au début du XIXe siècle. 
 

@@ -23,9 +23,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel petit crustacé, essentiel à la chaîne alimentaire marine, est consommé en grande quantité par les [[baleines bleues]] ?
+Quel petit crustacé, essentiel à la chaîne alimentaire marine, est consommé en grande quantité par les baleines bleues ?
 
-Quelle créature marine est récoltée dans le monde principalement pour ses bienfaits en [[acides gras oméga-3]] ?
+Quelle créature marine est récoltée dans le monde principalement pour ses bienfaits en acides gras oméga-3 ?
 
 ###### Description
 
@@ -33,6 +33,6 @@ Le [[krill]], un petit crustacé marin, est scientifiquement connu sous le nom d
 
 Ces animaux se rencontrent principalement dans les eaux froides de l'[[océan Austral]], où ils jouent un rôle clé dans l'écosystème en servant de nourriture pour de nombreuses espèces, comme les baleines et les phoques.
 
-Devenu un symbole de la chaîne alimentaire marine, le krill est également pêché pour ses nutriments précieux, notamment ses huiles riches en [[oméga-3]].
+Devenu un symbole de la chaîne alimentaire marine, le krill est également pêché pour ses nutriments précieux, notamment ses huiles riches en oméga-3.
 
 Fait étonnant : en 2019, la NASA a étudié le séquençage de l'ADN du krill à bord de la Station spatiale internationale, explorant ses capacités de résistance en milieux extrêmes.

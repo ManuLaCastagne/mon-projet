@@ -38,6 +38,6 @@ Le [[Styx]] est l'un des fleuves mythiques des Enfers dans la [[mythologie grecq
 
 Il est souvent décrit comme un fleuve infernal noir et glacé, traversé par le passeur [[Charon]], qui mène les âmes au royaume d'[[Hadès]].
 
-Un fait étonnant est que la déesse [[Styx]], personnification du fleuve, avait un rôle majeur lors de la [[Titanomachie]], la guerre entre les [[dieux olympiens]] et les [[Titans]]; elle fut la première à rejoindre le camp des Olympiens, ce qui lui valut une place privilégiée dans leur panthéon.
+Un fait étonnant est que la déesse [[Styx]], personnification du fleuve, avait un rôle majeur lors de la [[Titanomachie]], la guerre entre les dieux olympiens et les [[Titans]]; elle fut la première à rejoindre le camp des Olympiens, ce qui lui valut une place privilégiée dans leur panthéon.
 
 Ce fleuve a également laissé son nom à un petit satellite de [[Pluton]], nommé [[Styx]] par l'astronome [[Mark Showalter]] en 2012, un fait pouvant surprendre ceux qui associent essentiellement Styx à la mythologie.

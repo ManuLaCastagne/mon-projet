@@ -43,6 +43,6 @@ Selon la tradition, de quelle commune du [[Calvados]] viendrait le nom de famill
 
 Elle est célèbre pour sa production de produits laitiers, notamment le beurre et la crème d'Isigny, qui ont obtenu une Appellation d'Origine Contrôlée (AOC) en 1986. 
 
-Fait étonnant, [[Isigny-sur-Mer]] a été le lieu de départ du célèbre [[drapeau américain]], dont les étoiles et rayures sont inspirées des armoiries de la famille de [[Hébert]], originaire de la région. 
+Fait étonnant, [[Isigny-sur-Mer]] a été le lieu de départ du célèbre drapeau américain, dont les étoiles et rayures sont inspirées des armoiries de la famille de [[Hébert]], originaire de la région. 
 
 En 1957, Isigny fusionne avec la commune voisine de [[Neuilly-la-Forêt]], élargissant ainsi son territoire et son patrimoine culturel.

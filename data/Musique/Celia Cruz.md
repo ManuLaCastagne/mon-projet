@@ -44,7 +44,7 @@ Qui a commencé sa carrière musicale au sein du groupe [[La Sonora Matancera]] 
 
 ###### Description
 
-[[Celia Cruz]], surnommée "La Reina de la Salsa", est née à [[La Havane]], à [[Géographie/Cuba]], en 1925. 
+[[Celia Cruz]], surnommée "La Reina de la Salsa", est née à [[La Havane]], à [[Cuba]], en 1925. 
 
 Elle a enregistré plus de 70 albums au cours de sa carrière, remportant ainsi de nombreux Grammy Awards et Latin Grammy Awards. 
 

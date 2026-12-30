@@ -33,7 +33,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel célèbre gangster américain, connu pour ses activités dans le [[crime organisé]] durant la prohibition, a été arrêté et emprisonné en [[1931]] pour fraude fiscale ?
+Quel célèbre gangster américain, connu pour ses activités dans le crime organisé durant la prohibition, a été arrêté et emprisonné en [[1931]] pour fraude fiscale ?
 
 Quel gangster de [[Chicago]] voit ses activités ciblées par le gouvernement fédéral après le massacre de la [[Massacre de la Saint-Valentin (Chicago)|Saint-Valentin]], en 1929, qui vise ses principaux rivaux ?
 

@@ -43,4 +43,4 @@ Construit principalement entre 1335 et 1364, sous les pontificats de [[Benoît X
 
 Un fait étonnant à son sujet est que la chapelle du [[Grand Tinel]] était assez vaste pour accueillir des banquets pour plus de 600 invités, ce qui en faisait l'une des plus grandes salles de réception de son temps.
 
-Depuis 1995, il est inscrit au [[patrimoine mondial]] de l'[[UNESCO]], ce qui en fait un site à la fois historique et touristique majeur pour les visiteurs du monde entier.
+Depuis 1995, il est inscrit au patrimoine mondial de l'[[UNESCO]], ce qui en fait un site à la fois historique et touristique majeur pour les visiteurs du monde entier.

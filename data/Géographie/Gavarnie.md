@@ -44,6 +44,6 @@ Le cirque de [[Gavarnie]], situé dans le [[Parc national des Pyrénées]] en Fr
 
 À la frontière entre la France et l'[[Espagne]], il fait partie des [[Pyrénées]], une chaîne montagneuse connue pour ses panoramas spectaculaires, et a été classé au patrimoine mondial de l'UNESCO en 1997 en tant que paysage naturel et culturel des Pyrénées-Mont Perdu. 
 
-Un fait étonnant est que la célèbre [[Grande Cascade de Gavarnie]], qui descend de sa paroi rocheuse quasiment à la verticale, est la plus haute chute d'eau en [[métropole française]] avec une hauteur vertigineuse d'environ 422 mètres. 
+Un fait étonnant est que la célèbre [[Grande Cascade de Gavarnie]], qui descend de sa paroi rocheuse quasiment à la verticale, est la plus haute chute d'eau en métropole française avec une hauteur vertigineuse d'environ 422 mètres. 
 
 Anecdote peu connue, le poète romantique [[Victor Hugo]] a immortalisé cet endroit en le décrivant comme une "colosseum de la nature" dans ses écrits, marquant ainsi Gavarnie d'une empreinte littéraire indélébile.

@@ -29,7 +29,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel personnage de la [[mythologie allemande]], souvent associé à une légendaire sirène, est lié à un rocher surplombant le [[Rhin]] près de [[Sankt Goarshausen]] ? <!-- score: 4 -->
+Quel personnage de la mythologie allemande, souvent associé à une légendaire sirène, est lié à un rocher surplombant le [[Rhin]] près de [[Sankt Goarshausen]] ? <!-- score: 4 -->
 
 Quel nom est donné à la femme envoûtante de la légende, popularisée par le poème de [[Heinrich Heine]] en 1824, et qui est souvent représentée peignant ses cheveux dorés et chantant pour séduire les marins ?
 

@@ -30,7 +30,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quel département [[français]] est le titre d'une célèbre chanson de [[Michel Delpech]] sortie en 1977 ?
+Quel département français est le titre d'une célèbre chanson de [[Michel Delpech]] sortie en 1977 ?
 
 ###### Description
 

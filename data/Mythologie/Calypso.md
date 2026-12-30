@@ -36,7 +36,7 @@ Quel personnage de la [[mythologie grecque]] a tenté de rendre [[Ulysse]] immor
 
 [[Calypso]] est une nymphe de la [[mythologie grecque]], vivant sur l'île d'[[Ogygie]], connue pour avoir retenu [[Ulysse]] pendant sept ans après la guerre de [[Troie]]. 
 
-Fille du titan [[Mythologie/Atlas]], elle est souvent décrite comme une figure solitaire vivant entourée de nature sauvage et de créatures mystiques. 
+Fille du titan [[Atlas]], elle est souvent décrite comme une figure solitaire vivant entourée de nature sauvage et de créatures mystiques. 
 
 Fait étonnant : selon les sources, notamment dans "L'Odyssée" d'[[Homère]], Calypso était capable d'offrir l'immortalité, mais [[Ulysse]] préféra renoncer à cette possibilité pour retourner auprès de sa femme [[Pénélope]]. 
 

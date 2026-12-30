@@ -42,7 +42,7 @@ Quel poète suisse voit ses œuvres poétiques rassemblées dans un volume de la
 
 Quel est le nom de l'auteur qui a traduit des œuvres majeures de [[Rainer Maria Rilke]] et [[Giuseppe Ungaretti]] en français, contribuant ainsi à leur diffusion dans le monde francophone ? <!-- score: 1 -->
 
-Quel poète, né en 1925 à [[Moudon]], reçoit en 1995 le [[grand prix national de poésie]] ?
+Quel poète, né en 1925 à [[Moudon]], reçoit en 1995 le grand prix national de poésie ?
 
 ###### Description
 

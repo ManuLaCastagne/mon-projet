@@ -26,7 +26,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel général de l'[[antiquité carthaginoise]] a traversé les [[Alpes]] avec des éléphants en [[218 av. J.-C.]] pour attaquer la [[République romaine]] ?
+Quel général de l'antiquité carthaginoise a traversé les [[Alpes]] avec des éléphants en [[218 av. J.-C.]] pour attaquer la [[République romaine]] ?
 
 Quel général carthaginois inflige aux Romains des défaites écrasantes à La Trébie, au lac Trasimène et à [[bataille de Cannes|Cannes]] ?
 

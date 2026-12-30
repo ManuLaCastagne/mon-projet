@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le type de [[biome]] unique qui se trouve principalement dans le nord-est du [[Brésil]], caractérisé par un climat semi-aride et une végétation xérophile ?  
+Quel est le type de biome unique qui se trouve principalement dans le nord-est du [[Brésil]], caractérisé par un climat semi-aride et une végétation xérophile ?  
 
 Quel est le biome souvent associé aux plantes résistantes telles que les cactus, et qui abrite des espèces endémiques telles que le [[Mocó]] et le [[Carcará]] ?
 

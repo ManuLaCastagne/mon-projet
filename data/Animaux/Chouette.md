@@ -23,7 +23,7 @@ revue_claude: 2026-12-12
 
 ###### Questions
 
-Quel animal a été le symbole de la [[sagesse]] dans la [[Grèce antique]], souvent associé à la déesse [[Athéna]] ? 
+Quel animal a été le symbole de la sagesse dans la [[Grèce antique]], souvent associé à la déesse [[Athéna]] ? 
 
 Quel animal est capable de tourner sa tête à 270 degrés grâce à un cou extrêmement flexible et est souvent actif la nuit ?
 
@@ -31,7 +31,7 @@ Quel animal est capable de tourner sa tête à 270 degrés grâce à un cou extr
 
 La [[Chouette]], un oiseau de nuit de la famille des [[Strigidés]], appartient à l'ordre des [[Strigiformes]] et est scientifiquement désignée sous le nom de Strix aluco pour l'espèce la plus commune, la chouette hulotte. 
 
-Répartie largement à travers les [[Amériques]], l'[[Europe]] et certaines parties de l'[[Asie]], elle est souvent associée à la sagesse dans de nombreuses cultures, notamment dans la mythologie [[grecque]] où elle accompagne la déesse [[Athéna]]. 
+Répartie largement à travers les [[Amériques]], l'[[Europe]] et certaines parties de l'[[Asie]], elle est souvent associée à la sagesse dans de nombreuses cultures, notamment dans la mythologie grecque où elle accompagne la déesse [[Athéna]]. 
 
 Un fait étonnant concernant cet oiseau est sa capacité unique à tourner sa tête jusqu'à 270 degrés, une aptitude due à ses artères flexibles et à une structure osseuse adaptée, ce qui en fait un phénomène souvent évoqué dans les jeux télévisés de quiz. 
 

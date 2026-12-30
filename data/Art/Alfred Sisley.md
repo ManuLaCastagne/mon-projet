@@ -46,7 +46,7 @@ Quel peintre impressionniste accepte sa première exposition personnelle en 1881
 
 ###### Description
 
-[[Alfred Sisley]] était un peintre impressionniste franco-britannique, né à Paris le [[30 octobre 1839]] et est décédé à Moret-sur-Loing le [[29 janvier 1899]]. 
+[[Alfred Sisley]] était un peintre impressionniste franco-britannique, né à Paris le 30 octobre [[1839]] et est décédé à Moret-sur-Loing le 29 janvier [[1899]]. 
 
 Bien que peu connu par rapport à ses contemporains comme [[Claude Monet]] ou [[Pierre-Auguste Renoir]], Sisley s'est distingué par sa maîtrise des paysages, en particulier de la vallée de la Seine et des environs de Paris. 
 

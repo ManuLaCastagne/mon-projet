@@ -35,7 +35,7 @@ Dans quel film de 1982 [[Roger Hanin]] incarne-t-il le chef d'un clan pied-noir,
 
 ###### Description
 
-[[Le Grand Pardon]] est un [[film]] français réalisé par [[Alexandre Arcady]], sorti en [[1982]]. 
+[[Le Grand Pardon]] est un film français réalisé par [[Alexandre Arcady]], sorti en [[1982]]. 
 
 Ce drame de gangsters met en scène [[Roger Hanin]] dans le rôle de [[Raymond Bettoun]], un patriarche impliqué dans le crime organisé, tentant de gérer les rivalités et trahisons au sein de sa famille. 
 

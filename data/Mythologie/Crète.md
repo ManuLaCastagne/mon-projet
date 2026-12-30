@@ -35,7 +35,7 @@ Dans quelle île, connue pour être le berceau de la civilisation minoenne, trou
 
 ###### Description
 
-[[La Crête]], île grecque baignée par la mer Méditerranée, est non seulement célèbre pour ses paysages pittoresques, mais aussi pour être le berceau de la légendaire civilisation [[minoenne]], qui a dominé la région entre environ 2600 et 1100 avant J.-C. 
+[[La Crête]], île grecque baignée par la mer Méditerranée, est non seulement célèbre pour ses paysages pittoresques, mais aussi pour être le berceau de la légendaire civilisation minoenne, qui a dominé la région entre environ 2600 et 1100 avant J.-C. 
 
 Selon la [[mythologie grecque]], c'est ici que le redoutable [[Minotaure]], une créature mi-homme mi-taureau, fut emprisonné dans le labyrinthe construit par [[Dédale]] sur l'ordre du roi [[Minos]]. 
 
@@ -47,9 +47,9 @@ De plus, en 1900, l'archéologue britannique [[Arthur Evans]] a commencé les fo
 
 <!-- fusion 2026-12-22 : description de « Crête » -->
 
-La [[crête]] est une structure charnue présente principalement chez les oiseaux, comme les [[coqs]] et les [[poules]], et elle joue un rôle essentiel dans la communication et le choix du partenaire.  
+La crête est une structure charnue présente principalement chez les oiseaux, comme les coqs et les poules, et elle joue un rôle essentiel dans la communication et le choix du partenaire.  
 
-Certaines espèces de [[lézards]], tels que le [[Basiliscus plumifrons]] ou lézard Jésus-Christ, portent également des crêtes, leur permettant de courir sur l'eau sur des distances considérables, un phénomène observé pour la première fois par des chercheurs en [[1981]].  
+Certaines espèces de lézards, tels que le [[Basiliscus plumifrons]] ou lézard Jésus-Christ, portent également des crêtes, leur permettant de courir sur l'eau sur des distances considérables, un phénomène observé pour la première fois par des chercheurs en [[1981]].  
 
 Chez les gallinacés, la taille et la couleur de la crête sont souvent des indicateurs de santé et de vitalité, influençant la sélection par les femelles, un comportement décrit par [[Charles Darwin]] dans sa théorie sur la sélection sexuelle dès 1871.  
 

@@ -21,11 +21,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est l'état psychologique où une personne peut manifester une absence de réaction face à l'environnement, souvent associée à la [[schizophrénie]] ?
+Quel est l'état psychologique où une personne peut manifester une absence de réaction face à l'environnement, souvent associée à la schizophrénie ?
 
 Quel terme médical décrit une condition où une extrême immobilité ou, inversement, une agitation excessive peut être observée chez un patient souffrant d'un trouble psychotique sévère ?
 
-Quel est le syndrome caractérisé par une [[stupéfaction]] ou une [[rigidité]] qui peut être vu dans les épisodes sévères de [[dépression]] ou dans certains troubles neurologiques ?
+Quel est le syndrome caractérisé par une stupéfaction ou une rigidité qui peut être vu dans les épisodes sévères de dépression ou dans certains troubles neurologiques ?
 
 ###### Description
 

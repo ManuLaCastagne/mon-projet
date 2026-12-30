@@ -37,7 +37,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quel artiste japonais de l'[[ukiyo-e]] se surnommait « Gakyōjin », le « Vieux Fou de dessin » ?
+Quel artiste japonais de l'ukiyo-e se surnommait « Gakyōjin », le « Vieux Fou de dessin » ?
 
 Quel peintre et graveur japonais, né à [[Edo]] vers 1760, a réalisé la série d'estampes des « [[Trente-six vues du mont Fuji]] » ?
 

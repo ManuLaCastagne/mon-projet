@@ -42,6 +42,6 @@ Selon la tradition, quel poète grec était aveugle et avait mené une vie d'err
 
 On pense qu'il a vécu probablement entre les VIIIe et VIIe siècles av. J.-C., bien que les détails exacts de sa vie soient entourés de mystère, au point que son existence même est parfois remise en question, donnant naissance au « problème homérique ».
 
-Un fait intéressant et peu connu à son sujet est que [[Homère]] détient le record de l'œuvre la plus ancienne de littérature occidentale qui nous soit parvenue sous forme de texte, grâce aux travaux de transmission oraux et scripturaires effectués par les [[rapsodes]].
+Un fait intéressant et peu connu à son sujet est que [[Homère]] détient le record de l'œuvre la plus ancienne de littérature occidentale qui nous soit parvenue sous forme de texte, grâce aux travaux de transmission oraux et scripturaires effectués par les rapsodes.
 
 De plus, les histoires au sujet d'[[Homère]] évoquent souvent qu'il était aveugle, bien que cela soit plus probablement une légende qu'une réalité historique avérée.

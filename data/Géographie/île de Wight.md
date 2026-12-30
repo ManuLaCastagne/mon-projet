@@ -42,4 +42,4 @@ Elle a acquis une renommée internationale grâce au [[Festival de l'île de Wig
 
 Un fait étonnant concernant l'île est qu'elle est le lieu de la découverte du plus grand dinosaure carnivore européen, le [[Spinosaure]], dont des restes fossiles ont été trouvés en 1986. 
 
-L'île possède également un fort patrimoine historique, avec des liens étroits à la [[famille royale britannique]], puisque la reine [[Victoria]] y résidait souvent au [[château d'Osborne]] au XIXe siècle.
+L'île possède également un fort patrimoine historique, avec des liens étroits à la famille royale britannique, puisque la reine [[Victoria]] y résidait souvent au [[château d'Osborne]] au XIXe siècle.

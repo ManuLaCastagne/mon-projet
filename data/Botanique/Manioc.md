@@ -26,7 +26,7 @@ culture_g_justification: "Culture vivrière mondiale permettant des questions su
 
 ###### Description
 
-Le manioc, dont le nom scientifique est [[Manihot esculenta]], appartient à la famille botanique des [[Euphorbiacées]] et est originaire de [[l'Amérique du Sud]], notamment de la région amazonienne.  
+Le manioc, dont le nom scientifique est [[Manihot esculenta]], appartient à la famille botanique des [[Euphorbiacées]] et est originaire de l'[[Amérique du Sud]], notamment de la région amazonienne.  
 
 Ce tubercule, souvent appelé "tapioca" en raison de l'amidon extrait de sa racine, présente une apparence brunâtre avec une chair blanche et ne possède pas de saison de floraison spécifique car il est cultivé pour ses racines plutôt que pour ses fleurs.  
 

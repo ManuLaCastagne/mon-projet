@@ -26,9 +26,9 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel [[pape]] a convoqué le [[Quatrième Concile du Latran]] en [[1215]], un des conciles les plus importants du [[Moyen Âge]] ?
+Quel pape a convoqué le [[Quatrième Concile du Latran]] en [[1215]], un des conciles les plus importants du [[Moyen Âge]] ?
 
-Par quel nom est connu [[Lotario dei Conti di Segni]], élu [[pape]] en [[1198]] et qui a marqué l'histoire par son rôle dans la [[quatrième croisade]] ?
+Par quel nom est connu [[Lotario dei Conti di Segni]], élu pape en [[1198]] et qui a marqué l'histoire par son rôle dans la quatrième croisade ?
 
 Sous quel pape la quatrième croisade s'acheva-t-elle par le sac de [[Constantinople]] ?
 

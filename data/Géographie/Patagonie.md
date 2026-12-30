@@ -41,7 +41,7 @@ Dans quelle région d'Amérique du Sud se trouve le parc national chilien Torres
 
 ###### Description
 
-La [[Patagonie]] est une vaste région située à l'extrémité sud de l'Amérique du Sud, partagée entre les pays de [[l'Argentine]] et du [[Chili]]. 
+La [[Patagonie]] est une vaste région située à l'extrémité sud de l'Amérique du Sud, partagée entre les pays de l'[[Argentine]] et du [[Chili]]. 
 
 Connue pour ses paysages à couper le souffle, elle abrite la célèbre [[Région des Lacs]], où l'on trouve certains des plus anciens arbres du monde, les [[Alerces]], dont certains spécimens vivant encore aujourd'hui ont été datés à plus de 2 600 ans. 
 

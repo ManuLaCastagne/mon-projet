@@ -36,7 +36,7 @@ revue_claude: 2026-12-28
 ![[Carte_Bagdad.png]]
 ###### Questions
 
-Quelle ville a été fondée en 762 par le calife [[Al-Mansur]] pour devenir la capitale de l'Empire [[abbasside]] ?
+Quelle ville a été fondée en 762 par le calife [[Al-Mansur]] pour devenir la capitale de l'Empire abbasside ?
 
 Dans quelle ville se trouve au IXe siècle la [[Maison de la sagesse]], centre de traduction et de recherche des califes abbassides ?
 

@@ -26,7 +26,7 @@ Quel est le nom de l'arbre dont l'écorce a été historiquement utilisée pour 
 
 Quel terme désigne à la fois un colorant et le [[chêne noir]] américain utilisé dans l'industrie textile ? <!-- score: 3 -->
 
-Quel est le mot qui correspond au nom d'un colorant jaune extrait d'un type de [[chêne]] trouvé principalement dans le sud des [[États-Unis]]?
+Quel est le mot qui correspond au nom d'un colorant jaune extrait d'un type de chêne trouvé principalement dans le sud des [[États-Unis]]?
 
 ###### Description
 

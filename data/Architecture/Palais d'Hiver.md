@@ -38,7 +38,7 @@ Quelle résidence a été construite sur la [[Neva]] à [[Saint-Pétersbourg]] e
 
 Quel édifice a été le siège du gouvernement provisoire russe suite à l'abdication de [[Nicolas II]] en 1917?
 
-Dans quel bâtiment historique de la Russie a eu lieu l'attaque marquante du [[25 octobre 1917]], qui a contribué à la montée en puissance des [[Bolsheviks]]?
+Dans quel bâtiment historique de la Russie a eu lieu l'attaque marquante du 25 octobre [[1917]], qui a contribué à la montée en puissance des [[Bolsheviks]]?
 
 ###### Description
 

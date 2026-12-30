@@ -44,7 +44,7 @@ Dans quel film les membres de la bande des Chivers portent-ils un blouson Teddy 
 
 [[Steak (film)]] est une comédie absurde réalisée par [[Quentin Dupieux]], sortie en [[2007]], qui se distingue par son mélange unique de science-fiction et d'humour décalé. 
 
-Le film met en scène [[Eric Judor]] et [[Ramzy Bedia]], bien connus pour leur duo comique [[Eric et Ramzy]], dans un univers futuriste où la chirurgie esthétique est omniprésente et les gangs se défient au [[golf]] pour prouver leur supériorité. 
+Le film met en scène [[Eric Judor]] et [[Ramzy Bedia]], bien connus pour leur duo comique [[Eric et Ramzy]], dans un univers futuriste où la chirurgie esthétique est omniprésente et les gangs se défient au golf pour prouver leur supériorité. 
 
 Un fait étonnant concernant [[Steak]] est qu'il détient le record du film visionné par certaines critiques comme "ovni cinématographique" de par son ton et scénario atypiques, une perception qui contraste avec son accueil commercial plus réservé. 
 

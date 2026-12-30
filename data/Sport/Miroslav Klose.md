@@ -35,7 +35,7 @@ revue_claude: 2026-12-12
 
 ###### Questions
 
-Quel joueur [[allemand]] est devenu le meilleur buteur de l'histoire de la [[Coupe du Monde de la FIFA]] en marquant son 16ᵉ but lors du tournoi de [[2014]] au [[Brésil]] ?
+Quel joueur allemand est devenu le meilleur buteur de l'histoire de la [[Coupe du Monde de la FIFA]] en marquant son 16ᵉ but lors du tournoi de [[2014]] au [[Brésil]] ?
 
 Quel attaquant a égalé en 2010 les 14 buts en Coupe du monde de [[Gerd Müller]], avant de dépasser en 2014 le record de [[Ronaldo]] ?
 

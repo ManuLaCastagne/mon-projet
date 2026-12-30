@@ -38,10 +38,10 @@ Quel procédé rythmique, très présent dans le funk et le jazz, déplace l'acc
 
 ###### Description
 
-La syncope est un procédé rythmique qui consiste à accentuer un temps faible ou une partie faible du temps, créant une contre-mesure à la pulsation régulière et souvent utilisée dans le [[jazz]] et la [[musique afro-cubaine]]. 
+La syncope est un procédé rythmique qui consiste à accentuer un temps faible ou une partie faible du temps, créant une contre-mesure à la pulsation régulière et souvent utilisée dans le jazz et la musique afro-cubaine. 
 
 Un exemple célèbre de syncope peut être trouvé dans la chanson "[[Take Five]]" de [[Dave Brubeck]], sortie en 1959, qui a contribué à populariser le rythme en 5/4 dans le jazz. 
 
 Un fait étonnant est que la syncope a été utilisée dans la musique classique avant de se populariser dans le jazz, notablement par [[Frédéric Chopin]], particulièrement dans ses [[Vingt-quatre Préludes, op. 28]], publiés en 1839. 
 
-Saviez-vous que la syncope est un élément central de la [[clave]], un motif rythmique fondamental qui est à la base de nombreux styles de musique latine, enregistrant également des versions qui atteignent des vitesses records dans des performances compétitives ?
+Saviez-vous que la syncope est un élément central de la clave, un motif rythmique fondamental qui est à la base de nombreux styles de musique latine, enregistrant également des versions qui atteignent des vitesses records dans des performances compétitives ?

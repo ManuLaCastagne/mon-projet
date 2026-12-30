@@ -36,7 +36,7 @@ revue_claude: 2026-12-10
 
 ###### Questions
 
-Quel sculpteur né en 1757 dans la région de [[Vénétie]] en [[Italie]] est souvent considéré comme le plus grand représentant du [[néoclassicisme]] ?
+Quel sculpteur né en 1757 dans la région de [[Vénétie]] en [[Italie]] est souvent considéré comme le plus grand représentant du néoclassicisme ?
 
 Quel artiste a réalisé la célèbre sculpture de [[Psyché ranimée par le baiser de l'Amour]] en [[1787-1793]], exposée au [[musée du Louvre]] à [[Paris]] ?
 
@@ -48,4 +48,4 @@ Il est célèbre pour ses œuvres en marbre d'une grande finesse, telles que [[P
 
 Un fait étonnant sur [[Antonio Canova]] est qu'il a conçu un tombeau pour [[Napoléon Bonaparte]], bien qu'il n'ait jamais été utilisé pour son corps. 
 
-Il a été nommé marquis par [[le Pape Pie VII]] en 1815, ce qui est rare pour un artiste, soulignant ainsi son importance et son prestige dans le monde de l'art de l'époque.
+Il a été nommé marquis par le [[Pape Pie VII]] en 1815, ce qui est rare pour un artiste, soulignant ainsi son importance et son prestige dans le monde de l'art de l'époque.

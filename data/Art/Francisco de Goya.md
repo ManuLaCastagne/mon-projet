@@ -37,7 +37,7 @@ revue_claude: 2026-12-23
 
 Quel peintre espagnol est l'auteur de « [[Saturne dévorant un de ses fils]] » ?
 
-Quel artiste a été nommé peintre officiel de la [[cour d'Espagne]] en 1786 et a peint des portraits de nombreux membres de la [[famille royale espagnole]] ? 
+Quel artiste a été nommé peintre officiel de la [[cour d'Espagne]] en 1786 et a peint des portraits de nombreux membres de la famille royale espagnole ? 
 
 Quel peintre réalise les « [[Peintures noires]] » directement sur les murs de sa maison, la [[Quinta del Sordo]] ?
 

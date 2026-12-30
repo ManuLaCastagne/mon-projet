@@ -34,7 +34,7 @@ Quel pays possède le plus grand récif corallien au monde, connu sous le nom de
 
 Dans quel pays se trouve [[Uluru]], dont le parc, lié au peuple [[Anangu]], est inscrit au patrimoine mondial en 1987 ?
 
-Quel pays est l'habitat naturel des [[kangourous]], ces marsupiaux emblématiques qui comptent environ 50 millions d'individus sur son territoire ?
+Quel pays est l'habitat naturel des kangourous, ces marsupiaux emblématiques qui comptent environ 50 millions d'individus sur son territoire ?
 
 ###### Description
 

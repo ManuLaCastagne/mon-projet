@@ -29,7 +29,7 @@ culture_g_justification: "Texte sacré central de l’islam, très fréquent dan
 
 Quel texte sacré, révélé au prophète [[Mahomet]] entre 610 et 632, est composé de 114 sourates et est la base de la foi musulmane ?
 
-Quel livre, dont le nom signifie "lecture" ou "récitation" en [[arabe]] classique, est récité intégralement durant le mois saint du [[ramadan]] par les musulmans ?
+Quel livre, dont le nom signifie "lecture" ou "récitation" en [[arabe]] classique, est récité intégralement durant le mois saint du ramadan par les musulmans ?
 
 Quel ouvrage, ayant joué un rôle central dans l'unification de la langue arabe, a été officiellement compilé sous le règne du calife [[Uthmân]] vers 650 ?
 

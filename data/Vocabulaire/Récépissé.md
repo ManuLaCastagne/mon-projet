@@ -5,5 +5,5 @@ tags:
 ---
 ###### Questions 
 
-Quel mot venant du latin "[[avoir reçu]]" ?
+Quel mot venant du latin "avoir reçu" ?
 

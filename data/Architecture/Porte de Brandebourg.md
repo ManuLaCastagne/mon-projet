@@ -34,7 +34,7 @@ revue_claude: 2026-12-13
 ![[Carte_Porte de Brandebourg.png]]
 ###### Questions
 
-Quel monument emblématique de [[Berlin]], construit en 1791, a été un symbole de la division de [[l'Allemagne]] pendant la [[Guerre froide]] et se trouve sur la [[Pariser Platz]] ?
+Quel monument emblématique de [[Berlin]], construit en 1791, a été un symbole de la division de l'[[Allemagne]] pendant la [[Guerre froide]] et se trouve sur la [[Pariser Platz]] ?
 
 Devant quel monument de [[Berlin]] des dirigeants occidentaux, dont [[John F. Kennedy]] en juin 1963, prononçaient-ils des discours en visite à Berlin-Ouest ?
 

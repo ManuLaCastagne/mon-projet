@@ -24,7 +24,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel insecte, connu pour sa larve aquatique atypique appelée [[porte-case]], utilise des grains de sable qu'elle fixe avec de la soie pour se fabriquer un écrin protecteur ?
+Quel insecte, connu pour sa larve aquatique atypique appelée porte-case, utilise des grains de sable qu'elle fixe avec de la soie pour se fabriquer un écrin protecteur ?
 
 Quel insecte de l'ordre des trichoptères, aux ailes couvertes de poils, est apparenté aux papillons ?
 

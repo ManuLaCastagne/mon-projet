@@ -26,7 +26,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel [[pape]], successeur de [[Sixte IV]] élu en 1484, soutint l'Inquisition espagnole menée par [[Tomás de Torquemada|Torquemada]] ?
+Quel pape, successeur de [[Sixte IV]] élu en 1484, soutint l'Inquisition espagnole menée par [[Tomás de Torquemada|Torquemada]] ?
 
 Quel souverain pontife régnait lors de la publication de la bulle papale [[Summis desiderantes affectibus]] en 1484, qui a renforcé les pratiques inquisitoriales contre la sorcellerie ?
 

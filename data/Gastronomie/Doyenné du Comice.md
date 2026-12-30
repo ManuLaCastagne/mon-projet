@@ -5,5 +5,5 @@ culture_g_justification: "Variété de poire très spécifique, pratiquement can
 
 ###### Questions 
 
-Quelle [[poire]] est désignée par 3 mots dont un évoque la circonscription ecclésiastique ? 
+Quelle poire est désignée par 3 mots dont un évoque la circonscription ecclésiastique ? 
 

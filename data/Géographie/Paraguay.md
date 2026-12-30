@@ -33,7 +33,7 @@ revue_claude: 2026-11-25
 ![[Carte_Paraguay.png]]
 ###### Questions
 
-Quel pays d'Amérique du Sud a fait du [[guarani]] une langue officielle, aux côtés de l'espagnol, dans sa constitution de [[1992]] ?
+Quel pays d'Amérique du Sud a fait du guarani une langue officielle, aux côtés de l'espagnol, dans sa constitution de [[1992]] ?
 
 Quel pays fut dévasté entre 1864 et 1870 par la guerre l'opposant au [[Brésil]], à l'[[Argentine]] et à l'[[Uruguay]] ?
 

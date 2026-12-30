@@ -27,7 +27,7 @@ Quel nom portent les carreaux de faïence décorés qui ornent de nombreux édif
 
 ###### Description
 
-Les [[Art/Azulejo]] sont des carreaux de faïence hispano-portugais minutieusement décorés, qui ont pris une place emblématique dans l'[[architecture]] de la [[Péninsule Ibérique]] depuis le XIIIe siècle. 
+Les [[Azulejo]] sont des carreaux de faïence hispano-portugais minutieusement décorés, qui ont pris une place emblématique dans l'architecture de la [[Péninsule Ibérique]] depuis le XIIIe siècle. 
 
 L'origine de ces carreaux peut être retracée à la domination musulmane dans la région, mais c'est au XVIe siècle qu'ils ont connu une popularité croissante au [[Portugal]] grâce au roi [[Manuel Ier]]. 
 

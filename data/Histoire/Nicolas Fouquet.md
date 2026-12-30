@@ -29,11 +29,11 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel célèbre [[surintendant des finances]] de [[Louis XIV]] fut arrêté en 1661 sur ordre du roi après avoir organisé une somptueuse fête à [[Vaux-le-Vicomte]] ?
+Quel célèbre surintendant des finances de [[Louis XIV]] fut arrêté en 1661 sur ordre du roi après avoir organisé une somptueuse fête à [[Vaux-le-Vicomte]] ?
 
 Quelle figure historique, capturée par le célèbre mousquetaire [[d'Artagnan]], fut emprisonnée à perpétuité à Pignerol après avoir construit le prestigieux château de [[Vaux-le-Vicomte]] ?
 
-Qui fut accusé en 1661 de détournement de fonds publics, influençant [[Louis XIV]] à révoquer sa charge de [[surintendant des finances]] pour réorganiser le système fiscal français ?
+Qui fut accusé en 1661 de détournement de fonds publics, influençant [[Louis XIV]] à révoquer sa charge de surintendant des finances pour réorganiser le système fiscal français ?
 
 ###### Description
 

@@ -32,6 +32,6 @@ La sole est un poisson plat largement répandu dans les eaux européennes et est
 
 La [[Solea solea]], espèce spécifique de sole européenne, vit généralement dans les fonds sablonneux et peut changer de couleur pour se camoufler sur le fond marin, un comportement fascinant observé par les scientifiques depuis de nombreuses années. 
 
-Un fait étonnant concernant la sole est que la plus grande espèce, la [[sole géante]] (Hippoglossus stenolepis), enregistrée en 1973, pesait près de 333 kg, ce qui en fait l'un des plus gros poissons plats jamais capturés. 
+Un fait étonnant concernant la sole est que la plus grande espèce, la sole géante (Hippoglossus stenolepis), enregistrée en 1973, pesait près de 333 kg, ce qui en fait l'un des plus gros poissons plats jamais capturés. 
 
 En France, la saison de pêche de la sole est rigoureusement réglementée pour préserver les stocks, un effort qui a commencé sérieusement dans les années 1980 pour lutter contre la surpêche.

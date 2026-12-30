@@ -22,7 +22,7 @@ indice_6 :
 
 Quel est le terme utilisé pour désigner les marins engagés dans la traite négrière sur la côte de l'Afrique occidentale au XVIIIe siècle ?
 
-Quel nom donne-t-on aux [[marins]] qui servaient à bord de vaisseaux, souvent de manière indépendante, dans le commerce colonial surtout au [[Sénégal]] pendant l'époque de l'esclavage ?
+Quel nom donne-t-on aux marins qui servaient à bord de vaisseaux, souvent de manière indépendante, dans le commerce colonial surtout au [[Sénégal]] pendant l'époque de l'esclavage ?
 
 ###### Description
 

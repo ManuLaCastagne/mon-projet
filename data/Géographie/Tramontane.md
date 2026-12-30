@@ -43,4 +43,4 @@ Ce vent tire son nom du latin "transmontanus" signifiant "au-delà des montagnes
 
 Un fait étonnant est que la Tramontane, en plus de son impact sur le climat local, a inspiré des musiciens tels que [[Pascal Comelade]], un compositeur français né en 1955 qui a intégré le bruit du vent dans certaines de ses compositions. 
 
-De manière remarquable, lors d'une journée en [[janvier 1967]], la Tramontane a atteint une vitesse record de 169 km/h à [[Perpignan]], une vitesse qui n'a été atteinte que très rarement depuis.
+De manière remarquable, lors d'une journée en janvier [[1967]], la Tramontane a atteint une vitesse record de 169 km/h à [[Perpignan]], une vitesse qui n'a été atteinte que très rarement depuis.

@@ -30,7 +30,7 @@ revue_claude: 2026-12-24
 
 Quel événement, survenu aux ides de mars 44 av. J.-C., est associé à la phrase « Tu quoque mi fili » (« Toi aussi mon fils ! ») ?
 
-Quel événement en [[Rome antique]] a conduit à la chute de la [[République romaine]] et a été commis par un groupe de [[sénateurs]] sous la conduite de [[Brutus]] et [[Cassius]] ?
+Quel événement en [[Rome antique]] a conduit à la chute de la [[République romaine]] et a été commis par un groupe de sénateurs sous la conduite de [[Brutus]] et [[Cassius]] ?
 
 Quel événement tragique de l'histoire de [[Rome]] s'est déroulé aux [[Ides de Mars]], précisément le [[15 mars 44 av. J.-C.]] ? <!-- score: 4 -->
 

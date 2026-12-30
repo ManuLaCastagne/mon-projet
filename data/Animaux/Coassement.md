@@ -26,7 +26,7 @@ Quel est le son produit par les grenouilles lors de rassemblements massifs obser
 
 Comment appelle-t-on le bruit typique associé aux performances de séduction des crapauds illustrées dans un documentaire de [[David Attenborough]] diffusé pour la première fois en 2008 ?
 
-Quel est le nom du son utilisé par les rainettes pour signaler la présence de prédateurs documenté dans une étude de [[l'Université du Queensland]] en 2021 ?
+Quel est le nom du son utilisé par les rainettes pour signaler la présence de prédateurs documenté dans une étude de l'[[Université du Queensland]] en 2021 ?
 
 ###### Description
 

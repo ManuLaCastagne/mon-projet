@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel [[os]], situé entre les [[cavités nasales]] et le [[cerveau]], est crucial pour la structure de la base du crâne ?
+Quel [[os]], situé entre les cavités nasales et le cerveau, est crucial pour la structure de la base du crâne ?
 
 ###### Description
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-24
 
 ###### Questions
 
-Quel inventeur célèbre est souvent crédité pour avoir introduit la [[presse à imprimer]] en [[Europe]] vers l'année [[1450]] ?
+Quel inventeur célèbre est souvent crédité pour avoir introduit la presse à imprimer en [[Europe]] vers l'année [[1450]] ?
 
 Qui a imprimé en Europe, entre 1452 et 1455, la célèbre [[Bible de 42 lignes]], grand livre composé en caractères mobiles ?
 

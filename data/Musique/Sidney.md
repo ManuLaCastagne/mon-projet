@@ -37,7 +37,7 @@ Quel pionnier du hip-hop français joue aux côtés d'[[Aldo Maccione]] dans le 
 
 ###### Description
 
-[[Sidney]], de son nom complet [[Sidney Duteil]], est une figure emblématique du mouvement hip-hop en France, né le [[18 janvier 1955]]. 
+[[Sidney]], de son nom complet [[Sidney Duteil]], est une figure emblématique du mouvement hip-hop en France, né le 18 janvier [[1955]]. 
 
 Popularisé principalement dans les années 1980, il est surtout connu pour avoir animé l'émission "H.I.P. H.O.P." à partir de 1984, la première émission télévisée hebdomadaire au monde entièrement dédiée au hip-hop, diffusée sur [[TF1]]. 
 

@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quel nom, issu du vocabulaire militaire, désigne une pièce de harnachement placée sous la selle de certains chevaux de [[cavalerie]] ?
+Quel nom, issu du vocabulaire militaire, désigne une pièce de harnachement placée sous la selle de certains chevaux de cavalerie ?
 
-Comment appelle-t-on une couverture souvent richement ornée que l'on trouve sous la selle dans certaines [[écuries]] royales ou lors de cérémonies équestres ?
+Comment appelle-t-on une couverture souvent richement ornée que l'on trouve sous la selle dans certaines écuries royales ou lors de cérémonies équestres ?
 
 Quel terme en français désigne également familièrement une personne ou une chose inutile ou superflue, et qui était utilisé dans l'époque napoléonienne pour désigner certains accessoires militaires ?
 

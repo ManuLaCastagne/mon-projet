@@ -19,7 +19,7 @@ indice_6:
 
 Quel est le terme utilisé pour décrire une substance qui favorise l'augmentation du nombre de cellules, souvent employé dans le contexte de la cicatrisation des plaies ?
 
-Comment appelle-t-on une substance dont les effets accélèrent la régénération cellulaire et qui est souvent mentionnée dans les travaux de recherche en [[biologie cellulaire]] ?
+Comment appelle-t-on une substance dont les effets accélèrent la régénération cellulaire et qui est souvent mentionnée dans les travaux de recherche en biologie cellulaire ?
 
 ###### Description
 

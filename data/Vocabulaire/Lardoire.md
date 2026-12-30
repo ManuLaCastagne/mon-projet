@@ -26,7 +26,7 @@ Quelle tige creuse sert à enfoncer des morceaux de lard longs et minces dans un
 
 Le terme "Lardoire" désigne une tige traditionnellement utilisé dans la cuisine française pour enfoncer les viandes. 
 
-Cet ustensile est particulièrement apprécié dans la gastronomie française, notamment lors de la préparation de plats emblématiques tels que le rôti de bœuf à la [[bordelaise]] ou le gigot d'[[agneau]] rôti, où il contribue grandement à la tendreté de la viande. 
+Cet ustensile est particulièrement apprécié dans la gastronomie française, notamment lors de la préparation de plats emblématiques tels que le rôti de bœuf à la bordelaise ou le gigot d'[[agneau]] rôti, où il contribue grandement à la tendreté de la viande. 
 
 Des chefs renommés comme [[Paul Bocuse]] et [[Joël Robuchon]] ont souvent vanté l'importance de cet outil pour réaliser des mets d'exception. 
 

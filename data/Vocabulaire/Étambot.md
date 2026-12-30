@@ -21,9 +21,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom de la pièce de charpente située à l'arrière d'un [[navire]], souvent considérée comme l'extension de la [[quille]] ?
+Quel est le nom de la pièce de charpente située à l'arrière d'un navire, souvent considérée comme l'extension de la quille ?
 
-Dans la construction navale, comment appelle-t-on la structure verticale qui supporte le [[gouvernail]] d'un bateau ?
+Dans la construction navale, comment appelle-t-on la structure verticale qui supporte le gouvernail d'un bateau ?
 
 ###### Description
 

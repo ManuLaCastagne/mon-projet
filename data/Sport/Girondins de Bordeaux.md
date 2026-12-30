@@ -42,4 +42,4 @@ Le club a remporté son premier championnat de France en [[1950]], marquant ains
 
 Un fait étonnant est que les [[Girondins de Bordeaux]] détiennent le record du plus long parcours sans défaite pour commencer une saison de Ligue 1, avec 32 matchs consécutifs entre [[1986]] et [[1987]].
 
-Ils jouent leurs matchs à domicile au [[Matmut Atlantique]], un stade inauguré en [[2015]], pouvant accueillir plus de [[42 000]] spectateurs.
+Ils jouent leurs matchs à domicile au [[Matmut Atlantique]], un stade inauguré en [[2015]], pouvant accueillir plus de 42 000 spectateurs.

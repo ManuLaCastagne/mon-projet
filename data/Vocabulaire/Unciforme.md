@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel [[os]] du poignet humain est aussi connu sous le nom scientifique de l'os [[hamatum]] ?
+Quel [[os]] du poignet humain est aussi connu sous le nom scientifique de l'os hamatum ?
 
 Quel terme désigne pour un [[os]] en forme de crochet ?
 

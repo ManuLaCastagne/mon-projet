@@ -7,5 +7,5 @@ culture_g_justification: "Plat ouest-africain intéressant pour la gastronomie m
 ---
 ###### Questions 
 
-Quel plat originaire du [[Mali]], à base de [[boeuf]], de légumes, de tomates et de pâte d'arachide, est servi avec du riz blanc?
+Quel plat originaire du [[Mali]], à base de boeuf, de légumes, de tomates et de pâte d'arachide, est servi avec du riz blanc?
 

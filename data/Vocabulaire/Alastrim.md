@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom donné à la forme bénigne de la [[variole]] qui a été moins mortelle au cours de l'histoire des [[épidémies]] ?
+Quel est le nom donné à la forme bénigne de la [[variole]] qui a été moins mortelle au cours de l'histoire des épidémies ?
 
 Au [[Brésil]] et dans certains pays d'[[Amérique centrale]], quel était le terme employé pour désigner une variante plus douce de la [[variole]] ?
 

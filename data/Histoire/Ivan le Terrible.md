@@ -35,7 +35,7 @@ Quel tsar de [[Russie]], connu pour être le premier à porter ce titre, a dirig
 
 En 1584, quel tsar de Russie, fils de [[Vassili III]] s'écroule mort au début d'une partie d'échecs ?
 
-Quel tsar constitue en 1565 l'[[opritchnina]], domaine royal administré par sa police spéciale, les [[opritchnik]]i ?
+Quel tsar constitue en 1565 l'opritchnina, domaine royal administré par sa police spéciale, les opritchniki ?
 
 Quel souverain russe du XVIe siècle, à la personnalité complexe, est réputé pour avoir tué son propre fils lors d'une querelle en [[1581]] ?
 

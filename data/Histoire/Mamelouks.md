@@ -28,7 +28,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel groupe militaire a renversé le [[sultanat ayyoubide]] en [[Égypte]] en [[1250]] pour établir leur propre dynastie qui a duré jusqu'en [[1517]] ?
+Quel groupe militaire a renversé le sultanat ayyoubide en [[Égypte]] en [[1250]] pour établir leur propre dynastie qui a duré jusqu'en [[1517]] ?
 
 Quel corps de soldats d'élite, composé d'esclaves affranchis d'origine turque et caucasienne, arrête la progression mongole à la bataille d'Aïn Djalout en 1260 ?
 

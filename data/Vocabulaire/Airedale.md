@@ -21,7 +21,7 @@ indice_6 :
 
 ###### Questions
 
-Quelle est la plus grande race de chiens de la famille des [[terriers]] ?
+Quelle est la plus grande race de chiens de la famille des terriers ?
 
 Quel est le nom de la race de chien qui est originaire de la région [[Aire]] au [[Royaume-Uni]] ?
 

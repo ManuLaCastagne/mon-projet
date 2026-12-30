@@ -44,6 +44,6 @@ Dans quel film scénarisé par [[Tonino Benacquista]], Carla utilise-t-elle ses 
 
 Le film [[Sur mes lèvres]], réalisé par [[Jacques Audiard]], est sorti en 2001 et a marqué le paysage cinématographique français par son intrigue captivante et ses performances remarquables. 
 
-[[Emmanuelle Devos]], qui incarne le personnage principal, a remporté le César de la meilleure actrice pour son rôle de Carla, une [[employée malentendante]] en quête de reconnaissance. 
+[[Emmanuelle Devos]], qui incarne le personnage principal, a remporté le César de la meilleure actrice pour son rôle de Carla, une employée malentendante en quête de reconnaissance. 
 
-Le film met également en avant [[Vincent Cassel]], dans le rôle de Paul, un ex-détenu qui s'associe à Carla pour déjouer un [[réseau criminel]]. Tourné principalement à Paris, ce thriller dramatique a été salué par la critique pour son mélange habile de suspense et de romance.
+Le film met également en avant [[Vincent Cassel]], dans le rôle de Paul, un ex-détenu qui s'associe à Carla pour déjouer un réseau criminel. Tourné principalement à Paris, ce thriller dramatique a été salué par la critique pour son mélange habile de suspense et de romance.

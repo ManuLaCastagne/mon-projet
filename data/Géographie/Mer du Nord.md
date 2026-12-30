@@ -47,7 +47,7 @@ Quelle mer communique avec la Baltique par le canal de Kiel et avec la mer de No
 
 ###### Description
 
-La [[Mer du Nord]], située dans le nord-ouest de l'Europe, est bordée par plusieurs pays, dont le [[Royaume-Uni]], la [[Géographie/Norvège]], les [[Pays-Bas]], la [[Belgique]], et l'[[Allemagne]]. 
+La [[Mer du Nord]], située dans le nord-ouest de l'Europe, est bordée par plusieurs pays, dont le [[Royaume-Uni]], la [[Norvège]], les [[Pays-Bas]], la [[Belgique]], et l'[[Allemagne]]. 
 
 Cette mer est particulièrement célèbre pour ses riches gisements de pétrole et de gaz naturel, découverts dans les années 1960, une ressource qui joue un rôle crucial dans l'économie des pays riverains. 
 

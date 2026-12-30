@@ -35,7 +35,7 @@ revue_claude: 2026-12-04
 
 Dans quel arrondissement de [[Paris]] se trouve la célèbre [[Basilique du Sacré-Cœur]] qui a été achevée en 1914 ?
 
-Quel arrondissement parisien accueille la célèbre [[Place du Tertre]], connue pour ses [[artistes]] et ses peintres de rue ?
+Quel arrondissement parisien accueille la célèbre [[Place du Tertre]], connue pour ses artistes et ses peintres de rue ?
 
 Dans quel arrondissement se situe le quartier historique de [[Montmartre]], qui a été intégré officiellement à [[Paris]] en 1860 ?
 
@@ -43,7 +43,7 @@ Dans quel arrondissement se situe le quartier historique de [[Montmartre]], qui 
 
 Le [[18e arrondissement (Paris)]] de [[Paris]], situé sur la rive droite de la [[Seine]], est connu principalement pour abriter le célèbre quartier de [[Montmartre]], où se dresse la basilique du [[Basilique du Sacré-Cœur]], achevée en 1914.  
 
-Ce quartier est depuis longtemps un refuge pour les artistes et abrite le célèbre [[Moulin Rouge]] depuis 1889, année de l'Exposition Universelle qui a vu l'inauguration de la [[Architecture/Tour Eiffel]].  
+Ce quartier est depuis longtemps un refuge pour les artistes et abrite le célèbre [[Moulin Rouge]] depuis 1889, année de l'Exposition Universelle qui a vu l'inauguration de la [[Tour Eiffel]].  
 
 Un fait étonnant concernant le 18e arrondissement est qu'il détient le record de la rue officiellement la plus courte de [[Paris]], la rue des [[Degrés]], qui ne mesure que 5,75 mètres de long.  
 

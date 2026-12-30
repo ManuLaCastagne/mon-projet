@@ -34,9 +34,9 @@ culture_g_justification: "Nageur français champion du monde et d'Europe, utile 
 
 Quel nageur français a remporté cinq médailles d'or aux championnats d'Europe de natation entre [[2010]] et [[2016]] ?
 
-Qui a été élu champion du monde du 100 mètres dos lors des [[championnats du monde de natation 2011]] à [[Shanghai]] ?
+Qui a été élu champion du monde du 100 mètres dos lors des championnats du monde de natation 2011 à [[Shanghai]] ?
 
-Quel athlète français s'est illustré en remportant une médaille d'or lors des [[championnats du monde de natation 2017]] à [[Budapest]] malgré avoir annoncé sa future retraite cette même année ?
+Quel athlète français s'est illustré en remportant une médaille d'or lors des championnats du monde de natation 2017 à [[Budapest]] malgré avoir annoncé sa future retraite cette même année ?
 
 ###### Description
 

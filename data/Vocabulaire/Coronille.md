@@ -27,4 +27,4 @@ Quel genre de plante, appartenant à la famille des [[Fabacées]], est souvent t
 
 La "coronille" est un terme désignant des plantes du genre *Coronilla*, appartenant à la famille des [[Fabacées]]. Parmi ces espèces, la [[Coronille arbrisseau]] est particulièrement prisée pour ses fleurs jaunes éclatantes et son utilisation comme plante ornementale dans les jardins méditerranéens. 
 
-En langue provençale, la coronille est parfois mentionnée dans la littérature, inspirant des poètes tels que [[Frédéric Mistral]], qui a célébré la flore locale dans ses écrits. De plus, elle est souvent associée à des pratiques de phytothérapie, bien que son utilisation médicinale soit moins connue que celle d'autres plantes de la même famille, comme le [[trèfle]] ou le [[sainfoin]].
+En langue provençale, la coronille est parfois mentionnée dans la littérature, inspirant des poètes tels que [[Frédéric Mistral]], qui a célébré la flore locale dans ses écrits. De plus, elle est souvent associée à des pratiques de phytothérapie, bien que son utilisation médicinale soit moins connue que celle d'autres plantes de la même famille, comme le trèfle ou le sainfoin.

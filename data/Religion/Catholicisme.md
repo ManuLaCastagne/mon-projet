@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 Quel mouvement religieux, officiel depuis l'an [[380]] avec l'édit de [[Thessalonique]], est devenu la religion d'État de l'[[Empire Romain]] sous l'empereur [[Théodose Ier]] ?
 
-Quelle religion, caractérisée par la vénération des [[saints]] et la présence du [[pape]] comme figure centrale, a vu la création de l'[[État du Vatican]] en [[1929]] par les [[accords du Latran]] ?
+Quelle religion, caractérisée par la vénération des saints et la présence du pape comme figure centrale, a vu la création de l'[[État du Vatican]] en [[1929]] par les [[accords du Latran]] ?
 
 Quelle foi monothéiste, pratiquée par environ 1,3 milliard de personnes dans le monde, a été au cœur du [[Concile de Trente]] entre [[1545]] et [[1563]], entraînant une réforme profonde en réponse à la [[Réforme Protestante]] ?
 

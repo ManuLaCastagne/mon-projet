@@ -32,7 +32,7 @@ revue_claude: 2026-12-15
 
 Dans quel film de [[John Sturges]] sorti en 1960 peut-on voir un groupe de héros réunis pour défendre un village mexicain contre des bandits? <!-- score: 5 -->
 
-Quel classique du [[western]] américain est un remake du film japonais [[Les Sept Samouraïs]] de [[Akira Kurosawa]] sorti en 1954?
+Quel classique du western américain est un remake du film japonais [[Les Sept Samouraïs]] de [[Akira Kurosawa]] sorti en 1954?
 
 Dans quel western de 1960 [[Steve McQueen]] simula-t-il un accident de voiture pour pouvoir y jouer malgré son contrat pour la série ''[[Au nom de la loi (série télévisée, 1958)|Au nom de la loi]]'' ?
 

@@ -35,4 +35,4 @@ Leur espèce la plus couramment domestiquée est le [[Lapin européen]], introdu
 
 Un fait étonnant concernant les lapins est qu'ils peuvent ronger des câbles électriques et des fils en plastique, ce qui, dans certains cas, a occasionné des interruptions de service, notamment lors des missions spatiales de la [[NASA]] dans les années [[1970]].
 
-Le [[lapin flamand géant]], une race développée au milieu du [[XVIe siècle]] en [[Flandre]], détient le record du plus grand spécimen de lapin du monde avec un individu mesurant près de 1,3 mètre de long.
+Le lapin flamand géant, une race développée au milieu du [[XVIe siècle]] en [[Flandre]], détient le record du plus grand spécimen de lapin du monde avec un individu mesurant près de 1,3 mètre de long.

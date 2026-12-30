@@ -32,7 +32,7 @@ Quelle fille d'[[Henri II]] épouse [[Henri de Navarre]] en août [[1572]], quel
 
 Quelle reine de France, surnommée la "[[Reine Margot]]", a vu son mariage avec [[Henri de Navarre]] annulé en [[1599]], bien qu'elle soit restée influente à la cour royale ?
 
-Quelle sœur du roi [[Charles IX de France]] a joué un rôle majeur dans les négociations diplomatiques entre [[catholiques]] et [[protestants]] au XVIᵉ siècle, devenant l'une des figures emblématiques des guerres de religion en France ?
+Quelle sœur du roi [[Charles IX de France]] a joué un rôle majeur dans les négociations diplomatiques entre catholiques et protestants au XVIᵉ siècle, devenant l'une des figures emblématiques des guerres de religion en France ?
 
 ###### Description
 

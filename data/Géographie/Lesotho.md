@@ -35,7 +35,7 @@ Quel pays enclavé dans l'[[Afrique du Sud]] a tout son territoire situé à plu
 
 Quel pays, indépendant du Royaume-Uni le 4 octobre 1966, doit son nom au peuple des Sothos ?
 
-Quel pays d'[[Afrique]] du Sud a pour monnaie le [[loti]], qui est fixé à parité avec le [[rand]] sud-africain depuis son introduction en 1980 ?
+Quel pays d'[[Afrique]] du Sud a pour monnaie le loti, qui est fixé à parité avec le rand sud-africain depuis son introduction en 1980 ?
 
 ###### Description
 

@@ -38,6 +38,6 @@ Qui a supervisé la construction de l'[[Escurial]], un des palais-monastères le
 
 Il était connu pour son empire considérable, incluant non seulement l'Espagne, mais aussi les Pays-Bas espagnols, une grande partie de l'Italie, et d'immenses territoires en Amérique. 
 
-Fait moins connu, il a ordonné la construction du monastère de [[l'Escurial]] près de [[Madrid]], qui est devenu non seulement un lieu de sépulture royal mais aussi une bibliothèque de renommée internationale, abritant une précieuse collection de manuscrits.
+Fait moins connu, il a ordonné la construction du monastère de l'[[Escurial]] près de [[Madrid]], qui est devenu non seulement un lieu de sépulture royal mais aussi une bibliothèque de renommée internationale, abritant une précieuse collection de manuscrits.
 
-Sa flotte a subi une célèbre défaite face à l'Angleterre en 1588, lorsque [[l'Invincible Armada]] a été décimée par des tempêtes et des attaques de la marine anglaise.
+Sa flotte a subi une célèbre défaite face à l'Angleterre en 1588, lorsque l'[[Invincible Armada]] a été décimée par des tempêtes et des attaques de la marine anglaise.

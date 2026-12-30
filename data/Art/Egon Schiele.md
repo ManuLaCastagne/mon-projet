@@ -37,7 +37,7 @@ revue_claude: 2026-12-23
 
 ###### Questions
 
-Quel peintre expressionniste autrichien, né en 1890 à Tulln, meurt à Vienne en 1918 de la [[grippe espagnole]], comme son épouse enceinte ?
+Quel peintre expressionniste autrichien, né en 1890 à Tulln, meurt à Vienne en 1918 de la grippe espagnole, comme son épouse enceinte ?
 
 Quel peintre autrichien, influencé par [[Gustav Klimt]], fonde fin 1909 la Neukunstgruppe, « groupe de l'Art nouveau » ?
 

@@ -34,6 +34,6 @@ Quel système d'écriture utilisé par les anciens peuples nordiques est mention
 
 ###### Description
 
-Les runes sont un système d'écriture utilisé par les anciens peuples germaniques, notamment entre le IIIe et le XIIIe siècle. L'un des alphabets runiques les plus connus est le Futhark, dont la forme complète comprend 24 caractères et a été utilisé à partir de [[l'an 150]] de notre ère. Un fait étonnant est que la plus ancienne inscription runique découverte à ce jour, trouvée sur un peigne à [[Vimose]] au [[Danemark]], date de cette même période.
+Les runes sont un système d'écriture utilisé par les anciens peuples germaniques, notamment entre le IIIe et le XIIIe siècle. L'un des alphabets runiques les plus connus est le Futhark, dont la forme complète comprend 24 caractères et a été utilisé à partir de l'an 150 de notre ère. Un fait étonnant est que la plus ancienne inscription runique découverte à ce jour, trouvée sur un peigne à [[Vimose]] au [[Danemark]], date de cette même période.
 
 Bien que souvent associées à des pratiques mystiques par la culture moderne, les runes servaient principalement à des fins quotidiennes et administratives, comme l'attestent de nombreuses découvertes archéologiques.

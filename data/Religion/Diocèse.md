@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le terme employé pour désigner une circonscription territoriale sous la juridiction d'un [[évêque]] dans l'[[Église catholique]] depuis le [[IVe siècle]] ?
+Quel est le terme employé pour désigner une circonscription territoriale sous la juridiction d'un évêque dans l'[[Église catholique]] depuis le [[IVe siècle]] ?
 
 Comment nomme-t-on une entité administrative qui, lors du [[Concordat de 1801]], a été réorganisée en France pour aligner les frontières ecclésiastiques sur les frontières départementales ?
 

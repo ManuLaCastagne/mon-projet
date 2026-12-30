@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 Dans quel lieu mythologique [[Zeus]] était-il vénéré, notamment par des prêtres qui interprétaient le son du feuillage comme des messages divins ?
 
-Quelle célèbre [[forêt]] de la [[mythologie grecque]], mentionnée dès le VIIIe siècle av. J.-C. par [[Homère]] dans l'[[Iliade]], est associée à un oracle prédisant par le bruit du vent dans les feuilles de chêne ? <!-- score: 5 -->
+Quelle célèbre forêt de la [[mythologie grecque]], mentionnée dès le VIIIe siècle av. J.-C. par [[Homère]] dans l'[[Iliade]], est associée à un oracle prédisant par le bruit du vent dans les feuilles de chêne ? <!-- score: 5 -->
 ###### Description
 
 La [[forêt de Dodone]], située en [[Épire]] dans l'actuelle Grèce, est célèbre pour avoir abrité l'un des plus anciens et vénérés sanctuaires dédiés à [[Zeus]]. 

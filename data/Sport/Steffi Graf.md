@@ -35,9 +35,9 @@ revue_claude: 2026-12-12
 
 Quelle joueuse de tennis reste 377 semaines numéro un mondiale, dont 186 semaines consécutives ?
 
-Quelle championne du monde du [[tennis]] a remporté son premier titre du [[Grand Chelem]] à l'âge de 17 ans lors du [[Roland-Garros]] de [[1987]] ?  
+Quelle championne du monde du tennis a remporté son premier titre du [[Grand Chelem]] à l'âge de 17 ans lors du [[Roland-Garros]] de [[1987]] ?  
 
-Quel prodige allemand du [[tennis]], marié à [[Andre Agassi]], a dominé le circuit WTA avec 22 titres du [[Grand Chelem]] avant de prendre sa retraite en [[1999]] ?
+Quel prodige allemand du tennis, marié à [[Andre Agassi]], a dominé le circuit WTA avec 22 titres du [[Grand Chelem]] avant de prendre sa retraite en [[1999]] ?
 
 ###### Description
 

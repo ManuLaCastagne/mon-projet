@@ -50,4 +50,4 @@ Reconnu pour ses récits de voyages, il a remporté le [[Prix Médicis]] essai e
 
 Fait intéressant, en 2014, une chute lors d'une ascension l'a plongé dans le coma durant plusieurs semaines, mais il a malgré tout repris ses aventures avec encore plus de détermination.
 
-En parallèle de sa carrière littéraire, il a soutenu des projets comme [[Le voyage de la Promesse]], une traversée à moto reliant France et [[Kazakhstan]] pour célébrer le 45e anniversaire de la déclaration de [[l'Association Française Transplant]] en 2010.
+En parallèle de sa carrière littéraire, il a soutenu des projets comme [[Le voyage de la Promesse]], une traversée à moto reliant France et [[Kazakhstan]] pour célébrer le 45e anniversaire de la déclaration de l'[[Association Française Transplant]] en 2010.

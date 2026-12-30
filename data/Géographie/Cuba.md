@@ -38,7 +38,7 @@ Quel pays des Antilles, dans lequel le [[base-ball]] est très populaire, possè
 
 De quel pays « [[La Bayamesa]] », dont les paroles sont dues à [[Pedro Figueredo]], est-elle l'hymne national ?
 
-Sur quelle île des [[Caraïbes]] la [[crise des missiles]] a-t-elle eu lieu en 1962 ? <!-- score: 7 -->
+Sur quelle île des [[Caraïbes]] la crise des missiles a-t-elle eu lieu en 1962 ? <!-- score: 7 -->
 
 ###### Description
 

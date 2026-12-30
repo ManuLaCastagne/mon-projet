@@ -27,7 +27,7 @@ culture_g_justification: "Premier empereur de Chine, relié à l’unification c
 
 ###### Questions
 
-Quel empereur a ordonné la construction de l'immense [[armée de terre cuite]] située près de Xi'an, découverte en 1974 ?
+Quel empereur a ordonné la construction de l'immense armée de terre cuite située près de Xi'an, découverte en 1974 ?
 
 Quel souverain chinois a créé la [[Grande Muraille de Chine]] telle que nous la connaissons aujourd'hui en unifiant plusieurs murs existants sous sa dynastie en [[221 av. J.-C.]]
 

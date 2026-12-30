@@ -25,7 +25,7 @@ revue_claude: 2026-12-27
 
 Quel est le nom de l'hormone découverte par [[Frederick Banting]] et [[Charles Best]] en [[1921]] qui joue un rôle crucial dans la régulation de la glycémie?
 
-Quel traitement révolutionnaire a été introduit au début des années [[1920]] pour le [[diabète]] de type 1, remplaçant les régimes alimentaires stricts de l'époque?
+Quel traitement révolutionnaire a été introduit au début des années [[1920]] pour le diabète de type 1, remplaçant les régimes alimentaires stricts de l'époque?
 
 Quel est le nom de l'hormone produite par les [[îlots de Langerhans]] du [[pancréas]], essentielle pour l'absorption du glucose par les cellules du corps?
 

@@ -26,7 +26,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom de la déesse associée à la fois à la [[sorcellerie]], aux [[carrefours]] et aux lieux sauvages dans la [[mythologie grecque]] ?
+Quel est le nom de la déesse associée à la fois à la sorcellerie, aux carrefours et aux lieux sauvages dans la [[mythologie grecque]] ?
 
 Qui est la déesse souvent représentée avec trois formes, ou visages, ce qui reflète son rôle de gardienne des portes et des transitions dans la [[mythologie grecque]], et est régulièrement associée à des rites pratiqués au cours du 5ème siècle avant notre ère ? <!-- score: 3 -->
 

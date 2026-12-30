@@ -33,7 +33,7 @@ revue_claude: 2026-12-17
 
 Quel axe routier reliait [[Chicago]] à [[Santa Monica]] à partir de 1926 ?
 
-Quel itinéraire iconique de [[3 940 km]] traverse huit États américains et est souvent surnommé "[[Main Street of America]]" ? <!-- score: 4 -->
+Quel itinéraire iconique de 3 940 km traverse huit États américains et est souvent surnommé "[[Main Street of America]]" ? <!-- score: 4 -->
 
 Quel axe américain, surnommé « The Mother Road », est officiellement déclassé en 1985 ?
 

@@ -35,7 +35,7 @@ culture_g_justification: "Légende du hockey sur glace, associée aux Penguins, 
 
 Quel joueur légendaire de [[hockey sur glace]] a été propriétaire des [[Penguins de Pittsburgh]] après avoir aidé à sauver l'équipe de la faillite en 1999 ?
 
-Quel ancien joueur de [[hockey]] a été intronisé au [[Temple de la renommée du hockey]] directement après sa première retraite en 1997, sans attendre la période habituelle de trois ans ? <!-- score: 6 -->
+Quel ancien joueur de hockey a été intronisé au [[Temple de la renommée du hockey]] directement après sa première retraite en 1997, sans attendre la période habituelle de trois ans ? <!-- score: 6 -->
 
 Quel joueur des [[Penguins de Pittsburgh]] a réalisé l'exploit d'avoir marqué cinq types de buts différents (à égalité numérique, en supériorité numérique, en infériorité numérique, sur un tir de pénalité et dans un filet désert) lors d'un match contre les [[Devils du New Jersey]] en 1988 ? <!-- score: 1 -->
 

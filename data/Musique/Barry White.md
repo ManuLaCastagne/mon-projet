@@ -39,7 +39,7 @@ Quel chanteur sort en 1976 l'album « Let the Music Play » ?
 
 Quel chanteur, condamné à 17 ans pour le vol de 300 enjoliveurs, décide en prison de se consacrer à la musique ?
 
-[[Can't Get Enough of Your Love, Babe|Can't get enough of your love, babe]] et "You're the first, the last my everything"… qu'on le surnommait le [[maestro de l'amour]] ?
+[[Can't Get Enough of Your Love, Babe|Can't get enough of your love, babe]] et "You're the first, the last my everything"… qu'on le surnommait le maestro de l'amour ?
 
 Quel chanteur, dont les ventes dépassent 100 millions de disques, chante « [[You're the First, the Last, My Everything]] » ?
 

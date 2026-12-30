@@ -28,11 +28,11 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Dans le [[calendrier républicain français]], quel mois commence le 20 avril et se termine le 19 mai ?  
+Dans le calendrier républicain français, quel mois commence le 20 avril et se termine le 19 mai ?  
 
-Quel mois du [[calendrier républicain]] a été nommé ainsi pour évoquer la période de floraison des végétaux dans l’hémisphère nord, marquant le retour du printemps en [[1794]] ?  
+Quel mois du calendrier républicain a été nommé ainsi pour évoquer la période de floraison des végétaux dans l’hémisphère nord, marquant le retour du printemps en [[1794]] ?  
 
-Durant la [[Révolution française]], comment appelait-on le huitième mois du [[calendrier révolutionnaire]], mis en place à partir de [[1793]] ?
+Durant la [[Révolution française]], comment appelait-on le huitième mois du calendrier révolutionnaire, mis en place à partir de [[1793]] ?
 
 ###### Description
 

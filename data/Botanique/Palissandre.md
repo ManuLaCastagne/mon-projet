@@ -10,4 +10,4 @@ revue_claude: 2026-12-28
 
 ###### Questions
 
-Dans quel bois dur et veiné, provenant d'Amérique tropicale et de [[Madagascar]], fabrique-t-on les lames du [[xylophone]] ?
+Dans quel bois dur et veiné, provenant d'Amérique tropicale et de [[Madagascar]], fabrique-t-on les lames du xylophone ?

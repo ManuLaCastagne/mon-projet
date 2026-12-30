@@ -32,7 +32,7 @@ Dans quelle période de l'histoire humaine, située entre environ [[3000 av. J.-
 
 ###### Description
 
-L'[[Âge de bronze]] est une période historique qui s'étend approximativement de [[-3300]] à [[-1200 av. J.-C.]] et est marquée par l'usage prédominant du bronze pour la fabrication d'outils et d'armes. Cette époque a vu des civilisations prospérer, telles que celles de [[Mésopotamie]], de [[l'Égypte antique]] et des civilisations mycéniennes et minoennes en [[Grèce]]. 
+L'[[Âge de bronze]] est une période historique qui s'étend approximativement de [[-3300]] à [[-1200 av. J.-C.]] et est marquée par l'usage prédominant du bronze pour la fabrication d'outils et d'armes. Cette époque a vu des civilisations prospérer, telles que celles de [[Mésopotamie]], de l'[[Égypte antique]] et des civilisations mycéniennes et minoennes en [[Grèce]]. 
 
 Un fait étonnant est que la technique de la métallurgie du bronze a permis à des sociétés comme les [[Hittites]] de produire des armes plus avancées, contribuant à leur expansion rapide et à leur domination en [[Anatolie]]. 
 

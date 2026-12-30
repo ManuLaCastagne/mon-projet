@@ -33,6 +33,6 @@ Le cachalot, dont le nom scientifique est *Physeter macrocephalus*, est le plus 
 
 [[Moby Dick]], le célèbre roman de [[Herman Melville]] publié en [[1851]], a popularisé l'image du cachalot blanc et féroce, bien qu'en réalité, ces créatures tendent à éviter les confrontations avec les humains. 
 
-Un fait étonnant sur le cachalot est sa capacité à plonger à plus de [[2 250]] mètres de profondeur, un exploit qui en fait l'un des champions toute catégorie des profondeurs océaniques, générant un intérêt scientifique particulier pour son adaptation physiologique unique. 
+Un fait étonnant sur le cachalot est sa capacité à plonger à plus de 2 250 mètres de profondeur, un exploit qui en fait l'un des champions toute catégorie des profondeurs océaniques, générant un intérêt scientifique particulier pour son adaptation physiologique unique. 
 
 En [[1988]], une excursion dans l'Atlantique Nord par des chercheurs italiens a révélé que les communications sonores entre cachalots pouvaient être entendues jusqu'à 16 kilomètres de distance, soulignant l'importance de ces sons dans leur navigation et interaction sociale.

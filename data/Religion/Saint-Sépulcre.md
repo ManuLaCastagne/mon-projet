@@ -35,7 +35,7 @@ Quel est le nom de l'église dans laquelle [[Hélène (impératrice)|Hélène]],
 
 Quel est le site sacré situé à l'intérieur de l'enceinte de la [[Vieille Ville de Jérusalem]] qui est considéré comme le lieu de la crucifixion et de l'inhumation de [[Jésus]] ?
 
-Quel lieu saint chrétien a été disputé pendant les [[croisades]] et est administré depuis [[1852]] par plusieurs confessions chrétiennes sous le régime du [[statu quo]] ?
+Quel lieu saint chrétien a été disputé pendant les croisades et est administré depuis [[1852]] par plusieurs confessions chrétiennes sous le régime du statu quo ?
 
 ###### Description
 
@@ -45,4 +45,4 @@ L'église originale a été construite en 335 après J.-C. par l'empereur romain
 
 Un fait étonnant concernant le [[Saint-Sépulcre]] est qu'il abrite le seul escalier connu dans le christianisme médiéval qui permet de descendre au niveau où, selon la tradition, se trouvait le tombeau d'[[Adam]]. 
 
-De plus, cet édifice est le théâtre d'une cérémonie unique chaque année depuis des siècles : la descente du [[Feu Sacré]], célébrée chaque [[samedi saint]], un événement considéré comme miraculeux par de nombreuses confessions chrétiennes.
+De plus, cet édifice est le théâtre d'une cérémonie unique chaque année depuis des siècles : la descente du [[Feu Sacré]], célébrée chaque samedi saint, un événement considéré comme miraculeux par de nombreuses confessions chrétiennes.

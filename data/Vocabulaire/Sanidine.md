@@ -22,11 +22,11 @@ indice_6 :
 
 Quel est le nom du minéral que l'on trouve sous forme cristallisée dans les anciennes coulées de lave, et qui fait partie des tectosilicates ?
 
-Comment s'appelle le minéral qui est une variété de [[feldspath potassique]] et se trouve fréquemment dans les laves ?
+Comment s'appelle le minéral qui est une variété de feldspath potassique et se trouve fréquemment dans les laves ?
 
 ###### Description
 
-La **sanidine** est une variété de [[feldspath]] potassique, souvent présente sous forme de cristaux transparents ou vitreux dans les roches volcaniques comme la [[rhyolite]]. 
+La **sanidine** est une variété de feldspath potassique, souvent présente sous forme de cristaux transparents ou vitreux dans les roches volcaniques comme la [[rhyolite]]. 
 
 Le nom de la sanidine provient du mot grec "sanis", qui signifie "planche", en raison de l'apparence plate de ses cristaux. [[Abraham Gottlob Werner]], célèbre géologue allemand, fut l'un des premiers à classifier cette variété de feldspath au XVIIIe siècle. 
 

@@ -31,7 +31,7 @@ revue_claude: 2026-12-27
 
 Quel pape, emprisonné par Napoléon, signa en 1813 le concordat de Fontainebleau avant d'être libéré en 1814 ?
 
-Quel [[pape]] a excommunié [[Napoléon Bonaparte]] en [[1809]] après l'annexion des [[États pontificaux]] par l'[[Empire français]] ?
+Quel pape a excommunié [[Napoléon Bonaparte]] en [[1809]] après l'annexion des [[États pontificaux]] par l'[[Empire français]] ?
 
 Quel pape restaura la Compagnie de Jésus en 1814, quarante et un ans après sa suppression par Clément XIV ?
 

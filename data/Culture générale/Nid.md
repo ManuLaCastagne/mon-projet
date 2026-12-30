@@ -36,7 +36,7 @@ revue_claude: 2026-12-28
 
 Quel terme désigne la structure construite par les [[oiseaux]] pour déposer leurs œufs depuis la nuit des temps ? 
 
-Quel terme désigne la structure de brindilles, d'herbes ou de mousses que le [[faucon pèlerin]] réutilise parfois après son abandon par d'autres espèces ?
+Quel terme désigne la structure de brindilles, d'herbes ou de mousses que le faucon pèlerin réutilise parfois après son abandon par d'autres espèces ?
 
 Comment appelle-t-on les structures de salive fabriquées par certains martinets, comestibles et improprement dites « d'hirondelles » ?
 

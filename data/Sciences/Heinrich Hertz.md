@@ -30,9 +30,9 @@ culture_g_justification: "Hertz est un repère fréquent reliant ondes électrom
 
 En 1887, quel physicien allemand réussit grâce à un oscillateur à produire des ondes électromagnétiques et à en déterminer leur vitesse ?
 
-Quel physicien allemand a démontré l'existence des [[ondes électromagnétiques]] en 1887 ?
+Quel physicien allemand a démontré l'existence des ondes électromagnétiques en 1887 ?
 
-Quel scientifique a donné son nom à l'unité de fréquence équivalente à un cycle par seconde, introduite en 1930, et qui mesure la fréquence des phénomènes périodiques dans le [[système international d'unités]] ?
+Quel scientifique a donné son nom à l'unité de fréquence équivalente à un cycle par seconde, introduite en 1930, et qui mesure la fréquence des phénomènes périodiques dans le système international d'unités ?
 
 Qui a été reconnu pour ses expériences de 1886 à 1889, qui ont conduit à la démonstration expérimentale des théories de [[James Clerk Maxwell]] sur le rayonnement électromagnétique ?
 

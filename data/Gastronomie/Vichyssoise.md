@@ -5,5 +5,5 @@ culture_g_justification: "Potage classique associé à Vichy, offrant quelques l
 
 ###### Questions 
 
-Quel potage aux poireaux et à la pomme de terre, lié à la crème fraîche, doit son nom à une ville [[de l']]Allier?
+Quel potage aux poireaux et à la pomme de terre, lié à la crème fraîche, doit son nom à une ville de l'Allier?
 

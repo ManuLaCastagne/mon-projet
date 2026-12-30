@@ -28,9 +28,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Pendant quelle période géologique, ayant pris fin il y a environ [[66 millions d'années]], les [[dinosaures]] ont-ils dominé la terre avant leur extinction ?
+Pendant quelle période géologique, ayant pris fin il y a environ 66 millions d'années, les [[dinosaures]] ont-ils dominé la terre avant leur extinction ?
 
-Dans quelle période géologique la première apparition des [[plantes à fleurs]] a-t-elle eu lieu, transformant considérablement les écosystèmes terrestres ?
+Dans quelle période géologique la première apparition des plantes à fleurs a-t-elle eu lieu, transformant considérablement les écosystèmes terrestres ?
 
 ###### Description
 

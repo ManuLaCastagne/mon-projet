@@ -33,7 +33,7 @@ revue_claude: 2026-12-26
 
 Quel soulèvement a eu lieu en [[1921]] lorsque des marins se sont révoltés contre le gouvernement bolchevik, exigeant des réformes politiques et économiques à [[Lénine]] ? <!-- score: 4 -->
 
-Quel port militaire a été la scène d'une mutinerie célèbre pendant la [[première Guerre mondiale]] en 1917, affectant la [[marine impériale russe]] et influençant la [[Révolution russe]] ?
+Quel port militaire a été la scène d'une mutinerie célèbre pendant la [[première Guerre mondiale]] en 1917, affectant la marine impériale russe et influençant la [[Révolution russe]] ?
 
 ###### Description
 

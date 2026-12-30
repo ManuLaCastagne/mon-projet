@@ -37,7 +37,7 @@ Quel film, réalisé par [[Michael Bay]] et mettant en vedette [[Bruce Willis]],
 
 ###### Description
 
-[[Armageddon]] est un film de science-fiction réalisé par [[Michael Bay]], sorti en 1998. Le scénario suit un groupe de foreurs pétroliers recrutés par la NASA pour détruire un [[astéroïde]] géant se dirigeant vers la Terre. 
+[[Armageddon]] est un film de science-fiction réalisé par [[Michael Bay]], sorti en 1998. Le scénario suit un groupe de foreurs pétroliers recrutés par la NASA pour détruire un astéroïde géant se dirigeant vers la Terre. 
 
 Parmi les acteurs principaux, on retrouve [[Bruce Willis]] dans le rôle de [[Harry Stamper]], le leader de l'équipe, accompagné par [[Ben Affleck]] et [[Liv Tyler]]. 
 

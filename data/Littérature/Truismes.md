@@ -45,6 +45,6 @@ Quel roman de [[Marie Darrieussecq]], traduit dans plus de quarante pays, a conn
 
 L'ouvrage connaît un succès retentissant dès sa sortie, se vendant à plus de 300 000 exemplaires en France, un chiffre exceptionnel pour une première œuvre. 
 
-Fait peu connu, [[Truismes]] a été traduit en plus de 20 langues, et fait partie des rares romans contemporains à avoir été traduits en [[espéranto]], en 1999. 
+Fait peu connu, [[Truismes]] a été traduit en plus de 20 langues, et fait partie des rares romans contemporains à avoir été traduits en espéranto, en 1999. 
 
 Ce livre marque le début de la carrière prolifique de [[Marie Darrieussecq]], qui est aujourd'hui reconnue comme l'une des voix majeures de la littérature française contemporaine.

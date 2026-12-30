@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom de la famille d'insectes dont font partie les [[guêpes]], souvent reconnues pour leur structure sociale complexe et leur capacité à piquer pour se défendre?
+Quel est le nom de la famille d'insectes dont font partie les guêpes, souvent reconnues pour leur structure sociale complexe et leur capacité à piquer pour se défendre?
 
 ###### Description
 

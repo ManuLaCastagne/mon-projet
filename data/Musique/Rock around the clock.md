@@ -32,11 +32,11 @@ revue_claude: 2026-12-09
 
 Quelle chanson de [[Bill Haley & His Comets]] doit son succès mondial à sa présence dans le film « [[Blackboard Jungle]] » en 1955 ?
 
-Quelle chanson de 1954 devient numéro un aux États-Unis un an après sa sortie, l'un des premiers grands succès du [[rock 'n' roll]] ?
+Quelle chanson de 1954 devient numéro un aux États-Unis un an après sa sortie, l'un des premiers grands succès du rock 'n' roll ?
 
 ###### Description
 
-[[Rock around the Clock]] est une chanson emblématique du [[rock and roll]] interprétée par [[Bill Haley & His Comets]]. 
+[[Rock around the Clock]] est une chanson emblématique du rock and roll interprétée par [[Bill Haley & His Comets]]. 
 
 Sorti en 1954, le titre connut un succès mondial après avoir été utilisé dans le film [[Blackboard Jungle]] en 1955, devenant ainsi la première chanson rock à atteindre les sommets des charts. 
 

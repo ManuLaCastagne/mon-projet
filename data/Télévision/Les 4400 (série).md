@@ -30,7 +30,7 @@ revue_claude: 2026-12-22
 
 Dans quelle série, diffusée à partir de 2004, 4 400 personnes disparues au XXe siècle réapparaissent-elles en même temps à [[Seattle]] ?
 
-Quel programme télévisé de [[science-fiction]] a été relancé en nouvelle version en [[2021]] sur [[The CW]] après avoir été un succès sur [[USA Network]] lors de sa diffusion initiale ?
+Quel programme télévisé de science-fiction a été relancé en nouvelle version en [[2021]] sur [[The CW]] après avoir été un succès sur [[USA Network]] lors de sa diffusion initiale ?
 
 Quelle série en 45 épisodes, créée par [[Scott Peters (réalisateur)|Scott Peters]], est produite par [[American Zoetrope]] ?
 

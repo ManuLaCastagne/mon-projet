@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quel instrument de mesure utilise-t-on pour déterminer l'angle d'[[élévation]] d'un astre par rapport à l'[[horizon]]?
+Quel instrument de mesure utilise-t-on pour déterminer l'angle d'élévation d'un astre par rapport à l'horizon?
 
-Quel outil est essentiel dans le domaine de l'[[astronomie]] pour mesurer la hauteur angulaire des corps célestes?
+Quel outil est essentiel dans le domaine de l'astronomie pour mesurer la hauteur angulaire des corps célestes?
 
-Quel appareil est crucial pour les [[navigateur]]s et les [[géomètre]]s afin d'obtenir des mesures angulaires précises?
+Quel appareil est crucial pour les navigateurs et les géomètres afin d'obtenir des mesures angulaires précises?
 
 ###### Description
 

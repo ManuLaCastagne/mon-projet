@@ -41,7 +41,7 @@ Quel auteur, membre actif du mouvement du [[Parnasse (poésie)|Parnasse]], a pub
 Quel écrivain a placé en tête de [[Mademoiselle de Maupin]] (1835) une préface restée célèbre, dirigée contre les visions moralistes ou utilitaires de l'art ?
 ###### Description
 
-[[Théophile Gautier]] est un écrivain et poète français né en 1811 à [[Tarbes]], connu pour ses œuvres influentes dans le courant du [[romantisme]] et plus tard dans le [[parnassien]].  
+[[Théophile Gautier]] est un écrivain et poète français né en 1811 à [[Tarbes]], connu pour ses œuvres influentes dans le courant du romantisme et plus tard dans le [[parnassien]].  
 
 Un fait étonnant : bien que principalement reconnu pour ses écrits littéraires, Gautier était également un fervent défenseur du mouvement de l'art pour l'art, notamment à travers sa préface du roman "[[Mademoiselle de Maupin]]" publiée en 1835.  
 

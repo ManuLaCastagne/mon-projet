@@ -27,7 +27,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel [[dieu nordique]], souvent associé à la protection de l'humanité, manie un marteau mythique nommé [[Mjölnir]], dont l'origine se trouve dans les récits des [[Eddas]] datant du XIIIe siècle ?  
+Quel dieu nordique, souvent associé à la protection de l'humanité, manie un marteau mythique nommé [[Mjölnir]], dont l'origine se trouve dans les récits des [[Eddas]] datant du XIIIe siècle ?  
 
 Quel dieu nordique, fils d'[[Odin]] et de [[Jörd]], manie le marteau [[Mjöllnir]] ?
 

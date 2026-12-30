@@ -31,7 +31,7 @@ revue_claude: 2026-12-25
 
 Quel homme politique et abolitionniste français a joué un rôle majeur dans l'abolition de l'esclavage en France en [[1848]] ? 
 
-Quel député de [[la Martinique]] et de [[la Guadeloupe]] était célèbre pour son action en faveur de la fin de l'esclavage au XIXe siècle ?
+Quel député de la [[Martinique]] et de la [[Guadeloupe]] était célèbre pour son action en faveur de la fin de l'esclavage au XIXe siècle ?
 
 Quel sous-secrétaire d'État à la Marine prépare le décret d'abolition de l'esclavage dans les colonies françaises du 27 avril [[1848]] ?
 

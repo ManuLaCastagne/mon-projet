@@ -28,7 +28,7 @@ revue_claude: 2026-12-12
 
 ###### Questions
 
-Quel [[footballeur]] italien a marqué trois buts lors du match de la [[Coupe du Monde]] contre le [[Brésil]] en [[1982]]?  
+Quel footballeur italien a marqué trois buts lors du match de la [[Coupe du Monde]] contre le [[Brésil]] en [[1982]]?  
 
 Quel attaquant italien, impliqué en 1980 dans le scandale du Totonero, est suspendu deux ans ?
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Quel était le dernier [[poilu]] survivant de la [[Première Guerre mondiale]], décédé en [[2008]] ? 
+Quel était le dernier poilu survivant de la [[Première Guerre mondiale]], décédé en [[2008]] ? 
 
 Quel soldat d'origine italienne, dernier poilu, s'éteint en 2008 à l'âge de 110 ans ?
 

@@ -26,7 +26,7 @@ culture_g_justification: "Variété de pomme très spécifique, dont la connaiss
 
 ###### Description
 
-Le [[Boskoop]] est en réalité une variété de [[pommier]] dont le nom scientifique est *[[Malus domestica]] 'Reinette de Montvoisin'*, appartenant à la famille des [[Rosacées]]. 
+Le [[Boskoop]] est en réalité une variété de pommier dont le nom scientifique est *[[Malus domestica]] 'Reinette de Montvoisin'*, appartenant à la famille des [[Rosacées]]. 
 
 Originaire des [[Pays-Bas]] au XIXe siècle, cette pomme a été découverte par hasard dans la pépinière de [[Wilhelm Ottolander]] à [[Boskoop]] en 1856. 
 

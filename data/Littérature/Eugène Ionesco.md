@@ -47,7 +47,7 @@ Quel dramaturge né à Slatina, en Roumanie, a écrit ''La Leçon'' (1951) et ''
 
 ###### Description
 
-[[Eugène Ionesco]], né le 26 novembre 1909 à [[Slatina]] en [[Roumanie]] et mort le 28 mars 1994 à [[Paris]], est un dramaturge majeur du XXe siècle, considéré comme une figure emblématique du [[théâtre de l'absurde]]. 
+[[Eugène Ionesco]], né le 26 novembre 1909 à [[Slatina]] en [[Roumanie]] et mort le 28 mars 1994 à [[Paris]], est un dramaturge majeur du XXe siècle, considéré comme une figure emblématique du théâtre de l'absurde. 
 
 Parmi ses œuvres les plus célèbres, on retrouve "[[La Cantatrice chauve]]" (1950), qui est souvent jouée dans le monde entier et est connue pour sa critique de la banalité du quotidien et du non-sens des dialogues conventionnels. 
 

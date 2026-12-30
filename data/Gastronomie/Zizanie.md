@@ -7,5 +7,5 @@ culture_g_justification: "La plante et son nom littéraire sont peu mobilisés d
 ---
 ###### Questions 
 
-Quelle graminée aquatique, également appelé "[[riz du Canada]]" ou "[[riz sauvage]]", est synonyme de dispute ?
+Quelle graminée aquatique, également appelé "[[riz du Canada]]" ou "riz sauvage", est synonyme de dispute ?
 

@@ -22,7 +22,7 @@ indice_6 :
 
 Quel est le nom du canal excréteur de l'embryon qui relie la vessie au sac vitellin chez les mammifères, et qui est parfois présent sous forme résiduelle chez l'adulte sous le nom de ligament ombilical médian ?
 
-Comment appelle-t-on la structure embryonnaire qui joue un rôle dans l'élimination des déchets liquides avant la formation complète des reins chez les [[vertébrés]] ?
+Comment appelle-t-on la structure embryonnaire qui joue un rôle dans l'élimination des déchets liquides avant la formation complète des reins chez les vertébrés ?
 
 Quel terme est utilisé pour décrire le conduit résiduel qui peut se transformer en kyste urinaire en cas d'oblitération incomplète après la naissance dans le développement humain embryonnaire ?
 

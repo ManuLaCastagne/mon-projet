@@ -34,7 +34,7 @@ Dans quel film d'animation des studios [[Pixar]] sorti en 2017 le jeune [[Miguel
 
 Quel film d'animation de 2017 remporte l'Oscar de la meilleure chanson avec « Remember Me » (« Ne m'oublie pas ») ?
 
-Quel film d'[[animation]] a remporté l'Oscar du meilleur film d'animation en 2018 pour son interprétation unique de la fête mexicaine [[Día de los Muertos]] ?
+Quel film d'animation a remporté l'Oscar du meilleur film d'animation en 2018 pour son interprétation unique de la fête mexicaine [[Día de los Muertos]] ?
 
 ###### Description
 

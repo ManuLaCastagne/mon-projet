@@ -29,7 +29,7 @@ revue_claude: 2026-12-24
 
 Dans quelle marine le futur roi [[Charles III]] prend-il en 1976 le commandement du chasseur de mines HMS Bronington ?
 
-Quel corps militaire a adopté une politique de rationnement de [[citron]]s et de [[lime]]s à partir de [[1795]] pour combattre le [[scorbut]] dans ses rangs ?  
+Quel corps militaire a adopté une politique de rationnement de citrons et de limes à partir de [[1795]] pour combattre le scorbut dans ses rangs ?  
 
 Quelle institution a mis en service le premier sous-marin moderne entièrement submersible, le [[HMS Holland 1]], en [[1901]] ? <!-- score: 7 -->
 

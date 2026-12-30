@@ -37,7 +37,7 @@ Quel conifère de la famille des abiétacées à cime pyramidale et à branches 
 
 ###### Description
 
-Le [[mélèze]], bois couramment utilisé en [[architecture]], possède une résistance exceptionnelle aux intempéries, ce qui le rend particulièrement prisé pour les constructions extérieures. 
+Le [[mélèze]], bois couramment utilisé en architecture, possède une résistance exceptionnelle aux intempéries, ce qui le rend particulièrement prisé pour les constructions extérieures. 
 
 Il est notamment utilisé pour les charpentes et les bardages, et sa durée de vie dépasse souvent les 100 ans sans traitement chimique. 
 

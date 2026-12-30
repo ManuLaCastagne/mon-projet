@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom scientifique de l'animal souvent appelé le [[renard à oreilles de chauve-souris]] ?
+Quel est le nom scientifique de l'animal souvent appelé le renard à oreilles de chauve-souris ?
 
 Quel canidé d'Afrique orientale et australe, aux très grandes oreilles, se nourrit surtout d'[[Insectes|insectes]] ?
 

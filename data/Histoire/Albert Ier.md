@@ -49,9 +49,9 @@ Quel souverain belge, passionné d'escalade, meurt le 17 février 1934 d'une chu
 
 Il est souvent surnommé le "roi soldat" pour son rôle actif et son leadership lors de la [[Première Guerre mondiale]], notamment lors de la défense héroïque de son pays face à l'invasion allemande. 
 
-Passionné d'[[alpinisme]] et d'escalade, il réalise de nombreuses ascensions dans les [[Alpes]] et gravit le mont Mikeno, au Congo ; le 17 février 1934, il meurt d'une chute en s'entraînant sur les rochers de [[Marche-les-Dames]], dans la vallée de la Meuse. 
+Passionné d'alpinisme et d'escalade, il réalise de nombreuses ascensions dans les [[Alpes]] et gravit le mont Mikeno, au Congo ; le 17 février 1934, il meurt d'une chute en s'entraînant sur les rochers de [[Marche-les-Dames]], dans la vallée de la Meuse. 
 
-En novembre 1918, lors de l'entrevue de Lophem, il convainc les principaux dirigeants politiques belges d'adopter le [[suffrage universel masculin]] pur et simple.
+En novembre 1918, lors de l'entrevue de Lophem, il convainc les principaux dirigeants politiques belges d'adopter le suffrage universel masculin pur et simple.
 
 ###### Archives description
 

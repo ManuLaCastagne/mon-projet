@@ -44,7 +44,7 @@ Quel chanteur a enregistré en 1960 « Georgia on My Mind », devenue en 1979 l'
 
 ###### Description
 
-[[Ray Charles]], surnommé "The Genius", est reconnu pour avoir fusionné des genres tels que le [[gospel]], le [[jazz]], le [[blues]] et le [[R&B]] pour créer un son unique dans les années 1950. 
+[[Ray Charles]], surnommé "The Genius", est reconnu pour avoir fusionné des genres tels que le gospel, le jazz, le blues et le [[R&B]] pour créer un son unique dans les années 1950. 
 
 Bien qu’il ait perdu la vue à l’âge de sept ans, cela ne l’a pas empêché de devenir une icône musicale avec des succès intemporels comme "Georgia on My Mind" et "Hit the Road Jack". 
 

@@ -37,7 +37,7 @@ revue_claude: 2026-12-27
 
 Quelle femme a créé le premier programme de formation pour infirmières, posant ainsi les bases de la profession infirmière moderne au [[St Thomas' Hospital]] de [[Londres]] ? <!-- score: 5 -->
 
-Quel est le nom de la femme qui a utilisé des méthodes statistiques innovantes, telles que le diagramme en rose, pour améliorer les conditions sanitaires des [[hôpitaux]] pendant la [[Guerre de Crimée]] de [[1853-1856]] ?
+Quel est le nom de la femme qui a utilisé des méthodes statistiques innovantes, telles que le diagramme en rose, pour améliorer les conditions sanitaires des hôpitaux pendant la [[Guerre de Crimée]] de [[1853-1856]] ?
 ###### Description
 
 [[Florence Nightingale]] est née le 12 mai 1820 à [[Florence]], en [[Italie]], et elle est largement reconnue comme la pionnière des soins infirmiers modernes. 

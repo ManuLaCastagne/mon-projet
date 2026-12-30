@@ -43,7 +43,7 @@ Sur quelle île se trouve le lac [[Toba]], né d'une super-éruption il y a envi
 
 ###### Description
 
-[[Sumatra]] est la plus grande île de [[l'Indonésie]] et la sixième plus grande île au monde, couvrant environ 473 481 km². 
+[[Sumatra]] est la plus grande île de l'[[Indonésie]] et la sixième plus grande île au monde, couvrant environ 473 481 km². 
 
 Elle est réputée pour sa biodiversité exceptionnelle, abritant le parc national de [[Gunung Leuser]], un site classé au patrimoine mondial de l'[[UNESCO]] et un refuge pour les orangs-outans de [[Sumatra]]. 
 

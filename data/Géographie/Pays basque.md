@@ -33,7 +33,7 @@ revue_claude: 2026-12-03
 ![[Carte_Pays basque.png]]
 ###### Questions
 
-Quelle région héberge la ville de [[Guernica]], tristement célèbre pour le bombardement survenu le [[26 avril 1937]], événement immortalisé par le peintre [[Pablo Picasso]] ? 
+Quelle région héberge la ville de [[Guernica]], tristement célèbre pour le bombardement survenu le 26 avril [[1937]], événement immortalisé par le peintre [[Pablo Picasso]] ? 
 
 Dans quelle région la chanson « Gernikako Arbola » est-elle l'hymne national non officiel ?
 

@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel oiseau, appartenant à la famille des [[psittacidés]], est connu pour sa langue en forme de brosse utilisée pour se nourrir de nectar ?
+Quel oiseau, appartenant à la famille des psittacidés, est connu pour sa langue en forme de brosse utilisée pour se nourrir de nectar ?
 
 Quel volatile exotique, dont certaines espèces sont parfois confondues avec les trichoglosses, est reconnu pour ses couleurs éclatantes et son régime alimentaire basé principalement sur le nectar et le pollen ?
 

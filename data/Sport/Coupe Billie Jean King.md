@@ -36,7 +36,7 @@ Quelle compétition de tennis porte depuis 2020 le nom d'une Américaine victori
 
 La [[Coupe Billie Jean King]], anciennement connue sous le nom de "Fed Cup", est une compétition internationale de tennis féminin par équipes nationales, instaurée en [[1963]]. 
 
-Elle a été rebaptisée en [[2020]] en l'honneur de l'ancienne joueuse de tennis américaine [[Billie Jean King]], une légende de ce sport née à [[Long Beach]], en [[Géographie/Californie]]. 
+Elle a été rebaptisée en [[2020]] en l'honneur de l'ancienne joueuse de tennis américaine [[Billie Jean King]], une légende de ce sport née à [[Long Beach]], en [[Californie]]. 
 
 Un fait étonnant à propos de cette compétition est qu'en [[1999]], l'équipe des États-Unis a remporté la finale contre la Russie en n'ayant pas perdu un seul match pendant toute la durée du tournoi, une performance unique à ce jour. 
 

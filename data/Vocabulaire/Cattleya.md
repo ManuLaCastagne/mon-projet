@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom d'un genre distinctif d'orchidées apprécié pour la beauté de ses fleurs et souvent cultivé pour l'horticulture, originaire d'[[Amérique]] du [[Sud]] et [[Amérique]] [[centrale]]?
+Quel est le nom d'un genre distinctif d'orchidées apprécié pour la beauté de ses fleurs et souvent cultivé pour l'horticulture, originaire d'[[Amérique]] du [[Sud]] et [[Amérique]] centrale?
 
 Comment appelle-t-on le genre d'orchidées qui a été nommé en l'honneur du botaniste anglais [[William]] [[Cattley]]?
 

@@ -24,7 +24,7 @@ Quel est l'oiseau d'[[Amérique du Sud]] qui est également connu sous le nom d'
 
 Quel terme, emprunté à une langue autochtone de la [[Guyane]], désigne un membre des [[Psophiidae]] ?
 
-Quel nom, attesté dès le [[XVIIe siècle]], évoque un oiseau que l'on observe souvent au sol dans la forêt [[amazonienne]] ?
+Quel nom, attesté dès le [[XVIIe siècle]], évoque un oiseau que l'on observe souvent au sol dans la forêt amazonienne ?
 
 ###### Description
 

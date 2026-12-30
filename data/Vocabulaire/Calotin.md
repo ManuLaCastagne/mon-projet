@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quel surnom péjoratif utilisait-on autrefois en [[France]] pour désigner ceux qui portaient une [[calotte]], un symbole de cléricalisme ?
+Quel surnom péjoratif utilisait-on autrefois en [[France]] pour désigner ceux qui portaient une calotte, un symbole de cléricalisme ?
 
-Quel terme, considéré comme archaïque, servait à désigner les partisans du [[cléricalisme]] dans le contexte des conflits entre laïcité et religion en [[France]] au XIXe siècle ?
+Quel terme, considéré comme archaïque, servait à désigner les partisans du cléricalisme dans le contexte des conflits entre laïcité et religion en [[France]] au XIXe siècle ?
 
 ###### Description
 

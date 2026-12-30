@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 Quel est le terme latin utilisé pour désigner un représentant légal appointé pour défendre les intérêts d'une personne lors d'une procédure judiciaire, notamment lorsque celle-ci est mineure ou incapable de se représenter elle-même ?
 
-Comment appelle-t-on une personne nommée par un tribunal pour représenter une personne spécifique dans le cadre d'une affaire judiciaire spécifique, souvent utilisé dans le contexte de la [[justice]] [[familiale]] ou [[successorale]] ?
+Comment appelle-t-on une personne nommée par un tribunal pour représenter une personne spécifique dans le cadre d'une affaire judiciaire spécifique, souvent utilisé dans le contexte de la [[justice]] familiale ou successorale ?
 
 Quel est le terme qui désigne, dans le langage juridique anglo-saxon, un avocat ou un représentant désigné pour agir pour le compte d'une partie lors d'un litige et qui se limite à cette affaire particulière ?
 

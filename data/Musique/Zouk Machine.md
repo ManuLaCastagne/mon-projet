@@ -28,7 +28,7 @@ revue_claude: 2026-12-19
 
 ###### Questions 
 
-Quel trio féminin de [[zouk]] originaire de la [[Guadeloupe]] a été numéro un en 1990 avec ''Maldòn (la musique dans la peau)'' ?
+Quel trio féminin de zouk originaire de la [[Guadeloupe]] a été numéro un en 1990 avec ''Maldòn (la musique dans la peau)'' ?
 
 ###### Description
 

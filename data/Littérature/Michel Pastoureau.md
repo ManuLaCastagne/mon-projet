@@ -35,7 +35,7 @@ revue_claude: 2026-12-29
 
 ###### Questions
 
-Quel historien et spécialiste français de la [[symbolique]] a écrit une série d'ouvrages consacrés à la signification des couleurs, dont "Bleu : [[Histoire d'une couleur]]", publié en 2002 ?
+Quel historien et spécialiste français de la symbolique a écrit une série d'ouvrages consacrés à la signification des couleurs, dont "Bleu : [[Histoire d'une couleur]]", publié en 2002 ?
 
 Quel historien reçoit le prix Médicis essai en 2010 pour « Les Couleurs de nos souvenirs » ?
 

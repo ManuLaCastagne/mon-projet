@@ -30,7 +30,7 @@ Quel personnage, absent du [[Nouveau Testament]], aurait essuyé le visage de [[
 
 Quelle sainte est fêtée le 4 février par les catholiques et le 12 juillet par les orthodoxes ?
 
-Quelle figure traditionnelle de la sixième station du [[chemin de croix]] est liée à une relique de voile conservée dans la [[basilique Saint-Pierre]] ?
+Quelle figure traditionnelle de la sixième station du chemin de croix est liée à une relique de voile conservée dans la [[basilique Saint-Pierre]] ?
 
 ###### Description
 

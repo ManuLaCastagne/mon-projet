@@ -32,11 +32,11 @@ culture_g_justification: "Ancien champion de patinage artistique très spéciali
 
 ###### Questions
 
-Quel athlète français a remporté neuf titres de champion du monde en [[patinage artistique]] entre 1955 et 1961 ?
+Quel athlète français a remporté neuf titres de champion du monde en patinage artistique entre 1955 et 1961 ?
 
-Quel patineur a été le premier à réaliser un triple boucle piqué dans une compétition officielle de [[patinage artistique]] aux [[Championnats d'Europe]] de 1958 ?
+Quel patineur a été le premier à réaliser un triple boucle piqué dans une compétition officielle de patinage artistique aux [[Championnats d'Europe]] de 1958 ?
 
-Quel membre du [[Cercle des Patineurs de Paris]] a été couronné champion du monde de [[patinage artistique]] pour la première fois en 1960 ?
+Quel membre du [[Cercle des Patineurs de Paris]] a été couronné champion du monde de patinage artistique pour la première fois en 1960 ?
 
 ###### Description
 

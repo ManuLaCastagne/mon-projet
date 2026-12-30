@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est l'élément chimique qui a le symbole [[W]] et le numéro atomique 74 dans le [[tableau périodique]] ?
+Quel est l'élément chimique qui a le symbole [[W]] et le numéro atomique 74 dans le tableau périodique ?
 
 Quel métal fut isolé pour la première fois en 1783 par les frères Juan José et Fausto Elhuyar ?
 

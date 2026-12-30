@@ -44,10 +44,10 @@ Quel romancier né en 1923 à [[Lons-le-Saunier]], fils d'un boulanger et d'une 
 
 ###### Description
 
-[[Littérature/Bernard Clavel]] est un auteur prolifique né en 1923 à [[Lons-le-Saunier]], qui a marqué la littérature française grâce à ses romans empreints de réalisme et d'humanité. 
+[[Bernard Clavel]] est un auteur prolifique né en 1923 à [[Lons-le-Saunier]], qui a marqué la littérature française grâce à ses romans empreints de réalisme et d'humanité. 
 
 Connu pour ses ouvrages tels que "Malataverne" et "Le Carcajou", il a su magnifier les paysages et les luttes du quotidien à travers sa plume. 
 
-Fait étonnant, [[Littérature/Bernard Clavel]] a remporté le [[Prix Goncourt]] dès sa toute première participation avec son roman "Les Fruits de l'Hiver" en 1968, un exploit assez rare dans le monde littéraire. 
+Fait étonnant, [[Bernard Clavel]] a remporté le [[Prix Goncourt]] dès sa toute première participation avec son roman "Les Fruits de l'Hiver" en 1968, un exploit assez rare dans le monde littéraire. 
 
 Même après son décès en 2010, ses œuvres continuent d'être largement étudiées et appréciées pour leur humanisme et la richesse de leurs descriptions.

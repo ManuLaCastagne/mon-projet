@@ -44,7 +44,7 @@ Quel est le cercle de latitude traversé par la ville de [[Alice Springs]] en [[
 
 ###### Description
 
-Le [[Tropique du Capricorne]] est l'un des cinq principaux cercles de latitude qui marquent les cartes de la Terre, situé actuellement autour de la latitude 23,43678° sud. C'est la latitude la plus au sud sur laquelle le [[soleil]] peut être directement au-dessus de la tête, phénomène qui survient lors du solstice de décembre. 
+Le [[Tropique du Capricorne]] est l'un des cinq principaux cercles de latitude qui marquent les cartes de la Terre, situé actuellement autour de la latitude 23,43678° sud. C'est la latitude la plus au sud sur laquelle le soleil peut être directement au-dessus de la tête, phénomène qui survient lors du solstice de décembre. 
 
 Le tropique traverse de nombreux pays et territoires, notamment le [[Brésil]], [[Namibie]], [[Botswana]], et [[Australie]], offrant une diversité de paysages, des déserts arides aux savanes luxuriantes. 
 

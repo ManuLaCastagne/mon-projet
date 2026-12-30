@@ -22,11 +22,11 @@ culture_g_justification: "La tortue est une référence animale universelle, ass
 
 ###### Questions
 
-Quel animal a inspiré le nom du [[groupe musical]] [[The Turtles]] formé en 1965?
+Quel animal a inspiré le nom du groupe musical [[The Turtles]] formé en 1965?
 
 Quel animal est capable de vivre plus de 100 ans, avec un célèbre spécimen nommé [[Tu'i Malila]] ayant vécu jusqu'en 1965?
 
-Quelle créature est capable de respirer à travers une cavité particulière appelée [[cloaque]]?
+Quelle créature est capable de respirer à travers une cavité particulière appelée cloaque?
 
 ###### Description
 

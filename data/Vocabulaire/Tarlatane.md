@@ -36,4 +36,4 @@ Vers la fin du XIXe siècle, cette toile de coton a gagné en popularité grâce
 
 [[Paul Poiret]], célèbre couturier français, a régulièrement employé la tarlatane pour ses créations audacieuses et révolutionnaires. 
 
-Aujourd'hui, la tarlatane est parfois associée à l'artisanat, surtout dans l'[[imprimerie]] où elle sert pour fabriquer des filtres ou des supports de sérigraphie.
+Aujourd'hui, la tarlatane est parfois associée à l'artisanat, surtout dans l'imprimerie où elle sert pour fabriquer des filtres ou des supports de sérigraphie.

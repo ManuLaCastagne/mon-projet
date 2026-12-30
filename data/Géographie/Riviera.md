@@ -61,7 +61,7 @@ La Riviera française est la partie orientale de la [[Côte d'Azur]] : une frang
 
 Les anglophones parlent de ''French Riviera'' depuis le rattachement de Nice à la France en 1860 ; l'expression « Côte d'Azur », lancée par [[Stéphen Liégeard]] dans son livre de 1887, devait la remplacer. La côte est dominée par les [[Préalpes de Nice]], dont le [[mont Agel]] (1 110 m) au-dessus de Monaco, et compte des villages perchés comme [[Peille]], [[La Turbie]] ou [[Sainte-Agnès (Alpes-Maritimes)|Sainte-Agnès]], village littoral le plus haut d'Europe. 
 
-Lieu de villégiature hivernale des riches Européens et Américains, la côte voit [[Menton (Alpes-Maritimes)|Menton]], Monaco, Nice, [[Antibes]] et [[Cannes]] se spécialiser dans l'hôtellerie de luxe et les casinos dans l'entre-deux-guerres. Le 27 juillet 2021, « Nice, ville de la villégiature d'hiver de riviera », avec la [[promenade des Anglais]], est inscrite au [[patrimoine mondial]] de l'UNESCO. 
+Lieu de villégiature hivernale des riches Européens et Américains, la côte voit [[Menton (Alpes-Maritimes)|Menton]], Monaco, Nice, [[Antibes]] et [[Cannes]] se spécialiser dans l'hôtellerie de luxe et les casinos dans l'entre-deux-guerres. Le 27 juillet 2021, « Nice, ville de la villégiature d'hiver de riviera », avec la [[promenade des Anglais]], est inscrite au patrimoine mondial de l'UNESCO. 
 
 Menton a constitué autour d'elle la [[Communauté d'agglomération de la Riviera française]], qui regroupe dix communes entre [[La Turbie]], Menton et [[Moulinet (Alpes-Maritimes)|Moulinet]].
 

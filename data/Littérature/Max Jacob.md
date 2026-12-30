@@ -40,7 +40,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel poète, né à [[Quimper]] en 1876 et rattaché au [[cubisme]], fut intimement lié à [[Pablo Picasso]] ?
+Quel poète, né à [[Quimper]] en 1876 et rattaché au cubisme, fut intimement lié à [[Pablo Picasso]] ?
 
 Quel poète, auteur du recueil de poèmes en prose « [[Le Cornet à dés]] » (1917), se convertit au catholicisme en 1915 ?
 

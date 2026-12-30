@@ -23,7 +23,7 @@ revue_claude: 2026-12-13
 
 Quel est l'organe excréteur présent chez les [[Annélides]] et qui permet l'élimination des déchets liquides métaboliques ?
 
-Quel organe excréteur, absent de certains taxons par perte secondaire, filtre le liquide cœlomique des [[invertébrés]] ?
+Quel organe excréteur, absent de certains taxons par perte secondaire, filtre le liquide cœlomique des invertébrés ?
 
 Chez les annélides, quel organe excréteur, répété segment par segment, témoigne de la métamérie initiale ?
 

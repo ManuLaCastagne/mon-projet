@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel inventeur français a imaginé et démontré le principe de l’aérostat en [[1782]] avec un petit modèle d'air chaud, ouvrant la voie au développement de la [[montgolfière]] ?
+Quel inventeur français a imaginé et démontré le principe de l’aérostat en [[1782]] avec un petit modèle d'air chaud, ouvrant la voie au développement de la montgolfière ?
 
 Qui, avec son frère Étienne, fit voler en public à Annonay, le 4 juin 1783, le premier ballon à air chaud ?
 

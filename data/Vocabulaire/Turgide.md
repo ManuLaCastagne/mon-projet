@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Comment appelle-t-on l'aspect souvent "gonflé" ou "enflé" que peuvent avoir des tissus biologiques en raison de l'accumulation accrue de fluides, terme parfois utilisé en [[médecine]] ou en [[botanique]] ?
+Comment appelle-t-on l'aspect souvent "gonflé" ou "enflé" que peuvent avoir des tissus biologiques en raison de l'accumulation accrue de fluides, terme parfois utilisé en médecine ou en botanique ?
 
-Quel adjectif, proche de [[turgescent]], signifie bouffi, gonflé, enflé ?
+Quel adjectif, proche de turgescent, signifie bouffi, gonflé, enflé ?
 
 ###### Description
 

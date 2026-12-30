@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Comment appelle-t-on un bénéfice ecclésiastique autrefois perçu par un membre du [[clergé]] en [[droit canonique]] ?  
+Comment appelle-t-on un bénéfice ecclésiastique autrefois perçu par un membre du clergé en droit canonique ?  
 
 Quel est le terme utilisé pour désigner une charge ou bénéfice religieux octroyant des revenus à son titulaire pendant son service ?  
 
-Quel mot désigne historiquement un bénéfice confié pour un temps limité à un fonctionnaire d'une église dans le cadre du [[système féodal]] ?
+Quel mot désigne historiquement un bénéfice confié pour un temps limité à un fonctionnaire d'une église dans le cadre du système féodal ?
 
 ###### Description
 

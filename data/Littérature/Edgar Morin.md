@@ -43,7 +43,7 @@ actualite: 2026
 
 Quel sociologue, né en 1921, a coréalisé en 1960 avec [[Jean Rouch]] le film ''[[Chronique d'un été]]'' ?
 
-Quel théoricien de la [[pensée complexe]] est l'auteur de la somme ''[[La Méthode (Edgar Morin)|La Méthode]]'' ?
+Quel théoricien de la pensée complexe est l'auteur de la somme ''[[La Méthode (Edgar Morin)|La Méthode]]'' ?
 
 Quel philosophe français, né en 1921, est entré dans la [[Résistance intérieure française|Résistance]] en 1942 ?
 

@@ -31,7 +31,7 @@ Quel oiseau, l'un des plus rapides d'Europe, porte le même nom qu'un petit foue
 
 ###### Description
 
-Le [[Martinet]], un oiseau connu sous le nom scientifique de ''[[Apus]] [[apus]]'', appartient à l'ordre zoologique des [[Apodiformes]] et à la famille des [[Apodidae]]. 
+Le [[Martinet]], un oiseau connu sous le nom scientifique de ''[[Apus]] apus'', appartient à l'ordre zoologique des [[Apodiformes]] et à la famille des [[Apodidae]]. 
 
 On le trouve principalement dans les régions tempérées et tropicales d'[[Europe]], d'[[Asie]] et d'[[Afrique]], où il effectue de longues migrations annuelles. 
 

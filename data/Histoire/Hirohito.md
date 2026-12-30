@@ -33,7 +33,7 @@ revue_claude: 2026-12-24
 
 ###### Questions
 
-Quel [[empereur japonais]] a été le premier titulaire à s'adresser publiquement à son peuple par radio en [[1945]], annonçant la [[reddition du Japon]] pendant la [[Seconde Guerre mondiale]] ?
+Quel empereur japonais a été le premier titulaire à s'adresser publiquement à son peuple par radio en [[1945]], annonçant la [[reddition du Japon]] pendant la [[Seconde Guerre mondiale]] ?
 
 Quel monarque a été au pouvoir pendant le plus long règne de l'histoire moderne du [[Japon]], ayant commencé en [[1926]] et terminé en [[1989]] ?
 

@@ -22,7 +22,7 @@ culture_g_justification: "Insecte mondialement connu et très rentable grâce à
 
 ###### Questions
 
-Quelle petite créature est responsable de la plupart des transmissions de maladies mortelles comme le [[paludisme]], causant environ 400 000 décès par an selon l'[[Organisation mondiale de la santé]] ?
+Quelle petite créature est responsable de la plupart des transmissions de maladies mortelles comme le paludisme, causant environ 400 000 décès par an selon l'[[Organisation mondiale de la santé]] ?
 
 Quel insecte a été choisi par [[Bill Gates]] en 2014 comme la "créature la plus meurtrière du monde" lors de sa conférence annuelle, surpassant des animaux comme les requins et les serpents ? <!-- score: 6 -->
 
@@ -30,6 +30,6 @@ Quel animal volant est capable de battre ses ailes jusqu'à 500 fois par seconde
 
 ###### Description
 
-Les [[moustiques]] sont des insectes volant qui appartiennent à la famille des [[Culicidae]] et sont présents sur Terre depuis environ 210 millions d'années. Ils sont connus pour être des vecteurs de maladies graves telles que le [[paludisme]], la [[dengue]] et le [[Zika]], touchant des millions de personnes chaque année. 
+Les moustiques sont des insectes volant qui appartiennent à la famille des [[Culicidae]] et sont présents sur Terre depuis environ 210 millions d'années. Ils sont connus pour être des vecteurs de maladies graves telles que le paludisme, la dengue et le [[Zika]], touchant des millions de personnes chaque année. 
 
 Un fait étonnant est que les moustiques sont responsables de plus de 750 000 décès humains par an, ce qui en fait l'un des animaux les plus mortels pour l'être humain. En 2016, l'[[Organisation mondiale de la santé]] (OMS) a lancé un programme mondial pour diminuer l'incidence des maladies transmises par ces insectes, soulignant l'importance de la recherche et de la prévention.

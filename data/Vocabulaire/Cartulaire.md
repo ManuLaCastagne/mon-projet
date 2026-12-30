@@ -22,9 +22,9 @@ indice_6 :
 
 Quel est le terme qui désigne un recueil de documents relatifs aux droits et privilèges d'une institution religieuse ou laïque, souvent utilisé au Moyen Âge ?
 
-Quel est le nom du livre où l'on trouve généralement les titres de propriété, actes et chartes des institutions religieuses comme les [[abbayes]] ou des [[évêchés]] ?
+Quel est le nom du livre où l'on trouve généralement les titres de propriété, actes et chartes des institutions religieuses comme les abbayes ou des évêchés ?
 
-Quel document médiéval, souvent manuscrit, servait à conserver et organiser les archives relatives aux possessions d'une [[seigneurie]] ou d'un [[monastère]] ?
+Quel document médiéval, souvent manuscrit, servait à conserver et organiser les archives relatives aux possessions d'une seigneurie ou d'un monastère ?
 
 ###### Description
 

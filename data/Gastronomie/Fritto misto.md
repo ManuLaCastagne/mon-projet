@@ -7,5 +7,5 @@ culture_g_justification: "Spécialité italienne compréhensible par son nom, ma
 ---
 ###### Questions 
 
-[[Spécialité italienne]] faite d'un assortiment de beignets salés, désignée par une locution signifiant "[[mélange frit]]" ?
+[[Spécialité italienne]] faite d'un assortiment de beignets salés, désignée par une locution signifiant "mélange frit" ?
 

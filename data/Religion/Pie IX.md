@@ -29,11 +29,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom du [[pape]] qui a proclamé le [[dogme de l'Immaculée Conception]] en [[1854]] ?
+Quel est le nom du pape qui a proclamé le [[dogme de l'Immaculée Conception]] en [[1854]] ?
 
-Quel [[pape]] a eu le plus long pontificat de l'histoire de l'[[Église catholique]] après [[Saint Pierre]], régnant de [[1846]] à [[1878]] ?
+Quel pape a eu le plus long pontificat de l'histoire de l'[[Église catholique]] après [[Saint Pierre]], régnant de [[1846]] à [[1878]] ?
 
-Quel est le nom du [[pape]] qui convoqua le [[Concile Vatican I]] en [[1869]] ?
+Quel est le nom du pape qui convoqua le [[Concile Vatican I]] en [[1869]] ?
 
 ###### Description
 

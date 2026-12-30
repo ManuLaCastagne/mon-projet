@@ -40,7 +40,7 @@ Quel grand arbre au tronc épais, dont l'écorce se fissure avec l'âge, produit
 
 ###### Description
 
-Le [[Châtaignier]], souvent utilisé dans l'[[architecture]] grâce à sa robustesse et sa résistance aux intempéries, a joué un rôle majeur dans la construction de nombreuses charpentes et bardages de bâtiments depuis le Moyen Âge. 
+Le [[Châtaignier]], souvent utilisé dans l'architecture grâce à sa robustesse et sa résistance aux intempéries, a joué un rôle majeur dans la construction de nombreuses charpentes et bardages de bâtiments depuis le Moyen Âge. 
 
 Un fait étonnant et peu connu est que le [[Châtaignier]] peut produire une quantité impressionnante de bois au fil des siècles, certains spécimens atteignant une longévité de plus de 500 ans, ce qui en fait un choix durable pour les constructions. 
 

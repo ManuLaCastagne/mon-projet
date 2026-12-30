@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel dispositif de fixation est connu pour sa capacité à résister à d'importantes contraintes mécaniques et à l'arrachement, particulièrement prisé dans le secteur du [[bâtiment]] et des [[travaux publics]] ?
+Quel dispositif de fixation est connu pour sa capacité à résister à d'importantes contraintes mécaniques et à l'arrachement, particulièrement prisé dans le secteur du bâtiment et des travaux publics ?
 
 ###### Description
 

@@ -38,7 +38,7 @@ Quel archipel norvégien a connu un grand essor grâce au commerce de la morue, 
 
 ###### Description
 
-Les [[îles Lofot[[Lofoten]] nord de la [[Géographie/Norvège]], forment un archipel célèbre pour ses paysages spectaculaires caractérisés par des montagnes escarpées, des fjords profonds et des plages de sable blanc. 
+Les [[îles Lofot[[Lofoten]] nord de la [[Norvège]], forment un archipel célèbre pour ses paysages spectaculaires caractérisés par des montagnes escarpées, des fjords profonds et des plages de sable blanc. 
 
 L'archipel se trouve au-dessus du [[Cercle Arctique]] et bénéficie toutefois d'un climat relativement doux grâce à l'influence du [[Gulf Stream]], ce qui permet aux eaux environnantes de ne jamais geler. 
 

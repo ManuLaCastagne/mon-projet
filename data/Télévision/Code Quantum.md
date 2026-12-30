@@ -25,11 +25,11 @@ revue_claude: 2026-12-21
 ![[Pasted image 20261207224255.png]]
 ###### Questions
 
-Quelle [[série télévisée]] de la fin des années [[1980]] met en scène le [[docteur Sam Beckett]] voyageant dans le temps pour réparer les erreurs du passé ?
+Quelle série télévisée de la fin des années [[1980]] met en scène le [[docteur Sam Beckett]] voyageant dans le temps pour réparer les erreurs du passé ?
 
 Dans quel programme a-t-on pu voir [[Scott Bakula]] incarner un scientifique effectuant des sauts quantiques pour résoudre des dilemmes à travers différentes périodes du [[XXe siècle]] ?
 
-Quel est le nom de la [[série télévisée]] diffusée pour la première fois en [[1989]], où le personnage principal saute dans le corps d'autres personnes pour influencer le cours de leur vie ?
+Quel est le nom de la série télévisée diffusée pour la première fois en [[1989]], où le personnage principal saute dans le corps d'autres personnes pour influencer le cours de leur vie ?
 
 ###### Description
 

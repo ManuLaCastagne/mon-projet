@@ -35,6 +35,6 @@ Dans quel film de [[Sean Penn]] [[Charlize Theron]] joue-t-elle Wren Petersen et
 
 ###### Description
 
-[[The Last Face]] est un [[film]] réalisé par [[Sean Penn]] et sorti en [[2016]], avec [[Charlize Theron]] et [[Javier Bardem]] dans les rôles principaux. 
+[[The Last Face]] est un film réalisé par [[Sean Penn]] et sorti en [[2016]], avec [[Charlize Theron]] et [[Javier Bardem]] dans les rôles principaux. 
 
 Le film se concentre sur une histoire d'amour complexe entre des travailleurs humanitaires en Afrique, confrontés à des dilemmes moraux. 

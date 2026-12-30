@@ -33,7 +33,7 @@ revue_claude: 2026-12-24
 
 ###### Questions
 
-Qui a contribué à l'essor de la [[culture florentine]] en France en devenant la régente du royaume après la mort de [[Henri II de France]] en [[1559]] ?
+Qui a contribué à l'essor de la culture florentine en France en devenant la régente du royaume après la mort de [[Henri II de France]] en [[1559]] ?
 
 ###### Description
 

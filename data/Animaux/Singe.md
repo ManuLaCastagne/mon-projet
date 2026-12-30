@@ -5,4 +5,4 @@ culture_g_justification: "Le singe est une référence zoologique et culturelle 
 
 ###### Questions
 
-Par quel nom d'animal appelle-t-on le coéquipier dans un [[side-car]] ?
+Par quel nom d'animal appelle-t-on le coéquipier dans un side-car ?

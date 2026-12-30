@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quel est le spécialiste qui combine les compétences de [[rééducation]] et de [[médecine physique]] pour aider les patients à retrouver leurs capacités fonctionnelles ?
+Quel est le spécialiste qui combine les compétences de rééducation et de médecine physique pour aider les patients à retrouver leurs capacités fonctionnelles ?
 
-Quel est le professionnel de santé qui collabore souvent avec des [[kinésithérapeutes]] et des [[ergothérapeutes]] pour améliorer la coordination et la mobilité des patients ?
+Quel est le professionnel de santé qui collabore souvent avec des kinésithérapeutes et des ergothérapeutes pour améliorer la coordination et la mobilité des patients ?
 
 ###### Description
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-26
 
 ###### Questions
 
-Quel [[athlète]] américain a remporté deux fois de suite l'épreuve du saut en longueur lors des [[Jeux olympiques d'été]] de [[1984]] et [[1988]] ?
+Quel athlète américain a remporté deux fois de suite l'épreuve du saut en longueur lors des [[Jeux olympiques d'été]] de [[1984]] et [[1988]] ?
 
 Quel sportif a été surnommé le "Fils du Vent" pour sa vitesse incroyable et ses neuf médailles d'or olympiques obtenues entre les [[Jeux olympiques]] de [[1984]] et ceux de [[1996]] ?
 

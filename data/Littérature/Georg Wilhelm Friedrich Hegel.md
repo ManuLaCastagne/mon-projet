@@ -30,7 +30,7 @@ revue_claude: 2026-12-20
 
 ###### Questions
 
-Quel philosophe allemand, né à [[Stuttgart]] en 1770, est une figure majeure de l'[[idéalisme allemand]] ?
+Quel philosophe allemand, né à [[Stuttgart]] en 1770, est une figure majeure de l'idéalisme allemand ?
 
 Quel philosophe a vu en [[Napoléon Bonaparte|Napoléon]], à [[Iéna]] en 1806, « l'âme du monde » ?
 

@@ -29,7 +29,7 @@ Quel est le candélabre à sept branches utilisé dans le temple de [[Jérusalem
 
 Quel objet, fréquemment représenté dans l'antiquité israélite et lié au culte dans le [[Temple de Salomon]], est aujourd'hui un emblème d'[[Israël]] ?
 
-Quel est l'objet qui a été redécouvert sous la forme d'une sculpture en bas-relief sur l'arc de [[Titus]], montrant le pillage du temple de [[Jérusalem]] par les [[romains]] ?
+Quel est l'objet qui a été redécouvert sous la forme d'une sculpture en bas-relief sur l'arc de [[Titus]], montrant le pillage du temple de [[Jérusalem]] par les romains ?
 
 ###### Description
 

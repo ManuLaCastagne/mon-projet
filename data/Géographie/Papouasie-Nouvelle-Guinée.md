@@ -39,7 +39,7 @@ Quel pays d'Océanie, dont la capitale est [[Port Moresby]], a obtenu son indép
 
 ###### Description
 
-[[Papouasie-Nouvelle-Guinée]] est une nation insulaire située dans l'océan [[Pacifique]], partageant l'île de [[Nouvelle-Guinée]] avec [[l'Indonésie]]. 
+[[Papouasie-Nouvelle-Guinée]] est une nation insulaire située dans l'océan [[Pacifique]], partageant l'île de [[Nouvelle-Guinée]] avec l'[[Indonésie]]. 
 
 Elle est connue pour sa diversité linguistique étonnante, abritant environ 841 langues distinctes, représentant près de 12 % des langues de la planète. 
 

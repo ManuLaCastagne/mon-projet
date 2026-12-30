@@ -32,7 +32,7 @@ Dans quelle période de l'histoire italienne, entre [[1848]] et [[1871]], les di
 
 Quel mouvement politique et social, initié notamment par [[Giuseppe Mazzini]] et [[Giuseppe Garibaldi]], a abouti à l'unification de l'Italie au XIXe siècle ?
 
-Quel processus historique ayant conduit à l'unification italienne a été symbolisé par la proclamation du Royaume d'Italie le [[17 mars 1861]] ?
+Quel processus historique ayant conduit à l'unification italienne a été symbolisé par la proclamation du Royaume d'Italie le 17 mars [[1861]] ?
 
 ###### Description
 

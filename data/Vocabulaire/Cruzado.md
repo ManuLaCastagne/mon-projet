@@ -19,7 +19,7 @@ indice_6:
 
 ###### Questions
 
-Quel était le nom de la devise utilisée au [[Brésil]] entre 1986 et 1989 avant d'être remplacée par le [[cruzeiro novo]] ?
+Quel était le nom de la devise utilisée au [[Brésil]] entre 1986 et 1989 avant d'être remplacée par le cruzeiro novo ?
 
 Comment s'appelait la monnaie du [[Brésil]] introduite dans le cadre d'un plan de stabilisation économique de 1986 à 1989 ? 
 

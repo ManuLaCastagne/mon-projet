@@ -23,13 +23,13 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Dans les ruches d'[[abeilles]], comment s'appelle la structure où sont déposés les œufs et nourris les jeunes larves ?
+Dans les ruches d'abeilles, comment s'appelle la structure où sont déposés les œufs et nourris les jeunes larves ?
 
 Dans le vocabulaire apicole, quel terme désigne la partie de la ruche spécialisée dans l'élevage des larves jusqu'à leur stade d'[[Insectes|insectes]] adultes ?
 
 ###### Description
 
-[[Couvain]] désigne l'ensemble des larves, nymphes et œufs d'abeilles (Apis mellifera) contenus dans les alvéoles d'un [[ruche]], un aspect essentiel pour l'élevage et la pérennité des colonies d'[[abeilles]]. Elles font partie de l'ordre zoologique des [[Hyménoptères]] et de la famille des [[Apidés]], et sont connues pour leur rôle central dans la pollinisation, jouant un rôle crucial dans l'agriculture mondiale.
+[[Couvain]] désigne l'ensemble des larves, nymphes et œufs d'abeilles (Apis mellifera) contenus dans les alvéoles d'un ruche, un aspect essentiel pour l'élevage et la pérennité des colonies d'abeilles. Elles font partie de l'ordre zoologique des [[Hyménoptères]] et de la famille des [[Apidés]], et sont connues pour leur rôle central dans la pollinisation, jouant un rôle crucial dans l'agriculture mondiale.
 
 Les abeilles, originaires d'Eurasie occidentale et d'Afrique, sont aujourd'hui présentes sur tous les continents à l'exception de l'Antarctique. Dans de nombreuses cultures, ces [[Insectes|insectes]] symbolisent le travail acharné et la coopération sociale, et leur modèle de société complexe inspire de nombreux mythes et légendes.
 

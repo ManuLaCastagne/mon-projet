@@ -43,7 +43,7 @@ Quelle actrice incarne la présentatrice Alex Levy dans [[The Morning Show]] (20
 
 [[Jennifer Aniston]] est une actrice américaine célèbre pour son rôle emblématique de [[Rachel Green]] dans la série télévisée [[Friends]], qui a été diffusée de [[1994]] à [[2004]]. 
 
-Elle est née en [[1969]] à [[Sherman Oaks]], un quartier de [[Los Angeles]], en [[Géographie/Californie]], et est la fille des acteurs [[John Aniston]] et [[Nancy Dow]]. 
+Elle est née en [[1969]] à [[Sherman Oaks]], un quartier de [[Los Angeles]], en [[Californie]], et est la fille des acteurs [[John Aniston]] et [[Nancy Dow]]. 
 
 Un fait peu connu est qu'avant de percer dans [[Friends]], [[Jennifer Aniston]] a été considérée pour intégrer le casting de l'émission de télévision [[Saturday Night Live]], ce qui aurait sans doute changé le cours de sa carrière. 
 

@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom d'un petit mollusque marin, souvent trouvé sur les rochers des côtes de [[l'Atlantique]] et de [[la Manche]] ?  
+Quel est le nom d'un petit mollusque marin, souvent trouvé sur les rochers des côtes de l'[[Atlantique]] et de la [[Manche]] ?  
 
 Comment appelle-t-on ce gastéropode qui se déplace lentement grâce à un pied musculeux et est parfois consommé comme un met délicieux dans certaines régions de [[France]] ?  
 

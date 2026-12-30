@@ -23,7 +23,7 @@ culture_g_justification: "Machine historique de l’industrie minière, dont la 
 
 Quel est le nom de la machine utilisée dans l'industrie minière pour broyer les matériaux extraits ?
 
-Quel terme désigne, dans l'industrie, l'équipement souvent utilisé pour le concassage des minerais de [[métaux]] précieux ?
+Quel terme désigne, dans l'industrie, l'équipement souvent utilisé pour le concassage des minerais de métaux précieux ?
 
 Comment appelle-t-on l'ancienne installation industrielle qui sert à réduire en poudre les matières premières métallifères avant leur traitement ?
 

@@ -24,7 +24,7 @@ revue_claude: 2026-11-25
 
 ###### Questions
 
-Quelle ville accueille la [[Cité de la Mer]], un musée maritime inauguré en 2002, consacré à l'exploration sous-marine et situé dans l'ancienne [[gare maritime transatlantique]] ?
+Quelle ville accueille la [[Cité de la Mer]], un musée maritime inauguré en 2002, consacré à l'exploration sous-marine et situé dans l'ancienne gare maritime transatlantique ?
 
 Dans quelle ville se déroule le film musical de [[Jacques Demy]] avec [[Catherine Deneuve]], [[Palme d'or]] en [[1964]] ?
 

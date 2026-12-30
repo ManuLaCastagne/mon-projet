@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Comment appelle-t-on le rôle dans une [[corrida]] dont la fonction est d'achever le taureau à l'aide d'une épée lorsque le [[matador]] échoue à le faire ?
+Comment appelle-t-on le rôle dans une corrida dont la fonction est d'achever le taureau à l'aide d'une épée lorsque le matador échoue à le faire ?
 
 Quel est le nom du personnage central d'une histoire célèbre dans le monde taurin qui met en lumière les subtilités du combat et de l'emploi des épées dans l'arène ?
 
-Dans l'histoire des [[courses de taureaux]], qui est souvent chargé de s'assurer que le taureau soit finalement abattu si nécessaire, ce qui demande une précision extrême et une connaissance approfondie de l'anatomie du taureau ?
+Dans l'histoire des courses de taureaux, qui est souvent chargé de s'assurer que le taureau soit finalement abattu si nécessaire, ce qui demande une précision extrême et une connaissance approfondie de l'anatomie du taureau ?
 
 ###### Description
 

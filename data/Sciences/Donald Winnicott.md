@@ -36,9 +36,9 @@ revue_claude: 2026-12-27
 
 Quel pédopsychiatre britannique, né en [[1896]] et décédé en [[1971]], est célèbre pour son concept de l'objet transitionnel, souvent représenté par le doudou chez les enfants ?
 
-Quel psychanalyste a popularisé le terme de "[[mère suffisamment bonne]]", un concept clé dans son approche du développement infantile, principalement dans les années [[1950]] ?
+Quel psychanalyste a popularisé le terme de "mère suffisamment bonne", un concept clé dans son approche du développement infantile, principalement dans les années [[1950]] ?
 
-Quel théoricien a développé l'idée de l'[[espace potentiel]], ce lieu psychologique où l'enfant joue et développe sa créativité, devenant une figure majeure du mouvement psychanalytique du [[XXe siècle]] ?
+Quel théoricien a développé l'idée de l'espace potentiel, ce lieu psychologique où l'enfant joue et développe sa créativité, devenant une figure majeure du mouvement psychanalytique du [[XXe siècle]] ?
 
 ###### Description
 

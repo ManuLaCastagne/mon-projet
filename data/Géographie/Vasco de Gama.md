@@ -34,7 +34,7 @@ Quel navigateur atteint en mai 1498 les abords de Calicut, sur la côte sud-oues
 
 ###### Description
 
-[[Vasco de Gama]] était un navigateur portugais célèbre, né vers 1469 à [[Sines]], qui a réussi le premier voyage maritime direct d'Europe à [[l'Inde]] en contournant le [[cap de Bonne-Espérance]]. 
+[[Vasco de Gama]] était un navigateur portugais célèbre, né vers 1469 à [[Sines]], qui a réussi le premier voyage maritime direct d'Europe à l'[[Inde]] en contournant le [[cap de Bonne-Espérance]]. 
 
 En 1498, lors de son arrivée à [[Calicut]], il a ouvert une nouvelle ère de commerce entre l'Europe et l'Asie, changeant ainsi le cours de l'histoire mondiale. 
 

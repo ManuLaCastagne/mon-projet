@@ -38,7 +38,7 @@ Quel pont suspendu franchit la Seine entre la Seine-Maritime et Marais-Vernier, 
 
 ###### Description
 
-Le [[Pont de Tancarville]] est un véritable joyau d'[[architecture]] suspendue qui enjambe la [[Seine]] entre la région de [[Haute-Normandie]] et le département de la [[Seine-Maritime]]. 
+Le [[Pont de Tancarville]] est un véritable joyau d'architecture suspendue qui enjambe la [[Seine]] entre la région de [[Haute-Normandie]] et le département de la [[Seine-Maritime]]. 
 
 Inauguré en 1959, il est remarquable pour sa portée principale de 608 mètres, ce qui en faisait, à l'époque, le [[pont suspendu le plus long de France]]. 
 

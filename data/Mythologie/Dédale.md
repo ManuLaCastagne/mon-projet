@@ -26,7 +26,7 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel célèbre [[architecte]] et [[inventeur]] de la [[mythologie grecque]] a conçu le [[Labyrinthe]] de [[Crète]] pour enfermer le [[Minotaure]] ?
+Quel célèbre architecte et inventeur de la [[mythologie grecque]] a conçu le [[Labyrinthe]] de [[Crète]] pour enfermer le [[Minotaure]] ?
 
 Quel personnage, père d'[[Icare]], fabriqua des ailes de plumes et de cire pour fuir le Labyrinthe ?
 

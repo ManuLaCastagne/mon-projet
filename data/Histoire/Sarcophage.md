@@ -32,6 +32,6 @@ Quel objet funéraire, souvent sculpté dans la pierre, a été utilisé dans l'
 
 ###### Description
 
-Les [[sarcophages]] sont des cercueils souvent en pierre, utilisés par plusieurs civilisations, dont les [[Égyptiens]], pour préserver et honorer les défunts. L'un des plus célèbres est le [[sarcophage de Toutânkhamon]], découvert en 1922 par [[Howard Carter]] dans la vallée des Rois, en [[Égypte]]. Fait étonnant : le plus grand sarcophage jamais découvert est celui de [[Mérenptah]], qui mesurait plus de 4 mètres de long, et fut trouvé en 1900 par [[Flinders Petrie]].
+Les sarcophages sont des cercueils souvent en pierre, utilisés par plusieurs civilisations, dont les [[Égyptiens]], pour préserver et honorer les défunts. L'un des plus célèbres est le [[sarcophage de Toutânkhamon]], découvert en 1922 par [[Howard Carter]] dans la vallée des Rois, en [[Égypte]]. Fait étonnant : le plus grand sarcophage jamais découvert est celui de [[Mérenptah]], qui mesurait plus de 4 mètres de long, et fut trouvé en 1900 par [[Flinders Petrie]].
 
 Les sarcophages servaient également à montrer la puissance et la richesse du défunt, les plus somptueux étant souvent ornés de motifs complexes et d'or.

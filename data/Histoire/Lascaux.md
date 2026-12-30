@@ -29,7 +29,7 @@ revue_claude: 2026-12-24
 
 Quel site préhistorique a été découvert en [[1940]] par quatre adolescents dans le Sud-Ouest de la France, célèbre pour ses peintures datant de la période du [[Paléolithique]] supérieur ?
 
-Quelle grotte, surnommée la "[[chapelle Sixtine de l'art pariétal]]", renferme des fresques animales vieilles de plus de [[17 000 ans]] ?
+Quelle grotte, surnommée la "[[chapelle Sixtine de l'art pariétal]]", renferme des fresques animales vieilles de plus de 17 000 ans ?
 
 ###### Description
 

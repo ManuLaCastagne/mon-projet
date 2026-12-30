@@ -22,7 +22,7 @@ indice_6 :
 
 ###### Questions
 
-Comment appelle-t-on le passage du [[Requiem]] qui évoque la colère divine et le jour du jugement dans la [[tradition]] catholique ?
+Comment appelle-t-on le passage du [[Requiem]] qui évoque la colère divine et le jour du jugement dans la tradition catholique ?
 ###### Description
 
 "Dies Irae" est une séquence liturgique du [[Moyen Âge]] qui évoque le jour du Jugement dernier par des images fortes et redoutées. 

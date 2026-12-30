@@ -28,7 +28,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel est le nom de la famille influente qui, en [[123 avant JC]], a proposé des réformes agraires pour redistribuer des terres aux [[plébéiens]] dans la [[République romaine]] ? 
+Quel est le nom de la famille influente qui, en [[123 avant JC]], a proposé des réformes agraires pour redistribuer des terres aux plébéiens dans la [[République romaine]] ? 
 
 Quel est le nom de famille des frères célèbres pour leur programme radical de réforme sociale dans la [[Rome antique]], qui a conduit à leur assassinat et à des tensions politiques accrues au IIe siècle av. J.-C. ?
 

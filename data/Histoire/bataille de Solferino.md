@@ -30,7 +30,7 @@ Dans quelle bataille du [[19e siècle]], [[Henry Dunant]] a-t-il été témoin d
 
 Lors de quel affrontement décisif de [[1859]] les forces franco-sardes menées par [[Napoléon III]] ont-elles vaincu l'armée autrichienne menée par l'[[empereur François-Joseph I]] ?
 
-Quel événement historique a conduit à la signature de l'armistice de [[Villafranca]], marquant une étape majeure dans le processus de l'[[unification italienne]] ?
+Quel événement historique a conduit à la signature de l'armistice de [[Villafranca]], marquant une étape majeure dans le processus de l'unification italienne ?
 
 ###### Description
 

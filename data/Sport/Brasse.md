@@ -27,7 +27,7 @@ culture_g_justification: "Nage olympique très connue et régulièrement questio
 
 ###### Questions
 
-Quel style de [[nage]] a été ajouté aux [[Jeux olympiques]] d'été en 1904?  
+Quel style de nage a été ajouté aux [[Jeux olympiques]] d'été en 1904?  
   
 Quel style de nage fut le plus lent à être chronométré sous la minute, un exploit réalisé pour la première fois en 1962?  
   

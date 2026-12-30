@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 ###### Questions
 
-Quel conflit du XIXe siècle a conduit à la cession de [[Hong Kong]] à [[l'Empire britannique]] en 1842?
+Quel conflit du XIXe siècle a conduit à la cession de [[Hong Kong]] à l'[[Empire britannique]] en 1842?
 
 Quel conflit a suivi la destruction, en 1839 à Canton, des stocks d'opium britanniques ordonnée par le commissaire Lin Zexu ?
 
@@ -38,8 +38,8 @@ Quel conflit de 1839 à 1842 a marqué le début de la période d'influence occi
 
 La première [[Guerre de l'Opium]], qui a eu lieu de [[1839]] à [[1842]], a opposé la [[Chine]] des [[Qing]] à l'[[Empire britannique]] suite à des conflits concernant le commerce de l'opium. 
 
-Ce conflit a résulté en un traité inégal, le [[Traité de Nankin]], signé en [[1842]], qui a ouvert cinq ports chinois, dont [[Canton]] et [[Shanghai]], au commerce britannique et cédé [[Hong Kong]] à [[l'Empire britannique]]. 
+Ce conflit a résulté en un traité inégal, le [[Traité de Nankin]], signé en [[1842]], qui a ouvert cinq ports chinois, dont [[Canton]] et [[Shanghai]], au commerce britannique et cédé [[Hong Kong]] à l'[[Empire britannique]]. 
 
-Un fait étonnant est que la destruction par les autorités chinoises de plus de [[1 000]] tonnes d'opium à [[Humen]] en [[1839]] est souvent citée comme le déclencheur immédiat du conflit, marquant l'une des plus grandes destructions de drogue de l'histoire. 
+Un fait étonnant est que la destruction par les autorités chinoises de plus de 1 000 tonnes d'opium à [[Humen]] en [[1839]] est souvent citée comme le déclencheur immédiat du conflit, marquant l'une des plus grandes destructions de drogue de l'histoire. 
 
 Moins connu est que ces événements ont aussi stimulé les débats en [[Grande-Bretagne]] sur la moralité du commerce de l'opium et les implications éthiques de l'expansion coloniale, conduisant à des divisions politiques internes.

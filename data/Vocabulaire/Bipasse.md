@@ -18,7 +18,7 @@ revue_claude: 2026-12-27
 ---
 ###### Questions
 
-Quel est le nom de la procédure chirurgicale qui consiste à contourner une obstruction coronaire par des greffons, couramment utilisée dans les cas de [[maladie coronarienne]] ?
+Quel est le nom de la procédure chirurgicale qui consiste à contourner une obstruction coronaire par des greffons, couramment utilisée dans les cas de maladie coronarienne ?
 
 Comment appelle-t-on l'intervention qui permet de restaurer la circulation sanguine normale vers le cœur en passant à côté des artères obstruées, et qui a sauvé de nombreuses vies depuis ses premières utilisations dans les années [[1960]] ?
 

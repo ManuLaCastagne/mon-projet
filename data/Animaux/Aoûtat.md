@@ -33,4 +33,4 @@ On le retrouve majoritairement dans les régions tempérées d'Europe, mais il e
 
 L'aoûtat est souvent redouté pour ses larves qui provoquent des démangeaisons intenses chez les mammifères, y compris les humains, ce qui en fait un sujet de curiosité dans les cultures rurales où il symbolise souvent les désagréments de la fin de l'été. 
 
-Un fait étonnant est que les larves ne "mordent" pas, mais forent plutôt un petit trou dans la peau pour injecter une enzyme digestive, ce qui est un sujet fréquente dans les quiz de [[jeux télévisés]] sur les parasites.
+Un fait étonnant est que les larves ne "mordent" pas, mais forent plutôt un petit trou dans la peau pour injecter une enzyme digestive, ce qui est un sujet fréquente dans les quiz de jeux télévisés sur les parasites.

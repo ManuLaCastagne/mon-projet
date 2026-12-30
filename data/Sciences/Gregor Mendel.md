@@ -36,7 +36,7 @@ revue_claude: 2026-12-14
 
 Quel moine catholique de Brno commença en 1856 ses expériences d'hybridation sur les pois, fondant la [[génétique]] ?
 
-Quel érudit, à l'origine méconnu, est devenu célèbre seulement après sa mort pour avoir établi les bases de la [[loi de l'hérédité]] via ses travaux publiés en [[1866]] ?
+Quel érudit, à l'origine méconnu, est devenu célèbre seulement après sa mort pour avoir établi les bases de la loi de l'hérédité via ses travaux publiés en [[1866]] ?
 
 Quel abbé mitré de l'abbaye Saint-Thomas de [[Brno]] élevait aussi des souris dans sa chambre pour ses recherches ?
 

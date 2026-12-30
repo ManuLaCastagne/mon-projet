@@ -35,7 +35,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel roi de France, né en 1423 et mort en 1483, crée en 1477 le [[relais de poste]] pour être le premier informé de son royaume ?
+Quel roi de France, né en 1423 et mort en 1483, crée en 1477 le relais de poste pour être le premier informé de son royaume ?
 
 Quel roi de France, fils de [[Charles VII]], dont [[Philippe de Commynes]] a relaté le règne, était surnommé « l'universelle aragne » ?
 

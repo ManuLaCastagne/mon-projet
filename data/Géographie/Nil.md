@@ -46,7 +46,7 @@ Quel fleuve, divinisé sous le nom de [[Hâpy]], était le fleuve nourricier de 
 
 ###### Description
 
-Le [[Nil]], long de 6 650 kilomètres, est l'un des deux plus longs fleuves du monde, rivalisant avec l'[[Amazonie]], et traverse onze pays africains, dont l'[[Géographie/Égypte]], le [[Soudan]] et l'[[Ouganda]]. 
+Le [[Nil]], long de 6 650 kilomètres, est l'un des deux plus longs fleuves du monde, rivalisant avec l'[[Amazonie]], et traverse onze pays africains, dont l'[[Égypte]], le [[Soudan]] et l'[[Ouganda]]. 
 
 Entouré de mythes et de légendes, le Nil assure depuis l'Antiquité des ressources vitales à l'Égypte, où sa crue annuelle a façonné la culture agricole, notamment entre 3 000 avant J.-C. et 30 avant J.-C. 
 

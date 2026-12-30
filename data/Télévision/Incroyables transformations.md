@@ -29,7 +29,7 @@ revue_claude: 2026-12-22
 
 Quelle émission française, diffusée sur [[M6]] depuis 2018, met en scène des experts en conseils mode et beauté qui opérent des changements impressionnants sur des participants ?
 
-Comment s'appelle l'émission diffusée en [[access-prime-time]] qui invite les téléspectateurs à suivre le travail de stylistes, maquilleurs et coiffeurs pour une transformation complète ? <!-- score: 4 -->
+Comment s'appelle l'émission diffusée en access-prime-time qui invite les téléspectateurs à suivre le travail de stylistes, maquilleurs et coiffeurs pour une transformation complète ? <!-- score: 4 -->
 
 ###### Description
 

@@ -37,7 +37,7 @@ revue_claude: 2026-12-20
 
 Quel écrivain a remporté le [[Prix Goncourt]] en 2001 avec le roman "[[Rouge Brésil]]" ? <!-- score: 5 -->
 
-Qui a été élu à l'[[Académie française]] le [[19 juin 2008]], succédant à [[Henri Troyat]] au fauteuil 28 ?
+Qui a été élu à l'[[Académie française]] le 19 juin [[2008]], succédant à [[Henri Troyat]] au fauteuil 28 ?
 
 Quel écrivain, pionnier de [[Médecins sans frontières]], a présidé [[Action contre la faim]] de 2002 à 2006 ?
 

@@ -33,7 +33,7 @@ revue_claude: 2026-12-27
 
 Quelle athlète française a remporté la médaille d'or au 200 mètres lors des Championnats d'Europe d'[[Athlétisme]] de [[2002]] à [[Munich]] ?
 
-Qui a fait partie de l'équipe féminine de [[relais]] 4 × 100 mètres qui a décroché la médaille d'or aux [[Championnats du monde d'athlétisme]] en [[2003]] à [[Paris]] ?
+Qui a fait partie de l'équipe féminine de relais 4 × 100 mètres qui a décroché la médaille d'or aux [[Championnats du monde d'athlétisme]] en [[2003]] à [[Paris]] ?
 
 ###### Description
 

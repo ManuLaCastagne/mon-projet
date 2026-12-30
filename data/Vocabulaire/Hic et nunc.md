@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle est l'expression utilisée pour souligner l'importance de vivre dans le moment présent, souvent citée en [[mindfulness]] et autres pratiques de pleine conscience ?
+Quelle est l'expression utilisée pour souligner l'importance de vivre dans le moment présent, souvent citée en mindfulness et autres pratiques de pleine conscience ?
 
 ###### Description
 

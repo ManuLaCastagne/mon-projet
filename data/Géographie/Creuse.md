@@ -41,4 +41,4 @@ La ville de [[Guéret]], chef-lieu du département, abrite le [[Parc animalier d
 
 Un fait étonnant à propos de la Creuse est qu'en 1905, ce département a vu la naissance de [[André Masson]], célèbre peintre et sculpteur surréaliste, soulignant ainsi l'héritage culturel discret mais significatif de la région. 
 
-Enfin, la Creuse est traversée par la [[route départementale 941]], qui relie [[Bordeaux]] à [[Clermont-Ferrand]], offrant un passage pittoresque à travers le cœur de la France.
+Enfin, la Creuse est traversée par la route départementale 941, qui relie [[Bordeaux]] à [[Clermont-Ferrand]], offrant un passage pittoresque à travers le cœur de la France.

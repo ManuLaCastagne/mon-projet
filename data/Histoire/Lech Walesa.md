@@ -30,7 +30,7 @@ revue_claude: 2026-12-24
 
 Quel homme politique polonais, ancien électricien, est devenu président de la [[Pologne]] après avoir fondé le mouvement [[Solidarność]] en 1980 ?
 
-Quel lauréat du [[Prix Nobel de la paix]] en 1983 a joué un rôle crucial dans la chute du [[communisme]] en [[Europe de l'Est]] ?
+Quel lauréat du [[Prix Nobel de la paix]] en 1983 a joué un rôle crucial dans la chute du communisme en [[Europe de l'Est]] ?
 
 Qui remporte l'élection présidentielle polonaise de 1990, devenant le premier président de [[Pologne]] élu au suffrage universel ?
 

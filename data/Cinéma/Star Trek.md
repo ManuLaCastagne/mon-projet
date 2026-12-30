@@ -37,4 +37,4 @@ L'univers de Star Trek a été le premier à présenter à l'écran le concept d
 
 En 1979, l'univers s'est élargi au cinéma avec la sortie du premier long-métrage, "[[Star Trek: The Motion Picture]]", marquant une nouvelle ère pour les aventures des membres de l'[[USS Enterprise]].  
 
-Un fait peu connu est que la série Star Trek détient le record du nombre de langues inventées pour une franchise de fiction, notamment le [[klingon]], un langage qui a depuis été enrichi par des linguistes et est même enseigné dans certains cercles académiques.
+Un fait peu connu est que la série Star Trek détient le record du nombre de langues inventées pour une franchise de fiction, notamment le klingon, un langage qui a depuis été enrichi par des linguistes et est même enseigné dans certains cercles académiques.

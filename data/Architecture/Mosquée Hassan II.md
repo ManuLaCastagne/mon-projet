@@ -39,7 +39,7 @@ Quel édifice religieux, dont l'ensemble accueille 105 000 personnes, a des port
 
 ###### Description
 
-La [[Mosquée Hassan II]] de [[Casablanca]], inaugurée en 1993, est l'un des plus célèbres ouvrages d'[[architecture]] contemporaine du [[Maroc]]. 
+La [[Mosquée Hassan II]] de [[Casablanca]], inaugurée en 1993, est l'un des plus célèbres ouvrages d'architecture contemporaine du [[Maroc]]. 
 
 Elle se distingue par son minaret de 210 mètres, le plus haut du monde, offrant aux visiteurs une vue imprenable sur l'océan Atlantique. 
 

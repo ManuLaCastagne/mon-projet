@@ -22,7 +22,7 @@ indice_6 :
 
 Quel est le nom donné aux petites écailles d'un [[lichen]]?
 
-Comment appelle-t-on les structures foliacées minuscules que l'on trouve parfois à la surface des [[plantes]]?
+Comment appelle-t-on les structures foliacées minuscules que l'on trouve parfois à la surface des plantes?
 
 Quel terme désigne une structure végétale caractéristique des lichens, constituée d'une couche superficielle d'algues et de champignons?
 

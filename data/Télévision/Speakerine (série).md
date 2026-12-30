@@ -36,7 +36,7 @@ Dans quelle mini-série de [[France 2]], diffusée en avril 2018, [[Marie Gillai
 
 [[Speakerine (série)]] est une série française diffusée pour la première fois en [[2018]] sur [[France 2]]. 
 
-Elle met en scène les aventures d'une [[speakerine]] appelée [[Christine Beauval]], interprétée par [[Marie Gillain]], dans le contexte des années 1960 en France. 
+Elle met en scène les aventures d'une speakerine appelée [[Christine Beauval]], interprétée par [[Marie Gillain]], dans le contexte des années 1960 en France. 
 
 Un fait étonnant à propos de la série est qu'elle s'inspire librement des événements qui ont entouré l'assassinat d'une véritable speakerine, [[Christine Keeler]], même si elle prend des libertés artistiques pour la fiction. 
 

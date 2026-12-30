@@ -42,4 +42,4 @@ Installé principalement en [[Prusse]], cet ordre a dirigé un véritable État 
 
 Un fait étonnant concernant les Teutoniques est qu'en [[1410]], lors de la bataille de [[Grunwald]], ils ont subi une défaite massive contre les forces combinées des royaumes de [[Pologne]] et de [[Lituanie]], ce qui a marqué le début du déclin de leur puissance. 
 
-Certains historiens estiment que la bibliothèque de l'[[ordre]] contenait une des plus importantes collections de manuscrits de son temps, bien que de nombreux ouvrages aient été perdus après la dissolution de ce dernier au XIXe siècle.
+Certains historiens estiment que la bibliothèque de l'ordre contenait une des plus importantes collections de manuscrits de son temps, bien que de nombreux ouvrages aient été perdus après la dissolution de ce dernier au XIXe siècle.

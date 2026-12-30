@@ -30,10 +30,10 @@ revue_claude: 2026-12-26
 
 ###### Description
 
-Les [[Uhlans]], cavaliers d'élite d'origine [[polonaise]], se sont distingués au début du XIXe siècle en tant que partie intégrante des forces armées de [[Napoléon Bonaparte]]. 
+Les [[Uhlans]], cavaliers d'élite d'origine polonaise, se sont distingués au début du XIXe siècle en tant que partie intégrante des forces armées de [[Napoléon Bonaparte]]. 
 
 En 1807, ces lanciers ont été intégrés dans la Grande Armée, et leur réputation de bravoure et de maniement exceptionnel de la lance en a fait des adversaires redoutés à travers l'Europe. 
 
 Un fait étonnant est que les Uhlans polonais ont été les premiers à introduire l'utilisation du couvre-casque en métal, en 1810, une innovation qui devait protéger la tête du cavalier des coups de sabre, et qui restait presque ignorée par le reste des armées européennes. 
 
-En 1830, les Uhlans ont également joué un rôle crucial lors de l'insurrection de [[Novembre 1830]], un soulèvement contre le contrôle russe, illustrant encore une fois leur importance et leur influence militaire dans l'histoire de l'Europe.
+En 1830, les Uhlans ont également joué un rôle crucial lors de l'insurrection de Novembre [[1830]], un soulèvement contre le contrôle russe, illustrant encore une fois leur importance et leur influence militaire dans l'histoire de l'Europe.

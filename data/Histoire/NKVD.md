@@ -31,7 +31,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel organisme de sécurité d'État [[soviétique]] fut responsable de la mise en œuvre des purges de [[Staline]] à partir de [[1934]] ?
+Quel organisme de sécurité d'État soviétique fut responsable de la mise en œuvre des purges de [[Staline]] à partir de [[1934]] ?
 
 Quel nom portait le précurseur du [[KGB]], actif entre [[1934]] et [[1946]], en charge des opérations de sécurité intérieure et répressive en [[Union soviétique]] ?
 

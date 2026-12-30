@@ -28,11 +28,11 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel est le nom de la femme politique [[colombienne]] qui a été enlevée par les [[Farc]] en [[2002]] et libérée après plus de six ans de captivité en [[2008]] ?
+Quel est le nom de la femme politique colombienne qui a été enlevée par les [[Farc]] en [[2002]] et libérée après plus de six ans de captivité en [[2008]] ?
 
-Qui a été candidate à l'élection présidentielle [[colombienne]] en [[2002]], avant son enlèvement le 23 février de la même année ?
+Qui a été candidate à l'élection présidentielle colombienne en [[2002]], avant son enlèvement le 23 février de la même année ?
 
-Quel est le nom de la politicienne franco-colombienne qui a reçu la [[Légion d'honneur]] française en [[2008]] après sa libération par l'[[armée colombienne]] ?
+Quel est le nom de la politicienne franco-colombienne qui a reçu la [[Légion d'honneur]] française en [[2008]] après sa libération par l'armée colombienne ?
 
 ###### Description
 

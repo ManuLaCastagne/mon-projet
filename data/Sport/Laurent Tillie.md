@@ -33,11 +33,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel ancien joueur de [[volley-ball]] français est devenu l'entraîneur de l'équipe nationale de [[volley-ball]] masculin en [[2012]] ? 
+Quel ancien joueur de volley-ball français est devenu l'entraîneur de l'équipe nationale de volley-ball masculin en [[2012]] ? 
 
 Quel entraîneur a mené l'équipe de France de volley-ball au titre olympique aux Jeux de [[Tokyo 2020]] ?
 
-Qui a guidé l'équipe de [[volley-ball]] de [[France]] à une victoire historique au [[Championnat d'Europe 2015]] en tant qu'entraîneur ?
+Qui a guidé l'équipe de volley-ball de [[France]] à une victoire historique au [[Championnat d'Europe 2015]] en tant qu'entraîneur ?
 
 ###### Description
 

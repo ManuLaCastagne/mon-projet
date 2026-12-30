@@ -29,7 +29,7 @@ Sur les œufs de quel petit passereau une étude parue dans « Science » a-t-el
 
 Le [[Diamant mandarin]], connu scientifiquement sous le nom de Taeniopygia guttata, est un petit oiseau appartenant à l'ordre des Passeriformes et à la famille des Estrildidae. 
 
-Originaire de [[l'Australie]] et des [[îles indonésiennes]], il est souvent apprécié comme oiseau de compagnie dans le monde entier grâce à son plumage coloré et son chant mélodieux. 
+Originaire de l'[[Australie]] et des îles indonésiennes, il est souvent apprécié comme oiseau de compagnie dans le monde entier grâce à son plumage coloré et son chant mélodieux. 
 
 Dans certaines cultures, il symbolise la persévérance et l'espoir, en raison de sa capacité à s'adapter à divers environnements. 
 

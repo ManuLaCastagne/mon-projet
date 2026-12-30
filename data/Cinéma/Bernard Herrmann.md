@@ -45,7 +45,7 @@ Quel compositeur, mort en 1975, a écrit sa dernière partition pour « [[Taxi D
 
 [[Bernard Herrmann]] est un compositeur américain célèbre pour ses collaborations avec le réalisateur [[Alfred Hitchcock]], notamment sur le film [[Psycho]] en 1960, dont la partition pour la scène de la douche est légendaire. 
 
-Né en 1911 à [[New York]], Herrmann a également composé la musique pour des classiques du cinéma tels que [[Citizen Kane]] en 1941, réalisé par [[Cinéma/Orson Welles]]. 
+Né en 1911 à [[New York]], Herrmann a également composé la musique pour des classiques du cinéma tels que [[Citizen Kane]] en 1941, réalisé par [[Orson Welles]]. 
 
 Un fait étonnant à propos de Herrmann est qu'il a été le premier compositeur à utiliser le theremin dans une partition de film, pour [[The Day the Earth Stood Still]] en 1951, contribuant au son science-fiction qui deviendra emblématique. 
 

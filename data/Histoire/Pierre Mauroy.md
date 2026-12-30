@@ -33,7 +33,7 @@ revue_claude: 2026-12-26
 
 Qui a été le Premier ministre de France sous la présidence de [[François Mitterrand]] de [[1981]] à [[1984]] ?
 
-Quel Premier ministre a lancé d'importantes réformes comme la [[nationalisation des entreprises]] en [[1982]] ?
+Quel Premier ministre a lancé d'importantes réformes comme la nationalisation des entreprises en [[1982]] ?
 
 Quel homme politique né en [[1928]] à [[Cartignies]] a été le premier maire de [[Lille]] à occuper le poste de Premier ministre sous la cinquième République ?
 

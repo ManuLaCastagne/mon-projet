@@ -43,7 +43,7 @@ Quelle actrice chante Rewrite the Stars en duo avec [[Zac Efron]] dans [[The Gre
 
 ###### Description
 
-[[Zendaya]], de son nom complet [[Zendaya Maree Stoermer Coleman]], est née le 1er septembre 1996 à [[Oakland]], [[Géographie/Californie]]. 
+[[Zendaya]], de son nom complet [[Zendaya Maree Stoermer Coleman]], est née le 1er septembre 1996 à [[Oakland]], [[Californie]]. 
 
 Elle est devenue célèbre grâce à son rôle dans la série télévisée [[Disney Channel]] "Shake It Up", qui a débuté en 2010, où elle interprétait le personnage de [[Rocky Blue]]. 
 

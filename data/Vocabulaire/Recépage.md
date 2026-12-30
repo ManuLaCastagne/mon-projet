@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Comment appelle-t-on le procédé utilisé en [[sylviculture]] pour couper un arbre à quelques centimètres du sol afin de provoquer l'émission de nouvelles pousses ?
+Comment appelle-t-on le procédé utilisé en sylviculture pour couper un arbre à quelques centimètres du sol afin de provoquer l'émission de nouvelles pousses ?
 
-Quelle est la technique de gestion forestière qui consiste à régénérer la végétation en taillant les tiges à leur base dans la région de [[l'Auxois]] en France ?
+Quelle est la technique de gestion forestière qui consiste à régénérer la végétation en taillant les tiges à leur base dans la région de l'[[Auxois]] en France ?
 
 Quel est le nom de la méthode de taille souvent appliquée aux arbres et arbustes pour maximiser leur productivité et leur santé en favorisant la repousse vigoureuse ?
 

@@ -30,7 +30,7 @@ Comment appelle-t-on la période reproductive cyclique identifiée en [[1838]] p
 
 ###### Description
 
-[[Chaleurs]] est un phénomène animal lié à la chaleur corporelle chez les [[mammifères]], particulièrement celui de reproduction. Le terme scientifique associé est "estrus", et il est couramment observé chez les animaux tels que les [[chiennes]] et les [[chattes]], qui appartiennent respectivement à l'ordre des [[carnivores]] et à la famille des [[canidés]] et [[félidés]].
+[[Chaleurs]] est un phénomène animal lié à la chaleur corporelle chez les mammifères, particulièrement celui de reproduction. Le terme scientifique associé est "estrus", et il est couramment observé chez les animaux tels que les chiennes et les chattes, qui appartiennent respectivement à l'ordre des carnivores et à la famille des canidés et félidés.
 
 Ce phénomène joue un rôle important dans les comportements de reproduction de nombreuses espèces et est également symbolique du cycle de la vie dans plusieurs cultures à travers le monde, notamment dans diverses tribus en [[Afrique]] et en [[Asie]]. 
 

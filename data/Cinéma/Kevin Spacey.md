@@ -37,7 +37,7 @@ Quel acteur obtient l'Oscar du meilleur acteur dans un second rôle pour le rôl
 
 Qui a incarné le personnage de [[Frank Underwood]] dans la célèbre série télévisée [[House of Cards]], lancée sur [[Netflix]] en 2013 ? 
 
-Quel acteur a gagné l'[[Oscar]] du [[meilleur acteur]] en 2000 pour son rôle dans le film [[American Beauty]] ?
+Quel acteur a gagné l'[[Oscar]] du meilleur acteur en 2000 pour son rôle dans le film [[American Beauty]] ?
 
 ###### Description
 

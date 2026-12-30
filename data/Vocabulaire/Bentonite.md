@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel type d'argile est souvent utilisé en [[géotechnique]] et comme agent de scellement dans les forages pétroliers en raison de ses propriétés de gonflement lorsqu'elle est mélangée à de l'eau ?
+Quel type d'argile est souvent utilisé en géotechnique et comme agent de scellement dans les forages pétroliers en raison de ses propriétés de gonflement lorsqu'elle est mélangée à de l'eau ?
 
 ###### Description
 

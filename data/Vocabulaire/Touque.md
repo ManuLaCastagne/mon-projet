@@ -16,7 +16,7 @@ indice_6:
 
 ###### Questions
 
-Quel terme issu de l'occitan est utilisé pour désigner une conserve pour l'étanchéité des [[tonneaux]] et des [[fûts]] ?
+Quel terme issu de l'occitan est utilisé pour désigner une conserve pour l'étanchéité des tonneaux et des fûts ?
 
 ###### Description
 

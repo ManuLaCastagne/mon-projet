@@ -39,7 +39,7 @@ Comment appelle-t-on l'édifice où les Grecs anciens logeaient la statue de leu
 
 ###### Description
 
-Les [[temples grecs]] sont des structures emblématiques de l'[[architecture]] classique, servant de lieux de culte dédiés aux dieux de la [[mythologie grecque]], comme [[Athéna]], [[Zeus]] ou [[Apollon]]. 
+Les temples grecs sont des structures emblématiques de l'architecture classique, servant de lieux de culte dédiés aux dieux de la [[mythologie grecque]], comme [[Athéna]], [[Zeus]] ou [[Apollon]]. 
 
 Construits principalement entre le VIe et le IIe siècle avant notre ère, ces édifices se distinguent par leurs colonnes majestueuses et leurs frontons sculptés, avec des styles tels que le dorique, l'ionique et le corinthien qui inspiraient l'architecture occidentale pendant des millénaires. 
 

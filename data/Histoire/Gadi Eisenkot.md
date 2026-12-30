@@ -33,10 +33,10 @@ Quel ancien chef d'état-major de [[Tsahal]] devient Premier ministre d'Israël 
 
 Quel militaire israélien, né en 1960 à [[Tibériade]], est de 2015 à 2019 le premier Juif d'origine marocaine à diriger l'état-major de [[Tsahal]] ?
 
-Quel officier israélien a formulé en 2008, à la suite de la [[guerre israélo-libanaise de 2006]], la doctrine Dahiya de ripostes non proportionnées ?
+Quel officier israélien a formulé en 2008, à la suite de la guerre israélo-libanaise de 2006, la doctrine Dahiya de ripostes non proportionnées ?
 
 ###### Description
 
 Gadi Eisenkot, de son vrai prénom Gad, né le 19 mai 1960 à [[Tibériade]], est un militaire et homme d'État israélien. Chef d'état-major de [[Tsahal]] du 16 février 2015 au 15 janvier 2019, il est la première personne juive d'origine marocaine à occuper ce poste.
 
-À la suite de la [[guerre israélo-libanaise de 2006]], il formule en 2008 la doctrine Dahiya, qui prévoit des ripostes et des destructions non proportionnées sur des zones civiles. Il devient Premier ministre d'Israël le 10 décembre 2026, succédant à [[Benyamin Netanyahou]].
+À la suite de la guerre israélo-libanaise de 2006, il formule en 2008 la doctrine Dahiya, qui prévoit des ripostes et des destructions non proportionnées sur des zones civiles. Il devient Premier ministre d'Israël le 10 décembre 2026, succédant à [[Benyamin Netanyahou]].

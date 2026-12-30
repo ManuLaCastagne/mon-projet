@@ -24,7 +24,7 @@ revue_claude: 2026-12-27
 
 Quel terme médical désigne la croissance dérégulée de cellules, pouvant mener à une tumeur ? <!-- score: 4 -->
 
-Quel est le terme médical utilisé pour décrire la formation d'un nouveau tissu qui se développe de manière excessive, et parfois anormale, souvent associé à des tumeurs, tel qu'étudié en [[oncologie]] ?
+Quel est le terme médical utilisé pour décrire la formation d'un nouveau tissu qui se développe de manière excessive, et parfois anormale, souvent associé à des tumeurs, tel qu'étudié en oncologie ?
 
 ###### Description
 

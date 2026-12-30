@@ -33,7 +33,7 @@ Quelle bataille navale de 1805 a opposé l'amiral [[Pierre de Villeneuve|Villene
 
 Quelle bataille a donné son nom à la grande place de [[Londres]] dominée par la colonne de [[Horatio Nelson|Nelson]] ?
 
-Quelle bataille navale a conduit à la mort de l'amiral britannique [[Horatio Nelson]], qui a joué un rôle déterminant dans la victoire britannique le [[21 octobre 1805]] ?
+Quelle bataille navale a conduit à la mort de l'amiral britannique [[Horatio Nelson]], qui a joué un rôle déterminant dans la victoire britannique le 21 octobre [[1805]] ?
 
 ###### Description
 

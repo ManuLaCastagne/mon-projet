@@ -34,7 +34,7 @@ Quel cosmonaute soviétique est devenu en [[1961]] le premier être humain à vo
 
 Qui a effectué un tour complet de la Terre à bord de la capsule [[Vostok 1]] ?
 
-Quel commandant de la mission [[Vostok]] est revenu sur Terre le [[12 avril 1961]] après avoir passé 108 minutes en orbite ?
+Quel commandant de la mission [[Vostok]] est revenu sur Terre le 12 avril [[1961]] après avoir passé 108 minutes en orbite ?
 
 ###### Description
 

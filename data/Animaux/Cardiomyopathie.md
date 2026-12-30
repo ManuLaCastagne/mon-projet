@@ -33,6 +33,6 @@ La [[Cardiomyopathie]] chez les animaux fait souvent référence à une affectio
 
 Elle est particulièrement préoccupante pour les amoureux des chats car elle peut être asymptomatique jusqu'à ce que des complications graves surviennent, renforçant ainsi l'importance des contrôles vétérinaires réguliers.
 
-Un fait étonnant est que la [[cardiomyopathie hypertrophique]] est la maladie cardiaque la plus courante chez les chats domestiques, pouvant même affecter certaines célébrités félines, telles que [[Grumpy Cat]], accentuant ainsi son rôle symbolique dans la sensibilisation à la santé animale.
+Un fait étonnant est que la cardiomyopathie hypertrophique est la maladie cardiaque la plus courante chez les chats domestiques, pouvant même affecter certaines célébrités félines, telles que [[Grumpy Cat]], accentuant ainsi son rôle symbolique dans la sensibilisation à la santé animale.
 
 Cette condition sert souvent de leçon sur l'importance de la surveillance de la santé animale, car elle illustre à quel point les animaux, tout comme les humains, peuvent souffrir de maladies sournoises qui nécessitent une attention et des soins constants.

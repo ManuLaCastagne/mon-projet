@@ -22,7 +22,7 @@ indice_6 :
 
 Quel est le genre de plantes qui appartient à la famille des [[Zamiaceae]], souvent confondu avec des palmiers en raison de leur apparence similaire mais qui sont en réalité des gymnospermes ?
 
-Quel type de plante est parfois appelé "[[fossile vivant]]" en raison de son origine très ancienne et de son apparence primitive, souvent cultivé comme plante d'intérieur ?
+Quel type de plante est parfois appelé "fossile vivant" en raison de son origine très ancienne et de son apparence primitive, souvent cultivé comme plante d'intérieur ?
 
 ###### Description
 

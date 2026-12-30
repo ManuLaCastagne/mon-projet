@@ -32,7 +32,7 @@ Quelle expression, popularisée pendant la [[Guerre civile espagnole]] en [[1936
 
 Quel terme a été utilisé pour la première fois par le général [[Emilio Mola]] lors de la marche sur [[Madrid]] pour décrire les partisans nationalistes cachés au sein de la ville en [[1936]] ?
 
-Quelle expression est employée pour décrire les sympathisants secrets du [[régime nazi]] qui ont œuvré pour miner la résistance nationale dans plusieurs pays occupés pendant la [[Seconde Guerre mondiale]] ?
+Quelle expression est employée pour décrire les sympathisants secrets du régime nazi qui ont œuvré pour miner la résistance nationale dans plusieurs pays occupés pendant la [[Seconde Guerre mondiale]] ?
 
 ###### Description
 

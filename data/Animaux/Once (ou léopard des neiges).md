@@ -22,7 +22,7 @@ culture_g_justification: "Félin emblématique de l’Himalaya, associé à la c
 
 ###### Questions
 
-Quel animal a la capacité unique de s'adapter à des altitudes extrêmes, souvent entre 3 000 et 4 500 mètres, dans les chaînes montagneuses de [[l'Himalaya]] et [[l'Asie centrale]] ?  
+Quel animal a la capacité unique de s'adapter à des altitudes extrêmes, souvent entre 3 000 et 4 500 mètres, dans les chaînes montagneuses de l'[[Himalaya]] et l'[[Asie centrale]] ?  
 
 Quel félin menacé d'extinction est surnommé "le fantôme des montagnes" en raison de sa rareté et de l'habitat difficilement accessible qu'il occupe ?
 

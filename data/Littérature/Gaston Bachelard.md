@@ -38,7 +38,7 @@ Quel philosophe des sciences a écrit sur l'imaginaire poétique dans l'ouvrage 
 
 "[[L'esprit scientifique se constitue comme un ensemble d'erreurs rectifiées]]" : à quel philosophe comptant parmi les fondateurs de la nouvelle épistémologie française doit-on cette citation ?
 
-Qui a développé une méthode critique appelée [[phénoménotechnique]], cherchant à concilier les sciences et la philosophie, particulièrement dans son livre [[Le Nouvel Esprit scientifique]] de 1934 ?
+Qui a développé une méthode critique appelée phénoménotechnique, cherchant à concilier les sciences et la philosophie, particulièrement dans son livre [[Le Nouvel Esprit scientifique]] de 1934 ?
 
 ###### Description
 

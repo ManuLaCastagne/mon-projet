@@ -47,4 +47,4 @@ Bien que largement reconnu pour son rôle d'[[Aragorn]] dans la trilogie du [[Se
 
 Un fait étonnant à propos de lui est qu'à l'âge de 11 ans, il a remporté le championnat de natation du Danemark à cause de son enfance passée entre les États-Unis, le Venezuela et l'[[Argentine]], ce qui témoigne de sa diversité culturelle. 
 
-En dehors de sa carrière cinématographique, il est également connu pour son engagement humanitaire et parle couramment plusieurs langues, dont l'[[espagnol]], le [[danois]] et le [[français]].
+En dehors de sa carrière cinématographique, il est également connu pour son engagement humanitaire et parle couramment plusieurs langues, dont l'[[espagnol]], le danois et le français.

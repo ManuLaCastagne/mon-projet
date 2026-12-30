@@ -23,7 +23,7 @@ revue_claude: 2026-12-13
 
 Quel est le nom de la plante herbacée vivace, souvent associée au printemps, qui est connue pour ses petites fleurs jaune vif et fait partie de la famille des [[Renonculacées]] ?
 
-Comment appelle-t-on également la plante botanique connue sous le nom de [[Ranunculus ficaria]], souvent présente dans les [[sous-bois]] d'[[Europe]] ?
+Comment appelle-t-on également la plante botanique connue sous le nom de [[Ranunculus ficaria]], souvent présente dans les sous-bois d'[[Europe]] ?
 
 Quelle plante est aussi nommée herbe aux hémorroïdes, en référence à ses tubercules ?
 

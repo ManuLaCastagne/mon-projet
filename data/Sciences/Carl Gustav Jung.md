@@ -34,11 +34,11 @@ culture_g_justification: "Jung est une grande référence de la psychologie, ré
 
 ###### Questions
 
-Quel psychologue suisse a introduit le concept d'[[inconscient collectif]] en 1916 ?
+Quel psychologue suisse a introduit le concept d'inconscient collectif en 1916 ?
 
-Qui a collaboré avec [[Sigmund Freud]] avant de développer sa propre théorie des [[archétypes]] et de la personnalité humaine dans les années 1920 ?
+Qui a collaboré avec [[Sigmund Freud]] avant de développer sa propre théorie des archétypes et de la personnalité humaine dans les années 1920 ?
 
-Quel fondateur de la [[psychologie analytique]] a publié le livre "Psychology of the Unconscious" en 1912, révolutionnant l'étude de la psychologie ?
+Quel fondateur de la psychologie analytique a publié le livre "Psychology of the Unconscious" en 1912, révolutionnant l'étude de la psychologie ?
 
 ###### Description
 

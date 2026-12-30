@@ -33,7 +33,7 @@ Quel homme politique, qui fit écraser la Commune, est président de la Républi
 
 Quel homme politique français a fait réprimer dans le sang la [[Commune de Paris]] en [[1871]] ?
 
-Quel est le nom du premier [[président]] de la [[Troisième République française]] élu en [[1871]] ?
+Quel est le nom du premier président de la [[Troisième République française]] élu en [[1871]] ?
 
 ###### Description
 

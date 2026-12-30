@@ -38,7 +38,7 @@ revue_claude: 2026-12-22
 
 Quelle journaliste présente « [[L'Émission politique]] » sur [[France 2]] de 2016 à 2019, avec [[David Pujadas]] puis [[Thomas Sotto]] ?
 
-Quelle journaliste d'origine [[libanaise]] a rejoint l'équipe de "[[On n'est pas couché]]" en 2014 en tant que chroniqueuse ?
+Quelle journaliste d'origine libanaise a rejoint l'équipe de "[[On n'est pas couché]]" en 2014 en tant que chroniqueuse ?
 
 Quelle journaliste lance en 2019, sur [[France 2]], le magazine politique « [[Vous avez la parole]] », après avoir présenté « L'Émission politique » ?
 

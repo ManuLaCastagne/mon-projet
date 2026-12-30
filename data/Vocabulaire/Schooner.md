@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel type de voilier, nom local de la [[goélette]], souvent utilisé pour le commerce et la pêche au XIXe siècle, est caractérisé par deux mâts ou plus et a été particulièrement populaire en [[Amérique du Nord]] ? <!-- score: 4 -->
+Quel type de voilier, nom local de la goélette, souvent utilisé pour le commerce et la pêche au XIXe siècle, est caractérisé par deux mâts ou plus et a été particulièrement populaire en [[Amérique du Nord]] ? <!-- score: 4 -->
 ###### Description
 
 Le mot "schooner" désigne un type de voilier, généralement équipé de deux ou trois mâts, qui a été largement utilisé à partir du XVIIe siècle pour le transport de marchandises et la pêche. 

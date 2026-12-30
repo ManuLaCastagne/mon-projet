@@ -23,7 +23,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel insecte, également appelé [[grillon-taupier]], est connu pour ses pattes fossoriales adaptées à la vie souterraine ?
+Quel insecte, également appelé grillon-taupier, est connu pour ses pattes fossoriales adaptées à la vie souterraine ?
 
 ###### Description
 

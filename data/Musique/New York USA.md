@@ -38,7 +38,7 @@ Dans quelle ville [[Simon & Garfunkel]] donnent-ils le 19 septembre 1981 un conc
 
 ###### Description
 
-[[New York]], une ville cosmopolite, est souvent considérée comme le berceau de nombreux genres musicaux influents, notamment le [[hip-hop]], qui a vu le jour dans les années 1970 dans le quartier du [[Bronx]].
+[[New York]], une ville cosmopolite, est souvent considérée comme le berceau de nombreux genres musicaux influents, notamment le hip-hop, qui a vu le jour dans les années 1970 dans le quartier du [[Bronx]].
 
 En 1982, le groupe de hip-hop [[Grandmaster Flash and the Furious Five]] sort son titre révolutionnaire "The Message", solidifiant New York comme une plaque tournante incontournable pour cette culture musicale.
 

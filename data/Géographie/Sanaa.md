@@ -36,7 +36,7 @@ revue_claude: 2026-11-25
 
 Quelle est la capitale de la [[République du Yémen]] depuis la réunion avec [[Aden]] en 1990 ?
 
-Dans quelle ville se trouve la [[vieille ville]] considérée comme un site du [[patrimoine mondial de l'UNESCO]] depuis 1986 en raison de ses immeubles en terre crue datant de plusieurs siècles ?
+Dans quelle ville se trouve la vieille ville considérée comme un site du [[patrimoine mondial de l'UNESCO]] depuis 1986 en raison de ses immeubles en terre crue datant de plusieurs siècles ?
 
 ###### Description
 

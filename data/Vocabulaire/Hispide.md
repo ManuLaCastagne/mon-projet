@@ -24,7 +24,7 @@ Comment qualifie-t-on la texture d'une surface d'un végétal recouverte de poil
 
 Quel adjectif emploie-t-on pour décrire un animal possédant une peau ornée de petites épines ou soies rigides, souvent retrouvées chez certains mammifères et insectes ?
 
-Quel est le terme utilisé en botanique pour décrire une feuille dont la surface est couverte de [[trichome]] rigides et piquants ?
+Quel est le terme utilisé en botanique pour décrire une feuille dont la surface est couverte de trichome rigides et piquants ?
 
 ###### Description
 

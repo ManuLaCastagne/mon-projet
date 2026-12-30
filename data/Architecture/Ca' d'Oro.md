@@ -35,7 +35,7 @@ revue_claude: 2026-12-27
 
 Quel palais vénitien, dont le nom signifie « Maison d'Or », abrite aujourd'hui la galerie Giorgio Franchetti ?
 
-Quel édifice de [[Venise]] est célèbre pour ses éléments de style [[gothique vénitien]] et sa façade richement ornée d'or ?
+Quel édifice de [[Venise]] est célèbre pour ses éléments de style gothique vénitien et sa façade richement ornée d'or ?
 
 Quel bâtiment historique est situé le long du [[Grand Canal]] de [[Venise]] et est aujourd'hui un musée abritant des œuvres d'art de la période de la [[Renaissance]] ?
 

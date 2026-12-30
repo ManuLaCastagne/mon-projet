@@ -38,7 +38,7 @@ Dans quelle structure historique, construite entre 1514 et 1519, peut-on observe
 
 Quelle tour fortifiée de style manuélin garde l'embouchure du Tage à [[Lisbonne]] ?
 
-Sur quelle célèbre construction peut-on trouver des représentations sculptées uniques, telles que des motifs de [[cordes]], des [[sphères armillaires]] et des [[croix de l'Ordre du Christ]] ?
+Sur quelle célèbre construction peut-on trouver des représentations sculptées uniques, telles que des motifs de cordes, des sphères armillaires et des [[croix de l'Ordre du Christ]] ?
 
 ###### Description
 

@@ -34,20 +34,20 @@ Quel monstre marin scandinave est le sujet d'un poème d'[[Alfred Tennyson]] pub
 
 ###### Description
 
-Le [[Kraken]], une créature légendaire issue des légendes scandinaves et souvent associée aux mers de [[Géographie/Norvège]], est couramment décrit comme un monstre marin géant ressemblant à une pieuvre ou un calamar d'une taille effrayante, capable de faire chavirer des navires. 
+Le [[Kraken]], une créature légendaire issue des légendes scandinaves et souvent associée aux mers de [[Norvège]], est couramment décrit comme un monstre marin géant ressemblant à une pieuvre ou un calamar d'une taille effrayante, capable de faire chavirer des navires. 
 
 En 1802, le malacologiste français [[Pierre Denys de Montfort]] décrit un « kraken-pieuvre » géant dans son Histoire naturelle générale et particulière des mollusques, et lui attribue même la disparition de navires de guerre britanniques, ce qui frappe l'imagination populaire.
 
 Fait peu connu, le nom « kraken » n'apparaît jamais dans les sagas scandinaves : ce sont d'autres monstres marins, le [[Hafgufa]] et le [[Lyngbakr]], qui y sont décrits, notamment dans l'Örvar-Odds saga. 
 
-Souvent rapproché du [[calamar géant]], qui est probablement à l'origine de sa légende, le Kraken reste une créature imaginaire : c'est le calamar géant qui a été formellement décrit par la science en 1857, par le zoologiste danois [[Japetus Steenstrup]].
+Souvent rapproché du calamar géant, qui est probablement à l'origine de sa légende, le Kraken reste une créature imaginaire : c'est le calamar géant qui a été formellement décrit par la science en 1857, par le zoologiste danois [[Japetus Steenstrup]].
 
 ###### Archives description
 
-Le [[Kraken]], une créature légendaire souvent associée aux mers de [[Géographie/Norvège]] et d'[[Islande]], est couramment décrit comme un monstre marin géant ressemblant à une pieuvre ou un calamar d'une taille effrayante, capable de faire s'échouer des navires. <!-- cm034 corrigée 2026-11-25 -->
+Le [[Kraken]], une créature légendaire souvent associée aux mers de [[Norvège]] et d'[[Islande]], est couramment décrit comme un monstre marin géant ressemblant à une pieuvre ou un calamar d'une taille effrayante, capable de faire s'échouer des navires. <!-- cm034 corrigée 2026-11-25 -->
 
 Lors d'une expédition scientifique en 1830, le naturaliste français [[Pierre-Denis de Montfort]] apporte une description détaillée du Kraken, le présentant comme une créature ayant une envergure de plusieurs kilomètres, ce qui frappe l'imagination populaire. <!-- cm034 corrigée 2026-11-25 -->
 
 Fait peu connu, le [[Kraken]] détient le record de la première mention historique de créature maritime dans un texte scandinave, apparaissant dans une saga islandaise du [[XIIIᵉ siècle]], ce qui en fait l'une des légendes maritimes les plus anciennes enregistrées. <!-- cm034 corrigée 2026-11-25 -->
 
-Parfois assimilé au [[calamar géant]], il n’a été formellement reconnu par la science qu'à partir de 1857, lorsqu’un spécimen est étudié par le zoologiste danois [[Japheth Steenstrup]], donnant ainsi un fondement scientifique à l’ancienne légende. <!-- cm034 corrigée 2026-11-25 -->
+Parfois assimilé au calamar géant, il n’a été formellement reconnu par la science qu'à partir de 1857, lorsqu’un spécimen est étudié par le zoologiste danois [[Japheth Steenstrup]], donnant ainsi un fondement scientifique à l’ancienne légende. <!-- cm034 corrigée 2026-11-25 -->

@@ -33,7 +33,7 @@ revue_claude: 2026-12-27
 
 Quel film, sorti en 1992, est une adaptation du roman de [[Marguerite Duras]] et a été réalisé par [[Jean-Jacques Annaud]] ?
 
-Quel long métrage [[français]] explore la relation passionnée entre une jeune fille et son amant chinois pendant l'ère coloniale en [[Indochine]] ?
+Quel long métrage français explore la relation passionnée entre une jeune fille et son amant chinois pendant l'ère coloniale en [[Indochine]] ?
 
 ###### Description
 

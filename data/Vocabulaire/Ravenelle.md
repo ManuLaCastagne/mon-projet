@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quelle variété de [[plante]] est souvent utilisée pour ses graines dans la fabrication de la moutarde ?
+Quelle variété de plante est souvent utilisée pour ses graines dans la fabrication de la moutarde ?
 
 Quel nom porte la variété de [[brassicacées]] également connue sous le nom de [[moutarde]] cultivée qui est parfois cultivée comme plante décorative ou légumière ?
 
-Quel est un synonyme de [[moutarde sauvage]] qui est aussi le nom d'une plante souvent vue dans les champs ou comme espèce pionnière ?
+Quel est un synonyme de moutarde sauvage qui est aussi le nom d'une plante souvent vue dans les champs ou comme espèce pionnière ?
 
 ###### Description
 

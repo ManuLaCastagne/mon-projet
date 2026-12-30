@@ -29,7 +29,7 @@ culture_g_justification: "Grande figure de la boxe mondiale, identifiable par se
 
 Quel boxeur panaméen surnommé "Manos de Piedra" a été quatre fois champion du monde dans quatre catégories différentes entre [[1972]] et [[1989]]?
 
-Quel légendaire boxeur a été le principal protagoniste du fameux match "No Mas" contre [[Sugar Ray Leonard]] le [[25 novembre 1980]]?
+Quel légendaire boxeur a été le principal protagoniste du fameux match "No Mas" contre [[Sugar Ray Leonard]] le 25 novembre [[1980]]?
 
 Quel ancien champion du monde a pris sa retraite en [[2002]] après une carrière professionnelle de plus de cinq décennies? <!-- score: 10 -->
 

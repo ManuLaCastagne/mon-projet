@@ -39,7 +39,7 @@ Quelle religieuse, prix Nobel de la paix en 1979, a fondé en 1950 la congrégat
 
 Quelle sainte catholique, née à Üsküb en 1910, a ouvert à Calcutta le mouroir de Kalighat ?
 
-Quelle religieuse d'origine [[albanaise]] a été canonisée par le [[pape François]] en [[2016]] ?
+Quelle religieuse d'origine albanaise a été canonisée par le [[pape François]] en [[2016]] ?
 
 ###### Description
 

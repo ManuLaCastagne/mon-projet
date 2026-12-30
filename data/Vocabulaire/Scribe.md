@@ -7,4 +7,4 @@ culture_g_justification: "Figure classique de l’Égypte ancienne, utile pour l
 ---
 ###### Questions 
 
-Quel type de personnage "littéraire" dans l'[[égypte ancienne]] représentait-on assis ? <!-- score: 5 -->
+Quel type de personnage "littéraire" dans l'égypte ancienne représentait-on assis ? <!-- score: 5 -->

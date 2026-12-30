@@ -44,7 +44,7 @@ Vers quel cap norvégien un raid photographique part-il de [[Paris]] depuis 1988
 
 ###### Description
 
-[[Cap Nord]], souvent considéré comme le point le plus septentrional de l'Europe continentale, se trouve dans le comté de [[Finnmark]] en [[Géographie/Norvège]]. 
+[[Cap Nord]], souvent considéré comme le point le plus septentrional de l'Europe continentale, se trouve dans le comté de [[Finnmark]] en [[Norvège]]. 
 
 Ce promontoire majestueux culmine à 307 mètres au-dessus de la mer de [[Barents]], offrant une vue imprenable lors des longues nuits polaires et des étés illuminés par le soleil de minuit. 
 

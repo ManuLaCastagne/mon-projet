@@ -37,7 +37,7 @@ Quel édifice a été enveloppé par les artistes [[Christo]] et [[Jeanne-Claude
 
 ###### Description
 
-Le [[Reichstag]] est un bâtiment historique situé à [[Berlin]], capitale de [[l'Allemagne]], qui sert de siège au parlement allemand, le [[Bundestag]]. 
+Le [[Reichstag]] est un bâtiment historique situé à [[Berlin]], capitale de l'[[Allemagne]], qui sert de siège au parlement allemand, le [[Bundestag]]. 
 
 Construit initialement en 1894, il a été le théâtre de nombreux événements marquants, dont l'incendie de 1933 qui a été utilisé comme prétexte par les nazis pour consolider leur pouvoir. 
 

@@ -21,9 +21,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quelle couche de cellules, souvent riche en protéines, est située sous le [[tégument]] dans certaines graines, comme celles de [[blé]] et de [[maïs]] ?  
+Quelle couche de cellules, souvent riche en protéines, est située sous le [[tégument]] dans certaines graines, comme celles de [[blé]] et de maïs ?  
   
-Quel composant du grain de [[céréales]] contribue à la teneur en fibres et en [[Protéines|protéine]] de la farine complète ?  
+Quel composant du grain de céréales contribue à la teneur en fibres et en [[Protéines|protéine]] de la farine complète ?  
   
 ###### Description
 

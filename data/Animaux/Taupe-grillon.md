@@ -27,7 +27,7 @@ Quel insecte fouisseur des milieux humides, de la famille des Gryllotalpidae, me
 
 Quel insecte doit son autre nom de « courtilière » à « courtil », petit jardin en ancien français ?
 
-Quel insecte a développé des pattes avant puissantes et imposantes semblables à celles des [[taupes]], lui permettant de creuser efficacement la terre ?
+Quel insecte a développé des pattes avant puissantes et imposantes semblables à celles des taupes, lui permettant de creuser efficacement la terre ?
 
 ###### Description
 

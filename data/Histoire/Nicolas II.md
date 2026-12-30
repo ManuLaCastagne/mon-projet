@@ -33,7 +33,7 @@ revue_claude: 2026-12-01
 
 Quel tsar a abdiqué le 15 mars 1917, pendant la [[révolution de février]] ?
 
-Quel tsar a été exécuté avec sa famille par les [[bolcheviks]] à [[Ekaterinbourg]] en juillet 1918 ?
+Quel tsar a été exécuté avec sa famille par les bolcheviks à [[Ekaterinbourg]] en juillet 1918 ?
 
 Quel tsar a été couronné en 1896, lors de fêtes endeuillées par la bousculade de la Khodynka ?
 

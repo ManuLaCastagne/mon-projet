@@ -57,13 +57,13 @@ Quelle région a valu le surnom de « Bohémiens » aux saltimbanques qui s'y pl
 
 ###### Description
 
-La [[Géographie/Bohême]] est une région historique située dans la partie occidentale de la [[République tchèque]], principalement connue pour sa riche culture et ses paysages pittoresques. 
+La [[Bohême]] est une région historique située dans la partie occidentale de la [[République tchèque]], principalement connue pour sa riche culture et ses paysages pittoresques. 
 
 Entourée par les montagnes des [[Sudètes]] au nord et par les [[Monts Métallifères]] à l'ouest, elle bénéficie d'une géographie variée qui a influencé son développement au cours des siècles, notamment lors du règne de [[Charles IV]] à partir de 1346. 
 
 La ville de [[Prague]], capitale de la Bohême, est souvent surnommée la "[[ville aux cent clochers]]", abritant l'un des plus impressionnants châteaux médiévaux, le château de [[Prague]], dont la construction a commencé au 9ème siècle. 
 
-Sur le plan agricole, la Bohême est réputée pour son [[houblon]], surtout dans le bassin de [[Žatec]], berceau des pils traditionnelles ; la ville de [[Plzeň]] (Pilsen) se trouve aussi dans la région.
+Sur le plan agricole, la Bohême est réputée pour son houblon, surtout dans le bassin de [[Žatec]], berceau des pils traditionnelles ; la ville de [[Plzeň]] (Pilsen) se trouve aussi dans la région.
 
 ###### Archives description
 

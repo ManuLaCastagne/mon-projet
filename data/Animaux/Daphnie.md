@@ -25,7 +25,7 @@ revue_claude: 2026-12-27
 
 Quel type de crustacé planctonique microscopique, découvert pour la première fois par [[Otto Friedrich Müller]] en [[1785]], est souvent utilisé dans les études de toxicité aquatique et porte le nom scientifique de [[Daphnia]]?
 
-Dans quel genre animal, classé dans l'ordre des [[Cladocères]], trouve-t-on une espèce appelée communément [[puce d'eau]], qui est essentielle à l'écosystème aquatique pour filtrer et nettoyer l'eau?
+Dans quel genre animal, classé dans l'ordre des [[Cladocères]], trouve-t-on une espèce appelée communément puce d'eau, qui est essentielle à l'écosystème aquatique pour filtrer et nettoyer l'eau?
 
 ###### Description
 

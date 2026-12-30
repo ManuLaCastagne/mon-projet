@@ -38,7 +38,7 @@ Quel souverain romain du IIIe siècle a porté le titre de [[Restitutor Orbis]] 
 
 [[Aurélien]] fut empereur romain de 270 à 275 après J.-C., une période durant laquelle il réussit à rétablir l'unité de l'Empire après une série de divisions internes grâce à des victoires décisives contre des royaumes sécessionnistes tels que le royaume de [[Palmyre]] sous la reine [[Zénobie]].
 
-Il est remarquable pour avoir construit le mur d'enceinte de Rome, connu sous le nom de Murailles [[auréliennes]], qui sont encore partiellement visibles aujourd'hui et avaient une longueur de 19 kilomètres.
+Il est remarquable pour avoir construit le mur d'enceinte de Rome, connu sous le nom de Murailles auréliennes, qui sont encore partiellement visibles aujourd'hui et avaient une longueur de 19 kilomètres.
 
 Un fait étonnant à son sujet est sa création du culte du "Sol Invictus", qui a réuni plusieurs cultes solaires dans l'Empire, et qui a influencé le développement de futures religions monothéistes, y compris le christianisme.
 

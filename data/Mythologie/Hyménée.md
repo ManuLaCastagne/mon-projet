@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 Quel fils de [[Dionysos]] et d'[[Aphrodite]], souvent invoqué lors des cérémonies de mariage en [[Grèce antique]], devait garantir bonheur et prospérité aux nouveaux mariés ?
 
-Quel héros de la [[mythologie grecque]], parfois considéré comme le protecteur des unions conjugales, était célébré lors des cérémonies nuptiales avec des chants spécifiques appelés [[hyménaios]] ?
+Quel héros de la [[mythologie grecque]], parfois considéré comme le protecteur des unions conjugales, était célébré lors des cérémonies nuptiales avec des chants spécifiques appelés hyménaios ?
 
 Quel dieu grec dont le nom est à l'origine du terme "hymen" était le symbole même de l'union matrimoniale et le protecteur des mariages heureux dans la culture de l'[[Athènes]] ancienne ?
 

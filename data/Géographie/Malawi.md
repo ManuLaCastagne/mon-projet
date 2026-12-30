@@ -43,6 +43,6 @@ Dans quel pays se trouve le parc national de [[Liwonde]], le long de la rivière
 
 La majeure partie de la frontière orientale du pays est dominée par le [[lac Malawi]], le neuvième plus grand lac du monde, qui s'étend sur environ 580 kilomètres et couvre une superficie de près de 29 600 km². 
 
-Ce lac abrite plus d'espèces de poissons que tout autre lac sur Terre, notamment le [[mbuna]], un type de cichlidé, ce qui lui confère une importance écologique exceptionnelle. 
+Ce lac abrite plus d'espèces de poissons que tout autre lac sur Terre, notamment le mbuna, un type de cichlidé, ce qui lui confère une importance écologique exceptionnelle. 
 
 En 1964, le Malawi a acquis son indépendance de la [[Royaume-Uni]], et cette transition a marqué le début d'une ère de souveraineté nationale pour le peuple malawite.

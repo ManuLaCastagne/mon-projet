@@ -36,7 +36,7 @@ Quel roi d'Angleterre, couronné à l'abbaye de Westminster le 9 avril 1413, suc
 
 [[Henri V]], roi d'[[Angleterre]] de 1413 à 1422, est né en 1387 et est célèbre pour ses victoires pendant la guerre de Cent Ans, notamment à la bataille d'[[Azincourt]] en 1415. 
 
-Un fait étonnant à son sujet est qu'il est le premier roi d'[[Angleterre]] depuis [[Guillaume le Conquérant]] à parler couramment l'[[anglais]], une langue qu'il parlait en plus du [[français]] et du [[latin]].
+Un fait étonnant à son sujet est qu'il est le premier roi d'[[Angleterre]] depuis [[Guillaume le Conquérant]] à parler couramment l'anglais, une langue qu'il parlait en plus du français et du latin.
 
 Sous son règne, il a réussi à signer le traité de [[Troyes]] en 1420, qui le désignait comme héritier au trône de France, un statut qu'il n'a pourtant jamais pu réaliser en raison de sa mort prématurée en 1422. 
 

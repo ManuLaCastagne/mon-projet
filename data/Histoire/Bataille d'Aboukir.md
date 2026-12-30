@@ -34,7 +34,7 @@ Quelle bataille a eu lieu près d'[[Alexandrie]] et a joué un rôle crucial dan
 
 ###### Description
 
-La [[Histoire/Bataille d'Aboukir]] eut lieu le 25 juillet 1799, lors de la campagne d'Égypte menée par [[Napoléon Bonaparte]]. 
+La [[Bataille d'Aboukir]] eut lieu le 25 juillet 1799, lors de la campagne d'Égypte menée par [[Napoléon Bonaparte]]. 
 
 Cette confrontation opposa les troupes françaises aux forces ottomanes dirigées par [[Mustafa Pacha]] sur les rivages d'[[Aboukir]], près d'[[Alexandrie]]. 
 

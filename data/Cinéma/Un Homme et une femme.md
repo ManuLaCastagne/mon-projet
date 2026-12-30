@@ -38,7 +38,7 @@ Quel film a reçu la [[Palme d'or]] au [[Festival de Cannes 1966]], ex æquo ave
 Dans quel film de [[Claude Lelouch]] la musique de [[Francis Lai]] est-elle accompagnée de paroles de [[Pierre Barouh]] ?
 ###### Description
 
-[[Cinéma/Un homme et une femme]], réalisé par [[Claude Lelouch]], est un film emblématique du cinéma français sorti en 1966. 
+[[Un homme et une femme]], réalisé par [[Claude Lelouch]], est un film emblématique du cinéma français sorti en 1966. 
 
 Il met en scène [[Anouk Aimée]] et [[Jean-Louis Trintignant]], qui incarnent respectivement [[Anne Gauthier]] et [[Jean-Louis Duroc]], deux personnages se retrouvant à [[Deauville]]. 
 

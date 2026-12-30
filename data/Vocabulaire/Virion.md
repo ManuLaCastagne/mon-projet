@@ -24,7 +24,7 @@ Comment appelle-t-on une particule virale complète et infectieuse dans le proce
 
 Quel terme désigne la forme sous laquelle un virus existe lorsqu'il est en dehors d'une cellule hôte ?
 
-Quel mot est utilisé pour identifier la structure extracellulaire d'un [[agent infectieux]] qui est capable de transmettre l'infection en se fixant à une [[cellule hôte]] ?
+Quel mot est utilisé pour identifier la structure extracellulaire d'un agent infectieux qui est capable de transmettre l'infection en se fixant à une cellule hôte ?
 
 ###### Description
 

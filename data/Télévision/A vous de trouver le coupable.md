@@ -28,7 +28,7 @@ revue_claude: 2026-12-23
 
 ###### Questions
 
-Dans quelle émission de [[télévision]] diffusée pour la première fois en [[1995]] sur [[France 3]] les participants sont-ils invités à résoudre des enquêtes chaque semaine ?
+Dans quelle émission de télévision diffusée pour la première fois en [[1995]] sur [[France 3]] les participants sont-ils invités à résoudre des enquêtes chaque semaine ?
 
 Quel programme a été relancé en [[2009]] après une interruption de plusieurs années et demande aux téléspectateurs de faire preuve de déduction pour découvrir l'identité du suspect ?
 

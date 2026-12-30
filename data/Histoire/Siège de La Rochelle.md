@@ -36,7 +36,7 @@ Quel siège fut marqué par la construction d'une digue de près de 1,5 km ferma
 
 ###### Description
 
-Le [[Siège de La Rochelle]], qui a eu lieu de 1627 à 1628, est une confrontation majeure entre les forces royalistes françaises, dirigées par le cardinal [[Armand Jean du Plessis de Richelieu]], et les [[huguenots]], une communauté protestante française. 
+Le [[Siège de La Rochelle]], qui a eu lieu de 1627 à 1628, est une confrontation majeure entre les forces royalistes françaises, dirigées par le cardinal [[Armand Jean du Plessis de Richelieu]], et les huguenots, une communauté protestante française. 
 
 Cet événement s'est déroulé sous le règne de [[Louis XIII]], et s'inscrit dans le cadre plus large des guerres de religion en France, marquant une étape cruciale dans le renforcement de l'autorité royale. 
 

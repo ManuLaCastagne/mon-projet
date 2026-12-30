@@ -24,9 +24,9 @@ culture_g_justification: "Les siphons sont une notion anatomique zoologique spé
 
 Quel est le terme utilisé pour décrire les structures musclées des mollusques bivalves utilisées pour filtrer l'eau et se nourrir ?
 
-Quel mot désigne les organes des céphalopodes, comme les [[poulpes]] et les [[calmars]], qui leur permettent de chasser en projetant de l'eau pour se propulser rapidement ?
+Quel mot désigne les organes des céphalopodes, comme les poulpes et les calmars, qui leur permettent de chasser en projetant de l'eau pour se propulser rapidement ?
 
-Comment appelle-t-on les dispositifs anatomiques chez les animaux comme les [[tridacnes]], qui leur permettent d'aspirer et d'expulser de l'eau pour respirer et se nourrir ?
+Comment appelle-t-on les dispositifs anatomiques chez les animaux comme les tridacnes, qui leur permettent d'aspirer et d'expulser de l'eau pour respirer et se nourrir ?
 
 ###### Description
 

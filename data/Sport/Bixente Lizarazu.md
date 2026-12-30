@@ -38,7 +38,7 @@ Quel arrière gauche, passé par l'[[Athletic Bilbao]] en 1996-1997, a remporté
 
 Quel arrière gauche, élu plusieurs fois meilleur arrière gauche de Bundesliga avec le [[Bayern Munich]], commente le football sur [[TF1]] depuis 2009 ?
 
-Quel ancien footballeur, reconverti au [[jiu-jitsu brésilien]], est devenu en 2009 champion d'Europe des vétérans ceintures bleues ?
+Quel ancien footballeur, reconverti au jiu-jitsu brésilien, est devenu en 2009 champion d'Europe des vétérans ceintures bleues ?
 
 ###### Description
 

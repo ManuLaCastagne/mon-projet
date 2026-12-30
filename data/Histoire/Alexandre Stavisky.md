@@ -36,7 +36,7 @@ revue_claude: 2026-12-26
 
 Quel escroc et homme d'affaires français, impliqué dans un scandale financier en [[1933]], a provoqué une crise politique en France aboutissant à des émeutes en [[1934]] ?
 
-Quel financier controversé, lié à l'affaire des faux bons de la ville de [[Bayonne]], a été retrouvé mort dans des circonstances mystérieuses le [[8 janvier 1934]] ?
+Quel financier controversé, lié à l'affaire des faux bons de la ville de [[Bayonne]], a été retrouvé mort dans des circonstances mystérieuses le 8 janvier [[1934]] ?
 
 ###### Description
 

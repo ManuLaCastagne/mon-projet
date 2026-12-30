@@ -5,5 +5,5 @@ tags:
 ---
 ###### Questions 
 
-Quel terme signifiant "[[signe de dieu]]" désigne les principaux chefs de l'islam chiite en [[Iran]] ?
+Quel terme signifiant "signe de dieu" désigne les principaux chefs de l'islam chiite en [[Iran]] ?
 

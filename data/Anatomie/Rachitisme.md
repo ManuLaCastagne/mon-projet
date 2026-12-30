@@ -5,5 +5,5 @@ culture_g_justification: "Maladie historique et médicale classique, mais moins 
 
 ###### Questions 
 
-Quel trouble de la [[c]]roissance chez l'enfant est dû à des carences en vitamine C ?
+Quel trouble de la croissance chez l'enfant est dû à des carences en vitamine C ?
 

@@ -34,7 +34,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel chef-d'œuvre de [[l'architecte]] [[Andrea Palladio]], construit à partir de 1567 à [[Vicence]], est reconnu pour son plan symétrique avec un dôme central influençant de nombreux bâtiments ultérieurs ? 
+Quel chef-d'œuvre de l'architecte [[Andrea Palladio]], construit à partir de 1567 à [[Vicence]], est reconnu pour son plan symétrique avec un dôme central influençant de nombreux bâtiments ultérieurs ? 
 
 ###### Description
 

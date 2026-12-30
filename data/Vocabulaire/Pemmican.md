@@ -21,9 +21,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel mot désigne une préparation énergétique faite à base de viande séchée, de graisse et parfois de baies, traditionnellement utilisée par les [[Amérindiens]] et les [[voyageurs des régions polaires]] ?
+Quel mot désigne une préparation énergétique faite à base de viande séchée, de graisse et parfois de baies, traditionnellement utilisée par les [[Amérindiens]] et les voyageurs des régions polaires ?
 
-Comment appelle-t-on l'aliment de survie utilisé par les [[explorateurs]] et les [[trappeurs]] d'[[Amérique du Nord]] pour ses qualités nutritives et sa longue conservation ?
+Comment appelle-t-on l'aliment de survie utilisé par les explorateurs et les trappeurs d'[[Amérique du Nord]] pour ses qualités nutritives et sa longue conservation ?
 
 ###### Description
 

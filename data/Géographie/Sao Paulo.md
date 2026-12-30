@@ -33,7 +33,7 @@ revue_claude: 2026-12-28
 
 Dans quelle ville se trouve l'[[avenue Paulista]], artère financière inaugurée en 1891 ?
 
-Dans quelle ville est inauguré en 1974 le premier [[métro]] du Brésil ?
+Dans quelle ville est inauguré en 1974 le premier métro du Brésil ?
 
 ###### Description
 

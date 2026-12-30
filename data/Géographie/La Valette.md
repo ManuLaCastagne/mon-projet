@@ -36,7 +36,7 @@ revue_claude: 2026-12-18
 
 Quelle ville est fondée en 1566 sur la péninsule de Xiberras par l'[[ordre de Saint-Jean de Jérusalem]] ?
 
-Quelle ville maltaise est [[capitale européenne de la culture]] en 2018 ?
+Quelle ville maltaise est capitale européenne de la culture en 2018 ?
 
 Quelle ville est inscrite au patrimoine mondial de l'UNESCO depuis 1980, sur 55,5 ha ?
 

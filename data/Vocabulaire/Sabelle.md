@@ -21,7 +21,7 @@ Quels invertébrés vivent enfoncés dans la vase, le sable ou au sein des herbi
 
 ###### Description
 
-Sabella (les sabelles) est un genre de vers [[annélide]]s [[polychète]]s marins appartenant à la famille des Sabellidae.
+Sabella (les sabelles) est un genre de vers annélides polychètes marins appartenant à la famille des Sabellidae.
 
 Ces vers sont sédentaires et tubicoles. Ils capturent de l’oxygène et leur nourriture grâce à leur couronne tentaculaire qui est constituée de branchies hypertrophiées rassemblées en panache. La couronne s'ouvre sur la bouche et peut être très colorée. Les tentacules sont couverts d'un épithélium constitué de cellules muqueuses et portent des zones ciliées. Ils créent des courants qui permettent d'amener les particules alimentaires en suspension vers la bouche. 
 

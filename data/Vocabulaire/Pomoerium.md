@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel terme [[latin]] désigne l'espace consacré par [[Romulus]] selon les légendes qui marquait la démarcation officielle du territoire religieux, politique et juridique de [[Rome]] ? <!-- score: 4 -->
+Quel terme latin désigne l'espace consacré par [[Romulus]] selon les légendes qui marquait la démarcation officielle du territoire religieux, politique et juridique de [[Rome]] ? <!-- score: 4 -->
 ###### Description
 
 Le terme "Pomoerium" fait référence à la limite sacrée de la ville de [[Rome]], à l'intérieur de laquelle aucune construction militaire n'était permise. 

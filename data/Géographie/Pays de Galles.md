@@ -34,7 +34,7 @@ revue_claude: 2026-12-28
 ![[Carte_Pays de Galles.png]]
 ###### Questions
 
-Quel pays fait officiellement du [[dragon rouge]] l'emblème de son drapeau en 1959 ?
+Quel pays fait officiellement du dragon rouge l'emblème de son drapeau en 1959 ?
 
 Dans quel pays la tradition de l'[[Eisteddfod]], festival de poésie et de musique, remonte-t-elle à celui tenu à Cardigan en 1176 ?
 

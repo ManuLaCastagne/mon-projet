@@ -30,9 +30,9 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel [[militaire français]], né en [[1757]], a joué un rôle important dans les [[guerres d'indépendance américaine]] et a été un pont entre les deux révolutions ?
+Quel militaire français, né en [[1757]], a joué un rôle important dans les guerres d'indépendance américaine et a été un pont entre les deux révolutions ?
 
-Quel [[aristocrate]] a navigué vers l'[[Amérique]] en [[1777]] sans permission officielle pour contribuer à la lutte contre les [[Britanniques]] ?
+Quel aristocrate a navigué vers l'[[Amérique]] en [[1777]] sans permission officielle pour contribuer à la lutte contre les [[Britanniques]] ?
 
 Qui a été nommé [[commandant de la Garde nationale]] de [[Paris]] en [[1789]] après la [[prise de la Bastille]] ?
 

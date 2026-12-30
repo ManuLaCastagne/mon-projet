@@ -27,7 +27,7 @@ Quel nom anatomique désigne un regroupement des corps cellulaires de plusieurs 
 
 Quel petit amas réniforme du réseau lymphatique, appelé « nœud lymphatique » dans la nomenclature internationale, reçoit les antigènes amenés par la lymphe ?
 
-Quel organe lymphatique, dit « sentinelle », est le premier à recevoir la lymphe drainée d'une région où l'on suspecte un [[cancer]] ?
+Quel organe lymphatique, dit « sentinelle », est le premier à recevoir la lymphe drainée d'une région où l'on suspecte un cancer ?
 
 ###### Description
 

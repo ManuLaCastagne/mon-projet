@@ -33,9 +33,9 @@ revue_claude: 2026-12-13
 
 Quel pape élu en 1958 annonça dès janvier 1959 vouloir convoquer le concile Vatican II ?
 
-Quel [[pape]] a été canonisé en même temps que [[Jean-Paul II]] le 27 avril [[2014]]?
+Quel pape a été canonisé en même temps que [[Jean-Paul II]] le 27 avril [[2014]]?
 
-Quel [[pape]] est connu pour avoir écrit l'encyclique [[Pacem in Terris]] en [[1963]]?
+Quel pape est connu pour avoir écrit l'encyclique [[Pacem in Terris]] en [[1963]]?
 
 ###### Description
 

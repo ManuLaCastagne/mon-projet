@@ -29,7 +29,7 @@ culture_g_justification: "Bataille conclusive de la guerre de Cent Ans, connue s
 
 Quel événement historique marqua la fin de la [[Guerre de Cent Ans]] en [[1453]] ?
 
-Quel affrontement s'est déroulé le [[17 juillet 1453]] et a vu la victoire décisive des troupes françaises, dirigées par [[Jean Bureau]], contre les forces anglaises ?
+Quel affrontement s'est déroulé le 17 juillet [[1453]] et a vu la victoire décisive des troupes françaises, dirigées par [[Jean Bureau]], contre les forces anglaises ?
 
 À quelle bataille a participé la toute première utilisation des canons au sein des armées françaises, conduisant à une victoire significative ?
 

@@ -31,7 +31,7 @@ Quel est le nom de l'auteur de l'un des quatre [[Évangiles]] du [[Nouveau Testa
 
 Quel est le saint patron de la [[Venise]] et dont les reliques ont été volées par des marchands vénitiens en [[828]] ?
 
-Quelle figure chrétienne est souvent représentée avec un [[lion]], symbolisant sa force et sa bravoure ?
+Quelle figure chrétienne est souvent représentée avec un lion, symbolisant sa force et sa bravoure ?
 
 ###### Description
 

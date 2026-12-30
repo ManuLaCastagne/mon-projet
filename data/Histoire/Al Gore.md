@@ -32,7 +32,7 @@ revue_claude: 2026-12-25
 
 ###### Questions
 
-Quel [[homme politique américain]], récompensé par le [[prix Nobel de la paix]] en [[2007]], a contribué à sensibiliser le public mondial à la question du [[réchauffement climatique]] grâce à son film documentaire "[[Une vérité qui dérange]]" ? <!-- score: 3 -->
+Quel homme politique américain, récompensé par le [[prix Nobel de la paix]] en [[2007]], a contribué à sensibiliser le public mondial à la question du réchauffement climatique grâce à son film documentaire "[[Une vérité qui dérange]]" ? <!-- score: 3 -->
 
 Quel ancien [[vice-président des États-Unis]] sous [[Bill Clinton]], a failli devenir président en perdant une élection controversée contre [[George W. Bush]] lors du scrutin de l'an [[2000]] ?
 

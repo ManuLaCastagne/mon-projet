@@ -41,6 +41,6 @@ Quel voyageur du XIXe siècle a écrit en 1880 le livre "[[Promenades japonaises
 
 [[Émile Guimet]] est un industriel et collectionneur d'art français né en 1836 à [[Lyon]], connu pour avoir fondé en 1889 le célèbre [[Musée Guimet]] à [[Paris]], dédié aux arts asiatiques. 
 
-Fait étonnant, [[Émile Guimet]], avant de se consacrer pleinement à l'art, avait créé un colorant bleu pour l'industrie textile connu sous le nom de "bleu Guimet", un substitut du [[bleu outremer]], qui a révolutionné l'industrie textile au XXe siècle. 
+Fait étonnant, [[Émile Guimet]], avant de se consacrer pleinement à l'art, avait créé un colorant bleu pour l'industrie textile connu sous le nom de "bleu Guimet", un substitut du bleu outremer, qui a révolutionné l'industrie textile au XXe siècle. 
 
 En 1876, [[Émile Guimet]] avait initialement envisagé d'établir son musée à [[Lyon]], sa ville natale, avant d'opter pour [[Paris]], afin d'attirer un public international et de faire concurrence aux musées les plus prestigieux du monde.

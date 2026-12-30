@@ -41,7 +41,7 @@ revue_claude: 2026-12-01
 
 Quel peintre allemand a publié en 1929 le roman-collage « [[La Femme 100 têtes]] » ?
 
-Quel artiste, né en 1891 à [[Brühl]], est connu pour sa technique innovante du [[frottage]], découverte en 1925 ? 
+Quel artiste, né en 1891 à [[Brühl]], est connu pour sa technique innovante du frottage, découverte en 1925 ? 
 
 Quel peintre surréaliste a réalisé en 1935-1936 « La Ville entière » par la technique du grattage ?
 

@@ -29,7 +29,7 @@ culture_g_justification: "Élément chimique classique, associé à l’alchimie
 
 Quel élément chimique fut découvert en 1669 par [[Hennig Brand]] en essayant d'extraire de l'or à partir d'urine humaine ?
 
-Quel élément a une importance cruciale dans le cycle de l'[[ADN]] et est un composant essentiel des bases contenant de l'[[azote]] découvert pour la première fois à la fin du XVIIe siècle ?
+Quel élément a une importance cruciale dans le cycle de l'[[ADN]] et est un composant essentiel des bases contenant de l'azote découvert pour la première fois à la fin du XVIIe siècle ?
 
 Quel élément, souvent trouvé sous forme de phosphate dans la nature, est indispensable à l'agriculture moderne en tant que principal composant des engrais chimiques inventés au XIXe siècle ?
 

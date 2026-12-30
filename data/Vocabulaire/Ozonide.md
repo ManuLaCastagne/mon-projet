@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel nom donne-t-on au produit intermédiaire formé lors d'une ozonolyse dans les premières étapes du mécanisme réactionnel avec l'[[ozone]] ?
+Quel nom donne-t-on au produit intermédiaire formé lors d'une ozonolyse dans les premières étapes du mécanisme réactionnel avec l'ozone ?
 ###### Description
 
 Le terme "ozonide" se réfère à un composé chimique résultant de la réaction de l'ozone avec des alcènes ou d'autres composés organiques insaturés. 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-06
 
 Quel club français a remporté la première édition de la [[Ligue des champions de l'UEFA]], en 1993 ?
 
-Quel club a remporté pour la première fois le championnat de [[France]] de [[football]] de [[première division]] en [[1937]] ?
+Quel club a remporté pour la première fois le championnat de [[France]] de [[football]] de première division en [[1937]] ?
 
 ###### Description
 

@@ -23,15 +23,15 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel terme désigne un élevage de [[taureaux]] de [[Camargue]] depuis le XIXe siècle?
+Quel terme désigne un élevage de taureaux de [[Camargue]] depuis le XIXe siècle?
 
-Quel est le nom utilisé pour décrire une exploitation dédiée à l'élevage de [[taureaux]] et de [[chevaux]] en [[Provence]] et en [[Languedoc]]?
+Quel est le nom utilisé pour décrire une exploitation dédiée à l'élevage de taureaux et de [[chevaux]] en [[Provence]] et en [[Languedoc]]?
 
 ###### Description
 
 La [[Manade]] est un élevage de taureaux de race [[Camargue]], traditionnellement situé dans la région de la [[Camargue]] en [[France]]. 
 
-Ces élevages sont souvent dirigés par un "[[manadier]]" ou un "[[gardian]]", qui veille sur les troupeaux dans les espaces naturels de cette région, spécialement aménagés pour accueillir ces animaux robustes. 
+Ces élevages sont souvent dirigés par un "manadier" ou un "[[gardian]]", qui veille sur les troupeaux dans les espaces naturels de cette région, spécialement aménagés pour accueillir ces animaux robustes. 
 
 Fait étonnant, saviez-vous qu'en [[1921]], la première course camarguaise officielle, une forme de jeu taurin, a été organisée sur la propriété d'une célèbre manade appartenant à la famille [[Fournier]]? 
 

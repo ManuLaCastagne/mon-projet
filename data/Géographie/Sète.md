@@ -45,6 +45,6 @@ Quelle commune française, située dans le département de l'Hérault, est le ca
 
 Fondée en 1666 par ordre de [[Louis XIV]], Sète était à l'origine un port destiné à rivaliser avec [[Marseille]] et faciliter le commerce méditerranéen.  
 
-Un fait peu connu est que Sète est l'une des rares villes françaises à avoir un [[théâtre à l'italienne]], le [[Théâtre Molière]], construit en 1904 et doté d'une acoustique exceptionnelle, ce qui lui permet d'accueillir des représentations de renommée internationale.  
+Un fait peu connu est que Sète est l'une des rares villes françaises à avoir un théâtre à l'italienne, le [[Théâtre Molière]], construit en 1904 et doté d'une acoustique exceptionnelle, ce qui lui permet d'accueillir des représentations de renommée internationale.  
 
-Enfin, la ville est également célèbre pour ses tournois de [[joutes nautiques]], une tradition estivale datant de 1666, qui attirent chaque année des milliers de passionnés et visiteurs.
+Enfin, la ville est également célèbre pour ses tournois de joutes nautiques, une tradition estivale datant de 1666, qui attirent chaque année des milliers de passionnés et visiteurs.

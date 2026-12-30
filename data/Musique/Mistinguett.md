@@ -36,7 +36,7 @@ revue_claude: 2026-12-28
 
 ###### Questions
 
-Quel est le nom de scène de [[Jeanne Florentine Bourgeois]], chanteuse de [[music-hall]] née en 1875 à [[Enghien-les-Bains]] ?
+Quel est le nom de scène de [[Jeanne Florentine Bourgeois]], chanteuse de music-hall née en 1875 à [[Enghien-les-Bains]] ?
 
 Quelle meneuse de revue fait assurer ses jambes pour 500 000 francs en 1919 ?
 

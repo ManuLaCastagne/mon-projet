@@ -34,7 +34,7 @@ revue_claude: 2026-12-17
 
 ###### Questions
 
-Quelle région française était le site du célèbre débarquement allié du [[6 juin 1944]] pendant la [[Seconde Guerre mondiale]] ?
+Quelle région française était le site du célèbre débarquement allié du 6 juin [[1944]] pendant la [[Seconde Guerre mondiale]] ?
 
 Quelle région, fondée en 911 par le jarl [[Rollon]], abrite le [[Le Mont-Saint-Michel|Mont-Saint-Michel]] ?
 

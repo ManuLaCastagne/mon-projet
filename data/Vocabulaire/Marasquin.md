@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom de la liqueur incolore obtenue à partir de la distillation de [[cerises marasca]] principalement utilisée en pâtisserie et en cocktail ?
+Quel est le nom de la liqueur incolore obtenue à partir de la distillation de cerises marasca principalement utilisée en pâtisserie et en cocktail ?
 
 ###### Description
 

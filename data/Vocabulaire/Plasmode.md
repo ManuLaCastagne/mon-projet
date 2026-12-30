@@ -24,6 +24,6 @@ Comment appelle-t-on la forme multicellulaire d'un [[myxomycète]] qui se dépla
 
 ###### Description
 
-Le terme "plasmode" désigne un état cellulaire caractéristique des [[myxomycètes]], des organismes regroupant certains types de moisissures. Dans cet état, les cellules fusionnent pour former une masse cytoplasmique multinucléée et amiboïde qui peut se déplacer pour chercher des nutriments. 
+Le terme "plasmode" désigne un état cellulaire caractéristique des myxomycètes, des organismes regroupant certains types de moisissures. Dans cet état, les cellules fusionnent pour former une masse cytoplasmique multinucléée et amiboïde qui peut se déplacer pour chercher des nutriments. 
 
 Le biologiste [[A. Lister]] a été parmi les premiers à étudier ces organismes au XIXe siècle, fasciné par la manière dont ils modifient leur structure pour s'adapter à leur environnement. Les plasmodes sont souvent utilisés dans les laboratoires pour comprendre la dynamique cellulaire et les mécanismes de régulation qui sous-tendent la motilité cellulaire.

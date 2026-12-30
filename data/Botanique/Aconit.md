@@ -22,7 +22,7 @@ culture_g_justification: "Plante toxique reconnaissable et chargée de référen
 
 Quelle plante vénéneuse des montagnes présente des fleurs bleues au pétale supérieur en forme de casque ?
 
-Quelle plante vénéneuse est appelée « [[tue-loup]] » ou « [[herbe aux sorciers]] » ? <!-- score: 3 -->
+Quelle plante vénéneuse est appelée « [[tue-loup]] » ou « herbe aux sorciers » ? <!-- score: 3 -->
 ###### Description
 
 L'[[Aconit]], connu scientifiquement sous le nom d'[[Aconitum]], appartient à la famille botanique des [[Renonculacées]] et est originaire des régions montagneuses de l'hémisphère nord.  

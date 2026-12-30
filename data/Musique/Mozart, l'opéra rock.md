@@ -47,6 +47,6 @@ Quel spectacle musical remporte aux [[NRJ Music Awards]] 2010 le prix de la trou
 
 Le spectacle relate la vie et l'œuvre du célèbre compositeur [[Wolfgang Amadeus Mozart]], mêlant musique classique et rock moderne de manière innovante. 
 
-Un fait étonnant à propos de ce spectacle est qu'il a été vu par plus de [[1,5 million de spectateurs]] en seulement deux ans, un record pour un opéra rock en France. 
+Un fait étonnant à propos de ce spectacle est qu'il a été vu par plus de 1,5 million de spectateurs en seulement deux ans, un record pour un opéra rock en France. 
 
 Les chansons phares telles que «[[Tatoue-moi]]» et «[[L’assasymphonie]]» ont conquis les cœurs et se sont hissées en haut des charts français, témoignant du succès retentissant de cette production.

@@ -33,7 +33,7 @@ revue_claude: 2026-12-27
 
 Quel bâtiment célèbre a été conçu par [[Joseph Paxton]] pour l'[[Exposition universelle]] de 1851 à [[Londres]] ? 
 
-Quel édifice en [[verre]] et [[Fer]] a été détruit par un incendie en 1936, après avoir été relocalisé dans le sud de [[Londres]] ?
+Quel édifice en verre et [[Fer]] a été détruit par un incendie en 1936, après avoir été relocalisé dans le sud de [[Londres]] ?
 
 Quel monument architectural innovant comprenait plus de 84 000 mètres carrés de surface vitrée lors de sa construction à [[Hyde Park]] ?
 

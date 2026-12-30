@@ -36,4 +36,4 @@ Ces [[Insectes|insectes]], souvent appelés "scarabées joyaux", sont particuli�
 
 Le célèbre entomologiste français [[Jean Théodore Lacordaire]] a joué un rôle clé dans l'étude de ces coléoptères au 19ème siècle, contribuant à la classification et à la compréhension de leur diversité. 
 
-Fait intéressant, le [[Bupreste du Chêne]], l'une des nombreuses espèces, a une réputation de ravageur puisqu'il s'attaque aux forêts de [[chêne]] en Europe, causant des dommages économiques et écologiques significatifs.
+Fait intéressant, le [[Bupreste du Chêne]], l'une des nombreuses espèces, a une réputation de ravageur puisqu'il s'attaque aux forêts de chêne en Europe, causant des dommages économiques et écologiques significatifs.

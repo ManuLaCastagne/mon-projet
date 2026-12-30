@@ -26,9 +26,9 @@ revue_claude: 2026-12-24
 
 ###### Questions
 
-Quel engagement militaire, survenu le [[20 septembre 1792]], marque la première grande victoire de [[l'armée française]] lors de la [[Révolution française]] ?
+Quel engagement militaire, survenu le 20 septembre [[1792]], marque la première grande victoire de l'armée française lors de la [[Révolution française]] ?
 
-Quel événement historique a permis à [[la France]] d'affirmer sa souveraineté sous la Première République, lors d'une confrontation avec les puissances [[prussienne]] et [[autrichienne]] ?
+Quel événement historique a permis à la [[France]] d'affirmer sa souveraineté sous la Première République, lors d'une confrontation avec les puissances prussienne et autrichienne ?
 
 Quelle bataille, qui s'est déroulée dans la vallée de [[Valmy]] en [[1792]], symbolise le début de la montée en puissance de l'armée révolutionnaire française ?
 

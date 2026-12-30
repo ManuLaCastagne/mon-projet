@@ -29,11 +29,11 @@ revue_claude: 2026-12-13
 
 ###### Questions
 
-Quel [[pape]], élu en [[1294]], est connu pour avoir publié la bulle [[Unam Sanctam]] affirmant la suprématie du pouvoir spirituel sur le pouvoir temporel en [[1302]] ? 
+Quel pape, élu en [[1294]], est connu pour avoir publié la bulle [[Unam Sanctam]] affirmant la suprématie du pouvoir spirituel sur le pouvoir temporel en [[1302]] ? 
 
-Quel [[pape]], originaire d'[[Italie]], a imposé l'[[Année Sainte]] comme un jubilé pour la première fois en [[1300]], attirant des milliers de pèlerins à [[Rome]] ?
+Quel pape, originaire d'[[Italie]], a imposé l'[[Année Sainte]] comme un jubilé pour la première fois en [[1300]], attirant des milliers de pèlerins à [[Rome]] ?
 
-Quel [[pape]] est impliqué dans un conflit célèbre avec [[Philippe IV le Bel]] concernant l'autorité papale et a été capturé lors de l'épisode du [[Guet-apens d'Anagni]] en [[1303]] ?
+Quel pape est impliqué dans un conflit célèbre avec [[Philippe IV le Bel]] concernant l'autorité papale et a été capturé lors de l'épisode du [[Guet-apens d'Anagni]] en [[1303]] ?
 
 ###### Description
 

@@ -38,7 +38,7 @@ revue_claude: 2026-12-23
 
 Quelle artiste mexicaine présente ses œuvres en novembre 1938 dans la galerie de [[Julien Levy]] à New York ?
 
-Quelle artiste, née en 1907 à [[Coyoacán]], a contracté la [[polio]] dans son enfance, influençant sa santé et son art tout au long de sa vie ?
+Quelle artiste, née en 1907 à [[Coyoacán]], a contracté la polio dans son enfance, influençant sa santé et son art tout au long de sa vie ?
 
 Quelle artiste s'inscrit en 1928 au [[Parti communiste mexicain]], à l'incitation de la photographe [[Tina Modotti]] ?
 

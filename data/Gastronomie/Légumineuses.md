@@ -6,5 +6,5 @@ culture_g_justification: "Catégorie alimentaire importante, utile pour des ques
 
 ###### Questions 
 
-Riche en fi[[b]]res, en minéraux, en vitamine B, je constitue une importante source de protéines. Représentée par des plantes fixant l'azote atmosphérique, je comprends les haricots, les lentilles... <!-- score: 6 -->
+Riche en fibres, en minéraux, en vitamine B, je constitue une importante source de protéines. Représentée par des plantes fixant l'azote atmosphérique, je comprends les haricots, les lentilles... <!-- score: 6 -->
 

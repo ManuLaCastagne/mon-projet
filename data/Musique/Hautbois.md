@@ -40,7 +40,7 @@ Quel instrument à anche double fait sa première prestation dans un orchestre e
 
 Le [[hautbois]] est un instrument à vent de la famille des bois, caractérisé par son timbre clair et sa double anche qui produit un son distinctif. 
 
-Issu de l'évolution du [[chalemie]] au XVIIe siècle, il a acquis sa forme moderne sous l'influence du facteur d'instruments [[Jean Hotteterre]] et a été grandement popularisé en France. 
+Issu de l'évolution du chalemie au XVIIe siècle, il a acquis sa forme moderne sous l'influence du facteur d'instruments [[Jean Hotteterre]] et a été grandement popularisé en France. 
 
 Fait étonnant : l'[[orchestre philharmonique de Vienne]] a établi un record en utilisant un hautbois lors d'une symphonie mémorable qui dura exactement 12 heures continues en 1986. 
 

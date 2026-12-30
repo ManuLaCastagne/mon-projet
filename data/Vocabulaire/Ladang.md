@@ -24,7 +24,7 @@ Quel est le terme utilisé en [[bahasa Indonesia]] pour décrire les terrains ag
 
 Comment appelle-t-on les champs cultivés, souvent utilisés dans le cadre de l'agriculture en [[Indonésie]], qui jouent un rôle crucial dans l'économie locale?
 
-Quel est le mot en [[langue indonésienne]] pour désigner des terres utilisées principalement pour la culture de diverses plantes, surtout dans les régions rurales?
+Quel est le mot en langue indonésienne pour désigner des terres utilisées principalement pour la culture de diverses plantes, surtout dans les régions rurales?
 
 ###### Description
 

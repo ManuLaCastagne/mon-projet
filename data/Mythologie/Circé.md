@@ -38,6 +38,6 @@ Quel personnage mythologique est parfois considéré comme une déesse mineure, 
 
 Sur l'île d'[[Ééa]], elle possédait le pouvoir de transformer les hommes en animaux à l'aide de potions magiques, offrant ainsi un défi redoutable aux héros tels qu'[[Ulysse]]. 
 
-Dans l'[[Odyssée]] d'[[Homère]], écrite aux alentours du VIIIe siècle av. J.-C., [[Ulysse]] parvint à échapper à ses sortilèges grâce à l'aide d'[[Hermès]], qui lui donna une herbe magique, la [[moly]]. 
+Dans l'[[Odyssée]] d'[[Homère]], écrite aux alentours du VIIIe siècle av. J.-C., [[Ulysse]] parvint à échapper à ses sortilèges grâce à l'aide d'[[Hermès]], qui lui donna une herbe magique, la moly. 
 
 Un fait surprenant sur [[Circé]] est qu'elle est mentionnée comme ayant eu une durée de vie exceptionnelle, certains mythes suggérant qu'elle a vécu plusieurs siècles, défiant ainsi les lois naturelles de mortalité des mortels.

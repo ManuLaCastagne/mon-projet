@@ -23,13 +23,13 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel petit rongeur est connu pour créer de vastes réseaux souterrains et dont le cycle de population influence drastiquement l'écosystème des [[forêts scandinaves]] ?
+Quel petit rongeur est connu pour créer de vastes réseaux souterrains et dont le cycle de population influence drastiquement l'écosystème des forêts scandinaves ?
 
 ###### Description
 
 Le [[Campagnol]], également connu sous le nom de « rat des moissons » en raison de son habitat, est un petit rongeur appartenant à la famille des [[Cricetidae]]. 
 
-Il joue un rôle crucial dans l'écosystème en tant que proie pour de nombreux prédateurs tels que les [[rapaces]] et les [[serpents]]. 
+Il joue un rôle crucial dans l'écosystème en tant que proie pour de nombreux prédateurs tels que les rapaces et les serpents. 
 
 En 1982, des études ont révélé que certaines espèces de campagnols pouvaient produire des ultrasons pour communiquer, un fait étonnant qui pourrait surprendre plus d'un passionné de nature. 
 

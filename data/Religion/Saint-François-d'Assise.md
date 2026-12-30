@@ -35,7 +35,7 @@ Quel saint est à l'origine de la création de la première crèche vivante à [
 
 Quel saint a reçu les stigmates pour la première fois dans l'histoire chrétienne à [[La Verna]] en [[1224]] ?  
 
-Quel saint a rencontré le sultan [[Al-Kamil]] en [[1219]] dans un effort pour promouvoir la paix entre les [[Croisés]] et les [[musulmans]] ?
+Quel saint a rencontré le sultan [[Al-Kamil]] en [[1219]] dans un effort pour promouvoir la paix entre les [[Croisés]] et les musulmans ?
 
 ###### Description
 

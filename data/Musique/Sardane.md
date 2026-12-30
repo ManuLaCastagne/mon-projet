@@ -30,7 +30,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Quelle danse catalane est accompagnée par la [[cobla]], un ensemble de plein air de onze à treize musiciens ?
+Quelle danse catalane est accompagnée par la cobla, un ensemble de plein air de onze à treize musiciens ?
 
 Quelle danse catalane actuelle est née au milieu du XIXe siècle sous l'impulsion de [[Josep Maria Ventura i Casas|Pep Ventura]], musicien de Figueras ?
 
@@ -40,7 +40,7 @@ Quelle danse traditionnelle catalane voit les danseurs se tenir par la main en c
 
 La [[Sardane]] est une danse traditionnelle catalane qui se pratique en rond sur une musique éponyme. 
 
-Cette musique, qui accompagne la danse, utilise des instruments spécifiques tels que la [[tenora]] et le [[flaviol]], les deux étant des éléments cruciaux de la [[cobla]], l'ensemble instrumental traditionnel en [[Catalogne]]. 
+Cette musique, qui accompagne la danse, utilise des instruments spécifiques tels que la tenora et le flaviol, les deux étant des éléments cruciaux de la cobla, l'ensemble instrumental traditionnel en [[Catalogne]]. 
 
 Un fait étonnant à propos de la Sardane est qu'elle a été déclarée "danse nationale de la Catalogne" dès le début du XXe siècle, précisément en 1906, témoignant de son importance culturelle dans la région. 
 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 Quel est le nom de la célèbre équation publiée par [[Albert Einstein]] dans sa théorie de la relativité restreinte proposée en [[1905]] pour démontrer que l'énergie et la masse sont interchangeables? <!-- score: 6 -->
 
-Quelle formule est célèbre pour avoir révolutionné notre compréhension de la physique en démontrant que la masse peut être convertie en une immense quantité d'énergie, avec des applications notables dans le développement de [[l'énergie nucléaire]] au [[XXe siècle]]?
+Quelle formule est célèbre pour avoir révolutionné notre compréhension de la physique en démontrant que la masse peut être convertie en une immense quantité d'énergie, avec des applications notables dans le développement de l'énergie nucléaire au [[XXe siècle]]?
 
 Quel est le titre de la fameuse équation qui relie l'énergie, la masse et la célérité de la lumière, formalisée par [[Albert Einstein]], et qui soutient l'idée que même une petite quantité de masse peut être transformée en une grande quantité d'énergie?
 

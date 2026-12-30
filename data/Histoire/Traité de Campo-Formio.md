@@ -28,7 +28,7 @@ revue_claude: 2026-12-06
 
 Par quel accord de 1797 l'Autriche cède-t-elle à la France ses Pays-Bas en recevant en échange une grande partie de la république de [[Venise]] ?
 
-Quel accord a été signé en [[1797]] entre la [[République française]] et l'[[Autriche]] mettant fin à la campagne d'Italie lors des [[guerres révolutionnaires françaises]] ? 
+Quel accord a été signé en [[1797]] entre la [[République française]] et l'[[Autriche]] mettant fin à la campagne d'Italie lors des guerres révolutionnaires françaises ? 
 
 ###### Description
 

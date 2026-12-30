@@ -29,9 +29,9 @@ culture_g_justification: "Jeux d’Anvers importants dans l’histoire de l’ol
 
 Dans quelle ville se sont déroulés les premiers [[Jeux Olympiques]] après la [[Première Guerre mondiale]], en 1920 ?
 
-Quelle édition des [[Jeux Olympiques d'été]] a vu pour la première fois le [[drapeau olympique]] flotter ?
+Quelle édition des [[Jeux Olympiques d'été]] a vu pour la première fois le drapeau olympique flotter ?
 
-Dans quelle ville les [[athlètes féminines]] ont-elles participé pour la première fois en 1920 dans des épreuves comme le [[tir à l'arc]] ?
+Dans quelle ville les athlètes féminines ont-elles participé pour la première fois en 1920 dans des épreuves comme le tir à l'arc ?
 
 ###### Description
 

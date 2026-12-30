@@ -27,11 +27,11 @@ culture_g_justification: "Accessoire banal mais rarement traité comme une réf�
 
 ###### Questions
 
-Quel accessoire a été popularisé par les nageurs en [[natation synchronisée]] pour éviter l'infiltration d'eau dans le nez lors des compétitions, surtout après son apparition aux [[Jeux olympiques d'été de 1984]] ?
+Quel accessoire a été popularisé par les nageurs en natation synchronisée pour éviter l'infiltration d'eau dans le nez lors des compétitions, surtout après son apparition aux [[Jeux olympiques d'été de 1984]] ?
 
 Quel objet, souvent utilisé par les athlètes lors de la [[compétition de rugby des Jeux du Commonwealth de 1998]], permet d'améliorer la performance et la concentration en bloquant les distractions olfactives ?
 
-Quel accessoire inhabituel a été critique dans la victoire de l'équipe d'[[Allemagne de l'Est]] lors des championnats de [[plongée de haut vol]] en 1978 pour aider à garder l'équilibre pendant les sauts complexes ?
+Quel accessoire inhabituel a été critique dans la victoire de l'équipe d'[[Allemagne de l'Est]] lors des championnats de plongée de haut vol en 1978 pour aider à garder l'équilibre pendant les sauts complexes ?
 
 ###### Description
 

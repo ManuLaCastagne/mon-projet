@@ -26,11 +26,11 @@ Dans quel organe des papillons se trouvent les récepteurs des phéromones, prop
 
 Quel est l'organe de l'insecte décrit comme un capteur de vibration essentiel dans les recherches entomologiques depuis 1832 par [[Paul Kirchhof]] ? <!-- score: 6 -->
 
-Quel organe sensoriel, essentiel pour l'orientation des [[abeilles]], a-t-il été décrit et illustré pour la première fois dans les travaux de [[René-Antoine Ferchault de Réaumur]] en 1734 ?
+Quel organe sensoriel, essentiel pour l'orientation des abeilles, a-t-il été décrit et illustré pour la première fois dans les travaux de [[René-Antoine Ferchault de Réaumur]] en 1734 ?
 
 ###### Description
 
-Les "Antennes" se réfèrent souvent aux [[lépidoptères]], un ordre d'insectes comprenant les papillons et les mites, connus pour leurs antennes distinctives qui servent à la détection des phéromones et à l'équilibre. Un exemple emblématique est le papillon [[Monarque]], dont le nom scientifique est *Danaus plexippus* et qui appartient à la famille des [[Nymphalidae]].
+Les "Antennes" se réfèrent souvent aux lépidoptères, un ordre d'insectes comprenant les papillons et les mites, connus pour leurs antennes distinctives qui servent à la détection des phéromones et à l'équilibre. Un exemple emblématique est le papillon [[Monarque]], dont le nom scientifique est *Danaus plexippus* et qui appartient à la famille des [[Nymphalidae]].
 
 Les papillons Monarques sont particulièrement présents en [[Amérique du Nord]], où ils effectuent une migration spectaculaire vers le [[Mexique]] chaque année, couvrant des milliers de kilomètres. 
 

@@ -38,6 +38,6 @@ Les [[Peuls]], aussi connus sous le nom de [[Fulanis]], forment un groupe ethniq
 
 D'une origine indéterminée, ils se sont dispersés à travers des pays tels que le [[Nigeria]], [[Mali]], [[Sénégal]], et le [[Guinée]], où ils maintiennent une forte présence linguistique et culturelle.
 
-Un fait étonnant est que la langue peule, le [[fulfulde]], est parlée par environ 25 millions de personnes, ce qui en fait une des langues les plus parlées du continent, souvent en dehors de l'espace médiatique dominant.
+Un fait étonnant est que la langue peule, le fulfulde, est parlée par environ 25 millions de personnes, ce qui en fait une des langues les plus parlées du continent, souvent en dehors de l'espace médiatique dominant.
 
 En 2011, le [[Bobozi]], une danse traditionnelle peule, a été reconnue par l'[[UNESCO]] comme un patrimoine culturel immatériel de l’humanité, soulignant ainsi l'importance de leur riche patrimoine culturel.

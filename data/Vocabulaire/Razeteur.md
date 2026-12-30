@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quel est le nom donné au participant qui attrape les attributs accrochés aux cornes du taureau lors d'une [[course camarguaise]] ?
+Quel est le nom donné au participant qui attrape les attributs accrochés aux cornes du taureau lors d'une course camarguaise ?
 
-Quel terme désigne l'athlète de la [[course camarguaise]] habillé en blanc qui joue un rôle central dans cette tradition provençale ?
+Quel terme désigne l'athlète de la course camarguaise habillé en blanc qui joue un rôle central dans cette tradition provençale ?
 
-Comment appelle-t-on les sportifs qui doivent faire preuve d'agilité et de précision lors des épreuves de [[course camarguaise]] dans le sud de la [[France]] ?
+Comment appelle-t-on les sportifs qui doivent faire preuve d'agilité et de précision lors des épreuves de course camarguaise dans le sud de la [[France]] ?
 
 ###### Description
 

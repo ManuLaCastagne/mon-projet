@@ -30,7 +30,7 @@ Quel animal légendaire à corne unique était décrit dans les bestiaires médi
 
 ###### Description
 
-Les [[licornes]], créatures mythologiques fascinantes, sont souvent décrites comme des chevaux blancs majestueux dotés d'une longue corne spiralée au milieu du front. 
+Les licornes, créatures mythologiques fascinantes, sont souvent décrites comme des chevaux blancs majestueux dotés d'une longue corne spiralée au milieu du front. 
 
 Dans les récits antiques, notamment ceux de [[Ctésias]] vers 400 avant J.-C., elles étaient considérées comme de véritables animaux puissants vivant en [[Inde]]. 
 

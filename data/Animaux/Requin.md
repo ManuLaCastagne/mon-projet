@@ -27,7 +27,7 @@ Quel animal a été observé en train de pratiquer la parthénogenèse pour la p
 
 Quel poisson possède des organes spécialisés appelés [[ampoules de Lorenzini]], qui leur permettent de détecter les champs électriques créés par le mouvement des proies ?
 
-Quel groupe animal conserve un cousin commun évolutif proche, le [[mégalodon]], qui a disparu il y a environ [[3,6 millions d'années]] ?
+Quel groupe animal conserve un cousin commun évolutif proche, le mégalodon, qui a disparu il y a environ 3,6 millions d'années ?
 
 ###### Description
 

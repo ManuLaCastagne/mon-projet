@@ -45,7 +45,7 @@ Dans quelle discipline de traction nautique le saut au tremplin se pratique-t-il
 
 ###### Description
 
-Le "Barefoot", qui signifie littéralement "pied nu", est une discipline nautique dans laquelle les pratiquants, appelés "barefooters", se déplacent sur l'eau en étant tractés par un bateau, sans recourir à des skis ni à une planche. Apparue en 1947, cette variante du [[ski nautique]] impose au bateau une vitesse bien plus élevée, entre 65 et 80 km/h, le pratiquant étant tracté à plus de 23 mètres derrière lui, car la surface de contact avec l'eau est beaucoup plus petite. 
+Le "Barefoot", qui signifie littéralement "pied nu", est une discipline nautique dans laquelle les pratiquants, appelés "barefooters", se déplacent sur l'eau en étant tractés par un bateau, sans recourir à des skis ni à une planche. Apparue en 1947, cette variante du ski nautique impose au bateau une vitesse bien plus élevée, entre 65 et 80 km/h, le pratiquant étant tracté à plus de 23 mètres derrière lui, car la surface de contact avec l'eau est beaucoup plus petite. 
 
 Les compétitions comptent le slalom, les figures, dont le saut périlleux, le saut au tremplin et le combiné ; le record du monde de figures, proche de 7 500 points, appartient à l'Américain Ron Scarpa. Le Français Patrick Wehner détient le record d'Europe de figures, à presque 7 100 points.
 

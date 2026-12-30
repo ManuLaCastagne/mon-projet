@@ -31,7 +31,7 @@ En quelle année les [[Jeux olympiques d'été]] ont-ils été organisés pour l
 
 À quelle édition des [[Jeux olympiques]] le légendaire athlète [[Emil Zátopek]] a-t-il remporté trois médailles d’or ?
 
-Dans quelle ville les [[Jeux olympiques]] ont-ils vu la première apparition du [[basket-ball féminin]] en démonstration ?
+Dans quelle ville les [[Jeux olympiques]] ont-ils vu la première apparition du basket-ball féminin en démonstration ?
 
 ###### Description
 

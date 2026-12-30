@@ -34,7 +34,7 @@ A quel maréchal de France doit-on les 12 sites patrimoines mondiaux de l'UNESCO
 
 Quel ingénieur militaire, né en [[1633]], a conçu le système de fortifications qui a permis à [[Louis XIV]] de sécuriser les frontières de la France ?
 
-Quel architecte militaire a été à l'origine de la construction du réseau de [[citadelles]] de [[Belfort]], dont la construction a débuté en [[1687]] ?
+Quel architecte militaire a été à l'origine de la construction du réseau de citadelles de [[Belfort]], dont la construction a débuté en [[1687]] ?
 
 ###### Description
 

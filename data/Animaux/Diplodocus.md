@@ -25,7 +25,7 @@ revue_claude: 2026-12-27
 
 Quel dinosaure a été découvert pour la première fois en [[Amérique du Nord]] en [[1877]] par le paléontologue [[Samuel Wendell Williston]] ?
 
-Quel dinosaure herbivore, connu pour sa longue queue et son long cou qui vivaient il y a environ [[150 millions d'années]] durant le [[Jurassique supérieur]], est souvent représenté dans les films sur les dinosaures ?
+Quel dinosaure herbivore, connu pour sa longue queue et son long cou qui vivaient il y a environ 150 millions d'années durant le [[Jurassique supérieur]], est souvent représenté dans les films sur les dinosaures ?
 
 Quel dinosaure, dont le squelette complet a été exposé au [[Muséum d'histoire naturelle de Londres]] en [[1905]], a contribué à populariser l'image des dinosaures dans le public ?
 

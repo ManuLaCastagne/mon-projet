@@ -26,7 +26,7 @@ culture_g_justification: "Aliment très familier, mais la variété tomate ceris
 
 ###### Description
 
-La "Tomate cerise", dont le nom scientifique est [[Solanum lycopersicum var. cerasiforme]], appartient à la famille botanique des [[Botanique/Solanacées]] et trouve son origine en [[Amérique du Sud]]. 
+La "Tomate cerise", dont le nom scientifique est [[Solanum lycopersicum var. cerasiforme]], appartient à la famille botanique des [[Solanacées]] et trouve son origine en [[Amérique du Sud]]. 
 
 Petites et de forme ronde, ces tomates ont une apparition de floraison principalement au printemps et en été, et peuvent également être appelées "tomates cocktail" dans certains pays. 
 

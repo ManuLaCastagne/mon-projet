@@ -38,7 +38,7 @@ Quel instrument à vent est aussi appelé « syrinx », en référence à son or
 
 ###### Description
 
-La [[flûte de pan]], également appelée [[syrinx]], est un instrument de musique à vent composé d’un assemblage de tubes de différentes longueurs et souvent fabriquée en bambou. 
+La [[flûte de pan]], également appelée syrinx, est un instrument de musique à vent composé d’un assemblage de tubes de différentes longueurs et souvent fabriquée en bambou. 
 
 Traditionnellement associée aux cultures d’Amérique du Sud comme le [[Pérou]] et la [[Bolivie]], elle possède des résonances uniques et est souvent jouée lors des festivals locaux. 
 

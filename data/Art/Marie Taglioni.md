@@ -36,7 +36,7 @@ revue_claude: 2026-12-30
 
 ###### Questions
 
-Quelle danseuse, née à [[Stockholm]] en 1804, passe pour l'initiatrice des [[pointes]] ?
+Quelle danseuse, née à [[Stockholm]] en 1804, passe pour l'initiatrice des pointes ?
 
 Quelle danseuse crée en 1832 à l'[[Opéra de Paris]] « [[La Sylphide]] », ballet chorégraphié pour elle par son père ?
 

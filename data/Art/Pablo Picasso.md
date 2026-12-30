@@ -40,11 +40,11 @@ revue_claude: 2026-12-23
 
 ###### Questions
 
-Quel peintre espagnol est considéré, avec [[Georges Braque]], comme l'un des fondateurs du [[cubisme]] ?
+Quel peintre espagnol est considéré, avec [[Georges Braque]], comme l'un des fondateurs du cubisme ?
 
 Quel artiste peint en 1937 « [[Guernica (Picasso)|Guernica]] », représentation du bombardement du 26 avril 1937 pendant la [[guerre d'Espagne]] ?
 
-Quel peintre a eu une période de création artistique appelée la [[période bleue]], qui a duré de 1901 à 1904 ?
+Quel peintre a eu une période de création artistique appelée la période bleue, qui a duré de 1901 à 1904 ?
 
 ###### Description
 

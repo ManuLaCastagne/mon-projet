@@ -36,7 +36,7 @@ revue_claude: 2026-12-28
 ![[Carte_Irlande.png]]
 ###### Questions
 
-Quel pays, aujourd'hui une république, est issu de l'État libre créé par le [[traité anglo-irlandais]] de décembre 1921 ?
+Quel pays, aujourd'hui une république, est issu de l'État libre créé par le traité anglo-irlandais de décembre 1921 ?
 
 Dans quel pays se trouvent les sites de Brú na Bóinne et de Skellig Michael, inscrits au [[patrimoine mondial de l'UNESCO]] ?
 

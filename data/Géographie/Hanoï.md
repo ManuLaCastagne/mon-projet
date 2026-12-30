@@ -45,7 +45,7 @@ Quelle capitale n'est, par sa population, que la deuxième ville du Viêt Nam, a
 
 ###### Description
 
-[[Hanoï]], capitale du [[Viêt Nam]], est une ville riche en histoire et en culture, fondée en 1010 sous le nom de [[Thăng Long]] par l'empereur [[Ly Thai To]]. Située sur les rives du fleuve [[Histoire/Rouge]], elle est devenue le centre administratif et politique du pays depuis 1976, lorsque le [[Vietnam]] a été réunifié. Parmi ses monuments emblématiques, la [[pagode au pilier unique]], construite en 1049, est un symbole architectural incontournable de l'ingéniosité vietnamienne. [[Hanoï]] est également célèbre pour ses nombreux lacs, tels que le [[lac de l'Épée restituée]] (Hồ Hoàn Kiếm), associé à la légende du roi [[Le Loi]] qui aurait reçu une épée magique d'une tortue divine.
+[[Hanoï]], capitale du [[Viêt Nam]], est une ville riche en histoire et en culture, fondée en 1010 sous le nom de [[Thăng Long]] par l'empereur [[Ly Thai To]]. Située sur les rives du fleuve [[Rouge]], elle est devenue le centre administratif et politique du pays depuis 1976, lorsque le [[Vietnam]] a été réunifié. Parmi ses monuments emblématiques, la pagode au pilier unique, construite en 1049, est un symbole architectural incontournable de l'ingéniosité vietnamienne. [[Hanoï]] est également célèbre pour ses nombreux lacs, tels que le [[lac de l'Épée restituée]] (Hồ Hoàn Kiếm), associé à la légende du roi [[Le Loi]] qui aurait reçu une épée magique d'une tortue divine.
 
 ![Image de Hanoi](https://upload.wikimedia.org/wikipedia/commons/0/04/Hanoi_Vietnam_Thang-Long-Water-Puppet-Theatre-01.jpg)
 

@@ -30,7 +30,7 @@ revue_claude: 2026-12-06
 
 Quelle épreuve d'endurance, créée en 1978 à [[Hawaï]], enchaîne natation, cyclisme et marathon ?
 
-Quel type de course comprend une épreuve de [[3,8 kilomètres]] de natation, [[180 kilomètres]] en vélo et un marathon de [[42,195 kilomètres]] dans le cadre du même événement sportif ?
+Quel type de course comprend une épreuve de 3,8 kilomètres de natation, 180 kilomètres en vélo et un marathon de 42,195 kilomètres dans le cadre du même événement sportif ?
 
 ###### Description
 

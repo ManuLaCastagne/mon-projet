@@ -30,7 +30,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Quel groupe de [[hip-hop]] français a été formé par [[JoeyStarr]] et [[Kool Shen]] en 1988 ?
+Quel groupe de hip-hop français a été formé par [[JoeyStarr]] et [[Kool Shen]] en 1988 ?
 
 Quel groupe de rap originaire de [[Saint-Denis (Seine-Saint-Denis)|Saint-Denis]] a sorti en 1998 son dernier album studio chez [[Epic Records]] ?
 

@@ -37,7 +37,7 @@ En février 2021, en battant les Chiefs de [[Kansas City]] avec les [[Buccaneers
 Quel joueur a été marié à la mannequin brésilienne [[Gisele Bündchen]] de 2009 à 2022 ?
 ###### Description
 
-[[Tom Brady]], né à [[San Mateo]] en [[Géographie/Californie]] en 1977, est considéré comme l'un des plus grands quarterbacks de l'histoire du football américain. 
+[[Tom Brady]], né à [[San Mateo]] en [[Californie]] en 1977, est considéré comme l'un des plus grands quarterbacks de l'histoire du football américain. 
 
 Il a passé la majeure partie de sa carrière avec les [[New England Patriots]], remportant six [[Super Bowl]]s avant de rejoindre les [[Tampa Bay Buccaneers]] en 2020, où il a gagné un septième titre. 
 

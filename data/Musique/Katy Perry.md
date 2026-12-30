@@ -43,7 +43,7 @@ Quelle chanteuse a été la [[première femme]] à placer cinq singles d'un mêm
 
 ###### Description
 
-[[Katy Perry]] est une chanteuse pop américaine renommée, née sous le nom de [[Katheryn Elizabeth Hudson]] le 25 octobre 1984 à [[Santa Barbara]], [[Sport/Californie]]. 
+[[Katy Perry]] est une chanteuse pop américaine renommée, née sous le nom de [[Katheryn Elizabeth Hudson]] le 25 octobre 1984 à [[Santa Barbara]], [[Californie]]. 
 
 Elle a marqué l'histoire de la musique avec son album "Teenage Dream", sorti en 2010, qui est devenu le deuxième album après "Bad" de [[Michael Jackson]] à produire cinq singles classés numéro un au [[Billboard Hot 100]]. 
 

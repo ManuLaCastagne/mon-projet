@@ -37,7 +37,7 @@ Dans quel pays se trouve le [[Tambora]], volcan dont la caldeira s'est formée l
 
 ###### Description
 
-[[L'Indonésie]] est un archipel composé de plus de 17 000 îles, situé entre [[l'Asie]] du Sud-Est et [[l'Océanie]].  
+[[L'Indonésie]] est un archipel composé de plus de 17 000 îles, situé entre l'[[Asie]] du Sud-Est et l'[[Océanie]].  
 
 La capitale, [[Jakarta]], se trouve sur l'île de [[Java]], qui est l'île la plus peuplée du monde avec plus de 140 millions d'habitants.  
 

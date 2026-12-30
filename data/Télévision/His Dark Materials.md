@@ -26,7 +26,7 @@ revue_claude: 2026-12-22
 
 ###### Questions
 
-Quel programme télévisé britannique, diffusé initialement en [[2019]] sur [[BBC One]] et basé sur les romans de [[Philip Pullman]], explore un univers parallèle où les âmes humaines prennent la forme d'animaux compagnons appelés [[daemons]] ? 
+Quel programme télévisé britannique, diffusé initialement en [[2019]] sur [[BBC One]] et basé sur les romans de [[Philip Pullman]], explore un univers parallèle où les âmes humaines prennent la forme d'animaux compagnons appelés daemons ? 
 
 Dans quelle série, adaptée d'une trilogie de [[Philip Pullman]], [[Dafne Keen]] incarne-t-elle l'orpheline [[Lyra Belacqua]], élevée au Jordan College d'[[Oxford]] ?
 
@@ -34,7 +34,7 @@ Quelle série britannique, dont [[Jack Thorne]] est le scénariste principal, es
 
 ###### Description
 
-[[His Dark Materials]] est une [[série dramatique/fantastique]] adaptée de la trilogie de [[Philip Pullman]], diffusée pour la première fois en [[2019]]. 
+[[His Dark Materials]] est une série dramatique/fantastique adaptée de la trilogie de [[Philip Pullman]], diffusée pour la première fois en [[2019]]. 
 
 Produite par [[Bad Wolf]] et [[New Line]] pour [[BBC One (R.-U.)]] et [[HBO (États-Unis)]], elle compte trois saisons. 
 

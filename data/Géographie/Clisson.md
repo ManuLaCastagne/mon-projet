@@ -35,7 +35,7 @@ Quelle commune de [[Loire-Atlantique]] accueille le [[Hellfest]], organisé chaq
 
 [[Clisson]] est une commune française située dans le département de la [[Loire-Atlantique]] en [[Pays de la Loire]], célèbre pour son architecture de style italien. 
 
-Une particularité étonnante est que [[Clisson]] accueille depuis 2006 le [[Hellfest]], l'un des plus grands festivals de [[heavy metal]] au monde, attirant chaque année plus de 180 000 spectateurs. 
+Une particularité étonnante est que [[Clisson]] accueille depuis 2006 le [[Hellfest]], l'un des plus grands festivals de heavy metal au monde, attirant chaque année plus de 180 000 spectateurs. 
 
 La ville voisine de [[Nantes]], qui est également la préfecture du département, est le lieu de naissance de l'écrivain [[Jules Verne]]. 
 

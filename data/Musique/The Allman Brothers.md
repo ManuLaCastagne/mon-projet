@@ -34,7 +34,7 @@ Quel groupe a enregistré en mars 1971 le célèbre album en public « At Fillmo
 
 Quel groupe a vu deux de ses membres fondateurs, [[Duane Allman]] et [[Berry Oakley]], mourir dans des accidents de moto similaires à seulement un an d'intervalle, respectivement en 1971 et 1972 ?
 
-Quel groupe originaire de [[Macon (Géorgie)|Macon]], en Géorgie, a popularisé le [[rock sudiste]] dans les années 1970 ?
+Quel groupe originaire de [[Macon (Géorgie)|Macon]], en Géorgie, a popularisé le rock sudiste dans les années 1970 ?
 
 ###### Description
 

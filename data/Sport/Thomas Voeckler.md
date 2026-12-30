@@ -32,7 +32,7 @@ culture_g_justification: "Personnalité très rentable pour les questions franç
 
 ###### Questions
 
-Quel cycliste français, né en [[1979]], a porté pendant 10 jours le [[maillot jaune]] lors du [[Tour de France 2004]] ? <!-- score: 4 -->
+Quel cycliste français, né en [[1979]], a porté pendant 10 jours le maillot jaune lors du [[Tour de France 2004]] ? <!-- score: 4 -->
 
 Quel ancien coureur cycliste a remporté le [[Tour de l'Avenir]] en [[2001]] avant de devenir célèbre pour ses performances sur le [[Tour de France]] ?
 

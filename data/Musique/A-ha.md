@@ -38,7 +38,7 @@ Quel groupe norvégien a publié en 1985 son premier album, ''[[Hunting High and
 
 ###### Description
 
-Le groupe [[A-ha]] est originaire de [[Géographie/Norvège]] et a été fondé en 1982 par [[Morten Harket]], [[Paul Waaktaar-Savoy]], et [[Magne Furuholmen]]. 
+Le groupe [[A-ha]] est originaire de [[Norvège]] et a été fondé en 1982 par [[Morten Harket]], [[Paul Waaktaar-Savoy]], et [[Magne Furuholmen]]. 
 
 Ils ont connu un succès mondial retentissant avec leur single "[[Take On Me]]" sorti en 1984, qui a su marquer les esprits par son clip vidéo innovant combinant animation et images réelles. 
 

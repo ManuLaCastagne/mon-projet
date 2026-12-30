@@ -32,11 +32,11 @@ culture_g_justification: "Président américain très connu, exploitable via la 
 
 ###### Questions
 
-Qui est devenu le premier président américain à témoigner devant un [[grand jury]] en 1998 tout en exerçant ses fonctions ?  
+Qui est devenu le premier président américain à témoigner devant un grand jury en 1998 tout en exerçant ses fonctions ?  
 
 Quel président a rencontré [[Kim Jong-il]] lors de sa visite en [[Corée du Nord]] en 2009 pour négocier la libération de deux journalistes américaines ?  
 
-Quel président a joué du [[saxophone]] lors de son passage dans l'émission télévisée de [[The Arsenio Hall Show]] en 1992, marquant l'histoire pour un candidat présidentiel aux États-Unis ?
+Quel président a joué du saxophone lors de son passage dans l'émission télévisée de [[The Arsenio Hall Show]] en 1992, marquant l'histoire pour un candidat présidentiel aux États-Unis ?
 
 ###### Description
 

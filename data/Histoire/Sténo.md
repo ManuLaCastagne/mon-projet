@@ -50,9 +50,9 @@ Quelle technique d'écriture rapide [[Théodore-Pierre Bertin]] adapte-t-il au f
 
 ###### Description
 
-La [[sténographie]], ou sténo (du grec stenós, « étroit, resserré », et graphế, « écriture »), est un procédé d'écriture abrégée : « l'art de se servir de signes conventionnels pour écrire d'une manière aussi rapide que la parole ». 
+La sténographie, ou sténo (du grec stenós, « étroit, resserré », et graphế, « écriture »), est un procédé d'écriture abrégée : « l'art de se servir de signes conventionnels pour écrire d'une manière aussi rapide que la parole ». 
 
-Selon [[Diogène Laërce]], [[Xénophon]] en aurait usé pour transcrire les discours de [[Socrate]]. En 63 av. J.-C., [[Tiron]], esclave de [[Cicéron]], invente sa propre méthode, à l'origine des [[notes tironiennes]]. 
+Selon [[Diogène Laërce]], [[Xénophon]] en aurait usé pour transcrire les discours de [[Socrate]]. En 63 av. J.-C., [[Tiron]], esclave de [[Cicéron]], invente sa propre méthode, à l'origine des notes tironiennes. 
 
 En 1837, l'Anglais [[Isaac Pitman]] invente une sténographie phonétique faite de lignes droites et courbes, qui obtient un quasi-monopole en Angleterre et en Amérique du Nord ; en France, les frères [[Émile Duployé|Duployé]] mettent au point leur système en 1860. 
 

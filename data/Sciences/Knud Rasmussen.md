@@ -33,7 +33,7 @@ culture_g_justification: "Explorateur et ethnologue important pour l’Arctique 
 
 Quel explorateur groenlandais, d'origine dano-inuite, est reconnu pour sa contribution significative à l'étude des [[Inuits]], en menant plusieurs expéditions anthropologiques au début du XXe siècle ? <!-- score: 4 -->
 
-Quel aventurier a entrepris la célèbre « Cinquième Expédition de Thulé » de 1921 à 1924, un voyage épique qui a permis de cartographier une vaste partie de [[l'Arctique]] canadien ?
+Quel aventurier a entrepris la célèbre « Cinquième Expédition de Thulé » de 1921 à 1924, un voyage épique qui a permis de cartographier une vaste partie de l'[[Arctique]] canadien ?
 
 Quel ethnologue a réalisé en 1927 le premier passage connu du [[Passage du Nord-Ouest]] par un Européen à partir des récits de ses expéditions ?
 

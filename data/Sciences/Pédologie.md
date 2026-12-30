@@ -35,7 +35,7 @@ Dans quelle branche scientifique classée sous les sciences de la Terre étudie-
 
 ###### Description
 
-La pédologie, une branche de la [[science du sol]], a été formalisée au début du XXe siècle, et elle se concentre sur l'étude détaillée de la composition, la formation et la classification des sols. [[Vasily Vasilievich Dokuchaev]], souvent considéré comme le père de la pédologie moderne, a développé une grande partie de ses travaux à [[Saint-Pétersbourg]] où il a contribué à établir les bases de cette discipline scientifique en 1879.
+La pédologie, une branche de la science du sol, a été formalisée au début du XXe siècle, et elle se concentre sur l'étude détaillée de la composition, la formation et la classification des sols. [[Vasily Vasilievich Dokuchaev]], souvent considéré comme le père de la pédologie moderne, a développé une grande partie de ses travaux à [[Saint-Pétersbourg]] où il a contribué à établir les bases de cette discipline scientifique en 1879.
 
 Un fait peu commun concernant la pédologie est qu'elle a joué un rôle crucial dans l'agriculture de précision, aidant à maximiser les rendements en tenant compte des variations spécifiques de chaque sol, un concept qui a révolutionné l'agriculture vers la fin du XXe siècle.
 

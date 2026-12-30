@@ -28,7 +28,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom de la gymnaste française qui a remporté une médaille d'or aux [[Jeux olympiques]] d'[[été 2004]] à [[Athènes]]?
+Quel est le nom de la gymnaste française qui a remporté une médaille d'or aux [[Jeux olympiques]] d'été 2004 à [[Athènes]]?
 
 Qui est la première gymnaste française à avoir décroché une médaille d'or olympique dans une épreuve féminine individuelle?
 

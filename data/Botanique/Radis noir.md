@@ -26,7 +26,7 @@ culture_g_justification: "Légume connu et associé à quelques usages médicina
 
 ###### Description
 
-Le [[Radis noir]], connu scientifiquement sous le nom de *Raphanus sativus* var. [[niger]], appartient à la famille botanique des [[Brassicacées]] et trouve son origine en [[Asie]]. 
+Le [[Radis noir]], connu scientifiquement sous le nom de *Raphanus sativus* var. niger, appartient à la famille botanique des [[Brassicacées]] et trouve son origine en [[Asie]]. 
 
 Ce radis se distingue par sa peau noire rugueuse contrastant avec sa chair blanche éclatante, et bien qu'il soit consommé plus fréquemment en automne et en hiver, sa floraison se déroule généralement au printemps. 
 

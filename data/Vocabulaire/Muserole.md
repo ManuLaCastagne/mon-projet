@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le terme utilisé pour désigner la partie du [[bride|harnachement]] qui entoure le museau du cheval ?
+Quel est le terme utilisé pour désigner la partie du harnachement qui entoure le museau du cheval ?
 
 ###### Description
 

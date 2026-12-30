@@ -32,7 +32,7 @@ Lors de quels Jeux d'hiver [[Vincent Defrasne]] s'est-il imposé en biathlon, en
 
 Quels Jeux d'hiver ont vu leurs sites construits selon les principes de l'[[Agenda 21]], dans une perspective de développement durable ?
 
-En quelle année [[l'Italie]] a-t-elle accueilli les [[Jeux olympiques]] d'hiver pour la deuxième fois après l'édition de [[Cortina d'Ampezzo]] en 1956 ?
+En quelle année l'[[Italie]] a-t-elle accueilli les [[Jeux olympiques]] d'hiver pour la deuxième fois après l'édition de [[Cortina d'Ampezzo]] en 1956 ?
 
 ###### Description
 

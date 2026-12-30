@@ -42,6 +42,6 @@ La série littéraire [[Millénium]], créée par l'auteur suédois [[Stieg Lars
 
 Le premier livre, "Les Hommes qui n’aimaient pas les femmes", est publié en 2005, après le décès inattendu de Larsson en 2004, rendant sa trilogie à la fois un succès posthume et un phénomène mondial.
 
-Un fait étonnant est que [[Millénium]] est devenu l'une des séries littéraires les plus vendues au monde, avec plus de [[100 millions]] d'exemplaires écoulés, un record pour une série de romans publiés à titre posthume par un auteur suédois. 
+Un fait étonnant est que [[Millénium]] est devenu l'une des séries littéraires les plus vendues au monde, avec plus de 100 millions d'exemplaires écoulés, un record pour une série de romans publiés à titre posthume par un auteur suédois. 
 
 En 2015, l'auteur [[David Lagercrantz]] a poursuivi l'œuvre de Larsson avec un quatrième opus, "Ce qui ne me tue pas", recrutant ainsi de nouveaux lecteurs tout en ravivant l'intérêt pour le phénomène Millénium.

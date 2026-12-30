@@ -28,7 +28,7 @@ revue_claude: 2026-12-01
 
 ###### Questions
 
-Quel terme désigne les agriculteurs d'origine [[néerlandaise]] qui ont colonisé le plateau intérieur de l'[[Afrique du Sud]] au XVIIIe siècle? 
+Quel terme désigne les agriculteurs d'origine néerlandaise qui ont colonisé le plateau intérieur de l'[[Afrique du Sud]] au XVIIIe siècle? 
 
 Quels colons ont entrepris à partir de 1835 le « Grand Trek » vers l'intérieur de l'Afrique australe ?
 

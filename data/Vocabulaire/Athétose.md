@@ -21,9 +21,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel terme médical désigne un mouvement involontaire, lent et sinueux qui affecte principalement les mains et les pieds, souvent associé à des personnes atteintes de [[paralysie cérébrale]] ?
+Quel terme médical désigne un mouvement involontaire, lent et sinueux qui affecte principalement les mains et les pieds, souvent associé à des personnes atteintes de paralysie cérébrale ?
 
-Quel est le nom du trouble du mouvement qui est fréquemment lié à des problèmes dans la région [[ganglions de la base]] du cerveau?
+Quel est le nom du trouble du mouvement qui est fréquemment lié à des problèmes dans la région ganglions de la base du cerveau?
 
 Quel trouble neurologique, décrit par William Hammond en 1871, se distingue de la chorée par des mouvements plus lents ?
 
@@ -31,4 +31,4 @@ Quel trouble neurologique, décrit par William Hammond en 1871, se distingue de 
 
 L'athétose est un trouble moteur caractérisé par des mouvements involontaires, lents et continus des membres et du tronc. Il se rapproche de la [[maladie de Huntignton]].
 
-Ce terme a été introduit par le neurologue britannique [[William Richard Gowers]] en 1888, qui a contribué de manière significative à la description clinique des mouvements anormaux. Souvent associée à la paralysie cérébrale, l'athétose peut également résulter de lésions au niveau du [[noyau caudé]] ou du [[putamen]]. L'introduction de traitements comme la [[lévodopa]] et diverses approches de rééducation physique ont permis d'améliorer la qualité de vie des personnes atteintes par cette condition.
+Ce terme a été introduit par le neurologue britannique [[William Richard Gowers]] en 1888, qui a contribué de manière significative à la description clinique des mouvements anormaux. Souvent associée à la paralysie cérébrale, l'athétose peut également résulter de lésions au niveau du noyau caudé ou du putamen. L'introduction de traitements comme la lévodopa et diverses approches de rééducation physique ont permis d'améliorer la qualité de vie des personnes atteintes par cette condition.

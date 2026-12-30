@@ -36,7 +36,7 @@ Quel empereur d'Autriche règne de 1848 à 1916, soit près de 68 ans, le plus l
 
 Quel empereur d'Autriche perd son fils [[Rodolphe d'Autriche|Rodolphe]] à [[Mayerling]] en 1889, puis son épouse Élisabeth, assassinée en 1898 ?
 
-Quel Habsbourg conclut en 1867 le [[compromis austro-hongrois]], qui transforme l'empire d'Autriche en double monarchie ?
+Quel Habsbourg conclut en 1867 le compromis austro-hongrois, qui transforme l'empire d'Autriche en double monarchie ?
 
 ###### Description
 

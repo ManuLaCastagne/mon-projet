@@ -34,7 +34,7 @@ Quel président égyptien nationalisa le [[canal de Suez]] le 26 juillet [[1956]
 
 Quel président égyptien lança en [[1960]] le chantier du haut barrage d'Assouan ?
 
-Quel lac artificiel, nommé d'après un ancien président égyptien, s'étend sur l'[[Géographie/Égypte]] et le [[Soudan]] depuis sa formation dans les années 1960 ?
+Quel lac artificiel, nommé d'après un ancien président égyptien, s'étend sur l'[[Égypte]] et le [[Soudan]] depuis sa formation dans les années 1960 ?
 
 ###### Description
 

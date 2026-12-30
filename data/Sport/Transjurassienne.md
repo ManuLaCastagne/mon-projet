@@ -28,7 +28,7 @@ revue_claude: 2026-12-12
 
 ###### Questions
 
-Quel est le nom de la célèbre course de [[ski de fond]] qui traverse le [[Massif du Jura]] en [[France]], ayant été fondée en [[1979]] ?
+Quel est le nom de la célèbre course de ski de fond qui traverse le [[Massif du Jura]] en [[France]], ayant été fondée en [[1979]] ?
 
 Quelle épreuve sportive rassemble chaque année des milliers de participants dans les paysages enneigés entre [[Lamoura]] et [[Mouthe]] ?
 

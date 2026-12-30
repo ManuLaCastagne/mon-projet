@@ -36,7 +36,7 @@ Quel économiste français a remporté le [[Prix Nobel d'économie]] en [[2014]]
 
 Quel auteur a publié le livre "[[Economics for the Common Good]]" en [[2017]], qui discute de la manière dont la science économique peut bénéficier à la société ?
 
-Quel professeur de [[l'École d'économie de Toulouse]] est reconnu pour ses recherches fondamentales sur la théorie de l'organisation industrielle ?
+Quel professeur de l'[[École d'économie de Toulouse]] est reconnu pour ses recherches fondamentales sur la théorie de l'organisation industrielle ?
 
 ###### Description
 

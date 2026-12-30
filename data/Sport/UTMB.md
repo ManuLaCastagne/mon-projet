@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 Quel événement sportif célèbre pour son ultra trail autour du [[Mont-Blanc]] a été créé pour la première fois en [[2003]] ?
 
-Quelle course en montagne réunit des coureurs de plus de soixante [[pays]], parcourant une distance de 171 km à travers France, Italie et Suisse ?
+Quelle course en montagne réunit des coureurs de plus de soixante pays, parcourant une distance de 171 km à travers France, Italie et Suisse ?
 
 ###### Description
 

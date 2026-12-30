@@ -32,7 +32,7 @@ Quel super-héros de Marvel est un jeune homme frêle de Brooklyn transformé en
 
 Quel super-héros de [[Marvel]], incarné par [[Chris Evans]], se réveille au XXIe siècle après des décennies passées congelé dans la glace ?
 
-Quel héros reçoit de Stark, dans le film de 2011, un bouclier circulaire en [[vibranium]] ?
+Quel héros reçoit de Stark, dans le film de 2011, un bouclier circulaire en vibranium ?
 
 ###### Description
 

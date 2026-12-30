@@ -30,7 +30,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel empereur romain a instauré en 70 après J.-C. une taxe sur l'utilisation des [[latrines]] publiques, également connues sous le nom de "pissotières" ? <!-- score: 3 -->
+Quel empereur romain a instauré en 70 après J.-C. une taxe sur l'utilisation des latrines publiques, également connues sous le nom de "pissotières" ? <!-- score: 3 -->
 
 Par quel empereur romain, qui a commencé la construction du célèbre [[Colisée de Rome]] en 72 après J.-C., le monument a-t-il été initialement commandé ? 
 

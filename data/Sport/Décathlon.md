@@ -36,6 +36,6 @@ Comment s'appelle l'événement d'athlétisme qui nécessite de maîtriser à la
 
 ###### Description
 
-Le [[décathlon]] est une épreuve combinée de l'[[athlétisme]] qui se déroule sur deux jours et comprend dix disciplines différentes, testant les limites de l'endurance et de la polyvalence des athlètes. L'origine moderne du décathlon peut être retracée aux [[Jeux olympiques]] de [[Stockholm]] en [[1912]], où il a été introduit en tant qu'épreuve olympique.
+Le [[décathlon]] est une épreuve combinée de l'athlétisme qui se déroule sur deux jours et comprend dix disciplines différentes, testant les limites de l'endurance et de la polyvalence des athlètes. L'origine moderne du décathlon peut être retracée aux [[Jeux olympiques]] de [[Stockholm]] en [[1912]], où il a été introduit en tant qu'épreuve olympique.
 
 Un fait étonnant est que l'athlète [[Ashton Eaton]] a établi un record du monde au décathlon avec un total de 9 045 points lors des [[Trials américains]] en [[2012]], qu'il a ensuite amélioré à 9 045 points lors des championnats du monde de [[Pékin]] en [[2015]]. Une anecdote notable est que le décathlon est souvent appelé le "sport du roi" en raison des exigences physiques et mentales exceptionnelles qu'il impose aux athlètes, illustrant un véritable test des compétences athlétiques polyvalentes.

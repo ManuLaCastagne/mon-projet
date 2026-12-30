@@ -44,7 +44,7 @@ Dans quel site l'ancien lit de lac asséché de [[Racetrack Playa]] voit-il des 
 
 ###### Description
 
-La [[Vallée de la Mort]], située dans le désert de [[Mojave]] en [[Géographie/Californie]], est l'un des endroits les plus chauds et arides sur Terre, couronnée par le record mondial de la température la plus élevée enregistrée à 56,7 °C (134 °F) le 10 juillet 1913 à [[Furnace Creek]].
+La [[Vallée de la Mort]], située dans le désert de [[Mojave]] en [[Californie]], est l'un des endroits les plus chauds et arides sur Terre, couronnée par le record mondial de la température la plus élevée enregistrée à 56,7 °C (134 °F) le 10 juillet 1913 à [[Furnace Creek]].
 
 Entourée des montagnes de [[Panamint Range]] et de [[Black Mountains]], la vallée s'étire sur environ 225 kilomètres et est un véritable spectacle visuel de dunes de sable et de paysages rugueux.
 

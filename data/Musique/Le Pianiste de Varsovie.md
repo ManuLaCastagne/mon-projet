@@ -30,11 +30,11 @@ revue_claude: 2026-12-04
 
 ###### Questions
 
-Quel film de [[Roman Polanski]] sorti en 2002 met en scène [[Adrien Brody]] dans le rôle principal, racontant l'histoire d'un [[pianiste]] survivant dans le [[ghetto de Varsovie]] pendant la [[Seconde Guerre mondiale]] ?
+Quel film de [[Roman Polanski]] sorti en 2002 met en scène [[Adrien Brody]] dans le rôle principal, racontant l'histoire d'un pianiste survivant dans le [[ghetto de Varsovie]] pendant la [[Seconde Guerre mondiale]] ?
 
 Quel film consacré au musicien [[Władysław Szpilman]] a remporté la [[Palme d'or]] au [[Festival de Cannes]] en 2002 ?
 
-Quel long métrage biographique sur un célèbre musicien de [[Varsovie]] a permis à son acteur principal de remporter l'[[Oscar]] du [[meilleur acteur]] en 2003 ?
+Quel long métrage biographique sur un célèbre musicien de [[Varsovie]] a permis à son acteur principal de remporter l'[[Oscar]] du meilleur acteur en 2003 ?
 
 ###### Description
 

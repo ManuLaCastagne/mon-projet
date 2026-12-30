@@ -30,7 +30,7 @@ revue_claude: 2026-12-24
 
 Quel événement majeur de la [[Première Guerre mondiale]], prenant place en [[1914]], a vu l'armée [[Française]] stopper l'avance allemande à proximité de [[Paris]] ? <!-- score: 4 -->
 
-Quel affrontement décisif de la [[Première Guerre mondiale]] a eu lieu du 6 au 12 septembre [[1914]], marquant un tournant crucial en arrêtant les forces de [[l'Empire Allemand]] à proximité de la capitale française ?
+Quel affrontement décisif de la [[Première Guerre mondiale]] a eu lieu du 6 au 12 septembre [[1914]], marquant un tournant crucial en arrêtant les forces de l'[[Empire Allemand]] à proximité de la capitale française ?
 
 Quelle célèbre bataille de septembre [[1914]], orchestrée par le [[Maréchal Joffre]], est connue pour avoir utilisé des taxis parisiens pour transporter les troupes françaises vers le front ?
 

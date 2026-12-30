@@ -31,10 +31,10 @@ Quelle famille de mammifères carnivores caniformes, de la super-famille des Mus
 
 ###### Description
 
-Les [[Mustélidés]] sont une famille de mammifères carnivores qui comprend entre autres les [[belettes]], les [[loutres]] et les [[blaireaux]]. 
+Les [[Mustélidés]] sont une famille de mammifères carnivores qui comprend entre autres les belettes, les loutres et les blaireaux. 
 
 Ils sont présents sur presque tous les continents à l'exception de l'[[Australie]] et de l'[[Antarctique]]. 
 
-Un fait surprenant concernant les Mustélidés est que la [[loutre de mer]] a la densité de fourrure la plus élevée de tous les animaux, avec jusqu'à 155 000 poils par centimètre carré, ce qui la rend exceptionnellement bien adaptée aux eaux froides. 
+Un fait surprenant concernant les Mustélidés est que la loutre de mer a la densité de fourrure la plus élevée de tous les animaux, avec jusqu'à 155 000 poils par centimètre carré, ce qui la rend exceptionnellement bien adaptée aux eaux froides. 
 
 En 1977, cette espèce a été inscrite sur la liste des espèces menacées en raison de la chasse excessive pour sa fourrure luxueuse.

@@ -28,7 +28,7 @@ revue_claude: 2026-12-11
 
 ###### Questions
 
-Quel affrontement clé de la [[Guerre de Sécession]], ayant eu lieu en [[juillet 1863]], est souvent considéré comme le tournant décisif de ce conflit ?
+Quel affrontement clé de la [[Guerre de Sécession]], ayant eu lieu en juillet [[1863]], est souvent considéré comme le tournant décisif de ce conflit ?
 
 Quelle bataille de la [[guerre de Sécession]] oppose l'armée du Potomac du général [[George G. Meade|Meade]] à l'armée de Virginie du Nord du général [[Robert Lee|Lee]] ?
 

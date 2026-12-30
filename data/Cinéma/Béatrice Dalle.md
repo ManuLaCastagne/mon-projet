@@ -47,6 +47,6 @@ Quelle actrice joue une femme aux pulsions cannibales dans « [[Trouble Every Da
 
 Après ce succès retentissant, elle a continué à collaborer avec de grands réalisateurs, tels que [[Jim Jarmusch]] dans le film "[[Night on Earth]]" de 1991. 
 
-En 2010, elle apparaît dans "[[Gainsbourg, vie héroïque]]" de [[Joann Sfar]], incarnant le rôle de [[la Castafiore]], ce qui confirme sa polyvalence en tant qu'actrice.
+En 2010, elle apparaît dans "[[Gainsbourg, vie héroïque]]" de [[Joann Sfar]], incarnant le rôle de la [[Castafiore]], ce qui confirme sa polyvalence en tant qu'actrice.
 
 Ces choix artistiques lui ont permis de rester dans l'industrie cinématographique française aussi bien que dans des productions internationales, consolidant ainsi son statut d'icône.

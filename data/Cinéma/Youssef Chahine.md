@@ -44,4 +44,4 @@ Quel réalisateur égyptien lance en 1954 la carrière d'acteur d'[[Omar Sharif]
 
 ###### Description
 
-[[Youssef Chahine]] est l'un des réalisateurs et cinéastes les plus influents du [[cinéma égyptien]]. Né en 1926 à [[Alexandrie]], il a eu une carrière prolifique, réalisant des films célèbres tels que "Le Moineau" en 1973. En 1997, son long-métrage "Le Destin" a été présenté au [[Festival de Cannes]], où il a reçu le prix du cinquantième anniversaire. [[Chahine]] est reconnu pour avoir révélé de nombreux talents, dont l'acteur iconique [[Omar Sharif]] qu'il a dirigé pour la première fois dans "Ciel d'enfer" en 1954.
+[[Youssef Chahine]] est l'un des réalisateurs et cinéastes les plus influents du cinéma égyptien. Né en 1926 à [[Alexandrie]], il a eu une carrière prolifique, réalisant des films célèbres tels que "Le Moineau" en 1973. En 1997, son long-métrage "Le Destin" a été présenté au [[Festival de Cannes]], où il a reçu le prix du cinquantième anniversaire. [[Chahine]] est reconnu pour avoir révélé de nombreux talents, dont l'acteur iconique [[Omar Sharif]] qu'il a dirigé pour la première fois dans "Ciel d'enfer" en 1954.

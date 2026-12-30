@@ -32,7 +32,7 @@ Quel ministre des Finances de [[Louis XVI]], connu pour ses réformes économiqu
 
 Quel auteur de l'ouvrage "Réflexions sur la formation et la distribution des richesses", publié en [[1766]], a tenté d'appliquer des principes économiques libéraux en France ?
 
-Quel [[contrôleur général des finances]] a aboli la [[Corvée Royale]] en [[1776]] dans le cadre de ses réformes administratives et fiscales ?
+Quel contrôleur général des finances a aboli la [[Corvée Royale]] en [[1776]] dans le cadre de ses réformes administratives et fiscales ?
 
 ###### Description
 

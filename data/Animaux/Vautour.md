@@ -29,7 +29,7 @@ Quel oiseau, célèbre pour son incroyable acuité visuelle, est capable de rep�
 
 ###### Description
 
-Le [[Vautour]] est un oiseau charognard, célèbre pour son rôle écologique de nettoyeur des carcasses, et on le trouve principalement dans les régions montagneuses ou désertiques comme celles de [[l'Himalaya]] ou des [[Andes]]. 
+Le [[Vautour]] est un oiseau charognard, célèbre pour son rôle écologique de nettoyeur des carcasses, et on le trouve principalement dans les régions montagneuses ou désertiques comme celles de l'[[Himalaya]] ou des [[Andes]]. 
 
 Un des faits étonnants à son propos est que les vautours peuvent détecter une carcasse à plus d'un kilomètre de distance grâce à leur odorat très développé, une capacité qui se trouve chez peu d'autres [[Oiseaux|oiseaux]]. 
 

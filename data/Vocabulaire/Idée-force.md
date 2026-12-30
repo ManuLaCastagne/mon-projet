@@ -20,7 +20,7 @@ indice_6 :
 
 ###### Questions
 
-Comment appelle-t-on la pensée principale qui synthétise et dirige le contenu de l'œuvre ou le propos dans une présentation de [[management]] stratégique ?
+Comment appelle-t-on la pensée principale qui synthétise et dirige le contenu de l'œuvre ou le propos dans une présentation de management stratégique ?
 
 ###### Description
 

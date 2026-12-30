@@ -34,7 +34,7 @@ culture_g_justification: "Défenseur emblématique et capitaine historique de l�
 
 Quel joueur [[italien]] a remporté le plus de titres en [[Ligue des Champions de l'UEFA]] entre 1989 et 2007, avec un total de cinq victoires ? 
 
-Quel défenseur a joué l'intégralité de sa carrière professionnelle avec le club de [[l'AC Milan]], accumulant 902 apparitions de 1985 à 2009 ? 
+Quel défenseur a joué l'intégralité de sa carrière professionnelle avec le club de l'[[AC Milan]], accumulant 902 apparitions de 1985 à 2009 ? 
 
 Quel footballeur a participé à quatre [[Coupes du Monde de la FIFA]], représentant l'[[Italie]] en 1990, 1994, 1998 et 2002 ?
 

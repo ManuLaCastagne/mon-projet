@@ -37,7 +37,7 @@ revue_claude: 2026-12-27
 
 Quel scientifique autrichien célèbre pour ses recherches sur le comportement inné des [[Oiseaux|oiseaux]] est né en 1903 à [[Vienne]] ?
 
-Quel spécialiste du comportement animal est connu pour sa théorie de l'empreinte, un phénomène qu'il a observé en 1935 chez les [[oies cendrées]] ?
+Quel spécialiste du comportement animal est connu pour sa théorie de l'empreinte, un phénomène qu'il a observé en 1935 chez les oies cendrées ?
 ###### Description
 
 [[Konrad Lorenz]] est né le 7 novembre 1903 à [[Vienne]], capitale de l'[[Autriche]], où il a également commencé ses études en médecine avant de s'intéresser à la zoologie. Deux ans après avoir reçu le prix Nobel de physiologie ou médecine en 1973, [[Lorenz]] a publié un livre intitulé "Les Huit Péchés Mortels de l'Humanité Civilisée", dans lequel il critique les effets néfastes de la civilisation moderne sur le comportement humain. Cette figure emblématique de l'éthologie est célèbre pour ses travaux sur l'empreinte animale, une méthode par laquelle de nombreux [[Oiseaux|oiseaux]] reconnaissent leurs parents, un comportement qu'il a observé en particulier chez les oies cendrées. Un fait surprenant est que [[Konrad Lorenz]] a développé une telle proximité avec les oies qu'elles le suivaient en file, le prenant pour leur mère, ce qui montre l'impact profond de ses recherches expérimentales.

@@ -32,7 +32,7 @@ revue_claude: 2026-12-04
 
 Quel artiste, dont le vrai nom est [[Richard Melville Hall]], a intitulé un de ses albums "[[Play]]" sorti en 1999 et a vu toutes ses pistes utilisées dans des publicités, films ou émissions de télévision ?
 
-Quel musicien américain, militant du [[véganisme]], a ouvert à [[Los Angeles]] le restaurant végan [[Little Pine]] ?
+Quel musicien américain, militant du véganisme, a ouvert à [[Los Angeles]] le restaurant végan [[Little Pine]] ?
 
 Quel célèbre DJ a raconté dans ses mémoires publiées en 2019, intitulées "[[Then It Fell Apart]]", une anecdote controversée affirmant qu'il avait brièvement fréquenté [[Natalie Portman]] ?
 

@@ -24,7 +24,7 @@ Quel est le nom de la partie de la messe chrétienne chantée au début, avant l
 
 Quel terme désigne le chant grégorien qui ouvre la célébration dans la liturgie catholique ?
 
-Comment appelle-t-on le chant liturgique d'ouverture des messes dominicales dans le rite [[romain]] ?
+Comment appelle-t-on le chant liturgique d'ouverture des messes dominicales dans le rite romain ?
 
 ###### Description
 

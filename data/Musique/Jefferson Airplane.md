@@ -30,7 +30,7 @@ revue_claude: 2026-12-19
 
 ###### Questions
 
-Quel groupe de [[rock psychédélique]] a enregistré ''[[White Rabbit (chanson)|White Rabbit]]'', apportée par [[Grace Slick]] ?
+Quel groupe de rock psychédélique a enregistré ''[[White Rabbit (chanson)|White Rabbit]]'', apportée par [[Grace Slick]] ?
 
 Quel groupe de rock psychédélique a joué au [[festival de Woodstock]] en 1969, au petit matin ?
 

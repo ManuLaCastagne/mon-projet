@@ -27,9 +27,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom originel de [[Perséphone]] avant qu'elle ne devienne la reine des [[Enfers]] dans la mythologie [[grecque]] ? <!-- score: 3 -->
+Quel est le nom originel de [[Perséphone]] avant qu'elle ne devienne la reine des [[Enfers]] dans la mythologie grecque ? <!-- score: 3 -->
 
-Sous quel nom était connue la déesse [[Perséphone]] lorsqu'elle était associée à l'idée de jeune fille de la récolte réussie dans les mythes [[gréco-romains]] ?
+Sous quel nom était connue la déesse [[Perséphone]] lorsqu'elle était associée à l'idée de jeune fille de la récolte réussie dans les mythes gréco-romains ?
 
 Quel était le nom utilisé pour [[Perséphone]] dans sa jeunesse avant son enlèvement par [[Hadès]], selon les anciens mythes principalement inspirés des rites de [[Mystères d'Éleusis]] datant du VIe siècle av. J.-C. ?
 

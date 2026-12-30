@@ -27,8 +27,8 @@ Quel animal marin est connu pour sa capacité à expulser certaines de ses parti
 
 ###### Description
 
-Les [[holothuries]], également connues sous le nom de concombres de mer, sont des animaux marins appartenant à la classe des [[Holothuroidea]], de l'embranchement des échinodermes. Leur nom scientifique est souvent simplement [[Holothuria]], et elles font partie de l'ordre des [[Aspidochirotida]] et de la famille des [[Holothuriidae]]. On les trouve principalement dans les eaux tropicales et tempérées de l'[[océan Indien]] et de l'[[océan Pacifique]]. 
+Les holothuries, également connues sous le nom de concombres de mer, sont des animaux marins appartenant à la classe des [[Holothuroidea]], de l'embranchement des échinodermes. Leur nom scientifique est souvent simplement [[Holothuria]], et elles font partie de l'ordre des [[Aspidochirotida]] et de la famille des [[Holothuriidae]]. On les trouve principalement dans les eaux tropicales et tempérées de l'[[océan Indien]] et de l'[[océan Pacifique]]. 
 
 Dans certaines cultures d'[[Asie]], elles sont considérées comme un mets délicat et symbolisent la longévité et la fertilité. 
 
-Un fait étonnant sur les [[holothuries]] est leur capacité à expulser leurs organes internes en réponse à une menace, une capacité appelée éviscération, qui leur permet de distraire les prédateurs et de survivre.
+Un fait étonnant sur les holothuries est leur capacité à expulser leurs organes internes en réponse à une menace, une capacité appelée éviscération, qui leur permet de distraire les prédateurs et de survivre.

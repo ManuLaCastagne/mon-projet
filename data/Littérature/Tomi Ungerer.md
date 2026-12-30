@@ -37,7 +37,7 @@ revue_claude: 2026-12-20
 
 ###### Questions
 
-Quel célèbre illustrateur et auteur de [[littérature enfantine]], connu pour ses contes parfois provocateurs, a remporté le prestigieux prix [[Hans Christian Andersen]] en 1998 ?
+Quel célèbre illustrateur et auteur de littérature enfantine, connu pour ses contes parfois provocateurs, a remporté le prestigieux prix [[Hans Christian Andersen]] en 1998 ?
 
 Quel artiste alsacien a publié en 1966 le livre pour enfants ''[[Jean de la Lune]]'' ?
 

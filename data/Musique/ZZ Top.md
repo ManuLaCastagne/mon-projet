@@ -38,7 +38,7 @@ Quel groupe de blues rock texan a vendu plus de 70 millions d'albums à travers 
 
 ###### Description
 
-[[ZZ Top]] est un groupe américain de [[blues rock]] formé en 1969 à [[Houston]], au [[Texas]]. 
+[[ZZ Top]] est un groupe américain de blues rock formé en 1969 à [[Houston]], au [[Texas]]. 
 
 Le groupe est constitué de [[Billy Gibbons]] à la guitare et au chant, [[Dusty Hill]] à la basse et au chant, ainsi que [[Frank Beard]] à la batterie, et il est resté emblématique pour son style musical distinctif mêlant rock, blues et boogie, ainsi que l'image unique de ses membres avec leurs célèbres longues barbes.
 

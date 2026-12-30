@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel petit échassier africain est célèbre pour entrer dans la gueule des [[crocodiles]] pour y enlever les débris alimentaires?
+Quel petit échassier africain est célèbre pour entrer dans la gueule des crocodiles pour y enlever les débris alimentaires?
 
 ###### Description
 

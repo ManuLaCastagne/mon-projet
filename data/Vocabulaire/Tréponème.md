@@ -21,9 +21,9 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le nom du genre de bactéries, responsable de la maladie [[syphilis]], découvert par [[Fritz Schaudinn]] et [[Erich Hoffmann]] ?
+Quel est le nom du genre de bactéries, responsable de la maladie syphilis, découvert par [[Fritz Schaudinn]] et [[Erich Hoffmann]] ?
 
-Quel type de spirochète, un genre de bactéries hélicoïdales, inclut l'agent pathogène de la [[syphilis]] ?
+Quel type de spirochète, un genre de bactéries hélicoïdales, inclut l'agent pathogène de la syphilis ?
 
 ###### Description
 

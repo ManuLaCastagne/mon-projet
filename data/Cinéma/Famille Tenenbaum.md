@@ -32,7 +32,7 @@ revue_claude: 2026-12-03
 
 Dans quel film de [[Wes Anderson]] sorti en 2001 peut-on retrouver les talents d'acteur de [[Gwyneth Paltrow]], [[Ben Stiller]], et [[Luke Wilson]], incarnant une famille de prodiges dysfonctionnels ? <!-- score: 3 -->
 
-Dans quel film de [[comédie dramatique]] un personnage nommé [[Royal Tenenbaum]], interprété par [[Gene Hackman]], tente-t-il de se racheter auprès de sa famille après des années de séparation ?
+Dans quel film de comédie dramatique un personnage nommé [[Royal Tenenbaum]], interprété par [[Gene Hackman]], tente-t-il de se racheter auprès de sa famille après des années de séparation ?
 
 ###### Description
 

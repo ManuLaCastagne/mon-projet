@@ -39,7 +39,7 @@ Quel est le lieu de pèlerinage incontournable visité par des millions de musul
 
 ###### Description
 
-La [[Kaaba]], située à [[La Mecque]], est le lieu le plus sacré de l'[[Islam]] et joue un rôle central lors du pèlerinage annuel du [[hajj]]. La structure cubique actuelle datant de 1629 a été reconstruite plusieurs fois au cours de l'histoire, et elle est recouverte d'un tissu noir appelé la kiswah, orné de versets du Coran.
+La [[Kaaba]], située à [[La Mecque]], est le lieu le plus sacré de l'[[Islam]] et joue un rôle central lors du pèlerinage annuel du hajj. La structure cubique actuelle datant de 1629 a été reconstruite plusieurs fois au cours de l'histoire, et elle est recouverte d'un tissu noir appelé la kiswah, orné de versets du Coran.
 
 Fait étonnant, peu connu : la [[Kaaba]] n'est pas simplement orientée dans un axe nord-sud ; elle est orientée selon un angle précis qui lui permet d'être alignée avec certains phénomènes astronomiques remarquables.
 

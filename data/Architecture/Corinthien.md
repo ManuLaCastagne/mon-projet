@@ -27,11 +27,11 @@ culture_g_justification: "Ordre architectural classique fréquemment interrogé,
 
 ###### Questions
 
-Quel est le style architectural qui est le dernier développé des trois ordres classiques de l'[[architecture]] grecque, apparu vers 450 av. J.-C. ?
+Quel est le style architectural qui est le dernier développé des trois ordres classiques de l'architecture grecque, apparu vers 450 av. J.-C. ?
 
 Quel ordre architectural, inventé par l'architecte [[Callimachus]], se distingue par ses chapiteaux ornés de feuilles d'[[acanthe]] ?
 
-Quel ordre architectural, souvent utilisé dans la construction de temples grecs durant la période [[hellénistique]], partage son nom avec une ancienne cité-État de la [[Grèce antique]] ?
+Quel ordre architectural, souvent utilisé dans la construction de temples grecs durant la période hellénistique, partage son nom avec une ancienne cité-État de la [[Grèce antique]] ?
 
 ###### Description
 

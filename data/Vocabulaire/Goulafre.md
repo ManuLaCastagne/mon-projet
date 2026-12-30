@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quel mot désigne en [[vieil français]] une personne qui mange de manière gloutonne ou excessive ?
+Quel mot désigne en vieil français une personne qui mange de manière gloutonne ou excessive ?
 
-Quel mot ancien est employé pour qualifier une personne qui dévore ses repas avec avidité, souvent utilisé pour décrire des personnages dans les [[comédies françaises]]?
+Quel mot ancien est employé pour qualifier une personne qui dévore ses repas avec avidité, souvent utilisé pour décrire des personnages dans les comédies françaises?
 
 ###### Description
 

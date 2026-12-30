@@ -5,5 +5,5 @@ tags:
 ---
 ###### Questions 
 
-Quel mot, dérivé du latin "[[gloriosus]]", désigne une grande cage à oiseaux en forme de pavillon?
+Quel mot, dérivé du latin "gloriosus", désigne une grande cage à oiseaux en forme de pavillon?
 

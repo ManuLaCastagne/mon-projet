@@ -25,7 +25,7 @@ Quel est le nom du système d'irrigation traditionnel utilisé pour puiser l'eau
 
 ###### Description
 
-Le terme "Sakieh" désigne une [[noria]], un système ancien d'irrigation inventé pour remonter l'eau des rivières ou des puits en utilisant la force animale ou humaine. 
+Le terme "Sakieh" désigne une noria, un système ancien d'irrigation inventé pour remonter l'eau des rivières ou des puits en utilisant la force animale ou humaine. 
 
 Ce mécanisme ingénieux a été largement utilisé dans les sociétés arabo-musulmanes, notamment dans des régions comme l'[[Égypte]] et le [[Proche-Orient]]. 
 

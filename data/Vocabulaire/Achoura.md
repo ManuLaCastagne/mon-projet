@@ -25,7 +25,7 @@ Quel est le nom de la célébration musulmane qui tombe le dixième jour de [[Mo
 
 Quelle fête musulmane commémore la traversée de la mer Rouge par [[Moïse]] et les [[Israélites]] selon la tradition islamique ?
 
-Quel événement important est reconnu par les [[chiites]] pour la commémoration du martyre de l'imam [[Hussein]] à [[Karbala]] ?
+Quel événement important est reconnu par les chiites pour la commémoration du martyre de l'imam [[Hussein]] à [[Karbala]] ?
 
 ###### Description
 

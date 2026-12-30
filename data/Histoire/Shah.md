@@ -30,7 +30,7 @@ revue_claude: 2026-12-25
 
 Quel titre portaient les souverains de Perse, puis d'[[Iran]] jusqu'en 1979 ?
 
-Quel titre fut aboli en [[1979]] après la [[révolution iranienne]], mettant fin à la monarchie en [[Iran]] ?
+Quel titre fut aboli en [[1979]] après la révolution iranienne, mettant fin à la monarchie en [[Iran]] ?
 
 ###### Description
 

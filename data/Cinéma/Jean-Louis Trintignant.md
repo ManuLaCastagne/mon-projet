@@ -43,6 +43,6 @@ Quel acteur partage l'affiche avec [[Brigitte Bardot]] dans « Et Dieu… créa 
 
 Acteur émérite, il a particulièrement marqué le cinéma français en remportant l'unique double prix d'interprétation masculin au [[Festival de Cannes]] pour ses performances dans "Z" (1969) et "Un homme et une femme vingt ans déjà" (1986).
 
-Il est également connu pour ses rôles emblématiques dans des films comme "[[Cinéma/Un homme et une femme]]" de [[Claude Lelouch]] (1966) et "[[Amour]]" de [[Michael Haneke]] (2012), qui a gagné la [[Palme d'Or]].
+Il est également connu pour ses rôles emblématiques dans des films comme "[[Un homme et une femme]]" de [[Claude Lelouch]] (1966) et "[[Amour]]" de [[Michael Haneke]] (2012), qui a gagné la [[Palme d'Or]].
 
 Fait étonnant, [[Jean-Louis Trintignant]] était initialement destiné à une carrière dans le droit, influencé par un environnement familial juridique, avant de se tourner définitivement vers le métier d'acteur.

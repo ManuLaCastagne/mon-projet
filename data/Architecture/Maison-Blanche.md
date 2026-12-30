@@ -34,7 +34,7 @@ culture_g_justification: "Résidence présidentielle américaine et symbole poli
 
 Quel bâtiment, terminé en 1800, a été conçu par l'architecte [[James Hoban]] et abrite le président des [[États-Unis]] ? 
 
-Quel édifice a été incendié par l'armée britannique lors de la [[guerre de 1812]] et a nécessité des rénovations importantes ?
+Quel édifice a été incendié par l'armée britannique lors de la guerre de 1812 et a nécessité des rénovations importantes ?
 
 Quel lieu historique à [[Washington, D.C.]] a été renommé officiellement en 1901 par le président [[Theodore Roosevelt]] pour distinguer sa résidence des autres bureaux gouvernementaux ?
 

@@ -32,7 +32,7 @@ revue_claude: 2026-12-23
 
 Quelle série américaine, diffusée sur ABC de 1979 à 1984, arrive en France en 1982 sur TF1 dans l'émission « La clé est sous le paillasson » ?
 
-Quelle série a été diffusée pour la première fois le [[25 août 1979]] et met en vedette [[Robert Wagner]] et [[Stefanie Powers]] dans les rôles principaux ?
+Quelle série a été diffusée pour la première fois le 25 août [[1979]] et met en vedette [[Robert Wagner]] et [[Stefanie Powers]] dans les rôles principaux ?
 
 Quelle série créée par [[Sidney Sheldon]] et produite par [[Aaron Spelling]] met en scène un couple glamour aidé de son domestique Max ?
 

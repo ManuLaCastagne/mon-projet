@@ -33,7 +33,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel pont parisien, inauguré lors de l'[[Exposition Universelle]] de 1900, symbolise l'amitié franco-russe entre [[la France]] et l'[[Empire russe]] grâce à son nom inspiré d'un tsar ?
+Quel pont parisien, inauguré lors de l'[[Exposition Universelle]] de 1900, symbolise l'amitié franco-russe entre la [[France]] et l'[[Empire russe]] grâce à son nom inspiré d'un tsar ?
 
 Quel pont parisien inauguré en 1900 est orné de quatre colonnes surmontées de renommées dorées ?
 

@@ -39,7 +39,7 @@ Quel groupe occupe, la semaine du 4 avril 1964, les cinq premières places du [[
 
 ###### Description
 
-[[The Beatles]] étaient un groupe emblématique de rock britannique formé à [[Musique/Liverpool]] en 1960, composé de [[John Lennon]], [[Paul McCartney]], [[George Harrison]] et [[Ringo Starr]]. 
+[[The Beatles]] étaient un groupe emblématique de rock britannique formé à [[Liverpool]] en 1960, composé de [[John Lennon]], [[Paul McCartney]], [[George Harrison]] et [[Ringo Starr]]. 
 
 Ils sont souvent désignés comme l'un des groupes les plus influents de l'histoire de la musique, révolutionnant l'industrie tant par leur son que par leur image. 
 

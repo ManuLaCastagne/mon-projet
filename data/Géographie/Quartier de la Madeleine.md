@@ -34,7 +34,7 @@ revue_claude: 2026-12-04
 
 Quelle subdivision administrative de [[Paris]], la 31e, tire son nom de l'église néoclassique achevée en 1842 dans le [[8e arrondissement de Paris|8e arrondissement]] ?
 
-Quel est le [[quartier]] du [[8e arrondissement (Paris)]] où le magasin de luxe [[Fauchon]] a ouvert ses portes pour la première fois en [[1886]] ?
+Quel est le quartier du [[8e arrondissement (Paris)]] où le magasin de luxe [[Fauchon]] a ouvert ses portes pour la première fois en [[1886]] ?
 
 ###### Description
 

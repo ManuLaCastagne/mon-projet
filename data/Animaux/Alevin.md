@@ -31,4 +31,4 @@ Un [[alevin]] est un jeune poisson, généralement tout juste sorti de l'œuf, a
 
 Les alevins jouent un rôle crucial dans les cultures régionales de pêche, symbolisant souvent la jeunesse, la croissance et la fertilité dans diverses mythologies et traditions.
 
-Fait étonnant : certaines espèces de poissons, comme le [[tilapia]], prennent soin de leurs alevins en les protégeant dans leur bouche après l'éclosion, ce comportement est une curiosité souvent évoquée dans des quiz.
+Fait étonnant : certaines espèces de poissons, comme le tilapia, prennent soin de leurs alevins en les protégeant dans leur bouche après l'éclosion, ce comportement est une curiosité souvent évoquée dans des quiz.

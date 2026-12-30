@@ -21,9 +21,9 @@ indice_6 :
 
 ###### Questions
 
-Quel est le mot utilisé pour décrire une dalle funéraire qui recouvre un sépulcre dans l'architecture [[funéraire]] ?
+Quel est le mot utilisé pour décrire une dalle funéraire qui recouvre un sépulcre dans l'architecture funéraire ?
 
-Quel adjectif désigne quelque chose qui appartient à un monument funéraire près d'un [[tombeau]] ? <!-- score: 2 -->
+Quel adjectif désigne quelque chose qui appartient à un monument funéraire près d'un tombeau ? <!-- score: 2 -->
 
 ###### Description
 

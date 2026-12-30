@@ -22,9 +22,9 @@ indice_6 :
 
 Quel composé organique est un éther aromatique fréquemment utilisé comme solvant et intermédiaire dans l'industrie chimique, et qui se caractérise par une odeur d'anis ?
 
-Quel dérivé méthylé de l'[[hydroxybenzène]] est souvent employé pour améliorer le goût de certains médicaments grâce à sa ressemblance olfactive avec l'anis ?
+Quel dérivé méthylé de l'hydroxybenzène est souvent employé pour améliorer le goût de certains médicaments grâce à sa ressemblance olfactive avec l'anis ?
 
-Comment se nomme le composé chimique qui est produit par la méthylation du [[phénol]] et qui possède la formule chimique [[C7H8O]] ?
+Comment se nomme le composé chimique qui est produit par la méthylation du phénol et qui possède la formule chimique [[C7H8O]] ?
 
 ###### Description
 

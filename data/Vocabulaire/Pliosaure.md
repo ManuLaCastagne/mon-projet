@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quelle [[reptile crocodilien]] marin, est apparue pour la première fois au [[Jurassique]] et a dominé les mers avec son corps court et ses puissantes mâchoires ?
+Quelle reptile crocodilien marin, est apparue pour la première fois au [[Jurassique]] et a dominé les mers avec son corps court et ses puissantes mâchoires ?
 
 ###### Description
 
-Le terme "Pliosaure" désigne un groupe éteint de [[reptiles marins]] qui vivaient durant l'époque du [[Jurassique]]. 
+Le terme "Pliosaure" désigne un groupe éteint de reptiles marins qui vivaient durant l'époque du [[Jurassique]]. 
 

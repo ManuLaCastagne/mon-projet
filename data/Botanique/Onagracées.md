@@ -21,7 +21,7 @@ culture_g_justification: "Famille botanique pouvant être illustrée par le fuch
 
 ###### Questions
 
-Quel est le nom de la famille botanique regroupant des plantes telles que le [[fuchsia]] et l'[[épilobe]] ? 
+Quel est le nom de la famille botanique regroupant des plantes telles que le [[fuchsia]] et l'épilobe ? 
 
 Comment appelle-t-on la famille de plantes qui comprend des espèces cultivées pour leur beauté florale dans les jardins, comme l'[[oenothère]] ?
 

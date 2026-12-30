@@ -36,7 +36,7 @@ revue_claude: 2026-12-14
 
 Quel compositeur italien reçut un [[Oscar d'honneur]] en 2007, avant de remporter l'Oscar de la musique pour ''[[Les Huit Salopards]]'' ?
 
-Qui a composé la bande originale du film classique de 1966, [[Le Bon, la Brute et le Truand]], célèbre pour ses mélodies iconiques dans les films [[westerns spaghettis]] ? <!-- score: 6 -->
+Qui a composé la bande originale du film classique de 1966, [[Le Bon, la Brute et le Truand]], célèbre pour ses mélodies iconiques dans les films westerns spaghettis ? <!-- score: 6 -->
 
 Quel compositeur, célèbre pour ses collaborations avec [[Sergio Leone]], a créé plus de 500 partitions musicales pour le cinéma et la télévision au cours de sa carrière ? <!-- score: 6 -->
 

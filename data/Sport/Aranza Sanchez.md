@@ -27,11 +27,11 @@ culture_g_justification: "Athlète mexicaine très confidentielle, sans présenc
 
 ###### Questions
 
-En 2022, quelle athlète a remporté le championnat national de [[triathlon]] en [[Mexique]] ?
+En 2022, quelle athlète a remporté le championnat national de triathlon en [[Mexique]] ?
 
-Qui a été élue [[sportive de l'année]] par le magazine mexicain [[Deporte Total]] en 2021 ? <!-- score: 4 -->
+Qui a été élue sportive de l'année par le magazine mexicain [[Deporte Total]] en 2021 ? <!-- score: 4 -->
 
-Quel [[footballeur]] mexicain a participé aux jeux olympiques et remporté une médaille d'or en 2023 ?
+Quel footballeur mexicain a participé aux jeux olympiques et remporté une médaille d'or en 2023 ?
 
 ###### Description
 

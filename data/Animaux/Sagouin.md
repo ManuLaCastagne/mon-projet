@@ -27,7 +27,7 @@ Quel est le terme utilisé pour désigner un singe platyrhinien présent princip
 
 Le [[Sagouin]] est un [[Primates|primate]] connu sous le nom scientifique de *Saguinus*, appartenant à l'ordre des [[Primates]] et à la famille des [[Callitrichidae]]. 
 
-Il est principalement trouvé dans les forêts tropicales de [[l'Amérique du Sud]], notamment au [[Brésil]], en [[Colombie]] et au [[Pérou]]. 
+Il est principalement trouvé dans les forêts tropicales de l'[[Amérique du Sud]], notamment au [[Brésil]], en [[Colombie]] et au [[Pérou]]. 
 
 Le sagouin est souvent associé à des symboles de curiosité et d'agilité dans diverses cultures sud-américaines. 
 

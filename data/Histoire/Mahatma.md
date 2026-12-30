@@ -29,7 +29,7 @@ culture_g_justification: "Surnom indissociable de Gandhi et de l’indépendance
 
 Quel surnom a été donné à [[Mohandas Karamchand Gandhi]] en 1914 pour signifier "grande âme" dans la lutte pour l'indépendance de l'[[Inde]] ?
 
-Quel est le nom de la figure historique qui a mené la célèbre [[marche du sel]] contre l'occupation britannique en 1930 ?
+Quel est le nom de la figure historique qui a mené la célèbre marche du sel contre l'occupation britannique en 1930 ?
 
 Quel titre honorifique a été utilisé pour la première fois dans les années 1910 pour désigner le leader non-violent du mouvement pour l'indépendance de l'[[Inde]], connu aussi pour ses jeûnes et ses écritures spirituelles ?
 

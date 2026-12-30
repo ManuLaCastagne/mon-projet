@@ -36,7 +36,7 @@ Quels jumeaux publient en 1991 « Dieu et la Science », entretiens avec le phil
 
 Les [[Frères Bogdanov]], [[Igor]] et [[Grichka]], sont des personnalités emblématiques de la télévision française, particulièrement connues pour leur émission de vulgarisation scientifique "[[Temps X]]", diffusée de [[1979]] à [[1987]]. 
 
-Ils possèdent une formation académique singulière : [[Igor]] a remporté un concours de thèse à l'[[Université de Bourgogne]] avec des travaux controversés en [[physique théorique]], bien que la validité scientifique de leurs recherches ait souvent été remise en question. 
+Ils possèdent une formation académique singulière : [[Igor]] a remporté un concours de thèse à l'[[Université de Bourgogne]] avec des travaux controversés en physique théorique, bien que la validité scientifique de leurs recherches ait souvent été remise en question. 
 
 Un fait étonnant est qu'ils détiennent le record de la paire de jumeaux les plus médiatisés en France, principalement grâce à leur transformation physique spectaculaire et à leur résurgence médiatique après les années [[2000]].
 

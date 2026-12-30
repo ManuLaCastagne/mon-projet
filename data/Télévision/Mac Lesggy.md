@@ -28,7 +28,7 @@ revue_claude: 2026-12-30
 
 ###### Questions
 
-Quel animateur de [[télévision]] français, connu pour sa coiffure singulière, présente l'émission [[E=M6]] depuis [[1991]] ? <!-- score: 8 -->
+Quel animateur de télévision français, connu pour sa coiffure singulière, présente l'émission [[E=M6]] depuis [[1991]] ? <!-- score: 8 -->
 
 Quel animateur, de son vrai nom Olivier Lesgourgues, est ingénieur agronome de formation ?
 

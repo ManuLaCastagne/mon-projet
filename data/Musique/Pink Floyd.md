@@ -36,7 +36,7 @@ Quel groupe de rock britannique a tourné, sans aucun public, un concert filmé 
 
 ###### Description
 
-Le groupe [[Pink Floyd]], fondé en 1965 à Londres, s'est imposé comme un pilier du [[rock psychédélique]] et du [[rock progressif]], captivant une audience mondiale avec des albums conceptuels et des performances inoubliables. 
+Le groupe [[Pink Floyd]], fondé en 1965 à Londres, s'est imposé comme un pilier du rock psychédélique et du rock progressif, captivant une audience mondiale avec des albums conceptuels et des performances inoubliables. 
 
 Avec des membres emblématiques tels que [[Roger Waters]], [[David Gilmour]], [[Richard Wright]], [[Nick Mason]] et [[Syd Barrett]] au tout début (qui était complètement déjanté !), le groupe a exploré des thèmes allant de la folie à la critique sociale, comme en témoigne leur célèbre album de 1973, [[Dark Side of the Moon]], qui a passé un record de 937 semaines dans le Billboard 200. 
 

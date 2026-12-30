@@ -37,7 +37,7 @@ Comment appelle-t-on un énoncé bref exprimant une vérité morale, genre illus
 
 ###### Description
 
-Le genre littéraire du [[maxime]] s'est popularisé en France au XVIIe siècle, atteignant son apogée grâce aux œuvres de [[François de La Rochefoucauld]], dont les "Réflexions ou Sentences et Maximes morales" parurent en 1665. 
+Le genre littéraire du maxime s'est popularisé en France au XVIIe siècle, atteignant son apogée grâce aux œuvres de [[François de La Rochefoucauld]], dont les "Réflexions ou Sentences et Maximes morales" parurent en 1665. 
 
 Une maxime se présente généralement sous la forme d'une phrase concise et mémorable, souvent empreinte de sagesse universelle. 
 

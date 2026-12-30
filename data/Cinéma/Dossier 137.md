@@ -28,7 +28,7 @@ actualite: 2025
 
 ###### Questions
 
-Dans quel film de Dominik Moll, sorti en 2025, [[Léa Drucker]] joue-t-elle une enquêtrice de l'IGPN pendant le mouvement des [[gilets jaunes]] ?
+Dans quel film de Dominik Moll, sorti en 2025, [[Léa Drucker]] joue-t-elle une enquêtrice de l'IGPN pendant le mouvement des gilets jaunes ?
 
 ###### Description
 

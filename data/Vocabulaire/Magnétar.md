@@ -21,7 +21,7 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel type particulier d'[[étoile à neutrons]] est connu pour son champ magnétique extrêmement intense ?
+Quel type particulier d'étoile à neutrons est connu pour son champ magnétique extrêmement intense ?
 
 ###### Description
 

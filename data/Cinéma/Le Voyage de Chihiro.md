@@ -37,7 +37,7 @@ revue_claude: 2026-12-14
 
 Quel film d'animation a remporté l'Oscar du meilleur film d'animation en 2003 ?
   
-Quel film a battu tous les records au [[box office]] japonais, surpassant le record précédemment établi par [[Titanic]], après sa sortie en 2001 ?  
+Quel film a battu tous les records au box office japonais, surpassant le record précédemment établi par [[Titanic]], après sa sortie en 2001 ?  
   
 Quel film de [[Hayao Miyazaki]] fut le premier film d'animation à obtenir l'[[Ours d'or]], à la Berlinale 2002 ?
 

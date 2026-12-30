@@ -43,4 +43,4 @@ Fondée en 985, la ville a gagné en renommée grâce à sa faculté de médecin
 
 Montpellier est également connue pour son climat ensoleillé avec plus de 300 jours de soleil par an, ce qui la classe parmi les villes les plus ensoleillées de France. 
 
-Fait étonnant : Montpellier abrite le plus grand [[aquarium]] de France en termes de biodiversité de [[Poissons|poissons]], le [[Planet Ocean Montpellier]], qui est un point d'attraction majeur depuis son ouverture en 2007.
+Fait étonnant : Montpellier abrite le plus grand aquarium de France en termes de biodiversité de [[Poissons|poissons]], le [[Planet Ocean Montpellier]], qui est un point d'attraction majeur depuis son ouverture en 2007.

@@ -34,7 +34,7 @@ revue_claude: 2026-12-18
 
 Sur quelle île se court chaque année depuis 1907 le Tourist Trophy, célèbre course de motos ?
 
-Quelle dépendance de la Couronne britannique dispose de sa propre monnaie, la [[livre mannoise]] ?
+Quelle dépendance de la Couronne britannique dispose de sa propre monnaie, la livre mannoise ?
 
 Sur quelle île siège le [[Tynwald]], qui serait le plus ancien parlement en fonctionnement continu au monde ?
 
@@ -46,4 +46,4 @@ Bien qu'elle ne fasse pas partie du [[Royaume-Uni]], elle est sous la souveraine
 
 [[Douglas]], la capitale de l'île, est connue pour être le point de départ de la célèbre course de motos [[Tourist Trophy]], un événement palpitant qui attire des participants et spectateurs du monde entier depuis sa première édition en 1907. 
 
-Fait étonnant et moins connu, l'île abrite un langage unique, le [[manx]], qui avait été déclaré éteint en 1974 mais qui connaît aujourd'hui une résurgence grâce aux efforts éducatifs locaux et à l'intérêt croissant pour le patrimoine linguistique.
+Fait étonnant et moins connu, l'île abrite un langage unique, le manx, qui avait été déclaré éteint en 1974 mais qui connaît aujourd'hui une résurgence grâce aux efforts éducatifs locaux et à l'intérêt croissant pour le patrimoine linguistique.

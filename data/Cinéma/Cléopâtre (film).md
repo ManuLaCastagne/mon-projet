@@ -39,6 +39,6 @@ Le film [[Cléopâtre]], réalisé par [[Joseph L. Mankiewicz]] et sorti en 1963
 
 Ce long métrage est également connu pour avoir détenu le record du film le plus cher de tous les temps lors de sa sortie, avec un budget colossal d'environ 44 millions de dollars, une somme qui équivaut à plus de 330 millions de dollars aujourd'hui en tenant compte de l'inflation. 
 
-La production de [[Cléopâtre]] fut marquée par des retards et des dépenses extravagantes, notamment à cause des costumes somptueux et des décors grandioses réalisés à [[Rome]] et en [[Géographie/Égypte]]. 
+La production de [[Cléopâtre]] fut marquée par des retards et des dépenses extravagantes, notamment à cause des costumes somptueux et des décors grandioses réalisés à [[Rome]] et en [[Égypte]]. 
 
 En dépit de ces défis, le film a remporté quatre [[Oscars]] et reste une référence en matière de superproductions hollywoodiennes, gravant son nom dans l'histoire du cinéma.

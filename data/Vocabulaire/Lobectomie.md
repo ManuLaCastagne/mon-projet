@@ -21,13 +21,13 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel est le procédé chirurgical consistant à retirer un lobe du poumon, souvent utilisé dans le traitement de maladies comme le [[cancer du poumon]] ?  
+Quel est le procédé chirurgical consistant à retirer un lobe du poumon, souvent utilisé dans le traitement de maladies comme le cancer du poumon ?  
   
 Quel est le terme médical désignant l'ablation d'un lobe du foie, bien que plus souvent associé à l'ablation d'un lobe pulmonaire ?  
   
 ###### Description
 
-La lobectomie est une intervention chirurgicale impliquant l'ablation d'un lobe d'un organe, principalement pratiquée sur le [[poumon]] ou le [[cerveau]]. 
+La lobectomie est une intervention chirurgicale impliquant l'ablation d'un lobe d'un organe, principalement pratiquée sur le poumon ou le cerveau. 
 
 Elle est souvent réalisée pour traiter des conditions médicales telles que les tumeurs, les infections sévères ou, dans le cas du cerveau, certaines formes d'épilepsie. 
 

@@ -41,7 +41,7 @@ Sur quelle commune d'[[Ille-et-Vilaine]] se trouve la pointe du Grouin ?
 
 ###### Description
 
-[[Cancale]], située dans le département de [[l'Ille-et-Vilaine]] en région [[Bretagne]], est renommée pour ses huîtres, notamment celles de la baie du [[Mont-Saint-Michel]] qui sont appréciées depuis le XIIIe siècle. 
+[[Cancale]], située dans le département de l'[[Ille-et-Vilaine]] en région [[Bretagne]], est renommée pour ses huîtres, notamment celles de la baie du [[Mont-Saint-Michel]] qui sont appréciées depuis le XIIIe siècle. 
 
 Ce petit port de charme attire aussi les touristes pour ses paysages côtiers spectaculaires, entre falaises et plages de sable fin. 
 

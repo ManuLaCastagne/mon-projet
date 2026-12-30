@@ -20,11 +20,11 @@ indice_6 :
 
 ###### Questions
 
-Quelle est l'élevage spécialisé de taureaux destinés aux courses de [[corrida]] ? 
+Quelle est l'élevage spécialisé de taureaux destinés aux courses de corrida ? 
 
-Quel terme espagnol désigne un élevage de taureaux utilisé dans les [[fiestas]] et les [[corridas]] ? 
+Quel terme espagnol désigne un élevage de taureaux utilisé dans les fiestas et les corridas ? 
 
-Comment appelle-t-on l'endroit où sont élevés les taureaux de [[lidia]], célèbres dans la [[tauromachie]] ?
+Comment appelle-t-on l'endroit où sont élevés les taureaux de lidia, célèbres dans la [[tauromachie]] ?
 
 ###### Description
 

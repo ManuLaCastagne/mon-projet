@@ -26,7 +26,7 @@ revue_claude: 2026-12-02
 
 ###### Questions
 
-Quel personnage de la [[mythologie grecque]] a été transformé en [[laurier]] pour échapper aux avances de [[Apollon]] ?
+Quel personnage de la [[mythologie grecque]] a été transformé en laurier pour échapper aux avances de [[Apollon]] ?
 
 Quelle nymphe, poursuivie par [[Apollon]], fut changée en laurier par son père ?
 

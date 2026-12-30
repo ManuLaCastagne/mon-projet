@@ -20,11 +20,11 @@ indice_6:
 
 ###### Questions
 
-Quelle substance dérivée de [[l'opium]] était couramment utilisée comme analgésique au [[19e siècle]]?  
+Quelle substance dérivée de l'opium était couramment utilisée comme analgésique au [[19e siècle]]?  
 
 Quel remède controversé était pris en solution alcoolique par des écrivains tels que [[Charles Baudelaire]] et [[Thomas de Quincey]]?  
 
-Quel médicament était souvent prescrit par les médecins [[victoriens]] pour traiter diverses douleurs et maladies avant de devenir réglementé en raison de sa toxicité?
+Quel médicament était souvent prescrit par les médecins victoriens pour traiter diverses douleurs et maladies avant de devenir réglementé en raison de sa toxicité?
 
 ###### Description
 

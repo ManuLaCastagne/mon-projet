@@ -33,7 +33,7 @@ revue_claude: 2026-12-10
 
 Dans quelle toile peinte en 1562-1563 pour les bénédictins de Venise, [[Véronèse]] s'est-il représenté jouant de la viole ?
 
-Quel tableau monumental peint en 1563 par [[Véronèse]] représente le [[miracle biblique]] où [[Jésus]] transforme l'eau en vin lors d'un mariage en [[Galilée]] ? <!-- score: 3 -->
+Quel tableau monumental peint en 1563 par [[Véronèse]] représente le miracle biblique où [[Jésus]] transforme l'eau en vin lors d'un mariage en [[Galilée]] ? <!-- score: 3 -->
 
 Quel tableau de [[Véronèse]], de 6,77 m sur 9,94 m, est cédé à la France en 1797 par le traité de Campo-Formio ?
 

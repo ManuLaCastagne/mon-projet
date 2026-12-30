@@ -27,7 +27,7 @@ culture_g_justification: "Épisode majeur de l'histoire de France, directement r
 
 ###### Questions
 
-Quel conflit majeur a opposé les [[catholiques]] et les [[protestants]] en France entre [[1562]] et [[1598]] ?
+Quel conflit majeur a opposé les catholiques et les protestants en France entre [[1562]] et [[1598]] ?
 
 Quel événement historique est marqué par le massacre de la [[Saint-Barthélemy]] en [[1572]] ?
 
@@ -35,7 +35,7 @@ Quel contexte historique a conduit à la signature de l'[[édit de Nantes]] en [
 
 ###### Description
 
-Les [[Guerres de Religion]] en France ont opposé les [[catholiques]] aux [[protestants]] (ou [[huguenots]]) entre [[1562]] et [[1598]]. 
+Les [[Guerres de Religion]] en France ont opposé les catholiques aux protestants (ou huguenots) entre [[1562]] et [[1598]]. 
 
 L'un des événements les plus marquants fut le [[massacre de la Saint-Barthélemy]] en [[1572]], où des milliers de protestants furent tués dans [[Paris]] et en province. 
 

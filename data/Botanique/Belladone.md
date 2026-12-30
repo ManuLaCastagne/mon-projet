@@ -26,6 +26,6 @@ culture_g_justification: "Plante toxique célèbre, liée à la médecine, à l�
 
 ###### Description
 
-La [[Belladone]], connue scientifiquement sous le nom de ''[[Atropa belladonna]]'', appartient à la famille botanique des [[Botanique/Solanacées]]. Originaire d'[[Eurasie]], cette plante se distingue par ses baies noires brillantes et ses fleurs en clochettes violettes, et était autrefois utilisée par les femmes italiennes comme collyre pour dilater les pupilles, d'où son nom signifiant "belle dame". 
+La [[Belladone]], connue scientifiquement sous le nom de ''[[Atropa belladonna]]'', appartient à la famille botanique des [[Solanacées]]. Originaire d'[[Eurasie]], cette plante se distingue par ses baies noires brillantes et ses fleurs en clochettes violettes, et était autrefois utilisée par les femmes italiennes comme collyre pour dilater les pupilles, d'où son nom signifiant "belle dame". 
 
 Aussi appelée "Morelle furieuse" ou "Cerise du diable", la Belladone fleurit de juin à août et symbolise la prudence et le danger dans le langage des fleurs.

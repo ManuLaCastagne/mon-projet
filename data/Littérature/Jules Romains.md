@@ -43,7 +43,7 @@ Quel auteur a écrit la pièce de théâtre "[[Knock ou le Triomphe de la médec
 
 ###### Description
 
-[[Jules Romains]], de son vrai nom [[Louis Henri Jean Farigoule]], est un écrivain français né le 26 août 1885 à [[Saint-Julien-Chapteuil]] et connu pour être l’un des fondateurs de l'[[unanimisme]], un mouvement littéraire qui tente de souligner l'âme collective des groupes humains. 
+[[Jules Romains]], de son vrai nom [[Louis Henri Jean Farigoule]], est un écrivain français né le 26 août 1885 à [[Saint-Julien-Chapteuil]] et connu pour être l’un des fondateurs de l'unanimisme, un mouvement littéraire qui tente de souligner l'âme collective des groupes humains. 
 
 Il est l'auteur de l'immense fresque romanesque intitulée "[[Les Hommes de bonne volonté]]", qui comprend 27 volumes publiés entre 1932 et 1946, ce qui constitue l'une des œuvres les plus longues de la littérature française. 
 

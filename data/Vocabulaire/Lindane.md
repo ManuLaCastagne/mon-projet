@@ -20,9 +20,9 @@ indice_6 :
 
 ###### Questions
 
-Quel insecticide aujourd'hui interdit dans de nombreux pays était utilisé dans certains traitements contre les [[poux]] et la [[gale]] ?
+Quel insecticide aujourd'hui interdit dans de nombreux pays était utilisé dans certains traitements contre les poux et la gale ?
 
-Quel pesticide et médicament a été classé par la [[Convention de Stockholm]] dans les [[polluants organiques persistants]] ?
+Quel pesticide et médicament a été classé par la [[Convention de Stockholm]] dans les polluants organiques persistants ?
 
 ###### Description
 

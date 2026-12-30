@@ -30,7 +30,7 @@ revue_claude: 2026-12-12
 
 Lors de quels [[Jeux Olympiques|Jeux olympiques]] la flamme entre-t-elle dans le stade après un relais de plus de 3 000 athlètes ?
 
-Lors de quelles [[Olympiades]] [[Jesse Owens]] a-t-il remporté quatre médailles d'or en athlétisme, défiant ainsi les idéaux de supériorité raciale de [[l'Allemagne nazie]] ?
+Lors de quelles [[Olympiades]] [[Jesse Owens]] a-t-il remporté quatre médailles d'or en athlétisme, défiant ainsi les idéaux de supériorité raciale de l'[[Allemagne nazie]] ?
 
 Lors de quels [[Jeux Olympiques|Jeux olympiques]] le basket-ball, le canoë-kayak et le handball à onze font-ils leur entrée au programme ?
 
