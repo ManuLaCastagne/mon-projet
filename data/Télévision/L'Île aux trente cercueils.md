@@ -9,19 +9,20 @@ fin: 2022
 indice_1 : 
   - mini-série française
 indice_2 : 
-  - adaptée d'un roman de Maurice Leblanc
-indice_3 : 
-  - diffusée en 1979
-indice_4 : 
-  - protagoniste nommé Véronique
-indice_5 : 
-  - située sur une île mystérieuse
-indice_6 : 
   - genre thriller et suspense
+indice_3 : 
+  - protagoniste nommé Véronique
+indice_4 : 
+  - diffusée en 1979
+indice_5 : 
+  - adaptée d'un roman de Maurice Leblanc
+indice_6 : 
+  - située sur une île mystérieuse
 questions:
  - En 1979, quelle série avec Claude Jade, librement adaptée d'une oeuvre de Maurice Leblanc, se déroule sur une île bretonne?
 culture_g_score: 60
 culture_g_justification: "Adaptation télévisée identifiable d'un roman de Maurice Leblanc, offrant des liens avec la littérature et les feuilletons français."
+revue_claude: 2026-12-30
 ---
 ![Image de L'Île aux trente cercueils](https://upload.wikimedia.org/wikipedia/commons/b/bc/Leblanc_-_L%E2%80%99%C3%8Ele_aux_trente_cercueils_Image1.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Adaptation télévisée identifiable d'un roman de Mau
 
 Dans quel feuilleton télévisé de 1979 l'actrice [[Claude Jade]] tient-elle le rôle principal de [[Véronique d'Hergemont]] ? <!-- score: 4 -->
 
-Quelle adaptation d'un roman de [[Maurice Leblanc]] a été diffusée en quatre épisodes à la télévision française en 1979 ?
+Quel feuilleton d'[[Antenne 2]] en six épisodes, diffusé à l'automne 1979, retire [[Arsène Lupin]] de l'intrigue du roman qu'il adapte ?
 
-Quel feuilleton des années 1970, reprenant une œuvre de [[Maurice Leblanc]], est centré sur une mystérieuse île mystérieuse et a été réalisé par [[Marcel Cravenne]] ? <!-- score: 3 -->
+Quel feuilleton réalisé par [[Marcel Cravenne]] et adapté par Robert Scipion se déroule sur l'île bretonne de Sarek ?
 
 ###### Description
 

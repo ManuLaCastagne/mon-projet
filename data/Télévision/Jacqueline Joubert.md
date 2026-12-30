@@ -7,19 +7,19 @@ tags:
 debut: 1921
 fin: 2005
 indice_1 : 
-  - première femme speakerine à la télévision française
+  - "Présente l'Eurovision depuis Cannes"
 indice_2 : 
-  - "Découvre Dorothée pour Récré A2"
+  - travaille à l'ORTF
 indice_2_archive_cm102:
   - "animatrice de l'émission jeunesse Le Club Dorothée"
 indice_3 : 
   - une des premières femmes productrices de télévision
 indice_4 : 
-  - travaille à l'ORTF
+  - première femme speakerine à la télévision française
 indice_5 : 
-  - mère de l'animateur Antoine de Caunes
+  - "Découvre Dorothée pour Récré A2"
 indice_6 : 
-  - "Présente l'Eurovision depuis Cannes"
+  - mère de l'animateur Antoine de Caunes
 indice_6_archive_cm102:
   - "a reçu le 7 d'or pour la meilleure productrice de l'année en 1986"
 questions:
@@ -32,13 +32,13 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Pionnière de la télévision française, elle peut être citée dans quelques questions historiques sur l'audiovisuel, sans être une figure majeure du grand public."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-30
 ---
 ![Image de Jacqueline Joubert](https://upload.wikimedia.org/wikipedia/commons/b/b7/JacquelineJoubert-1954-Harcourt.png)
 
 ###### Questions
 
-Quelle pionnière de la télévision française a été la première speakerine en 1949 ?
+Quelle speakerine de la RTF, engagée en mai 1949, a présenté depuis [[Cannes]] le [[Concours Eurovision de la chanson]] en 1959 et 1961 ?
 
 ###### Description
 

@@ -7,17 +7,17 @@ tags:
 debut: 1928
 fin: 2010
 indice_1:
-  - Belle et Sébastien
-indice_2:
-  - scénariste
-indice_3:
-  - réalisatrice
-indice_4:
-  - série télévisée
-indice_5:
   - années 1960
-indice_6:
+indice_2:
+  - série télévisée
+indice_3:
+  - scénariste
+indice_4:
+  - réalisatrice
+indice_5:
   - écrivain pour enfants
+indice_6:
+  - Belle et Sébastien
 nationalite:
   - "France"
 metier:
@@ -26,6 +26,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Créatrice de Belle et Sébastien et de Poly, importante pour la télévision jeunesse française, mais moins connue que ses œuvres."
+revue_claude: 2026-12-30
 ---
 ![Image de Cécile Aubry](https://upload.wikimedia.org/wikipedia/commons/3/34/C%C3%A9cile_Aubry_%281969%29.jpg)
 
@@ -33,9 +34,9 @@ culture_g_justification: "Créatrice de Belle et Sébastien et de Poly, importan
 
 Qui a créé et scénarisé la série télévisée française [[Belle et Sébastien]], diffusée pour la première fois en [[1965]] ?
 
-Quelle actrice devenue écrivaine a également signé la réalisation et l'adaptation de la série pour enfants [[Poly]], diffusée en [[1961]] ?
+Quelle actrice a écrit et réalisé en 1961 le feuilleton « [[Poly]] », dont son fils [[Mehdi El Glaoui]] tenait le rôle principal ?
 
-Quel auteur et réalisateur a été à l'origine de l'adaptation télévisée du roman se déroulant dans les [[Alpes]] françaises dans les années [[1960]] ?
+Quelle actrice, découverte par [[Henri-Georges Clouzot]], tient le rôle-titre de son film « [[Manon (film, 1949)|Manon]] » en 1949 ?
 
 ###### Description
 

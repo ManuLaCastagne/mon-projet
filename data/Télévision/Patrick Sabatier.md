@@ -25,15 +25,14 @@ metier:
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Animateur populaire des jeux et divertissements des années 1980, régulièrement cité mais moins central que les grandes figures télévisuelles."
+revue_claude: 2026-12-30
 ---
-
-
 
 ![Image de Patrick Sabatier](https://upload.wikimedia.org/wikipedia/commons/d/db/Villeneuve_d%27Ascq_Eglise_St_S%C3%A9bastien_dalle_fun%C3%A9raire_du_gouverneur_de_Lille_Jean_de_Robl%C3%A8s.jpg)
 
 ###### Questions
 
-Qui a effectué un retour médiatique notable en [[2009]] sur [[France 2]] avec l'émission de divertissement "Mot de passe", après une absence de près de vingt ans à la télévision française ? <!-- score: 9 -->
+Quel animateur, écarté de [[TF1]] en 1992, a présenté de 2009 à 2016 le jeu « [[Mot de passe]] » sur [[France 2]] ?
 ###### Description
 
 [[Patrick Sabatier]] est un célèbre animateur et producteur de télévision français, né en [[1951]]. 

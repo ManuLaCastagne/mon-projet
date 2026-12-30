@@ -24,12 +24,13 @@ pays:
 identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Émission populaire associée à Stéphane Plaza et à la rénovation immobilière, mais offrant un nombre d'angles culturels limité."
+revue_claude: 2026-12-30
 ---
 ![Image de Maison à vendre](https://upload.wikimedia.org/wikipedia/commons/b/b1/Maison_%C3%A0_louer%2C_Cheval_et_Ch%C3%A8vre_%C3%A0_vendre%3B_and_Int%C3%A9rieur_d%E2%80%99un_habitation_de_Cigannos.jpg)
 
 ###### Questions
 
-Quel show de télévision met en scène [[Sophie Ferjani]] et [[Emmanuelle Rivassoux]] pour optimiser la présentation d'un bien immobilier ?
+Dans quelle émission de [[M6]] présentée par [[Stéphane Plaza]], les décoratrices [[Sophie Ferjani]] et [[Emmanuelle Rivassoux]] aident-elles des propriétaires à céder leur bien ?
 ###### Description
 
 [[Maison à vendre]] est une émission de télévision française animée par [[Stéphane Plaza]] depuis 2007, diffusée sur [[M6]]. 

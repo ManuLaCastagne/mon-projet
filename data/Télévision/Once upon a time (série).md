@@ -8,12 +8,13 @@ date: 2011-01-01
 annee: 2011
 culture_g_score: 56
 culture_g_justification: "Série américaine populaire, identifiable par Storybrooke et les contes de fées, mais moins incontournable que les grandes séries internationales."
+revue_claude: 2026-12-30
 ---
 ![Image de Once upon a time](https://upload.wikimedia.org/wikipedia/commons/7/72/Once_upon_a_time_2022-Zeche_Zollern-WUS09752.jpg)
 
 ###### Questions 
 
-Dans quelle série télévisée, diffusée en France dès 2012, les habitants de la ville de [[Storybrooke]] sont-ils envoûtés par le sort d'une méchante reine?
+Dans quelle série diffusée sur [[M6]] dès décembre 2012, les habitants de [[Storybrooke]] ont-ils perdu la mémoire à cause de la malédiction de la Méchante Reine ?
 
 ###### Description
 

@@ -21,12 +21,13 @@ indice_6 :
   - accents chantants
 culture_g_score: 40
 culture_g_justification: "Émission de téléréalité très identifiée dans la télévision française récente, mais d'importance culturelle et de portée limitées."
+revue_claude: 2026-12-30
 ---
 ![Image de Les Marseillais](https://upload.wikimedia.org/wikipedia/commons/b/b0/19270612_L%C3%A9on_Daudet_dans_Le_Petit_Marseillais.png)
 
 ###### Questions
 
-Quel groupe de participants de télé-réalité a forgé de nombreuses célébrités françaises telles que [[Jessica Thivenin]] et [[Julien Tanti]], souvent perçus comme des icônes de la ville phocéenne ?
+Quelle téléréalité de [[W9]], née du succès des « [[Les Ch'tis|Ch'tis]] », a débuté en 2012 par une saison à [[Miami]] ?
 ###### Description
 
 [[Les Marseillais]] est une émission de télé-réalité française lancée en 2012 sur la chaîne [[W9]], qui suit les aventures de jeunes gens originaires de [[Marseille]] évoluant dans des lieux exotiques à travers le monde. 

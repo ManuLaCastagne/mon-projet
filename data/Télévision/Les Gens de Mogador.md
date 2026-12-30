@@ -25,16 +25,17 @@ pays:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Feuilleton historique français reconnu par une génération de téléspectateurs, mais aujourd’hui peu fréquent dans les quiz."
+revue_claude: 2026-12-30
 ---
 ![Image de Les Gens de Mogador](https://upload.wikimedia.org/wikipedia/commons/8/8f/Reine_Mazoyer_1970_pendant_le_tournage_%27%27_les_gens_de_Mogador.jpg)
 
 ###### Questions
 
-Quel feuilleton télévisé français diffusé pour la première fois en [[1972]] raconte l'histoire d'une famille de provençaux sur plusieurs générations ?
+Quel feuilleton de [[Robert Mazoyer]], diffusé à partir de décembre 1972, suit la famille Vernet du Second Empire à la [[Seconde Guerre mondiale]] ?
 
 Dans quelle série télévisée française de l'époque, inspirée des romans de [[Élisabeth Barbier]], une partie du tournage a eu lieu dans les paysages authentiques du Luberon ?
 
-Quel programme télévisuel a eu un tel succès lors de sa diffusion en [[1990]] sur [[Antenne 2]], après sa première diffusion, au point de justifier une nouvelle rediffusion des épisodes dans les années 1990 ?
+Quel feuilleton avec [[Marie-José Nat]] et [[Jean-Claude Drouot]] a été redécoupé en six épisodes par [[France 2]] pour sa rediffusion restaurée de 1995 ?
 
 ###### Description
 

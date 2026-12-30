@@ -28,13 +28,13 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Programme de téléréalité bien identifié du paysage audiovisuel français, mais offrant peu d'angles de culture générale indépendants."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-30
 ---
 ![Image de Mariés au premier regard](https://upload.wikimedia.org/wikipedia/commons/a/a1/Married_at_First_sight%2C_Jules_Robinson%2C_Cam_Chant_%2846881824094%29.jpg)
 
 ###### Questions
 
-Quel programme de téléréalité diffusé pour la première fois en 2016 sur [[M6]] met en scène des couples formés scientifiquement avant de se rencontrer pour la première fois le jour de leur mariage ?
+Quelle téléréalité de [[M6]], adaptée d'un format danois et lancée en 2016, a célébré ses unions à [[Grans]] puis à [[Gibraltar]] ?
 ###### Description
 
 « Mariés au premier regard » est une émission de télévision française diffusée pour la première fois en 2016 sur [[M6]], adaptée du format danois « Gift Ved Første Blik ». 

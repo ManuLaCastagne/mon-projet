@@ -27,13 +27,14 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "YouTubeuse française populaire auprès d'un public récent, mais encore peu représentée dans les quiz généralistes traditionnels."
+revue_claude: 2026-12-30
 ---
 ![Image de Natoo](https://upload.wikimedia.org/wikipedia/commons/6/65/Natoo_avantpremiere_grandrex.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/ad/Natto_mixed.jpg -->
 
 ###### Questions
 
-Quel membre du [[Studio Bagel]] a prêté sa voix à une personnage dans le film [[Sausage Party]] en 2016 ?
+Quelle vidéaste du [[Studio Bagel]] a publié en 2015 « Icônne », faux magazine féminin humoristique ?
 ###### Description
 
 [[Natoo]], de son vrai nom [[Nathalie Odzierejko]], est une vidéaste française née en 1985 à [[Paris]]. 
