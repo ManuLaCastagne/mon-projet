@@ -31,7 +31,7 @@ culture_g_score: 68
 culture_g_justification: "Film emblématique de David Lynch, souvent cité pour son atmosphère et ses acteurs, mais restant relativement spécialisé dans les quiz généralistes."
 revue_claude: 2026-12-15
 ---
-![Image de Blue Velvet](https://upload.wikimedia.org/wikipedia/commons/5/5b/Blue_Velvet_Logo.svg)
+![[Pasted image 20261230101921.png]]
 
 ###### Questions
 
@@ -45,6 +45,6 @@ Dans quel film Frank, joué par [[Dennis Hopper]], aspire-t-il du gaz dans un ma
 
 [[Blue Velvet]] est un film réalisé par [[David Lynch]], sorti en 1986, qui explore les recoins sombres de la banlieue américaine en mêlant mystère et perversion. Le rôle principal de [[Jeffrey Beaumont]] est incarné par l'acteur [[Kyle MacLachlan]], qui se retrouve entraîné dans un monde inquiétant après avoir découvert une oreille humaine dans un champ.
 
-L'iconique personnage de [[Dorothy Vallens]], interprété par [[Isabella Rossellini]], chante la chanson éponyme "Blue Velvet", laquelle joue un rôle central dans le film en renforçant son atmosphère à la fois suave et inquiétante.
+L'iconique personnage de [[Dorothy Vallens]], interprété par [[Isabella Rossellini]], chante la chanson éponyme "[[Blue Velvet (musique)]]".
 
-La performance mémorable de [[Dennis Hopper]] en tant que vilain [[Frank Booth]] lui a valu des éloges pour son interprétation intense et dérangeante, faisant de son personnage l'un des plus emblématiques de l’histoire du cinéma néo-noir.
+La performance de [[Dennis Hopper]] en tant que vilain [[Frank Booth]] lui a valu des éloges pour son interprétation intense et dérangeante, classique du cinéma néo-noir.
