@@ -27,6 +27,7 @@ def test_retires_ou_corriges():
     assert p("Vit en [[Géographie/Californie]] et [[Sport/Californie|en Californie]].") == "Vit en [[Californie]] et [[Californie|en Californie]]."
     assert p("Né en [[la France]], l'[[l'Italie]].") == "Né en la [[France]], l'l'[[Italie]]."
     assert p("Le [[18 juin 1940]] et en [[mai 1968]].") == "Le 18 juin [[1940]] et en mai [[1968]]."
+    assert p("De [[la Renaissance]].") == "De la [[Renaissance]]."
     assert p("En [[été 2004]], la [[guerre de 1812]].") == "En été [[2004]], la guerre de [[1812]]."
 
 

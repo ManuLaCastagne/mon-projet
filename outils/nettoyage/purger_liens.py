@@ -72,7 +72,7 @@ def decision(cible: str, connus: set[str]) -> tuple[str, str] | None:
         return None
     if DATE.match(c):
         return "date", c
-    if PERIODE.match(c):  # période en toutes lettres (« années folles », « l'entre-deux-guerres ») : gardée
+    if c == c.lower() and PERIODE.match(c):  # période en toutes lettres (« années folles », « l'entre-deux-guerres ») : gardée
         return None
     if re.match(r"^\d", c) and NOMBRE.match(c):
         return "nombre", ""
