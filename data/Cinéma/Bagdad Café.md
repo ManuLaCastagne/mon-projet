@@ -29,11 +29,11 @@ culture_g_score: 52
 culture_g_justification: "Film culte mais relativement spécialisé, principalement exploitable via Percy Adlon, Calling You et son cadre désertique."
 revue_claude: 2026-12-16
 ---
-![Image de Bagdad Café](https://upload.wikimedia.org/wikipedia/commons/f/f0/Newberry_Springs_Bagdad_Cafe%3B_Avril_2012.jpg)
+![[Pasted image 20261230103709.png]]
 
 ###### Questions
 
-Quel film de 1987 se déroule dans un motel poussiéreux du désert des Mojaves, en Californie ?
+Quel film de 1987 se déroule dans un motel poussiéreux du désert des Mojaves, en [[Californie]] ?
 
 Quel film de [[Percy Adlon]] a pour chanson phare ''[[Calling You]]'', interprétée par [[Jevetta Steele]] et nommée à l'[[Oscar de la meilleure chanson originale]] en 1989 ?
 
@@ -45,4 +45,4 @@ Dans quel film Jasmine, touriste bavaroise, se lie-t-elle d'amitié avec Brenda,
 
 La bande originale du film, avec la chanson emblématique "[[Calling You]]" interprétée par [[Jevetta Steele]], a été nominée pour l'Oscar de la meilleure chanson en 1989. 
 
-Le film, qui explore les thèmes de l'amitié et de la découverte personnelle, a généré un engouement important au point de donner naissance à une série télévisée éponyme diffusée entre 1990 et 1991.
+Le film a donné naissance à une série télévisée éponyme diffusée entre 1990 et 1991.

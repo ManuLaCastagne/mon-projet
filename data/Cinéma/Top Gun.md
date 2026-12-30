@@ -39,6 +39,8 @@ Quel film a vu [[Tom Cruise]] incarner le personnage emblématique de [[Maverick
 
 Quel film de 1986 a valu à Giorgio Moroder et Tom Whitlock l'Oscar de la meilleure chanson originale pour « [[Take My Breath Away]] » ?
 
+Dans quel film de Tony Scott [[Kelly McGillis]] accompagne-t-elle le héros principal ?
+
 ###### Description
 
 [[Top Gun]] est un film culte d'action américain réalisé par [[Tony Scott]] et sorti en 1986. 
@@ -47,4 +49,4 @@ Le film met en vedette [[Tom Cruise]] dans le rôle de [[Pete "Maverick" Mitchel
 
 La bande originale, notamment la chanson "[[Take My Breath Away]]" interprétée par le groupe [[Berlin]], a remporté un Oscar et un [[Golden Globe]] en 1987 pour la meilleure chanson originale. 
 
-Le succès de [[Top Gun]] a été tel qu'il a engendré une suite, [[Top Gun: Maverick]], sortie en 2022.
+Le film a engendré une suite, [[Top Gun: Maverick]], sortie en 2022.

@@ -31,7 +31,7 @@ culture_g_score: 80
 culture_g_justification: "Film emblématique d’Oliver Stone, exploitable par la finance, Gordon Gekko, Michael Douglas, Wall Street et la critique du capitalisme."
 revue_claude: 2026-12-15
 ---
-![Image de Wall Street](https://upload.wikimedia.org/wikipedia/commons/d/db/New_York_City_%28New_York%2C_USA%29%2C_Wall_Street_--_2012_--_6614.jpg)
+![[Pasted image 20261230104028.png]]
 
 ###### Questions
 
@@ -43,6 +43,10 @@ Dans quel film de 1987 [[Charlie Sheen]] incarne-t-il Bud Fox, jeune courtier at
 
 ###### Description
 
-Le film [[Wall Street]], réalisé par [[Oliver Stone]], est sorti en 1987 et explore l'univers impitoyable de la finance américaine. L'intrigue suit [[Bud Fox]], un jeune courtier ambitieux interprété par [[Charlie Sheen]], qui tombe sous l'influence du magnat de la finance [[Gordon Gekko]], joué par [[Michael Douglas]], lequel a remporté l'[[Oscar du meilleur acteur]] pour ce rôle en 1988.
+Le film [[Wall Street]], réalisé par [[Oliver Stone]], est sorti en 1987 et explore l'univers impitoyable de la finance américaine. 
 
-Deux ans plus tard, en 1989, la phrase emblématique « Greed is good » de Gordon Gekko a marqué les esprits et reflète à elle seule la philosophie controversée du personnage. Le film a également engendré une suite, [[Wall Street: Money Never Sleeps]], réalisée également par [[Oliver Stone]] et sortie en 2010, reprenant les enjeux éthiques et économiques du milieu de la bourse moderne.
+L'intrigue suit [[Bud Fox]], un jeune courtier ambitieux interprété par [[Charlie Sheen]], qui tombe sous l'influence du magnat de la finance [[Gordon Gekko]], joué par [[Michael Douglas]], lequel a remporté l'[[Oscar du meilleur acteur]] pour ce rôle en 1988.
+
+Deux ans plus tard, en 1989, la phrase emblématique « Greed is good » de Gordon Gekko a marqué les esprits et reflète à elle seule la philosophie controversée du personnage.
+
+Le film a également engendré une suite, [[Wall Street: Money Never Sleeps]], réalisée également par [[Oliver Stone]] et sortie en 2010.

@@ -29,7 +29,7 @@ culture_g_score: 76
 culture_g_justification: "Comédie populaire portée par Tom Hanks, avec des angles sur l'enfance, Broadway, Zoltar et le cinéma américain."
 revue_claude: 2026-12-27
 ---
-![Image de Big](https://upload.wikimedia.org/wikipedia/commons/9/9a/Big_Mac_hamburger.jpg)
+![[Pasted image 20261230104151.png]]
 
 ###### Questions
 
@@ -41,4 +41,4 @@ Dans quel film de 1988 une machine de fête foraine nommée Zoltar transforme-t-
 
 ###### Description
 
-Le film [[Avatar]], réalisé par [[James Cameron]], est sorti en 2009 et a révolutionné le cinéma par son utilisation pionnière de la technologie 3D. Grâce à son succès phénoménal, [[Avatar]] a battu les records de box-office détenus précédemment par [[Titanic]], un autre film acclamé de Cameron datant de 1997. L'histoire se déroule sur la planète fictive [[Pandora]] et explore des thèmes profonds tels que l'impact de l'humanité sur l'environnement. En 2022, une suite très attendue, [[Avatar: The Way of Water]], a poursuivi cette saga visuellement captivante.
+Big (littéralement « Grand »), ou Petit bonhomme au Québec, est un film américain réalisé par [[Penny Marshall]], sorti en 1988 avec [[Tom Hanks]] et [[Elizabeth Perkins]].

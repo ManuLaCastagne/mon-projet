@@ -25,7 +25,7 @@ culture_g_score: 93
 culture_g_justification: "Film culte extrêmement populaire, avec chansons, répliques, chorégraphies, acteurs et scènes immédiatement reconnaissables."
 revue_claude: 2026-12-14
 ---
-![Image de Dirty Dancing](https://upload.wikimedia.org/wikipedia/commons/c/cc/Logo_Dirty_Dancing.svg)
+![[Pasted image 20261230103828.png]]
 
 ###### Questions
 
@@ -39,8 +39,4 @@ Quel film, avec [[Patrick Swayze]] et [[Jennifer Grey]], raconte l'amour estival
 
 [[Dirty Dancing]] est un film culte sorti en [[1987]], réalisé par [[Emile Ardolino]], qui a joué un rôle majeur dans la carrière de [[Patrick Swayze]] et [[Jennifer Grey]]. 
 
-L'histoire se déroule en [[1963]] et suit [[Frances "Baby" Houseman]], le personnage de Grey, lors de vacances en famille dans un resort où elle rencontre le séduisant professeur de danse [[Johnny Castle]], interprété par Swayze. 
-
-Un fait étonnant peu connu est que le film a été tourné principalement dans un mois d'automne dans l'État de [[Virginie]], alors même que l'histoire se déroule en été, ce qui a nécessité des ajustements créatifs pour les scènes extérieures. 
-
-Initialement conçu avec un budget modeste de 6 millions de dollars, "Dirty Dancing" a surpris l'industrie cinématographique en générant plus de 214 millions de dollars à l'échelle mondiale, transformant ainsi le film en un véritable phénomène culturel.
+L'histoire se déroule en [[1963]] et suit [[Frances "Baby" Houseman]], le personnage de Grey, lors de vacances en famille dans un resort où elle rencontre le séduisant professeur de danse [[Johnny Castle]], interprété par Swayze.

@@ -29,7 +29,7 @@ culture_g_score: 76
 culture_g_justification: "Film culte du cinéma français, riche en liens avec Luc Besson, l'apnée, la musique, les acteurs et les lieux de tournage."
 revue_claude: 2026-12-15
 ---
-![Image de Le Grand Bleu](https://upload.wikimedia.org/wikipedia/commons/7/7f/Le_Grand_Bleu_Juneau.jpg)
+![[Pasted image 20261230104340.png]]
 
 ###### Questions
 
@@ -43,8 +43,4 @@ Quel film reçoit un accueil assez glacial de la presse à l'ouverture du [[Fest
 
 [[Le Grand Bleu]] est un film réalisé par [[Luc Besson]], sorti en 1988, qui explore la rivalité entre deux apnéistes interprétés par [[Jean-Marc Barr]] et [[Jean Reno]]. 
 
-Bien que largement critiqué à sa sortie en France, le film a connu un immense succès populaire, devenant l'un des films les plus marquants du cinéma français des années 1980 et atteignant plus de 9 millions d'entrées. 
-
-Une anecdote étonnante est que la version non censurée du film dure environ dix-sept minutes de plus que la version commercialisée initialement, ce qui en fait un film particulièrement long pour son époque. 
-
-[[Le Grand Bleu]] a également marqué les esprits avec la musique envoûtante composée par [[Éric Serra]], qui a contribué au succès international du film.
+[[Le Grand Bleu]] a également marqué les esprits avec la musique envoûtante composée par [[Éric Serra]].

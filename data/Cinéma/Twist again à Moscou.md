@@ -29,11 +29,8 @@ culture_g_score: 40
 culture_g_justification: "Cette comédie française de Jean-Marie Poiré est identifiable par son casting et son contexte, mais reste nettement secondaire face à ses films les plus célèbres."
 revue_claude: 2026-12-17
 ---
-![Image de Twist again à Moscou](https://upload.wikimedia.org/wikipedia/commons/7/7c/The_costume_of_the_Russian_Empire%2C_illustrated_by_engravings_..._%28IA_b30454219%29.pdf)
-
+![[Pasted image 20261230103512.png]]
 ###### Questions
-
-Quelle comédie de 1986 totalise 1 361 683 entrées, un score insuffisant pour être rentable vu son coût faramineux ?
 
 Dans quel film [[Philippe Noiret]] joue-t-il Igor Tataïev, à qui Iouri fait appel pour fuir le KGB ?
 
@@ -41,4 +38,6 @@ Dans quel film de [[Jean-Marie Poiré]] le Stari dvor de [[Belgrade]] sert-il de
 
 ###### Description
 
-[[Twist again à Moscou]] est une comédie française réalisée par [[Jean-Marie Poiré]] et sortie en 1986. Le film met en scène [[Philippe Noiret]] et [[Christian Clavier]], deux acteurs emblématiques de l'époque, dans une intrigue mêlant espionnage et humour sur fond de guerre froide à [[Moscou]]. La musique du film, qui joue un rôle important pour l'ambiance, a été composée par [[Eric Lévi]]. En 1986, année de sa sortie, "Twist again à Moscou" a contribué au succès de [[Jean-Marie Poiré]], déjà connu pour son style comique et ses collaborations avec [[Christian Clavier]].
+[[Twist again à Moscou]] est une comédie française réalisée par [[Jean-Marie Poiré]] et sortie en 1986. 
+
+Le film met en scène [[Philippe Noiret]] et [[Christian Clavier]] dans une intrigue mêlant espionnage et humour sur fond de guerre froide à [[Moscou]]. 
