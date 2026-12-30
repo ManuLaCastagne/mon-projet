@@ -9,6 +9,8 @@ seuls les crochets le sont :
      [[570 millions de dollars]] → 570 millions de dollars. Gardés : [[1993]], [[79 après J.-C.]], [[1939-1945]],
      [[XIXe siècle]], [[années 1960]], et les titres qui commencent par un chiffre ([[12 Years a Slave]], [[7 d'Or]]).
   3 bis. Date complète : [[18 juin 1940]] → 18 juin [[1940]] (l'année reste liée, pour les futures fiches d'années).
+  4 bis. Période en toutes lettres gardée ([[années folles]], [[l'entre-deux-guerres]], [[l'an 150]]) ; expression en minuscules
+     contenant une année : seule l'année reste liée ([[été 2004]] → été [[2004]], [[guerre de 1812]] → guerre de [[1812]]).
   4. Nom commun ou adjectif : cible entièrement en minuscules qui n'est ni une fiche ni un alias du coffre → texte simple.
      Gardés : toute cible qui contient une majuscule (noms propres, « océan Atlantique », « prix Nobel de la paix »), les
      personnages, les intitulés de prix, et les noms propres même cités une seule fois.
@@ -33,6 +35,10 @@ THEMES = {"Animaux", "Architecture", "Art", "Botanique", "Cinéma", "Culture gé
           "Littérature", "Musique", "Mythologie", "Religion", "Sciences", "Sport", "Télévision", "Vocabulaire", "Anatomie", "Langues"}
 DECENNIE = re.compile(r"^années\s+(?:\d{2}|\d{4})$", re.I)
 NOMBRE = re.compile(r"^[\d\s.,  ]+(?:" + UNITES + r"(?:\s+(?:de|d')\s*\w+)?)?$", re.I)
+PERIODE = re.compile(r"^(?:l'|l’|la |le |les )?(?:années?\s+\w+|an\s+\d+|entre-deux-guerres|après-guerre|avant-guerre|"
+                     r"époque\b.*|antiquité\b.*|moyen[ -]âge\b.*|haut moyen âge|préhistoire\b.*|renaissance\b.*|"
+                     r"belle époque|trente glorieuses|âge (?:du|de) \w+.*|ère \w+.*|siècle des lumières|révolution industrielle)$", re.I)
+AVEC_ANNEE = re.compile(r"\b(1\d{3}|20\d{2})\b")
 ARTICLE = re.compile(r"^(le |la |les |l'|l’)(?=[A-ZÀ-Ý])")
 IGNORES = ("Listes",)
 
@@ -66,12 +72,14 @@ def decision(cible: str, connus: set[str]) -> tuple[str, str] | None:
         return None
     if DATE.match(c):
         return "date", c
+    if PERIODE.match(c):  # période en toutes lettres (« années folles », « l'entre-deux-guerres ») : gardée
+        return None
     if re.match(r"^\d", c) and NOMBRE.match(c):
         return "nombre", ""
     if ARTICLE.match(c):
         return "article", c
     if c == c.lower() and re.match(r"[a-zà-ÿœæ]", c):  # commence par une lettre minuscule (pas « 37°2 le matin »)
-        return "nom commun", ""
+        return ("expression datée", c) if AVEC_ANNEE.search(c) else ("nom commun", "")
     return None
 
 
@@ -93,6 +101,9 @@ def purger_texte(texte: str, connus: set[str], stats: Counter, exemples: list | 
             exemples.append((nom, regle, m.group(0)))
         if regle == "chemin":
             return f"[[{nouvelle}{ancre}|{affiche}]]" if affiche else f"[[{nouvelle}{ancre}]]"
+        if regle == "expression datée":  # « [[été 2004]] » → « été [[2004]] » : seule l'année reste liée
+            texte = affiche if affiche else cible
+            return AVEC_ANNEE.sub(r"[[\1]]", texte, count=1) if AVEC_ANNEE.search(texte) else texte
         if regle == "date":  # « [[18 juin 1940]] » → « 18 juin [[1940]] » : l'année reste liée
             jour, an = DATE.match(nfc(cible)).groups()
             return f"{jour}[[{an}]]" if not affiche or nfc(affiche) == nfc(cible) else (affiche)

@@ -16,7 +16,8 @@ def test_gardes():
     for lien in ["[[1993]]", "[[79 après J.-C.]]", "[[1939-1945]]", "[[XIXe siècle]]", "[[19ᵉ siècle]]", "[[années 1960]]",
                  "[[12 Years a Slave]]", "[[7 d'Or]]", "[[37°2 le matin]]", "[[Fahrenheit 9/11]]", "[[Supports/Surfaces]]",
                  "[[première femme]]", "[[os]]", "[[océan Atlantique]]", "[[prix Nobel de la paix]]", "[[Teddy Daniels]]",
-                 "[[Oscar de la meilleure actrice]]", "[[Jérémy Kapone]]"]:
+                 "[[Oscar de la meilleure actrice]]", "[[Jérémy Kapone]]", "[[années folles]]",
+                 "[[l'entre-deux-guerres]]", "[[l'an 150]]", "[[époque préhistorique]]", "[[antiquité carthaginoise]]"]:
         assert p(f"Texte {lien}.") == f"Texte {lien}.", lien
 
 
@@ -26,6 +27,7 @@ def test_retires_ou_corriges():
     assert p("Vit en [[Géographie/Californie]] et [[Sport/Californie|en Californie]].") == "Vit en [[Californie]] et [[Californie|en Californie]]."
     assert p("Né en [[la France]], l'[[l'Italie]].") == "Né en la [[France]], l'l'[[Italie]]."
     assert p("Le [[18 juin 1940]] et en [[mai 1968]].") == "Le 18 juin [[1940]] et en mai [[1968]]."
+    assert p("En [[été 2004]], la [[guerre de 1812]].") == "En été [[2004]], la guerre de [[1812]]."
 
 
 def test_entete_intact():
