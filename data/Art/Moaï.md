@@ -10,31 +10,32 @@ date:
 debut: 1340
 fin: 
 indice_1 : 
-  - Mégalithes imposants
-indice_2 : 
-  - Île de Pâques
-indice_3 : 
   - Polynésie
+indice_2 : 
+  - Culture Rapa Nui
+indice_3 : 
+  - Mégalithes imposants
 indice_4 : 
   - Visages de pierre
 indice_5 : 
-  - Culture Rapa Nui
-indice_6 : 
   - Statues mystérieuses
+indice_6 : 
+  - Île de Pâques
 questions:
  - Statues élevées sur des plateformes appelées "ahu", nous sommes parfois coiffés d'un chapeau de tuf rouge. D'une hauteur de 1 à 10 m...
 culture_g_score: 81
 culture_g_justification: "Les moaï sont une référence géographique et archéologique emblématique, très fréquente dans les quiz sur l'île de Pâques et les civilisations."
+revue_claude: 2026-12-30
 ---
 ![Image de Moaï](https://upload.wikimedia.org/wikipedia/commons/a/a2/Moai_Rano_raraku.jpg)
 
 ###### Questions
 
-Quel est le nom des statues monumentales sculptées par le peuple Rapa Nui sur l'île de [[Pâques]] entre le XIIIe et le XVIe siècle ?
+Quel est le nom des statues monumentales sculptées par le peuple rapa nui sur l'île de [[Pâques]] entre le XIIIe et le XVe siècle ?
 
-Quel est le terme polynésien utilisé pour désigner les statues en pierre sculptées dans le tuf volcanique de l'île de [[Rapa Nui]] ?
+Comment appelle-t-on les statues de l'île de Pâques taillées pour la plupart dans le tuf de la carrière du volcan [[Rano Raraku]] ?
 
-Comment appelle-t-on les sculptures de pierre qui représentent des figures humaines et qui ont été érigées pour honorer les ancêtres dans la culture de l'île de [[Pâques]] ?
+Quelles statues de [[Rapa Nui]] possédaient des yeux de corail blanc aux iris d'obsidienne noire ?
 
 ###### Description
 

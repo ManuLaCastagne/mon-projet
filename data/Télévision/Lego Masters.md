@@ -21,14 +21,15 @@ indice_6 :
   - défis de construction
 culture_g_score: 40
 culture_g_justification: "Émission récente et divertissante, mais encore peu incontournable et principalement liée au format international du concours de Lego."
+revue_claude: 2026-12-30
 ---
 ![Image de Lego Masters](https://upload.wikimedia.org/wikipedia/commons/1/13/LeoCAD_Screenshot_Flyer_from_LEGO_Masters_DK_S01E07.png)
 
 ###### Questions
 
-Dans quel programme télévisé, diffusé pour la première fois en 2020, des passionnés de [[Lego]] s'affrontent-ils pour réaliser des constructions incroyables ?
+Quelle émission de [[M6]], lancée le 23 décembre 2020, fait s'affronter des duos de passionnés de briques à emboîter ?
 
-Dans quelle émission, présentée en France par [[Eric Antoine]], des équipes ont-elles entre autres construit une ville futuriste, une reproduction de monument ou des créatures fantastiques en 2021 ?
+Quelle émission présentée par [[Éric Antoine]] de 2020 à 2025 a couronné le duo David et Sébastien lors de sa première saison ?
 
 ###### Description
 

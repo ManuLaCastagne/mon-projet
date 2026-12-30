@@ -7,17 +7,17 @@ date:
   - 1946/02/04
 annee: 1946
 indice_1:
-  - Télématin
+  - producteur télévisuel
 indice_2:
-  - animateur français
+  - C8
 indice_3:
   - Journaliste
 indice_4:
-  - France 2
+  - animateur français
 indice_5:
-  - C8
+  - France 2
 indice_6:
-  - producteur télévisuel
+  - Télématin
 nationalite:
   - "France"
 metier:
@@ -26,14 +26,14 @@ metier:
 identite: a_verifier
 culture_g_score: 65
 culture_g_justification: "Présentateur emblématique de Télématin pendant 32 ans, offrant plusieurs repères télévisuels et médiatiques facilement réutilisables."
+revue_claude: 2026-12-30
 ---
 ![Image de William Leymergie](https://upload.wikimedia.org/wikipedia/commons/a/ad/Leymergie.jpg)
 
 ###### Questions
 
-Quel présentateur a animé le programme télévisé [[TéléMatin]] pendant plus de trois décennies, ayant commencé sa carrière à ce poste en 1985 ?
+Quel journaliste présente « [[TéléMatin]] » dès son lancement le 10 janvier 1985 sur [[Antenne 2]], et jusqu'en 2017 ?
 
-Qui a écrit et publié le polar intitulé "[[Méfiez-vous des actrices]]" en 2008, en plus de sa carrière d'animateur télévisé ?
 ###### Description
 
 [[William Leymergie]] est un journaliste et animateur de télévision français né en 1947 à [[Libourne]]. 

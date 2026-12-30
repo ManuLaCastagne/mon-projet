@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Film reconnu d'Éric Rohmer et des Contes des quatre saisons, mais assez rarement interrogé hors des quiz cinéphiles."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261229133108.png]]
 
@@ -35,7 +35,7 @@ revue_claude: 2026-12-27
 
 Quel film d'[[Éric Rohmer]], sorti en 1996, est le troisième volet de son cycle des quatre saisons ?
 
-Quel film mêlant romance et vacances estivales met en scène le personnage de [[Gaspard]] joué par [[Melvil Poupaud]] et a été présenté au [[Festival de Cannes]] en 1996 ? <!-- score: 4 -->
+Dans quel film présenté à « Un certain regard » au [[Festival de Cannes]] 1996 [[Melvil Poupaud]] joue-t-il Gaspard, étudiant en mathématiques partagé entre trois jeunes femmes ?
 
 Dans quel film [[Amanda Langlet]] joue-t-elle Margot, étudiante en ethnologie et serveuse dans une crêperie de [[Dinard]] ?
 

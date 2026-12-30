@@ -7,27 +7,28 @@ tags:
 debut: 2001
 fin: 2002
 indice_1:
-  - téléréalité française
-indice_2:
   - diffusion en 2001
-indice_3:
-  - enfermés dans un loft
-indice_4:
+indice_2:
   - M6
+indice_3:
+  - téléréalité française
+indice_4:
+  - Benjamin Castaldi
 indice_5:
   - Loana et Jean-Édouard
 indice_6:
-  - Benjamin Castaldi
+  - enfermés dans un loft
 culture_g_score: 93
 culture_g_justification: "Émission fondatrice de la téléréalité française, incontournable pour comprendre l'arrivée de Big Brother, le phénomène Loana et la télévision des années 2000."
+revue_claude: 2026-12-30
 ---
 ![Image de Loft Story](https://upload.wikimedia.org/wikipedia/commons/d/d2/Loft_kichijoji.jpg)
 
 ###### Questions
 
-Quelle émission télévisée a eu pour premier nom "Big Brother" ?
+Quelle émission de [[M6]], lancée le 26 avril 2001, adapte en France le format « Big Brother » d'[[Endemol]] ?
 
-Quel show télévisé controversé, ayant popularisé le concept de "confessionnal" à la télévision, a permis au public de découvrir des personnalités comme [[Loana Petrucciani]] et [[Jean-Édouard Lipa]] ?
+Quelle émission de téléréalité animée par [[Benjamin Castaldi]] révèle [[Loana Petrucciani]] et Jean-Édouard Lipa en 2001 ?
 
 ###### Description
 

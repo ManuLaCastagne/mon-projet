@@ -9,23 +9,24 @@ date:
 debut: 1930
 fin: 
 indice_1:
-  - tableaux-pièges
+  - Fluxus
 indice_2:
   - Eat Art
 indice_3:
-  - Fluxus
-indice_4:
   - assemblages d'objets
-indice_5:
+indice_4:
   - détournement culinaire
-indice_6:
+indice_5:
   - œuvre avec repas
+indice_6:
+  - tableaux-pièges
 nationalite:
   - "Suisse"
   - "Roumanie"
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Les tableaux-pièges et les Nouveaux Réalistes offrent quelques angles classiques, mais Spoerri demeure peu connu du grand public."
+revue_claude: 2026-12-30
 ---
 ![Image de Daniel Spoerri](https://upload.wikimedia.org/wikipedia/commons/6/6a/Daniel_Spoerri_Seggiano_Giardino_142-1-2.jpg)
 

@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Auteure populaire et parolière française, mais ses références restent limitées à quelques œuvres et à la chanson française."
+revue_claude: 2026-12-30
 ---
 ![Image de Françoise Dorin](https://upload.wikimedia.org/wikipedia/commons/6/66/Fran%C3%A7oise_Dorin.jpg)
 
 ###### Questions
 
-Quel auteur de la pièce de théâtre intitulée [[Les Bons Bourgeois]] a débuté comme parolier en 1963 avant de connaître le succès en littérature ?
+Quelle parolière écrit « [[Que c'est triste Venise]] », grand succès de [[Charles Aznavour]] ?
 
-Qui a été nommée chevalier de la [[Légion d'honneur]] en 2004 pour sa contribution à la littérature française ?
+Quelle romancière et dramaturge épouse en 1958 [[Jean Poiret]], dont elle a une fille, Sylvie ?
 
-Quelle écrivaine prolifique, née en 1928, a également écrit le célèbre roman « [[Les Jupes-culottes]] » en 1969 explorant les questions de l'égalité des sexes ?
+Quelle romancière publie en 1976 chez Robert Laffont « Va voir maman, papa travaille » ?
 
 ###### Description
 

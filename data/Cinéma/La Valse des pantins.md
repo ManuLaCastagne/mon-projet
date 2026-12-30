@@ -9,17 +9,17 @@ date:
 debut: 1982
 fin: 
 indice_1 : 
-  - Martin Scorsese
+  - satire sociale
 indice_2 : 
-  - Robert De Niro
+  - obsession de la célébrité
 indice_3 : 
   - stand-up
 indice_4 : 
-  - obsession de la célébrité
-indice_5 : 
   - Jerry Lewis
+indice_5 : 
+  - Robert De Niro
 indice_6 : 
-  - satire sociale
+  - Martin Scorsese
 realisateur:
   - "[[Martin Scorsese]]"
 pays:
@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film important de Scorsese et de la filmographie de De Niro, offrant plusieurs repères cinématographiques mais restant relativement spécialisé."
-revue_claude: 2026-12-08
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261229185457.png]]
 

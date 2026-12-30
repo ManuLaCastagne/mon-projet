@@ -12,17 +12,17 @@ indice_1 :
 indice_1_archive_cm102:
   - "journaliste français"
 indice_2 : 
-  - chroniqueur à Touche Pas à Mon Poste
-indice_3 : 
   - "Telle est ma télé, TPS Star"
+indice_3 : 
+  - ancien grand reporter
 indice_3_archive_cm102:
   - "né le 3 novembre 1961"
 indice_4 : 
   - connu pour ses anecdotes personnelles
 indice_5 : 
-  - ancien grand reporter
-indice_6 : 
   - collaborateur de Cyril Hanouna
+indice_6 : 
+  - chroniqueur à Touche Pas à Mon Poste
 nationalite:
   - "France"
 metier:
@@ -30,13 +30,13 @@ metier:
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Chroniqueur surtout associé à une émission précise et à une anecdote médiatique, ce qui offre un rendement culturel très faible."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-30
 ---
 ![Image de Jean-Michel Maire](https://upload.wikimedia.org/wikipedia/commons/8/8b/Jean-Michel_Maire_in_2018.png)
 
 ###### Questions
 
-Quel chroniqueur de [[Touche pas à mon poste]] a escaladé en 2017 la [[Tour Montparnasse]] pour prouver son absence de vertige en direct ? 
+Quel chroniqueur de [[Touche pas à mon poste !]] a dirigé pendant dix ans le service radio-télévision du [[Le Figaro|Figaro]] ?
 ###### Description
 
 [[Jean-Michel Maire]] est un journaliste et chroniqueur de télévision française, surtout connu pour sa participation à l'émission [[Touche pas à mon poste !]], animée par [[Cyril Hanouna]], depuis 2010. 

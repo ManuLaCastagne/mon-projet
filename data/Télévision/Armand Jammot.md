@@ -7,17 +7,17 @@ tags:
 debut: 1922
 fin: 1998
 indice_1 : 
-  - créateur de Les Dossiers de l'écran
+  - né en 1922
 indice_2 : 
   - producteur de télévision
 indice_3 : 
-  - né en 1922
+  - pionnier de la télévision française
 indice_4 : 
   - célèbre pour ses émissions de débat
 indice_5 : 
-  - Des chiffres et des lettres
+  - créateur de Les Dossiers de l'écran
 indice_6 : 
-  - pionnier de la télévision française
+  - Des chiffres et des lettres
 nationalite:
   - "France"
 metier:
@@ -25,16 +25,17 @@ metier:
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Producteur important de la télévision française, utile pour quelques émissions majeures mais rarement connu comme réponse autonome."
+revue_claude: 2026-12-30
 ---
 ![Image de Armand Jammot]()
 
 ###### Questions
 
-Quel producteur français a créé l'émission de télévision révolutionnaire [[Des Chiffres et des Lettres]] en [[1965]] ?
+Quel producteur a créé en 1972 le jeu « [[Des chiffres et des lettres]] » ?
 
-Qui est à l'origine du concept de la célèbre émission de télévision [[Les Dossiers de l'écran]], diffusée pour la première fois en [[1967]] ?
+Quel producteur a lancé en 1967 « [[Les Dossiers de l'écran]] », présentés d'abord par [[Joseph Pasteur]] et diffusés pendant 24 ans ?
 
-Quel pionnier de la télévision a contribué à l'avènement du jeu télévisé avec la conception de [[Le Mot le plus long]] en [[1966]] ?
+Quel producteur a lancé en 1965 le jeu « [[Le Mot le plus long]] » ?
 
 ###### Description
 

@@ -9,17 +9,17 @@ date:
 debut: 1998
 fin: 
 indice_1 : 
-  - Emir Kusturica
+  - film de 1998
 indice_2 : 
-  - comédie burlesque
+  - gangsters
 indice_3 : 
   - mariage rom
 indice_4 : 
-  - gangsters
+  - comédie burlesque
 indice_5 : 
   - musique tzigane
 indice_6 : 
-  - film de 1998
+  - Emir Kusturica
 questions:
  - En 1998, quel film magnifique d'Emir Kusturica a pour héros est un gitan ?
 realisateur:
@@ -29,7 +29,7 @@ pays:
 identite: a_verifier
 culture_g_score: 48
 culture_g_justification: "Film connu de Kusturica dans les cercles cinéphiles, avec quelques questions sur son réalisateur, ses récompenses et sa musique."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20250323112753.png]]
 
@@ -37,7 +37,7 @@ revue_claude: 2026-12-16
 
 Quel film d'[[Emir Kusturica]] vaut à son auteur le [[Lion d'argent]] du meilleur réalisateur à la [[Mostra de Venise]] en 1998 ?
 
-Quel film d'[[Emir Kusturica]] sorti en 1998 a pour musique celle du [[Emir Kusturica and The No Smoking Orchestra|No Smoking Orchestra]] avec [[Goran Bregović]] ?
+Quel film d'[[Emir Kusturica]] sorti en 1998, né d'un projet de documentaire sur la musique tzigane, a pour musique celle du [[Emir Kusturica and The No Smoking Orchestra|No Smoking Orchestra]] ?
 
 Dans quel film de 1998 Matko, gitan des rives du [[Danube]], projette-t-il de détourner un train d'essence entre la [[Serbie]] et la [[Bulgarie]] ?
 

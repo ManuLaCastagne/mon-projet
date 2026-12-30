@@ -9,17 +9,17 @@ date:
 debut: 1997
 fin: 
 indice_1 : 
-  - striptease masculin
+  - années 1990
 indice_2 : 
-  - Sheffield
+  - film britannique
 indice_3 : 
   - chômage
 indice_4 : 
-  - Robert Carlyle
+  - Sheffield
 indice_5 : 
-  - film britannique
+  - Robert Carlyle
 indice_6 : 
-  - années 1990
+  - striptease masculin
 questions:
  - Succès public de cette comédie sociale, dans la veine réaliste britannique, qui se déroule dans une ville industrielle sinistrée où 6 chômeurs décident de monter un spectacle de strip-tease Au début, tout le monde se moque d'eux et finalement... Inspiré des Chippendales.  Comédie de Peter Cattaneo avec Robert Carlyle, je suis...
 pays:
@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Comédie britannique connue et récompensée, mais dont les possibilités de questions restent assez circonscrites."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261229134301.png]]
 
@@ -35,7 +35,7 @@ revue_claude: 2026-12-16
 
 Quel film britannique de 1997 raconte l'histoire de six chômeurs de [[Sheffield]] qui se lancent dans le strip-tease ?
 
-Quel film de 1997 de [[Peter Cattaneo]] avec [[Robert Carlyle]]  remporte en 1998 le [[British Academy Film Award du meilleur film|BAFTA du meilleur film]] et a été adapté en comédie musicale, créée à Broadway en 2000 ?
+Quel film de 1997 de [[Peter Cattaneo]] avec [[Robert Carlyle]] remporte en 1998 le [[British Academy Film Award du meilleur film|BAFTA du meilleur film]] et est adapté en comédie musicale à Broadway en 2000 ?
 
 ###### Description
 

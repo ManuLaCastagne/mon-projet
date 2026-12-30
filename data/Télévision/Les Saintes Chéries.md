@@ -23,7 +23,7 @@ pays:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: Série familiale française historique et marquante pour la télévision, mais aujourd'hui moins fréquente que les grandes séries internationales.
-revue_claude: 2026-12-22
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261223092931.png]]
 ###### Questions
@@ -32,7 +32,7 @@ Dans quelle série des années 1960 [[Daniel Gélin]] et [[Micheline Presle]] fo
 
 Quelle série de 39 épisodes, créée par [[Nicole de Buron]] et réalisée surtout par [[Jean Becker]], est diffusée à partir de 1965 ?
 
-Quelle série comique avec Daniel Gélin et Micheline Presle, dont les 13 premiers épisodes sont en noir et blanc, est programmée le vendredi soir sur la première chaîne de l'ORTF dès octobre 1965 ?
+Quelle série comique, dont les 13 premiers épisodes sont en noir et blanc, est programmée le vendredi soir sur la première chaîne de l'ORTF dès le 9 octobre 1965 ?
 
 ###### Description
 

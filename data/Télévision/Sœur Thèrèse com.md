@@ -7,21 +7,22 @@ tags:
 debut: 2002
 fin: 2011
 indice_1 : 
-  - Série policière française
-indice_2 : 
-  - Dominique Lavanant
-indice_3 : 
   - Thierry Godard
-indice_4 : 
+indice_2 : 
   - Abbaye
-indice_5 : 
+indice_3 : 
   - Enquêtes
-indice_6 : 
+indice_4 : 
+  - Série policière française
+indice_5 : 
   - Ancienne policière devenue religieuse
+indice_6 : 
+  - Dominique Lavanant
 questions:
  - Dans quelle série française, créée en 2002, Dominique Lavanant, qui incarne une religieuse...
 culture_g_score: 53
 culture_g_justification: "Série policière française identifiable par Dominique Lavanant et son concept de religieuse enquêtrice, mais assez peu transversale."
+revue_claude: 2026-12-30
 ---
 ![Image de Sœur Thèrèse com](https://upload.wikimedia.org/wikipedia/commons/7/76/Zola_-_Th%C3%A9r%C3%A8se_Raquin%2C_1886.djvu)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Série policière française identifiable par Dominiqu
 
 Dans quelle série télévisée française diffusée pour la première fois en [[2002]] [[Dominique Lavanant]] incarne-t-elle une religieuse qui résout des enquêtes criminelles ?
 
-Quel programme télévisé français diffusé sur [[TF1]] met en scène l'ancienne policière devenue religieuse, qui utilise ses talents d'enquêtrice pour aider la police dans leurs investigations ?
+Dans quelle série créée par [[Michel Blanc]], une religieuse aide-t-elle son ex-mari, le lieutenant Gérard Bonaventure ([[Martin Lamotte]]), à résoudre des crimes ?
 
-Dans quel téléfilm nos résolutions d'énigmes sont enrichies par la musique composée par [[François Staal]] et explorent les aventures d'une nonne détective ayant quitté la série en [[2011]] ?
+Dans quelle série de [[TF1]] des nonnes paient-elles le loyer de leur couvent en vendant sur Internet des couettes en plumes d'oie ?
 
 ###### Description
 

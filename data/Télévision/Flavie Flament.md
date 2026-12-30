@@ -9,15 +9,15 @@ fin:
 indice_1 : 
   - animatrice de télévision
 indice_2 : 
-  - présentatrice de Stars à domicile
-indice_3 : 
-  - ex-mariée à Benjamin Castaldi
-indice_4 : 
-  - chroniqueuse sur RTL
-indice_5 : 
-  - visage de TF1 dans les années 2000
-indice_6 : 
   - auteure de livres autobiographiques
+indice_3 : 
+  - chroniqueuse sur RTL
+indice_4 : 
+  - visage de TF1 dans les années 2000
+indice_5 : 
+  - présentatrice de Stars à domicile
+indice_6 : 
+  - ex-mariée à Benjamin Castaldi
 nationalite:
   - "France"
 metier:
@@ -25,6 +25,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Animatrice familière des années 2000, régulièrement identifiable par ses émissions de TF1, mais d’importance culturelle limitée."
+revue_claude: 2026-12-30
 ---
 ![Image de Flavie Flament](https://upload.wikimedia.org/wikipedia/commons/4/46/Flavie_Flament.jpg)
 
@@ -32,9 +33,9 @@ culture_g_justification: "Animatrice familière des années 2000, régulièremen
 
 Quelle animatrice a présenté l'émission [[Stars à domicile]] sur [[TF1]] entre 2001 et 2004 ?
 
-Qui est l'animatrice née en 1974 à [[Valenciennes]] qui a animé l'émission [[Le Grand Quiz de l'été]] en 2003 ? <!-- score: 4 -->
+Quelle animatrice a succédé en mars 2026 à [[Cyril Féraud]] à la présentation du « [[Le Quiz des Champions|Quiz des champions]] » ?
 
-Quel visage connu de la télévision française a été marié au célèbre présentateur [[Benjamin Castaldi]] entre 2002 et 2008 ?
+Quelle animatrice a épousé en 2002 [[Benjamin Castaldi]], rencontré sur le plateau des « P'tits Princes » ?
 
 ###### Description
 

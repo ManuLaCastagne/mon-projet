@@ -20,9 +20,10 @@ indice_6:
   - Renaissance anglaise
 culture_g_score: 100
 culture_g_justification: "Reine majeure de l’histoire anglaise, associée à l’Armada, à Shakespeare, à la religion et à l’essor de l’Angleterre."
-revue_claude: 2026-12-11
+revue_claude: 2026-12-30
 ---
-![Image de Elisabeth Ire](https://upload.wikimedia.org/wikipedia/commons/7/76/En-Elizabeth_I_of_England-combined.ogg)
+![Image de Elisabeth Ire](https://upload.wikimedia.org/wikipedia/commons/e/e5/Elizabeth1England.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/76/En-Elizabeth_I_of_England-combined.ogg -->
 
 ###### Questions
 

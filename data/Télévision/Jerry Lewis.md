@@ -23,8 +23,9 @@ indice_6:
 culture_g_score: 72
 culture_g_justification: "Grand comique du cinéma américain, très populaire en France où il a présenté le premier Téléthon."
 creation: cm033
-revue_claude: 2026-12-28
+revue_claude: 2026-12-30
 ---
+![Image de Jerry Lewis](https://upload.wikimedia.org/wikipedia/commons/1/1b/Jerry_Lewis_%28Paramount_photo_by_Bud_Fraker%29.jpg)
 
 ###### Questions
 

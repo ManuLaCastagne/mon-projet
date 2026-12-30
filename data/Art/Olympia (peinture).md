@@ -7,21 +7,22 @@ tags:
 debut: 1863
 fin: 
 indice_1:
-  - Manet
+  - Victorine Meurent
 indice_2:
-  - nu féminin
+  - scandale au Salon de 1865
 indice_3:
   - musée d'Orsay
 indice_4:
-  - scandale au Salon de 1865
-indice_5:
-  - Victorine Meurent
-indice_6:
   - chat noir
+indice_5:
+  - nu féminin
+indice_6:
+  - Manet
 questions:
   - En 1863, dans quel tableau Edouard Manet peint-il une femme nue allongée sur un lit, au côté d'une servante qui lui apporte des fleurs?
 culture_g_score: 97
 culture_g_justification: "Olympia est un tableau incontournable de Manet, central pour le scandale du Salon, la modernité picturale, le nu et l'histoire de l'art."
+revue_claude: 2026-12-30
 ---
 ![Image de Olympia (peinture)](https://upload.wikimedia.org/wikipedia/commons/5/5c/Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Olympia est un tableau incontournable de Manet, centra
 
 En 1863, dans quel tableau [[Edouard Manet]] peint-il une femme nue allongée sur un lit, au côté d'une servante qui lui apporte des fleurs? <!-- score: 6 -->
 
-Quel tableau célèbre du [[XIXe siècle]] représente une femme nue allongée sur un lit et un chat noir à ses pieds ?
+Pour quel tableau d'[[Édouard Manet]], où un chat noir se dresse au bout du lit, [[Victorine Meurent]] a-t-elle posé nue ?
 
-Quel tableau présenté au [[Salon de Paris]] en 1865, a provoqué un tollé en raison de sa représentation sans fard d'une courtisane, rompant avec les conventions artistiques de l'époque ?
+Quel tableau peint en 1863, aujourd'hui au [[musée d'Orsay]], a fait scandale au [[Salon de Paris]] de 1865 ?
 
 ###### Description
 

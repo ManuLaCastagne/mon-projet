@@ -10,17 +10,17 @@ date:
 debut: 1965
 fin: 
 indice_1 : 
-  - Le Zèbre
-indice_2 : 
-  - Fanfan
-indice_3 : 
-  - Le Petit Sauvage
-indice_4 : 
   - Bille en tête
+indice_2 : 
+  - Le Petit Sauvage
+indice_3 : 
+  - Fanfan
+indice_4 : 
+  - Le Zèbre
 indice_5 : 
-  - Le Roman des Jardin
-indice_6 : 
   - écrivain français
+indice_6 : 
+  - Le Roman des Jardin
 questions:
  - En 1995, dans "L'Ile des gauchers", quel romancier français  imagine une société où les droitiers ne sont plus que l'exception?
 nationalite:
@@ -31,17 +31,18 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Écrivain contemporain connu surtout pour Le Zèbre et quelques activités publiques, il offre un rendement généraliste limité."
+revue_claude: 2026-12-30
 ---
 
 ![Image de Alexandre Jardin](https://upload.wikimedia.org/wikipedia/commons/d/d3/Alexandre_Jardin_2013_crop.jpg)
 
 ###### Questions
 
-Quel écrivain français, auteur de la série de livres ''[[Le Zèbre]]'', a remporté le Prix Femina en 1988 ?
+Quel écrivain français reçoit en 1988 le prix Femina pour son roman « [[Le Zèbre]] » ?
 
-Quel réalisateur a adapté son propre roman en film en 1999 sous le titre ''[[Le Prof]]'' ? <!-- score: 4 -->
+Quel écrivain réalise en 2000 « [[Le Prof]] », avec [[Jean-Hugues Anglade]], d'après son propre roman « Le Petit Sauvage » ?
 
-Quel auteur français a fondé en 2012 le mouvement citoyen [[Bleu Blanc Zèbre]] pour repenser l'action civique en France ?
+Quel écrivain fonde en 2015 le mouvement citoyen [[Bleu Blanc Zèbre]], avant d'échouer à réunir les parrainages pour la présidentielle de 2017 ?
 
 ###### Description
 

@@ -10,17 +10,17 @@ date:
 debut: 1894
 fin: 1978
 indice_1 : 
-  - Illustrations du Saturday Evening Post
-indice_2 : 
-  - scènes de la vie américaine
-indice_3 : 
-  - réalisme idéaliste
-indice_4 : 
-  - Quatre Libertés
-indice_5 : 
-  - Rosie the Riveter
-indice_6 : 
   - Triple autoportrait
+indice_2 : 
+  - réalisme idéaliste
+indice_3 : 
+  - scènes de la vie américaine
+indice_4 : 
+  - Rosie the Riveter
+indice_5 : 
+  - Quatre Libertés
+indice_6 : 
+  - Illustrations du Saturday Evening Post
 questions:
  - Quel peintre américain, né en 1894, traduisait, à travers ses couvertures pour le "Saturday evening post", un certain idéal du rêve américain?
 nationalite:
@@ -31,16 +31,17 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Rockwell est une référence notable de l'illustration américaine, de la société des États-Unis, des magazines et de la Seconde Guerre mondiale."
+revue_claude: 2026-12-30
 ---
 ![Image de Norman Rockwell](https://upload.wikimedia.org/wikipedia/commons/7/77/Norman_Rockwell_Pardon_Me.jpg)
 
 ###### Questions
 
-Quel illustrateur célèbre a créé le tableau « [[Rosie the Riveter]] » en 1943, démontrant la force et l'indépendance des femmes travaillant pendant [[la Seconde Guerre mondiale]] ?  
+Quel illustrateur a peint « [[Rosie the Riveter]] » pour la couverture du Saturday Evening Post en mai 1943 ?
 
-Quel artiste a dessiné la couverture du premier numéro du magazine [[Boy’s Life]] publié par les [[Boy Scouts of America]] en 1913 ?  
+Quel illustrateur a commencé en 1913 une collaboration de 63 ans avec les [[Boy Scouts of America]], illustrant leur calendrier et la revue [[Boy’s Life]] ?
 
-Quel peintre et illustrateur a réalisé la célèbre série de peintures intitulée les « [[Four Freedoms]] » en 1943, inspirée par un discours du président américain [[Franklin Delano Roosevelt]] ?
+Quel illustrateur participe à l'effort de guerre américain avec la série des « [[Four Freedoms]] », qui illustre un discours de [[Franklin Delano Roosevelt]] ?
 
 ###### Description
 

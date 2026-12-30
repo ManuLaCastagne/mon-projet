@@ -20,16 +20,17 @@ indice_6 :
   - cible humaine
 culture_g_score: 40
 culture_g_justification: "Jeu de France 2 identifiable par Olivier Minne, mais sa diffusion limitée lui donne une fréquence modeste dans les quiz."
+revue_claude: 2026-12-30
 ---
 ![Image de La Cible]()
 
 ###### Questions
 
-Dans quel jeu télévisé français, diffusé de [[2003]] à [[2006]], les candidats devaient-ils répondre à des questions pour accumuler un maximum de points avant la manche finale ?
+Dans quel jeu de [[France 2]], adapté de l'américain « Face Off », douze candidats disposés autour de cercles concentriques visent-ils une place en finale ?
 
-Quel programme télévisé a été animé par [[Olivier Minne]] sur [[France 2]] et mettait en compétition des candidats répartis en plusieurs groupes ?
+Quel jeu présenté par [[Olivier Minne]] remplace à midi, en 2003, le jeu « [[Pyramide]] » de [[Patrice Laffont]] ?
 
-Quel jeu télévisé, caractérisé par une compétition par étapes et des éliminations successives, a été diffusé la première fois en [[France]] en [[2003]] ?
+Quel jeu de [[France 2]], repris en 2006 par [[Marie-Ange Nardi]], est remplacé en mars 2007 par la série « [[Rex, chien flic]] » ?
 
 ###### Description
 

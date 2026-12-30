@@ -20,12 +20,13 @@ indice_6:
   - André Malraux
 culture_g_score: 31
 culture_g_justification: "Roman politique de Françoise Giroud intéressant pour ses adaptations et son contexte présidentiel, mais rarement interrogé en dehors de cet angle."
+revue_claude: 2026-12-30
 ---
 ![Image de Le Bon plaisir](https://upload.wikimedia.org/wikipedia/commons/5/5f/Quand_les_enfants_ont_%C3%A9t%C3%A9_bien_sages_le_papa_les_m%C3%A8ne_au_bain_par_partie_de_plaisir_%28Alexis_ou_l%27Erreur_d%27un_bon_P%C3%A8re%29_-_Vanderbilt_Fine_Arts_Gallery_-_1973.020.tif)
 
 ###### Questions
 
-Quel est le nom du livre écrit en 1983 adapté en téléfilm en [[1986]] mettant en avant les coulisses et intrigues d'un palais présidentiel français ?
+Quel roman à clés de [[Françoise Giroud]] (1983), adapté au cinéma par [[Francis Girod]], évoque l'enfant caché d'un président de la République ?
 
 ###### Description
 

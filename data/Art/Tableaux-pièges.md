@@ -11,22 +11,23 @@ indice_1:
 indice_2:
   - illusions d'optique
 indice_3:
-  - Daniel Spoerri
-indice_4:
   - art inattendu et surprenant
-indice_5:
+indice_4:
   - Scènes de la vie quotidienne
-indice_6:
+indice_5:
   - trompe-l'œil
+indice_6:
+  - Daniel Spoerri
 culture_g_score: 48
 culture_g_justification: "Les Tableaux-pièges constituent un repère utile pour Daniel Spoerri, le Nouveau Réalisme et l’art conceptuel, mais restent une notion spécialisée."
+revue_claude: 2026-12-30
 ---
 
 ![Image de Tableaux-pièges](https://upload.wikimedia.org/wikipedia/commons/6/63/Ress%C3%A9guier_-_Tableaux_po%C3%A9tiques%2C_1828.djvu)
 
 ###### Questions
 
-Quel terme a été utilisé pour décrire les œuvres d'art de [[Daniel Spoerri]] dans les années 1960 ? <!-- score: 6 -->
+Quel nom [[Daniel Spoerri]] donne-t-il aux assemblages, inventés en 1960, où il fixe sur une planche des objets trouvés, comme les restes d'un repas ?
 
 ###### Description
 

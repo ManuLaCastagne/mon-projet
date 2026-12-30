@@ -12,22 +12,22 @@ date:
 debut: 1885
 fin: 
 indice_1 : 
-  - Trésor de l'art orfèvre
+  - luxe et raffinement
 indice_2 : 
-  - bijoux impériaux russes
+  - Trésor de l'art orfèvre
 indice_3 : 
-  - Peter Carl Fabergé
-indice_4 : 
   - Alexandre III et Nicolas II
+indice_4 : 
+  - bijoux impériaux russes
 indice_5 : 
   - Pâques et surprises
 indice_6 : 
-  - luxe et raffinement
+  - Peter Carl Fabergé
 questions:
  - Type d'objet décoratif précieux dont il existe une cinquantaine d'exemplaires créés entre 1885 et 1917...
 culture_g_score: 80
 culture_g_justification: "Les œufs de Fabergé sont des objets emblématiques liés à la joaillerie, aux tsars, à la Russie impériale et au luxe."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-30
 ---
 ![Image de Oeufs de Fabergé](https://upload.wikimedia.org/wikipedia/commons/e/ec/Napoleonic_%28Faberg%C3%A9_egg%29_-_detail.jpg)
 

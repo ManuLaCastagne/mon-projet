@@ -25,16 +25,11 @@ questions:
  - Qui a lancé la nuisette dans les années 50, aussi appelée baby-doll?
 culture_g_score: 0
 culture_g_justification: "Nancy Mecher ne correspond pas à une référence artistique identifiable et apparaît comme un sujet obscur ou possiblement fictif."
+revue_claude: 2026-12-30
 ---
 ![Image de Nancy Mecher]()
 
 ###### Questions
-
-Quel artiste a récemment capturé l'intérêt du public en exposant une série de sculptures en papier mâché à la [[Galerie Perrotin]] en 2022 ?
-
-Quelle artiste française a remporté le prix du sculpteur émergent décerné par l'[[Institut d’Art Contemporain de Villeurbanne]] en 2021 ?
-
-Qui a collaboré avec l'[[Atelier Calder]] en 2019 pour créer une installation immersive inspirée par des concepts architecturaux modernistes ?
 
 ###### Description
 

@@ -23,7 +23,7 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Film apprécié notamment pour le rôle de Leonardo DiCaprio, mais dont les occurrences en quiz restent relativement limitées."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-30
 ---
 ![[Pasted image 20261229132150.png]]
 ###### Questions
@@ -32,7 +32,7 @@ Dans quel film de 1993 [[Leonardo DiCaprio]] joue-t-il un adolescent handicapé 
 
 Quel film de [[Lasse Hallström]] (1993), situé dans la petite ville d'Endora dans l'[[Iowa]], adapte le roman de [[Peter Hedges]] ?
 
-Dans quel film le personnage de [[Arnie]] est-il interprété par [[Leonardo DiCaprio]], rôle qui lui a valu une nomination aux [[Oscars]] pour le meilleur acteur dans un second rôle?
+Quel film vaut à [[Leonardo DiCaprio]] une nomination à l'Oscar du meilleur acteur dans un second rôle en 1994 ?
 
 ###### Description
 

@@ -26,14 +26,15 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Journaliste et animatrice contemporaine relativement connue, mais encore peu installée comme référence récurrente de culture générale."
+revue_claude: 2026-12-30
 ---
 ![Image de Marie Portolano](https://upload.wikimedia.org/wikipedia/commons/8/8d/Portolano_per_tutti_i_naviganti_%28IA_portolanopertutt00unse%29.pdf)
 
 ###### Questions
 
-Qui a réalisé le documentaire choc "Je ne suis pas une salope, je suis une journaliste" diffusé en 2021 sur [[Canal+]] ? 
+Quelle journaliste sportive a coréalisé avec Guillaume Priou le documentaire « [[Je ne suis pas une salope, je suis une journaliste]] », diffusé en 2021 sur [[Canal+]] ?
 
-Quelle présentatrice a succédé à [[Karine Le Marchand]] à la tête de l'émission "[[La France a un incroyable talent]]" en 2022 ?
+Quelle journaliste a présenté « [[Télématin]] » sur [[France 2]] avec [[Thomas Sotto]] d'août 2023 à juillet 2024 ?
 
 ###### Description
 

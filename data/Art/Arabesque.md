@@ -24,7 +24,7 @@ indice_6 :
   - Absence de figures humaines
 culture_g_score: 60
 culture_g_justification: "Terme artistique et chorégraphique assez connu, mais ses questions restent généralement limitées à quelques définitions."
-revue_claude: 2026-12-26
+revue_claude: 2026-12-30
 ---
 ![Image de Arabesque](https://upload.wikimedia.org/wikipedia/commons/0/01/Ferhat-Pasha_mosque_arabesque_%28Banja_Luka%2C_Republika_Srpska%29.jpg)
 

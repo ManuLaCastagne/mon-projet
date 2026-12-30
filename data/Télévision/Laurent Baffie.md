@@ -28,14 +28,15 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Humoriste et chroniqueur identifiable dans plusieurs émissions, mais d’importance culturelle et de fréquence quiz limitées."
+revue_claude: 2026-12-30
 ---
 ![Image de Laurent Baffie](https://upload.wikimedia.org/wikipedia/commons/0/04/BAFFIE_Laurent-24x30-2001.jpg)
 
 ###### Questions
 
-Quel animateur et auteur a repris les rênes de l'émission culte [[Dîner de cons]] en direct sur [[TF1]] en 1998 ? <!-- score: 10 -->
+Quel humoriste a écrit et mis en scène en 2005 la pièce « [[Toc toc (pièce de théâtre)|Toc toc]] », qui valut un Molière à [[Marilou Berry]] ?
 
-Qui a créatif et provocateur, a créé l'émission satirique [[Les Grosses Têtes]] avec [[Philippe Bouvard]] en 2000 ?
+Quel humoriste surnommé « le sniper » a coprésenté « [[Tout le monde en parle]] » avec [[Thierry Ardisson]] de 2000 à 2006 ?
 ###### Description
 
 [[Laurent Baffie]], célèbre pour son humour acerbe et ses réparties cinglantes, a marqué le paysage audiovisuel français depuis ses débuts dans les années 1990. 

@@ -10,31 +10,32 @@ date:
 debut: 1924
 fin: 
 indice_1 : 
-  - Breton
-indice_2 : 
   - automatismes psychiques
-indice_3 : 
-  - Magritte
-indice_4 : 
-  - Dalí
-indice_5 : 
-  - rêves
-indice_6 : 
+indice_2 : 
   - Cadavre exquis
+indice_3 : 
+  - rêves
+indice_4 : 
+  - Magritte
+indice_5 : 
+  - Breton
+indice_6 : 
+  - Dalí
 questions:
  - Mouvement dont le nom fut choisi  notamment par Yvan Goll en 1924 comme titre d'une revue, j'ai été créé autour de poètes comme Benjamin Péret et Philippe Soupault…
 culture_g_score: 100
 culture_g_justification: "Le surréalisme est un mouvement fondamental et très transversal, reliant littérature, peinture, cinéma, poésie, histoire et culture populaire."
+revue_claude: 2026-12-30
 ---
 ![Image de Surréalisme](https://upload.wikimedia.org/wikipedia/commons/c/c3/Exposition_internationale_du_surr%C3%A9alisme%2C_Paris_1938._Titelblatt.jpg)
 
 ###### Questions
 
-Quel mouvement artistique, initié par [[André Breton]] en 1924, prône l'expression de l'inconscient par-delà la raison et défie la logique traditionnelle ?
+Quel mouvement a inventé vers 1925, lors de réunions rue du Château à Paris, le jeu du cadavre exquis ?
 
 Comment appelle-t-on le mouvement dont le premier Manifeste a été publié par [[André Breton]] en 1924, visant à libérer la pensée, le langage et l'art des contraintes logiques ?
 
-Quel courant artistique, auquel ont adhéré des artistes comme [[Salvador Dalí]] et [[René Magritte]], se développe dans les années 1920 pour allier rêve et réalité dans une quête de vérité supérieure ?
+À quel mouvement artistique ont appartenu les peintres [[Salvador Dalí]] et [[René Magritte]] ?
 
 ###### Description
 

@@ -7,17 +7,17 @@ tags:
 debut: 1970
 fin: 2026
 indice_1:
-  - "Denis Bouley"
+  - "né en 1970 à Villeneuve-Saint-Georges"
 indice_2:
-  - "Fais pas ci, fais pas ça"
+  - "révélé par Graines de star"
 indice_3:
   - "membre de Nous Ç Nous"
 indice_4:
   - "partenaire de Jean Dujardin"
 indice_5:
-  - "né en 1970 à Villeneuve-Saint-Georges"
+  - "Denis Bouley"
 indice_6:
-  - "révélé par Graines de star"
+  - "Fais pas ci, fais pas ça"
 nationalite:
   - "France"
 metier:
@@ -28,6 +28,7 @@ culture_g_score: 40
 culture_g_justification: "Visage familier de la comédie télévisée française, mort en 2026 : angle d'actualité et de télévision."
 creation: cm080
 actualite: 2026
+revue_claude: 2026-12-30
 ---
 
 ###### Questions

@@ -10,26 +10,27 @@ annee: 2022
 indice_1 : 
   - Judas Iscariote
 indice_2 : 
-  - trahison
-indice_3 : 
-  - duplicité
-indice_4 : 
-  - espion
-indice_5 : 
   - Brutus
-indice_6 : 
+indice_3 : 
+  - espion
+indice_4 : 
   - sabotage
+indice_5 : 
+  - duplicité
+indice_6 : 
+  - trahison
 pays:
   - "France"
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Jeu de stratégie récent bénéficiant d'une bonne visibilité française, mais encore peu installé dans les références classiques des quiz."
+revue_claude: 2026-12-30
 ---
 ![Image de Les Traîtres](https://upload.wikimedia.org/wikipedia/commons/9/99/Traitors-gate.ogv)
 
 ###### Questions
 
-Quel programme de [[M6]] a comme concept central la thématique de [[la trahison]] avec des participants devant se protéger ou se méfier de leurs compagnons de jeu ? 
+Quel jeu de [[M6]], présenté par [[Éric Antoine]] depuis 2022, est adapté du format néerlandais « De Verraders » ?
 ###### Description
 
 [[Les Traîtres]] est une émission de télévision française qui a fait ses débuts sur [[M6]] en 2022. 

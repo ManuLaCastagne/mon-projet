@@ -21,7 +21,6 @@ indice_5:
 indice_6:
   - Inspiration néoclassique
 questions:
-  - Quel peintre disparu en 2001 en Suisse, de son vrai nom Balthazar Klosowski de Rolla ?
 nationalite:
   - "France"
   - "Pologne"
@@ -30,16 +29,21 @@ metier:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: Peintre au style singulier et à la trajectoire institutionnelle notable, mais assez peu fréquent hors des quiz d’histoire de l’art.
+questions_tv_archivees:
+  - Quel peintre disparu en 2001 en Suisse, de son vrai nom Balthazar Klosowski de Rolla ?
+revue_claude: 2026-12-30
 ---
-
 
 ![Image de Balthus](https://upload.wikimedia.org/wikipedia/commons/3/37/Oliver_Mark_-_Balthus%2C_Rossini%C3%A8re_2000_%282%29.jpg)
 
 ###### Questions
 
-Quel artiste a peint "La Rue" en 1933, une œuvre souvent discutée pour sa représentation des passants anonymes dans un paysage urbain inquiétant ? 
+Quel peintre franco-polonais a peint en 1933 le tableau « La Rue » ?
 
-Quel peintre français-helvético-polonais a été nommé directeur de la [[Villa Médicis]] à Rome en 1961 par [[André Malraux]] ?
+Quel peintre [[André Malraux]] nomme-t-il en 1961 directeur de l'Académie de France à Rome, à la [[Villa Médicis]] ?
+
+Quel peintre disparu en 2001 en Suisse, de son vrai nom Balthasar Klossowski de Rola ? <!-- source: tv -->
+
 ###### Description
 
 [[Balthus]], de son nom complet [[Balthasar Klossowski de Rola]], est un peintre d'origine franco-polonaise né le 29 février 1908 à [[Paris]]. 

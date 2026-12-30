@@ -22,7 +22,7 @@ questions:
  - Quelle astrologue dont le nom évoque un astre, a animé de 1970 à 1993 l'horoscope sur une radio privée ?
 culture_g_score: 64
 culture_g_justification: "Figure médiatique française immédiatement associée à l'astrologie, à RTL, aux turbans et aux parodies des Inconnus."
-revue_claude: 2026-12-05
+revue_claude: 2026-12-30
 ---
 ![Image de Madame Soleil](https://upload.wikimedia.org/wikipedia/commons/a/a5/Recueil._%22Le_lever_du_soleil%22_de_Fran%C3%A7ois_Porch%C3%A9_et_Madame_Simone_-_btv1b10522583w_%2801_of_83%29.jpg)
 
@@ -30,7 +30,7 @@ revue_claude: 2026-12-05
 
 Quelle astrologue française, née en 1913 à Paris, est morte en 1996 à [[Levallois-Perret]] ?
 
-A partir de 70 et pendant 23 ans, quelle femme a donné un horoscope matinal à la radio?
+Quelle astrologue lance le 14 septembre 1970 sur [[Europe 1]] une émission quotidienne où elle répond en direct aux auditeurs ?
 
 ###### Description
 

@@ -33,7 +33,7 @@ metier:
 identite: a_verifier
 culture_g_score: 83
 culture_g_justification: "Miró est une figure centrale de l’art moderne, exploitable via le surréalisme, la peinture, la sculpture, la céramique et l’art public."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-30
 ---
 ![Image de Joan Miró](https://upload.wikimedia.org/wikipedia/commons/9/9b/Joan_Miro_-_Dona_i_ocell_%281%29.jpg)
 
@@ -41,7 +41,7 @@ revue_claude: 2026-12-01
 
 Quel artiste catalan a conçu en 1974, avec Josep Royo, une tapisserie monumentale pour le [[World Trade Center]] de [[New York]], détruite le 11 septembre 2001 ?
 
-Quel peintre catalan, né en 1893 à [[Barcelone]], a réalisé entre 1939 et 1941 la série de gouaches des « Constellations » ?
+Quel peintre catalan, né en 1893 à [[Barcelone]], a peint la série des vingt-trois « Constellations » ?
 
 Quel artiste catalan a créé en 1975 à [[Barcelone]], sur la colline de [[Montjuïc]], une fondation qui porte son nom ?
 

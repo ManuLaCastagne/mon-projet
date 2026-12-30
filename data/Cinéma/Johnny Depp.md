@@ -8,17 +8,17 @@ date:
 debut: 1963
 fin: 
 indice_1:
-  - Pirates des Caraïbes
+  - Cry-Baby
 indice_2:
-  - Tim Burton
+  - Charlie et la chocolaterie
 indice_3:
   - Edward aux mains d'argent
 indice_4:
-  - Jack Sparrow
+  - Tim Burton
 indice_5:
-  - Charlie et la chocolaterie
+  - Pirates des Caraïbes
 indice_6:
-  - Cry-Baby
+  - Jack Sparrow
 questions:
   - Dans les 4 premières saisons de la série "21 Jump Street", quel acteur américain incarne l'officier Tom Hanson?
 nationalite:
@@ -28,7 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Johnny Depp, ses rôles chez Tim Burton et le personnage de Jack Sparrow en font une réponse très fréquente des quiz de cinéma populaire."
-revue_claude: 2026-12-14
+revue_claude: 2026-12-30
 ---
 ![Image de Johnny Depp](https://upload.wikimedia.org/wikipedia/commons/b/b1/Johnny_Depp-2821.jpg)
 
@@ -38,7 +38,7 @@ Dans les 4 premières saisons de la série "[[21 Jump Street]]", quel acteur am�
 
 Qui incarne le rôle du chocolatier Willy Wonka en 2005 dans le film de [[Tim Burton]] ?
 
-Quel acteur a interprété des personnages atypiques dans « Cry-Baby » (1990), [[What's Eating Gilbert Grape]] (1993) et « Benny et Joon » (1993) ?
+Quel acteur tient le rôle-titre de « Cry-Baby » de [[John Waters (réalisateur)|John Waters]] en 1990, avant de jouer dans « Benny et Joon » et [[What's Eating Gilbert Grape]] en 1993 ?
 
 Quel acteur est nommé à l'Oscar pour son rôle de Jack Sparrow dans [[Pirates des Caraïbes : La Malédiction du Black Pearl]] (2003) ?
 

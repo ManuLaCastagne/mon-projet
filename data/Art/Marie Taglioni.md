@@ -12,15 +12,15 @@ fin: 1884
 indice_1 : 
   - Ballet romantique
 indice_2 : 
-  - La Sylphide
-indice_3 : 
-  - Pointe
-indice_4 : 
   - Italie
-indice_5 : 
-  - Danseuse
-indice_6 : 
+indice_3 : 
   - Étoile
+indice_4 : 
+  - Danseuse
+indice_5 : 
+  - Pointe
+indice_6 : 
+  - La Sylphide
 questions:
  - Quelle grande danseuse italienne de l'époque romantique reste associée à la création, en 1832 à l'Opéra de Paris, de "La Sylphide"?
 nationalite:
@@ -30,16 +30,17 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Pionnière incontournable du ballet romantique et des pointes, utile pour La Sylphide et l’histoire de la danse, mais dans un domaine spécialisé."
+revue_claude: 2026-12-30
 ---
 ![Image de Marie Taglioni](https://upload.wikimedia.org/wikipedia/commons/d/d5/Miss_Taglioni%2C_G.38956.jpg)
 
 ###### Questions
 
-Quel est le nom de la célèbre ballerine italo-suédoise, née en 1804, qui est reconnue pour avoir popularisé le port des [[pointes]] dans le ballet romantique?
+Quelle danseuse, née à [[Stockholm]] en 1804, passe pour l'initiatrice des [[pointes]] ?
 
-Qui est l'artiste qui a exécuté le premier ballet romantique, [[La Sylphide]], en 1832, marquant une nouvelle ère dans l'histoire de la danse?
+Quelle danseuse crée en 1832 à l'[[Opéra de Paris]] « [[La Sylphide]] », ballet chorégraphié pour elle par son père ?
 
-Comment s'appelle la danseuse de renommée mondiale du [[XIXe siècle]] qui a changé la perception du ballet en intégrant des émotions dramatiques et poétiques dans ses performances?
+Quelle danseuse romantique s'illustre dans « La Fille du Danube » et « La Gitana » avant de mourir à [[Marseille]] en 1884 ?
 
 ###### Description
 

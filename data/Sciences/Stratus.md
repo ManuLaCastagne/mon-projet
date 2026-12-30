@@ -22,8 +22,10 @@ questions:
  - Quels nuages formant une couche sombre, uniforme et basse donnent de la bruine en plaine et du brouillard en altitude?
 culture_g_score: 60
 culture_g_justification: "Type de nuage classique des questions de météorologie, mais nettement moins transversal que les notions atmosphériques majeures."
+revue_claude: 2026-12-30
 ---
-![Image de Stratus](https://upload.wikimedia.org/wikipedia/commons/7/71/Stratus_-_Seattle_01.jpg)
+![Image de Stratus](https://upload.wikimedia.org/wikipedia/commons/5/56/Stratus_and_Altostratus_7th_Brigade_Park_Chermside_P1020427.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/71/Stratus_-_Seattle_01.jpg -->
 
 ###### Questions
 

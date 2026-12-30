@@ -7,17 +7,17 @@ tags:
 debut: 1989
 fin: 
 indice_1 : 
-  - famille dysfonctionnelle
-indice_2 : 
-  - Springfield
-indice_3 : 
-  - Homer
-indice_4 : 
   - satire sociale
-indice_5 : 
+indice_2 : 
+  - famille dysfonctionnelle
+indice_3 : 
   - donuts
-indice_6 : 
+indice_4 : 
+  - Springfield
+indice_5 : 
   - Bart
+indice_6 : 
+  - Homer
 questions:
  - Désignée en 1999 par le "Time Magazine" comme la meilleure série du 20e siècle, je me déroule dans la ville de Springfield.
 pays:
@@ -25,16 +25,15 @@ pays:
 identite: a_verifier
 culture_g_score: 96
 culture_g_justification: "Référence mondiale de l'animation et de la culture populaire, offrant une multitude de questions sur ses personnages, auteurs, épisodes et satire."
+revue_claude: 2026-12-30
 ---
 ![Image de Les Simpson](https://upload.wikimedia.org/wikipedia/commons/7/75/William_Simpson_-_Attack_on_the_Malakoff.jpg)
 
 ###### Questions
 
-Quel programme a prédit avec une incroyable précision l’élection de [[Donald Trump]] en tant que président des [[États-Unis]] dès 2000 ?
+Dans quelle série d'animation un épisode de 2000 montre-t-il Lisa, devenue présidente, évoquer [[Donald Trump]] comme son prédécesseur ?
 
-Quel show a diffusé en 1993 un épisode intitulé "[[Homer's Barbershop Quartet]]" qui mentionne la destruction des [[Tours Jumelles]] avant l'attaque réelle de 2001 ?
-
-Quelle série télévisée a créé un personnage de dessin animé virtuel nommé "[[Roy]]" qui inspirera plus tard des technologies de réalité augmentée ?
+Dans quelle série d'animation un épisode de 1993 montre-t-il le père de famille chanter dans le quatuor des Bémols, avec une apparition de [[George Harrison]] ?
 
 ###### Description
 

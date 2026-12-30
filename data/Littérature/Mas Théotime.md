@@ -21,19 +21,21 @@ indice_5 :
 indice_6 : 
   - Domaine viticole en Provence
 questions:
- - Dans quel roman d'Henri Bosco la vie de Pascal Deriva est-elle bouleversée par l'arrivée de sa cousine Geneviève ?
 culture_g_score: 20
 culture_g_justification: "Roman régionaliste de Henry Bordeaux aujourd’hui très peu connu et offrant peu d’angles de questionnement généraliste."
+questions_tv_archivees:
+  - Dans quel roman d'Henri Bosco la vie de Pascal Deriva est-elle bouleversée par l'arrivée de sa cousine Geneviève ?
+revue_claude: 2026-12-30
 ---
 ![Image de Mas Théotime](https://upload.wikimedia.org/wikipedia/commons/a/a2/Holy_Altar_and_Sacrifice_explained_in_some_familiar_dialogues_on_the_Mass_and_what_may_appertain_to_it_-_for_the_more_easy_information_..._%28IA_holyaltarsacrifi00barb%29.pdf)
 
 ###### Questions
 
-Quel roman de [[Henry Bordeaux]], publié en 1899, a pour titre le nom d'un personnage qui incarne la sagesse paysanne savoyarde et qui a eu un fort impact dans la littérature régionale française ?
+Quel roman d'[[Henri Bosco]] reçoit le [[prix Renaudot]] en 1945 ?
 
-Dans quelle œuvre littéraire, écrite par [[Henry Bordeaux]], retrouve-t-on une exploration profonde des valeurs familiales et rurales, avec un personnage principal qui personifie la bonté et la vie traditionnelle en [[Savoie]] à la fin du XIXe siècle ?
+Dans quel roman d'[[Henri Bosco]] Pascal Dérivat, revenu sur son domaine provençal, affronte-t-il la haine de son cousin Clodius ?
 
-Quel livre, publié pour la première fois en 1899, est centré sur les thèmes de l'honneur et de la fidélité, en se déroulant dans une région montagneuse spécifique, et a été écrit par l'auteur français [[Henry Bordeaux]] ? <!-- score: 5 -->
+Dans quel roman d'Henri Bosco la vie de Pascal Dérivat est-elle bouleversée par l'arrivée de sa cousine Geneviève ? <!-- source: tv -->
 
 ###### Description
 

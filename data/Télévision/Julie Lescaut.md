@@ -7,17 +7,17 @@ tags:
 debut: 1992
 fin: 2014
 indice_1 : 
-  - Véronique Genest
+  - adaptions de romans de policiers
 indice_2 : 
-  - commissaire de police
+  - émissions sur TF1
 indice_3 : 
   - fiction française
 indice_4 : 
   - série policière
 indice_5 : 
-  - émissions sur TF1
+  - commissaire de police
 indice_6 : 
-  - adaptions de romans de policiers
+  - Véronique Genest
 questions:
  - Dans quelle série télévisée française diffusée dès 1992 Véronique Genest interprète-t-elle un commissaire de police?
 pays:
@@ -25,6 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Série policière française extrêmement durable et populaire, fournissant des questions récurrentes sur la fiction télévisée."
+revue_claude: 2026-12-30
 ---
 ![Image de Julie Lescaut](https://upload.wikimedia.org/wikipedia/commons/8/89/Julie_Lescaut_%C3%A9pisode_101.jpg)
 
@@ -32,9 +33,7 @@ culture_g_justification: "Série policière française extrêmement durable et p
 
 Dans quelle série télévisée française diffusée de [[1992]] à [[2014]] l'actrice [[Véronique Genest]] incarne-t-elle un commissaire de police à [[Clermont-Ferrand]] puis à [[Paris]] ?
 
-Quelle série policière a été la première à dépasser la barre des 100 épisodes en France, devenant un symbole de la longévité dans les séries françaises à partir de [[2004]] ?
-
-Quel personnage titulaire d'une série policière française a été créé par le scénariste [[Alexandre de Seguins]] et est devenu un emblème des héroïnes de fiction à la télévision française ? <!-- score: 4 -->
+Quelle commissaire de police, héroïne d'une série de [[TF1]], est créée en 1991 par le scénariste [[Alexis Lecaye]] ?
 
 ###### Description
 

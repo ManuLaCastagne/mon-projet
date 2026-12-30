@@ -10,17 +10,17 @@ date:
 debut: 1986
 fin: 
 indice_1 : 
-  - Danse avec les stars
-indice_2 : 
   - chorégraphe
-indice_3 : 
-  - rousse flamboyante
-indice_4 : 
-  - jury de danse
-indice_5 : 
+indice_2 : 
   - télévision française
-indice_6 : 
+indice_3 : 
   - danseuse professionnelle
+indice_4 : 
+  - rousse flamboyante
+indice_5 : 
+  - jury de danse
+indice_6 : 
+  - Danse avec les stars
 questions:
  - Quelle danseuse et chorégraphe, née à Dieppe, est connue pour avoir intégré, dès 2011, l'équipe de danseurs de l'émission télé "Danse avec les stars"?
 nationalite:
@@ -31,16 +31,15 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Figure populaire de Danse avec les stars, Fauve Hautot est utile pour la télévision et la danse mais possède une portée culturelle limitée."
+revue_claude: 2026-12-30
 ---
 ![Image de Fauve Hautot](https://upload.wikimedia.org/wikipedia/commons/b/b0/Fauve_Hautot.jpg)
 
 ###### Questions
 
-Quel artiste a remporté le [[Concours de danse professionnelle]] lors de la deuxième édition de l'émission [[Danse avec les stars]] en 2011 ?
+Quelle danseuse remporte à l'automne 2012 la troisième saison de [[Danse avec les stars]] avec le chanteur [[Emmanuel Moire]] ?
 
-Quelle chorégraphe a participé à l'exposition éphémère intitulée [[Les corps dansants]] organisée par le [[Musée de la danse]] en 2015 ?
-
-Qui a joué le rôle d'une professeur de danse dans la comédie musicale [[Saturday Night Fever]] au [[Palais des Sports de Paris]] en 2017 ?
+Quelle danseuse joue de février à avril 2017, au [[Palais des Sports de Paris]], dans le spectacle musical « [[Saturday Night Fever]] » ?
 
 ###### Description
 

@@ -7,29 +7,30 @@ tags:
 debut: 1638
 fin: 1715
 indice_1 : 
-  - Roi de France
-indice_2 : 
-  - Versailles
-indice_3 : 
-  - le Roi Soleil
-indice_4 : 
-  - Louis XIV
-indice_5 : 
-  - monarchie absolue
-indice_6 : 
   - centralisation du pouvoir
+indice_2 : 
+  - monarchie absolue
+indice_3 : 
+  - Roi de France
+indice_4 : 
+  - Versailles
+indice_5 : 
+  - le Roi Soleil
+indice_6 : 
+  - Louis XIV
 questions:
  - Quel ancien collège fondé par les jésuites au cœur du quartier latin à Paris est une lycée ayant formé de nombreux représentants des élites ?
 culture_g_score: 100
 culture_g_justification: "Louis XIV est une figure centrale de l’histoire mondiale et française, associée à Versailles, l’absolutisme, les arts, les guerres et le plus long règne."
+revue_claude: 2026-12-30
 ---
 ![Image de Louis le Grand](https://upload.wikimedia.org/wikipedia/commons/d/d8/Coats_of_arms_Louis_le_Grand_on_book.jpg)
 
 ###### Questions
 
-Quel roi de France a ordonné la construction du [[Château de Versailles|Palais de Versailles]] en 1661, transformant une résidence royale en symbole de la monarchie absolue ? 
+Quel roi de France fait de [[Château de Versailles|Versailles]] la résidence officielle de la cour en 1682 ?
 
-Sous quel roi, surnommé le "Roi Soleil", la France a-t-elle connu son apogée artistique et culturelle au XVIIe siècle ? 
+Quel roi de France signe le 17 octobre 1685 l'édit de Fontainebleau, qui révoque l'[[édit de Nantes]] ?
 
 Quel monarque français est monté sur le trône en 1643 et a régné pendant 72 ans, établissant le record du plus long règne de l'histoire de la France ?
 

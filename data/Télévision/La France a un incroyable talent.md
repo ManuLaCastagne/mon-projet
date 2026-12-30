@@ -24,12 +24,13 @@ pays:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Grand programme de divertissement durable et très identifiable, régulièrement mobilisable via ses jurés, ses candidats et son format Got Talent."
+revue_claude: 2026-12-30
 ---
 ![Image de La France a un incroyable talent](https://upload.wikimedia.org/wikipedia/commons/f/f5/GRAYSSOKER_LA_FRANCE_A_UN_INCROYABLE_TALENT_2019.jpg)
 
 ###### Questions
 
-Quel programme de divertissement a propulsé la carrière de [[Marianne James]] en tant que juge, lui permettant d'apporter son expertise musicale et son humour à partir de 2018 ?
+Dans quel concours de [[M6]] la chanteuse [[Marianne James]] devient-elle jurée à partir de la saison 13, en 2018 ?
 
 ###### Description
 

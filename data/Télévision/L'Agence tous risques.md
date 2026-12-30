@@ -7,22 +7,23 @@ tags:
 debut: 1983
 fin: 1987
 indice_1:
-  - années 80
-indice_2:
-  - équipe de mercenaires
-indice_3:
-  - Barracuda
-indice_4:
   - véhicule GMC Vandura
+indice_2:
+  - années 80
+indice_3:
+  - musique introductive emblématique
+indice_4:
+  - équipe de mercenaires
 indice_5:
   - Hannibal Smith
 indice_6:
-  - musique introductive emblématique
+  - Barracuda
 pays:
   - "États-Unis"
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Série culte des années 1980, riche en indices récurrents comme Hannibal, Barracuda, B.A. et la célèbre formule sur les plans."
+revue_claude: 2026-12-30
 ---
 ![Image de L'Agence tous risques](https://upload.wikimedia.org/wikipedia/commons/8/87/Aankomst_%27_The_A-Team%27_op_Circuit_Zandvoort%2C_tv-serie_1984_-_15.jpg)
 
@@ -30,9 +31,9 @@ culture_g_justification: "Série culte des années 1980, riche en indices récur
 
 Dans quelle série télévisée américaine apparaît le personnage de [[Barracuda]] ?
 
-Quel programme télévisé a débuté en [[1983]] et met en scène une équipe de mercenaires anciens combattants de [[Vietnam]] ? <!-- score: 4 -->
+Quelle série américaine lancée en 1983 suit d'anciens commandos de la [[guerre du Viêt Nam]], condamnés pour un crime qu'ils n'ont pas commis ?
 
-Comment s'appelle la série télévisée où l'on peut souvent entendre la fameuse phrase « [[J'adore quand un plan se déroule sans accroc|J'adore quand un plan se déroule sans accroc 1]] » prononcée par [[Hannibal Smith]] ?
+Dans quelle série [[Hannibal Smith]] lance-t-il la réplique « [[J'adore quand un plan se déroule sans accroc]] » ?
 
 ###### Description
 

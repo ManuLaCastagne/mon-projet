@@ -24,12 +24,13 @@ pays:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Émission populaire et régulièrement citée dans les quiz télévisuels récents, mais son concept limite les connaissances réutilisables."
+revue_claude: 2026-12-30
 ---
 ![Image de Mask Singer](https://upload.wikimedia.org/wikipedia/commons/4/49/Woman_sewing_a_face_mask_with_a_Singer_machine_09.jpg)
 
 ###### Questions
 
-Quel programme télévisé populaire en France a vu la [[Licorne]] remporter la première saison en 2019 ? 
+Dans quel télé-crochet de [[TF1]] présenté par [[Camille Combal]], [[Laurence Boccolini]] a-t-elle gagné la première saison en 2019 sous le costume de la Licorne ?
 ###### Description
 
 [[Mask Singer]] est une émission de télévision française diffusée pour la première fois en 2019 sur [[TF1]], où des célébrités se produisent déguisées et masquées, et les juges doivent deviner leur identité. 

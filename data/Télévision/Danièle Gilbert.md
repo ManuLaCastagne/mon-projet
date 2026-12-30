@@ -8,17 +8,17 @@ tags:
 debut: 1943
 fin:
 indice_1:
-  - Télévision
-indice_2:
-  - animatrice
-indice_3:
-  - 1970s-1980s
-indice_4:
-  - Midi Première
-indice_5:
-  - France
-indice_6:
   - sourire
+indice_2:
+  - Télévision
+indice_3:
+  - France
+indice_4:
+  - 1970s-1980s
+indice_5:
+  - animatrice
+indice_6:
+  - Midi Première
 nationalite:
   - "France"
 metier:
@@ -26,14 +26,15 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Animatrice populaire des années 1970, mais aujourd’hui surtout mobilisée dans des questions rétrospectives sur la télévision française."
+revue_claude: 2026-12-30
 ---
 ![Image de Danièle Gilbert](https://upload.wikimedia.org/wikipedia/commons/4/46/Dani%C3%A8le_Gilbert_et_Fr%C3%A9d%C3%A9ric_Mitterrand_%28cropped%29.jpg)
 
 ###### Questions
 
-Quelle animatrice clermontoise a été surnommée "la [[grande bringue]]" ou "la reine de midi" en raison de sa taille et de son charisme à la télévision dans les années 1970 ?
+Quelle animatrice clermontoise [[Jacques Martin]] a-t-il surnommée « la grande Duduche », d'après la bande dessinée de [[Cabu]] ?
 
-Quel visage familier de la télévision a présenté l'émission culte [[Midi Première]] sur [[TF1]] de 1975 à 1982 ? <!-- score: 2 -->
+Quelle animatrice, évincée de l'antenne fin 1981, a présenté en direct « [[Midi Première]] » sur [[TF1]] dès le 6 janvier 1975 ?
 
 ###### Description
 

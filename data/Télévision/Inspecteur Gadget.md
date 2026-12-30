@@ -7,31 +7,28 @@ tags:
 debut: 1983
 fin: 1986
 indice_1:
-  - dessin animé
-indice_2:
   - années 80
+indice_2:
+  - dessin animé
 indice_3:
   - chapeau magique
 indice_4:
-  - Penny et Finot
-indice_5:
   - Docteur Gang
+indice_5:
+  - Penny et Finot
 indice_6:
   - gadgets technologiques
 culture_g_score: 93
 culture_g_justification: "Héros d’animation mondialement reconnu, associé aux années 1980, aux gadgets, à son identité et à plusieurs adaptations."
+revue_claude: 2026-12-30
 ---
 ![Image de Inspecteur Gadget](https://upload.wikimedia.org/wikipedia/commons/f/f2/Sergines-FR-89-carnaval_2017-char_Inspecteur_Gadget-03.jpg)
 
 ###### Questions
 
-Quel héros d'une série de dessins animés diffusée dès 1983 a pour  véritable nom [[Augustin Tamare]] ?
+Dans quelle série d'animation de 1983 la nièce Sophie et son chien Finot aident-ils en secret un policier maladroit ?
 
-Dans quelle série animée des années [[1980]] un personnage principal est-il un détective aux gadgets intégrés dans son corps ?
-
-Quel personnage de télévision a inspiré son design aux créateurs de [[Robocop]], film sorti en [[1987]] ?
-
-Quelle série d'animation franco-américaine, diffusée pour la première fois en [[1983]], met en scène un détective qui résout des crimes avec l'aide de gadgets sophistiqués ? <!-- score: 8 -->
+Dans quelle série d'animation l'organisation MAD, parodie du SPECTRE de [[James Bond]], est-elle dirigée par le Docteur Gang ?
 
 ###### Description
 

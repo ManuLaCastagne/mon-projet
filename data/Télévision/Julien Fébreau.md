@@ -1,3 +1,3 @@
 ###### Questions
 
-De qui [[Florian Pinel]] s'est-il inspiré pour la phrase célèbre "Montez le volume, et rendez-vous au premier tirage" ?
+Quel commentateur de [[Formule 1]] sur [[Canal+]] lance chaque Grand Prix par « Montez le volume et rendez-vous au premier virage ! » ?

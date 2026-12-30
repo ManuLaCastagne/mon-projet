@@ -7,19 +7,20 @@ tags:
 debut: 1965
 fin: 
 indice_1 : 
-  - masque mystérieux
-indice_2 : 
-  - statue du Louvre
-indice_3 : 
-  - fantôme légendaire
-indice_4 : 
-  - série des années 60
-indice_5 : 
   - créateur Claude Barma
-indice_6 : 
+indice_2 : 
+  - série des années 60
+indice_3 : 
   - mystère à Paris
+indice_4 : 
+  - masque mystérieux
+indice_5 : 
+  - fantôme légendaire
+indice_6 : 
+  - statue du Louvre
 culture_g_score: 64
 culture_g_justification: "Feuilleton français emblématique des années 1960, régulièrement cité pour Juliette Gréco, le Louvre et l’histoire de la télévision."
+revue_claude: 2026-12-30
 ---
 ![Image de Belphégor](https://upload.wikimedia.org/wikipedia/commons/7/74/Belphegor.jpg)
 
@@ -27,9 +28,9 @@ culture_g_justification: "Feuilleton français emblématique des années 1960, r
 
 Dans quelle série télévisée française diffusée à partir de [[1965]] un spectre hante-t-il les nuits du [[Louvre]] ? 
 
-Quel personnage mystérieux, interprété par [[Juliette Gréco]], a profondément marqué la télévision française dans les années 60 ?
+Quel fantôme masqué, dans le feuilleton de [[Claude Barma]] diffusé en mars 1965, se révèle incarné par [[Juliette Gréco]] ?
 
-Dans quel feuilleton télévisé un étrange personnage masqué sème-t-il la terreur dans [[Paris]] pendant la diffusion de 1965 ?
+Quel fantôme est le héros d'un roman d'[[Arthur Bernède]] paru en 1927 dans « [[Le Petit Parisien]] » ?
 
 ###### Description
 

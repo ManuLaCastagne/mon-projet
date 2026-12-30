@@ -7,21 +7,22 @@ tags:
 debut: 1958
 fin: 
 indice_1 : 
-  - présentateur d'émission scientifique
+  - ingénieur agronome
 indice_2 : 
-  - lunettes distinctives
+  - originaire de France
 indice_3 : 
-  - E=M6
+  - lunettes distinctives
 indice_4 : 
   - vulgarisation scientifique
 indice_5 : 
-  - originaire de France
+  - présentateur d'émission scientifique
 indice_6 : 
-  - ingénieur agronome
+  - E=M6
 questions:
  - Depuis 1991, quel animateur et producteur de télévision français, présente l'émission "E=M6"?
 culture_g_score: 73
 culture_g_justification: "Animateur durablement associé à E=M6 et à la vulgarisation scientifique télévisée, avec des repères facilement réutilisables."
+revue_claude: 2026-12-30
 ---
 ![Image de Mac Lesggy](https://upload.wikimedia.org/wikipedia/commons/5/59/Avec_mac_lesggy_%28cropped%29.jpeg)
 
@@ -29,9 +30,7 @@ culture_g_justification: "Animateur durablement associé à E=M6 et à la vulgar
 
 Quel animateur de [[télévision]] français, connu pour sa coiffure singulière, présente l'émission [[E=M6]] depuis [[1991]] ? <!-- score: 8 -->
 
-Quelle personnalité française, née sous le nom d'[[Olivier Lesgourgues]], a popularisé les sciences auprès du grand public grâce à [[M6]] ? 
-
-Qui a été élu "animateur télé préféré des enfants" lors de la cérémonie des [[Taupes de l’émission télévisée]] en [[1996]] ?
+Quel animateur, de son vrai nom Olivier Lesgourgues, est ingénieur agronome de formation ?
 
 ###### Description
 

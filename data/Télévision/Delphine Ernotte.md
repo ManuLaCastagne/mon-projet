@@ -7,17 +7,17 @@ tags:
 debut: 1966
 fin: 
 indice_1 : 
-  - France Télévisions
-indice_2 : 
-  - présidente depuis 2015
-indice_3 : 
-  - première femme à ce poste
-indice_4 : 
   - Orange
-indice_5 : 
-  - service public
-indice_6 : 
+indice_2 : 
   - audiovisuel français
+indice_3 : 
+  - service public
+indice_4 : 
+  - première femme à ce poste
+indice_5 : 
+  - présidente depuis 2015
+indice_6 : 
+  - France Télévisions
 questions:
  - En 2015, quelle ancienne élève de Centrale est devenue présidente de France Télévisions?
 nationalite:
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Présidente de France Télévisions et première femme à ce poste, elle fournit quelques repères institutionnels et médiatiques classiques."
+revue_claude: 2026-12-30
 ---
 ![Image de Delphine Ernotte](https://upload.wikimedia.org/wikipedia/commons/b/b2/Delphine_Ernotte_Cunci.jpg)
 
@@ -32,9 +33,9 @@ culture_g_justification: "Présidente de France Télévisions et première femme
 
 Qui a été la [[première femme]] à être nommée présidente de [[France Télévisions]] en [[2015]] ?
 
-Qui a dirigé la transition vers une offre numérique plus développée pour [[France Télévisions]] en réponse aux changements dans les habitudes de consommation télévisuelle en [[2020]] ?
+Quelle dirigeante est devenue en octobre 2020 la [[première femme]] élue à la présidence de l'[[Union européenne de radio-télévision]] ?
 
-Qui a été réélue à la présidence de [[France Télévisions]] pour un second mandat en [[2020]], marquant la première fois qu'une personne est reconduite à ce poste ?
+Quelle ancienne directrice générale d'[[Orange (entreprise)|Orange]] France a été reconduite en mai 2025 par l'[[Arcom]] pour un troisième mandat à la tête de France Télévisions ?
 
 ###### Description
 

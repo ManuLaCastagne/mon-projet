@@ -25,17 +25,17 @@ questions:
   - Quel style de mobilier également appelé style Messidor était en vogue de 1795 à 1799 ? Ce style de mobilier est considéré comme un prolongement du style Louis XVI, dans sa période néoclassique
 culture_g_score: 52
 culture_g_justification: "Le style Directoire est utile pour les repères historiques et décoratifs français, mais demeure moins fréquent que les grands styles artistiques."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-30
 ---
 ![Image de Style directoire](https://upload.wikimedia.org/wikipedia/commons/4/40/Aft_Salon_in_Directoire_style.jpg)
 
 ###### Questions
 
-Quel genre architectural était en vogue à [[Paris]] entre 1795 et 1804 et est caractérisé par l'emploi de motifs de guirlandes et de colonnes cannelées?
+Quel style de mobilier a pour pièce la plus caractéristique la méridienne, ou lit de repos ?
 
-Quelle période architecturale a suivi le [[style Louis XVI]] et précède le [[style Empire]] en France?
+Quel style d'ameublement fait la transition entre le [[style Louis XVI]] et le [[style Empire]] ?
 
-Quel style architectural est associé à l'utilisation de meubles aux formes épurées et des lignes droites durant la [[Révolution française]]?
+À quel style appartient le mobilier de la chambre de [[Juliette Récamier|Madame Récamier]], attribué aux frères Jacob ?
 
 ###### Description
 

@@ -8,17 +8,17 @@ date:
   - 1995/03/18
 annee: 1995
 indice_1 : 
-  - YouTubeuse beauté
-indice_2 : 
-  - Marie Lopez
-indice_3 : 
-  - livres Carnet de Routes
-indice_4 : 
   - émissions télévisées
-indice_5 : 
-  - influenceuse française
-indice_6 : 
+indice_2 : 
+  - livres Carnet de Routes
+indice_3 : 
   - participante à Danse avec les stars
+indice_4 : 
+  - influenceuse française
+indice_5 : 
+  - YouTubeuse beauté
+indice_6 : 
+  - Marie Lopez
 nationalite:
   - "France"
   - "Suisse"
@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Youtubeuse pionnière et candidate de téléréalité connue, mais sa notoriété reste liée à la culture numérique récente."
+revue_claude: 2026-12-30
 ---
 ![Image de EnjoyPhoenix](https://upload.wikimedia.org/wikipedia/commons/2/27/Marie_Lopez_Strasbourg_23_mai_2015.jpg)
 
@@ -35,9 +36,9 @@ culture_g_justification: "Youtubeuse pionnière et candidate de téléréalité 
 
 Quel est le pseudonyme de la youtubeuse [[Marie Lopez]] qui a participé à la saison 6 de [[Danse avec les stars]] en 2015 ?
 
-Quel est le nom d'artiste de la youtubeuse française qui a publié son premier livre intitulé "[[#EnjoyMarie]]" en 2015 ?
+Quelle youtubeuse beauté a publié en mai 2015 un livre entre autobiographie et guide, sur ses années de lycée et la création de sa chaîne ?
 
-Quel est le pseudonyme d'une youtubeuse beauté qui a remporté le [[Golden Blog Award]] dans la catégorie "Beaute Mode" en 2014 ?
+Quelle youtubeuse a été choisie en septembre 2014, avec [[Cyprien]] et [[Andy Raconte]], pour la première campagne d'affichage de [[YouTube]] en France ?
 
 ###### Description
 

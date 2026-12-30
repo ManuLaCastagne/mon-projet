@@ -20,12 +20,12 @@ indice_6:
   - Géographie russe
 culture_g_score: 24
 culture_g_justification: "Œuvre peu connue de Gorki, susceptible d’une question spécialisée et offrant peu de repères réutilisables."
+revue_claude: 2026-12-30
 ---
 ![Image de La Mer (Gorki)](https://upload.wikimedia.org/wikipedia/commons/7/7f/Gorki_-_Contes_d_Italie.djvu)
 
 ###### Questions
 
-Dans quel roman, écrit par [[Maxim Gorki]] en 1902, la nature et la mer sont-elles décrites avec une force symbolique, reflétant les luttes et les espoirs des personnages en quête de liberté et de changement social ?
 ###### Description
 
 "La Mer" est une œuvre littéraire de [[Maxim Gorki]], se révélant particulièrement fascinante par son exploration profonde des interactions humaines et des enjeux sociaux. 

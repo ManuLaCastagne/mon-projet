@@ -25,16 +25,15 @@ questions:
  - En 1922, avec quelle sculpture François Pompon se présente-t-il...
 culture_g_score: 60
 culture_g_justification: "L'Ours blanc de Pompon est une œuvre animalière reconnaissable, surtout utile pour des questions sur la sculpture française et le musée d'Orsay."
+revue_claude: 2026-12-30
 ---
 ![Image de Ours blanc](https://upload.wikimedia.org/wikipedia/commons/3/3c/Polar_bear_%28Ursus_maritimus%29_in_the_drift_ice_region_north_of_Svalbard.jpg)
 
 ###### Questions
 
-Quel animal est représenté par une œuvre monumentale en bronze de l'artiste française [[Françoise Pompon]], exposée au [[Musée d'Orsay]] depuis 1922 ?
+Quel animal le sculpteur [[François Pompon]] présente-t-il au Salon d'automne de 1922, dans une œuvre qui lui apporte une célébrité tardive ?
 
-Quel animal, symbolisant la puissance et la majesté, a inspiré [[Coco Chanel]] pour une mosaïque dans sa villa de [[La Pausa]] en 1930 ?
-
-Quel sujet est illustré dans une peinture de [[Andy Warhol]], réalisée en 1983, dans le cadre de sa série sur les espèces en danger ?
+Quelle sculpture de [[François Pompon]] accueille les promeneurs à l'entrée du jardin Darcy de [[Dijon]], dans une reproduction de 1937 ?
 
 ###### Description
 

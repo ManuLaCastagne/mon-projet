@@ -25,6 +25,7 @@ metier:
 identite: a_verifier
 culture_g_score: 39
 culture_g_justification: "Premier président de la Royal Academy et portraitiste important, Reynolds reste toutefois peu connu du joueur généraliste."
+revue_claude: 2026-12-30
 ---
 ![Image de Joshua Reynolds](https://upload.wikimedia.org/wikipedia/commons/1/12/Sir_Joshua_Reynolds_-_John_Murray%2C_4th_Earl_of_Dunmore_-_Google_Art_Project.jpg)
 
@@ -32,9 +33,9 @@ culture_g_justification: "Premier président de la Royal Academy et portraitiste
 
 Quel artiste peintre britannique a été le premier président de la [[Royal Academy of Arts]] en 1768 ?
 
-Qui a peint le célèbre tableau "[[Lady Sarah Bunbury Sacrificing to the Graces]]" en 1765 ?
+Quel portraitiste anglais a peint « [[Lady Sarah Bunbury Sacrificing to the Graces]] » ?
 
-Quel artiste a été anobli par le roi [[George III]] en 1769 pour sa contribution aux arts ?
+Quel portraitiste anglais est fait chevalier en 1769, avant de devenir en 1784 Premier peintre du roi [[George III]] ?
 
 ###### Description
 

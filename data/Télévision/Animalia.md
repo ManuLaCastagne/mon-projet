@@ -20,16 +20,15 @@ indice_6 :
   - Hugo et Alex
 culture_g_score: 23
 culture_g_justification: "Série animée jeunesse peu connue du grand public et rarement susceptible d’être la réponse d’un quiz généraliste."
+revue_claude: 2026-12-30
 ---
 ![Image de Animalia](https://upload.wikimedia.org/wikipedia/commons/7/71/2010-kodiak-bear-1.jpg)
 
 ###### Questions
 
-Dans quelle série animée australienne de 2007 les personnages [[Alex le Lion]] et [[Zoé l'Iguane]] partent-ils à l'aventure dans un monde fabuleux ?
+Dans quelle série animée, diffusée en France dans « [[Debout les Zouzous]] », Alex et Zoé doivent-ils retrouver les pépites du Cœur, une boule d'énergie ?
 
-Quel est le titre d'une série télévisée pour enfants créée en 2007 basée sur le livre de [[Graeme Base]], où les personnages vivent dans un monde rempli d'animaux et de mystères à résoudre ?
-
-Dans quelle série télé basée sur une œuvre de [[Graeme Base]] les téléspectateurs peuvent-ils suivre les aventures enjouées et éducatives de deux jeunes aventuriers découvrant des secrets d'un royaume animalier ?
+Quelle série animée australienne, diffusée de 2007 à 2008 sur [[Network Ten]], adapte les livres de l'illustrateur [[Graeme Base]] ?
 
 ###### Description
 

@@ -26,7 +26,7 @@ pays:
 culture_g_score: 55
 culture_g_justification: "Rendez-vous de géopolitique d'Arte depuis plus de trente ans, familier des téléspectateurs curieux et des enseignants, sans être une émission grand public."
 creation: cm033
-revue_claude: 2026-12-27
+revue_claude: 2026-12-30
 ---
 
 ###### Questions

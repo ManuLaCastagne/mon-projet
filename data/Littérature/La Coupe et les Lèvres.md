@@ -10,25 +10,26 @@ date:
 debut: 1832
 fin:
 indice_1:
-  - Alfred de Musset
-indice_2:
-  - recueil de poésie
-indice_3:
-  - drame romantique
-indice_4:
   - 1827
-indice_5:
+indice_2:
   - refus de censure
-indice_6:
+indice_3:
   - combat entre passion et raison
+indice_4:
+  - drame romantique
+indice_5:
+  - recueil de poésie
+indice_6:
+  - Alfred de Musset
 culture_g_score: 32
 culture_g_justification: "Œuvre secondaire d’Alfred de Musset, surtout susceptible d’une question littéraire précise et rarement réutilisable."
+revue_claude: 2026-12-30
 ---
 ![Image de La Coupe et les Lèvres](https://upload.wikimedia.org/wikipedia/commons/2/29/Landelle%2C_Charles_-_Alfred_de_Musset_-_Mus%C3%A9e_d%27Orsay.png)
 
 ###### Questions
 
-Dans quel recueil de poèmes trouve-t-on le vers faisant suite à "[[Aimer est le grand point, qu'importe la maîtresse Qu'importe le flacon, pourvu qu'on ait l'ivresse]]" ?
+Dans quel poème dramatique d'[[Alfred de Musset]], publié en 1832, trouve-t-on le vers « Qu'importe le flacon, pourvu qu'on ait l'ivresse » ?
 
 ###### Description
 

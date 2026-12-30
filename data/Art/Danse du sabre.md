@@ -25,7 +25,7 @@ questions:
  - Quelle danse, composée par Katchatourian qui doit son nom à une arme blanche ?
 culture_g_score: 64
 culture_g_justification: "Morceau très reconnaissable de Khatchatourian, fréquemment utilisé dans la culture populaire, mais aux angles principalement musicaux."
-revue_claude: 2026-12-10
+revue_claude: 2026-12-30
 ---
 ![Image de Danse du sabre](https://upload.wikimedia.org/wikipedia/commons/c/c4/Danse_du_sabre._%28Exposition%29_-_photographie%2C_tirage_de_d%C3%A9monstration_-_Atelier_Nadar_-_btv1b53107926t.jpg)
 
@@ -33,7 +33,7 @@ revue_claude: 2026-12-10
 
 Quel est le titre de la composition musicale de [[Aram Khachaturian]], achevée en 1942, qui accompagne souvent des démonstrations de performances athlétiques et artistiques pour créer un effet dramatique ?
 
-Quel morceau, extrait du ballet [[Gayane]] et composé par [[Aram Khachaturian]], est fréquemment utilisé dans les films et séries pour illustrer des scènes de tension ou de frénésie, depuis sa première représentation en 1942 ?
+Quel mouvement de l'acte final du ballet [[Gayane]] évoque une danse guerrière arménienne où brille l'adresse au maniement des armes ?
 
 Quel mouvement du ballet « [[Gayaneh]] » d'[[Aram Khatchatourian]] sert de chanson thème à l'équipe de hockey de Buffalo dès sa création en 1970 ?
 

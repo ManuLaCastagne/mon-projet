@@ -27,16 +27,17 @@ pays:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Série humoristique française identifiable chez les amateurs de BD, mais peu présente dans la culture générale large."
+revue_claude: 2026-12-30
 ---
 ![Image de Litteul Kévin]()
 
 ###### Questions
 
-Quel personnage de [[bande dessinée]] a été créé par [[Coyote]] et est apparu pour la première fois en 1993 ?
+Quelle série de bande dessinée, créée en 1991 par [[Coyote (auteur)|Coyote]] pour [[Fluide glacial]], a pour héros le fils d'un couple de motards ?
 
-Dans quel ouvrage humoristique trouve-t-on un enfant passionné de [[motos]] et dont le père est souvent représenté avec une [[Harley Davidson]] ?
+Dans quelle bande dessinée humoristique le motard Chacal construit-il à son fils une [[Harley-Davidson]] à sa taille ?
 
-Quel titre de [[bande dessinée française]] des années 1990 met en scène la vie quotidienne d'un jeune garçon aux aventures décalées et humoristiques dans un univers de [[bikers]] ?
+Quelle série de bande dessinée tire son titre du héros de « [[Little Nemo in Slumberland|Little Nemo]] », avec une orthographe en clin d'œil au dessinateur [[Édika]] ?
 
 ###### Description
 

@@ -10,19 +10,20 @@ date:
 debut: 1863
 fin: 
 indice_1 : 
-  - Paul Cézanne
-indice_2 : 
-  - montagne près d'Aix-en-Provence
-indice_3 : 
-  - inspiration pour de nombreux tableaux
-indice_4 : 
   - post-impressionnisme
-indice_5 : 
+indice_2 : 
   - Provence-Alpes-Côte d'Azur
-indice_6 : 
+indice_3 : 
   - paysages provençaux
+indice_4 : 
+  - inspiration pour de nombreux tableaux
+indice_5 : 
+  - montagne près d'Aix-en-Provence
+indice_6 : 
+  - Paul Cézanne
 culture_g_score: 52
 culture_g_justification: "La montagne Sainte-Victoire est une bonne entrée vers Cézanne, la Provence et le post-impressionnisme, sans être une réponse très fréquente en elle-même."
+revue_claude: 2026-12-30
 ---
 ![Image de La Sainte-Victoire](https://upload.wikimedia.org/wikipedia/commons/a/af/La_Montagne_Sainte-Victoire_vue_de_la_carri%C3%A8re_Bib%C3%A9mus%2C_par_Paul_C%C3%A9zanne.jpg)
 
@@ -30,9 +31,9 @@ culture_g_justification: "La montagne Sainte-Victoire est une bonne entrée vers
 
 Quel massif montagneux a été peint plus de 80 fois par [[Paul Cézanne]] entre les années 1880 et 1906 ?
 
-Quel site naturel est devenu une source d'inspiration majeure pour le peintre [[Paul Cézanne]] lui permettant de développer son style distinctif du [[post-impressionnisme]] ?
+Au pied de quelle montagne [[Pablo Picasso]] a-t-il acheté le château de Vauvenargues, où il est enterré ?
 
-Quelle montagne provençale est principalement associée à [[Paul Cézanne]], symbolisant une transition vers le [[cubisme]] et influençant de nombreux artistes au début du XXe siècle ?
+Quel massif provençal culmine à 1 011 mètres au pic des Mouches ?
 
 ###### Description
 

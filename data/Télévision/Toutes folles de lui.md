@@ -20,16 +20,11 @@ indice_6 :
   - New York
 culture_g_score: 11
 culture_g_justification: "Programme de télé-réalité ou série très peu identifié, dont la connaissance n’apporte presque aucun avantage dans les quiz généralistes."
+revue_claude: 2026-12-30
 ---
 ![Image de Toutes folles de lui](https://upload.wikimedia.org/wikipedia/commons/d/d5/Tentateur%2C_Vierges_folles_et_Vierges_sages_%28mus%C3%A9e_de_l%27Oeuvre_Notre-Dame%2C_Strasbourg%29_%2836139954245%29.jpg)
 
 ###### Questions
-
-Dans quelle série télévisée diffusée pour la première fois en [[2003]] retrouve-t-on une compétition féroce entre des femmes pour séduire le même homme ?
-
-Quel programme de télé-réalité français, adapté d’un concept britannique, a captivé les spectateurs avec son format unique dès sa première diffusion sur [[TF1]] en [[février 2008]] ?
-
-Quelle émission de télévision offre aux candidates la chance de rencontrer des célibataires potentiels dans un cadre romantique, rivale de l'émission [[Le Bachelor]] ?
 
 ###### Description
 
