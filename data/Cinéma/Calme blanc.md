@@ -30,8 +30,7 @@ culture_g_score: 44
 culture_g_justification: "Thriller maritime apprécié mais relativement discret, qui fournit surtout quelques questions sur Phillip Noyce, Nicole Kidman et son intrigue."
 revue_claude: 2026-12-16
 ---
-![Image de Calme blanc](https://upload.wikimedia.org/wikipedia/commons/7/71/Dead_Calm-_Boats_off_Cowes_Castle_RMG_BHC1154.tiff)
-
+![[Pasted image 20261230104615.png]]
 ###### Questions
 
 Dans quel film de [[Phillip Noyce]] (1989), adapté d'un roman de [[Charles Williams (écrivain américain)|Charles Williams]], [[Nicole Kidman]] et [[Sam Neill]] croisent-ils un inconnu en mer ?
@@ -42,4 +41,8 @@ Dans quel film de 1989 [[Billy Zane]] joue-t-il Hughie Warriner face à un coupl
 
 ###### Description
 
-[[Calme blanc]] est un thriller psychologique australien réalisé par [[Phillip Noyce]] et sorti en 1989. Le film est basé sur le roman "Dead Calm" écrit par [[Charles Williams]] en 1963. Il met en vedette [[Nicole Kidman]], [[Sam Neill]] et [[Billy Zane]], et se déroule principalement sur un yacht dans les eaux isolées de l'océan Pacifique. L'un des faits marquants du film est l'interprétation intense de [[Billy Zane]] dans le rôle de l'antagoniste psychopathe, qui a contribué à faire de [[Calme blanc]] un succès critique et commercial.
+[[Calme blanc]] est un thriller psychologique d'[[Australie]] réalisé par [[Phillip Noyce]] et sorti en 1989. 
+
+Le film est basé sur le roman "Dead Calm" écrit par [[Charles Williams]] en 1963. Il met en vedette [[Nicole Kidman]], [[Sam Neill]] et [[Billy Zane]], et se déroule principalement sur un yacht dans les eaux isolées de l'océan [[Pacifique]]. 
+
+L'un des faits marquants du film est l'interprétation intense de [[Billy Zane]] dans le rôle de l'antagoniste psychopathe, qui a contribué à faire de [[Calme blanc]] un succès critique et commercial.

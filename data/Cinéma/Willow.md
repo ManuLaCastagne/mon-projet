@@ -28,7 +28,7 @@ culture_g_score: 60
 culture_g_justification: "Film de fantasy connu des amateurs de cinéma populaire, mais dont les possibilités de questions restent assez concentrées sur son univers et sa production."
 revue_claude: 2026-12-27
 ---
-![Image de Willow](https://upload.wikimedia.org/wikipedia/fr/0/07/Willow_1988.png)
+![[Pasted image 20261230104549.png]]
 
 ###### Questions
 
@@ -46,4 +46,4 @@ Le film [[Willow]], réalisé par [[Ron Howard]], est sorti en 1988 et produit p
 
 Ce film de fantasy suit les aventures du personnage principal, [[Willow Ufgood]], interprété par l'acteur [[Warwick Davis]], un fermier qui se trouve embarqué dans une quête pour protéger un enfant aux pouvoirs prophétiques. L
 
-e film a été tourné principalement en [[Nouvelle-Zélande]] et en [[Pays de Galles]], des lieux choisis pour leurs paysages enchanteurs. La musique du film a été composée par [[James Horner]], qui est également connu pour ses travaux sur [[Titanic]] et [[Avatar]].
+Le film a été tourné principalement en [[Nouvelle-Zélande]] et en [[Pays de Galles]], des lieux choisis pour leurs paysages enchanteurs. La musique du film a été composée par [[James Horner]], qui est également connu pour ses travaux sur [[Titanic]] et [[Avatar]].

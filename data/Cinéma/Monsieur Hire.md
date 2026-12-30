@@ -31,7 +31,7 @@ culture_g_score: 52
 culture_g_justification: "Adaptation solide de Simenon avec Michel Blanc, utile pour le cinéma français et la littérature policière, mais rarement incontournable."
 revue_claude: 2026-11-24
 ---
-![Image de Monsieur Hire](https://upload.wikimedia.org/wikipedia/commons/8/86/Monsieur_Hire_-_panoramio.jpg)
+![[Pasted image 20261230104750.png]]
 
 ###### Questions
 
@@ -43,4 +43,6 @@ Quel film de [[Patrice Leconte]], en compétition à Cannes en 1989, a une musiq
 
 ###### Description
 
-[[Monsieur Hire]] est un film réalisé par [[Patrice Leconte]], sorti en 1989. Il s'agit d'une adaptation du roman "[[Les Fiançailles de M. Hire]]" écrit par [[Georges Simenon]] en 1933. Le rôle principal de [[Monsieur Hire]] est incarné par l'acteur [[Michel Blanc]], connu pour sa performance captivante et énigmatique. La musique du film est composée par [[Michael Nyman]], ajoutant une dimension sonore inoubliable à cette œuvre cinématographique.
+[[Monsieur Hire]] est un film réalisé par [[Patrice Leconte]], sorti en 1989. Il s'agit d'une adaptation du roman "[[Les Fiançailles de M. Hire]]" écrit par [[Georges Simenon]] en 1933. 
+
+Le rôle principal de [[Monsieur Hire]] est incarné par l'acteur [[Michel Blanc]]. La musique du film est composée par [[Michael Nyman]].

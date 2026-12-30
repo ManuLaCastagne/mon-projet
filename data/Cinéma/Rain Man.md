@@ -25,7 +25,7 @@ culture_g_score: 92
 culture_g_justification: "Succès mondial associé aux Oscars, à Dustin Hoffman, à Tom Cruise et à la représentation de l’autisme, ce qui le rend très quizable."
 revue_claude: 2026-12-14
 ---
-![Image de Rain Man](https://upload.wikimedia.org/wikipedia/commons/b/b2/Let_it_rain_on_me.jpg)
+![[Pasted image 20261230104446.png]]
 
 ###### Questions
 
@@ -39,8 +39,4 @@ Quel film iconique de [[Barry Levinson]] a remporté l'[[Oscar du Meilleur Film]
 
 [[Rain Man]] est un film réalisé par [[Barry Levinson]] et sorti en [[1988]], qui met en avant les performances impressionnantes de [[Dustin Hoffman]] et [[Tom Cruise]]. 
 
-L'histoire tourne autour de la relation complexe entre deux frères, dont l'un est atteint du syndrome du savant, et l'œuvre a largement contribué à sensibiliser le grand public à l'autisme. 
-
-Un fait étonnant est que le film a été en partie responsable d'une augmentation de l'intérêt pour la ville de naissance de [[Barry Levinson]], [[Baltimore]], car certaines scènes ont été inspirées par ses souvenirs personnels de cette ville. 
-
-Rain Man a également établi un record en remportant quatre [[Oscars]], dont celui du meilleur film, et [[Dustin Hoffman]] a reçu l'Oscar du meilleur acteur pour sa performance, qui est souvent considérée comme un point culminant de sa carrière.
+Rain Man a remporté quatre [[Oscars]], dont celui du meilleur film, et [[Dustin Hoffman]] a reçu l'Oscar du meilleur acteur pour sa performance.
