@@ -29,7 +29,7 @@ culture_g_score: 52
 culture_g_justification: "Film singulier de Woody Allen, intéressant pour le faux documentaire et son procédé de caméléon social, mais peu fréquent."
 revue_claude: 2026-12-27
 ---
-![Image de Zelig](https://upload.wikimedia.org/wikipedia/commons/4/4e/Shturman_Zelig_headstone.jpg)
+![[Pasted image 20261230094327.png]]
 
 ###### Questions
 

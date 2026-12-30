@@ -37,6 +37,10 @@ Dans quel film de [[Joe Dante]] sorti en 1984, des créatures provoquent le chao
 
 Dans quel film le personnage de [[Randall Peltzer]] offre-t-il un [[Mogwai]] en cadeau de Noël à son fils, déclenchant une série d'événements désastreux ?
 
+Quel film de 1984 a connu deux suites, une en 1990 et une en 2023
+
 ###### Description
 
-Le film [[Gremlins]] est une comédie horrifique américaine sortie en 1984, réalisée par [[Joe Dante]] et produite par [[Steven Spielberg]]. L'histoire suit un jeune homme nommé [[Billy Peltzer]], interprété par [[Zach Galligan]], qui reçoit un mogwai nommé [[Gizmo]] pour Noël, mais des règles doivent être respectées pour éviter des catastrophes. À la suite de négligences, des créatures chaotiques appelées gremlins se multiplient dans la petite ville de [[Kingston Falls]]. Le film est célèbre pour son mélange unique d'horreur et d'humour, ainsi que pour avoir lancé une suite intitulée "Gremlins 2: The New Batch" en 1990.
+Le film [[Gremlins]] est une comédie horrifique américaine sortie en 1984, réalisée par [[Joe Dante]] et produite par [[Steven Spielberg]]. 
+
+L'histoire suit un jeune homme nommé [[Billy Peltzer]], interprété par [[Zach Galligan]], qui reçoit un mogwai nommé [[Gizmo]] pour Noël, mais des règles doivent être respectées pour éviter des catastrophes. À la suite de négligences, des créatures chaotiques appelées gremlins se multiplient dans la petite ville de [[Kingston Falls]]. Le film est célèbre pour son mélange unique d'horreur et d'humour, ainsi que pour avoir lancé une suite intitulée "Gremlins 2: The New Batch" en 1990.

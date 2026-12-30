@@ -29,7 +29,7 @@ culture_g_score: 80
 culture_g_justification: "Film oscarisé et très classique, à la croisée du cinéma, de la musique, de l’histoire et de la figure de Mozart."
 revue_claude: 2026-12-14
 ---
-![Image de Amadeus](https://upload.wikimedia.org/wikipedia/commons/7/76/Amadeus_%28ship%2C_1910%29%2C_S%C3%A8te_cf01.jpg)
+![[Pasted image 20261230095120.png]]
 
 ###### Questions
 
@@ -41,6 +41,8 @@ Quel film adaptant une pièce de [[Peter Shaffer]] a été tourné en grande par
 
 ###### Description
 
-Le film [[Amadeus]], réalisé par [[Milos Forman]] et sorti en 1984, est une adaptation de la pièce de théâtre éponyme de [[Peter Shaffer]]. Il met en lumière la rivalité musicale entre [[Wolfgang Amadeus Mozart]] et [[Antonio Salieri]] dans la Vienne du XVIIIe siècle, un thème qui a fasciné les cinéphiles et les amateurs d'histoire. Lauréat de huit Oscars, dont ceux du [[Meilleur Film]] et du [[Meilleur Réalisateur]], ce chef-d'œuvre a marqué l'industrie cinématographique par son interprétation mémorable de [[Wolfgang Amadeus Mozart]] par [[Tom Hulce]] et celle de [[Salieri]] par [[F. Murray Abraham]], qui a également remporté l'[[Oscar du Meilleur Acteur]].
+Le film [[Amadeus]], réalisé par [[Milos Forman]] et sorti en 1984, est une adaptation de la pièce de théâtre éponyme de [[Peter Shaffer]]. 
 
-La musique dans [[Amadeus]], principalement composée par [[Wolfgang Amadeus Mozart]] lui-même, joue un rôle central dans le récit et demeure une raison majeure de son succès, offrant au public moderne une immersion sans précédent dans le monde du grand compositeur.
+Il met en lumière la rivalité musicale entre [[Wolfgang Amadeus Mozart]] et [[Antonio Salieri]] dans la Vienne du XVIIIe siècle, un thème qui a fasciné les cinéphiles et les amateurs d'histoire.
+
+Lauréat de huit Oscars, dont ceux du [[Meilleur Film]] et du [[Meilleur Réalisateur]], ce chef-d'œuvre a marqué l'industrie cinématographique par son interprétation mémorable de [[Wolfgang Amadeus Mozart]] par [[Tom Hulce]] et celle de [[Salieri]] par [[F. Murray Abraham]], qui a également remporté l'[[Oscar du Meilleur Acteur]].
