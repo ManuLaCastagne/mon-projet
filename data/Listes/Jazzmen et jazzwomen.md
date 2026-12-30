@@ -23,7 +23,8 @@ type: catalogue
 ## Saxophonistes
 
 - [[Charlie Parker]] : États-Unis, né à Kansas City ; surnommé « Bird », pionnier du bebop.
-- [[Stan Getz]] : États-Unis ; lance la bossa nova avec « The Girl from Ipanema ».
+- [[Stan Getz]] : États-Unis ; lance la bossa nova aux États-Unis avec « Jazz Samba » (1962), puis « The Girl from Ipanema » (1963).
+- [[Manu Dibango]] : Cameroun ; « Soul Makossa » (1972), pionnier de la fusion entre jazz et musique africaine.
 
 ## Pianistes
 
@@ -36,6 +37,7 @@ type: catalogue
 
 - [[Django Reinhardt]] : né en Belgique en 1910, guitariste ; pionnier du jazz manouche, « Nuages ».
 - [[Stéphane Grappelli]] : France, violoniste ; cofonde le Quintette du Hot Club de France avec Django Reinhardt en 1934.
+- [[Thomas Dutronc]] : France, guitariste ; jazz manouche, « Comme un manouche sans guitare » (2007).
 - [[Charlie Mingus]] : États-Unis, contrebassiste ; « The Black Saint and the Sinner Lady ».
 
 ## Batterie et vibraphone
