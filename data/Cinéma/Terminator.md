@@ -28,7 +28,7 @@ culture_g_score: 93
 culture_g_justification: "Référence incontournable de la science-fiction populaire, ouvrant de nombreuses questions sur Cameron, Schwarzenegger, le voyage temporel et la saga."
 revue_claude: 2026-12-27
 ---
-![Image de Terminator](https://upload.wikimedia.org/wikipedia/commons/c/c0/Terminator_Skull_Head_Bust_from_Terminator_Salvation%2C_Earls_Court%2C_London_%28Ank_Kumar%2C_Infosys_Limited%29.jpg)
+![[Pasted image 20261230100342.png]]
 
 ###### Questions
 
@@ -40,10 +40,4 @@ Dans quel film de science-fiction de 1984 le personnage de [[Kyle Reese]] voyage
 
 ###### Description
 
-Le film "[[Terminator]]", réalisé par [[James Cameron]], a été lancé en [[1984]] et a marqué l'histoire du cinéma de science-fiction avec son scénario innovant et ses effets spéciaux révolutionnaires.
-
-[[Arnold Schwarzenegger]], qui incarne le célèbre cyborg assassin, est né à [[Thal]], en [[Autriche]], et a vu sa carrière d'acteur décoller grâce à ce rôle emblématique.
-
-Un fait étonnant à propos de [[Terminator]] est que le répliquant de [[Schwarzenegger]] ne prononce que 17 phrases dans le film entier, ce qui totalise environ 58 mots.
-
-Considéré comme un classique, [[Terminator]] a non seulement été un succès au box-office, mais il a également inspiré de nombreuses suites et produits dérivés.
+Le film "[[Terminator]]", réalisé par [[James Cameron]], a été diffusé en [[1984]].

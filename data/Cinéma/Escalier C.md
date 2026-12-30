@@ -29,7 +29,7 @@ culture_g_score: 40
 culture_g_justification: "Film français identifiable dans l’histoire du cinéma national, mais relativement obscur et peu rentable hors de quelques références précises."
 revue_claude: 2026-11-24
 ---
-![Image de Escalier C](https://upload.wikimedia.org/wikipedia/commons/4/49/Chambord_Escalier_RdC.JPG)
+![[Pasted image 20261230100548.png]]
 
 ###### Questions
 
@@ -37,4 +37,6 @@ Quel film de [[Jean-Charles Tacchella]] (1985), adapté d'un roman d'[[Elvire Mu
 
 ###### Description
 
-L'[[Escalier C]], situé dans les célèbres [[Studios de Cinecittà]] à Rome, a été le cadre de nombreux tournages de films iconiques depuis sa construction en 1937. Ce site a vu passer des légendes du cinéma telles que [[Federico Fellini]], qui y a tourné "[[La Dolce Vita]]" en 1960, un film qui a marqué l'histoire du cinéma italien. En 1959, le célèbre réalisateur [[Roberto Rossellini]] a également utilisé les installations du studio, notamment pour son film "[[Il Generale Della Rovere]]", récompensé du [[Lion d'or]] à la [[Mostra de Venise]]. Ces escaliers ont été immortalisés dans de nombreuses images cinématographiques, inscrivant ainsi [[Escalier C]] dans l'imaginaire collectif des cinéphiles du monde entier.
+Escalier C est un film français, réalisé par Jean-Charles Tacchella et sorti en 1985.
+
+On y suit la vie quotidienne d'un groupe de six locataires d'un immeuble. Au cœur du récit, la trajectoire de Forster Lafont, critique d'art spécialiste de [[Jérôme Bosch]]. Ce séducteur cynique et désagréable va faire l'apprentissage de la bienveillance à la suite du suicide d'une locataire. [[Jean-Pierre Bacri]] lui donne la réplique en tant que Bruno.
