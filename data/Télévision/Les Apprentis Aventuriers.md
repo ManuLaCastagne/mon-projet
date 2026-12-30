@@ -12,25 +12,20 @@ indice_1 :
 indice_2 : 
   - aventures en milieu hostile
 indice_3 : 
-  - Moundir
-indice_4 : 
   - téléréalité française
-indice_5 : 
+indice_4 : 
   - épreuves physiques
-indice_6 : 
+indice_5 : 
   - équipe et stratégie
+indice_6 : 
+  - Moundir
 culture_g_score: 24
 culture_g_justification: "Émission de téléréalité relativement spécialisée, dont les repères sont peu réutilisables en dehors de ce programme."
+revue_claude: 2026-12-30
 ---
 ![Image de Les Apprentis Aventuriers](https://upload.wikimedia.org/wikipedia/commons/5/57/Les_Faussaires_contre_les_Soviets%2C_1926.djvu)
 
 ###### Questions
-
-Quelle émission de téléréalité française, diffusée pour la première fois en 2016, met en compétition des candidats qui doivent survivre sur une île déserte avec un équipement limité ?
-
-Comment s'appelle le programme télévisé, conçu par [[W9]], où des couples affrontent des défis pour remporter une somme d'argent tout en vivant avec un minimum de ressources ?
-
-Quel show, animé par [[Moundir]] lors de ses premières saisons, a demandé aux participants de fabriquer eux-mêmes leur abri et de trouver de la nourriture pendant plusieurs semaines ?
 
 ###### Description
 

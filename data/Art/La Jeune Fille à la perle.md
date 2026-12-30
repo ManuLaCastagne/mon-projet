@@ -10,17 +10,17 @@ date:
 debut: 1665
 fin: 
 indice_1 : 
-  - peinture de Johannes Vermeer
-indice_2 : 
-  - titre anglais Girl with a Pearl Earring
-indice_3 : 
   - fait partie de l'âge d'or de la peinture néerlandaise
-indice_4 : 
+indice_2 : 
   - célèbre pour son turban bleu et jaune
-indice_5 : 
+indice_3 : 
   - souvent comparée à la Mona Lisa
-indice_6 : 
+indice_4 : 
+  - peinture de Johannes Vermeer
+indice_5 : 
   - perle accrochée à son oreille
+indice_6 : 
+  - titre anglais Girl with a Pearl Earring
 questions:
  - Quel célèbre tableau de Johannes Vermeer, réalisé vers 1662...
 pays:
@@ -28,16 +28,17 @@ pays:
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Tableau mondialement identifiable, La Jeune Fille à la perle revient très souvent via Vermeer, le cinéma, la littérature et les musées."
+revue_claude: 2026-12-30
 ---
 ![Image de La Jeune Fille à la perle](https://upload.wikimedia.org/wikipedia/commons/e/ee/La_jeune_fille_%C3%A0_la_perle_-_Vermeer_-_d%C3%A9tail_de_la_perle.png)
 
 ###### Questions
 
-Dans quel célèbre tableau, peint par [[Johannes Vermeer]] en 1665, peut-on voir une jeune femme portant un turban et une boucle d'oreille en perle ?
+Quel tableau de [[Johannes Vermeer]], peint vers 1665, montre une jeune femme coiffée d'un turban bleu et jaune ?
 
-Quel chef-d'œuvre est souvent surnommé la "[[Mona Lisa]] du Nord" et représente une femme mystérieuse tournée de profil avec une perle à l'oreille ?
+Quel tableau, surnommé la « Joconde du Nord », est conservé au [[Mauritshuis]] de La Haye ?
 
-Quel célèbre tableau a inspiré un roman de [[Tracy Chevalier]] en 1999, explorant l'histoire fictive de la création de ce tableau du XVIIe siècle ?
+Quel tableau a inspiré à [[Tracy Chevalier]] un roman paru en 1999, adapté au cinéma en 2003 ?
 
 ###### Description
 

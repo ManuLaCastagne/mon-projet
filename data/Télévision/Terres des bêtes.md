@@ -20,16 +20,11 @@ indice_6 :
   - écosystèmes
 culture_g_score: 12
 culture_g_justification: "Programme documentaire animalier obscur et peu identifiable, sans place notable dans les quiz généralistes."
+revue_claude: 2026-12-30
 ---
 ![Image de Terres des bêtes](https://upload.wikimedia.org/wikipedia/commons/0/0f/L%27esprit_des_b%C3%AAtes_%28IA_lespritdesbetes00tous%29.pdf)
 
 ###### Questions
-
-Dans quelle série documentaire animalière de 2022 peut-on suivre des histoires captivantes sur la faune à travers le monde entier ?
-
-Quel programme de [[National Geographic]] a été diffusé sur [[Disney+]] pour faire découvrir les différents écosystèmes de notre planète en mettant en avant la vie des animaux ?
-
-Quel est le titre de la série qui explore les relations entre les prédateurs et leurs proies dans leurs habitats naturels, offrant un aperçu fascinant et instructif de l'équilibre de la nature ?
 
 ###### Description
 

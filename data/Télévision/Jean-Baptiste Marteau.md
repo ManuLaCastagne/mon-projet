@@ -26,12 +26,13 @@ metier:
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Journaliste de télévision relativement peu connu, dont les principaux repères produisent peu de questions généralistes."
+revue_claude: 2026-12-30
 ---
 ![Image de Jean-Baptiste Marteau](https://upload.wikimedia.org/wikipedia/commons/1/13/Jean-Baptiste_Morvan_de_Bellegarde_-_Lettres_curieuses.jpg)
 
 ###### Questions
 
-Quel présentateur remplaçait [[David Pujadas]] lors du [[journal de 20 heures de France 2]] à partir de l'année 2011 ?
+Quel journaliste de [[France 2]] est devenu en septembre 2025 le joker de [[Léa Salamé]] à la présentation du journal de 20 heures ?
 ###### Description
 
 [[Jean-Baptiste Marteau]] est un journaliste français né le 21 mai 1983 à [[Paris]]. 

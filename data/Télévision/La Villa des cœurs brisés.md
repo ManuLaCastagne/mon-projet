@@ -21,14 +21,15 @@ indice_6 :
   - TFX
 culture_g_score: 24
 culture_g_justification: "Émission de téléréalité surtout connue d’un public spécialisé et offrant peu de réutilisations en culture générale."
+revue_claude: 2026-12-30
 ---
 ![Image de La Villa des cœurs brisés](https://upload.wikimedia.org/wikipedia/commons/4/46/Ren%C3%A9_Le_Coeur_Lili%2C_1915.djvu)
 
 ###### Questions
 
-Quel show télévisé a accueilli des candidates comme [[Nadège Lacroix]] et [[Coralie Porrovecchio]], et propose aux participants de surmonter des "crises de cœur" sous l'œil scrutateur de la télévision ?
+Quelle téléréalité, dont la première saison a été tournée en 2015 à [[Tulum]], au Mexique, réunit des candidats déçus en amour ?
 
-Dans quelle émission de télé-réalité diffusée sur [[TFX]] les participants résident-ils dans une maison luxueuse et sont-ils encadrés par la coach [[Lucie Mariotti]] pour résoudre leurs dilemmes amoureux ?
+Dans quelle émission de [[TFX]] la coach en séduction [[Lucie Mariotti]] organise-t-elle des rendez-vous amoureux pour les candidats ?
 
 ###### Description
 

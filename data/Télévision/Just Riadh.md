@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Créateur de contenu contemporain dont la notoriété reste principalement générationnelle et liée aux réseaux sociaux."
+revue_claude: 2026-12-30
 ---
 ![Image de Just Riadh](https://upload.wikimedia.org/wikipedia/commons/7/7a/Just_Riadh_2025.jpg)
 
@@ -34,7 +35,7 @@ culture_g_justification: "Créateur de contenu contemporain dont la notoriété 
 
 ###### Questions
 
-Qui a co-animé l'émission "La Grande Incruste" sur [[TF1]] aux côtés de [[Camille Combal]] en 2020 ?
+Quel humoriste franco-algérien, né à Sidi Bel Abbès en 1998, a fait équipe avec Abdallah dans « [[Pékin Express]] : Duos de choc » ?
 ###### Description
 
 [[Just Riadh]], de son vrai nom [[Riadh Belaïche]], est un créateur de contenu et animateur français né en [[Algérie]] et qui a grandi à [[Lyon]]. 

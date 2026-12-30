@@ -12,31 +12,32 @@ date:
 debut: 1946
 fin: 
 indice_1 : 
-  - Bosch
-indice_2 : 
-  - désert égyptien
-indice_3 : 
-  - tentations démoniaques
-indice_4 : 
-  - anachorète
-indice_5 : 
-  - Jérôme
-indice_6 : 
   - triptyque
+indice_2 : 
+  - anachorète
+indice_3 : 
+  - désert égyptien
+indice_4 : 
+  - Jérôme
+indice_5 : 
+  - Bosch
+indice_6 : 
+  - tentations démoniaques
 questions:
  - Avec la sculpture d'un moine embrassant une croix et sur lequel est allongée une femme nue, j'ai donné son titre à une oeuvre de Gustave Flaubert. Peint par Jérôme Bosch et Brueghel...
 culture_g_score: 71
 culture_g_justification: "La Tentation de Saint-Antoine est un thème transversal de peinture, littérature et iconographie religieuse, mais moins immédiatement associé à une œuvre unique."
+revue_claude: 2026-12-30
 ---
 ![Image de Tentation de Saint-Antoine](https://upload.wikimedia.org/wikipedia/commons/a/a0/F%C3%A9licien_Rops_-_La_tentation_de_Saint_Antoine.jpg)
 
 ###### Questions
 
-Quel est le titre du tableau peint par [[Salvador Dalí]] en 1946 représentant des éléphants aux pattes interminables portant des objets symboliques comme le fort coquin ?
+Quel tableau de [[Salvador Dalí]], peint en 1946 pour un concours lié à une adaptation de « [[Bel-Ami]] », montre des éléphants aux pattes arachnéennes ?
 
-Quelle est l'œuvre de littérature française inachevée écrite par [[Gustave Flaubert]] entre 1874 et 1876, inspirée par des légendes chrétiennes et explorant les visions du saint anachorète dans le désert ?
+Quel récit en prose de [[Gustave Flaubert]], publié en 1874 après deux versions de 1849 et 1856, fait dialoguer un anachorète avec des apparitions ?
 
-Quel est le sujet récurrent dans la peinture, illustré par [[Hieronymus Bosch]] vers 1500, qui représente les tentations subies par un ermite célèbre dans le désert égyptien ?
+Quel sujet, tiré de la vie d'un ermite du désert égyptien, [[Jérôme Bosch]] a-t-il peint dans un triptyque conservé à [[Lisbonne]] ?
 
 ###### Description
 

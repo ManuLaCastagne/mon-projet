@@ -37,13 +37,13 @@ questions:
 culture_g_score: 27
 culture_g_justification: "Comédie estivale de Michel Lang (1978), dixième du box-office de l'année, connue surtout des amateurs de cinéma populaire français."
 culture_g_justification_archive_a049: "Série estivale relativement récente et peu marquante, dont les questions restent essentiellement centrées sur son adaptation et son intrigue."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-30
 ---
 <!-- image retirée (arbitrage A049, 2026-12-28) : https://upload.wikimedia.org/wikipedia/commons/9/9e/Plage_de_Capbreton_avec_l%27hotel_de_la_Plage.jpg -->
 
 ###### Questions
 
-Quel film de [[Michel Lang]] sorti en 1978 a inspiré une série homonyme diffusée sur [[France 2]] à partir de 2014 ?
+Quel film de [[Michel Lang]], sorti le 11 janvier 1978, a inspiré une série télévisée homonyme ?
 
 Quelle comédie de 1978, tournée au Grand Hôtel des Bains de [[Locquirec]], suit les vacanciers d'un hôtel breton au mois d'août ?
 
