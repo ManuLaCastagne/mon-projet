@@ -7,21 +7,22 @@ tags:
 debut: 1911
 fin: 1985
 indice_1 : 
-  - Union soviétique
+  - santé déclinante
 indice_2 : 
-  - dirigeant
+  - Union soviétique
 indice_3 : 
-  - successeur d'Andropov
+  - dirigeant
 indice_4 : 
   - années 1980
 indice_5 : 
-  - santé déclinante
+  - successeur d'Andropov
 indice_6 : 
   - prédécesseur de Gorbatchev
 questions:
  - En 1985, quel homme politique soviétique, successeur de Iouri Andropov à la tête de l'URSS, disparaît au terme de 13 mois d'exercice du pouvoir?
 culture_g_score: 57
 culture_g_justification: "Dirigeant soviétique classique des quiz sur la succession d’Andropov et la période précédant Gorbatchev, mais à mandat très bref."
+revue_claude: 2026-12-31
 ---
 ![Image de Tcherneko]()
 
@@ -31,7 +32,7 @@ Quel dirigeant soviétique a succédé à [[Iouri Andropov]] en [[1984]], mais n
 
 Qui était le secrétaire général du [[Parti communiste de l'Union soviétique]] avant [[Mikhaïl Gorbatchev]] ?
 
-Quel chef d'État de l'[[URSS]] est mort en [[1985]], marquant le troisième décès de dirigeants soviétiques en seulement trois ans ?
+Quel secrétaire général du Parti communiste soviétique meurt à Moscou le 10 mars 1985, troisième dirigeant de l'URSS à mourir en moins de trois ans après [[Léonid Brejnev]] ?
 
 ###### Description
 

@@ -7,31 +7,30 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Hollande
-indice_2 : 
-  - bulbes
-indice_3 : 
-  - XVIIe siècle
-indice_4 : 
-  - tulipomanie
-indice_5 : 
   - spéculation
-indice_6 : 
+indice_2 : 
+  - Hollande
+indice_3 : 
+  - bulbes
+indice_4 : 
+  - XVIIe siècle
+indice_5 : 
   - fleur
+indice_6 : 
+  - tulipomanie
 questions:
  - En 1637, aux Pays-Bas, quelle fleur est au centre d'une vaste crise spéculative qui a ruiné de nombreux investisseurs?
 culture_g_score: 64
 culture_g_justification: "Sujet mémorable grâce à la tulipomanie et à l’histoire des Pays-Bas, mais dont la portée quiz reste concentrée sur quelques faits."
+revue_claude: 2026-12-31
 ---
 ![Image de Tulipes](https://upload.wikimedia.org/wikipedia/commons/e/ea/Tulipa_suaveolens_floriade_to_Canberra.jpg)
 
 ###### Questions
 
-Quelle fleur a provoqué une crise économique majeure aux Pays-Bas connue sous le nom de [[Tulipomanie]] au début du [[17ème siècle]] ?
+Quelles fleurs le botaniste [[Charles de l'Écluse]] fait-il planter vers 1593 dans le jardin botanique de l'[[université de Leyde]], début de leur culture aux Provinces-Unies ?
 
-Quelle plante était si précieuse au [[17ème siècle]] qu'une seule de ses bulbes pouvait se vendre pour le prix d'une maison à [[Amsterdam]] ?
-
-Quel est le sujet principal de la spéculation florale qui a conduit à un effondrement financier en [[1637]] aux [[Pays-Bas]] ?
+Quelles fleurs voient en 1637 le prix d'un seul de leurs oignons atteindre la valeur de deux maisons, ou quinze fois le salaire annuel d'un artisan ?
 
 ###### Description
 

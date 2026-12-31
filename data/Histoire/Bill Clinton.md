@@ -11,9 +11,9 @@ indice_1 :
 indice_2 : 
   - gouverneur de l'Arkansas
 indice_3 : 
-  - Democratic Party
-indice_4 : 
   - impeachment
+indice_4 : 
+  - Democratic Party
 indice_5 : 
   - Président des États-Unis
 indice_6 : 

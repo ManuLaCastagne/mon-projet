@@ -7,24 +7,24 @@ tags:
 debut: 1746
 fin: 1795
 indice_1 : 
-  - Révolution française
+  - guillotiné en 1795
 indice_2 : 
-  - Comité de salut public
-indice_3 : 
-  - accusateur public
-indice_4 : 
-  - Tribunal révolutionnaire
-indice_5 : 
   - "requiert la mort de Marie-Antoinette en octobre 1793"
+indice_3 : 
+  - Comité de salut public
+indice_4 : 
+  - Révolution française
+indice_5 : 
+  - Tribunal révolutionnaire
 indice_5_archive_cm034:
   - "procès de Louis XVI"
 indice_6 : 
-  - guillotiné en 1795
+  - accusateur public
 questions:
  - Ayant la réputation d'une rigueur implacable, je dois mon surnom de pourvoyeur de la guillotine au grand nombre de personnes que je fis exécuter.
 culture_g_score: 60
 culture_g_justification: "Figure classique de la Terreur, mobilisable autour du Tribunal révolutionnaire, de la Révolution et du procès de Marie-Antoinette."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-31
 ---
 
 ![Image de Fouquier-Tinville](https://upload.wikimedia.org/wikipedia/commons/d/de/Antoine_Quentin_Fouquier_de_Tinville.png)

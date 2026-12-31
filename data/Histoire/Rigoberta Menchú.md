@@ -9,17 +9,17 @@ tags:
 debut: 1959
 fin: 
 indice_1 : 
-  - Prix Nobel de la paix 1992
-indice_2 : 
-  - défenseure des droits des peuples autochtones
-indice_3 : 
-  - originaire du Guatemala
-indice_4 : 
-  - engagée contre la guerre civile guatémaltèque
-indice_5 : 
-  - écrivain de Moi
-indice_6 : 
   - candidate à la présidentielle de 2007
+indice_2 : 
+  - engagée contre la guerre civile guatémaltèque
+indice_3 : 
+  - défenseure des droits des peuples autochtones
+indice_4 : 
+  - originaire du Guatemala
+indice_5 : 
+  - Prix Nobel de la paix 1992
+indice_6 : 
+  - écrivain de Moi
 questions:
  - En 1992, quelle femme politique guatémaltèque, militant pour les droits des populations indigènes de son pays, a reçu le prix Nobel de la paix?
 nationalite:
@@ -29,7 +29,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Prix Nobel de la paix et figure des peuples autochtones, connue surtout à travers l’histoire contemporaine de l’Amérique latine."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-31
 ---
 ![Image de Rigoberta Menchú](https://upload.wikimedia.org/wikipedia/commons/1/1f/Rigoberta_Menchu_2009_cropped.jpg)
 

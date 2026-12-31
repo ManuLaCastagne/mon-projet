@@ -22,16 +22,17 @@ questions:
  - Quel droit en 1791 est supprimé à l'entrée de Paris ?
 culture_g_score: 60
 culture_g_justification: "Ancien impôt urbain français identifiable par les barrières d’octroi, avec quelques angles historiques et administratifs classiques."
+revue_claude: 2026-12-31
 ---
 ![Image de Octroi](https://upload.wikimedia.org/wikipedia/commons/c/cb/Nantes_Octroi_02.jpg)
 
 ###### Questions
 
-Quel terme administratif, supprimé à Paris en [[1943]], désignait un droit perçu sur les marchandises entrant dans une ville ?
+Quelle contribution indirecte, perçue par les municipalités sur les marchandises entrant en ville, est supprimée définitivement en 1943 par le gouvernement [[Pierre Laval]] ?
 
-Quel système fiscal, ayant existé sous l'[[Ancien Régime]], était chargé de prélever des taxes sur les produits alimentaires aux portes des villes françaises ?
+Quelle taxe justifie l'érection en 1785 de barrières autour de Paris, dont les pavillons sont dessinés par [[Claude-Nicolas Ledoux]] ?
 
-Quelle institution, souvent représentée par une barrière aux entrées de ville, a été abolie en France au cours de la [[Seconde Guerre mondiale]] ?
+Quelle taxe municipale, supprimée par l'Assemblée constituante le 20 janvier 1791, est rétablie par le [[Directoire]] le 18 octobre 1798 ?
 
 ###### Description
 

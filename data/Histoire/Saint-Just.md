@@ -7,17 +7,17 @@ tags:
 debut: 1767
 fin: 1794
 indice_1 : 
-  - Révolution française
+  - Comité de salut public
 indice_2 : 
   - député Montagnard
 indice_3 : 
-  - Comité de salut public
-indice_4 : 
-  - proche de Robespierre
-indice_5 : 
-  - idéaux républicains
-indice_6 : 
   - exécuté en 1794
+indice_4 : 
+  - idéaux républicains
+indice_5 : 
+  - Révolution française
+indice_6 : 
+  - proche de Robespierre
 questions:
 culture_g_score: 80
 culture_g_justification: "Figure marquante de la Révolution française, fréquemment associée à la Terreur, au Comité de salut public et à Robespierre."

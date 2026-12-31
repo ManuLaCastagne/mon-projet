@@ -17,6 +17,7 @@ indice_6:
   - succédé par Albert II
 culture_g_score: 52
 culture_g_justification: "Roi des Belges du XXe siècle, utile pour l'histoire politique belge mais moins fréquent et transversal qu'un grand monarque européen."
+revue_claude: 2026-12-31
 ---
 ![Image de Baudouin Ier](https://upload.wikimedia.org/wikipedia/commons/a/a4/32._Baudouin_Ier%2C_roi_de_J%C3%A9rusalem%2C_et_son_%C3%A9pouse_Constance_de_Sicile.jpg)
 
@@ -24,9 +25,9 @@ culture_g_justification: "Roi des Belges du XXe siècle, utile pour l'histoire p
 
 De 1951 à 1993, quel souverain a régné sur la Belgique ?
 
-Quel fils d'un membre de la famille royale belge qui a abdiqué temporairement en [[1950]] est devenu officiellement roi qu'en [[1951]] après une régence ?
+Quel fils de [[Léopold III]] est nommé « Prince royal » le 11 août 1950, avant de monter sur le trône belge le 17 juillet 1951 ?
 
-Quel roi des Belges a signé en [[1956]] la loi sur l'enseignement controversée en Belgique, connue sous le nom de "loi unique", qui a provoqué une importante crise politique et sociale dans le pays ?
+Quel roi des Belges refuse en 1990 de sanctionner la loi dépénalisant l'avortement, ce qui conduit le gouvernement à le déclarer « dans l'impossibilité de régner » ?
 
 ###### Description
 

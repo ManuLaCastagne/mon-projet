@@ -7,17 +7,17 @@ tags:
 debut: 1738
 fin: 1815
 indice_1 : 
-  - inventeur de la toile de Jouy
+  - collabore avec Marie-Antoinette
 indice_2 : 
-  - manufacturier du XVIIIe siècle
+  - travaille à Versailles et à Paris
 indice_3 : 
-  - fonde une manufacture à Jouy-en-Josas
+  - manufacturier du XVIIIe siècle
 indice_4 : 
   - célèbre pour l'impression sur étoffe
 indice_5 : 
-  - travaille à Versailles et à Paris
+  - fonde une manufacture à Jouy-en-Josas
 indice_6 : 
-  - collabore avec Marie-Antoinette
+  - inventeur de la toile de Jouy
 nationalite:
   - "France"
 metier:
@@ -25,16 +25,17 @@ metier:
 identite: a_verifier
 culture_g_score: 56
 culture_g_justification: "Industriel associé aux toiles de Jouy et à l’histoire textile française, utile dans quelques questions d’artisanat et d’industrie."
+revue_claude: 2026-12-31
 ---
 ![Image de Christophe-Philippe Oberkampf](https://upload.wikimedia.org/wikipedia/commons/d/de/Christophe-Philippe_Oberkampf_%281738-1815%29.jpg)
 
 ###### Questions
 
-Quel industriel, d'origine allemande, a fondé en 1759 la manufacture de toile imprimée renommée de [[Jouy-en-Josas]] ?
+Quel industriel d'origine allemande imprime le 1er mai 1760 les premières toiles de sa manufacture de [[Jouy-en-Josas]] ?
 
-Quel inventeur a été anobli par [[Louis XVI]] en 1787 pour ses contributions remarquables à l'industrie textile française ? <!-- score: 4 -->
+Quel manufacturier, anobli par lettre de mérite en 1787, prend pour devise « Recte et vigilanter » ?
 
-Quel entrepreneur est à l'origine de la célébrité des toiles de [[Jouy]] au XVIIIe siècle grâce à ses innovations en matière de techniques d'impression ?
+À quel manufacturier [[Napoléon Ier|Napoléon]] remet-il le 20 juin 1806 sa propre croix d'officier de la [[Légion d'honneur]], lors d'une visite de ses ateliers ?
 
 ###### Description
 

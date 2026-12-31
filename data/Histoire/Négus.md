@@ -7,29 +7,28 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Haïlé Sélassié
-indice_2 : 
-  - Éthiopie
-indice_3 : 
   - Couronnement
-indice_4 : 
+indice_2 : 
   - Monarchie
-indice_5 : 
-  - Négus Ménélik II
-indice_6 : 
+indice_3 : 
   - Ras Tafari
+indice_4 : 
+  - Haïlé Sélassié
+indice_5 : 
+  - Éthiopie
+indice_6 : 
+  - Négus Ménélik II
 culture_g_score: 48
 culture_g_justification: "Titre historique éthiopien associé à Haïlé Sélassié, intéressant mais moins fréquent que la personnalité elle-même."
+revue_claude: 2026-12-31
 ---
 ![Image de Négus]()
 
 ###### Questions
 
-Quel était le titre porté par les empereurs d'[[Éthiopie]] de 1270 jusqu'à la chute de la monarchie en 1974 ?
+Quel titre de noblesse éthiopien, équivalent de roi, ne doit pas être confondu avec celui de « roi des rois » porté par l'empereur ?
 
-Quel mot désignait à la fois le souverain éthiopien et un haut rang de la noblesse dans l'[[Empire d'Abyssinie]] durant le 19ème siècle ? 
-
-Quel terme était utilisé pour la devise éthiopienne avant l'introduction du birr éthiopien en 1945 ?
+Quel titre [[Ménélik II]] porte-t-il comme souverain du Choa, avant de se faire couronner empereur d'Éthiopie le 3 novembre 1889 ?
 
 ###### Description
 

@@ -7,17 +7,17 @@ tags:
 debut: 1850
 fin: 
 indice_1 : 
-  - 1850
-indice_2 : 
-  - éducation
-indice_3 : 
-  - Alfred de Falloux
-indice_4 : 
-  - écoles privées
-indice_5 : 
-  - liberté d'enseignement
-indice_6 : 
   - IIe République
+indice_2 : 
+  - 1850
+indice_3 : 
+  - écoles privées
+indice_4 : 
+  - liberté d'enseignement
+indice_5 : 
+  - éducation
+indice_6 : 
+  - Alfred de Falloux
 questions:
  - Quel nom porte la loi de 1850 libérant les professeurs dans leur exercice ?
 pays:
@@ -25,12 +25,13 @@ pays:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Loi classique de l’histoire scolaire et religieuse française, mais moins incontournable que les grandes lois républicaines."
+revue_claude: 2026-12-31
 ---
 ![Image de Loi Falloux](https://upload.wikimedia.org/wikipedia/commons/0/04/Alfred_de_Falloux_Disderi_BNF_Gallica.jpg)
 
 ###### Questions
 
-Quel texte législatif controversé, adopté en [[1850]] sous le gouvernement de [[Napoléon III]], a permis la création d'écoles secondaires catholiques tout en augmentant l'influence de l'Église sur l'enseignement en France ? <!-- score: 5 -->
+Quelle loi du 15 mars 1850, du nom d'un ministre de l'Instruction publique du président [[Louis-Napoléon Bonaparte]], instaure la liberté de l'enseignement secondaire ?
 ###### Description
 
 La [[Loi Falloux]], promulguée en [[1850]], sous la Deuxième République en France, est un ensemble de dispositions législatives visant à réorganiser le système éducatif français. 

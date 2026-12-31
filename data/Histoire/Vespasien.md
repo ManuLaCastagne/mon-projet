@@ -7,22 +7,22 @@ tags:
 debut: -9
 fin: 79
 indice_1 : 
-  - Empereur romain
-indice_2 : 
-  - Flaviens
-indice_3 : 
-  - Colisée
-indice_4 : 
-  - réformes fiscales
-indice_5 : 
   - révolte juive
-indice_6 : 
+indice_2 : 
   - succession après Néron
+indice_3 : 
+  - réformes fiscales
+indice_4 : 
+  - Flaviens
+indice_5 : 
+  - Empereur romain
+indice_6 : 
+  - Colisée
 questions:
  - La révolte gauloise. Reconstruisant le Capitole et débutant la construction du Colisée, je restaure l'ordre et instaure des taxes, comme celle sur l'usage des latrines publiques…
 culture_g_score: 64
 culture_g_justification: "Empereur romain associé au Colisée et à la dynastie flavienne, important mais moins transversal que les grandes figures impériales."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-31
 ---
 
 ![Image de Vespasien](https://upload.wikimedia.org/wikipedia/commons/6/66/Head_of_Vespasianus_in_Palazzo_Massimo_%28Rome%29.jpg)
@@ -30,11 +30,11 @@ revue_claude: 2026-12-27
 
 ###### Questions
 
-Quel empereur romain a instauré en 70 après J.-C. une taxe sur l'utilisation des latrines publiques, également connues sous le nom de "pissotières" ? <!-- score: 3 -->
+Quel empereur romain, à qui son fils [[Titus]] reprochait d'avoir taxé la collecte d'urine, aurait répondu que « l'argent n'a pas d'odeur » ?
 
-Par quel empereur romain, qui a commencé la construction du célèbre [[Colisée de Rome]] en 72 après J.-C., le monument a-t-il été initialement commandé ? 
+Quel empereur romain entreprend en 70 la construction du [[Colisée]], achevé en 80 par son fils ?
 
-Qui fut proclamé empereur par ses troupes en [[Jordanie]] actuelle en 69 après J.-C. pendant la [[Guerre des Quatre Empereurs]] ?
+Quel général romain est proclamé empereur le 1er juillet 69 à [[Alexandrie]], sous l'impulsion du préfet d'Égypte [[Tiberius Julius Alexander]] ?
 
 ###### Description
 

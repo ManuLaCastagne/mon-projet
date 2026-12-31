@@ -7,21 +7,23 @@ tags:
 debut: 1907
 fin: 1999
 indice_1:
-  - Premier ministre de France de 1968 à 1969
+  - A été ambassadeur en Égypte et en Allemagne
 indice_2:
-  - Ministre des Affaires étrangères de 1958 à 1968
+  - Précurseur de la politique de la détente pendant la guerre froide
 indice_3:
-  - Il a servi sous la présidence de Charles de Gaulle
+  - Ministre des Affaires étrangères de 1958 à 1968
 indice_4:
   - Né en 1907 et décédé en 1999
 indice_5:
-  - A été ambassadeur en Égypte et en Allemagne
+  - Il a servi sous la présidence de Charles de Gaulle
 indice_6:
-  - Précurseur de la politique de la détente pendant la guerre froide
+  - Premier ministre de France de 1968 à 1969
 questions:
-  - Quel 1er ministre démissionne en même temps de Charles de Gaulle après 1 an d'exercice ?
 culture_g_score: 47
 culture_g_justification: "Ancien Premier ministre et diplomate important de la Ve République, mais peu connu en dehors des questions politiques spécialisées."
+questions_tv_archivees:
+  - Quel 1er ministre démissionne en même temps de Charles de Gaulle après 1 an d'exercice ?
+revue_claude: 2026-12-31
 ---
 ![Image de Maurice Couve-de-Murville](https://upload.wikimedia.org/wikipedia/commons/6/66/Maurice_Couve_de_Murville_and_Roger_Seydoux.jpg)
 
@@ -29,9 +31,11 @@ culture_g_justification: "Ancien Premier ministre et diplomate important de la V
 
 Quel homme politique français a été nommé Premier ministre sous la présidence de [[Charles de Gaulle]] en [[1968]] ? <!-- score: 3 -->
 
-Qui a été nommé ministre des Affaires étrangères de France après la crise de [[Suez]] en [[1956]] ?
+Quel homme politique, premier titulaire des Affaires étrangères sous la Ve République, détient le record de durée à ce poste, avec dix ans ?
 
-Quel diplomate a servi comme ambassadeur de France en [[Égypte]] avant de devenir ministre des Affaires étrangères en [[1958]] ? <!-- score: 4 -->
+Quel diplomate, ambassadeur au Caire de 1950 à 1954, représente ensuite la France auprès de l'OTAN, puis à Washington et à Bonn ?
+
+Quel Premier ministre, nommé en juillet 1968, voit son gouvernement prendre fin en juin 1969, après la démission du général [[Charles de Gaulle]] ? <!-- source: tv -->
 
 ###### Description
 

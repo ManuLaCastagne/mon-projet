@@ -7,17 +7,17 @@ tags:
 debut: 1828
 fin: 1923
 indice_1:
-  - ministre des Travaux publics
-indice_2:
-  - quatre fois président du Conseil
-indice_3:
   - loi sur l'enseignement secondaire féminin
-indice_4:
-  - sénateur inamovible
-indice_5:
-  - plan Freycinet pour le développement du réseau ferroviaire
-indice_6:
+indice_2:
   - partisan de l'instruction obligatoire
+indice_3:
+  - sénateur inamovible
+indice_4:
+  - ministre des Travaux publics
+indice_5:
+  - quatre fois président du Conseil
+indice_6:
+  - plan Freycinet pour le développement du réseau ferroviaire
 nationalite:
   - "France"
 metier:
@@ -25,18 +25,19 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Homme politique de la Troisième République associé au plan Freycinet, mais personnalité peu connue hors de l’histoire institutionnelle."
+revue_claude: 2026-12-31
 ---
 ![Image de Charles de Freycinet](https://upload.wikimedia.org/wikipedia/commons/4/41/Freycinet%2C_de_Saulces_de%2C_Charles%2C_Nadar%2C_Gallica.jpg)
 
 ###### Questions
 
-En 1879, pour améliorer les conditions de navigation, quel ministre des Travaux publics a lancé un "Plan" qui porte son nom ?
+Quel ministre des Travaux publics de 1877 à 1879 a laissé son nom au gabarit des canaux institué à cette période ?
 
-Quel homme politique français a été Premier ministre à quatre reprises entre [[1879]] et [[1892]] ? <!-- score: 2 -->
+Quel homme politique est quatre fois président du Conseil entre 1879 et 1892, la première fois appelé par [[Jules Grévy]] ?
 
-Qui a donné son nom à un plan ambitieux de modernisation des chemins de fer français à la fin du [[19e siècle]] ?
+Quel ingénieur des mines, devenu homme d'État, est sénateur de la Seine de 1876 à 1920 ?
 
-Quel ministre des Travaux publics a pris une décision majeure en [[1880]] permettant aux femmes de passer le baccalauréat ?
+Sous quel président du Conseil est votée la loi du 27 février 1880 excluant les ecclésiastiques du Conseil supérieur de l'instruction publique ?
 
 ###### Description
 

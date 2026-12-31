@@ -7,29 +7,30 @@ tags:
 debut: 1808
 fin: 1893
 indice_1 : 
-  - Président de la République française
-indice_2 : 
   - origine irlandaise
-indice_3 : 
+indice_2 : 
   - crise du 16 mai 1877
-indice_4 : 
-  - déclaration j'y suis
-indice_5 : 
-  - j'y reste
-indice_6 : 
+indice_3 : 
   - maréchal de France
+indice_4 : 
+  - Président de la République française
+indice_5 : 
+  - déclaration j'y suis
+indice_6 : 
+  - j'y reste
 culture_g_score: 59
 culture_g_justification: "Mac Mahon est utile pour la Troisième République et quelques anecdotes politiques, sans constituer une figure historique prioritaire."
+revue_claude: 2026-12-31
 ---
 ![Image de Mac Mahon](https://upload.wikimedia.org/wikipedia/commons/e/e2/Le_mar%C3%A9chal_de_Mac_Mahon%2C_duc_de_Magenta_%E2%80%93_unframed.jpg)
 
 ###### Questions
 
-Quel maréchal français, devenu le premier président de la [[Troisième République]], a démissionné en [[1879]] ?
+Quel maréchal de France succède à [[Adolphe Thiers]] à la présidence de la République le 24 mai 1873, avant de démissionner le 30 janvier 1879 ?
 
-Qui a prononcé en [[1875]] la célèbre phrase « Que d'eau ! Que d'eau ! » en constatant les inondations de la [[Garonne]] lors d'une visite officielle ? 
+Quel président de la République s'exclame « Que d'eau, que d'eau ! » à son arrivée à Toulouse le 26 juin 1875, devant les inondations de la [[Garonne]] ?
 
-Quel président français a été en poste lors de la crise du 16 mai [[1877]], où il dissolut l'[[Assemblée Nationale]] ?
+Quel président de la République ouvre la crise du 16 mai 1877, qui aboutit à la dissolution de la Chambre des députés ?
 
 ###### Description
 

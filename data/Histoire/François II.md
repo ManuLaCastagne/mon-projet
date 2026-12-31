@@ -7,22 +7,23 @@ tags:
 debut: 1544
 fin: 1560
 indice_1 : 
-  - Marie Stuart
-indice_2 : 
-  - fils d'Henri II
-indice_3 : 
-  - roi de France
-indice_4 : 
   - début du règne en 1559
-indice_5 : 
+indice_2 : 
   - décès à 16 ans
-indice_6 : 
+indice_3 : 
+  - fils d'Henri II
+indice_4 : 
+  - roi de France
+indice_5 : 
   - mari d'une reine d'Écosse
+indice_6 : 
+  - Marie Stuart
 questions:
- - Durant la minorité de quel fils, alors âgé de 9 ans, Catherine de Médicis assura-t-elle la régence?
 culture_g_score: 60
 culture_g_justification: "Roi de France au règne bref, surtout retenu pour Marie Stuart, les Valois et les débuts des guerres de Religion."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-31
+questions_tv_archivees:
+  - Durant la minorité de quel fils, alors âgé de 9 ans, Catherine de Médicis assura-t-elle la régence?
 ---
 ![Image de François II](https://upload.wikimedia.org/wikipedia/commons/b/bf/Portrait_du_roi_de_France_Fran%C3%A7ois_II.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/d/d7/Jean-Fran%C3%A7ois_Millet_%28II%29_001.jpg -->
@@ -31,9 +32,11 @@ revue_claude: 2026-12-27
 
 Quel roi de France a régné de [[1559]] à [[1560]] et est décédé à l'âge de 16 ans après un règne de seulement 17 mois ?  
 
-Quel époux de [[Marie Stuart]], reine d'Écosse, fut couronné roi de France à l'âge de 15 ans et faisait partie des [[Valois]] ?  
+Quel roi de France, sacré à Reims le 21 septembre 1559 par le cardinal de Lorraine, confie le gouvernement aux [[Maison de Guise|Guise]], oncles de son épouse ?
 
-Quel fils aîné de [[Henri II]] et de [[Catherine de Médicis]] fut le premier à porter le titre de roi de France sans gouverner réellement à cause de sa santé fragile ?
+Quel fils aîné d'[[Henri II]] et de [[Catherine de Médicis]] doit faire face en 1560 à la [[conjuration d'Amboise]] ?
+
+Quel fils aîné de [[Catherine de Médicis]], fiancé dès l'âge de quatre ans à [[Marie Stuart]], devient roi de France à quinze ans ? <!-- source: tv -->
 
 ###### Description
 

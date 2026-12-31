@@ -22,16 +22,11 @@ questions:
  - Au XVIIe siècle, dans le vocabulaire des Précieuses, quels organes du corps humain étaient considérés comme le miroir de l'âme?
 culture_g_score: 56
 culture_g_justification: "Proverbe très connu, mais offrant peu d’angles de quiz réellement indépendants."
+revue_claude: 2026-12-31
 ---
 ![Image de Les yeux sont le miroir de l'âme](https://upload.wikimedia.org/wikipedia/commons/a/ac/Les_probl%C3%A8mes_de_l%27%C3%A2me_%28IA_b21927558%29.pdf)
 
 ###### Questions
-
-Quel proverbe français célèbre, dont l'origine remonte au [[Moyen Âge]], était souvent utilisé par les philosophes et écrivains de la [[Renaissance]] pour signifier que les émotions et les vérités d'une personne peuvent être perçues dans son regard?
-
-Cette expression souvent attribuée à [[Cicéron]], orateur et homme d'État romain du Ier siècle av. J.-C., s'est popularisée à travers les siècles pour signifier que les intentions profondes d'une personne peuvent être perçues par l'observation attentive de quelle partie du corps humain?
-
-Selon l'ouvrage de [[Léonard de Vinci]] en 1490, quel est le fameux dicton qui décrit comment une personne attentive peut discerner le caractère et les émotions d'autrui simplement par l'observation attentive d'une caractéristique faciale?
 
 ###### Description
 
