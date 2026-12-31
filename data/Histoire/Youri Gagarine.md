@@ -7,17 +7,17 @@ tags:
 debut: 1934
 fin: 1968
 indice_1 : 
-  - cosmonaute soviétique
-indice_2 : 
-  - premier homme dans l'espace
-indice_3 : 
-  - vol spatial Vostok 1
-indice_4 : 
-  - le 12 avril 1961
-indice_5 : 
   - héros de l'Union soviétique
-indice_6 : 
+indice_2 : 
   - Soviétique né en 1934
+indice_3 : 
+  - le 12 avril 1961
+indice_4 : 
+  - vol spatial Vostok 1
+indice_5 : 
+  - cosmonaute soviétique
+indice_6 : 
+  - premier homme dans l'espace
 questions:
  - Je dois ma gloire à un périple de 108 minutes à bord du vaisseau Vostok, en orbite autour de la Terre. Cosmonaute soviétique ayant été le 1er homme à effectuer un vol spatial en 61, je suis…
 nationalite:
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Premier humain dans l’espace, Gagarine est un repère universel de la conquête spatiale, de la guerre froide et de l’histoire soviétique."
+revue_claude: 2026-12-31
 ---
 ![Image de Youri Gagarine](https://upload.wikimedia.org/wikipedia/commons/e/e5/Yuri_Gagarin_%281961%29_-_Restoration.jpg)
 
@@ -34,7 +35,7 @@ Quel cosmonaute soviétique est devenu en [[1961]] le premier être humain à vo
 
 Qui a effectué un tour complet de la Terre à bord de la capsule [[Vostok 1]] ?
 
-Quel commandant de la mission [[Vostok]] est revenu sur Terre le 12 avril [[1961]] après avoir passé 108 minutes en orbite ?
+Quel cosmonaute meurt le 27 mars 1968, à 34 ans, au cours d'un entraînement aérien aux commandes de son MiG-15 ?
 
 ###### Description
 

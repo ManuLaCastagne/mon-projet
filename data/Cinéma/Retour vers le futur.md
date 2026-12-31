@@ -29,9 +29,10 @@ pays:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Trilogie et film cultes mondialement connus, offrant une exceptionnelle variété de questions sur le voyage temporel, les personnages, les objets et le cinéma."
-revue_claude: 2026-12-14
+revue_claude: 2026-12-31
 ---
-![Image de Retour vers le futur](https://upload.wikimedia.org/wikipedia/commons/3/3e/Horloge_retour_vers_le_futur_cropped.jpg)
+![Image de Retour vers le futur](https://upload.wikimedia.org/wikipedia/commons/9/93/Amsterdam_Motor_Show_2023_-_32.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/3/3e/Horloge_retour_vers_le_futur_cropped.jpg -->
 
 ###### Questions
 

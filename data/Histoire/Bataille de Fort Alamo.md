@@ -7,19 +7,20 @@ tags:
 debut: 1836
 fin: 1836
 indice_1 : 
-  - Texas
+  - mission espagnole
 indice_2 : 
   - 1836
 indice_3 : 
   - siège
 indice_4 : 
-  - Davy Crockett
-indice_5 : 
-  - mission espagnole
-indice_6 : 
   - indépendance du Mexique
+indice_5 : 
+  - Texas
+indice_6 : 
+  - Davy Crockett
 culture_g_score: 80
 culture_g_justification: "Siège héroïsé de la révolution texane, relié à Davy Crockett, au Texas, au Mexique et à la culture populaire américaine."
+revue_claude: 2026-12-31
 ---
 ![Image de Bataille de Fort Alamo](https://upload.wikimedia.org/wikipedia/commons/1/1e/Alamo_pano.jpg)
 
@@ -29,7 +30,7 @@ Quel événement historique de 1836 a vu un petit groupe de Texiens tenir tête 
 
 Dans quel affrontement William B. Travis, James Bowie, et [[Davy Crockett]] ont-ils perdu la vie face à l'armée du général [[Antonio López de Santa Anna]] ?
 
-Quel siège célèbre, survenu au cours de la révolution texane, s'est déroulé pendant 13 jours, du 23 février au 6 mars, dans la mission de [[San Antonio de Béxar]] ?
+Pendant quel siège de 1836 [[William B. Travis]] répond-il par un coup de canon au drapeau rouge-sang hissé par les Mexicains, signe qu'il n'y aurait aucun prisonnier ?
 
 ###### Description
 

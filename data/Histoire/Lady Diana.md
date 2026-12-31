@@ -7,31 +7,32 @@ tags:
 debut: 1961
 fin: 1997
 indice_1:
-  - Princesse de Galles
+  - icône de mode
 indice_2:
-  - mariage avec le prince Charles
+  - engagement humanitaire
 indice_3:
-  - mère de William et Harry
+  - Princesse de Galles
 indice_4:
   - tragédie à Paris en 1997
 indice_5:
-  - engagement humanitaire
+  - mariage avec le prince Charles
 indice_6:
-  - icône de mode
+  - mère de William et Harry
 culture_g_score: 92
 culture_g_justification: Lady Diana est une figure mondialement connue, fréquemment interrogée sur la monarchie britannique, l’humanitaire, les médias et sa mort à Paris.
+revue_claude: 2026-12-31
 ---
 ![Image de Lady Diana](https://upload.wikimedia.org/wikipedia/commons/f/f3/Diana%2C_Princess_of_Wales_1997_%282%29_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel membre de la famille royale britannique né en 1961 a tragiquement perdu la vie dans un accident de voiture à [[Paris]] en [[1997]] ?
+Quelle princesse de Galles meurt le 31 août 1997 dans un accident de voiture, dans le tunnel du pont de l'Alma, à Paris ?
 
 En 1981, quelle Anglaise portait une robe à manches bouffantes assortie d'une très longue traîne lorsqu'elle a épousé le [[prince Charles]] ?
 
-Quel personnage célèbre a été surnommé la "Princesse des cœurs" en raison de son engagement humanitaire avant sa mort en [[1997]] ?
+Quelle princesse britannique est surnommée « la princesse des cœurs » ou « la princesse du peuple » ?
 
-Quel est le pseudonyme de [[Diana Spencer]] ?
+Quelle princesse se rend en janvier 1997 en Angola auprès de victimes de mines antipersonnel, pour soutenir les projets de déminage du [[HALO Trust]] ?
 
 ###### Description
 

@@ -7,21 +7,22 @@ tags:
 debut: 1831
 fin: 
 indice_1 : 
-  - France
-indice_2 : 
-  - service militaire
-indice_3 : 
-  - unité d'élite
-indice_4 : 
   - 1831
+indice_2 : 
+  - unité d'élite
+indice_3 : 
+  - service militaire
+indice_4 : 
+  - France
 indice_5 : 
-  - volontaires étrangers
-indice_6 : 
   - képi blanc
+indice_6 : 
+  - volontaires étrangers
 questions:
  - Quel corps militaire français, composé de volontaires étrangers a été créé par Louis-Philippe en 1831 ?
 culture_g_score: 93
 culture_g_justification: "La Légion étrangère est un emblème militaire français omniprésent dans les quiz, associé à Camerone, au recrutement étranger, aux traditions et aux opérations extérieures."
+revue_claude: 2026-12-31
 ---
 ![Image de Légion étrangère](https://upload.wikimedia.org/wikipedia/commons/a/a3/Jean_Geiser_-_Colonne_de_marche_de_la_L%C3%A9gion_%C3%A9trang%C3%A8re.jpg)
 
@@ -29,9 +30,7 @@ culture_g_justification: "La Légion étrangère est un emblème militaire fran�
 
 Quel corps militaire français a été fondé en [[1831]] pour accueillir des engagements volontaires d'étrangers désireux de servir la France ?
 
-Quel est le nom de l'unité qui a participé à la bataille célèbre de [[Camerone]] en [[1863]], même si elle était largement inférieure en nombre ? <!-- score: 4 -->
-
-Quel corps accueille depuis [[1981]] des femmes sous certaines conditions en tant que musiciennes, tempérament d'exception dans les armées françaises ?
+Quel corps de l'armée française célèbre chaque 30 avril le combat de [[Camerone]], livré au Mexique en 1863 ?
 
 ###### Description
 

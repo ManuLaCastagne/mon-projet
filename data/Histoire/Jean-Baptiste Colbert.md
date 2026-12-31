@@ -7,17 +7,17 @@ tags:
 debut: 1619
 fin: 1683
 indice_1 : 
-  - ministre sous Louis XIV
-indice_2 : 
-  - réformateur des finances
-indice_3 : 
-  - mercantilisme
-indice_4 : 
-  - manufacturier des Gobelins
-indice_5 : 
   - Ordonnance sur le commerce
-indice_6 : 
+indice_2 : 
+  - manufacturier des Gobelins
+indice_3 : 
   - protectionnisme économique
+indice_4 : 
+  - réformateur des finances
+indice_5 : 
+  - ministre sous Louis XIV
+indice_6 : 
+  - mercantilisme
 questions:
  - En 1665, quel administrateur très influent de Louis XIV est nommé contrôleur général des Finances?
 nationalite:
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Ministre majeur de Louis XIV, Colbert permet d’aborder le mercantilisme, les manufactures, la marine, les colonies et l’administration royale."
+revue_claude: 2026-12-31
 ---
 ![Image de Colbert](https://upload.wikimedia.org/wikipedia/commons/5/5d/Galerie_Colbert.jpg)
 
@@ -34,7 +35,7 @@ Quel ministre de [[Louis XIV]] a créé la [[Manufacture des Gobelins]] en 1667 
 
 Qui a été responsable de la création de la [[Compagnie française des Indes orientales]] en 1664 pour développer le commerce français à l'étranger ?
 
-Quel personnage historique a introduit en 1669, sous le règne de [[Louis XIV]], l'[[Ordonnance sur la Marine]] qui a restructuré l'administration navale française ?
+Quel ministre de [[Louis XIV]], contrôleur général des finances, devient aussi secrétaire d'État de la Marine le 16 février 1669 ?
 
 ###### Description
 

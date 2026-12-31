@@ -7,19 +7,20 @@ tags:
 debut: 1635
 fin: 
 indice_1 : 
-  - 40 membres appelés Immortels
+  - sous la tutelle du ministre de la Culture
 indice_2 : 
   - fondée en 1635
 indice_3 : 
-  - responsabilité de la langue française
-indice_4 : 
-  - sous la tutelle du ministre de la Culture
-indice_5 : 
-  - travail sur le Dictionnaire de la langue française
-indice_6 : 
   - siège au Palais de l'Institut de France
+indice_4 : 
+  - travail sur le Dictionnaire de la langue française
+indice_5 : 
+  - responsabilité de la langue française
+indice_6 : 
+  - 40 membres appelés Immortels
 culture_g_score: 80
 culture_g_justification: "Institution française très classique, liée à Richelieu, à la langue française, aux Immortels et au Dictionnaire."
+revue_claude: 2026-12-31
 ---
 ![Image de Académie française](https://upload.wikimedia.org/wikipedia/commons/d/d1/Institut_de_France_-_Acad%C3%A9mie_fran%C3%A7aise_et_pont_des_Arts.jpg)
 
@@ -27,9 +28,9 @@ culture_g_justification: "Institution française très classique, liée à Riche
 
 Quel organisme, fondé en [[1635]] sous l’impulsion du cardinal [[Richelieu]], est chargé de définir la langue française et ses usages ?
 
-Quel célèbre institut compte traditionnellement [[40]] membres appelés les "[[Immortels]]" en référence à sa devise, "À l'immortalité" ? <!-- score: 6 -->
+Quelle institution compte quarante membres, surnommés les « [[Immortels]] » en référence à sa devise « À l'immortalité » ?
 
-Quelle institution a publié la première édition de son célèbre [[Dictionnaire]] en [[1694]] ?
+Quelle institution publie en 1694 la première édition de son dictionnaire, dont la neuvième paraît en 2024 ?
 
 ###### Description
 

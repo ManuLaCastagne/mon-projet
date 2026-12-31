@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Film français classique fondé sur un fait judiciaire historique, ouvrant sur l’imposture, le XVIe siècle, Depardieu et ses remakes."
-revue_claude: 2026-12-15
+revue_claude: 2026-12-31
 ---
 ![[Pasted image 20261230093650.png]]
 ###### Questions
@@ -36,7 +36,7 @@ Quel film de 1982, mettant en vedette [[Gérard Depardieu]], est basé sur l'his
 
 Dans quel film français réalisé par [[Daniel Vigne]] peut-on voir [[Nathalie Baye]] aux côtés de [[Gérard Depardieu]] dans un drame inspiré d'une affaire juridique historique ? <!-- score: 4 -->
 
-Comment se nomme le film de Daniel Vigne qui a inspiré le long-métrage américain [[Sommersby]] sorti en 1993 et qui partage une trame similaire centrée sur l'usurpation d'identité ?
+Quel film français de 1982 a pour remake américain « [[Sommersby]] » de [[Jon Amiel]], avec [[Richard Gere]] et [[Jodie Foster]] ?
 
 ###### Description
 

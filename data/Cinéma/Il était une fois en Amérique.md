@@ -9,17 +9,17 @@ date:
 debut: 1984
 fin: 
 indice_1 : 
-  - Robert De Niro
-indice_2 : 
-  - Sergio Leone
-indice_3 : 
   - Prohibition
-indice_4 : 
+indice_2 : 
   - David Noodles Aaronson
-indice_5 : 
+indice_3 : 
   - Ensemble de 1984
-indice_6 : 
+indice_4 : 
   - Ennio Morricone
+indice_5 : 
+  - Robert De Niro
+indice_6 : 
+  - Sergio Leone
 realisateur:
   - "[[Sergio Leone]]"
 pays:
@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Épopée criminelle importante de Sergio Leone, mais moins fréquemment interrogée que ses westerns les plus célèbres."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-31
 ---
 ![[Pasted image 20261230095830.png]]
 
@@ -37,7 +37,7 @@ Quel film réalisé par [[Sergio Leone]] en 1984 relate l'évolution des [[Etats
 
 Dans quel film de [[Sergio Leone]] [[Robert De Niro]] joue-t-il le gangster [[David "Noodles" Aaronson]] ?
 
-Dans quel film de 1984 la bande originale composée par [[Ennio Morricone]] ajoute une dimension dramatique aux scènes se déroulant durant la période de la prohibition aux [[États-Unis]] ?
+Pour quel film de 1984, évincé de la cérémonie des Oscars, [[Ennio Morricone]] ne peut-il pas concourir pour l'Oscar de la meilleure musique ?
 
 ###### Description
 

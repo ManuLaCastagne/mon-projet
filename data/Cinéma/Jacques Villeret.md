@@ -24,7 +24,7 @@ metier:
 culture_g_score: 70
 culture_g_justification: "Acteur populaire français, double César, inséparable de La Soupe aux choux et du Dîner de cons, très présent dans les quiz grand public."
 creation: cm033
-revue_claude: 2026-12-30
+revue_claude: 2026-12-31
 ---
 
 ###### Questions

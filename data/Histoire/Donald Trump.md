@@ -7,17 +7,17 @@ tags:
 debut: 1946
 fin: 
 indice_1:
-  - Président des États-Unis de 2017 à 2021
-indice_2:
-  - homme d'affaires et magnat de l'immobilier
-indice_3:
   - célèbre pour l'émission The Apprentice
-indice_4:
-  - candidat Républicain
-indice_5:
+indice_2:
   - a lancé une guerre commerciale avec la Chine
-indice_6:
+indice_3:
+  - homme d'affaires et magnat de l'immobilier
+indice_4:
   - impliqué dans des controverses politiques et médiatiques
+indice_5:
+  - candidat Républicain
+indice_6:
+  - Président des États-Unis de 2017 à 2021
 nationalite:
   - "États-Unis"
 metier:
@@ -26,6 +26,7 @@ metier:
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Personnalité politique et médiatique omniprésente, permettant de nombreuses questions sur la présidence américaine et la politique contemporaine."
+revue_claude: 2026-12-31
 ---
 ![Image de Donald Trump](https://upload.wikimedia.org/wikipedia/commons/5/56/Donald_Trump_official_portrait.jpg)
 
@@ -33,7 +34,7 @@ culture_g_justification: "Personnalité politique et médiatique omniprésente, 
 
 Quel président américain a rencontré le dirigeant nord-coréen [[Kim Jong-un]] à [[Singapour]] en 2018 ? <!-- score: 7 -->
 
-Quel président a signé un décret exécutif en 2020 pour empêcher le rachat de [[TikTok]] par des entreprises américaines pour des raisons de sécurité nationale ? 
+Quel président américain menace en 2020 d'interdire [[TikTok]] aux États-Unis si l'application ne trouve pas de repreneur américain ?
 
 Qui est devenu le premier président américain à subir deux procédures de destitution pendant son mandat en 2019 et 2021 ?
 

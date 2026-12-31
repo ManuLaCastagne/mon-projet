@@ -7,15 +7,15 @@ tags:
 debut: 1672
 fin: 1725
 indice_1 : 
-  - Russie
-indice_2 : 
-  - Tsar
-indice_3 : 
-  - modernisation
-indice_4 : 
-  - impérial
-indice_5 : 
   - Grande Ambassade
+indice_2 : 
+  - modernisation
+indice_3 : 
+  - impérial
+indice_4 : 
+  - Russie
+indice_5 : 
+  - Tsar
 indice_6 : 
   - Saint-Pétersbourg
 questions:
@@ -25,7 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 100
 culture_g_justification: "Pierre le Grand est une figure incontournable de l’histoire russe, des réformes, de l’expansion européenne et de la fondation de Saint-Pétersbourg."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-31
 ---
 ![Image de Pierre Ier le Grand](https://upload.wikimedia.org/wikipedia/commons/d/d6/Inconnu_d%27apr%C3%A8s_J.-M._Nattier%2C_Portrait_de_Pierre_Ier_%28mus%C3%A9e_de_l%E2%80%99Ermitage%29.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/5/56/L%27Empire_russe_et_son_expansion_de_Pierre_Ier_le_Grand_%C3%A0_Nicolas_Ier_de_Russie_-_btv1b53136327k.jpg -->

@@ -25,7 +25,7 @@ metier:
 culture_g_score: 66
 culture_g_justification: "Acteur français triplement césarisé, voix du narrateur d'Amélie Poulain et fidèle d'Alain Resnais, régulièrement présent dans les quiz de cinéma français."
 creation: cm033
-revue_claude: 2026-12-30
+revue_claude: 2026-12-31
 ---
 
 ###### Questions

@@ -27,9 +27,10 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Actrice du Splendid et de nombreuses comédies françaises, identifiable par plusieurs films, séries et récompenses."
-revue_claude: 2026-12-22
+revue_claude: 2026-12-31
 ---
-![Image de Dominique Lavanant](https://upload.wikimedia.org/wikipedia/commons/0/04/Dominique_Lavanant_2012.JPG)
+![Image de Dominique Lavanant](https://upload.wikimedia.org/wikipedia/commons/e/ef/Dominique_Lavanant.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/0/04/Dominique_Lavanant_2012.JPG -->
 
 ###### Questions
 

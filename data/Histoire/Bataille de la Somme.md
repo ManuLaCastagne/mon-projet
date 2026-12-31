@@ -24,12 +24,13 @@ questions:
   - Quelle bataille de la Première Guerre mondiale en juillet 1916 doit son nom à un fleuve de Picardie ?
 culture_g_score: 80
 culture_g_justification: "Offensive emblématique de 1916, utile pour les questions sur la guerre de tranchées, les pertes massives et les premiers chars."
+revue_claude: 2026-12-31
 ---
 ![Image de Bataille de la Somme](https://upload.wikimedia.org/wikipedia/commons/f/fa/Cheshire_Regiment_trench_Somme_1916.jpg)
 
 ###### Questions
 
-Quel événement historique majeur du 1er juillet [[1916]] sur le front occidental durant la [[Première Guerre mondiale]] a vu l'introduction significative des tanks par l'armée britannique ? <!-- score: 5 -->
+Au cours de quelle offensive de 1916 l'armée britannique engage-t-elle pour la première fois des chars d'assaut, le 15 septembre ?
 ###### Description
 
 La [[Bataille de la Somme]] fut l'une des plus grandes offensives de la [[Première Guerre mondiale]], se déroulant de juillet à novembre [[1916]] sur le front occidental en France. 

@@ -9,11 +9,11 @@ date:
 debut: 1860
 fin: 1918
 indice_1 : 
-  - né en 1860
-indice_2 : 
   - anarchiste
-indice_3 : 
+indice_2 : 
   - feuilletoniste
+indice_3 : 
+  - né en 1860
 indice_4 : 
   - auteur français du XIXe siècle
 indice_5 : 
@@ -31,7 +31,7 @@ culture_g_score: 32
 culture_g_justification: "Feuilletoniste français important dans le roman populaire, mais aujourd’hui peu connu et rarement présent hors de questions littéraires spécialisées."
 questions_tv_archivees:
   - A quel auteur né en 1860 doit-on les romans "Le Capitan" et "Le Pardaillan" ?
-revue_claude: 2026-12-30
+revue_claude: 2026-12-31
 ---
 ![Image de Michel Zévaco](https://upload.wikimedia.org/wikipedia/commons/b/b7/Michel_Z%C3%A9vaco.jpg)
 

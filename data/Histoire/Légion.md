@@ -7,31 +7,30 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Rome antique
+  - citoyens-soldats
 indice_2 : 
-  - armée
+  - centurions
 indice_3 : 
   - unités militaires
 indice_4 : 
-  - citoyens-soldats
+  - armée
 indice_5 : 
-  - centurions
-indice_6 : 
   - conquêtes romaines
+indice_6 : 
+  - Rome antique
 questions:
  - Pouvant compter 5000 hommes équipés d'un casque, d'un bouclier et d'un glaive, j'étais divisée en cohortes puis en manipules et comptais...
 culture_g_score: 84
 culture_g_justification: "La légion romaine est une institution militaire fondamentale de l’Antiquité, très utile pour les questions sur Rome, l’armée et l’expansion impériale."
+revue_claude: 2026-12-31
 ---
 ![Image de Légion](https://upload.wikimedia.org/wikipedia/commons/a/a1/L%C3%A9gion_d%27Honneur_Paul_Jamot.jpg)
 
 ###### Questions
 
-Comment s'appelait l'unité militaire créée par [[Rome]] en -107 av. J.-C. sous les réformes de [[Marius]] ?
+Quelle unité de base de l'armée romaine compte, après les réformes de [[Marius]], dix cohortes de trois manipules ?
 
-Quel nom porte le groupe de super-héros mutants inclus dans l'univers de [[Marvel]] et liés à un personnage souffrant d'un dédoublement de personnalité, fils du professeur [[Xavier]] ?
-
-Quelle était l'organisation militaire française créée en 1831 composée principalement de volontaires étrangers et permettant aux hommes d'obtenir la nationalité française après plusieurs années de service ?
+Dans quelle unité de l'armée romaine [[Auguste]] fixe-t-il la durée du service à seize ans ?
 
 ###### Description
 

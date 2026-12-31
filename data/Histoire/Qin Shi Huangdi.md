@@ -7,21 +7,22 @@ tags:
 debut: -259
 fin: -210
 indice_1 : 
-  - Premier empereur de Chine unifiée
+  - standardisation de l'écriture
 indice_2 : 
-  - dynastie Qin
+  - réforme administrative centralisée
 indice_3 : 
   - Grande Muraille de Chine
 indice_4 : 
   - armée de terre cuite
 indice_5 : 
-  - réforme administrative centralisée
+  - Premier empereur de Chine unifiée
 indice_6 : 
-  - standardisation de l'écriture
+  - dynastie Qin
 questions:
  - En Chine, quel empereur s'est fait construire un vaste complexe funéraire comprenant quelques 8000 statues… ?
 culture_g_score: 84
 culture_g_justification: "Premier empereur de Chine, relié à l’unification chinoise, à la Grande Muraille et à l’armée de terre cuite."
+revue_claude: 2026-12-31
 ---
 ![Image de Qin Shi Huangdi](https://upload.wikimedia.org/wikipedia/commons/a/ab/Qinshihuangdi3.jpg)
 
@@ -29,7 +30,7 @@ culture_g_justification: "Premier empereur de Chine, relié à l’unification c
 
 Quel empereur a ordonné la construction de l'immense armée de terre cuite située près de Xi'an, découverte en 1974 ?
 
-Quel souverain chinois a créé la [[Grande Muraille de Chine]] telle que nous la connaissons aujourd'hui en unifiant plusieurs murs existants sous sa dynastie en [[221 av. J.-C.]]
+Quel souverain chinois fait raccorder les tronçons de murailles existants pour former la première [[Grande Muraille de Chine|Grande Muraille]] ?
 
 Qui est le premier empereur de la [[dynastie Qin]], ayant unifié les différents royaumes de Chine en [[221 av. J.-C.]] ?
 

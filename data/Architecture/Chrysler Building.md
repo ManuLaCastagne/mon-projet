@@ -10,17 +10,17 @@ tags:
 debut: 1931
 fin:
 indice_1 : 
-  - Art déco
-indice_2 : 
-  - New York
-indice_3 : 
-  - gratte-ciel
-indice_4 : 
-  - 1930
-indice_5 : 
   - William Van Alen
-indice_6 : 
+indice_2 : 
   - pointe en acier inoxydable
+indice_3 : 
+  - 1930
+indice_4 : 
+  - Art déco
+indice_5 : 
+  - gratte-ciel
+indice_6 : 
+  - New York
 questions:
  - Gratte-ciel inauguré en 1930, devant son nom à un magnat de l'automobile, qui est resté durant 11 mois le plus haut monument de New York avant l'érection de...
 pays:
@@ -28,7 +28,7 @@ pays:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Gratte-ciel emblématique de New York et de l’Art déco, régulièrement cité mais moins incontournable que l’Empire State Building."
-revue_claude: 2026-12-07
+revue_claude: 2026-12-31
 ---
 ![Image de Chrysler Building](https://upload.wikimedia.org/wikipedia/commons/5/5f/Manhattan_from_Weehawken%2C_NJ.jpg)
 

@@ -9,17 +9,17 @@ date:
 debut: 1986
 fin: 
 indice_1 : 
-  - Tom Cruise
+  - danger zone
 indice_2 : 
-  - Maverick
+  - école de pilotage
 indice_3 : 
   - jets de combat
 indice_4 : 
   - années 80
 indice_5 : 
-  - école de pilotage
+  - Tom Cruise
 indice_6 : 
-  - danger zone
+  - Maverick
 questions:
  - En 1986, dans quel film Tom Cruise  incarne-t-il un pilote de chasse...
 pays:
@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Film culte mondialement connu, exploitable autour de Tom Cruise, de l'aéronavale, de sa bande originale et de son influence populaire."
-revue_claude: 2026-12-14
+revue_claude: 2026-12-31
 ---
 ![[Pasted image 20261230103330.png]]
 
@@ -39,7 +39,7 @@ Quel film a vu [[Tom Cruise]] incarner le personnage emblématique de [[Maverick
 
 Quel film de 1986 a valu à Giorgio Moroder et Tom Whitlock l'Oscar de la meilleure chanson originale pour « [[Take My Breath Away]] » ?
 
-Dans quel film de Tony Scott [[Kelly McGillis]] accompagne-t-elle le héros principal ?
+Dans quel film de [[Tony Scott]] [[Kelly McGillis]] incarne-t-elle Charlotte « Charlie » Blackwood, astrophysicienne et instructrice dont s'éprend un jeune pilote ?
 
 ###### Description
 
