@@ -22,16 +22,15 @@ questions:
  - Phrase qui aurait été prononcée après que le connétable de Châtillon eut dit "Qui a bon coeur trouve toujours "bon temps pour la bataille", on m'attribue à un roi de France surnommé le Roi trouvé. Liée aux préparatifs de la bataille du mont Cassel en 1328, je cherchais à convaincre ceux qui pensaient que la saison était trop avancée pour partir en campagne.  Phrase de Philippe VI...
 culture_g_score: 47
 culture_g_justification: "Expression connue et parfois interrogée sur son attribution historique, mais sa portée en culture générale reste limitée."
+revue_claude: 2026-12-31
 ---
 ![Image de Qui m'aime me suive](https://upload.wikimedia.org/wikipedia/commons/5/5b/Qui_m%27aime_me_suive_-_estampe_-_btv1b53026584w.jpg)
 
 ###### Questions
 
-Quel cri de ralliement aurait été lancé par [[Blanche de Castille]] pour inciter ses chevaliers à suivre son fils lors de la Journée des Harengs en [[1429]] ?
+Quel cri de ralliement [[Philippe VI de Valois]] aurait-il lancé en 1328, à la [[bataille de Cassel (1328)|bataille de Cassel]], en menant sa chevalerie à la contre-attaque contre les insurgés flamands ?
 
-Quel roman français publié en [[2006]] par [[Olivier Dazat]] explore la difficulté des relations amoureuses et reprend l'adage historique comme titre ?
-
-Quel long-métrage humoristique français réalisé par [[Benoît Cohen]] en [[2006]] partage son titre avec une célèbre proclamation incitant à la loyauté et à la bravoure ?
+Quelle comédie française de [[Benoît Cohen]], sortie en 2006, raconte l'histoire d'un médecin trentenaire qui quitte tout pour chanter dans un groupe de rock ?
 
 ###### Description
 

@@ -35,7 +35,7 @@ questions:
  - Attaquant brésilien qui a joué au PSV Eindhoven, à l'Inter Milan, au Real Madrid...
 culture_g_score: 97
 culture_g_justification: "Immense figure du football mondial, exploitable à travers les Coupes du monde, le Ballon d’or, ses clubs, ses blessures et son surnom Il Fenomeno."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-31
 ---
 <!-- image retirée (arbitrage A027, 2026-12-28) : https://upload.wikimedia.org/wikipedia/commons/4/4a/Argentine_-_Portugal_-_Cristiano_Ronaldo.jpg -->
 

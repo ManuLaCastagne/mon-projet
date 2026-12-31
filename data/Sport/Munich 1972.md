@@ -9,29 +9,30 @@ date:
   - 1972/09/05
 annee: 1972
 indice_1 : 
-  - JO d'été
-indice_2 : 
-  - attaque terroriste
-indice_3 : 
   - village olympique
+indice_2 : 
+  - JO d'été
+indice_3 : 
+  - attaque terroriste
 indice_4 : 
   - prise d'otages
 indice_5 : 
-  - Onze athlètes israéliens
-indice_6 : 
   - Black September
+indice_6 : 
+  - Onze athlètes israéliens
 culture_g_score: 92
 culture_g_justification: "Les Jeux de Munich sont incontournables en raison de la prise d’otages, de Mark Spitz, d’Olga Korbut et du contexte historique."
+revue_claude: 2026-12-31
 ---
 ![Image de Munich 1972](https://upload.wikimedia.org/wikipedia/commons/b/b9/Olympic_Roof_Munich%2C_July_2018_-02.jpg)
 
 ###### Questions
 
-Dans quelle ville et année [[Mark Spitz]] a-t-il remporté sept médailles d'or en natation lors des [[Jeux olympiques d'été]] ?
+Lors de quelle édition des [[Jeux Olympiques|Jeux olympiques]] le nageur américain [[Mark Spitz]] remporte-t-il sept titres olympiques ?
 
-Quelle édition des [[Jeux olympiques]] a été marquée par une prise d'otages entraînant la mort de onze membres de l'équipe israélienne ?
+Lors de quelle édition des [[Jeux Olympiques|Jeux olympiques]] un commando de [[Septembre noir]] prend-il en otage onze athlètes israéliens dans le village olympique ?
 
-Lors des [[Jeux olympiques de 1972]], quelle ville a accueilli une performance spectaculaire de [[Olga Korbut]], la jeune gymnaste soviétique, qui a capturé l'imagination du public ?
+Au cours de quels [[Jeux Olympiques|Jeux olympiques]] la gymnaste soviétique [[Olga Korbut]] gagne-t-elle quatre médailles, dont trois d'or ?
 
 ###### Description
 

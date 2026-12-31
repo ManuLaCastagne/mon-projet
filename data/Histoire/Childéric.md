@@ -7,17 +7,17 @@ tags:
 debut: 440
 fin: 481
 indice_1 : 
-  - Frère de Clovis
-indice_2 : 
-  - roi des Francs saliens
-indice_3 : 
-  - dynastie mérovingienne
-indice_4 : 
-  - ruche d'abeilles en or
-indice_5 : 
   - découvert à Tournai
-indice_6 : 
+indice_2 : 
+  - ruche d'abeilles en or
+indice_3 : 
   - tombeau riche en trésors
+indice_4 : 
+  - dynastie mérovingienne
+indice_5 : 
+  - roi des Francs saliens
+indice_6 : 
+  - Frère de Clovis
 questions:
 culture_g_score: 60
 culture_g_justification: "Père de Clovis et figure mérovingienne associée à une découverte archéologique célèbre, mais moins central que son fils."

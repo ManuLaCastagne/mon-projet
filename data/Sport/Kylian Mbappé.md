@@ -8,17 +8,17 @@ date:
   - 1998/12/20
 annee: 1998
 indice_1 : 
-  - Footballeur français
-indice_2 : 
-  - Paris Saint-Germain
-indice_3 : 
-  - Vainqueur de la Coupe du Monde 2018
-indice_4 : 
-  - Numéro 7
-indice_5 : 
-  - Meilleur buteur de Ligue 1
-indice_6 : 
   - AS Monaco
+indice_2 : 
+  - Numéro 7
+indice_3 : 
+  - Meilleur buteur de Ligue 1
+indice_4 : 
+  - Footballeur français
+indice_5 : 
+  - Vainqueur de la Coupe du Monde 2018
+indice_6 : 
+  - Paris Saint-Germain
 nationalite:
   - "France"
 metier:
@@ -26,7 +26,7 @@ metier:
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Vedette mondiale du football et champion du monde français, très fréquent dans les questions sur le PSG, les Bleus et les records de jeunesse."
-revue_claude: 2026-12-21
+revue_claude: 2026-12-31
 actualite: 2026
 ---
 ![Image de Kylian Mbappé](https://upload.wikimedia.org/wikipedia/commons/e/e5/Kylian_Mbapp%C3%A9_2018.jpg)
@@ -39,7 +39,7 @@ Quel attaquant inscrit un triplé en finale de la Coupe du monde 2022, le premie
 
 Quel sportif français est devenu le premier athlète à remporter le trophée [[Kopa]] pour le meilleur jeune joueur de moins de 21 ans, introduit lors de la cérémonie du [[Ballon d'Or]] en 2018 ?
 
-Quel attaquant français termine meilleur buteur de la [[Coupe du monde de football 2026]] avec dix buts, avant d'être deuxième du [[Ballon d'or]] 2026 ? <!-- cm063 actualité 2026-12-21 -->
+Quel attaquant français termine meilleur buteur de la [[Coupe du monde de football 2026]] avec dix buts, son deuxième Soulier d'or consécutif dans la compétition ?
 
 ###### Description
 

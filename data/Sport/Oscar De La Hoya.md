@@ -7,21 +7,23 @@ tags:
 debut: 1973
 fin: 
 indice_1 : 
-  - Boxe
-indice_2 : 
-  - Champion Olympique
-indice_3 : 
-  - Golden Boy
-indice_4 : 
-  - États-Unis
-indice_5 : 
   - Poids welters
-indice_6 : 
+indice_2 : 
   - Promotions de boxe
+indice_3 : 
+  - Champion Olympique
+indice_4 : 
+  - Boxe
+indice_5 : 
+  - États-Unis
+indice_6 : 
+  - Golden Boy
 questions:
- - Et Manny Pacquiao. Américain d'origine mexicaine… Premier boxeur de l'histoire champion du monde dans six catégories de poids différents.  Surnommé le Golden Boy.
 culture_g_score: 80
 culture_g_justification: "Grand boxeur américain, champion dans six catégories et entrepreneur, régulièrement présent dans les questions sur la boxe et les Jeux."
+questions_tv_archivees:
+  - Et Manny Pacquiao. Américain d'origine mexicaine… Premier boxeur de l'histoire champion du monde dans six catégories de poids différents.  Surnommé le Golden Boy.
+revue_claude: 2026-12-31
 ---
 ![Image de Oscar De La Hoya](https://upload.wikimedia.org/wikipedia/commons/5/5e/Oscar_De_La_Hoya_2010.jpg)
 
@@ -29,9 +31,12 @@ culture_g_justification: "Grand boxeur américain, champion dans six catégories
 
 Quel boxeur américain a remporté la médaille d'or dans la catégorie des poids légers aux [[Jeux olympiques d'été de 1992]] à [[Barcelone]] ? <!-- score: 3 -->
 
-Qui a remporté un total de dix titres mondiaux dans six catégories de poids différentes, allant des super-plumes aux poids moyens de 1992 à 2008 ?
+Quel boxeur conquiert en juillet 1994 la ceinture WBO des poids légers en battant [[Jorge Páez]] par KO au deuxième round ?
 
 Quel boxeur a fondé la société de promotion de boxe [[Golden Boy Promotions]] en 2002 ?
+
+Boxeur mexicano-américain, premier champion du monde de l'histoire dans six catégories de poids différentes, je suis surnommé le Golden Boy depuis ma médaille d'or olympique de Barcelone. Qui suis-je ? <!-- source: tv -->
+
 ###### Description
 
 [[Oscar De La Hoya]] est un ancien boxeur professionnel né le 4 février 1973 à [[Los Angeles]], en Californie, et connu pour sa carrière exceptionnelle dans la boxe anglaise.

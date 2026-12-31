@@ -9,13 +9,13 @@ aliases:
 debut: 1941
 fin: 
 indice_1:
-  - juriste
-indice_2:
-  - sud-africaine
-indice_3:
   - présidente du Tribunal pénal international pour le Rwanda
-indice_4:
+indice_2:
   - juge à la Cour pénale internationale
+indice_3:
+  - juriste
+indice_4:
+  - sud-africaine
 indice_5:
   - haute-commissaire de l'ONU aux droits de l'homme
 indice_6:
@@ -24,7 +24,7 @@ culture_g_score: 40
 culture_g_justification: "Prix Nobel de la paix 2026, figure du droit international."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-27
+revue_claude: 2026-12-31
 ---
 ![Image de Navanethem Pillay](https://upload.wikimedia.org/wikipedia/commons/2/24/Navi_Pillay_June_2014.jpg)
 
@@ -34,7 +34,7 @@ Quelle juriste sud-africaine reçoit le prix Nobel de la paix en 2026 « pour se
 
 Quelle juriste succède à [[Louise Arbour]] comme haute-commissaire des Nations unies aux droits de l'homme, de 2008 à 2014 ?
 
-Quelle juriste préside le [[Tribunal pénal international pour le Rwanda]] de 1999 à 2003, avant de siéger à la [[Cour pénale internationale]] ?
+Quelle juriste, présidente du [[Tribunal pénal international pour le Rwanda]] à partir de 1999, compte en 2003 parmi les dix-huit premiers juges de la [[Cour pénale internationale]] ?
 
 ###### Description
 

@@ -7,31 +7,32 @@ tags:
 debut: 1877
 fin: 
 indice_1 : 
-  - London
-indice_2 : 
-  - Gazon
-indice_3 : 
-  - Grand Chelem
-indice_4 : 
-  - Roger Federer
-indice_5 : 
-  - Serena Williams
-indice_6 : 
   - Centre Court
+indice_2 : 
+  - Serena Williams
+indice_3 : 
+  - Roger Federer
+indice_4 : 
+  - Grand Chelem
+indice_5 : 
+  - London
+indice_6 : 
+  - Gazon
 questions:
  - En 2010, en tennis, lors de quel tournoi du Grand Chelem Nicolas Mahut a-t-il établi...
 culture_g_score: 100
 culture_g_justification: "Tournoi mythique du Grand Chelem, incontournable pour ses records, ses traditions, ses champions et l’histoire du tennis."
+revue_claude: 2026-12-31
 ---
 ![Image de Wimbledon](https://upload.wikimedia.org/wikipedia/commons/e/ea/Wimbledon%2C_North_Dakota_6-9-2008.jpg)
 
 ###### Questions
 
-Quel tournoi de tennis a instauré en 1877 la règle selon laquelle les joueurs doivent obligatoirement être vêtus de blanc ?
+Quel tournoi de tennis, le plus ancien au monde, impose aux joueurs des tenues majoritairement blanches ?
 
-Quel événement sportif a été interrompu uniquement par les deux guerres mondiales et cela entre 1915-1918 et 1940-1945 ?
+Quel tournoi de tennis est annulé en 2020, pour la première fois depuis la [[Seconde Guerre mondiale]], en raison de la pandémie de Covid-19 ?
 
-Quel tournoi prestigieux a, en 1980, permis à [[Björn Borg]] de remporter un cinquième titre consécutif ?
+Lors de quel tournoi [[Björn Borg]] remporte-t-il en 1980 son cinquième titre consécutif, en battant [[John McEnroe]] en finale ?
 
 ###### Description
 

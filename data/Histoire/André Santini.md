@@ -7,17 +7,17 @@ tags:
 debut: 1940
 fin: 2026
 indice_1 : 
-  - maire d'Issy-les-Moulineaux
+  - co-président de l'UDI
 indice_2 : 
-  - membre du Parti Radical
+  - président de la communauté d'agglomération Grand Paris Seine Ouest
 indice_3 : 
   - ancien ministre des Postes et Télécommunications
 indice_4 : 
-  - président de la communauté d'agglomération Grand Paris Seine Ouest
+  - membre du Parti Radical
 indice_5 : 
   - député des Hauts-de-Seine
 indice_6 : 
-  - co-président de l'UDI
+  - maire d'Issy-les-Moulineaux
 questions:
  - En 1987, quel maire d'Issy-les-Moulineaux connu pour ses bons mots est nommé ministre délégué ?
 nationalite:
@@ -27,7 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Élu local et ancien ministre surtout connu pour Issy-les-Moulineaux, André Santini a une rentabilité limitée en culture générale nationale."
-revue_claude: 2026-12-21
+revue_claude: 2026-12-31
 actualite: 2026
 ---
 ![Image de André Santini](https://upload.wikimedia.org/wikipedia/commons/b/ba/A._Santini.jpg)

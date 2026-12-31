@@ -9,29 +9,30 @@ date:
   - 2012/07/27
 annee: 2012
 indice_1 : 
-  - Jeux Olympiques
-indice_2 : 
-  - Reine Elizabeth II
-indice_3 : 
-  - Cérémonie d'ouverture par Danny Boyle
-indice_4 : 
-  - Stade olympique de Stratford
-indice_5 : 
   - 29 médailles pour la Grande-Bretagne
-indice_6 : 
+indice_2 : 
   - Michael Phelps record de médailles
+indice_3 : 
+  - Jeux Olympiques
+indice_4 : 
+  - Cérémonie d'ouverture par Danny Boyle
+indice_5 : 
+  - Reine Elizabeth II
+indice_6 : 
+  - Stade olympique de Stratford
 culture_g_score: 80
 culture_g_justification: "Édition très connue grâce à Bolt, aux innovations et aux évolutions de la participation féminine et des disciplines."
+revue_claude: 2026-12-31
 ---
 ![Image de Londres 2012](https://upload.wikimedia.org/wikipedia/commons/3/3c/London_2012_Paralympic_Games_torch_relay.jpg)
 
 ###### Questions
 
-Quel événement sportif a été marqué par la participation pour la première fois de tous les pays du monde participant avec au moins une femme athlète ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] chacune des 204 délégations envoie-t-elle, pour la première fois, au moins une sportive ?
 
-Durant quelle édition des [[Jeux Olympiques]] a-t-on observé le retour de la discipline controversée du [[Pentathlon moderne]] ?
+Quelle édition des [[Jeux Olympiques|Jeux olympiques]] fait de la capitale britannique la première ville hôte des Jeux modernes pour la troisième fois ?
 
-Quel événement sportif a introduit les épreuves de boxe féminine pour la première fois dans son histoire en 2012 ?
+Quels [[Jeux Olympiques|Jeux olympiques]] introduisent la boxe féminine, avec trois catégories de poids contre dix chez les hommes ?
 
 ###### Description
 

@@ -21,15 +21,14 @@ indice_6:
   - Exploration de l'Amérique du Nord
 culture_g_score: 43
 culture_g_justification: "Notion linguistique utile pour les Vikings et les langues scandinaves, mais relativement spécialisée dans les quiz généralistes."
+revue_claude: 2026-12-31
 ---
 ![Image de Pierre de Rök](https://upload.wikimedia.org/wikipedia/commons/d/d6/R%C3%B6kstenen_2.jpg)
 ###### Questions
 
-Quel était le groupe linguistique utilisé par les [[Vikings]] islandais dans les sagas du XIIe siècle ?  
+Dans quelle langue ont été rédigées les sagas islandaises des XIIe et XIIIe siècles et l'[[Edda de Snorri|Edda en prose]] de [[Snorri Sturluson]] ?
 
-Quelle langue était parlée par les colons nordiques établis au [[Groenland]] lors de sa découverte en [[986]] ? <!-- score: 4 -->
-
-Quel est le nom de la langue ancestrale dont dérive le férosien, parlé aux [[Îles Féroé]] ?
+De quelle langue médiévale scandinave descend le féroïen, parlé aux [[îles Féroé]] ?
 
 ###### Description
 

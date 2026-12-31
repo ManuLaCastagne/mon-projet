@@ -27,8 +27,8 @@ metier:
 identite: a_verifier
 culture_g_score: 88
 culture_g_justification: "Star mondiale du football, fréquemment interrogée pour ses transferts records, ses clubs, ses titres et sa carrière brésilienne."
+revue_claude: 2026-12-31
 ---
-
 
 ![Image de Neymar](https://upload.wikimedia.org/wikipedia/commons/6/65/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg)
 
@@ -36,7 +36,7 @@ culture_g_justification: "Star mondiale du football, fréquemment interrogée po
 
 Quel joueur de football a été transféré du [[FC Barcelone]] au [[Paris Saint-Germain]] en 2017 pour la somme record de 222 millions d'euros ?
 
-Quel joueur a été nommé « [[Meilleur joueur sud-américain]] » en 2011 et 2012 alors qu'il jouait pour le club de [[Santos FC]] ?
+Quel attaquant du [[Santos FC]] remporte la [[Copa Libertadores]] 2011, dont il est co-meilleur buteur avec huit buts ?
 ###### Description
 
 [[Neymar]] da Silva Santos Júnior, mieux connu sous le nom de [[Neymar]], est né le 5 février 1992 à [[Mogi das Cruzes]], au Brésil. 

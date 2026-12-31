@@ -7,19 +7,18 @@ tags:
 debut: 1970
 fin: 
 indice_1 : 
-  - Jordanie
-indice_2 : 
-  - Reine
-indice_3 : 
-  - 1999
-indice_4 : 
-  - Abdallah II
-indice_5 : 
   - Palestinienne
-indice_6 : 
+indice_2 : 
+  - 1999
+indice_3 : 
   - Mode
+indice_4 : 
+  - Reine
+indice_5 : 
+  - Jordanie
+indice_6 : 
+  - Abdallah II
 questions:
- - En 1999, quelle jeune femme issu d'une famille palsetinienne monte sur le trône de Jordanie auprès de son époux Abdallah II ?
 nationalite:
   - "Jordanie"
   - "État de Palestine"
@@ -28,16 +27,21 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Reine contemporaine connue pour ses engagements, mais encore peu incontournable dans les quiz généralistes."
+questions_tv_archivees:
+  - En 1999, quelle jeune femme issu d'une famille palsetinienne monte sur le trône de Jordanie auprès de son époux Abdallah II ?
+revue_claude: 2026-12-31
 ---
 ![Image de Rania al-Yassin](https://upload.wikimedia.org/wikipedia/commons/8/8b/Queen_Rania_of_Jordan_signature.png)
 
 ###### Questions
 
-Quel membre de la famille royale de [[Jordanie]] a été élu parmi les jeunes leaders mondiaux par le [[Forum économique mondial]] en 2004 ?
+Quelle reine de Jordanie reçoit en 2008 le [[prix Nord-Sud]] du [[Conseil de l'Europe]] ?
 
-Quelle reine a lancé la campagne pour l'[[Enseignement universel]] en 2008, visant à scolariser les enfants défavorisés à travers le monde ?
+Quelle reine a écrit le livre pour enfants « Laila et Salma », inspiré d'une histoire vécue avec une amie pendant son enfance ?
 
-Quelle ancienne employée de [[Citibank]] et [[Apple]] est devenue reine consort de Jordanie après son mariage avec l'actuel roi en 1999 ?
+Quelle diplômée de l'[[université américaine du Caire]] épouse en 1993 [[Abdallah II]], qui lui octroie le titre de reine en mars 1999 ?
+
+En 1999, quelle jeune femme issue d'une famille palestinienne monte sur le trône de Jordanie auprès de son époux [[Abdallah II]] ? <!-- source: tv -->
 
 ###### Description
 

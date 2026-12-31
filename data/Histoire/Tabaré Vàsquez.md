@@ -7,31 +7,32 @@ tags:
 debut: 1940
 fin: 2020
 indice_1 : 
-  - Président de l'Uruguay
-indice_2 : 
-  - homme politique de gauche
-indice_3 : 
-  - membre du Front large
-indice_4 : 
-  - premier mandat en 2005
-indice_5 : 
-  - retour au pouvoir en 2015
-indice_6 : 
   - profession médecin oncologue
+indice_2 : 
+  - membre du Front large
+indice_3 : 
+  - premier mandat en 2005
+indice_4 : 
+  - retour au pouvoir en 2015
+indice_5 : 
+  - homme politique de gauche
+indice_6 : 
+  - Président de l'Uruguay
 questions:
  - Fin 2014, quel homme politique uruguayen a été réélu à la tête de son pays ?
 culture_g_score: 31
 culture_g_justification: "Ancien président uruguayen peu connu du grand public francophone, principalement utile pour une question politique ponctuelle."
+revue_claude: 2026-12-31
 ---
 ![Image de Tabaré Vàsquez](https://upload.wikimedia.org/wikipedia/commons/f/f9/Audiencia_con_el_Presidente_de_Uruguay_Tabar%C3%A9_V%C3%A1squez_%2823154907729%29.jpg)
 
 ###### Questions
 
-Quel homme politique a été le premier président de gauche de l'[[Uruguay]] depuis plus de 150 ans lors de son élection en [[2004]] ?
+Quel candidat du [[Front large]], élu au premier tour en octobre 2004 avec 50,45 % des voix, devient le premier président de gauche de l'Uruguay ?
 
-Quel président uruguayen a servi deux mandats non consécutifs en [[2005-2010]] et [[2015-2020]], soulignant une stabilité politique rare dans la région ?
+Quel président uruguayen exerce deux mandats non consécutifs, de 2005 à 2010 puis de 2015 à 2020 ?
 
-Quel ancien président de l'[[Uruguay]] était également médecin oncologue avant d'entrer en politique, illustrant un parcours atypique pour un chef d'État ?
+Quel médecin uruguayen, diplômé en 1972 avec une spécialité en oncologie, devient en 1990 le premier maire de [[Montevideo]] issu de la coalition de gauche ?
 
 ###### Description
 

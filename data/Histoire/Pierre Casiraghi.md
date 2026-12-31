@@ -8,15 +8,15 @@ date:
   - 1987/09/05
 debut: 1987
 indice_1 : 
-  - Monaco
-indice_2 : 
-  - Caroline de Monaco
-indice_3 : 
-  - Stéphanie de Monaco
-indice_4 : 
-  - Beatrice Borromeo
-indice_5 : 
   - régate
+indice_2 : 
+  - Stéphanie de Monaco
+indice_3 : 
+  - Monaco
+indice_4 : 
+  - Caroline de Monaco
+indice_5 : 
+  - Beatrice Borromeo
 indice_6 : 
   - Andrea Casiraghi
 nationalite:
@@ -24,16 +24,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Membre contemporain de la famille monégasque peu central pour la culture générale et rarement susceptible d’être une réponse de quiz."
+revue_claude: 2026-12-31
 ---
 ![Image de Pierre Casiraghi](https://upload.wikimedia.org/wikipedia/commons/3/34/Pierre_Casiraghi_2017.jpg)
 
 ###### Questions
 
-Quel membre de la famille princière monégasque a participé à la [[Rolex Fastnet Race]] en 2013 à bord du voilier [[Malizia II]] ?
+Quel membre de la famille princière monégasque remporte en 2014 la Cape to Rio et la Miami Gold Cup ?
 
-Qui est l'héritier monégasque ayant participé aux missions de sauvetage en mer Méditerranée avec l'ONG [[SOS Méditerranée]] en 2016 ?
+Quel petit-fils de [[Grace Kelly]] fonde en 2018 l'équipe monégasque de béhourd Grimaldi Milites ?
 
-Lequel des Grimaldi est devenu, en 2018, ambassadeur de la marque de mode italienne [[Dior]] ?
+Quel fils de [[Caroline de Monaco]] épouse religieusement [[Beatrice Borromeo]] le 1er août 2015 sur l'Isola Bella, au [[lac Majeur]] ?
 
 ###### Description
 

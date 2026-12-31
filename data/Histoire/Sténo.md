@@ -11,13 +11,13 @@ debut: -63
 debut_archive_cm034: ""
 fin: 
 indice_1 : 
-  - shorthand writing
-indice_2 : 
   - "Tiron, esclave de Cicéron"
+indice_2 : 
+  - "Isaac Pitman (1837)"
 indice_2_archive_cm034:
   - "ancien esclavage égyptien"
 indice_3 : 
-  - "Isaac Pitman (1837)"
+  - shorthand writing
 indice_3_archive_cm034:
   - "grec Élisée astronome"
 indice_4 : 
@@ -25,9 +25,9 @@ indice_4 :
 indice_4_archive_cm034:
   - "rapide sur la muraille"
 indice_5 : 
-  - inventeur de la sténographie
-indice_6 : 
   - "sténodactylo"
+indice_6 : 
+  - inventeur de la sténographie
 indice_6_archive_cm034:
   - "né vers 360 av. J.-C."
 questions:
@@ -35,7 +35,7 @@ questions:
 culture_g_score: 36
 culture_g_justification: "Technique d'écriture abrégée classique (Tiron, Pitman, sténodactylos), utile en histoire des techniques et du travail de bureau."
 culture_g_justification_archive_cm034: "\"Nicolas Sténon est un scientifique historiquement intéressant, mais son nom reste très spécialisé et rarement demandé.\""
-revue_claude: 2026-11-25
+revue_claude: 2026-12-31
 ---
 ![Image de Sténo](https://upload.wikimedia.org/wikipedia/commons/8/84/Pitman.png)
 <!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/5/5b/Nicolas_Steno.jpg -->
@@ -44,7 +44,7 @@ revue_claude: 2026-11-25
 
 Quel procédé d'écriture abrégée, dont [[Tiron]], esclave de [[Cicéron]], inventa sa propre méthode en 63 av. J.-C., permet d'écrire aussi vite que la parole ?
 
-Quelle écriture rapide l'Anglais [[Isaac Pitman]] rend-il phonétique en 1837, avec un système de lignes droites et courbes ?
+Quelle écriture rapide le Britannique [[Isaac Pitman]] décline-t-il en 1837 en une méthode phonétique faite de lignes droites et courbes ?
 
 Quelle technique d'écriture rapide [[Théodore-Pierre Bertin]] adapte-t-il au français en 1792, d'après la méthode de l'Anglais [[Samuel Taylor]] ?
 

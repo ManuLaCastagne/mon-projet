@@ -8,30 +8,31 @@ date:
   - 1986/08/03
 debut: 1986
 indice_1:
-  - Monaco
-indice_2:
-  - fille de Caroline de Monaco
-indice_3:
-  - petit-fils de Grace Kelly
-indice_4:
-  - équitation
-indice_5:
-  - philosophie
-indice_6:
   - Gucci
+indice_2:
+  - philosophie
+indice_3:
+  - équitation
+indice_4:
+  - Monaco
+indice_5:
+  - fille de Caroline de Monaco
+indice_6:
+  - petit-fils de Grace Kelly
 nationalite:
   - "Monaco"
 identite: a_verifier
 culture_g_score: 39
 culture_g_justification: "Personnalité mondaine connue par son lien avec Monaco et Grace Kelly, mais peu importante et peu rentable hors de ces références."
+revue_claude: 2026-12-31
 ---
 ![Image de Charlotte Casiraghi](https://upload.wikimedia.org/wikipedia/commons/e/e5/Charlotte_Casiraghi.jpg)
 
 ###### Questions
 
-Quel membre de la famille princière de [[Monaco]] a participé en tant que cavalière au [[Global Champions Tour]], un circuit international de saut d'obstacles, et est née en 1986 ?
+Quelle cavalière de la famille princière monégasque, née en 1986, participe en amateur au [[Global Champions Tour]] de saut d'obstacles en 2009 et 2010 ?
 
-Quel membre de la famille Grimaldi a été élu membre du conseil d'administration du [[Palaisl'Art de la philanthropie Monegasque]], une organisation caritative, en 2015 ?
+Quelle égérie de [[Chanel]] depuis fin 2020 dirige à partir de 2021 les « Rendez-vous littéraires de la rue Cambon » ?
 
 Qui est la petite-fille de [[Grace Kelly]] et a obtenu une licence de philosophie à l'[[Université Paris-Sorbonne]] en 2007 ?
 

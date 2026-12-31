@@ -9,30 +9,30 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Zinédine Zidane
-indice_2 : 
-  - Antoine Griezmann
-indice_3 : 
-  - Didier Deschamps
-indice_4 : 
   - Stéphanie Frappart
-indice_5 : 
-  - Coupe du Monde 1998
-indice_6 : 
+indice_2 : 
   - Clairefontaine
+indice_3 : 
+  - Antoine Griezmann
+indice_4 : 
+  - Didier Deschamps
+indice_5 : 
+  - Zinédine Zidane
+indice_6 : 
+  - Coupe du Monde 1998
 questions:
  - En 1978, avant un match de Coupe du monde de football, quelle équipe ayant oublié ses maillots bleus…
 culture_g_score: 100
 culture_g_justification: "L’équipe de France de football est une référence incontournable des quiz, avec des angles historiques, sportifs, tactiques, géographiques et culturels."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-31
 ---
 ![Image de Équipe de France](https://upload.wikimedia.org/wikipedia/commons/1/1c/%C3%89quipe_fran%C3%A7aise-Tour_de_France_1932.JPG)
 
 ###### Questions
 
-Quelle sélection a joué contre la [[Hongrie]] au Mondial 1978 avec les maillots rayés vert et blanc d'un club argentin, le Kimberley de Mar del Plata ?
+Quelle sélection affronte la Hongrie au Mondial 1978 vêtue des maillots blancs et verts prêtés par le club argentin Kimberley ?
 
-Quelle sélection a remporté la Coupe du monde de football 2018 en battant la [[Croatie]] 4-2 en finale, à [[Moscou]] ?
+Quelle sélection remporte la [[Coupe du monde de football 2018]] en battant la Croatie 4-2 en finale ?
 
 ###### Description
 

@@ -7,17 +7,17 @@ tags:
 debut: 1968
 fin: 
 indice_1 : 
-  - AC Milan
-indice_2 : 
-  - Serie A
-indice_3 : 
-  - Défenseur
-indice_4 : 
-  - Capitaine
-indice_5 : 
-  - San Siro
-indice_6 : 
   - Ballon d'or Dream Team
+indice_2 : 
+  - San Siro
+indice_3 : 
+  - Capitaine
+indice_4 : 
+  - Serie A
+indice_5 : 
+  - Défenseur
+indice_6 : 
+  - AC Milan
 questions:
  - En 2009, après 25 ans passés dans le club de football du Milan AC, quel défenseur italien met un terme à sa carrière professionnelle?
 nationalite:
@@ -27,16 +27,17 @@ metier:
 identite: a_verifier
 culture_g_score: 92
 culture_g_justification: "Défenseur emblématique et capitaine historique de l’AC Milan, fréquemment cité pour sa longévité, ses titres et les Coupes du monde."
+revue_claude: 2026-12-31
 ---
 ![Image de Paolo Maldini](https://upload.wikimedia.org/wikipedia/commons/4/4a/Paolo_Maldini_press_conference_in_Tehran_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel joueur [[italien]] a remporté le plus de titres en [[Ligue des Champions de l'UEFA]] entre 1989 et 2007, avec un total de cinq victoires ? 
+Quel défenseur marque après 51 secondes, en finale de la Ligue des champions 2005 contre [[Liverpool FC]], le but le plus rapide d'une finale de la compétition ?
 
-Quel défenseur a joué l'intégralité de sa carrière professionnelle avec le club de l'[[AC Milan]], accumulant 902 apparitions de 1985 à 2009 ? 
+Quel défenseur, lancé à 16 ans par [[Nils Liedholm]] en janvier 1985, passe toute sa carrière de vingt-cinq ans à l'[[AC Milan]] ?
 
-Quel footballeur a participé à quatre [[Coupes du Monde de la FIFA]], représentant l'[[Italie]] en 1990, 1994, 1998 et 2002 ?
+Quel défenseur dispute avec l'Italie les Coupes du monde 1990, 1994, 1998 et 2002, avant de battre le record de sélections de [[Dino Zoff]] ?
 
 ###### Description
 
