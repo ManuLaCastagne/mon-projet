@@ -7,19 +7,18 @@ tags:
 debut: 1992
 fin: 
 indice_1 : 
-  - Décathlon
-indice_2 : 
-  - Recordman du monde
-indice_3 : 
-  - Championnats du monde
-indice_4 : 
-  - Olympique
-indice_5 : 
   - Médaillé d'argent
-indice_6 : 
+indice_2 : 
+  - Championnats du monde
+indice_3 : 
+  - Olympique
+indice_4 : 
   - Athlète français
+indice_5 : 
+  - Recordman du monde
+indice_6 : 
+  - Décathlon
 questions:
- - Au JO de Rio 2 ans plus tard. Sacré champion du monde en 2017, j'ai battu en 2018 à Talence le record du monde du décathlon avec un total de 9126 points. Pascal? Grand décathlonien? Il a battu le record du monde du décathlon.
 nationalite:
   - "France"
 metier:
@@ -27,6 +26,9 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Athlète français associé au décathlon et à un record du monde, référence sportive récente régulièrement mobilisable."
+questions_tv_archivees:
+  - Au JO de Rio 2 ans plus tard. Sacré champion du monde en 2017, j'ai battu en 2018 à Talence le record du monde du décathlon avec un total de 9126 points. Pascal? Grand décathlonien? Il a battu le record du monde du décathlon.
+revue_claude: 2026-12-31
 ---
 ![Image de Kevin Mayer](https://upload.wikimedia.org/wikipedia/commons/b/be/Marathon_Toulouse_Kevin_Mayer_II.jpg)
 
@@ -36,7 +38,9 @@ Quel athlète français, né en [[1992]], a battu le record du monde du décathl
 
 Quel sportif a remporté la médaille d'argent en décathlon aux [[Jeux olympiques de Rio]] en [[2016]] représentant la France ?
 
-Quel athlète a été sacré champion du monde de décathlon à [[Londres]] en [[2017]] ?
+Quel athlète est sacré champion du monde du décathlon à Londres en 2017, puis à [[Eugene]] en 2022 ?
+
+Vice-champion olympique à Rio en 2016 et sacré champion du monde en 2017, j'ai battu en 2018 à [[Talence]] le record du monde du décathlon avec un total de 9 126 points. Qui suis-je ? <!-- source: tv -->
 
 ###### Description
 

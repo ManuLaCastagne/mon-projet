@@ -7,17 +7,17 @@ tags:
 debut: 1999
 fin: 
 indice_1 : 
-  - MotoGP
-indice_2 : 
-  - Yamaha
-indice_3 : 
-  - Champion du Monde 2021
-indice_4 : 
-  - Grand Prix de France
-indice_5 : 
   - Monster Energy
-indice_6 : 
+indice_2 : 
+  - Grand Prix de France
+indice_3 : 
+  - Yamaha
+indice_4 : 
   - Nice
+indice_5 : 
+  - MotoGP
+indice_6 : 
+  - Champion du Monde 2021
 questions:
  - En 2020, lors du grand prix d'Espagne, quel jeune pilote français a remporté sa 1re victoire en MotoGP?
 nationalite:
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Premier Français champion du monde de MotoGP, Quartararo est une référence récente fréquemment mobilisée dans les quiz de sport automobile."
+revue_claude: 2026-12-31
 ---
 
 ![Image de Fabio Quartararo](https://upload.wikimedia.org/wikipedia/commons/c/c4/Fabio_Quartararo_at_the_2023_Japanese_motorcycle_Grand_Prix.jpg)
@@ -33,9 +34,9 @@ culture_g_justification: "Premier Français champion du monde de MotoGP, Quartar
 
 Quel pilote français est devenu champion du monde de [[MotoGP]] pour la première fois en 2021 ? <!-- score: 2 -->
 
-Quel coureur a mis fin à la domination de [[Marc Marquez]] en remportant le championnat [[MotoGP]] en 2021 ?
+Quel pilote devient en 2019 le plus jeune poleman de l'histoire du [[MotoGP]], à vingt ans et quatorze jours, détrônant [[Marc Márquez]] ?
 
-Qui est le premier Français à avoir remporté le titre de champion du monde en [[MotoGP]] depuis l'ère moderne des [[Grand Prix]] de moto ?
+Quel pilote niçois fait ses débuts en championnat du monde Moto3 en 2015, à quinze ans, grâce à une dérogation ?
 
 ###### Description
 

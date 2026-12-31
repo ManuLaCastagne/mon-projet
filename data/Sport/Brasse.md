@@ -7,31 +7,32 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Adam Peaty
-indice_2 : 
   - Fédération Internationale de Natation
-indice_3 : 
-  - Mouvements symétriques
-indice_4 : 
-  - Jeux Olympiques
-indice_5 : 
-  - Épreuve 200 mètres
-indice_6 : 
+indice_2 : 
   - Palmes interdites
+indice_3 : 
+  - Jeux Olympiques
+indice_4 : 
+  - Épreuve 200 mètres
+indice_5 : 
+  - Adam Peaty
+indice_6 : 
+  - Mouvements symétriques
 questions:
  - Technique ayant permis au Japonais Kosuke Kitajima de remporter 3 titres de champion du monde, ma 1re apparition aux jeux Olympiques date de 1896 à Athènes.  Discipline pratiquée sur le ventre, je me base sur les actions coordonnées et symétriques...
 culture_g_score: 64
 culture_g_justification: "Nage olympique très connue et régulièrement questionnée, avec des angles toutefois concentrés sur la natation."
+revue_claude: 2026-12-31
 ---
 ![Image de Brasse](https://upload.wikimedia.org/wikipedia/commons/8/8f/Brasse_Br%C3%A4nnstr%C3%B6m_Lisebergsappl%C3%A5den_2013_2.jpg)
 
 ###### Questions
 
-Quel style de nage a été ajouté aux [[Jeux olympiques]] d'été en 1904?  
+Quelle nage la FINA distingue-t-elle du papillon en 1952, après que les huit finalistes olympiques du 200 mètres à Helsinki ont adopté le mouvement papillon ?
   
-Quel style de nage fut le plus lent à être chronométré sous la minute, un exploit réalisé pour la première fois en 1962?  
+Sur 100 mètres, quelle nage le Russe [[Roman Sludnov]] est-il le premier à couvrir en moins d'une minute, le 29 juin 2001 à Moscou ?
   
-Quel style de nage voit l'athlète garder la tête hors de l'eau plus que dans les autres nages olympiques?
+Quelle nage, dont le mouvement des jambes s'appelle le « ciseau », permet de se maintenir sur place en position verticale, la tête hors de l'eau ?
 
 ###### Description
 

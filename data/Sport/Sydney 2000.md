@@ -9,29 +9,30 @@ date:
   - 2000/09/15
 annee: 2000
 indice_1 : 
-  - Jeux Olympiques
-indice_2 : 
-  - Australie
-indice_3 : 
-  - Cathy Freeman
-indice_4 : 
-  - Opéra de Sydney
-indice_5 : 
-  - Nouvelle-Galles du Sud
-indice_6 : 
   - 15 septembre au 1er octobre
+indice_2 : 
+  - Jeux Olympiques
+indice_3 : 
+  - Nouvelle-Galles du Sud
+indice_4 : 
+  - Cathy Freeman
+indice_5 : 
+  - Australie
+indice_6 : 
+  - Opéra de Sydney
 culture_g_score: 71
 culture_g_justification: "Jeux olympiques marquants par leur contexte australien et plusieurs événements sportifs, mais l’édition précise reste moins fréquente que les grands cas emblématiques."
+revue_claude: 2026-12-31
 ---
 ![Image de Sydney 2000](https://upload.wikimedia.org/wikipedia/commons/0/01/Sydney_2000_olympic_monument.JPG)
 
 ###### Questions
 
-Quel événement mondial a enregistré la participation pour la première fois de l'équipe olympique de [[Timor oriental]] sous son propre drapeau ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] le [[taekwondo]] et le triathlon font-ils leur première apparition officielle au programme ?
 
-Quelle édition des [[Jeux olympiques]] a vu la première apparition féminine de la nageuse australienne [[Petria Thomas]] qui a remporté trois médailles ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] les athlètes des deux Corées défilent-ils ensemble, derrière un même drapeau, à la cérémonie d'ouverture ?
 
-Durant quelles [[Olympiades d'été]] a-t-on constaté pour la première fois la présence de la star de l'athlétisme, [[Catherine Freeman]], qui a allumé la flamme de la cérémonie d'ouverture ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] l'Australienne [[Cathy Freeman]] devient-elle la première athlète à allumer la flamme puis à remporter l'or dans les mêmes Jeux ?
 
 ###### Description
 

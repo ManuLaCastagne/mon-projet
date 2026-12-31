@@ -7,17 +7,17 @@ tags:
 debut: 1965
 fin: 
 indice_1 : 
-  - Penguins de Pittsburgh
+  - Recrue de l'année
 indice_2 : 
-  - Coupe Stanley
+  - Cancer de Hodgkin
 indice_3 : 
   - Temple de la renommée du hockey
 indice_4 : 
-  - Super Mario
+  - Coupe Stanley
 indice_5 : 
-  - Cancer de Hodgkin
+  - Penguins de Pittsburgh
 indice_6 : 
-  - Recrue de l'année
+  - Super Mario
 questions:
  - Quel sportif québécois, considéré comme l'un des plus grands hockeyeurs de l'histoire, a-t-on surnommé le Magnifique ou Super Mario?
 nationalite:
@@ -26,14 +26,14 @@ nationalite:
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Légende du hockey sur glace, associée aux Penguins, à des records spectaculaires et à une histoire originale de propriétaire de club."
+revue_claude: 2026-12-31
 ---
-
 
 ![Image de Mario Lemieux](https://upload.wikimedia.org/wikipedia/commons/6/6a/Mario_Lemieux_2001.jpg)
 
 ###### Questions
 
-Quel joueur légendaire de [[hockey sur glace]] a été propriétaire des [[Penguins de Pittsburgh]] après avoir aidé à sauver l'équipe de la faillite en 1999 ?
+Quel ancien joueur reprend en 1999 les [[Penguins de Pittsburgh]], alors en faillite, en s'engageant à rembourser toutes les dettes du club ?
 
 Quel ancien joueur de hockey a été intronisé au [[Temple de la renommée du hockey]] directement après sa première retraite en 1997, sans attendre la période habituelle de trois ans ? <!-- score: 6 -->
 

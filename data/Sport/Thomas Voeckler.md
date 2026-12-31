@@ -7,17 +7,17 @@ tags:
 debut: 1979
 fin: 
 indice_1 : 
-  - Tour de France
-indice_2 : 
-  - Maillot jaune
-indice_3 : 
   - Équipe Europcar
-indice_4 : 
-  - Course cycliste
-indice_5 : 
-  - Vainqueur étape
-indice_6 : 
+indice_2 : 
   - Commentateur TV
+indice_3 : 
+  - Course cycliste
+indice_4 : 
+  - Vainqueur étape
+indice_5 : 
+  - Tour de France
+indice_6 : 
+  - Maillot jaune
 questions:
  - Quel ancien cycliste a porté le maillot jaune pendant 10 jours sur le Tour de France en 2004 et 2011 ?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 73
 culture_g_justification: "Personnalité très rentable pour les questions françaises sur le Tour de France, le maillot jaune et le cyclisme."
+revue_claude: 2026-12-31
 ---
 ![Image de Thomas Voeckler](https://upload.wikimedia.org/wikipedia/commons/9/99/Thomas_Voeckler_%282018%29.JPG)
 
@@ -36,7 +37,7 @@ Quel cycliste français, né en [[1979]], a porté pendant 10 jours le maillot j
 
 Quel ancien coureur cycliste a remporté le [[Tour de l'Avenir]] en [[2001]] avant de devenir célèbre pour ses performances sur le [[Tour de France]] ?
 
-Quel sportif a été nommé [[chevalier de la Légion d'honneur]] en [[2022]] pour sa carrière et ses contributions au cyclisme français ?
+Quel ancien coureur est nommé en juin 2019 sélectionneur de l'équipe de France masculine de cyclisme sur route, succédant à [[Cyrille Guimard]] ?
 
 ###### Description
 

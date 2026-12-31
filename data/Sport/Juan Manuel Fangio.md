@@ -7,17 +7,17 @@ tags:
 debut: 1911
 fin: 1995
 indice_1 : 
-  - Mercedes-Benz
-indice_2 : 
-  - Formule 1
-indice_3 : 
-  - Champion du Monde
-indice_4 : 
-  - Argentine
-indice_5 : 
   - Alfa Romeo
-indice_6 : 
+indice_2 : 
   - Maserati
+indice_3 : 
+  - Mercedes-Benz
+indice_4 : 
+  - Champion du Monde
+indice_5 : 
+  - Formule 1
+indice_6 : 
+  - Argentine
 questions:
  - Quel pilote argentin, 5 fois champion du monde de formule 1 dans les années 50, a marqué le sport automobile d'une profonde empreinte ? Ca a même donné une expression sur la route, quand on voit un foufou. "Te prends pas pour…"
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Figure fondatrice de la Formule 1, fréquemment citée pour ses cinq titres, son époque et ses records de précocité inverse."
+revue_claude: 2026-12-31
 ---
 ![Image de Juan Manuel Fangio](https://upload.wikimedia.org/wikipedia/commons/0/0e/Juan_Manuel_Fangio_firma.svg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Figure fondatrice de la Formule 1, fréquemment citée
 
 Quel pilote de [[Formule 1]], quintuple champion du monde, a remporté son dernier titre en 1957 avec l'écurie [[Maserati]] ?
 
-Qui est devenu le plus vieux champion du monde de [[Formule 1]] en 1957, à l'âge de 46 ans ?
+Quel pilote est le seul à avoir été sacré champion du monde de [[Formule 1]] avec quatre écuries différentes ?
 
-Quel pilote légendaire a gagné 24 des 51 Grands Prix auxquels il a participé dans les années 1950 ?
+Quel pilote argentin gagne 24 des 51 Grands Prix de championnat du monde qu'il dispute, soit un record de 47 % de victoires ?
 
 ###### Description
 

@@ -7,29 +7,30 @@ tags:
 debut: 1989
 fin: 
 indice_1:
-  - PGA Tour
-indice_2:
-  - Open Championship
-indice_3:
-  - Ryder Cup
-indice_4:
   - Trophée FedEx
-indice_5:
+indice_2:
   - Augusta National
+indice_3:
+  - Open Championship
+indice_4:
+  - Ryder Cup
+indice_5:
+  - PGA Tour
 indice_6:
   - Irlande du Nord
 culture_g_score: 68
 culture_g_justification: "Champion majeur du golf contemporain, régulièrement cité pour ses quatre Majeurs, la Ryder Cup et ses records de précocité."
+revue_claude: 2026-12-31
 ---
 ![Image de Rory Mcllroy]()
 
 ###### Questions
 
-Quel jeune golfeur nord-irlandais a remporté le tournoi du Grand Chelem de l'US PGA à 23 ans ? <!-- score: 6 -->
+Quel golfeur nord-irlandais gagne à 23 ans le Championnat de la PGA 2012 ?
 
-En 2018, quel golfeur nord-irlandais était membre de l'équipe européenne lors de la [[Ryder Cup]], la compétition qui oppose l'Europe et les Etats-Unis ?
+Quel golfeur nord-irlandais remporte en 2011 l'Open américain, le premier de ses tournois majeurs ?
 
-Quel athlète a été l'un des rares à remporter quatre tournois majeurs avant l'âge de 25 ans, rejoignant des légendes comme [[Jack Nicklaus]] et [[Tiger Woods]] ?
+Quel golfeur réalise en 2025 le Grand Chelem en carrière en remportant le Masters, rejoignant [[Gene Sarazen]], [[Ben Hogan]], [[Gary Player]], [[Jack Nicklaus]] et [[Tiger Woods]] ?
 
 ###### Description
 

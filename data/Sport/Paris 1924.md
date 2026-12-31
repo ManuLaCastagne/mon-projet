@@ -9,29 +9,30 @@ date:
   - 1924/05/04
 annee: 1924
 indice_1 : 
-  - Jeux Olympiques d'été
+  - première apparition des territoires britanniques en Afrique
 indice_2 : 
   - VIIIe Olympiade
 indice_3 : 
-  - Stade de Colombes
+  - présence de Johnny Weissmuller
 indice_4 : 
   - sports nautiques sur la Seine
 indice_5 : 
-  - présence de Johnny Weissmuller
+  - Stade de Colombes
 indice_6 : 
-  - première apparition des territoires britanniques en Afrique
+  - Jeux Olympiques d'été
 culture_g_score: 80
 culture_g_justification: "Les Jeux de Paris 1924 relient histoire olympique, sport français, culture des années 1920 et records de champions célèbres."
+revue_claude: 2026-12-31
 ---
 ![Image de Paris 1924](https://upload.wikimedia.org/wikipedia/commons/1/10/Affiche_des_jeux_olympiques_de_Paris_de_1924.jpg)
 
 ###### Questions
 
-Dans quelle ville et en quelle année ont eu lieu les [[Jeux olympiques]] d'été qui ont vu la participation  d'une [[première femme]] à une discipline d'athlétisme ?
+Lors de quels [[Jeux olympiques]] d'été le Finlandais [[Paavo Nurmi]] remporte-t-il cinq médailles d'or, soit toutes les épreuves auxquelles il participe ?
 
-Quelle édition des [[Jeux olympiques d'été]] a eu la particularité d'être la dernière avant une interruption de 12 ans à cause de la [[Seconde Guerre mondiale]] ?
+Quels [[Jeux Olympiques|Jeux olympiques]] d'été voient la construction du tout premier village olympique, fait de baraquements en bois à [[Colombes]] ?
 
-À quelle occasion la France a-t-elle accueilli pour la première fois des épreuves de paris hippiques aux [[Jeux olympiques]] ?
+Quels [[Jeux Olympiques|Jeux olympiques]] le réalisateur [[Hugh Hudson]] porte-t-il à l'écran dans le film [[Les Chariots de feu]] ?
 
 ###### Description
 

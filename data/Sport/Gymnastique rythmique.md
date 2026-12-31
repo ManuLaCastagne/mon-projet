@@ -7,32 +7,38 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Rubans
-indice_2 : 
-  - Cerceaux
-indice_3 : 
-  - Massues
-indice_4 : 
-  - Ballons
-indice_5 : 
-  - Enchaînements
-indice_6 : 
   - Leotard
+indice_2 : 
+  - Enchaînements
+indice_3 : 
+  - Ballons
+indice_4 : 
+  - Massues
+indice_5 : 
+  - Cerceaux
+indice_6 : 
+  - Rubans
 questions:
- - Quel engin, formé d'un corps,  d'un col et d'une tête et utilisé par 2, est le plus ancien de la gymnastique rythmique? (les massues)
- - Engin de gymnastique rythmique formé d'une étroite bande de tissu d'environ 6 m de long. (ruban)
 culture_g_score: 64
 culture_g_justification: "Discipline olympique reconnaissable et liée à la danse, aux engins et aux Jeux, mais avec un nombre d’angles modéré."
+questions_tv_archivees:
+  - Quel engin, formé d'un corps,  d'un col et d'une tête et utilisé par 2, est le plus ancien de la gymnastique rythmique? (les massues)
+  - Engin de gymnastique rythmique formé d'une étroite bande de tissu d'environ 6 m de long. (ruban)
+revue_claude: 2026-12-31
 ---
 ![Image de Gymnastique rythmique](https://upload.wikimedia.org/wikipedia/commons/8/8f/Evgenia_Kanaeva_RUS_Olympiasiegerin.JPG)
 
 ###### Questions
 
-Quel est le sport qui est devenu une discipline olympique officielle lors des Jeux d'été de [[Los Angeles]] en [[1984]] ?
+Quelle discipline gymnique, principalement féminine, entre au programme olympique en 1984 en individuel, puis en 1996 pour les ensembles ?
 
-Quel sport associe des éléments de danse, de ballet et de manipulation d'engins tels que le cerceau et le ruban ?
+Quel sport, proche de la danse classique, associe des pas de danse à la manipulation d'engins tels que le cerceau et le ruban ?
 
-Quel sport est caractérisé par des performances en musique, avec cinq engins différents, et est jugé à la fois pour la technique et l'expression artistique ?
+Dans quel sport la fédération internationale (FIG) tolère-t-elle depuis 2013 une musique avec paroles, alors que les enchaînements étaient jusque-là purement instrumentaux ?
+
+Dans quel sport la gymnaste manie-t-elle des massues, l'un des cinq engins avec la corde, le cerceau, le ballon et le ruban ? <!-- source: tv -->
+
+Dans quel sport les individuelles présentent-elles quatre enchaînements, chacun avec un engin différent comme le ruban ou le cerceau ? <!-- source: tv -->
 
 ###### Description
 

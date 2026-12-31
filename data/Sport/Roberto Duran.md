@@ -9,29 +9,30 @@ fin:
 indice_1 : 
   - Boxe
 indice_2 : 
-  - Panama
-indice_3 : 
-  - Manos de Piedra
-indice_4 : 
   - Champion du Monde
-indice_5 : 
+indice_3 : 
+  - Panama
+indice_4 : 
   - Sugar Ray Leonard
-indice_6 : 
+indice_5 : 
   - No Mas
+indice_6 : 
+  - Manos de Piedra
 questions:
  - Remarquable puncheur, ce qui m'a valu le surnom de Manos de piedra, c'est-à-dire mains de pierre, j'ai disputé des matchs...
 culture_g_score: 68
 culture_g_justification: "Grande figure de la boxe mondiale, identifiable par ses titres, son surnom et le combat emblématique contre Sugar Ray Leonard, mais moins incontournable que les plus grands noms du sport."
+revue_claude: 2026-12-31
 ---
 ![Image de Roberto Duran](https://upload.wikimedia.org/wikipedia/commons/e/e9/Roberto-Duran-1994_%28cropped%29.png)
 
 ###### Questions
 
-Quel boxeur panaméen surnommé "Manos de Piedra" a été quatre fois champion du monde dans quatre catégories différentes entre [[1972]] et [[1989]]?
+Quel boxeur panaméen, champion du monde dans quatre catégories de poids, gagne son premier titre en 1972 face à [[Ken Buchanan]] et son dernier en 1989 face à [[Iran Barkley]] ?
 
-Quel légendaire boxeur a été le principal protagoniste du fameux match "No Mas" contre [[Sugar Ray Leonard]] le 25 novembre [[1980]]?
+Quel boxeur abandonne au 8e round de sa revanche contre [[Sugar Ray Leonard]], le 25 novembre 1980, en lançant « ¡No más! » ?
 
-Quel ancien champion du monde a pris sa retraite en [[2002]] après une carrière professionnelle de plus de cinq décennies? <!-- score: 10 -->
+Quel boxeur dispute son dernier combat le 14 juillet 2001, battu aux points par [[Héctor Camacho]] ?
 
 ###### Description
 

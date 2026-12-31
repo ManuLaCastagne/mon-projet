@@ -9,17 +9,17 @@ aliases:
 debut: 
 fin: 
 indice_1 : 
-  - Michael Jordan
+  - Slam Dunk
 indice_2 : 
-  - NBA
+  - Stephen Curry
 indice_3 : 
   - LeBron James
 indice_4 : 
   - Chicago Bulls
 indice_5 : 
-  - Slam Dunk
+  - Michael Jordan
 indice_6 : 
-  - Stephen Curry
+  - NBA
 questions:
  - En 2014, dans quel sport l'Espagne organise-t-elle la Coupe du Monde ?
 culture_g_score: 80

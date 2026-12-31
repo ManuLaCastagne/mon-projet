@@ -9,22 +9,22 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Boxe
-indice_2 : 
   - 1920
-indice_3 : 
-  - Champion du monde poids lourds
-indice_4 : 
+indice_2 : 
   - La Féroce
-indice_5 : 
+indice_3 : 
+  - Boxe
+indice_4 : 
   - États-Unis
+indice_5 : 
+  - Champion du monde poids lourds
 indice_6 : 
   - Gene Tunney
 questions:
  - De 1919 à 1926, quel boxeur américain a été champion du monde des poids lourds ?
 culture_g_score: 64
 culture_g_justification: "Champion poids lourds historique et adversaire de Carpentier, Dempsey constitue une bonne référence de l’histoire de la boxe."
-revue_claude: 2026-12-12
+revue_claude: 2026-12-31
 ---
 ![Image de Jack Dempsey](https://upload.wikimedia.org/wikipedia/commons/e/e4/Jack_Demsey%27s_Restauant_as_it_appeared_in_2011.jpg)
 

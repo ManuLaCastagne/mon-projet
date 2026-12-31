@@ -7,34 +7,38 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Paris Saint-Germain
-indice_2 : 
-  - Ligue 1
-indice_3 : 
-  - Trophée des champions
-indice_4 : 
-  - Stade de 48 712 places
-indice_5 : 
-  - Concerts internationaux
-indice_6 : 
   - Inauguration 1972
+indice_2 : 
+  - Stade de 48 712 places
+indice_3 : 
+  - Concerts internationaux
+indice_4 : 
+  - Trophée des champions
+indice_5 : 
+  - Ligue 1
+indice_6 : 
+  - Paris Saint-Germain
 questions:
- - Stade du 16e arrondissement où le club parisien dispute ses rencontres à domicile, j'abrite les tribunes Borellli et Boulogne.
 pays:
   - "France"
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Stade parisien majeur, associé au PSG, à l’équipe de France, à de grandes compétitions et à plusieurs événements culturels."
+questions_tv_archivees:
+  - Stade du 16e arrondissement où le club parisien dispute ses rencontres à domicile, j'abrite les tribunes Borellli et Boulogne.
+revue_claude: 2026-12-31
 ---
 ![Image de Parc des Princes](https://upload.wikimedia.org/wikipedia/commons/f/f4/Paris_Parc_des_Princes_1.jpg)
 
 ###### Questions
 
-Dans quel stade [[Michel Platini]] a-t-il marqué son premier but pour l'équipe de [[France]] en 1976 ?
+Dans quel stade les Bleus de [[Michel Platini]] battent-ils la Bulgarie 3-1, le 16 novembre 1977, pour se qualifier pour la [[Coupe du monde de football 1978|Coupe du monde 1978]] ?
 
-Quel stade de [[Paris]] a été le lieu de la finale de la [[Coupe du Monde de football féminine]] en 2019 ?
+Quel stade parisien, inauguré en 1897, voit l'arrivée du [[Tour de France]] sur son vélodrome de 1903 à 1967 ?
 
-Dans quel stade [[Lionel Messi]] a-t-il fait ses débuts avec le [[Paris Saint-Germain]] en 2021 ?
+Quel stade, reconstruit en 1972 par l'architecte [[Roger Taillibert]], accueille depuis 1974 les matchs à domicile du [[Paris Saint-Germain]] ?
+
+Stade du 16e arrondissement où le club parisien dispute ses rencontres à domicile, j'abrite les tribunes Borelli et Boulogne. Qui suis-je ? <!-- source: tv -->
 
 ###### Description
 
