@@ -7,17 +7,17 @@ tags:
 debut: 1916
 fin: 2012
 indice_1 : 
-  - Premier président de l'Algérie indépendante
+  - Renversé par Houari Boumédiène
 indice_2 : 
-  - Né en 1916
+  - Prisonnier en France durant la guerre d'Algérie
 indice_3 : 
   - Chef historique du FLN
 indice_4 : 
-  - Prisonnier en France durant la guerre d'Algérie
+  - Né en 1916
 indice_5 : 
-  - Renversé par Houari Boumédiène
-indice_6 : 
   - Acteur majeur de la décolonisation
+indice_6 : 
+  - Premier président de l'Algérie indépendante
 questions:
  - Avant d'accéder à la présidence de la République algérienne en 1963, quel homme politique fut l'un des leaders de l'insurrection de 1954 ?
 nationalite:
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure majeure de l’indépendance algérienne, régulièrement mobilisée dans les questions sur la décolonisation, mais moins incontournable que les grands dirigeants mondiaux."
+revue_claude: 2026-12-31
 ---
 
 ![Image de Ahmed Ben Bella](https://upload.wikimedia.org/wikipedia/commons/2/20/Ahmed_Ben_Bella%2C_Mohamed_Khider%2C_Hocine_A%C3%AFt_Ahmed.jpg)
@@ -33,9 +34,9 @@ culture_g_justification: "Figure majeure de l’indépendance algérienne, régu
 
 Quelle personnalité est devenue le premier président de l'[[Algérie]] indépendante en [[1963]] ?
 
-Qui a été emprisonné par les autorités coloniales françaises de [[1956]] à [[1962]] avant de jouer un rôle majeur dans l'histoire algérienne ? <!-- score: 2 -->
+Quel dirigeant du FLN est arrêté le 22 octobre 1956, quand l'armée française détourne l'avion marocain qui le conduit du Maroc à la Tunisie ?
 
-Quel homme politique a cofondé le [[Front de Libération Nationale]] (FLN) en [[1954]] pour initier la guerre d'indépendance algérienne ?
+Quel homme politique algérien est l'un des neuf « chefs historiques » à l'origine du [[Front de Libération Nationale]] en 1954 ?
 
 ###### Description
 

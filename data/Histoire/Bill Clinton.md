@@ -7,19 +7,18 @@ tags:
 debut: 1946
 fin: 
 indice_1 : 
-  - Président des États-Unis
+  - NAFTA
 indice_2 : 
-  - scandale Monica Lewinsky
+  - gouverneur de l'Arkansas
 indice_3 : 
   - Democratic Party
 indice_4 : 
-  - gouverneur de l'Arkansas
-indice_5 : 
-  - NAFTA
-indice_6 : 
   - impeachment
+indice_5 : 
+  - Président des États-Unis
+indice_6 : 
+  - scandale Monica Lewinsky
 questions:
- - Elu attorney general en 1976, puis gouverneur de l'Arkansas à 4 reprises, j'ai été nommé émissaire spécial de l'Histoire/ONU pour Haïti en 2009.  Homme politique américain démocrate, époux de...
 nationalite:
   - "États-Unis"
 metier:
@@ -27,16 +26,17 @@ metier:
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Président américain très connu, exploitable via la politique américaine, les scandales, la diplomatie et la culture populaire, sans être un marronnier absolu."
+questions_tv_archivees:
+  - Elu attorney general en 1976, puis gouverneur de l'Arkansas à 4 reprises, j'ai été nommé émissaire spécial de l'Histoire/ONU pour Haïti en 2009.  Homme politique américain démocrate, époux de...
+revue_claude: 2026-12-31
 ---
 ![Image de Bill Clinton](https://upload.wikimedia.org/wikipedia/commons/d/d3/Bill_Clinton.jpg)
 
 ###### Questions
 
-Qui est devenu le premier président américain à témoigner devant un grand jury en 1998 tout en exerçant ses fonctions ?  
+Quel président américain témoigne le 17 août 1998 devant un grand jury dans l'affaire [[Monica Lewinsky]] ?
 
-Quel président a rencontré [[Kim Jong-il]] lors de sa visite en [[Corée du Nord]] en 2009 pour négocier la libération de deux journalistes américaines ?  
-
-Quel président a joué du saxophone lors de son passage dans l'émission télévisée de [[The Arsenio Hall Show]] en 1992, marquant l'histoire pour un candidat présidentiel aux États-Unis ?
+Élu procureur général de l'[[Arkansas]] en 1976, puis gouverneur de cet État en 1978, j'ai été nommé en 2009 émissaire spécial de l'ONU pour Haïti. Homme politique américain démocrate, qui suis-je ? <!-- source: tv -->
 
 ###### Description
 

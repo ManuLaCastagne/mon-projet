@@ -7,17 +7,17 @@ tags:
 debut: 1755
 fin: 1824
 indice_1:
-  - Bourbon
-indice_2:
-  - frère de Louis XVI
-indice_3:
-  - Restauration française
-indice_4:
   - exilé à plusieurs reprises
-indice_5:
+indice_2:
   - Charte constitutionnelle de 1814
-indice_6:
+indice_3:
+  - Bourbon
+indice_4:
+  - Restauration française
+indice_5:
   - retour sur le trône en 1814 et 1815
+indice_6:
+  - frère de Louis XVI
 questions:
   - En 1823, quel roi de France annonce que 100 000 Français sont prêts à se rendre en Espagne pour rétablir Ferdinand VII dans la plénitude de ses pouvoirs?
 nationalite:
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Louis XVIII est utile pour comprendre la Restauration et l’après-Napoléon, mais il est moins présent que les souverains révolutionnaires."
+revue_claude: 2026-12-31
 ---
 ![Image de Louis XVIII](https://upload.wikimedia.org/wikipedia/commons/7/77/G%C3%A9rard_-_Louis_XVIII_of_France_in_Coronation_Robes.jpg)
 
@@ -36,7 +37,7 @@ Quel roi de France a rétabli la monarchie après la chute de [[Napoléon Bonapa
 
 Quel souverain français a régné pendant la [[Restauration]] de 1814 à 1824, hormis la période des [[Cent-Jours]] ? <!-- score: 2 -->
 
-Quel membre des [[Bourbons]] est monté sur le trône de France à l'âge de 59 ans après avoir passé des années en exil lors de la [[Révolution française]] ?
+Quel roi octroie aux Français la [[Charte de 1814|Charte constitutionnelle]] du 4 juin 1814 ?
 
 ###### Description
 

@@ -8,27 +8,28 @@ date:
   - 1984/09/15
 debut: 1984
 indice_1 : 
-  - Duc de Sussex
-indice_2 : 
-  - fils de Charles et Diana
-indice_3 : 
-  - frère de William
-indice_4 : 
-  - mari de Meghan Markle
-indice_5 : 
-  - ancien membre actif de la famille royale
-indice_6 : 
   - livre Spare
+indice_2 : 
+  - ancien membre actif de la famille royale
+indice_3 : 
+  - Duc de Sussex
+indice_4 : 
+  - frère de William
+indice_5 : 
+  - fils de Charles et Diana
+indice_6 : 
+  - mari de Meghan Markle
 culture_g_score: 79
 culture_g_justification: "Personnalité royale très médiatisée, fréquemment mobilisée pour des questions sur la famille royale, l’armée et les Invictus Games."
+revue_claude: 2026-12-31
 ---
 ![Image de Prince Harry](https://upload.wikimedia.org/wikipedia/commons/0/0e/Prince_Harry%2C_Duke_of_Sussex_2020_cropped_02.jpg)
 
 ###### Questions
 
-Quel membre de la famille royale britannique a servi dans l'armée de 2005 à 2015 et a effectué deux missions en [[Afghanistan]] ?
+Quel membre de la famille royale britannique a servi dans l'armée de 2005 à 2015 et a été déployé en [[Afghanistan]] dès 2007-2008 ?
 
-Quel petit-fils de [[la reine Elizabeth II]] a fondé en 2014 les [[Invictus Games]], une compétition sportive internationale pour les militaires blessés et handicapés ?
+Quel petit-fils de la reine [[Élisabeth II]] est à l'origine des [[Invictus Games]] pour militaires blessés, dont la première édition a lieu à Londres en 2014 ?
 
 Quel membre de la famille royale a épousé l'actrice américaine [[Meghan Markle]] lors d'une cérémonie à [[Windsor]] en 2018 ?
 

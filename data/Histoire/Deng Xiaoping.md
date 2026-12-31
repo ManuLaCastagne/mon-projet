@@ -7,17 +7,17 @@ tags:
 annee: 1904
 deces: 1997
 indice_1 : 
-  - Réforme économique en Chine
-indice_2 : 
   - Quatre Modernisations
+indice_2 : 
+  - Architecte du socialisme de marché
 indice_3 : 
   - Politique de la porte ouverte
 indice_4 : 
-  - Chef suprême après Mao Zedong
+  - Réforme économique en Chine
 indice_5 : 
   - Incident de Tiananmen en 1989
 indice_6 : 
-  - Architecte du socialisme de marché
+  - Chef suprême après Mao Zedong
 questions:
  - Proche de Mao, déchu puis réhabilité...
 nationalite:
@@ -25,16 +25,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Dirigeant central de la Chine contemporaine, fréquemment associé aux réformes économiques, à l’ouverture et à Tian’anmen."
+revue_claude: 2026-12-31
 ---
 ![Image de Deng Xiaoping](https://upload.wikimedia.org/wikipedia/commons/1/16/Deng_Xiaoping_and_Jimmy_Carter_at_the_arrival_ceremony_for_the_Vice_Premier_of_China._-_NARA_-_183157-restored%28cropped%29.jpg)
 
 ###### Questions
 
-Quel dirigeant chinois a instauré la politique de la "porte ouverte" en [[1978]] pour moderniser l'économie de la Chine ?
+Quel dirigeant chinois, à la tête du pays à partir de décembre [[1978]], est surnommé « l'architecte en chef de la réforme et ouverture » ?
 
-Quel leader chinois a lancé les réformes économiques et l'ouverture de la Chine aux investissements étrangers à partir de [[1978]] ?
+Quel dirigeant chinois négocie avec [[Margaret Thatcher]] la rétrocession de [[Hong Kong]], fixée par la déclaration sino-britannique de 1984 ?
 
-En [[1989]], qui était le leader chinois qui a ordonné la répression des manifestations de la [[place Tian'anmen]] ?
+Quel dirigeant chinois joue un rôle décisif dans la répression des manifestations de la [[place Tian'anmen]], en juin [[1989]] ?
 
 ###### Description
 

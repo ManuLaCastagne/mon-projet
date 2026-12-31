@@ -7,17 +7,17 @@ tags:
 debut: 1903
 fin: 2000
 indice_1 : 
-  - Tunisie
-indice_2 : 
-  - premier président
-indice_3 : 
-  - indépendance
-indice_4 : 
-  - modernisation
-indice_5 : 
   - Code du statut personnel
-indice_6 : 
+indice_2 : 
   - lutte pour l'égalité des sexes
+indice_3 : 
+  - modernisation
+indice_4 : 
+  - indépendance
+indice_5 : 
+  - Tunisie
+indice_6 : 
+  - premier président
 questions:
  - On cherche un homme politique devenu président de la République de Tunisie en 1957... Principal artisan  de l'indépendance de son pays.
 nationalite:
@@ -25,16 +25,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Figure centrale de l'indépendance tunisienne et du monde arabe, notamment utile pour les questions sur la décolonisation, les droits des femmes et Ben Ali."
+revue_claude: 2026-12-31
 ---
 ![Image de Habib Bourguiba](https://upload.wikimedia.org/wikipedia/commons/0/09/12_avenue_Habib_Bourguiba_%28Sfax%29_2.jpg)
 
 ###### Questions
 
-Quel leader politique a été le Premier Président de la [[République tunisienne]], faisant de 1957 l'année marquant la fin de la monarchie sous le Beylicat ?
+Quel homme politique devient le 25 juillet 1957 le premier président de la [[République tunisienne]], après l'abolition de la monarchie ?
 
-Quel président a instauré le Code du statut personnel en [[Tunisie]] en 1956, reformant les droits des femmes et abolissant la polygamie dans le pays ?
+Quel Premier ministre tunisien fait promulguer le 13 août 1956 le [[Code du statut personnel]], qui interdit la polygamie ?
 
-Quel dirigeant tunisien a été déposé en 1987 lors du fameux "coup d'État médical", ou "[[coup d'État du jasmin]]", orchestré par [[Zine El Abidine Ben Ali]] ?
+Quel président tunisien est destitué le 7 novembre 1987, après un rapport médical certifiant son incapacité, par [[Zine El Abidine Ben Ali]] ?
 
 ###### Description
 

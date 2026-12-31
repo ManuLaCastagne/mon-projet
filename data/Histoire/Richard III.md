@@ -7,34 +7,38 @@ tags:
 debut: 1452
 fin: 1485
 indice_1 : 
-  - Plantagenêt
+  - scoliose
 indice_2 : 
-  - Bosworth
+  - Plantagenêt
 indice_3 : 
   - dernière bataille des Roses
 indice_4 : 
   - roi d'Angleterre
 indice_5 : 
-  - Shakespeare
+  - Bosworth
 indice_6 : 
-  - scoliose
+  - Shakespeare
 questions:
- - Le 22 août 1485, quel roi d'Angleterre, ayant inspiré William Shakespeare, s'écria  "Un cheval! Un cheval! Mon royaume pour un cheval!" lors de la bataille de Bosworth?
 nationalite:
   - "Angleterre"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Souverain lié aux guerres des Deux-Roses, à Shakespeare et à la découverte de sa sépulture, avec plusieurs angles classiques de quiz."
+questions_tv_archivees:
+  - Le 22 août 1485, quel roi d'Angleterre, ayant inspiré William Shakespeare, s'écria  "Un cheval! Un cheval! Mon royaume pour un cheval!" lors de la bataille de Bosworth?
+revue_claude: 2026-12-31
 ---
 ![Image de Richard III](https://upload.wikimedia.org/wikipedia/commons/0/09/Richard_III_earliest_surviving_portrait.jpg)
 
 ###### Questions
 
-Quel roi d'[[Angleterre]] a été retrouvé enterré sous un parking en 2012, près de 527 ans après sa mort en [[1485]] ? 
+Quel roi d'Angleterre, mort en 1485, voit son squelette redécouvert en 2012 sous un parking de [[Leicester]] ?
 
 Quel souverain de la maison [[York]] a été le dernier roi anglais à mourir au combat lors de la bataille de [[Bosworth Field]] ? 
 
-Quel membre de la dynastie [[Plantagenêt]] est au cœur de la pièce controversée de [[William Shakespeare]], dépeint comme un usurpateur et responsable de nombreux méfaits ?
+Quel roi est le héros de la pièce de [[William Shakespeare]] qui s'ouvre sur la tirade « Maintenant que l'hiver de notre mécontentement s'est changé en été glorieux » ?
+
+Le 22 août 1485, quel roi d'Angleterre meurt à la [[bataille de Bosworth]], lui à qui [[William Shakespeare]] prête le cri « Un cheval ! Un cheval ! Mon royaume pour un cheval ! » ? <!-- source: tv -->
 
 ###### Description
 

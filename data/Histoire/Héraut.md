@@ -7,31 +7,32 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Médiéval
+  - cri d'armes
 indice_2 : 
-  - messager
-indice_3 : 
   - blason
+indice_3 : 
+  - cour royale
 indice_4 : 
   - chevalier
 indice_5 : 
-  - cri d'armes
+  - Médiéval
 indice_6 : 
-  - cour royale
+  - messager
 questions:
  - Au Moyen Age, quel officier avait pour fonction la transmission des messages et les proclamations solenelles ?
 culture_g_score: 64
 culture_g_justification: "Notion liée au Moyen Âge, à l’héraldique, aux cérémonies et aux messageries diplomatiques, donc assez réutilisable malgré une notoriété moyenne."
+revue_claude: 2026-12-31
 ---
 ![Image de Héraut](https://upload.wikimedia.org/wikipedia/commons/7/75/P%C3%A8re-Lachaise_-_Division_8_-_H%C3%A9raut_03.jpg)
 
 ###### Questions
 
-Quel était le rôle officiel désigné pour proclamer publiquement les décisions importantes des souverains à travers toute l'Europe au cours du [[Moyen Âge]] ?  
+Quel officier médiéval, spécialiste des armoiries, a donné son nom à l'héraldique ?
 
-Comment appelait-on les officiers, souvent représentés dans des peintures en portant des tabards, qui annonçaient et organisaient les tournois et cérémonies à la cour de France sous le règne de [[Charles VII]] ?  
+Comment appelle-t-on les officiers d'armes, issus des rangs des jongleurs et ménestrels, qui se spécialisent dans les tournois et les joutes ?
 
-Quel titre était donné aux messagers officiels qui portaient les nouvelles de la paix et de la guerre lors de l'[[Antiquité]] et avaient le pouvoir sacré d'assurer un passage sûr à travers les territoires en conflit ?
+Quel nom français désigne les messagers que les Grecs de l'Antiquité appelaient kêrukes ?
 
 ###### Description
 

@@ -7,31 +7,35 @@ tags:
 debut: 1868
 fin: 1912
 indice_1 : 
-  - ère du Japon s'ouvrant à la modernisation
-indice_2 : 
-  - règne de l'empereur Mutsuhito
-indice_3 : 
   - période de réforme sociale et économique
-indice_4 : 
-  - restauration de l'autorité impériale
-indice_5 : 
-  - fin du shogunat Tokugawa
-indice_6 : 
+indice_2 : 
+  - ère du Japon s'ouvrant à la modernisation
+indice_3 : 
   - ouverture du Japon à l'Occident
+indice_4 : 
+  - fin du shogunat Tokugawa
+indice_5 : 
+  - restauration de l'autorité impériale
+indice_6 : 
+  - règne de l'empereur Mutsuhito
 questions:
- - Quelle ère, dont le nom signifie époque éclairée et qui symbolise la fin de la politique d'isolement du Géographie/Japon, fut inaugurée…
 culture_g_score: 80
 culture_g_justification: "L’ère Meiji est un repère majeur pour comprendre la modernisation du Japon, son industrialisation et son ouverture au monde."
+questions_tv_archivees:
+  - Quelle ère, dont le nom signifie époque éclairée et qui symbolise la fin de la politique d'isolement du Géographie/Japon, fut inaugurée…
+revue_claude: 2026-12-31
 ---
 ![Image de Meiji](https://upload.wikimedia.org/wikipedia/commons/2/2c/Emperor-Meiji-Empress-Shoken-Meiji-Shrine-c1926.png)
 
 ###### Questions
 
-Quel est le nom de l'ère japonaise qui a commencé avec l'accession au trône de l'empereur [[Mutsuhito]] en 1868, marquant le début d'une période de modernisation rapide du [[Japon]] ?
+Quelle ère japonaise, proclamée en octobre 1868 et close en 1912, correspond au règne de l'empereur [[Mutsuhito]] ?
 
 Quel est le nom de l'ère pendant laquelle la Constitution de 1889 a été promulguée, instaurant une monarchie constitutionnelle au [[Japon]] ?
 
-Comment s'appelle l'ère qui a vu la fin du système des shogunats et l'ouverture économique du [[Japon]] au monde après la restauration de 1868 ?
+Sous quelle ère le Japon adopte-t-il en 1872 le calendrier grégorien et rend-il l'école primaire obligatoire ?
+
+Quelle ère, dont le nom signifie « gouvernement éclairé » et qui symbolise la fin de la politique d'isolement du Japon, est inaugurée en 1868 ? <!-- source: tv -->
 
 ###### Description
 

@@ -7,31 +7,32 @@ tags:
 debut: 1530
 fin: 
 indice_1 : 
-  - 1530
-indice_2 : 
-  - François Ier
-indice_3 : 
-  - institution académique
-indice_4 : 
-  - Paris
-indice_5 : 
   - humanismes et sciences
-indice_6 : 
+indice_2 : 
+  - institution académique
+indice_3 : 
+  - Paris
+indice_4 : 
+  - 1530
+indice_5 : 
   - leçons publiques gratuites
+indice_6 : 
+  - François Ier
 questions:
  - Quel établissement d'enseignement et de recherche parisien, créé en 1530, a la particularité de dispenser des cours gratuits et accessibles à tous ?
 culture_g_score: 72
 culture_g_justification: "Institution française prestigieuse associée à François Ier, aux sciences humaines et à de grands intellectuels, mais moins souvent questionnée que l’université."
+revue_claude: 2026-12-31
 ---
 ![Image de Collège de France](https://upload.wikimedia.org/wikipedia/commons/8/8b/Coll%C3%A8ge_de_France%2C_place_Marcelin-Berthelot%2C_Paris_5e.jpg)
 
 ###### Questions
 
-Quel établissement fondé en [[1530]] par le roi [[François Ier]] avait pour mission d'offrir des cours libres et gratuits dans des disciplines innovantes pour l'époque, tels les langues orientales ?
+Quelle institution naît en [[1530]] des « lecteurs royaux » de grec et d'hébreu institués par [[François Ier]] sur le conseil de [[Guillaume Budé]] ?
 
-Quel lieu prestigieux, qui n'accorde pas de diplômes, a vu passer parmi ses professeurs des figures emblématiques comme [[Michel Foucault]] et [[Pierre Bourdieu]] au cours du XXe siècle ?
+Quel établissement parisien, qui ne délivre aucun diplôme, a compté parmi ses professeurs [[Michel Foucault]] et [[Pierre Bourdieu]] ?
 
-Quel institut parisien, situé près de la [[Sorbonne]], offre encore aujourd'hui aux membres de son public la possibilité de suivre gratuitement des conférences de chercheurs de renommée mondiale ?
+Quelle institution parisienne de la place Marcelin-Berthelot a pour devise « Docet omnia » (« Il enseigne tout ») ?
 
 ###### Description
 

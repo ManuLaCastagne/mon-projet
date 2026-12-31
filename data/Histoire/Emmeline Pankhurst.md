@@ -7,17 +7,17 @@ tags:
 debut: 1858
 fin: 1928
 indice_1 : 
-  - fondatrice du mouvement des suffragettes
-indice_2 : 
-  - née en 1858 à Manchester
-indice_3 : 
-  - militante pour le droit de vote des femmes
-indice_4 : 
   - mère de cinq enfants
-indice_5 : 
+indice_2 : 
   - emprisonnée à plusieurs reprises
-indice_6 : 
+indice_3 : 
+  - née en 1858 à Manchester
+indice_4 : 
   - a influencé le droit de vote féminin en Angleterre
+indice_5 : 
+  - militante pour le droit de vote des femmes
+indice_6 : 
+  - fondatrice du mouvement des suffragettes
 questions:
  - Quelle suffragette, née à Manchester en 1858, a combattu...
 nationalite:
@@ -28,16 +28,17 @@ metier:
 identite: a_verifier
 culture_g_score: 68
 culture_g_justification: "Figure majeure du suffragisme britannique, régulièrement mobilisée dans les questions sur le féminisme, le Royaume-Uni et les droits des femmes."
+revue_claude: 2026-12-31
 ---
 ![Image de Emmeline Pankhurst](https://upload.wikimedia.org/wikipedia/commons/2/25/Emmeline_Pankhurst%2C_seated_%281913%29.jpg)
 
 ###### Questions
 
-Quel leader féministe a fondé la [[Women's Social and Political Union]] au Royaume-Uni en 1903 pour promouvoir le droit de vote des femmes par des actions directes et militantes ?
+Quelle militante fonde en 1903 la [[Women's Social and Political Union]], dont la devise est « Deeds, not words » ?
 
-Quel personnage historique a été placé en détention plus de dix fois entre 1908 et 1914 pour ses activités en faveur du suffrage féminin, devenant un symbole de la lutte pour les droits des femmes ?
+Quelle suffragette, arrêtée pour la première fois en février 1908 en tentant d'entrer au Parlement, est condamnée à six semaines de prison ?
 
-Qui a joué un rôle clé pendant la [[Première Guerre mondiale]] en galvanisant les femmes à soutenir l'effort de guerre britannique, ce qui a contribué à l'obtention du droit de vote pour certaines femmes en 1918 ?
+Quelle suffragette britannique fait cesser toute action militante de son mouvement en août 1914 pour soutenir l'effort de guerre ?
 
 ###### Description
 
