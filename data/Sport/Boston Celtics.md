@@ -7,31 +7,32 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Larry Bird
-indice_2 : 
-  - Bill Russell
-indice_3 : 
   - Garden
-indice_4 : 
-  - NBA Championship
-indice_5 : 
-  - Boston
-indice_6 : 
+indice_2 : 
   - Paul Pierce
+indice_3 : 
+  - NBA Championship
+indice_4 : 
+  - Bill Russell
+indice_5 : 
+  - Larry Bird
+indice_6 : 
+  - Boston
 questions:
  - Entre 1959 et 1969, quelle franchise de basket-ball a exercé une hégémonie sur la NBA, le championnat de basket américain, en remportant 10 des 11 titres mis en jeu?
 culture_g_score: 80
 culture_g_justification: "Franchise historique de la NBA, associée à Bill Russell, à ses nombreux titres et à plusieurs repères de l'histoire du basket."
+revue_claude: 2026-12-31
 ---
 ![Image de Boston Celtics](https://upload.wikimedia.org/wikipedia/commons/1/1d/Allison_Feaster_at_the_Celtics%E2%80%99_Auerbach_Center%3B_Photograph_by_Stu_Rosner.jpg)
 
 ###### Questions
 
-Quel est le premier club de [[NBA]] à avoir remporté 8 titres consécutifs entre 1959 et 1966 ?  
+Quelle franchise de la [[NBA]] enchaîne huit titres de champion consécutifs à partir de la fin des années 1950, une performance jamais réitérée dans un sport américain ?
   
-Quelle équipe NBA a été entraînée par [[Bill Russell]] en tant que premier entraîneur-joueur afro-américain de l'histoire du championnat en 1966 ? <!-- score: 5 -->
+Quelle franchise [[Bill Russell]] entraîne-t-il à partir de 1966 comme entraîneur-joueur, devenant le premier entraîneur noir d'une grande équipe d'un des quatre sports majeurs nord-américains ?
   
-Quel club a comme mascotte [[Lucky the Leprechaun]], emblème symbolisant ses racines irlandaises et son succès en [[NBA]] ? <!-- score: 6 -->
+Quelle franchise de [[NBA]], dont le logo représente un lutin, doit son nom aux nombreux Irlandais de sa ville ?
 
 ###### Description
 

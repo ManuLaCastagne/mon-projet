@@ -37,7 +37,7 @@ culture_g_score: 75
 culture_g_score_archive_cm034: "7"
 culture_g_justification: "Marque automobile britannique de luxe, fondée en 1904 par Charles Rolls et Henry Royce, très présente dans les quiz (Silver Ghost, Spirit of Ecstasy, rachat par BMW)."
 culture_g_justification_archive_cm034: "\"Équipe anglaise de football australien très confidentielle, pratiquement absente des quiz généralistes francophones.\""
-revue_claude: 2026-12-28
+revue_claude: 2026-12-31
 ---
 ![Image de Rolls Royce](https://upload.wikimedia.org/wikipedia/commons/6/63/D%C3%BClmen%2C_Rolls-Royce_Phantom_II_--_2024_--_5841.jpg)
 

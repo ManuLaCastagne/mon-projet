@@ -7,31 +7,32 @@ tags:
 annee: 
 deces: 
 indice_1 : 
-  - Devise de Paris
+  - tempête
 indice_2 : 
-  - résilience
+  - bateau
 indice_3 : 
-  - blason de la capitale française
+  - résilience
 indice_4 : 
   - signification latine
 indice_5 : 
-  - bateau
+  - blason de la capitale française
 indice_6 : 
-  - tempête
+  - Devise de Paris
 questions:
  - Quelle devise latine, conçue au XVIe siècle par la compagnie des marchands de l'eau de Paris, devint officiellement celle de la ville en 1853 ?
 culture_g_score: 73
 culture_g_justification: "Devise emblématique de Paris, utile dans les questions sur la capitale, l’héraldique, la langue latine et les attentats."
+revue_claude: 2026-12-31
 ---
 ![Image de Fluctuat nec mergitur](https://upload.wikimedia.org/wikipedia/commons/d/dd/Fluctuat_Nec_Mergitur_%28bis%29.jpg)
 
 ###### Questions
 
-Quel est la devise officielle de la ville de [[Paris]], qui signifie "Il est battu par les flots, mais ne sombre pas" en français et figure sur son blason depuis 1358 ?
+Quelle devise latine de [[Paris]] signifie « Il est battu par les flots, mais ne sombre pas » ?
 
-Quel est le slogan qui a été utilisé comme symbole de résilience après les attentats de janvier [[2015]] en France et est fréquemment associé à l'esprit indomptable de la ville de [[Paris]] ?
+Quelle devise latine devient à [[Paris]] un symbole de résistance au terrorisme après les attentats du 13 novembre 2015 ?
 
-Quel est lʼemblème inscrit sur toutes les embarcations de la [[Seine]], utilisé pour la première fois sous [[Charles V]] en tant que rappel de la persévérance parisienne à travers les siècles ?
+Quelle devise latine est inscrite sur le casque de tradition des sapeurs-pompiers de Paris ?
 
 ###### Description
 

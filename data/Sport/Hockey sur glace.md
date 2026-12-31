@@ -7,17 +7,17 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - NHL
+  - Cross-checking
 indice_2 : 
-  - Stanley Cup
+  - Power play
 indice_3 : 
   - Zamboni
 indice_4 : 
-  - Power play
-indice_5 : 
-  - Cross-checking
-indice_6 : 
   - Patinoire
+indice_5 : 
+  - NHL
+indice_6 : 
+  - Stanley Cup
 questions:
  - A quel sport associe-t-on la Coupe Stanley...
 pays:
@@ -25,7 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Sport mondial majeur, riche en questions sur les règles, la NHL, la Coupe Stanley, les Jeux olympiques et Wayne Gretzky."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-31
 ---
 ![Image de Hockey sur glace](https://upload.wikimedia.org/wikipedia/commons/8/87/Finale_de_la_coupe_de_France_de_Hockey_sur_glace_2014_-_092.jpg)
 
@@ -37,7 +37,7 @@ Dans quel sport [[Wayne Gretzky]] a-t-il marqué 894 buts en saison régulière 
 
 Quelle discipline sportive utilise le [[trophée Stanley]], créé en [[1892]] par [[Lord Stanley]], comme récompense ultime pour le championnat de la [[Ligue nationale de hockey]] (NHL) ?
 
-Dans quel sport une pause entre 2 tiers-temps dure 15 minutes ?
+Dans quel sport la pause entre deux périodes dure-t-elle quinze minutes selon la fédération internationale, contre dix-huit minutes en LNH ?
 
 ###### Description
 

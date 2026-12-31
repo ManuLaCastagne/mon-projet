@@ -9,22 +9,23 @@ aliases:
 debut: 1936
 fin: 
 indice_1 : 
-  - France
-indice_2 : 
-  - 1936
-indice_3 : 
-  - Front populaire
-indice_4 : 
-  - Léon Blum
-indice_5 : 
   - Réduction du temps de travail
-indice_6 : 
+indice_2 : 
   - Congés payés
+indice_3 : 
+  - France
+indice_4 : 
+  - 1936
+indice_5 : 
+  - Léon Blum
+indice_6 : 
+  - Front populaire
 questions:
- - Quels accords de 1936 sont conclus entre le patronat et la CGT aboutissent aux 40 heures ?
 culture_g_score: 68
 culture_g_justification: "Référence importante de l’histoire sociale française et de la pacification de la Nouvelle-Calédonie, malgré l’ambiguïté de son intitulé."
-revue_claude: 2026-12-06
+revue_claude: 2026-12-31
+questions_tv_archivees:
+  - Quels accords de 1936 sont conclus entre le patronat et la CGT aboutissent aux 40 heures ?
 ---
 ![Image de Accords de Matignon](https://upload.wikimedia.org/wikipedia/commons/7/7f/Accords_de_Matignon_%28_7_-_8_juin_1936%29%2C_texte_complet.pdf)
 
@@ -35,6 +36,8 @@ Quels textes, signés en juin 1936 sous l'égide du président du Conseil [[Léo
 Quels textes de 1936 ont institué des délégués du personnel élus dans les établissements de plus de dix salariés ?
 
 Quels textes, conclus en juin 1936 entre la CGT et le patronat, ont augmenté les salaires de 7 à 15 % ?
+
+Quels textes, signés dans la nuit du 7 au 8 juin 1936 entre la CGT et le patronat, sont suivis des lois instaurant la semaine de 40 heures ? <!-- source: tv -->
 
 ###### Description
 

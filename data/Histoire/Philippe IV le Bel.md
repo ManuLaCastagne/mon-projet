@@ -7,17 +7,17 @@ tags:
 debut: 1268
 fin: 1314
 indice_1 : 
-  - Roi de France
-indice_2 : 
-  - début du XIVe siècle
-indice_3 : 
-  - dissolution de l'Ordre des Templiers
-indice_4 : 
-  - conflit avec le pape Boniface VIII
-indice_5 : 
   - édification de la cathédrale de Beauvais
-indice_6 : 
+indice_2 : 
   - création des États généraux
+indice_3 : 
+  - Roi de France
+indice_4 : 
+  - début du XIVe siècle
+indice_5 : 
+  - conflit avec le pape Boniface VIII
+indice_6 : 
+  - dissolution de l'Ordre des Templiers
 questions:
  - Quel roi de France, décédé en 1314, connu pour avoir intenté un procès aux Templiers, eut pour unique épouse Jeanne de Navarre ?
 nationalite:
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Roi fréquemment évoqué pour les Templiers, Boniface VIII et le renforcement de l’État monarchique français."
+revue_claude: 2026-12-31
 ---
 ![Image de Philippe IV le Bel](https://upload.wikimedia.org/wikipedia/commons/9/98/Philip_iv_and_family._2_%28detail_crop%29.jpg)
 
@@ -32,7 +33,7 @@ culture_g_justification: "Roi fréquemment évoqué pour les Templiers, Boniface
 
 Quel roi de France a ordonné l'arrestation de tous les membres de l'[[Ordre du Temple]] le vendredi 13 octobre 1307 ? <!-- score: 3 -->
 
-Quel monarque connu sous le nom de "le [[Roi de Fer]]" a régné sur la France de 1285 à 1314, renforçant le pouvoir royal au détriment de la féodalité ? <!-- score: 4 -->
+Quel roi de France, surnommé « le roi de marbre » ou « le [[Roi de Fer|roi de fer]] », règne de 1285 à 1314 ?
 
 Quel roi a affronté le [[Pape Boniface VIII]] lors du conflit qui a conduit à l'[[attentat d'Anagni]] en 1303 ?
 

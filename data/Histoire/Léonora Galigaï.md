@@ -7,31 +7,35 @@ tags:
 debut: 1571
 fin: 1617
 indice_1 : 
-  - connue pour son influence à la cour de France
-indice_2 : 
-  - épouse de Concino Concini
-indice_3 : 
-  - favorite de Marie de Médicis
-indice_4 : 
-  - exécutée en 1617
-indice_5 : 
-  - sorcellerie et intrigues
-indice_6 : 
   - née en 1571 à Florence
+indice_2 : 
+  - exécutée en 1617
+indice_3 : 
+  - sorcellerie et intrigues
+indice_4 : 
+  - connue pour son influence à la cour de France
+indice_5 : 
+  - favorite de Marie de Médicis
+indice_6 : 
+  - épouse de Concino Concini
 questions:
- - Quelle aventurière italienne a été arrêtée après l'assassinat de son mari, Concini, en 1617, avant d'être exécutée pour sorcellerie?
 culture_g_score: 39
 culture_g_justification: "Personnage de cour surtout connu pour son procès et son exécution, avec une rentabilité limitée hors de l’histoire de la régence."
+questions_tv_archivees:
+  - Quelle aventurière italienne a été arrêtée après l'assassinat de son mari, Concini, en 1617, avant d'être exécutée pour sorcellerie?
+revue_claude: 2026-12-31
 ---
 ![Image de Léonora Galigaï](https://upload.wikimedia.org/wikipedia/commons/f/f2/L%C3%A9onora_Galiga%C3%AF_par_Daniel_Dumonstier.jpg)
 
 ###### Questions
 
-Quelle célèbre dame de compagnie, exécutée en [[1617]], était l'amie intime de [[Marie de Médicis]] ?
+Quelle dame d'atours et confidente de [[Marie de Médicis]] est décapitée en [[place de Grève]] le 8 juillet 1617 ?
 
-Quel personnage, accusé de sorcellerie et d'avoir comploté contre le jeune [[Louis XIII]], a vu sa fortune confisquée avant son exécution ?
+Quelle favorite, dont la fortune est évaluée en 1617 par un ambassadeur vénitien à quinze millions de livres, est accusée de sorcellerie lors de son procès au [[Parlement de Paris]] ?
 
-Quelle personnalité historique, mariée à [[Concino Concini]], a joué un rôle influent à la cour de France avant d'être exécutée sur l'ordre de [[Louis XIII]] ?
+Quelle fille d'un menuisier florentin, demoiselle de compagnie au [[palais Pitti]], obtient de prendre le nom d'une vieille famille florentine presque éteinte ?
+
+Quelle confidente italienne de [[Marie de Médicis]] est arrêtée après l'assassinat de son mari, [[Concino Concini|Concini]], en 1617, puis condamnée par le Parlement pour crime de lèse-majesté divine et humaine ? <!-- source: tv -->
 
 ###### Description
 

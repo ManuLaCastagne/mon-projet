@@ -30,10 +30,11 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Louis XV relie Ancien Régime, guerre de Sept Ans, Damiens, monarchie et histoire de Paris, avec une présence régulière en quiz."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-31
 ---
 
-![Image de Louis XV](https://upload.wikimedia.org/wikipedia/commons/c/c9/France_1717_2_Louis_d%E2%80%99or_%28Louis_XV%29.jpg)
+![Image de Louis XV](https://upload.wikimedia.org/wikipedia/commons/2/25/Louis-Michel_van_Loo_%28School_of%29_-_Portrait_of_Louis_XV_-_Louvre_-_INV_6319.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/c/c9/France_1717_2_Louis_d%E2%80%99or_%28Louis_XV%29.jpg -->
 
 ###### Questions
 

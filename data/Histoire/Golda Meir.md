@@ -7,34 +7,35 @@ tags:
 debut: 1898
 fin: 1978
 indice_1:
-  - Israël
+  - socialisme
 indice_2:
-  - première ministre
-indice_3:
   - naissance en Ukraine
+indice_3:
+  - 20ème siècle
 indice_4:
   - guerre du Kippour
 indice_5:
-  - socialisme
+  - Israël
 indice_6:
-  - 20ème siècle
+  - première ministre
 nationalite:
   - "Israël"
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Première ministre israélienne très connue, utile pour les questions sur Israël, la guerre du Kippour, le sionisme et les femmes dirigeantes."
+revue_claude: 2026-12-31
 ---
 ![Image de Golda Meir](https://upload.wikimedia.org/wikipedia/commons/6/6e/Golda_Meir_%281964%29.jpg)
 
 ###### Questions
 
-En Israël qui était surnommée la "[[grand-mère d'Israël]]" ?
+Quelle femme d'État, appelée « le meilleur homme du gouvernement » par [[David Ben Gourion|Ben Gourion]], était surnommée « [[grand-mère d'Israël]] » par la presse populaire ?
 
-Née en [[Ukraine]], elle fut la quatrième Première ministre d'[[Israël]] et est souvent surnommée la "Dame de fer" de son temps. Qui est-elle ? 
+Quelle quatrième Première ministre d'[[Israël]] fut surnommée « Dame de fer » avant [[Margaret Thatcher]] ?
 
-Elle a immigré aux [[États-Unis]] à l'âge de huit ans avant de s'installer en [[Palestine]] mandataire en 1921. Qui est cette cheffe d'État ? 
+Née à [[Kiev]] et émigrée enfant à [[Milwaukee]], quelle future dirigeante israélienne fait son alya en Palestine mandataire en 1921 ?
 
-En 1973, elle a dirigé [[Israël]] pendant la [[guerre du Kippour]], marquant son leadership dans une période critique. Quelle est cette figure historique ?
+Quelle Première ministre d'Israël démissionne en avril 1974, à l'issue de la [[guerre du Kippour]] ?
 
 ###### Description
 

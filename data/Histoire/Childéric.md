@@ -7,21 +7,23 @@ tags:
 debut: 440
 fin: 481
 indice_1 : 
-  - Frère de Clovis
-indice_2 : 
-  - roi des Francs saliens
-indice_3 : 
-  - dynastie mérovingienne
-indice_4 : 
-  - ruche d'abeilles en or
-indice_5 : 
   - découvert à Tournai
-indice_6 : 
+indice_2 : 
+  - ruche d'abeilles en or
+indice_3 : 
   - tombeau riche en trésors
+indice_4 : 
+  - dynastie mérovingienne
+indice_5 : 
+  - roi des Francs saliens
+indice_6 : 
+  - Frère de Clovis
 questions:
- - Les Wisigoths aux côtés des armées romaines en Gaule (pays). Fils présumé du roi Mérovée, je séduis la femme du roi de Thuringe dont j'ai un fils, Clovis.
 culture_g_score: 60
 culture_g_justification: "Père de Clovis et figure mérovingienne associée à une découverte archéologique célèbre, mais moins central que son fils."
+questions_tv_archivees:
+  - Les Wisigoths aux côtés des armées romaines en Gaule (pays). Fils présumé du roi Mérovée, je séduis la femme du roi de Thuringe dont j'ai un fils, Clovis.
+revue_claude: 2026-12-31
 ---
 ![Image de Childéric](https://upload.wikimedia.org/wikipedia/commons/3/36/Childeric_tomb_1.jpg)
 
@@ -29,9 +31,11 @@ culture_g_justification: "Père de Clovis et figure mérovingienne associée à 
 
 Quel roi mérovingien, père de [[Clovis Ier]], a régné sur les Francs saliens dans la seconde moitié du Ve siècle avant de mourir en 481 ?
 
-Quel souverain franc a eu sa tombe découverte en 1653 à [[Tournai]], révélant des trésors tels qu'une bague en or, des armes, et une abeille d'or symbolisant sa royauté ?
+Quel roi franc, dont la tombe est découverte en 1653 à [[Tournai]], y repose avec quelque 300 bijoux en forme d'abeilles, en or cloisonné et grenats ?
 
-Quel personnage historique dont les attributs ont inspiré le choix de l'abeille comme symbole impérial par [[Napoléon Bonaparte]] a été le père de [[Clovis Ier]] et a régné jusqu'en 481 ? <!-- score: 4 -->
+Quel roi des Francs saliens impose à partir de 465 un blocus à Paris, après le rapprochement de [[Syagrius]] avec les Wisigoths ?
+
+J'ai combattu les Wisigoths aux côtés des armées romaines en Gaule ; fils présumé du roi [[Mérovée]], j'ai séduit la femme du roi de Thuringe, qui m'a donné un fils, [[Clovis Ier|Clovis]]. Qui suis-je ? <!-- source: tv -->
 
 ###### Description
 

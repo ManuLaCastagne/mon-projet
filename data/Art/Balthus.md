@@ -9,17 +9,17 @@ date:
 debut: 1908
 fin: 2001
 indice_1:
-  - Peintre franco-polonais
-indice_2:
   - Le Roi des chats
-indice_3:
-  - Thérèse rêvant
-indice_4:
+indice_2:
   - Atmosphère énigmatique
-indice_5:
+indice_3:
   - Influence du surréalisme
-indice_6:
+indice_4:
   - Inspiration néoclassique
+indice_5:
+  - Peintre franco-polonais
+indice_6:
+  - Thérèse rêvant
 questions:
 nationalite:
   - "France"
@@ -31,7 +31,7 @@ culture_g_score: 51
 culture_g_justification: Peintre au style singulier et à la trajectoire institutionnelle notable, mais assez peu fréquent hors des quiz d’histoire de l’art.
 questions_tv_archivees:
   - Quel peintre disparu en 2001 en Suisse, de son vrai nom Balthazar Klosowski de Rolla ?
-revue_claude: 2026-12-30
+revue_claude: 2026-12-31
 ---
 
 ![Image de Balthus](https://upload.wikimedia.org/wikipedia/commons/3/37/Oliver_Mark_-_Balthus%2C_Rossini%C3%A8re_2000_%282%29.jpg)

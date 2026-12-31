@@ -7,17 +7,17 @@ tags:
 debut: 1987
 fin: 
 indice_1 : 
-  - Red Bull Racing
-indice_2 : 
   - Scuderia Ferrari
-indice_3 : 
-  - Champion du monde
-indice_4 : 
-  - Formule 1
-indice_5 : 
+indice_2 : 
   - Grand Prix
-indice_6 : 
+indice_3 : 
+  - Formule 1
+indice_4 : 
+  - Champion du monde
+indice_5 : 
   - Allemagne
+indice_6 : 
+  - Red Bull Racing
 questions:
  - Ayant débuté en Formule 1 en 2007, on m'a surnommé Baby Schumi au début de ma carrière...
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Pilote allemand majeur de la Formule 1, régulièrement interrogé pour ses quatre titres consécutifs, sa précocité et sa victoire à Monza."
+revue_claude: 2026-12-31
 ---
 ![Image de Sebastian Vettel](https://upload.wikimedia.org/wikipedia/commons/b/b3/Sebastian_Vettel_2017_Malaysia_2.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Pilote allemand majeur de la Formule 1, régulièremen
 
 Quel pilote de [[Formule 1]], né en 1987 à [[Heppenheim]], a remporté son quatrième titre mondial consécutif en 2013 ?
 
-Qui est devenu le plus jeune quadruple champion du monde de [[Formule 1]] en 2013 ?
+Quel pilote établit en 2013 un record de neuf victoires consécutives sur une saison de [[Formule 1]], battu en 2023 par [[Max Verstappen]] ?
 
-Quel pilote allemand a remporté son premier Grand Prix de [[Monza]] en 2008 avec [[Toro Rosso]] ?
+Quel pilote allemand remporte en 2008 à [[Monza]], au volant d'une [[Toro Rosso]], la première victoire de sa carrière, devenant alors le plus jeune vainqueur d'un Grand Prix ?
 
 ###### Description
 

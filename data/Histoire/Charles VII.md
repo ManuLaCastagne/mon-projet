@@ -7,20 +7,20 @@ tags:
 debut: 1403
 fin: 1461
 indice_1 : 
-  - Roi de France
+  - traité d'Arras
 indice_2 : 
-  - Jeanne d'Arc
+  - son règne de 1422 à 1461
 indice_3 : 
   - Guerre de Cent Ans
 indice_4 : 
-  - sacre à Reims
+  - Roi de France
 indice_5 : 
-  - son règne de 1422 à 1461
+  - sacre à Reims
 indice_6 : 
-  - traité d'Arras
+  - Jeanne d'Arc
 culture_g_score: 80
 culture_g_justification: "Roi étroitement lié à Jeanne d’Arc, à la fin de la guerre de Cent Ans et à la construction de l’État royal."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-31
 ---
 ![Image de Charles VII](https://upload.wikimedia.org/wikipedia/commons/7/71/KarlVII.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/e/eb/Charles_VII_entour%C3%A9_de_son_conseil_de_guerre.jpg -->
@@ -31,7 +31,7 @@ Quel roi de France, surnommé « le Victorieux », a contribué à mettre fin à
 
 Quel roi de France a été soutenu par [[Jeanne d'Arc]] lors de son couronnement à la [[cathédrale de Reims]] en 1429 ? 
 
-Quel roi a institué la [[Praguerie]], l'un des premiers impôts permanent, en 1439 pour financer une armée professionnelle avec la contribution de [[Jacques Cœur]] ?
+Quel roi de France affronte en 1440 la [[Praguerie]], révolte de grands seigneurs à laquelle se joint son fils, le futur [[Louis XI]] ?
 
 ###### Description
 

@@ -9,27 +9,28 @@ date:
   - 1956/11/22
 annee: 1956
 indice_1 : 
-  - Jeux Olympiques d'été
-indice_2 : 
-  - première fois en Australie
-indice_3 : 
-  - boycott de plusieurs pays
-indice_4 : 
-  - premières olympiades télévisées
-indice_5 : 
   - cérémonie de clôture innovante
-indice_6 : 
+indice_2 : 
+  - premières olympiades télévisées
+indice_3 : 
   - union soviétique dominante
+indice_4 : 
+  - boycott de plusieurs pays
+indice_5 : 
+  - Jeux Olympiques d'été
+indice_6 : 
+  - première fois en Australie
 culture_g_score: 67
 culture_g_justification: "Jeux olympiques marqués par l’hémisphère sud, les boycotts et des innovations sportives, offrant plusieurs angles historiques."
+revue_claude: 2026-12-31
 ---
 ![Image de Melbourne 1956](https://upload.wikimedia.org/wikipedia/commons/f/f2/1956_Summer_Olympics_%28Melbourne%29_boycotting_countries_%28blue%29.png)
 
 ###### Questions
 
-Dans quelles [[Olympiades]] a-t-on vu les premières épreuves de canoë-kayak en eau vive ?
+Lors de quels [[Jeux olympiques]] d'été le Français [[Alain Mimoun]] remporte-t-il le marathon, à l'âge de 35 ans ?
 
-Dans quelle ville ont eu lieu les premiers [[Jeux olympiques d'été]] organisés dans l'hémisphère sud ?
+Quels [[Jeux olympiques d'été]] sont, pour la première fois de l'histoire, organisés dans l'hémisphère Sud ?
 
 Lors de quels [[Jeux olympiques]] le Soviétique [[Vladimir Kuts]] a-t-il remporté deux médailles d'or en athlétisme ? <!-- score: 4 -->
 

@@ -9,17 +9,17 @@ date:
 debut: 1937
 fin: 2026
 indice_1:
-  - "gauche plurielle"
-indice_2:
-  - "35 heures"
-indice_3:
-  - "21 avril 2002"
-indice_4:
-  - "Matignon de 1997 à 2002"
-indice_5:
   - "premier secrétaire du Parti socialiste"
-indice_6:
+indice_2:
+  - "gauche plurielle"
+indice_3:
   - "né à Meudon en 1937"
+indice_4:
+  - "35 heures"
+indice_5:
+  - "Matignon de 1997 à 2002"
+indice_6:
+  - "21 avril 2002"
 nationalite:
   - "France"
 metier:
@@ -29,6 +29,7 @@ culture_g_score: 80
 culture_g_justification: "Premier ministre de cohabitation et acteur du 21 avril 2002, mort en 2026 : très rentable en histoire politique."
 creation: cm080
 actualite: 2026
+revue_claude: 2026-12-31
 ---
 
 ###### Questions

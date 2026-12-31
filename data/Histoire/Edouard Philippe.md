@@ -7,21 +7,22 @@ tags:
 debut: 1970
 fin: 
 indice_1 : 
-  - Premier ministre de France
-indice_2 : 
-  - Havre
-indice_3 : 
-  - 2017 à 2020
-indice_4 : 
-  - Emmanuel Macron
-indice_5 : 
-  - maire
-indice_6 : 
   - droite modérée
+indice_2 : 
+  - maire
+indice_3 : 
+  - Havre
+indice_4 : 
+  - Premier ministre de France
+indice_5 : 
+  - 2017 à 2020
+indice_6 : 
+  - Emmanuel Macron
 questions:
  - Quel homme politique a été interviewé, alors qu'il étudiait à l'ENA, 21 ans avant d'être nommé Premier ministre en 2017?
 culture_g_score: 72
 culture_g_justification: "Ancien Premier ministre français très connu, mais sa portée historique et ses angles de quiz restent surtout liés à l’actualité politique."
+revue_claude: 2026-12-31
 ---
 ![Image de Edouard Philippe](https://upload.wikimedia.org/wikipedia/commons/4/4e/%C3%89douard_Philippe_2017.jpg)
 

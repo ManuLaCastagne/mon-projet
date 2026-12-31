@@ -22,16 +22,17 @@ questions:
  - Quels documents intéressant les généalogistes rapportent les actes de baptême, de mariage et de sépulture répertoriés avant 1793?
 culture_g_score: 56
 culture_g_justification: "Notion utile pour l’histoire administrative, la généalogie et l’évolution de l’état civil dans plusieurs pays."
+revue_claude: 2026-12-31
 ---
 ![Image de Registres paroissiaux](https://upload.wikimedia.org/wikipedia/commons/2/28/Dissertation_sur_les_droits_de_tenir_les_registres_civils_dans_les_paroisses_canoniques_de_Montr%C3%A9al_%28microforme%29_%28IA_cihm_03922%29.pdf)
 
 ###### Questions
 
-Quel est le nom des documents qui ont été utilisés pour le recensement des naissances en France jusqu'en [[1792]] ?
+Quels documents l'ordonnance de [[Villers-Cotterêts]] rend-elle obligatoires en 1539, en imposant aux curés de noter les baptêmes en français ?
 
-Comment appelle-t-on les archives qui témoignent des mariages et décès en [[Angleterre]] avant l'instauration de l'enregistrement civil en [[1837]] ?
+Quels documents tenus par les curés sont retirés au clergé par le décret du 20 septembre 1792, qui confie l'état civil aux maires ?
 
-Quel est le terme pour désigner les écrits religieux utilisés pour établir la généalogie en [[Nouvelle-France]] jusqu'à [[1760]] ?
+Quels documents, dont le plus ancien conservé est celui de [[Givry]], couvrant les années 1334 à 1357, consignent baptêmes, mariages et sépultures ?
 
 ###### Description
 
@@ -41,4 +42,4 @@ Ce n'est qu'en [[1579]], avec l'ordonnance de [[Blois]], qu'ils sont élargis po
 
 Un fait étonnant est que le plus ancien registre paroissial encore conservé en France date de [[1303]], dans la commune d'[[Givry]], bien avant leur institutionnalisation officielle. 
 
-Jusqu'à [[1792]], ces registres paroissiaux étaient exclusivement tenus par les prêtres avant que l'État ne prenne le relais avec la création des registres d'état civil, lors de la Révolution française.
+Jusqu'à [[1792]], ces registres paroissiaux étaient exclusivement tenus par les prêtres avant que l'État ne prenne le relais avec la création des registres d'état civil, lors de la [[Révolution française]].

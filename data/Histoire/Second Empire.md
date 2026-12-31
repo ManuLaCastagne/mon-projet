@@ -7,31 +7,32 @@ tags:
 debut: 1852
 fin: 1870
 indice_1 : 
-  - Napoléon III
-indice_2 : 
-  - 1852-1870
-indice_3 : 
   - développement industriel
-indice_4 : 
+indice_2 : 
   - transformation de Paris
-indice_5 : 
+indice_3 : 
   - guerre franco-prussienne
-indice_6 : 
+indice_4 : 
   - chute après Sedan
+indice_5 : 
+  - 1852-1870
+indice_6 : 
+  - Napoléon III
 pays:
   - "France"
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Régime central de l’histoire française, reliant Napoléon III, l’industrialisation, la politique extérieure et la transformation de Paris."
+revue_claude: 2026-12-31
 ---
 
 ![Image de Second Empire](https://upload.wikimedia.org/wikipedia/commons/a/a0/Second_Empire_Victorian_house_Princeton_New_Jersey_1978_a.jpg)
 
 ###### Questions
 
-Quel régime politique en France a été instauré après le coup d'État de [[Louis-Napoléon Bonaparte]] le 2 décembre [[1852]] ?  
+Quel régime est proclamé en France le 2 décembre 1852, un an jour pour jour après le coup d'État de [[Louis-Napoléon Bonaparte]] ?
 
-Sous quel régime s'est déroulé l'essor du réseau ferroviaire en France, avec la création de plus de 20 000 kilomètres de voies entre [[1852]] et [[1870]] ?  
+Sous quel régime le réseau ferré français passe-t-il d'environ 3 500 km à près de 20 000 km de voies, de 1851 à 1870 ?
 
 Quel régime était en place en France lors de l'[[Exposition universelle de 1867]], un événement majeur de la révolution industrielle ? <!-- score: 7 -->
 

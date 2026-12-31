@@ -7,21 +7,22 @@ tags:
 debut: 1870
 fin: 1870
 indice_1 : 
-  - 1870
-indice_2 : 
-  - Guerre franco-prussienne
-indice_3 : 
-  - Napoléon III capturé
-indice_4 : 
-  - Défaite française
-indice_5 : 
-  - Sedan
-indice_6 : 
   - Kaiser Guillaume I
+indice_2 : 
+  - Défaite française
+indice_3 : 
+  - 1870
+indice_4 : 
+  - Guerre franco-prussienne
+indice_5 : 
+  - Napoléon III capturé
+indice_6 : 
+  - Sedan
 questions:
  - En 1870, dans quelle bataille Napoléon III fit-il hisser le drapeau blanc au sommet de la citadelle pour signaler au roi de Prusse sa reddition ?
 culture_g_score: 80
 culture_g_justification: "Défaite fondamentale du Second Empire, liée à Napoléon III, à la guerre franco-prussienne et à la naissance de la République."
+revue_claude: 2026-12-31
 ---
 ![Image de Bataille de Sedan](https://upload.wikimedia.org/wikipedia/commons/0/05/1er_septembre_1870._-_Bataille_de_Sedan._Paris_Mus%C3%A9es_20230510134514.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Défaite fondamentale du Second Empire, liée à Napol
 
 Quel événement de la [[Guerre franco-allemande de 1870]] a abouti à la capture de l'empereur [[Napoléon III]] le 2 septembre 1870 ?
 
-Quelle bataille marque la défaite décisive des forces françaises face aux troupes prussiennes et a eu lieu le 1er septembre [[1870]] ?
+Lors de quelle bataille du 1er septembre 1870 le maréchal [[Patrice de Mac Mahon|Mac Mahon]], blessé dès le matin, laisse-t-il le commandement à [[Auguste-Alexandre Ducrot|Ducrot]] ?
 
-Quel événement historique s'est déroulé près de la ville de [[Sedan]] et a entraîné la proclamation de la [[Troisième République française]] ? <!-- score: 6 -->
+Quelle défaite française de 1870 entraîne, le 4 septembre, la proclamation de la [[Troisième République]] ?
 
 ###### Description
 

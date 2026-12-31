@@ -27,7 +27,7 @@ metier:
 culture_g_score: 65
 culture_g_justification: "Champion du monde d'échecs pendant dix ans, adversaire historique de Kasparov : figure majeure de l'histoire des échecs et de la guerre froide sportive."
 creation: cm033
-revue_claude: 2026-12-24
+revue_claude: 2026-12-31
 ---
 
 ###### Questions

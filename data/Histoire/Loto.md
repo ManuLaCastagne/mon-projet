@@ -19,19 +19,23 @@ indice_5 :
 indice_6 : 
   - grosse cagnotte
 questions:
- - En septembre 1933, quel jeu est mis en place par l'Etat français?
 culture_g_score: 73
 culture_g_justification: "Jeu profondément ancré dans la culture populaire française, avec des repères historiques et institutionnels rentables."
+questions_tv_archivees:
+  - En septembre 1933, quel jeu est mis en place par l'Etat français?
+revue_claude: 2026-12-31
 ---
 ![Image de Loto](https://upload.wikimedia.org/wikipedia/commons/f/f0/Lockout_tagout_hasp.svg)
 
 ###### Questions
 
-Quel jeu de hasard, lancé en [[1976]], a été introduit en France pour financer les retransmissions télévisées des [[Jeux Olympiques de Montréal]] ? <!-- score: 4 -->
+Quel jeu de tirage connaît son premier tirage public le mercredi 19 mai 1976, au théâtre de l'Empire, à Paris ?
 
-Quel est le nom de la loterie nationale créée en [[1933]] par [[Joseph Darnand]] pour aider les anciens combattants en France avant de se transformer et devenir un jeu de hasard plus populaire ?
+Quel jeu de la [[Française des Jeux]] passe en octobre 2008 de six numéros à cinq numéros plus un « numéro chance » ?
 
-Avant de devenir un jeu de tirage populaire, quel concept a été initialement proposé par l’État en [[1539]] sous [[François Ier]] pour financer les dépenses de l'État ? <!-- score: 6 -->
+Quel jeu national naît d'un décret de 1975 signé par le Premier ministre [[Jacques Chirac]], sur un projet de Maurice Caradet ?
+
+Quel jeu de tirage, lancé en France en 1976, a pour organisateur l'héritière de la Loterie nationale créée par l'État en juillet 1933 ? <!-- source: tv -->
 
 ###### Description
 

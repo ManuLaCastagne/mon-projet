@@ -6,29 +6,29 @@ tags:
   - XIXe
 debut: 1802
 indice_1:
-  - Bonaparte
+  - grand chancelier
 indice_2:
   - 1802
 indice_3:
-  - ruban rouge
+  - Bonaparte
 indice_4:
-  - Honneur et Patrie
-indice_5:
-  - grand chancelier
-indice_6:
   - chevalier, officier, commandeur
+indice_5:
+  - ruban rouge
+indice_6:
+  - Honneur et Patrie
 culture_g_score: 80
 culture_g_justification: "Plus haute distinction française, la Légion d'honneur revient dans les questions d'histoire napoléonienne et d'actualité."
 creation: cm023
-revue_claude: 2026-11-24
+revue_claude: 2026-12-31
 ---
 ![Image de Légion d'honneur](https://upload.wikimedia.org/wikipedia/commons/d/da/Chevalier_l%C3%A9gion_d%27honneur_2.png)
 
 ###### Questions
 
-Quelle distinction, créée par [[Napoléon Bonaparte|Bonaparte]] en 1802, porte la devise « Honneur et Patrie » ?
+Quel ordre, institué le 19 mai 1802 par le Premier consul [[Napoléon Bonaparte|Bonaparte]], est la plus haute distinction française ?
 
-Quelle décoration [[Alfred Dreyfus]] reçut-il le 21 juillet 1906 à l'[[École militaire]], là même où il avait été dégradé en 1895 ?
+Quelle décoration [[Alfred Dreyfus]] reçoit-il en juillet 1906 dans la cour de l'[[École militaire]], là même où il avait été dégradé en 1895 ?
 
 Quelle décoration, au ruban rouge, fut remise pour la première fois par [[Napoléon Bonaparte|Napoléon Ier]] aux [[Invalides]] en juillet 1804 ?
 

@@ -27,7 +27,7 @@ questions:
 culture_g_score: 60
 culture_g_justification: "L'affaire des époux Rosenberg, exécutés en 1953 pour espionnage atomique, est un classique de la guerre froide et du maccarthysme."
 culture_g_justification_archive_cm034: "Le nom renvoie surtout à l’affaire Sacco et Vanzetti ou à Alfred Rosenberg, deux références historiques mais relativement distinctes et spécialisées."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-31
 ---
 <!-- image retirée (arbitrage A032, 2026-12-28) : https://upload.wikimedia.org/wikipedia/commons/b/b4/Statue_of_Henry_Rosenberg_at_the_Rosenberg_Library%2C_Galveston.jpg -->
 

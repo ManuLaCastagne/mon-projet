@@ -22,16 +22,13 @@ questions:
  - Quelle est la suite de la célèbre phrase prononcée en 1850 par le député de la Creuse Martin Nadaud, qui débute par "quand "le bâtiment va"...
 culture_g_score: 20
 culture_g_justification: "Titre de journal, de pièce et de chanson très spécifique, offrant peu de rendement pour la culture générale généraliste."
+revue_claude: 2026-12-31
 ---
 ![Image de Tout va](https://upload.wikimedia.org/wikipedia/commons/5/54/Jan-Wouter_Van_Gestel_-_tout_va_bien-1519515532.jpeg)
 
 ###### Questions
 
-Quel était le nom du journal clandestin distribué par le mouvement de résistance [[Libération-Sud]] en [[1940]] ?
-
-Quelle devise [[Alfred de Musset]] adopte-t-il comme titre pour une de ses pièces écrites en [[1834]] ?
-
-Comment s'appelait la chanson interprétée par [[Jean Sablon]] qui a connu un grand succès en [[1936]] ?
+Selon l'adage attribué au député [[Martin Nadaud]], « quand le bâtiment va… » quoi, signe que la santé de ce secteur garantit celle de toute l'économie ?
 
 ###### Description
 

@@ -7,17 +7,17 @@ tags:
 debut: 1989
 fin: 2015
 indice_1 : 
-  - Jeux Olympiques 2012
+  - Record du monde
 indice_2 : 
   - Médailles d'or
 indice_3 : 
-  - Natation
-indice_4 : 
   - Niçois
+indice_4 : 
+  - Natation
 indice_5 : 
   - Nage libre
 indice_6 : 
-  - Record du monde
+  - Jeux Olympiques 2012
 questions:
  - En 2012, quelle nageuse remporte 3 médailles aux JO, dont une en or sur le 400 m nage libre?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 69
 culture_g_justification: "Championne olympique française de Londres 2012, sa carrière et sa disparition donnent plusieurs repères fortement mémorisables."
+revue_claude: 2026-12-31
 ---
 ![Image de Camille Muffat](https://upload.wikimedia.org/wikipedia/commons/8/85/Camille_Muffat.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Championne olympique française de Londres 2012, sa ca
 
 Quelle nageuse française a remporté trois médailles, dont une en or, aux [[Jeux olympiques de Londres]] en [[2012]] ?
 
-Quelle sportive, ayant commencé sa carrière en tant que spécialiste du papillon, est devenue championne olympique du 400 mètres nage libre en [[2012]] ?
+Quelle nageuse, d'abord spécialiste du quatre nages, devient championne olympique du 400 mètres nage libre en 2012 ?
 
-Quelle athlète a mis fin à sa carrière sportive en [[2014]], après avoir brillé aux [[Jeux olympiques de Londres]] ?
+Quelle nageuse, retraitée depuis juillet 2014, meurt en mars 2015 dans un accident d'hélicoptère en Argentine, lors du tournage de l'émission Dropped ?
 
 ###### Description
 

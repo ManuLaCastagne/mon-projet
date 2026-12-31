@@ -7,21 +7,22 @@ tags:
 debut: -4500
 fin: -1750
 indice_1 : 
-  - Mésopotamie
-indice_2 : 
-  - cunéiforme
-indice_3 : 
-  - cité d'Ur
-indice_4 : 
-  - ziggourat
-indice_5 : 
   - Gilgamesh
-indice_6 : 
+indice_2 : 
+  - ziggourat
+indice_3 : 
   - première civilisation
+indice_4 : 
+  - Mésopotamie
+indice_5 : 
+  - cité d'Ur
+indice_6 : 
+  - cunéiforme
 questions:
  - Vers -3000, à quelle civilisation de la basse Mésopotamie associe-t-on les villes d'Our, Lagash, Mari ?
 culture_g_score: 84
 culture_g_justification: "Civilisation fondatrice de la Mésopotamie, régulièrement interrogée pour l’écriture, les cités, les mathématiques et les débuts de l’histoire."
+revue_claude: 2026-12-31
 ---
 ![Image de Sumériens](https://upload.wikimedia.org/wikipedia/commons/9/93/Sumerian_Queen_Kubaba.jpg)
 
@@ -31,7 +32,7 @@ Quelle civilisation a inventé l'écriture cunéiforme vers [[-3200]] avant notr
 
 Quel peuple a développé les premières cités-états dans l'actuel [[Irak]] autour de [[-2900]] avant Jésus-Christ ? 
 
-Quelle civilisation a créé le système sexagésimal, encore utilisé aujourd'hui pour mesurer le temps et les angles, vers [[-2000]] avant notre ère ?
+Quel peuple de basse Mésopotamie compte selon un système sexagésimal (base 60), dont héritent nos minutes et nos secondes ?
 
 ###### Description
 

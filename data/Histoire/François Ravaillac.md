@@ -6,13 +6,13 @@ tags:
 debut: 1577
 fin: 1610
 indice_1:
-  - Français du début du XVIIe siècle
-indice_2:
-  - né à Angoulême
-indice_3:
   - visions mystiques
-indice_4:
+indice_2:
   - place de Grève
+indice_3:
+  - né à Angoulême
+indice_4:
+  - Français du début du XVIIe siècle
 indice_5:
   - 14 mai 1610
 indice_6:
@@ -20,7 +20,7 @@ indice_6:
 culture_g_score: 70
 culture_g_justification: "Assassin d'Henri IV, nom très présent dans les programmes et les quiz d'histoire de France."
 creation: cm033
-revue_claude: 2026-12-07
+revue_claude: 2026-12-31
 ---
 
 ###### Questions

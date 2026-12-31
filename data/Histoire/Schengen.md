@@ -7,17 +7,17 @@ tags:
 debut: 1985
 fin: 
 indice_1 : 
-  - traité signé en 1985
-indice_2 : 
-  - zone de libre circulation
-indice_3 : 
-  - suppression des contrôles aux frontières
-indice_4 : 
   - accords européens
-indice_5 : 
-  - espace de Schengen
-indice_6 : 
+indice_2 : 
+  - traité signé en 1985
+indice_3 : 
   - Luxembourg
+indice_4 : 
+  - zone de libre circulation
+indice_5 : 
+  - suppression des contrôles aux frontières
+indice_6 : 
+  - espace de Schengen
 questions:
  - En 1985 puis en 1990, quels accords internationaux sont signés en vue de créer un espace de libre circulation sans...
 pays:
@@ -25,6 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Accord européen très classique, fréquemment associé à la libre circulation, aux frontières et à la construction européenne."
+revue_claude: 2026-12-31
 ---
 ![Image de Schengen](https://upload.wikimedia.org/wikipedia/commons/c/ca/Schengen_%E2%80%93_ponton_depuis_pont_sur_Moselle.tif)
 
@@ -32,9 +33,9 @@ culture_g_justification: "Accord européen très classique, fréquemment associ�
 
 Quel village du [[Luxembourg]] a donné son nom à l'accord signé en [[1985]], instaurant la libre circulation des personnes au sein de plusieurs pays européens ? <!-- score: 6 -->
 
-Dans quel lieu, situé à la frontière entre la France, l'[[Allemagne]] et le [[Luxembourg]], a été signé un accord historique visant à abolir les contrôles frontaliers internes parmi ses membres ?
+Dans quel village luxembourgeois l'accord de 1985 est-il signé à bord du bateau Princesse Marie-Astrid, ancré dans la [[Moselle]] ?
 
-Quel nom porte l'accord signé en [[1990]], qui a élargi la coopération en matière de sécurité et de justice entre les États participants après la création d'une zone sans frontières ?
+Quel nom porte l'espace européen de libre circulation que la [[Croatie]] rejoint le 1er janvier 2023 ?
 
 ###### Description
 

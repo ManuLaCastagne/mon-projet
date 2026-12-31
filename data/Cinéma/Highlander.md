@@ -9,17 +9,17 @@ date:
 debut: 1986
 fin: 
 indice_1 : 
-  - Connor MacLeod
-indice_2 : 
   - épées légendaires
+indice_2 : 
+  - guerres des immortels
 indice_3 : 
   - immortalité
 indice_4 : 
-  - Christopher Lambert
+  - Connor MacLeod
 indice_5 : 
-  - Il ne peut en rester qu'un
+  - Christopher Lambert
 indice_6 : 
-  - guerres des immortels
+  - Il ne peut en rester qu'un
 questions:
  - Film fantastique sorti en 1986, j'ai inspiré plusieurs suites, ainsi qu'une série télévisée. Réalisé par Russell Mulcahy, une de mes répliques majeures est  "Il ne peut en rester qu'un"...
 pays:
@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film culte des années 1980, régulièrement identifiable par son slogan, ses personnages et sa saga dérivée."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-31
 ---
 ![[Pasted image 20261230102722.png]]
 
@@ -37,7 +37,7 @@ Dans quel film de 1986, réalisé par [[Russell Mulcahy]], Christopher Lambert j
 
 Quel film culte des années [[80]] a pour slogan "Il ne peut en rester qu'un" ? <!-- score: 4 -->
 
-Quelle film de 1986 met en scène [[Sean Connery]] en tant que guerrier espagnol d’origine égyptienne et [[Christophe Lambert]] en tant que chef venant d'[[Écosse]] ?
+Dans quel film de 1986 [[Sean Connery]] incarne-t-il Ramirez, guerrier espagnol d'origine égyptienne qui forme au maniement de l'épée un immortel écossais ?
 
 ###### Description
 

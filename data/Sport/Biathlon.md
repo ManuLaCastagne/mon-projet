@@ -7,21 +7,22 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Martin Fourcade
+  - Annecy-Le Grand Bornand
 indice_2 : 
-  - Johannes Thingnes Bø
+  - Poursuite
 indice_3 : 
   - Mass start
 indice_4 : 
-  - Poursuite
+  - Johannes Thingnes Bø
 indice_5 : 
-  - Annecy-Le Grand Bornand
+  - Martin Fourcade
 indice_6 : 
   - Coupe du Monde de Biathlon
 questions:
  - En février 2021, dans quel sport combiné Julia Simon et Antonin Guigonnat sont-ils devenus champions du monde de relais mixte simple ?
 culture_g_score: 80
 culture_g_justification: "Sport olympique d'hiver très identifiable, avec des règles, des champions, une histoire militaire et une forte présence médiatique."
+revue_claude: 2026-12-31
 ---
 ![Image de Biathlon](https://upload.wikimedia.org/wikipedia/commons/8/8c/Biathlon-Weltcup_2006_Antholz_1.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Sport olympique d'hiver très identifiable, avec des r
 
 Quel sport combine le ski de fond et le tir à la carabine, et a été introduit aux [[Jeux olympiques d'hiver]] en [[1960]] ?
 
-Quel sport d'hiver est particulièrement populaire en [[Norvège]], ayant des origines liées à l'entraînement militaire des soldats ?
+Dans quel sport d'hiver d'origine militaire s'illustre le Norvégien [[Ole Einar Bjørndalen]], athlète masculin le plus médaillé des [[Jeux olympiques d'hiver]] ?
 
-Quel sport a vu des athlètes comme [[Martin Fourcade]] et [[Ole Einar Bjørndalen]] remporter de multiples médailles olympiques ?
+Dans quel sport le Français [[Martin Fourcade]] remporte-t-il sept fois de suite le classement général de la Coupe du monde, de 2012 à 2018 ?
 
 ###### Description
 

@@ -27,7 +27,7 @@ pays:
 culture_g_score: 68
 culture_g_justification: "Comédie romantique britannique à succès mondial, qui lance Hugh Grant et le duo Richard Curtis–Working Title, souvent citée dans les quiz de cinéma."
 creation: cm033
-revue_claude: 2026-12-30
+revue_claude: 2026-12-31
 ---
 
 ###### Questions

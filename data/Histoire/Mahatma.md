@@ -7,31 +7,30 @@ tags:
 debut: 1869
 fin: 1948
 indice_1 : 
-  - Indépendance de l'Inde
-indice_2 : 
-  - non-violence
-indice_3 : 
   - Satyagraha
-indice_4 : 
-  - assassiné en 1948
-indice_5 : 
+indice_2 : 
   - jeûnes de protestation
-indice_6 : 
+indice_3 : 
+  - assassiné en 1948
+indice_4 : 
   - leader spirituel
+indice_5 : 
+  - Indépendance de l'Inde
+indice_6 : 
+  - non-violence
 questions:
  - Quel titre est donné en Inde à des personnalités spirituelles de 1er plan?
 culture_g_score: 57
 culture_g_justification: "Surnom indissociable de Gandhi et de l’indépendance indienne, mais moins souvent demandé seul que la personnalité elle-même."
+revue_claude: 2026-12-31
 ---
 ![Image de Mahatma](https://upload.wikimedia.org/wikipedia/commons/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg)
 
 ###### Questions
 
-Quel surnom a été donné à [[Mohandas Karamchand Gandhi]] en 1914 pour signifier "grande âme" dans la lutte pour l'indépendance de l'[[Inde]] ?
+Quel titre, signifiant « grande âme » en sanskrit, [[Rabindranath Tagore]] aurait-il été le premier à donner à [[Mohandas Karamchand Gandhi|Gandhi]] ?
 
-Quel est le nom de la figure historique qui a mené la célèbre marche du sel contre l'occupation britannique en 1930 ?
-
-Quel titre honorifique a été utilisé pour la première fois dans les années 1910 pour désigner le leader non-violent du mouvement pour l'indépendance de l'[[Inde]], connu aussi pour ses jeûnes et ses écritures spirituelles ?
+Quelle épithète, attribuée à Gandhi mais aussi au réformateur [[Jyotirao Phule]], salue en Inde la sainteté d'une personnalité ?
 
 ###### Description
 

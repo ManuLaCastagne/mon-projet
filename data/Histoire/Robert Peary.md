@@ -7,17 +7,17 @@ tags:
 debut: 1856
 fin: 1920
 indice_1 : 
-  - Explorateur polaire
-indice_2 : 
-  - Américain
-indice_3 : 
-  - prétend avoir atteint le pôle Nord
-indice_4 : 
-  - expédition en 1909
-indice_5 : 
   - accompagné de Matthew Henson
-indice_6 : 
+indice_2 : 
   - controverses sur ses revendications
+indice_3 : 
+  - expédition en 1909
+indice_4 : 
+  - Américain
+indice_5 : 
+  - Explorateur polaire
+indice_6 : 
+  - prétend avoir atteint le pôle Nord
 questions:
  - Quel explorateur américain atteignit le Pôle Nord en 1909 accompagné de Matthew Handson ?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Explorateur polaire célèbre pour sa revendication controversée du pôle Nord, sujet classique mais limité à quelques angles."
+revue_claude: 2026-12-31
 ---
 ![Image de Robert Peary](https://upload.wikimedia.org/wikipedia/commons/1/15/Peary.jpg)
 
@@ -36,7 +37,7 @@ Quel explorateur américain a revendiqué avoir atteint le [[pôle Nord]] pour l
 
 Quel explorateur célèbre pour ses expéditions en [[Arctique]] a affirmé atteindre le pôle Nord avec son compagnon [[Matthew Henson]] ?
 
-Qui est l'auteur du livre "The North Pole", relatant ses aventures et succès dans l'exploration polaire en [[1910]] ?
+Dès son retour en 1909, quel explorateur se heurte à [[Frederick Cook]], qui revendique la même conquête à la date du 21 avril 1908 ?
 
 ###### Description
 

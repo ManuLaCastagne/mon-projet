@@ -27,16 +27,17 @@ metier:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Souverain médiéval important pour le Saint-Empire et le concile de Constance, mais peu fréquent hors des quiz spécialisés."
+revue_claude: 2026-12-31
 ---
 ![Image de Sigismond de Luxembourg](https://upload.wikimedia.org/wikipedia/commons/2/27/Charles-Emmanuel-Sigismond_de_Montmorency-Luxembourg_by_Louis-Auguste_Schwiter.jpg)
 
 ###### Questions
 
-Quel souverain du Saint-Empire romain germanique a institué le [[Conseil de Constance]] en [[1414]] pour résoudre le Grand Schisme d'Occident ?
+Quel roi des Romains obtient de l'antipape [[Jean XXIII (antipape)|Jean XXIII]] la convocation du [[concile de Constance]] en 1414, pour mettre fin au Grand Schisme d'Occident ?
 
-Quel empereur a promulgué la [[Bulle d'or de 1356]] pour réguler l'élection des rois des Romains pendant que son père [[Charles IV]] était au pouvoir ?
+Quel roi de Hongrie subit en 1396 la défaite de [[bataille de Nicopolis|Nicopolis]] face aux Turcs ottomans ?
 
-Quel roi de [[Hongrie]] a été capturé et emprisonné par les Hussites lors de la [[bataille de Mühlberg en 1420]] ?
+Quel fils cadet de l'empereur [[Charles IV (empereur du Saint-Empire)|Charles IV]] crée en 1408 l'[[ordre du Dragon]] ?
 
 ###### Description
 

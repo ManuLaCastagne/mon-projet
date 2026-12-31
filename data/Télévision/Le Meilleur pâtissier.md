@@ -23,7 +23,7 @@ culture_g_score: 68
 culture_g_justification: "Concours culinaire très populaire et fréquemment cité, mais d’importance culturelle plus limitée que les grandes émissions historiques."
 questions_tv_archivees:
   - Dans quel concours culinaire les préparations sucrées sont-elles jugées par le chef Cyril Lignac et la blogueuse Mercotte ?
-revue_claude: 2026-12-30
+revue_claude: 2026-12-31
 ---
 ![Image de Le Meilleur pâtissier](https://upload.wikimedia.org/wikipedia/commons/0/09/Le_Temps_retrouv%C3%A9_%28c%29.pdf)
 
@@ -33,7 +33,7 @@ Quel concours culinaire de [[M6]], lancé en 2012, est l'adaptation française d
 
 Quelle émission culinaire est présentée par [[Faustine Bollaert]] lors de ses cinq premières saisons, avant [[Julia Vignali]] ?
 
-Dans quel concours culinaire les préparations sucrées ont-elles été jugées de 2012 à 2025 par le chef Cyril Lignac et la blogueuse Mercotte ? <!-- source: tv -->
+Dans quel concours culinaire les préparations sucrées ont-elles été jugées de 2012 à 2025 par le chef [[Cyril Lignac]] et la blogueuse Mercotte ? <!-- source: tv -->
 
 ###### Description
 

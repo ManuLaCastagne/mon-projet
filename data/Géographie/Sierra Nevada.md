@@ -11,22 +11,23 @@ tags:
   - Grenade
 
 indice_1 : 
-  - chaîne de montagnes américaines
-indice_2 : 
-  - Californie et Nevada
-indice_3 : 
-  - parc national de Yosemite
-indice_4 : 
-  - lac Tahoe
-indice_5 : 
-  - mont Whitney
-indice_6 : 
   - John Muir Trail
+indice_2 : 
+  - mont Whitney
+indice_3 : 
+  - lac Tahoe
+indice_4 : 
+  - parc national de Yosemite
+indice_5 : 
+  - chaîne de montagnes américaines
+indice_6 : 
+  - Californie et Nevada
 questions:
- - Quel massif du sud de l'Espagne culmine à 3478 m à Mulhassen ?
 culture_g_score: 80
 culture_g_justification: "Chaîne américaine associée à Yosemite, au mont Whitney et au lac Tahoe, offrant plusieurs repères géographiques classiques."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-31
+questions_tv_archivees:
+  - Quel massif du sud de l'Espagne culmine à 3478 m à Mulhassen ?
 ---
 ![Image de Sierra Nevada](https://upload.wikimedia.org/wikipedia/commons/1/1a/Sierra_Nevada_surface.jpg)
 <!-- image remplacée (cm020) : https://upload.wikimedia.org/wikipedia/commons/0/01/Sierra_Nevada_Brewery%2C_Chico%2C_during_blue_hour.jpg -->
@@ -38,7 +39,9 @@ Dans quelle chaîne de Californie se trouve le [[Mont Whitney]], plus haut somme
 
 Quel massif montagneux est connu pour son parc national, [[Yosemite]], qui a été officiellement protégé en 1890 et qui accueille des millions de visiteurs chaque année ?
 
-Où se trouve le célèbre site du [[Lake Tahoe]], la plus grande masse d'eau alpine d'[[Amérique du Nord]], partagé entre les États américains du [[Nevada]] et de la [[Californie]] ?
+Dans quelle chaîne de montagnes se trouve le [[lac Tahoe]], plus grand lac de montagne d'Amérique du Nord, à cheval sur deux États américains ?
+
+Quel massif du sud de l'Espagne culmine à 3 479 mètres au [[Mulhacén]] ? <!-- source: tv -->
 
 ###### Description
 

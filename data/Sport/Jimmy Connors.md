@@ -7,17 +7,17 @@ tags:
 debut: 1952
 fin: 
 indice_1 : 
-  - US Open
+  - Chris Evert
 indice_2 : 
-  - Wimbledon
+  - Open Era
 indice_3 : 
   - Tennis
 indice_4 : 
   - Grand Chelem
 indice_5 : 
-  - Chris Evert
+  - Wimbledon
 indice_6 : 
-  - Open Era
+  - US Open
 questions:
  - Quel joueur de tennis américain, surnommé Jimbo...
 nationalite:
@@ -27,16 +27,17 @@ metier:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Légende du tennis américain, Connors est exploitable par ses titres, records de longévité, rivalités et performances en Grand Chelem."
+revue_claude: 2026-12-31
 ---
 ![Image de Jimmy Connors](https://upload.wikimedia.org/wikipedia/commons/9/97/Jimmy_Conners_1994.jpg)
 
 ###### Questions
 
-En 1984, quel joueur de tennis américain a remporté son dernier titre du [[US Open]] en simple hommes ? <!-- score: 4 -->
+En 1983, quel joueur américain remporte à 31 ans son dernier titre du Grand Chelem, à l'[[US Open]], face à [[Ivan Lendl]] ?
 
-Quel joueur détient le record du plus grand nombre de victoires en simple dans l'histoire de l'[[US Open]] avec 98 matchs remportés au cours de sa carrière, atteignant ce total en 1992 ?
+Quel joueur américain détient le record absolu de titres en simple de l'ère Open, avec 109 tournois recensés par l'[[Association of Tennis Professionals|ATP]] ?
 
-Qui est le célèbre joueur de tennis qui a remporté l'[[US Open]] masculin à cinq reprises et a été finaliste du tournoi de [[Wimbledon]] quatre fois durant sa carrière dans les années 1970 et 1980 ?
+Quel joueur remporte cinq fois l'[[US Open]], record qu'il codétient avec [[Pete Sampras]] et [[Roger Federer]] ?
 
 ###### Description
 

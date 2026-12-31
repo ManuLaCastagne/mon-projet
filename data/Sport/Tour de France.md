@@ -7,22 +7,23 @@ tags:
 debut: 1903
 fin: 
 indice_1 : 
-  - Maillot jaune
-indice_2 : 
   - Équipe Sky
+indice_2 : 
+  - Contre-la-montre
 indice_3 : 
   - Alpe d'Huez
 indice_4 : 
-  - Paris-Champs-Élysées
-indice_5 : 
   - Lance Armstrong
+indice_5 : 
+  - Paris-Champs-Élysées
 indice_6 : 
-  - Contre-la-montre
+  - Maillot jaune
 questions:
  - Le 25 juillet 1948, de quelle compétition cycliste diffuse-t-on pour la 1re fois en direct l'arrivée à la TV ?
  - Quel événement sportif, créé en 1903 par Henri Desgrange, draine...
 culture_g_score: 100
 culture_g_justification: "Compétition cycliste mondialement incontournable, générant une multitude de questions historiques, géographiques, sportives et médiatiques."
+revue_claude: 2026-12-31
 ---
 ![Image de Tour de France](https://upload.wikimedia.org/wikipedia/commons/4/4b/Peloton_of_Tour_de_France_2023_in_Tourmalet.jpg)
 
@@ -30,9 +31,9 @@ culture_g_justification: "Compétition cycliste mondialement incontournable, gé
 
 Quel événement a été créé en [[1903]] pour augmenter les ventes du journal [[L'Auto]] ?
 
-Quelle compétition de cyclisme a attiré l'attention mondiale lorsqu'elle a été retransmise pour la première fois à la télévision en [[1952]] ?
+Quelle course cycliste est retransmise en direct dans son intégralité à partir de 1964, l'année du duel entre [[Jacques Anquetil]] et [[Raymond Poulidor]] sur les pentes du [[puy de Dôme]] ?
 
-Quel événement sportif prestigieux est remporté sept fois consécutivement par [[Lance Armstrong]], victoire par la suite annulée en [[2012]] ?
+Quelle course cycliste [[Lance Armstrong]] remporte-t-il sept fois de suite, de 1999 à 2005, avant d'en être déchu en 2012 ?
 
 ###### Description
 

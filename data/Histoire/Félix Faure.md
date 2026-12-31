@@ -7,17 +7,17 @@ tags:
 debut: 1841
 fin: 1899
 indice_1 : 
-  - Président de la République française
-indice_2 : 
-  - 1895 à 1899
-indice_3 : 
-  - mort à l'Élysée
-indice_4 : 
-  - affaire Dreyfus
-indice_5 : 
   - succédé par Émile Loubet
-indice_6 : 
+indice_2 : 
   - membre du Parti républicain
+indice_3 : 
+  - 1895 à 1899
+indice_4 : 
+  - Président de la République française
+indice_5 : 
+  - affaire Dreyfus
+indice_6 : 
+  - mort à l'Élysée
 questions:
  - Quel président de la République  française est resté dans l'histoire pour être mort à l'Elysée d'épectase ?
 nationalite:
@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Président de la IIIe République surtout retenu pour sa mort scandaleuse et l’affaire Dreyfus, avec des angles relativement limités."
+revue_claude: 2026-12-31
 ---
 ![Image de Félix Faure](https://upload.wikimedia.org/wikipedia/commons/4/43/President_F%C3%A9lix_Faure_%28cropped%29.jpg)
 
@@ -32,9 +33,9 @@ culture_g_justification: "Président de la IIIe République surtout retenu pour 
 
 Quel président de la [[République française]] est décédé en [[1899]] dans des circonstances souvent considérées comme cocasses et mystérieuses ? <!-- score: 3 -->
 
-Quel homme politique a dirigé la France pendant l'affaire [[Dreyfus]] et est mort au [[Palais de l'Élysée]] ?
+Quel président de la République, élu le 17 janvier 1895 contre [[Henri Brisson]], voit son mandat marqué par l'[[affaire Dreyfus]] ?
 
-Quel président français a reçu les funérailles nationales le 23 février [[1899]] ?
+Les obsèques nationales de quel président, célébrées à [[Notre-Dame de Paris]] le 23 février 1899, sont troublées par une tentative de coup d'État de [[Paul Déroulède]] ?
 
 ###### Description
 

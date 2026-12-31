@@ -7,17 +7,17 @@ tags:
 debut: 1491
 fin: 1547
 indice_1 : 
-  - Roi d'Angleterre
-indice_2 : 
-  - six épouses
-indice_3 : 
-  - création de l'Église anglicane
-indice_4 : 
   - Acte de suprématie
-indice_5 : 
-  - séparation de l'Église catholique
-indice_6 : 
+indice_2 : 
   - dynastie Tudor
+indice_3 : 
+  - séparation de l'Église catholique
+indice_4 : 
+  - création de l'Église anglicane
+indice_5 : 
+  - Roi d'Angleterre
+indice_6 : 
+  - six épouses
 nationalite:
   - "Angleterre"
 metier:
@@ -25,7 +25,7 @@ metier:
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Roi anglais incontournable, associé à ses six épouses, la Réforme anglicane, Thomas More, la dissolution des monastères et Élisabeth Ire."
-revue_claude: 2026-12-28
+revue_claude: 2026-12-31
 ---
 ![Image de Henri VIII](https://upload.wikimedia.org/wikipedia/commons/c/c7/Hans_Holbein%2C_the_Younger%2C_Around_1497-1543_-_Portrait_of_Henry_VIII_of_England_-_Google_Art_Project.jpg)
 
@@ -33,7 +33,7 @@ revue_claude: 2026-12-28
 
 Quel roi d'[[Angleterre]] a eu six épouses et a fondé l'[[Église d'Angleterre]] en 1534 pour permettre son divorce ?
 
-Quel monarque est responsable de la dissolution des monastères entre 1536 et 1541, une action qui a radicalement changé le paysage religieux anglais ?
+Quel roi d'Angleterre fait dissoudre les monastères du royaume à partir de 1536, sur les conseils de [[Thomas Cromwell]] ?
 
 Qui est le père d'[[Elisabeth Ire]] et a ordonné l'exécution de [[Thomas More]] en 1535 pour avoir refusé de reconnaître son autorité religieuse ?
 

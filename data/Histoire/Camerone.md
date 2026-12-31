@@ -10,13 +10,13 @@ aliases:
 debut: 1863
 fin: 1863
 indice_1:
-  - XIXe siècle
-indice_2:
-  - Mexique
-indice_3:
-  - 30 avril
-indice_4:
   - hacienda
+indice_2:
+  - XIXe siècle
+indice_3:
+  - Mexique
+indice_4:
+  - 30 avril
 indice_5:
   - capitaine Danjou
 indice_6:
@@ -24,7 +24,7 @@ indice_6:
 culture_g_score: 60
 culture_g_justification: "Combat fondateur de la tradition de la Légion étrangère, commémoré chaque 30 avril et souvent cité dans les quiz d'histoire militaire."
 creation: cm033
-revue_claude: 2026-12-06
+revue_claude: 2026-12-31
 ---
 ![Image de Camerone](https://upload.wikimedia.org/wikipedia/commons/f/f1/Cameron_Battle_%28Mexico%29%2C_30_April_1863_-_La_Bataille_de_Camerone_%28Mexique%29%29.jpg)
 

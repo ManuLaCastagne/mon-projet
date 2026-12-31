@@ -8,19 +8,20 @@ date:
 debut: 
 fin: 
 indice_1:
-  - France
-indice_2:
-  - directoire
-indice_3:
-  - 18ème siècle
-indice_4:
   - jeunes aristocrates
-indice_5:
+indice_2:
   - mode extravagante
+indice_3:
+  - France
+indice_4:
+  - 18ème siècle
+indice_5:
+  - directoire
 indice_6:
   - muscadins
 culture_g_score: 40
 culture_g_justification: "Groupe social caractéristique du Directoire, utile pour une question de vocabulaire historique mais offrant peu de réutilisations."
+revue_claude: 2026-12-31
 ---
 ![Image de Incroyables](https://upload.wikimedia.org/wikipedia/commons/c/c9/Incroyable_et_Merveilleuse_2A.jpg)
 

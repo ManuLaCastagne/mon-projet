@@ -7,15 +7,15 @@ tags:
 debut: 1977
 fin: 
 indice_1:
-  - New England Patriots
-indice_2:
   - Tampa Bay Buccaneers
-indice_3:
+indice_2:
   - Super Bowl
+indice_3:
+  - NFL
 indice_4:
   - Quarterback
 indice_5:
-  - NFL
+  - New England Patriots
 indice_6:
   - Gisele Bündchen
 nationalite:
@@ -24,7 +24,7 @@ identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Légende du football américain, fréquemment associée aux Patriots, aux Super Bowls et à sa carrière exceptionnelle."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-31
 ---
 ![Image de Tom Brady](https://upload.wikimedia.org/wikipedia/commons/c/cb/Tom_Brady_2021.png)
 
@@ -32,7 +32,7 @@ revue_claude: 2026-11-25
 
 Quel quarter-back a joué dans les [[New England Patriots]] de 2000 à 2019? <!-- score: 5 -->
 
-En février 2021, en battant les Chiefs de [[Kansas City]] avec les [[Buccaneers de Tampa Bay]], quel quaterback a remporté son 7e Super Bowl ?
+Quel quarterback remporte à 43 ans son septième Super Bowl, le [[Super Bowl LV]], avec les [[Buccaneers de Tampa Bay]] face aux [[Chiefs de Kansas City]] ?
 
 Quel joueur a été marié à la mannequin brésilienne [[Gisele Bündchen]] de 2009 à 2022 ?
 ###### Description

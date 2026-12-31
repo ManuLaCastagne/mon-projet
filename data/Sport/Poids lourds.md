@@ -7,31 +7,32 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Muhammad Ali
-indice_2 : 
-  - Mike Tyson
-indice_3 : 
-  - George Foreman
-indice_4 : 
-  - Joe Frazier
-indice_5 : 
-  - Lennox Lewis
-indice_6 : 
   - Wladimir Klitschko
+indice_2 : 
+  - Lennox Lewis
+indice_3 : 
+  - Joe Frazier
+indice_4 : 
+  - George Foreman
+indice_5 : 
+  - Mike Tyson
+indice_6 : 
+  - Muhammad Ali
 questions:
  - Dans quelle catégorie de poids les boxeurs pesant moins de 91 kg sont-ils refusés ?
 culture_g_score: 77
 culture_g_justification: "Catégorie emblématique de la boxe, fréquemment liée à Tyson, Ali et aux grands champions des sports de combat."
+revue_claude: 2026-12-31
 ---
 ![Image de Poids lourds](https://upload.wikimedia.org/wikipedia/commons/7/78/Le_Champion_des_poids_lourds_-_sc%C3%A9nario_-_btv1b6407706q_%282_of_2%29.jpg)
 
 ###### Questions
 
-Quel est le nom de la catégorie dans laquelle [[Mike Tyson]] a remporté son premier championnat mondial de boxe en [[1986]] ?  
+Dans quelle catégorie [[Mike Tyson]] devient-il en 1986, à 20 ans, le plus jeune champion du monde de l'histoire, face à [[Trevor Berbick]] ?
 
-Dans quel type de catégorie de lutte [[André the Giant]] a-t-il principalement concouru au cours de sa carrière ? <!-- score: 5 -->
+Dans quelle catégorie [[Jack Dempsey]] perd-il son titre de champion du monde face à [[Gene Tunney]], le 23 septembre 1926, devant 120 557 spectateurs ?
 
-Quel est le terme utilisé pour décrire la division de boxe incluant les combattants pesant plus de 90,72 kg selon les règles de la [[World Boxing Association]] ?
+Dans quelle catégorie [[Rocky Marciano]] détient-il le titre mondial du 23 septembre 1952 au 30 novembre 1956, avant d'achever sa carrière professionnelle sans aucune défaite ?
 
 ###### Description
 

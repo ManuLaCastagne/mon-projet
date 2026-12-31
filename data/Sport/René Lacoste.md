@@ -24,7 +24,7 @@ indice_5:
   - "membre des « Quatre Mousquetaires », vainqueur de Wimbledon en 1925 et 1928"
 indice_6:
   - "surnommé « le Crocodile », animal qui devient le logo de la marque de chemises qu'il fonde en 1933"
-revue_claude: 2026-12-28
+revue_claude: 2026-12-31
 ---
 
 ###### Questions

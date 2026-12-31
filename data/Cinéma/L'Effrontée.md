@@ -27,7 +27,7 @@ pays:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Film français classique associé à Claude Miller, Charlotte Gainsbourg et à l'adolescence, régulièrement exploitable dans les quiz francophones."
-revue_claude: 2026-12-16
+revue_claude: 2026-12-31
 ---
 ![[Pasted image 20261230100753.png]]
 ###### Questions
@@ -36,7 +36,7 @@ Quel film de [[Claude Miller]] sorti en 1985 fait de [[Charlotte Gainsbourg]] l'
 
 Dans quel film, sorti en 1985, retrouve-t-on [[Bernadette Lafont]] et [[Jean-Claude Brialy]] aux côtés de [[Charlotte Gainsbourg]] ?
 
-Dans quel film de 1985, inspiré d'un roman de Carson McCullers, une adolescente cherche-t-elle à gagner l'amitié de Clara Bauman, jeune pianiste prodige ?
+Dans quel film de 1985 une adolescente cherche-t-elle à gagner l'amitié de Clara Bauman, jeune pianiste prodige qui prépare le Concerto pour piano n° 2 de [[Felix Mendelssohn|Mendelssohn]] ?
 
 ###### Description
 

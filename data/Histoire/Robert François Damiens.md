@@ -7,31 +7,35 @@ tags:
 debut: 1715
 fin: 1757
 indice_1 : 
-  - attentat sur Louis XV
-indice_2 : 
-  - tentative d'assassinat
-indice_3 : 
-  - 1757
-indice_4 : 
-  - supplice et exécution
-indice_5 : 
-  - régicide manqué
-indice_6 : 
   - dernier supplice en place de Grève
+indice_2 : 
+  - 1757
+indice_3 : 
+  - supplice et exécution
+indice_4 : 
+  - régicide manqué
+indice_5 : 
+  - tentative d'assassinat
+indice_6 : 
+  - attentat sur Louis XV
 questions:
- - En 1757, quel domestique blesse Histoire/Louis XV dans ses jardins ?
 culture_g_score: 40
 culture_g_justification: "Son attentat contre Louis XV et son supplice constituent une question historique notable mais très ponctuelle."
+questions_tv_archivees:
+  - En 1757, quel domestique blesse Histoire/Louis XV dans ses jardins ?
+revue_claude: 2026-12-31
 ---
 ![Image de Robert François Damiens](https://upload.wikimedia.org/wikipedia/commons/e/eb/Robert_Fran%C3%A7ois_Damiens%2C_G.24359.jpg)
 
 ###### Questions
 
-Quel personnage historique a commis l'attentat contre [[Louis XV]] en 1757 ?
+Quel domestique de conseillers du [[Parlement de Paris]], dont certains comptaient parmi les plus virulents opposants au roi, tente en 1757 d'assassiner [[Louis XV]] ?
 
-Quel homme a été exécuté à [[Paris]] en 1757 pour avoir tenté d'assassiner un roi de France ?
+Quel accusé est transféré en janvier 1757 de Versailles à la [[Conciergerie]], là où [[Ravaillac]] avait été enfermé ?
 
-Quel prisonnier a été soumis au dernier supplice infligé en public par écartèlement sous le règne de [[Louis XV]] ?
+Quel homme, né en 1715 à [[La Thieuloye]] près d'Arras, est la dernière personne en France à subir l'écartèlement, supplice réservé aux régicides ?
+
+En 1757, quel domestique blesse [[Louis XV]] d'un coup de canif à Versailles, alors que le roi regagne son carrosse ? <!-- source: tv -->
 
 ###### Description
 

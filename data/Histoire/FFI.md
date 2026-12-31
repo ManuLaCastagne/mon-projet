@@ -7,31 +7,32 @@ tags:
 debut: 1943
 fin: 1945
 indice_1 : 
-  - Résistance
+  - Maquisards
 indice_2 : 
-  - Seconde Guerre mondiale
-indice_3 : 
-  - Forces françaises
-indice_4 : 
   - Libération
+indice_3 : 
+  - Seconde Guerre mondiale
+indice_4 : 
+  - Résistance
 indice_5 : 
   - Jean Moulin
 indice_6 : 
-  - Maquisards
+  - Forces françaises
 questions:
  - Commandées depuis Londres par le général Koenig. Notamment composées de l'Armée secrète et des Francs-tireurs et Partisans, notre nom nous a été donné en 1944. Forces formées par l'unification des groupements de la Résistance intérieure..
 culture_g_score: 77
 culture_g_justification: "Organisation essentielle pour comprendre la Résistance intérieure et la Libération de la France, régulièrement interrogée sous son sigle."
+revue_claude: 2026-12-31
 ---
 ![Image de FFI](https://upload.wikimedia.org/wikipedia/commons/b/bb/FFI_Hotel_des_Ambassadeurs%2C_Vichy.png)
 
 ###### Questions
 
-Dans quel groupe créé en [[1943]] en France durant la [[Seconde Guerre mondiale]] se sont engagés de nombreux résistants français pour lutter contre l'occupation nazie ?
+Sous quel sigle sont regroupés le 1er février 1944 l'[[Armée secrète]], l'[[Organisation de résistance de l'armée]] et les [[Francs-tireurs et partisans]] ?
 
-Quel était le nom des forces combattantes intérieures constituées en juin [[1944]] sous le [[Conseil national de la Résistance]] pour unifier la Résistance en France ?
+Quelles forces de la Résistance le colonel [[Henri Rol-Tanguy]] commande-t-il en Île-de-France à partir de juin 1944 ?
 
-Avec quel sigle était désignée l'organisation paramilitaire née à la suite de l'appel du [[18 juin]] et officialisée par [[Jean Moulin]] pour la libération de la France ?
+Quels combattants sont, pour 114 000 d'entre eux, intégrés à l'armée régulière à la Libération, en particulier dans la 1re armée de [[Jean de Lattre de Tassigny]] ?
 
 ###### Description
 

@@ -23,9 +23,10 @@ pays:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Émission musicale emblématique, fréquemment associée à Nagui, aux performances live, aux artistes internationaux et à la télévision française."
-revue_claude: 2026-12-21
+revue_claude: 2026-12-31
 ---
-![Image de Taratata](https://upload.wikimedia.org/wikipedia/commons/7/7e/%C3%89tretat-112-Taratata-1981-gje.jpg)
+![Image de Taratata](https://upload.wikimedia.org/wikipedia/commons/1/10/Contre_l%27arr%C3%AAt_de_Taratata.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/7/7e/%C3%89tretat-112-Taratata-1981-gje.jpg -->
 
 ###### Questions
 

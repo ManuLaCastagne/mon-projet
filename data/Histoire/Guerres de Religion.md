@@ -7,21 +7,22 @@ tags:
 debut: 1562
 fin: 1598
 indice_1 : 
-  - France
+  - massacres
 indice_2 : 
   - XVIe siècle
 indice_3 : 
-  - catholiques
+  - France
 indice_4 : 
-  - protestants
-indice_5 : 
   - Édit de Nantes
+indice_5 : 
+  - catholiques
 indice_6 : 
-  - massacres
+  - protestants
 questions:
  - A quelle série de conflits qui, dès 1562, opposèrent catholiques et protestants...
 culture_g_score: 84
 culture_g_justification: "Épisode majeur de l'histoire de France, directement relié aux huguenots, à la Saint-Barthélemy, à Henri IV et à l'édit de Nantes."
+revue_claude: 2026-12-31
 ---
 ![Image de Guerres de Religion](https://upload.wikimedia.org/wikipedia/commons/f/f0/Plan_de_Montpellier_avant_les_guerres_de_religion_%28vers_1737%29.JPG)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Épisode majeur de l'histoire de France, directement r
 
 Quel conflit majeur a opposé les catholiques et les protestants en France entre [[1562]] et [[1598]] ?
 
-Quel événement historique est marqué par le massacre de la [[Saint-Barthélemy]] en [[1572]] ?
+Au cours de quels conflits a lieu le massacre de la [[Saint-Barthélemy]], le 24 août 1572 ?
 
-Quel contexte historique a conduit à la signature de l'[[édit de Nantes]] en [[1598]] ?
+À quels conflits l'[[édit de Nantes]], promulgué par [[Henri IV]] en avril 1598, met-il fin ?
 
 ###### Description
 

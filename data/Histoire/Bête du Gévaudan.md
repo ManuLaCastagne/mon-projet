@@ -7,25 +7,26 @@ tags:
 debut: 1764
 fin: 
 indice_1 : 
-  - Gévaudan
-indice_2 : 
-  - Loup
-indice_3 : 
-  - 1764-1767
-indice_4 : 
   - Jean Chastel
-indice_5 : 
-  - Attaques
-indice_6 : 
+indice_2 : 
+  - 1764-1767
+indice_3 : 
   - Légende
+indice_4 : 
+  - Attaques
+indice_5 : 
+  - Loup
+indice_6 : 
+  - Gévaudan
 culture_g_score: 64
 culture_g_justification: "Légende historique française très reconnaissable, généralement exploitée autour des attaques, de la Lozère et de Jean Chastel."
+revue_claude: 2026-12-31
 ---
 ![Image de Bête du Gévaudan](https://upload.wikimedia.org/wikipedia/commons/6/67/B%C3%AAte_du_G%C3%A9vaudan_-_sculptures.jpg)
 
 ###### Questions
 
-Quel animal légendaire, ayant semé la terreur entre 1764 et 1767, est associé avec des attaques dans un ancienne province de la Lozère ?
+Quelle créature le porte-arquebuse de [[Louis XV]], [[François Antoine]], pense-t-il avoir abattue en tuant un grand loup en septembre 1765 ?
 
 Quelle créature, responsable d'une série d'attaques mortelles dans le [[Royaume de France]] du XVIIIe siècle, a été traquée sans relâche jusqu'à sa supposée élimination le 19 juin 1767 par [[Jean Chastel]] ?
 

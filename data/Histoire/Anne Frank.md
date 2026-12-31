@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 97
 culture_g_justification: "Figure universelle de la Shoah, son journal et sa clandestinité constituent des repères extrêmement fréquents et immédiatement réutilisables."
+revue_claude: 2026-12-31
 ---
 
 

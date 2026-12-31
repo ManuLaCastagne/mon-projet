@@ -22,16 +22,17 @@ questions:
  - A La Flèche, dans la Sarthe, quel collège  jésuite fondé en 1604 fut transformé en 1808 en académie militaire ?
 culture_g_score: 27
 culture_g_justification: "Institution de la cité grecque antique peu connue et généralement limitée à quelques questions d’histoire ancienne."
+revue_claude: 2026-12-31
 ---
 ![Image de Prytanée](https://upload.wikimedia.org/wikipedia/commons/f/f9/Prytan%C3%A9e.jpg)
 
 ###### Questions
 
-À Athènes, quel bâtiment servait de siège administratif central où étaient nourris les prytanes, les magistrats principaux, et où était conservé le feu sacré de la cité à partir du Ve siècle av. J.-C. ?
+Dans la Grèce antique, quel bâtiment consacré à [[Hestia]] abritait le feu sacré de la cité, qui ne s'éteignait jamais ?
 
-Quel était le nom de l'édifice public utilisé dans les cités de la [[Grèce antique]] pour accueillir les hôtes d'honneur, les éminents citoyens, et organisait parfois des banquets publics au cours de l'Antiquité ?
+Selon l'[[Apologie de Socrate]] de [[Platon]], dans quel édifice [[Socrate]] aurait-il dit à ses juges mériter d'être nourri ?
 
-Comment s'appelait l'édifice situé dans plusieurs villes de [[Grèce]] qui servait de maison publique pour les magistrats et d'administration centrale jusqu'à son déclin lors de la [[période hellénistique]] au IIe siècle av. J.-C. ?
+À [[Olympie]], quel bâtiment situé au nord-ouest du temple d'Héra abritait l'autel où brûlait la flamme olympique originale ?
 
 ###### Description
 

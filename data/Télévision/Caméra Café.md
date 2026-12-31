@@ -11,9 +11,9 @@ indice_1 :
 indice_2 : 
   - format court
 indice_3 : 
-  - France
-indice_4 : 
   - humour de bureau
+indice_4 : 
+  - France
 indice_5 : 
   - José et Jean-Claude
 indice_6 : 
@@ -21,7 +21,7 @@ indice_6 :
 questions:
 culture_g_score: 73
 culture_g_justification: "Série humoristique française culte, régulièrement interrogée pour son dispositif original, ses personnages, ses acteurs et son adaptation au cinéma."
-revue_claude: 2026-12-30
+revue_claude: 2026-12-31
 questions_tv_archivees:
   - Dans "Caméra Café", quel personnage de célibataire, travaillant au service archives, est incarnée par Armelle ?
 ---
@@ -33,7 +33,7 @@ Dans quelle série télévisée française, diffusée pour la première fois en 
 
 Quelle série humoristique de [[M6]] est adaptée au cinéma dans « Espace détente », puis en 2009 dans « Le Séminaire » ?
 
-Dans quelle série de M6 l'actrice Armelle incarne-t-elle Maéva Capucin, la documentaliste de l'entreprise ? <!-- source: tv -->
+Dans quelle série de M6 l'actrice Armelle incarne-t-elle Maéva Capucin, responsable du service des archives de l'entreprise ? <!-- source: tv -->
 
 ###### Description
 

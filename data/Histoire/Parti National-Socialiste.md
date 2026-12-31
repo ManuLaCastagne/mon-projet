@@ -7,29 +7,30 @@ tags:
 debut: 1919
 fin: 
 indice_1 : 
-  - Allemagne
+  - idéologie fasciste
 indice_2 : 
   - années 1920-1940
 indice_3 : 
-  - Adolf Hitler
+  - Allemagne
 indice_4 : 
-  - idéologie fasciste
+  - Seconde Guerre mondiale
 indice_5 : 
   - Croix gammée
 indice_6 : 
-  - Seconde Guerre mondiale
+  - Adolf Hitler
 culture_g_score: 97
 culture_g_justification: "Le parti nazi est une référence absolument incontournable pour les quiz sur Hitler, la Shoah, la Seconde Guerre mondiale et le totalitarisme."
+revue_claude: 2026-12-31
 ---
 ![Image de Parti National-Socialiste](https://upload.wikimedia.org/wikipedia/commons/a/a3/Flag_of_the_Parti_National_Social_Chr%C3%A9tien.svg)
 
 ###### Questions
 
-Quel parti politique allemand a été dirigé par [[Adolf Hitler]] de 1920 à 1945 ?
+Quel parti politique allemand, dirigé par [[Adolf Hitler]] à partir de 1921, parvient au pouvoir le 30 janvier 1933 ?
 
-Comment se nomme le parti ayant promulgué les [[lois de Nuremberg]] en 1935 ?
+Lors du congrès annuel de quel parti, tenu à [[Nuremberg]] en septembre 1935, le Reichstag adopte-t-il les [[lois de Nuremberg]] ?
 
-Quel parti a organisé les [[Jeux olympiques de Berlin]] de 1936 pour promouvoir son idéologie ?
+Quel parti succède en 1920 au Parti ouvrier allemand (DAP), fondé à Munich en 1919 par [[Anton Drexler]] ?
 
 ###### Description
 

@@ -7,17 +7,17 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Guerre de l'opium
-indice_2 : 
-  - Concession internationale
-indice_3 : 
   - Traité de Nankin
+indice_2 : 
+  - Guerre de l'opium
+indice_3 : 
+  - Révolution culturelle
 indice_4 : 
   - Occupation japonaise
 indice_5 : 
-  - Oriental Pearl Tower
+  - Concession internationale
 indice_6 : 
-  - Révolution culturelle
+  - Oriental Pearl Tower
 questions:
  - Dans quelle ville portuaire de Chine, le Parti communiste chinois est-il fondé...
 pays:
@@ -25,7 +25,7 @@ pays:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: "Grande métropole chinoise associée à l’histoire coloniale, à la Révolution culturelle, à la diplomatie et à l’essor économique contemporain."
-revue_claude: 2026-12-01
+revue_claude: 2026-12-31
 ---
 ![Image de Shanghai](https://upload.wikimedia.org/wikipedia/commons/d/df/Pudong_Shanghai_November_2017_panorama.jpg)
 
@@ -35,7 +35,7 @@ Dans quelle ville [[Richard Nixon]] et [[Zhou Enlai]] ont-ils publié un communi
 
 Quelle ville a vu en 1967 la proclamation d'une « Commune », pendant la [[Révolution Culturelle]] ?
 
-Quelle ville chinoise a accueilli l'Exposition universelle de 2010, l'[[Expo 2010]] ?
+Quelle ville chinoise accueille l'[[Exposition universelle de 2010]] ?
 
 ###### Description
 

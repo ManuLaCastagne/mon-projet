@@ -7,21 +7,22 @@ tags:
 debut: 1808
 fin: 1873
 indice_1 : 
-  - empereur des Français
+  - exil à Chislehurst
 indice_2 : 
   - coup d'État de 1851
 indice_3 : 
-  - Second Empire
-indice_4 : 
-  - exil à Chislehurst
-indice_5 : 
-  - neveu de Napoléon Ier
-indice_6 : 
   - Sedan en 1870
+indice_4 : 
+  - neveu de Napoléon Ier
+indice_5 : 
+  - Second Empire
+indice_6 : 
+  - empereur des Français
 questions:
  - Combien de présidents la IIe République a-t-elle comptés?
 culture_g_score: 80
 culture_g_justification: "Napoléon III est une figure très rentable pour l’histoire de France, la Deuxième République, le Second Empire et les relations européennes."
+revue_claude: 2026-12-31
 ---
 ![Image de Seul (Louis Napoléon Bonaparte)](https://upload.wikimedia.org/wikipedia/commons/3/31/Bonaparte_-_R%C3%A9ponse_de_Louis-Napol%C3%A9on_Bonaparte_%C3%A0_M_Lamartine%2C_1848.djvu)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Napoléon III est une figure très rentable pour l’h
 
 Quel personnage a été le seul à avoir été président de la [[Deuxième République française]] avant de devenir empereur des [[Français]] en 1852 ?
 
-Qui a été le seul président de la [[Deuxième République]] élu au suffrage universel direct masculin en France en 1848 ?
+Quel futur chef d'État s'évade du fort de [[Ham]] le 25 mai 1846, sous les vêtements d'un maçon, Pinguet, d'où le surnom de « Badinguet » ?
 
-Quel chef d'État français est le seul à avoir été arrêté à [[Boulogne-sur-Mer]] en août 1840 après une tentative de soulèvement ?
+Quel prétendant bonapartiste est arrêté en août 1840 après l'échec d'un soulèvement de la garnison de [[Boulogne-sur-Mer]] ?
 
 ###### Description
 

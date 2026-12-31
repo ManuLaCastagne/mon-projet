@@ -7,15 +7,15 @@ tags:
 debut: 1960
 fin: 
 indice_1 : 
-  - US Open
+  - Masters de tennis
 indice_2 : 
   - Roland-Garros
 indice_3 : 
-  - Masters de tennis
+  - Vainqueur en Grand Chelem
 indice_4 : 
   - Tchécoslovaquie
 indice_5 : 
-  - Vainqueur en Grand Chelem
+  - US Open
 indice_6 : 
   - Entraîneur Andy Murray
 questions:
@@ -29,16 +29,17 @@ metier:
 identite: a_verifier
 culture_g_score: 77
 culture_g_justification: "Lendl est une figure majeure du tennis, exploitable par ses records, ses titres du Grand Chelem et son rôle d’entraîneur."
+revue_claude: 2026-12-31
 ---
 ![Image de Ivan Lendl](https://upload.wikimedia.org/wikipedia/commons/3/3b/Ivan_Lendl.jpg)
 
 ###### Questions
 
-Quel joueur de tennis a été le premier à atteindre huit finales consécutives de [[Grand Chelem]] à partir de 1985 ?
+Quel joueur de tennis remporte en 1985, à [[Anvers]], la « raquette de diamants », récompense d'un triple vainqueur du tournoi en cinq ans ?
 
-Quel célèbre joueur de tennis a remporté trois titres consécutifs à l'[[US Open]] entre 1985 et 1987 ? <!-- score: 4 -->
+Quel joueur remporte trois fois de suite l'[[US Open]], de 1985 à 1987, au cours d'une série record de huit finales consécutives à New York ?
 
-Quel ancien numéro un mondial de tennis a été entraîneur de [[Andy Murray]] à partir de 2014 ? <!-- score: 4 -->
+Quel ancien numéro un mondial devient en janvier 2012 l'entraîneur d'[[Andy Murray]], qui remporte la même année son premier titre du Grand Chelem ?
 
 ###### Description
 

@@ -7,20 +7,20 @@ tags:
 debut: 1978
 fin: 
 indice_1 : 
-  - Afrique du Sud
+  - Backstroke
 indice_2 : 
-  - Natation
-indice_3 : 
-  - Jean-Claude Wittstock
-indice_4 : 
   - Jeux olympiques 2000
+indice_3 : 
+  - Natation
+indice_4 : 
+  - Afrique du Sud
 indice_5 : 
   - Albert II de Monaco
 indice_6 : 
-  - Backstroke
+  - Jean-Claude Wittstock
 culture_g_score: 64
 culture_g_justification: "Son statut de princesse de Monaco assure une notoriété élevée, tandis que sa carrière de nageuse fournit quelques questions sportives."
-revue_claude: 2026-12-02
+revue_claude: 2026-12-31
 ---
 
 ![Image de Charlène Wittstock](https://upload.wikimedia.org/wikipedia/commons/8/8f/Charlene%2C_Princess_of_Monaco-4.jpg)

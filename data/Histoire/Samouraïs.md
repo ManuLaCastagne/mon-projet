@@ -7,21 +7,22 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - guerriers japonais
-indice_2 : 
-  - code d'honneur Bushido
-indice_3 : 
-  - Katana
-indice_4 : 
-  - période féodale
-indice_5 : 
-  - Daimyo
-indice_6 : 
   - ère Edo
+indice_2 : 
+  - Daimyo
+indice_3 : 
+  - période féodale
+indice_4 : 
+  - Katana
+indice_5 : 
+  - code d'honneur Bushido
+indice_6 : 
+  - guerriers japonais
 questions:
  - Dès la fin du XIIe siècle, quels guerriers, au service du daïmio ou du shogun...
 culture_g_score: 88
 culture_g_justification: "Sujet très connu et transversal, ouvrant sur le Japon féodal, le shogunat, le bushido, les arts martiaux et la modernisation de Meiji."
+revue_claude: 2026-12-31
 ---
 ![Image de Samouraïs](https://upload.wikimedia.org/wikipedia/commons/7/7c/Samurai_with_sword.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Sujet très connu et transversal, ouvrant sur le Japon
 
 Quel groupe de guerriers japonais a servi la classe dirigeante pendant la période du [[Shogunat Kamakura]] à partir de 1185 ?  
 
-Quel groupe de soldats a été formellement aboli par le [[décret de l’ère Meiji]] en 1876 ?  
+Quels guerriers perdent en 1876, avec l'édit [[Haitōrei]], le droit de porter le sabre dans les lieux publics ?
 
-Quel groupe guerrier s'est inspiré du code d'honneur [[Bushido]] au Japon médiéval ?
+Quels guerriers japonais doivent respecter le [[bushido]], « voie du guerrier », dont les principes sont unifiés au début de l'[[époque d'Edo]] ?
 
 ###### Description
 

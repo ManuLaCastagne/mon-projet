@@ -9,13 +9,13 @@ fin:
 date:
   - 1960/05/19
 indice_1:
-  - militaire et homme d'État
-indice_2:
-  - né en 1960 à Tibériade
-indice_3:
-  - chef d'état-major de Tsahal de 2015 à 2019
-indice_4:
   - auteur de la doctrine Dahiya
+indice_2:
+  - chef d'état-major de Tsahal de 2015 à 2019
+indice_3:
+  - né en 1960 à Tibériade
+indice_4:
+  - militaire et homme d'État
 indice_5:
   - Premier ministre d'Israël en décembre 2026
 indice_6:
@@ -24,7 +24,7 @@ culture_g_score: 60
 culture_g_justification: "Nouveau Premier ministre d'Israël en décembre 2026 : chef de gouvernement d'actualité dans un pays très suivi."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-21
+revue_claude: 2026-12-31
 ---
 
 ###### Questions
@@ -33,7 +33,7 @@ Quel ancien chef d'état-major de [[Tsahal]] devient Premier ministre d'Israël 
 
 Quel militaire israélien, né en 1960 à [[Tibériade]], est de 2015 à 2019 le premier Juif d'origine marocaine à diriger l'état-major de [[Tsahal]] ?
 
-Quel officier israélien a formulé en 2008, à la suite de la guerre israélo-libanaise de [[2006]], la doctrine Dahiya de ripostes non proportionnées ?
+Quel officier israélien a élaboré, lors de la guerre israélo-libanaise de [[2006]], la doctrine Dahiya de ripostes non proportionnées sur des zones civiles ?
 
 ###### Description
 

@@ -9,15 +9,15 @@ date:
 debut: 1941
 fin:
 indice_1:
-  - Guerre en Irak
-indice_2:
-  - Vice-président des États-Unis
-indice_3:
-  - Biopic de 2018
-indice_4:
-  - Christian Bale
-indice_5:
   - Adam McKay
+indice_2:
+  - Biopic de 2018
+indice_3:
+  - Guerre en Irak
+indice_4:
+  - Vice-président des États-Unis
+indice_5:
+  - Christian Bale
 indice_6:
   - Film Vice
 nationalite:
@@ -28,13 +28,14 @@ metier:
 identite: a_verifier
 culture_g_score: 72
 culture_g_justification: Personnalité politique importante de l'administration Bush, interrogable par la présidence américaine, l'Irak et le film Vice.
+revue_claude: 2026-12-31
 ---
 
 ![Image de Dick Cheney](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/46_Dick_Cheney_3x4.jpg/960px-46_Dick_Cheney_3x4.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ###### Questions
 
-En 2019, de quel homme politique, vice-président des Etats-Unis à l'époque de [[George W. Bush]], [[Adam McKay]] dresse-t-il un portrait dans "Vice" ?
+Quel vice-président de [[George W. Bush]] est incarné par [[Christian Bale]] dans « Vice », film d'[[Adam McKay]] sorti en 2018 ?
 
 ###### Description
 

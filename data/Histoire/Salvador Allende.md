@@ -9,19 +9,19 @@ tags:
 debut: 
 fin: 1973
 indice_1 : 
-  - Chili
+  - opposition des États-Unis
 indice_2 : 
   - président de 1970 à 1973
 indice_3 : 
-  - "premier marxiste élu président en Amérique latine"
+  - Chili
 indice_3_archive_cm034:
   - "première élection démocratique d'un socialiste"
 indice_4 : 
-  - renversé par un coup d'État
+  - "premier marxiste élu président en Amérique latine"
 indice_5 : 
-  - mort le 11 septembre 1973
+  - renversé par un coup d'État
 indice_6 : 
-  - opposition des États-Unis
+  - mort le 11 septembre 1973
 questions:
  - En 1973, quel président de la république du Chili fut renversé par un putsch militaire dirigé par Pinochet ?
 nationalite:
@@ -32,7 +32,7 @@ identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Président chilien central pour la guerre froide, le marxisme démocratique, le coup d’État de 1973 et l’histoire latino-américaine."
 verifie_cm034: "2026-11-25"
-revue_claude: 2026-11-25
+revue_claude: 2026-12-31
 ---
 ![Image de Salvador Aliende](https://upload.wikimedia.org/wikipedia/commons/4/45/ChFSA_FD1197205170%281%29.djvu)
 
@@ -40,7 +40,7 @@ revue_claude: 2026-11-25
 
 Quel est le nom du président chilien qui a été renversé lors du coup d'État militaire du 11 septembre [[1973]] ?
 
-Qui fut le premier président marxiste élu démocratiquement en [[Amérique latine]] ?
+Quel homme politique chilien devient en 1970 le premier président élu démocratiquement sur un programme socialiste ?
 
 Quel leader politique a nationalisé l'industrie du cuivre au [[Chili]] dans les années [[1970]] ? <!-- score: 3 -->
 

@@ -8,27 +8,26 @@ date:
   - 1982/01/09
 debut: 1982
 indice_1 : 
-  - Famille royale britannique
-indice_2 : 
-  - Duchesse de Cambridge
-indice_3 : 
-  - Épouse de William
-indice_4 : 
-  - Mère de George
-indice_5 : 
   - Louis et Charlotte
-indice_6 : 
+indice_2 : 
+  - Mère de George
+indice_3 : 
   - Mariage en 2011
+indice_4 : 
+  - Famille royale britannique
+indice_5 : 
+  - Duchesse de Cambridge
+indice_6 : 
+  - Épouse de William
 culture_g_score: 63
 culture_g_justification: "Kate Middleton est très célèbre dans l’actualité monarchique, mais sa connaissance apporte relativement peu d’éléments structurants en culture générale."
+revue_claude: 2026-12-31
 ---
 ![Image de Kate Middleton](https://upload.wikimedia.org/wikipedia/commons/b/bf/Princess_of_Wales_in_2023_%28cropped%2903.JPG)
 
 ###### Questions
 
-Quel membre de la famille royale britannique a été impliqué dans un projet photographique pour le magazine [[Vogue]] en 2016 ? <!-- score: 4 -->
-
-Quel est le membre de la famille royale britannique qui a étudié l'histoire de l'art à l'[[Université de St Andrews]] en 2001 ?
+Quelle étudiante de l'[[Université de St Andrews]] y rencontre le prince William en 2001 ?
 ###### Description
 
 [[Kate Middleton]], connue sous le titre officiel de [[Catherine, duchesse de Cambridge]], est née le 9 janvier 1982 à [[Reading]], en [[Angleterre]]. 

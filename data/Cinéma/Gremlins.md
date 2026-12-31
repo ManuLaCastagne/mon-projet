@@ -9,17 +9,17 @@ date:
 debut: 1984
 fin: 
 indice_1 : 
-  - Gizmo
-indice_2 : 
-  - Mogwai
-indice_3 : 
   - lumière vive
-indice_4 : 
+indice_2 : 
   - Billy Peltzer
-indice_5 : 
-  - nourriture après minuit
-indice_6 : 
+indice_3 : 
   - petit monstre
+indice_4 : 
+  - nourriture après minuit
+indice_5 : 
+  - Mogwai
+indice_6 : 
+  - Gizmo
 questions:
  - Film américain de Joe Dante sorti en 1984, j'ai fait l'objet d'une suite en 1990. Mettant en scène des créatures capables de se multiplier très rapidement, j'ai pour héros...
 pays:
@@ -27,17 +27,18 @@ pays:
 identite: a_verifier
 culture_g_score: 93
 culture_g_justification: "Film culte des années 1980, fréquemment mobilisé grâce à Gizmo, ses règles, Joe Dante, Spielberg et la classification PG-13."
-revue_claude: 2026-12-27
+revue_claude: 2026-12-31
 ---
-![Image de Gremlins](https://upload.wikimedia.org/wikipedia/commons/8/82/Gremlins_Logo.png)
+![Image de Gremlins](https://upload.wikimedia.org/wikipedia/commons/9/9b/Mu%C3%B1eco_de_los_Gremlins_de_felpa.jpg)
+<!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/8/82/Gremlins_Logo.png -->
 
 ###### Questions
 
-Dans quel film de [[Joe Dante]] sorti en 1984, des créatures provoquent le chaos après avoir été nourries après minuit à [[New York]] ?
+Dans quel film de [[Joe Dante]] sorti en 1984 des créatures nourries après minuit sèment-elles le chaos dans la petite ville de [[Kingston Falls]] ?
 
 Dans quel film le personnage de [[Randall Peltzer]] offre-t-il un [[Mogwai]] en cadeau de Noël à son fils, déclenchant une série d'événements désastreux ?
 
-Quel film de 1984 se déroulant à [[Chinatown]] a connu deux suites, une en 1990 et une série d'animation en 2023 qui elle se déroule à [[Shanghai]] ?
+Quel film produit par [[Steven Spielberg]] pousse en 1984, avec « [[Indiana Jones et le Temple maudit]] », la Motion Picture Association à créer la classification PG-13 ?
 
 ###### Description
 

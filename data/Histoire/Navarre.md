@@ -7,31 +7,32 @@ tags:
 debut: 
 fin: 1620
 indice_1 : 
-  - royaume pyrénéen
-indice_2 : 
-  - Henri IV
-indice_3 : 
-  - Pau
-indice_4 : 
-  - Béarn
-indice_5 : 
-  - Jeanne d'Albret
-indice_6 : 
   - traité de Verdun
+indice_2 : 
+  - Pau
+indice_3 : 
+  - Béarn
+indice_4 : 
+  - Jeanne d'Albret
+indice_5 : 
+  - royaume pyrénéen
+indice_6 : 
+  - Henri IV
 questions:
  - De quel royaume, situé au nord des Pyrénées, le futur Henri IV hérita-t-il par sa mère Jeanne d'Albret?
 culture_g_score: 60
 culture_g_justification: "Ancien royaume pyrénéen relié à l’histoire de France, d’Espagne et des Basques, avec plusieurs repères mais une portée modérée."
+revue_claude: 2026-12-31
 ---
 ![Image de Navarre](https://upload.wikimedia.org/wikipedia/commons/3/3c/Palacio_Real_de_Olite%2C_Navarra%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_07-09_HDR.JPG)
 
 ###### Questions
 
-Quelle région, ancien royaume indépendant, fut incorporée à la couronne de [[Castille]] en [[1512]] ?
+Quel royaume pyrénéen, appelé royaume de Pampelune jusqu'en 1162, voit sa partie sud conquise en 1512 par les couronnes d'Aragon et de [[Castille]] ?
 
-Quel royaume appartenant à [[Henri IV de France]] avant son accession au trône de France a vu sa dynastie s'éteindre en [[1589]] ? <!-- score: 4 -->
+Quel royaume, fondé en 824 par les Vascons, a pour premier roi [[Eneko Arista]] ?
 
-Quel territoire partageait sa langue et une partie de sa culture avec les provinces basques et a vu son dernier roi, [[Charles III]], mourir en [[1387]] ?
+Quel royaume voit son roi [[Sanche VII de Navarre|Sanche VII]] participer en 1212 à la victoire chrétienne de [[Bataille de Las Navas de Tolosa|Las Navas de Tolosa]] ?
 
 ###### Description
 

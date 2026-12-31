@@ -7,28 +7,29 @@ tags:
 debut: 1956
 fin: 
 indice_1:
-  - Boston Celtics
-indice_2:
-  - MVP NBA
-indice_3:
-  - Magic Johnson
-indice_4:
-  - Hall of Fame
-indice_5:
-  - Forward
-indice_6:
   - Indiana State University
+indice_2:
+  - Hall of Fame
+indice_3:
+  - Forward
+indice_4:
+  - MVP NBA
+indice_5:
+  - Magic Johnson
+indice_6:
+  - Boston Celtics
 nationalite:
   - "États-Unis"
 identite: a_verifier
 culture_g_score: 85
 culture_g_justification: "Légende des Celtics et de la NBA, exploitable par ses titres, rivalités, records, fonctions dirigeantes et place dans l’histoire du basket."
+revue_claude: 2026-12-31
 ---
 ![Image de Larry Bird](https://upload.wikimedia.org/wikipedia/commons/b/bb/Larrybird.jpg)
 
 ###### Questions
 
-En basket, quelle ancienne star des [[Boston Celtics]] est la seule personnalité à avoir été élue meilleur joueur, meilleur entraîneur, et même meilleur dirigeant de la NBA ?
+En basket, quelle ancienne star des [[Boston Celtics]] devient en 2012 la première personne élue meilleur joueur, entraîneur de l'année et dirigeant de l'année de la NBA ?
 
 ###### Description
 

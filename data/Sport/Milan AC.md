@@ -7,27 +7,28 @@ tags:
 debut: 1899
 fin: 
 indice_1 : 
-  - San Siro
+  - Scudetto
 indice_2 : 
-  - Rossoneri
-indice_3 : 
-  - Paolo Maldini
-indice_4 : 
   - Serie A
+indice_3 : 
+  - San Siro
+indice_4 : 
+  - Paolo Maldini
 indice_5 : 
   - Silvio Berlusconi
 indice_6 : 
-  - Scudetto
+  - Rossoneri
 questions:
  - En 1991, lors d'une rencontre face à l'Olympique de Marseille, quelle équipe italienne refuse de reprendre le match, arrêté à la suite d'une panne...
 culture_g_score: 80
 culture_g_justification: "Grand club européen régulièrement cité pour ses victoires en Ligue des champions, ses joueurs, ses entraîneurs et son histoire italienne."
+revue_claude: 2026-12-31
 ---
 ![Image de Milan AC](https://upload.wikimedia.org/wikipedia/commons/7/7e/AC_Milan_tifo.png)
 
 ###### Questions
 
-Quelle équipe italienne a été la première à remporter l'[[UEFA Champions League]] à la fois en 1963, 1989 et 1990 ?
+Quel club italien remporte en 1963 sa première Coupe d'Europe des clubs champions, à Wembley, contre le [[SL Benfica|Benfica]] d'[[Eusébio]] ?
 
 Quel club de football a remporté la [[Coupe Intercontinentale]] en 1969, 1989 et 1990 ?
 

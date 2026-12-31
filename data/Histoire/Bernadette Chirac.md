@@ -9,17 +9,17 @@ date:
 debut: 1933
 fin: 2026
 indice_1:
-  - "Pièces jaunes"
-indice_2:
-  - "conseillère générale de Corrèze"
-indice_3:
-  - "née Chodron de Courcel"
-indice_4:
   - "mariée en 1956 à la chapelle Sainte-Clotilde"
-indice_5:
-  - "Première dame de 1995 à 2007"
-indice_6:
+indice_2:
+  - "née Chodron de Courcel"
+indice_3:
+  - "conseillère générale de Corrèze"
+indice_4:
   - "née à Paris en 1933"
+indice_5:
+  - "Pièces jaunes"
+indice_6:
+  - "Première dame de 1995 à 2007"
 nationalite:
   - "France"
 metier:
@@ -29,6 +29,7 @@ culture_g_score: 62
 culture_g_justification: "Première dame populaire, seule à avoir exercé un mandat en son nom ; morte en 2026."
 creation: cm080
 actualite: 2026
+revue_claude: 2026-12-31
 ---
 
 ###### Questions

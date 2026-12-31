@@ -7,17 +7,17 @@ tags:
 debut: 1970
 fin: 2004
 indice_1 : 
-  - Marco Pantani
-indice_2 : 
-  - Cyclisme
-indice_3 : 
-  - Tour de France
-indice_4 : 
-  - Giro d'Italie
-indice_5 : 
   - 1998
-indice_6 : 
+indice_2 : 
+  - Giro d'Italie
+indice_3 : 
   - Dopage
+indice_4 : 
+  - Tour de France
+indice_5 : 
+  - Cyclisme
+indice_6 : 
+  - Marco Pantani
 nationalite:
   - "Italie"
 metier:
@@ -25,16 +25,17 @@ metier:
 identite: a_verifier
 culture_g_score: 71
 culture_g_justification: "Cycliste très mémorable grâce au doublé de 1998, à son surnom et aux affaires de dopage, avec une fréquence toutefois modérée."
+revue_claude: 2026-12-31
 ---
 ![Image de Pantani](https://upload.wikimedia.org/wikipedia/commons/0/0f/Marco_Pantani.jpg)
 
 ###### Questions
 
-Quel athlète italien a remporté le [[Tour de France]] et le [[Giro d'Italia]] en 1998, un exploit rare dans le cyclisme moderne ?
+Quel coureur italien réussit en 1998 le doublé [[Giro|Tour d'Italie]]-[[Tour de France]] ?
 
-Quel célèbre grimpeur, surnommé "Il Pirata", a été disqualifié du [[Giro d'Italia 1999]] en raison d'un taux d'hématocrite trop élevé ?
+Quel grimpeur surnommé « il Pirata » est exclu du Tour d'Italie 1999 à l'avant-dernière étape, pour un hématocrite trop élevé, alors qu'il allait le gagner ?
 
-Quel coureur cycliste a tragiquement trouvé la mort en 2004 dans une chambre d'hôtel à [[Rimini]], laissant derrière lui une carrière marquée par des triomphes et des controverses ? <!-- score: 3 -->
+Quel coureur cycliste né à [[Cesena]] est retrouvé mort en février 2004 dans une chambre d'hôtel de [[Rimini]], où il s'était cloîtré depuis plusieurs jours ?
 
 ###### Description
 

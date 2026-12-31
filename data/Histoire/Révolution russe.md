@@ -7,19 +7,20 @@ tags:
 debut: 1917
 fin: 1917
 indice_1 : 
-  - 1917
+  - Prolétariat
 indice_2 : 
-  - Bolcheviks
+  - Soviétiques
 indice_3 : 
   - Tsar Nicolas II
 indice_4 : 
-  - Lénine
+  - Bolcheviks
 indice_5 : 
-  - Prolétariat
+  - Lénine
 indice_6 : 
-  - Soviétiques
+  - 1917
 culture_g_score: 100
 culture_g_justification: "Bouleversement mondial incontournable, couvrant la fin du tsarisme, Lénine, le communisme, la Première Guerre mondiale et l’URSS."
+revue_claude: 2026-12-31
 ---
 ![Image de Révolution russe](https://upload.wikimedia.org/wikipedia/commons/d/d9/Anonyme_Considerations_sur_la_revolution_russe_1918.djvu)
 
@@ -27,9 +28,7 @@ culture_g_justification: "Bouleversement mondial incontournable, couvrant la fin
 
 Quel événement historique de 1917 a conduit à la fin de l'[[Empire russe]] et a ouvert la voie à la création de l'[[Union soviétique]] ?
 
-Quel bouleversement politique majeur s'est produit en [[Russie]] en 1917, entraînant l'abdication du [[tsar Nicolas II]] et la montée du pouvoir bolchevik ?
-
-Quel événement, qui s'est déroulé en octobre 1917 selon le calendrier julien, a vu le parti bolchevik de [[Lénine]] renverser le gouvernement provisoire du [[gouvernement de Kerenski]] ?
+Au cours de quel bouleversement le tsar [[Nicolas II]] abdique-t-il le 2 mars 1917 (15 mars du calendrier grégorien), laissant la place à un gouvernement provisoire ?
 
 ###### Description
 

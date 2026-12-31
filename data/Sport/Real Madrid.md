@@ -20,15 +20,15 @@ indice_6 :
   - El Clásico
 culture_g_score: 100
 culture_g_justification: "Club mondialement incontournable, ouvrant de nombreux angles sur le football, l’histoire européenne, ses joueurs et ses records."
-revue_claude: 2026-12-03
+revue_claude: 2026-12-31
 ---
 ![Image de Real Madrid](https://upload.wikimedia.org/wikipedia/commons/0/0e/Teatro_Real_de_Madrid_-_02.jpg)
 
 ###### Questions
 
-Quelle équipe de football a remporté la [[Liga]] espagnole pour la première fois en 1932 ?
+Quel club de football remporte en 1932 son premier championnat d'Espagne, en restant invaincu toute la saison ?
 
-Quel club a été sacré champion de la [[Ligue des Champions]] lors de sa première édition en 1956 ?
+Quel club bat le [[Stade de Reims]] de [[Raymond Kopa]] en finale de la première Coupe d'Europe des clubs champions, en 1956 ?
 
 ###### Description
 

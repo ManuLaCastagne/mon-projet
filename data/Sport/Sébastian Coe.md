@@ -7,21 +7,23 @@ tags:
 debut: 1956
 fin: 
 indice_1 : 
-  - Jeux Olympiques
-indice_2 : 
   - Record du monde 800m
-indice_3 : 
-  - Médailles d'or
-indice_4 : 
-  - Royaume-Uni
-indice_5 : 
-  - Président IAAF
-indice_6 : 
+indice_2 : 
   - Athlétisme
+indice_3 : 
+  - Jeux Olympiques
+indice_4 : 
+  - Médailles d'or
+indice_5 : 
+  - Royaume-Uni
+indice_6 : 
+  - Président IAAF
 questions:
- - Quel est ce coureur de demi-fond britannique qui a brillé aux JO de 88 ?
 culture_g_score: 67
 culture_g_justification: "Champion olympique et dirigeant sportif, offrant des angles sur l’athlétisme, les Jeux et les institutions sportives."
+questions_tv_archivees:
+  - Quel est ce coureur de demi-fond britannique qui a brillé aux JO de 88 ?
+revue_claude: 2026-12-31
 ---
 ![Image de Sébastian Coe](https://upload.wikimedia.org/wikipedia/commons/7/74/Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg)
 
@@ -31,7 +33,9 @@ Quel athlète britannique a remporté l'or olympique du 1 500 mètres en [[1980]
 
 Quel athlète est devenu président de l'[[IAAF]] (Fédération internationale d'athlétisme) en [[2015]] ? 
 
-Qui a été élevé à la Chambre des Lords du Royaume-Uni avec le titre de [[Lord Coe]] en [[2000]] ?
+Quel champion olympique britannique, député conservateur de 1992 à 1997, organise les [[Jeux Olympiques|Jeux olympiques]] de [[Londres 2012]] ?
+
+Quel coureur de demi-fond britannique, battu par [[Steve Ovett]] en 1980 puis par [[Joaquim Cruz]] en 1984, remporte deux médailles d'argent olympiques sur 800 mètres ? <!-- source: tv -->
 
 ###### Description
 

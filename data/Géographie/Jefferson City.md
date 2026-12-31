@@ -11,26 +11,26 @@ tags:
   - None
   - GPS_mano
 indice_1 : 
-  - Missouri
-indice_2 : 
-  - Capitale
-indice_3 : 
-  - États-Unis
-indice_4 : 
-  - Missouri River
-indice_5 : 
   - Cole County
-indice_6 : 
+indice_2 : 
+  - Missouri River
+indice_3 : 
   - Midwest
+indice_4 : 
+  - États-Unis
+indice_5 : 
+  - Capitale
+indice_6 : 
+  - Missouri
 culture_g_score: 40
 culture_g_justification: "Capitale administrative du Missouri utile pour une question de capitales américaines, mais très peu connue et peu transversale."
-revue_claude: 2026-12-04
+revue_claude: 2026-12-31
 ---
 ![[Carte_Jefferson City.png]]
 
 ###### Questions
 
-Quelle est la capitale de l'État américain du [[Missouri]], nommée en l'honneur de [[Thomas Jefferson]], troisième président des [[États-Unis]] ? 
+Quelle ville, nommée en l'honneur du troisième [[Président des États-Unis|président des États-Unis]], est la capitale de l'État du [[Missouri]] ?
 
 Quelle ville, siège du [[comté de Cole]], est dominée par un Capitole bâti sur une falaise surplombant la rivière [[Missouri]] ?
 

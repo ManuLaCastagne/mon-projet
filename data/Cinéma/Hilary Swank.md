@@ -11,20 +11,20 @@ date:
 debut: 1974
 fin: 
 indice_1:
-  - Million Dollar Baby
-indice_2:
-  - Oscars de la meilleure actrice
-indice_3:
-  - Boys Don't Cry
-indice_4:
-  - actrice américaine
-indice_5:
-  - P.S. I Love You
-indice_6:
   - The Core
+indice_2:
+  - P.S. I Love You
+indice_3:
+  - actrice américaine
+indice_4:
+  - Oscars de la meilleure actrice
+indice_5:
+  - Boys Don't Cry
+indice_6:
+  - Million Dollar Baby
 culture_g_score: 64
 culture_g_justification: "Actrice oscarisée connue pour deux films majeurs, mais moins transversale que les très grandes stars hollywoodiennes."
-revue_claude: 2026-12-30
+revue_claude: 2026-12-31
 ---
 ![Image de Hilary Swank](https://upload.wikimedia.org/wikipedia/commons/6/6e/Hilary_Swank_at_28th_Tokyo_International_Film_Festival.jpg)
 
@@ -34,7 +34,7 @@ Quelle comédienne a obtenu deux Oscars pour "[[Boys Don't Cry]]" et "[[Million 
 
 Quelle actrice interprète l'adolescent transgenre [[Brandon Teena]] dans ''[[Boys Don't Cry (film)|Boys Don't Cry]]'' de [[Kimberly Peirce]] ?
 
-Quelle célèbre actrice a incarné le personnage de [[Maggie Fitzgerald]] dans le film [[Million Dollar Baby]], qui lui a valu un Oscar en 2005 ?
+Quelle actrice incarne la boxeuse [[Maggie Fitzgerald]] dans « [[Million Dollar Baby]] » de [[Clint Eastwood]] ?
 
 Quelle actrice joue Mary Bee Cuddy dans le western ''[[The Homesman]]'' de [[Tommy Lee Jones]] ?
 
