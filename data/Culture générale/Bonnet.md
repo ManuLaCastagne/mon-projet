@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quel type de coiffure, en matière souple et de couleur rouge, reste associé au commandant Cousteau?
+Quelle coiffure de laine rouge le commandant [[Jacques-Yves Cousteau]] portait-il à bord de la [[Calypso]] ?

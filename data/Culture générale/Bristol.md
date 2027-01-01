@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quel papier blanc rigide, utilisé pour le dessin et les cartes de visite, doit son nom à une ville d'Angleterre?
+Quel papier cartonné, fort et blanc, fabriqué à l'origine dans une ville d'Angleterre, désigne aussi en France une carte de visite ?

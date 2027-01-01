@@ -8,24 +8,25 @@ date:
   - 2018/01/01
 annee: 2018
 indice_1:
-  - aide au paiement des factures d'énergie
+  - émis une fois par an
 indice_2:
-  - dispositif social en France
-indice_3:
   - montant déterminé selon les revenus
+indice_3:
+  - dispositif social en France
 indice_4:
   - utilisé pour électricité et gaz
 indice_5:
   - remplace les tarifs sociaux de l'énergie
 indice_6:
-  - émis une fois par an
+  - aide au paiement des factures d'énergie
+revue_claude: 2027-01-01
 ---
 
 ![Image de Chèque énergie](https://upload.wikimedia.org/wikipedia/commons/e/e9/Report_on_water_power_at_St._Jerome%2C_P.Q._%28microform%29_%28IA_cihm_09508%29.pdf)
 
 ###### Questions
 
-Quel dispositif a été mis en place par l'État en 2018 pour remplacer les anciens tarifs sociaux comme le TSS (tarif de première nécessité) pour aider les foyers aux revenus modestes à payer leur facture d'électricité et de gaz ?
+Quel dispositif a remplacé en 2018 les tarifs sociaux de l'électricité et du gaz, le tarif de première nécessité et le tarif spécial de solidarité, pour aider les ménages modestes ?
 ###### Description
 
 Le [[Chèque énergie]] est un dispositif mis en place par le gouvernement français en 2018 pour aider les ménages à revenus modestes à couvrir leurs dépenses en énergie. 
