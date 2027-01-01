@@ -22,13 +22,14 @@ questions:
  - Quel est ce sport apparenté à la pétanque et pouvant être pratiqué par des personnes valides aussi bien que par des personnes en situation de handicap avec des boules de cuir sur un terrain rectangulaire ?
 culture_g_score: 48
 culture_g_justification: "Sport paralympique original et utile à connaître, mais encore peu fréquent dans les quiz généralistes."
+revue_claude: 2027-01-01
 ---
 
 ![Image de Boccia](https://upload.wikimedia.org/wikipedia/commons/0/05/Boccia_Platz_%28Stadtpark_Deggendorf%29.jpg)
 
 ###### Questions
 
-Quel jeu de balles, souvent comparé à la pétanque, a vu sa popularité croître grâce à sa présence aux [[Jeux Paralympiques]] et se joue sur un terrain rectangulaire?
+Quel sport de boules en cuir, inventé pour les personnes atteintes d'infirmité motrice cérébrale, se joue sur un terrain rectangulaire de 12,5 m sur 6 m ?
 ###### Description
 
 La [[Boccia]] est un sport de précision semblable à la pétanque, qui se pratique principalement à l'intérieur et s'adresse aux personnes atteintes de handicaps physiques, notamment dans le cadre des compétitions paralympiques. Bien que ses origines remontent à la [[Grèce antique]], le sport tel qu'il est connu aujourd'hui a été officiellement intégré aux [[Jeux paralympiques]] en 1984 à [[New York]]. 

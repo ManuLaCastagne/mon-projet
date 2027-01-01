@@ -7,29 +7,30 @@ date:
   - 1998/02/07
 annee: 1998
 indice_1:
-  - Jeux Olympiques d'hiver
-indice_2:
-  - Japon
-indice_3:
-  - 1998
-indice_4:
-  - patinage artistique
-indice_5:
-  - ski alpin
-indice_6:
   - cérémonie d'ouverture
+indice_2:
+  - patinage artistique
+indice_3:
+  - ski alpin
+indice_4:
+  - Jeux Olympiques d'hiver
+indice_5:
+  - Japon
+indice_6:
+  - 1998
 culture_g_score: 60
 culture_g_justification: "Édition olympique d’hiver identifiable par son lieu, le hockey féminin et Tara Lipinski, mais d’importance limitée par rapport aux éditions majeures."
+revue_claude: 2027-01-01
 ---
 ![Image de Nagano 1998](https://upload.wikimedia.org/wikipedia/commons/e/e3/1998_Nagano_Winter_Olympics_opening_ceremony.jpg)
 
 ###### Questions
 
-Dans quelle ville japonaise ont eu lieu les [[Jeux olympiques d'hiver]] pour la première fois en 1998 ? <!-- score: 6 -->
+Quels [[Jeux olympiques d'hiver]], les troisièmes organisés au Japon après [[Tokyo 1964]] et [[Sapporo 1972]], sont ouverts par l'empereur [[Akihito]] ?
 
 Quelle édition des [[Jeux olympiques d'hiver]] a vu le hockey sur glace féminin être ajouté pour la première fois au programme olympique ?
 
-En quelle année [[Tara Lipinski]] est-elle devenue la plus jeune championne olympique en patinage artistique à l'âge de 15 ans ? <!-- score: 4 -->
+Lors de quels [[Jeux olympiques d'hiver]] l'Américaine [[Tara Lipinski]] devient-elle, à 15 ans et 255 jours, la plus jeune championne olympique de patinage artistique ?
 
 ###### Description
 

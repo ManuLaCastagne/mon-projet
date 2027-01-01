@@ -9,25 +9,26 @@ date:
   - 1976/02/04
 annee: 1976
 indice_1:
-  - Jeux Olympiques d'hiver
-indice_2:
-  - Autriche
-indice_3:
-  - ski alpin
-indice_4:
-  - patinage artistique
-indice_5:
   - skeleton
-indice_6:
+indice_2:
+  - ski alpin
+indice_3:
+  - patinage artistique
+indice_4:
   - hockey sur glace
+indice_5:
+  - Jeux Olympiques d'hiver
+indice_6:
+  - Autriche
 culture_g_score: 56
 culture_g_justification: "Les Jeux d’Innsbruck 1976 sont connus pour quelques faits marquants, mais leur potentiel de réutilisation reste restreint."
+revue_claude: 2027-01-01
 ---
 ![Image de Innsbruck 1976](https://upload.wikimedia.org/wikipedia/commons/e/ed/1976_Winter_Olympics_torch.jpg)
 
 ###### Questions
 
-Quelle ville autrichienne a accueilli les JO d'hiver 1976 après le renoncement de [[Denver]] qui avait refusé d'organiser les jeux pour des raisons économiques et environnementales ?
+Quels [[Jeux olympiques d'hiver]] ont été confiés à une ville autrichienne après le renoncement de [[Denver]], dont la population s'opposait au projet ?
 
 ###### Description
 

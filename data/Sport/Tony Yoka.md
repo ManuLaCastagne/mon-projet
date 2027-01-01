@@ -8,17 +8,17 @@ date:
   - 1992/04/28
 annee: 1992
 indice_1 : 
-  - Boxeur français
+  - surnommé La Conquête
 indice_2 : 
-  - champion olympique 2016
-indice_3 : 
   - catégorie poids super-lourds
+indice_3 : 
+  - Boxeur français
 indice_4 : 
-  - marié à Estelle Mossely
+  - champion olympique 2016
 indice_5 : 
   - médaillé d'or à Rio
 indice_6 : 
-  - surnommé La Conquête
+  - marié à Estelle Mossely
 nationalite:
   - "France"
 metier:
@@ -26,12 +26,13 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Champion olympique français médiatisé, mais dont les occurrences de quiz restent concentrées sur la boxe et Rio 2016."
+revue_claude: 2027-01-01
 ---
 ![Image de Tony Yoka](https://upload.wikimedia.org/wikipedia/commons/a/a6/Tony_Yoka_Gold.jpg)
 
 ###### Questions
 
-Quel boxeur français est devenu champion du monde des super-lourds (moins de 91 kg) chez les amateurs en 2015 ?
+Quel boxeur devient en 2015 à Doha le premier Français champion du monde amateur des super-lourds ?
 
 ###### Description
 

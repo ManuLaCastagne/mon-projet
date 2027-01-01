@@ -25,7 +25,7 @@ culture_g_score: 50
 culture_g_justification: "Champion du monde de Formule 1 2026, le plus jeune de l'histoire."
 creation: cm033
 actualite: 2026
-revue_claude: 2026-12-22
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
@@ -34,7 +34,7 @@ Quel pilote italien devient en 2026 le plus jeune champion du monde de l'histoir
 
 Quel pilote [[Mercedes-Benz|Mercedes]] remporte en 2026 le Grand Prix d'Italie après être parti de la 19e place sur la grille ?
 
-Quel pilote né en 2006 à [[Bologne]] a fait ses débuts en Formule 1 chez Mercedes en 2025 ?
+Quel pilote né en 2006 à [[Bologne]] a fait ses débuts en [[Formule 1]] chez Mercedes en 2025 ?
 
 ###### Description
 

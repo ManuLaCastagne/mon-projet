@@ -22,16 +22,17 @@ questions:
  - En mai 2009, quel rugbyman néo-zélandais est redevenu joueur à Toulon alors qu'il y était entraîneur ?
 culture_g_score: 51
 culture_g_justification: "Ancien capitaine des All Blacks et figure notable du rugby néo-zélandais, mais peu rentable hors de ce domaine."
+revue_claude: 2027-01-01
 ---
 ![Image de Tanna Oumaga]()
 
 ###### Questions
 
-En 2004, quel ancien capitaine des [[All Blacks]] a été nommé membre honoraire de la tribu maorie [[Ngati Porou]] pour ses contributions au rugby ?
+Quel trois-quarts centre d'ascendance samoane devient capitaine des [[All Blacks]] en 2004 ?
 
-En 1999, quel joueur néo-zélandais est devenu célèbre pendant la [[Coupe du Monde de Rugby]] pour ses dreadlocks et son style de jeu explosif ?
+Quel centre néo-zélandais est au cœur d'une polémique après la blessure de [[Brian O'Driscoll]] lors de la tournée des Lions en 2005 ?
 
-Quel entraîneur néo-zélandais a commencé sa carrière de coach avec les [[Wellington Hurricanes]] en [[Super Rugby]] après avoir déclaré sa retraite du rugby professionnel en 2007 ?
+Quel ancien capitaine néo-zélandais, nommé manager du [[Rugby club toulonnais]] en 2007, redevient joueur du club en janvier 2009 ?
 
 ###### Description
 

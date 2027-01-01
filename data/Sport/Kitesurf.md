@@ -22,16 +22,15 @@ questions:
  - Quel sport nautique consiste à surfer sur une planche tracté par un cerf-volant ?
 culture_g_score: 60
 culture_g_justification: "Discipline nautique reconnaissable et liée à l’évolution des sports de glisse, mais encore secondaire dans les quiz généralistes."
+revue_claude: 2027-01-01
 ---
 ![Image de Kitesurf](https://upload.wikimedia.org/wikipedia/commons/7/71/Jesse_Richman_-_Pierre_Bouras_1.jpg)
 
 ###### Questions
 
-Quel sport nautique, né dans les années [[1990]] à [[Hawaï]], utilise une grande aile pour propulser les pratiquants sur l'eau, semblable à une planche de surf ?
+Quel sport de glisse est né de l'aile courbe à structure gonflable brevetée en 1984 par les frères quimperois [[Dominique et Bruno Legaignoux]] ?
 
-Quelle discipline a été introduite pour la première fois aux [[Jeux olympiques de la jeunesse]] en 2018 à [[Buenos Aires]], captivant le public par ses figures acrobatiques sur l'eau ? <!-- score: 4 -->
-
-Quel sport spectaculaire permettait aux aventuriers comme [[Raphaël Salles]] d'établir des records de vitesse et d'acrobaties à partir de la fin des [[années 90]], en alliant planche et cerf-volant ?
+Quel sport de glisse voit [[Raphaël Salles]] utiliser en 1998-1999 de petites planches de funboard, avant que les planches twin-tip ne le démocratisent ?
 
 ###### Description
 

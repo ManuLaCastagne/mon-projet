@@ -21,7 +21,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Sport de raquette en plein essor en Espagne et en France, souvent confondu avec le paddle ; questions possibles sur son origine mexicaine et ses règles."
 creation: cm033
-revue_claude: 2026-12-28
+revue_claude: 2027-01-01
 ---
 ![Image de Padel](https://upload.wikimedia.org/wikipedia/commons/7/7d/Padel_rackets_and_balls.jpg)
 

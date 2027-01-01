@@ -7,31 +7,28 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Sir Alex Ferguson
-indice_2 : 
-  - Manchester United
-indice_3 : 
-  - Premier League
-indice_4 : 
-  - Temps additionnel
-indice_5 : 
-  - Matchs gagnés tardivement
-indice_6 : 
   - Old Trafford
+indice_2 : 
+  - Temps additionnel
+indice_3 : 
+  - Matchs gagnés tardivement
+indice_4 : 
+  - Premier League
+indice_5 : 
+  - Manchester United
+indice_6 : 
+  - Sir Alex Ferguson
 questions:
  - Quel nom a-t-on donné au temps additionnel dans les matches de Man. U du temps d'Alex Ferguson ?
 culture_g_score: 53
 culture_g_justification: "Expression célèbre chez les amateurs de Premier League, mais son emploi reste concentré sur un phénomène et un entraîneur précis."
+revue_claude: 2027-01-01
 ---
 ![Image de Fergie Time](https://upload.wikimedia.org/wikipedia/commons/1/14/Alex_Ferguson.jpg)
 
 ###### Questions
 
-Comment appelle-t-on le phénomène où le [[Manchester United]] de [[Sir Alex Ferguson]] marque souvent pendant le temps additionnel, devenu célèbre dans les années 1990 et les années 2000 ?
-
 Quel terme est utilisé pour décrire les nombreux buts tardifs marqués sous la direction de [[Sir Alex Ferguson]] à [[Old Trafford]] ? <!-- score: 8 -->
-
-Quelle expression désigne le temps ajouté dans les matchs de [[Premier League]] où [[Manchester United]] remporte fréquemment la victoire de manière inattendue dans les années 1990 ?
 
 ###### Description
 

@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Cycliste contemporain polyvalent et lié à la famille Poulidor, mais sa place dans la culture générale reste encore en construction."
+revue_claude: 2027-01-01
 ---
 ![Image de Mathieu van der Poel](https://upload.wikimedia.org/wikipedia/commons/c/cc/Mathieu_van_der_Poel_%282016%29.jpg)
 
@@ -35,9 +36,9 @@ culture_g_justification: "Cycliste contemporain polyvalent et lié à la famille
 
 Quel sportif a remporté le [[Championnat du Monde de cyclo-cross]] pour la première fois en 2015 ? <!-- score: 4 -->
 
-Quel coureur cycliste a gagné, à l'âge de 26 ans, une étape au [[Tour de France]] 2021 ? 
+Quel coureur endosse son premier maillot jaune en gagnant en solitaire à [[Mûr-de-Bretagne]] la 2e étape du [[Tour de France]] 2021 ?
 
-Quel athlète a établi un record en remportant le [[Tour des Flandres]] à deux reprises en 2020 et 2022 ?
+Quel coureur réalise en 2023 le doublé [[Milan-San Remo]]-[[Paris-Roubaix]], une première depuis [[John Degenkolb]] en 2015 ?
 
 ###### Description
 

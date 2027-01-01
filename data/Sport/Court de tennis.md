@@ -22,16 +22,17 @@ questions:
  - Type d'équipement sportif dont les premiers exemplaires en France ont été construits à Dinard en 1878, je fais mon apparition à Paris au sein du Decimal Club.
 culture_g_score: 44
 culture_g_justification: "Équipement sportif familier mais peu pertinent comme référence culturelle en lui-même, malgré quelques questions sur ses surfaces et ses dimensions."
+revue_claude: 2027-01-01
 ---
 ![Image de Court de tennis](https://upload.wikimedia.org/wikipedia/commons/7/7b/Laura_Robson.JPG)
 
 ###### Questions
 
-Dans quelle installation sportive se déroule chaque année, depuis [[1928]], le prestigieux tournoi de [[Roland-Garros]] ?
+Quelle aire de jeu mesure 23,77 mètres de long sur 8,23 mètres de large pour un match en simple ?
 
-Quel lieu a été utilisé pour abriter temporairement du bétail durant les émeutes de [[1929]] à [[New York]], avant de retrouver sa fonction d'origine ?
+Quelle aire de jeu peut être en gazon, en terre battue, en dur ou en moquette selon les tournois ?
 
-Quel espace est surnommé le "sanctuaire de l'herbe" et où se sont déroulés les premiers matchs de [[Wimbledon]] en [[1877]] ?
+Quel terrain le major [[Harry Gem]] esquisse-t-il en 1858 sur le gazon de sa propriété ?
 
 ###### Description
 

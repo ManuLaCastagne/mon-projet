@@ -20,16 +20,17 @@ indice_6 :
   - Virtus Bologne
 culture_g_score: 40
 culture_g_justification: "Ancienne coupe européenne de basket historiquement intéressante, mais peu présente dans les quiz généralistes actuels."
+revue_claude: 2027-01-01
 ---
 ![Image de Coupe Korac](https://upload.wikimedia.org/wikipedia/commons/5/57/Korac_Cup_cropped.jpg)
 
 ###### Questions
 
-Quel trophée européen a été remporté en 1993 par le club de [[Elan Béarnais Pau-Orthez]] dans le domaine du basketball ? 
+Quelle coupe européenne de clubs de basket-ball fusionne en 2002 avec la [[Coupe Saporta]] pour donner naissance à l'[[EuroCoupe]] ?
 
-Quel trophée a été attribué entre 1972 et 2002 à des équipes de basketball européenne, en hommage à une légende yougoslave, joueurs pouvant participer en tant que deuxième niveau de compétition européen ? <!-- score: 3 -->
+Quelle compétition européenne de basket-ball, troisième niveau continental de 1972 à 2002, honorait un joueur yougoslave mort en 1969 sur la route entre [[Sarajevo]] et [[Belgrade]] ?
 
-Quel titre a été remporté trois fois par le club italien de [[Virtus Roma]] dans les années 1980, soulignant leur dominance dans le basketball européen ?
+Quelle coupe européenne de basket-ball le [[Limoges CSP]] remporte-t-il en 1982, en 1983 puis en 2000 ?
 
 ###### Description
 

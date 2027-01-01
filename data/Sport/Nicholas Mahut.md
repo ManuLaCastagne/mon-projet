@@ -7,19 +7,20 @@ tags:
 debut: 1982
 fin: 
 indice_1 : 
-  - Wimbledon 2010
-indice_2 : 
-  - John Isner
-indice_3 : 
   - Double mixte
+indice_2 : 
+  - Grand Chelem
+indice_3 : 
+  - Tennis
 indice_4 : 
   - France
 indice_5 : 
-  - Tennis
+  - Wimbledon 2010
 indice_6 : 
-  - Grand Chelem
+  - John Isner
 culture_g_score: 60
 culture_g_justification: "Le plus long match de l’histoire de Wimbledon lui assure une bonne présence dans les quiz, malgré une notoriété plus limitée hors du tennis."
+revue_claude: 2027-01-01
 ---
 ![Image de Nicholas Mahut](https://upload.wikimedia.org/wikipedia/commons/7/70/Mahut_RG16_%282%29_%2827331778371%29.jpg)
 
@@ -27,7 +28,7 @@ culture_g_justification: "Le plus long match de l’histoire de Wimbledon lui as
 
 Quel joueur de tennis français a perdu le plus long match de l'histoire de [[Wimbledon]] en 2010 contre [[John Isner]] ?
 
-Quel joueur de tennis a remporté l'[[Open de France de Double Mixte]] en 2021 avec [[Kristina Mladenovic]] ?
+Quel joueur remporte avec [[Pierre-Hugues Herbert]] le double messieurs de [[Roland-Garros]] en 2018 et en 2021 ?
 
 Quel tennisman français a remporté son premier titre en simple sur le circuit [[ATP]] à [['s-Hertogenbosch]] en 2013 ?
 

@@ -6,31 +6,31 @@ date:
   - 2026/02/06
 annee: 2026
 indice_1:
-  - Jeux Olympiques d'hiver
-indice_2:
-  - Italie
-indice_3:
   - région de la Lombardie
-indice_4:
+indice_2:
   - région de la Vénétie
-indice_5:
-  - Jeux Olympiques d'hiver 2026
-indice_6:
+indice_3:
   - stations de ski alpines
+indice_4:
+  - Jeux Olympiques d'hiver
+indice_5:
+  - Italie
+indice_6:
+  - Jeux Olympiques d'hiver 2026
 culture_g_score: 47
 culture_g_justification: "Édition olympique récente et identifiable, mais encore peu ancrée dans les quiz et limitée à quelques faits événementiels."
 actualite: 2026
-revue_claude: 2026-12-21
+revue_claude: 2027-01-01
 ---
 ![Image de Milan-Cortina 2026](https://upload.wikimedia.org/wikipedia/commons/f/fc/Milan-Cortina_2026_Winter_Olympics_logo.svg)
 
 ###### Questions
 
-Dans quelle ville des [[Jeux olympiques]] d'hiver un robot a-t-il été introduit pour la première fois aux épreuves de ski alpin en 2026 ? 
+Quels [[Jeux olympiques d'hiver]] voient le ski-alpinisme faire son entrée au programme olympique ?
 
-Quel sera le premier événement majeur après la pandémie qui se tiendra en [[Italie]] en 2026 pour les [[Jeux olympiques]] d'hiver ? 
+Quels [[Jeux olympiques d'hiver]] s'achèvent par une cérémonie de clôture dans les [[arènes de Vérone]] ?
 
-Quelle édition des [[Jeux olympiques]] d'hiver se caractérisera par l'utilisation de pistes de ski artificielles installées dans des zones urbaines densément peuplées ?
+Quels [[Jeux olympiques d'hiver]], attribués le 24 juin 2019 à [[Lausanne]], sont les premiers disputés sous la présidence de [[Kirsty Coventry]] au CIO ?
 
 ###### Description
 

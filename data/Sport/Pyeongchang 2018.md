@@ -8,25 +8,26 @@ date:
   - 2018/02/09
 annee: 2018
 indice_1:
-  - Jeux Olympiques d'hiver
-indice_2:
-  - Corée du Sud
-indice_3:
-  - février
-indice_4:
-  - compétition de ski
-indice_5:
-  - patinage artistique
-indice_6:
   - mascotte Soohorang
+indice_2:
+  - février
+indice_3:
+  - compétition de ski
+indice_4:
+  - patinage artistique
+indice_5:
+  - Jeux Olympiques d'hiver
+indice_6:
+  - Corée du Sud
 culture_g_score: 60
 culture_g_justification: "Édition olympique récente offrant des repères géographiques, historiques et sportifs, sans être incontournable."
+revue_claude: 2027-01-01
 ---
 ![Image de Pyeongchang 2018](https://upload.wikimedia.org/wikipedia/commons/7/74/2018_PyeongChang_Winter_Olympic_001.jpg)
 
 ###### Questions
 
-Quelle ville coréenne a accueilli les JO d'hiver 20 ans après [[Séoul 1988]] ?
+Quels [[Jeux olympiques d'hiver]] voient les deux Corées défiler ensemble sous un drapeau unifié et aligner une équipe commune de hockey sur glace féminin ?
 
 ###### Description
 

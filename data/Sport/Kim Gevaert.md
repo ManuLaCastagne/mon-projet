@@ -27,14 +27,14 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Sprinteuse belge titrée au niveau européen, mais connaissance assez spécialisée et peu transversale en quiz généraliste."
+revue_claude: 2027-01-01
 ---
-
 
 ![Image de Kim Gevaert](https://upload.wikimedia.org/wikipedia/commons/9/9d/Kim_Gevaert_28.JPG)
 
 ###### Questions
 
-Quel(le) sprinter(s) belge a remporté la médaille d'or dans le relais 4x100 mètres féminin aux [[Jeux olympiques de Pékin]] en [[2008]] ? 
+Quelle sprinteuse belge, double championne d'Europe du 100 et du 200 mètres à [[Göteborg]] en 2006, devient championne olympique du relais 4 × 100 mètres de [[Pékin]] en 2016 après le déclassement de l'équipe russe ?
 ###### Description
 
 [[Kim Gevaert]] est une athlète belge née à [[Louvain]] le 5 août 1978, spécialisée dans les courses de sprint. 

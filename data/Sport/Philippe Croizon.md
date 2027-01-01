@@ -7,17 +7,17 @@ tags:
 debut: 1968
 fin: 
 indice_1 : 
-  - nageur handicapé
-indice_2 : 
-  - traversée de la Manche
-indice_3 : 
-  - amputé des quatre membres
-indice_4 : 
-  - défi sportif
-indice_5 : 
   - médaille d'honneur
-indice_6 : 
+indice_2 : 
+  - défi sportif
+indice_3 : 
   - exploit inspirant
+indice_4 : 
+  - nageur handicapé
+indice_5 : 
+  - amputé des quatre membres
+indice_6 : 
+  - traversée de la Manche
 questions:
  - En 2010, quel athlète est devenu le premier homme quadri-amputé à effectuer la traversée de la Manche ?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Son exploit de traverser la Manche amputé des quatre membres constitue une question marquante, mais assez ciblée."
+revue_claude: 2027-01-01
 ---
 ![Image de Philippe Croizon](https://upload.wikimedia.org/wikipedia/commons/7/72/Dakar_2016_-_Conf%C3%A9rence_de_presse_-_20151118_-_134.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Son exploit de traverser la Manche amputé des quatre 
 
 Quel athlète français, amputé des quatre membres, a réussi à traverser la [[Manche]] à la nage en [[2010]] ?
 
-Qui a réalisé le défi de relier les cinq continents à la nage en [[2012]], malgré son handicap ?
+Quel nageur amputé des quatre membres relie en 2012, avec [[Arnaud Chassery]], les cinq continents à la nage en quatre traversées ?
 
-Quel nageur a participé au [[Dakar]] en [[2017]], devenant le premier quadri-amputé à concourir dans cette compétition ?
+Quel pilote amputé des quatre membres dispute le [[Rallye Dakar]] 2017 en conduisant à l'aide d'un joystick fixé à son moignon ?
 
 ###### Description
 

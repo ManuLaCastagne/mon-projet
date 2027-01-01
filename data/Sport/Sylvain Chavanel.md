@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Cycliste français respecté et recordman du Tour, mais personnalité surtout connue des amateurs de cyclisme."
+revue_claude: 2027-01-01
 ---
 ![Image de Sylvain Chavanel](https://upload.wikimedia.org/wikipedia/commons/3/3e/Sylvain_Chavanel_2009.jpg)
 
@@ -32,7 +33,7 @@ culture_g_justification: "Cycliste français respecté et recordman du Tour, mai
 
 Quel cycliste français détient le record de participations au [[Tour de France]] avec 18 présences de 2001 à 2018 ?
 
-En 2010, quel coureur a remporté trois étapes successives du [[Tour de France]], un exploit qui n'avait pas été réalisé depuis [[Bernard Hinault]] en 1981 ?
+Quel coureur porte le maillot jaune du [[Tour de France]] 2010, le perd sur l'étape des pavés d'Arenberg, puis le reprend en gagnant la 7e étape ?
 
 Quel athlète a été sacré champion de France du contre-la-montre à six reprises entre 2005 et 2013 ?
 
