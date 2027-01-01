@@ -5,6 +5,7 @@ tags:
   - France
   - Japon
 date: 2001
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

@@ -6,6 +6,7 @@ tags:
 date: 1987
 culture_g_score: 44
 culture_g_justification: "Nationalité aisément identifiable dans quelques questions musicales ou géographiques, mais connaissance peu structurante."
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

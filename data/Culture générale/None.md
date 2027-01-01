@@ -3,6 +3,7 @@ tags:
   - Latin
 culture_g_score: 40
 culture_g_justification: "Terme liturgique précis, susceptible d’apparaître occasionnellement mais limité à l’histoire religieuse."
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

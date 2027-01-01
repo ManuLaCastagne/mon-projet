@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quelle locution latine, inscrite sur une partition, laisse l'interprète libre du mouvement, et signifie couramment « à volonté » ?
+Quelle [[Locution latine|locution latine]], inscrite sur une partition, laisse l'interprète libre du mouvement, et signifie couramment « à volonté » ?

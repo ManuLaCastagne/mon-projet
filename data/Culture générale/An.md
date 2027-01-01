@@ -1,8 +1,9 @@
 ---
 tags:
   - France
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
 
-Quelle est, en nombre d'années, la durée de validité d'un chèque bancaire, émis et payable en France métropolitaine?
+Quelle durée, augmentée de huit jours, correspond au délai d'encaissement d'un chèque émis et payable en France métropolitaine ?

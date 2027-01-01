@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quel mois a donné son titre à un poème de Gérard de Nerval ?
+Quel mois donne son titre à une odelette de [[Gérard de Nerval]] publiée en 1831 ?

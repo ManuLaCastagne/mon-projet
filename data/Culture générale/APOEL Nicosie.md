@@ -5,6 +5,7 @@ tags:
   - Football
   - Chypre
 date: 2012
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
