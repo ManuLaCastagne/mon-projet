@@ -1,3 +1,3 @@
 ###### Questions
 
-Quelle phrase [[mnémotechnique]] contient les [[trois Grâces]] ?
+Quelle phrase mnémotechnique permet de retenir les noms des [[trois Grâces]] ?

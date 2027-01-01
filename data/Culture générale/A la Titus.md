@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quelle coiffure constituée d'une coupe de même longueur devant et derrière doit son nom à un empereur romain?
+Quelle coiffure courte et bouclée, adoptée en 1792 après une représentation de [[François-Joseph Talma]], fut en vogue sous la Révolution et le Directoire ?

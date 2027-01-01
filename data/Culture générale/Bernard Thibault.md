@@ -2,4 +2,4 @@
 
 ###### Questions
 
-A quel leader syndical, fidèle à sa coupe de cheveux, [[Thierry Lepaon]] a-t-il succédé ?
+Quel secrétaire général de la CGT de 1999 à 2013 a eu pour successeur [[Thierry Lepaon]] ?

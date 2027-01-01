@@ -23,16 +23,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 32
 culture_g_justification: "Athlète importante dans l’histoire sportive sud-africaine, mais rarement interrogée hors de quelques questions sur l’apartheid et les Jeux de 1992."
+revue_claude: 2027-01-01
 ---
 ![Image de Elana Meyer](https://upload.wikimedia.org/wikipedia/commons/c/cb/Elana_Meyers_Taylor_%28USA%29.png)
 
 ###### Questions
 
-Dans quel grand événement sportif organisé par le [[Comité international olympique]] en [[1992]] une athlète sud-africaine célèbre a-t-elle remporté une médaille d'argent ?
+Aux [[Jeux olympiques d'été de 1992]], quelle Sud-Africaine, médaillée d'argent du 10 000 m, a fait son tour d'honneur main dans la main avec la championne [[Derartu Tulu]] ?
 
-Quel est le nom de l'athlète spécialiste de fond qui a remporté la toute première médaille olympique pour l'[[Afrique du Sud]] après son retour à la compétition internationale en cours après la fin de l'apartheid ?
+Quelle coureuse sud-africaine a porté le record du monde du semi-marathon à 1 h 6 min 44 s ?
 
-Quelle athlète sud-africaine a été la première à participer à un marathon international en obtenant le meilleur temps féminin lors du [[Marathon de Berlin]] en [[1994]] ?
+Quelle Sud-Africaine a terminé troisième puis deuxième du [[Marathon de Boston]] en 1994 et 1995 ?
 
 ###### Description
 

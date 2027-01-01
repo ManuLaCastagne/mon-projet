@@ -3,8 +3,9 @@ tags:
   - France
 culture_g_score: 51
 culture_g_justification: "Animal très connu avec quelques ouvertures culturelles et linguistiques, mais le sujet précis est peu prioritaire en quiz."
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
 
-Dans les campagnes de l'est de la France, quel animal de la ferme est surnommé monsieur ou le soyeux?
+Quel animal de la ferme tirerait son nom, d'étymologie incertaine, de l'onomatopée « koš-koš » qui imite son grognement ?

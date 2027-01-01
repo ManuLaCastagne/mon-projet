@@ -9,29 +9,30 @@ date:
   - 1952/07/19
 annee: 1952
 indice_1 : 
-  - Jeux Olympiques
-indice_2 : 
-  - première édition après la Seconde Guerre mondiale
-indice_3 : 
-  - Finlande
-indice_4 : 
-  - Emil Zatopek triple médaillé d'or
-indice_5 : 
   - décathlon remporté par Bob Mathias
-indice_6 : 
+indice_2 : 
+  - Emil Zatopek triple médaillé d'or
+indice_3 : 
   - Paavo Nurmi enflamme la vasque olympique
+indice_4 : 
+  - première édition après la Seconde Guerre mondiale
+indice_5 : 
+  - Jeux Olympiques
+indice_6 : 
+  - Finlande
 culture_g_score: 63
 culture_g_justification: "Édition olympique notable pour Zatopek, la première participation soviétique et le contexte de la guerre froide, avec plusieurs angles historiques."
+revue_claude: 2027-01-01
 ---
 ![Image de Helsinki 1952](https://upload.wikimedia.org/wikipedia/commons/f/f3/Olympia-1952.jpg)
 
 ###### Questions
 
-En quelle année les [[Jeux olympiques d'été]] ont-ils été organisés pour la première fois en [[Finlande]] ? <!-- score: 4 -->
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] d'été l'Union soviétique participe-t-elle pour la première fois ?
 
-À quelle édition des [[Jeux olympiques]] le légendaire athlète [[Emil Zátopek]] a-t-il remporté trois médailles d’or ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] d'été [[Emil Zátopek]] remporte-t-il le 5 000 mètres, le 10 000 mètres et le marathon ?
 
-Dans quelle ville les [[Jeux olympiques]] ont-ils vu la première apparition du basket-ball féminin en démonstration ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] d'été [[Paavo Nurmi]] et [[Hannes Kolehmainen]] sont-ils les deux derniers porteurs de la flamme ?
 
 ###### Description
 

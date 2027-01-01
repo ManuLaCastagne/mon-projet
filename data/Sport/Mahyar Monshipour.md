@@ -7,17 +7,17 @@ tags:
 debut: 1975
 fin: 
 indice_1 : 
-  - Championnat du monde WBA
-indice_2 : 
-  - Boxe poids super-coqs
-indice_3 : 
-  - Franco-Iranien
-indice_4 : 
-  - 43 victoires
-indice_5 : 
   - Combat épique contre Somsak Sithchatchawal
-indice_6 : 
+indice_2 : 
   - Champion de l'UNESCO
+indice_3 : 
+  - 43 victoires
+indice_4 : 
+  - Championnat du monde WBA
+indice_5 : 
+  - Boxe poids super-coqs
+indice_6 : 
+  - Franco-Iranien
 questions:
  - De 2003 à 2006, quel boxeur français d'origine iranienne a été champion du monde WBA dans la catégorie super-coq ?
 nationalite:
@@ -28,6 +28,7 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Boxeur français titré et connu des amateurs de boxe, mais assez peu rentable pour une culture générale généraliste."
+revue_claude: 2027-01-01
 ---
 ![Image de Mahyar Monshipour]()
 
@@ -35,9 +36,9 @@ culture_g_justification: "Boxeur français titré et connu des amateurs de boxe,
 
 Quel boxeur franco-iranien, détenteur du titre de champion du monde des poids super-coqs de la WBA à partir de [[2003]], est né à [[Téhéran]] ?
 
-Quel sportif a été nommé champion d'Europe 2022 dans la catégorie des super poids coqs par l'Union Européenne de Boxe (EBU) ?
+Quel boxeur a conquis le titre de champion d'Europe EBU des super-coqs le 13 juillet 2002 face au Franco-Turc Tuncay Kaya ?
 
-En [[2005]], lors d'un vote organisé par le journal [[L'Équipe]], quel boxeur a été élu champion de l'année grâce à ses combats acharnés et son style offensif ?
+Quel boxeur a ravi le titre mondial WBA des super-coqs à [[Salim Medjkoune]] le 4 juillet 2003 au [[Futuroscope]] ?
 
 ###### Description
 

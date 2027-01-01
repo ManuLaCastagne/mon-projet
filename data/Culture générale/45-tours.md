@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quel disque vinyle, appelé « single » ou SP en anglais, devient un produit de consommation de masse dans les années 1960 ?
+Quel disque vinyle, lancé par [[RCA]] en 1949 pour les juke-box, tire son nom de sa vitesse de rotation ?

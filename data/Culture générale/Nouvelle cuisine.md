@@ -4,6 +4,7 @@ tags:
   - Années_1970
 date: 1973
 culture_g_score: 77
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

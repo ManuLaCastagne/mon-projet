@@ -22,16 +22,17 @@ indice_6 :
   - médailles en or
 culture_g_score: 59
 culture_g_justification: "Édition olympique connue pour ses anomalies et son marathon légendaire, mais relativement ancienne et moins rentable que les Jeux les plus célèbres."
+revue_claude: 2027-01-01
 ---
 ![Image de Saint-Louis 1904](https://upload.wikimedia.org/wikipedia/commons/2/24/Carte_Marathon_St-Louis-1904_EN.svg)
 
 ###### Questions
 
-Dans quelle ville et lors de quelles [[Jeux Olympiques]] la première médaille d'or a-t-elle été attribuée à un Africain ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] d'été les médailles d'or, d'argent et de bronze sont-elles pour la première fois remises aux trois premiers de chaque épreuve ?
 
-Quel événement sportif international s'est tenu en 1904 et a intégré pour la première fois des matchs de [[Football]] comme sport de démonstration ?
+Quels [[Jeux Olympiques|Jeux olympiques]] d'été, d'abord attribués à [[Chicago]] par le CIO en 1901, ont finalement été organisés en parallèle de l'Exposition universelle commémorant le centenaire de la vente de la Louisiane ?
 
-Lors de quelle édition des [[Jeux Olympiques]] a-t-on assisté à la compétition sportive avec le marathon jugé comme l'un des plus chaotiques de l'histoire, impliquant des événements tels que des coureurs perdus et un participant en voiture ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] d'été les marathoniens [[Len Taunyane]] et [[Jan Mashiani]] sont-ils les premiers Africains noirs à participer aux Jeux ?
 
 ###### Description
 

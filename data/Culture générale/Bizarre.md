@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quel adjectif [[Louis Jouvet]] répète-t-il dans une scène célèbre de « [[Drôle de drame]] » ?
+Quel adjectif [[Louis Jouvet]] et [[Michel Simon]] se renvoient-ils dans la scène culte de « [[Drôle de drame]] » de [[Marcel Carné]] ?

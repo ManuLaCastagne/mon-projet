@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quel meuble à rayonnages, traditionnellement en cèdre, en acajou ou en chêne, sert à ranger les livres ?
+Quel meuble à rayonnages, qui désigne aussi le lieu où l'on conserve des livres, sert à les ranger ?

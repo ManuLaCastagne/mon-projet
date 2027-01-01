@@ -26,16 +26,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Figure importante de l’athlétisme français, utile pour les records, le 1500 mètres et les championnats européens, sans être universelle."
+revue_claude: 2027-01-01
 ---
 ![Image de Michel Jazy](https://upload.wikimedia.org/wikipedia/commons/d/d1/Michel_Jazy_1963.jpg)
 
 ###### Questions
 
-Quel athlète français a battu le record de [[Roger Bannister]] sur le mile en [[1965]] ? 
+Quel athlète français bat le record du monde du mile en 3 min 53 s 6, le 8 juin 1965 au stade de Courtemanche de [[Rennes]] ?
 
-Quel est le nom du coureur français qui a remporté la médaille d'argent aux [[Jeux Olympiques]] de [[Rome 1960]] dans l'épreuve du 1500 mètres ? 
+Quel coureur français remporte la médaille d'argent du 1 500 mètres aux [[Jeux Olympiques|Jeux olympiques]] de [[Rome 1960]] ?
 
-Quel légendaire athlète a décroché le titre européen du 5000 mètres à [[Belgrade]] en [[1962]] ?
+Quel coureur français devient champion d'Europe du 1 500 mètres à [[Belgrade]] en 1962, puis du 5 000 mètres à [[Budapest]] en 1966 ?
 
 ###### Description
 

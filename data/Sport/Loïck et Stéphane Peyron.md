@@ -22,16 +22,13 @@ questions:
  - Totalisant 4 victoires au trophée Jules Verne pour les 2 aînés et 2 traversées de l'Atlantique en planche à voile pour le plus jeune, nous avons également inscrit notre nom au palmarès de la Transat en double et de la Route du Rhum.  Frères prénommés Bruno, Loïck et Stéphane...
 culture_g_score: 43
 culture_g_justification: "Navigateurs français associés à quelques exploits maritimes, mais sujet assez spécialisé et peu fréquent dans les quiz généralistes."
+revue_claude: 2027-01-01
 ---
 ![Image de Loïck et Stéphane Peyron]()
 
 ###### Questions
 
-Quels navigateurs ont remporté la première édition de la [[Course autour du monde en double]] en [[1990]] ?  
-
-Qui a été récompensé avec le prix [[Trophée de l'Aventure Maritime]] en [[1989]] pour leurs exploits dans la navigation ? <!-- score: 4 -->
-
-Quels aventuriers ont réalisé la première traversée de l'[[Atlantique]] en planche à voile en [[1983]] ?
+Quels frères navigateurs reçoivent en 1987, avec leur aîné Bruno, le prix Henri Deutsch de la Meurthe de l'Académie des sports ?
 
 ###### Description
 

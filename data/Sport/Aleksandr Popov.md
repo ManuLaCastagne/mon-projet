@@ -27,16 +27,15 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Nageur sprint russe très titré, régulièrement associé aux Jeux de 1992 et 1996 ainsi qu’à l’histoire de la natation."
+revue_claude: 2027-01-01
 ---
 ![Image de Aleksandr Popov](https://upload.wikimedia.org/wikipedia/commons/f/fb/Russian_swimmer_Aleksandr_Vladimirovich_Popov_in_kremlin_%28central%29.jpg)
 
 ###### Questions
 
-Quel nageur russe a remporté deux médailles d'or consécutives aux [[Jeux olympiques]] de [[Barcelone 1992]] dans les épreuves de 50 mètres et 100 mètres nage libre ?
+Quel nageur russe remporte le 50 m et le 100 m nage libre aux [[Jeux Olympiques|Jeux olympiques]] de [[Barcelone 1992]], puis de nouveau à [[Atlanta 1996]] ?
 
-Quel athlète a été l'un des premiers sportifs à être intronisé au [[Temple international de la renommée de la natation]] en [[2009]] pour ses exploits dans les années 1990 ? <!-- score: 4 -->
-
-Quel nageur a été poignardé lors d'une rixe en [[1996]] mais est revenu pour gagner le titre du 50 mètres nage libre aux [[Championnats du monde de natation de 1998]] ?
+Quel nageur, poignardé à Moscou après les Jeux d'Atlanta, bat [[Pieter van den Hoogenband]] sur 100 m nage libre aux championnats du monde 2003 de Barcelone ?
 
 ###### Description
 

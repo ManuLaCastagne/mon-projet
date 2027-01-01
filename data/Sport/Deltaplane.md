@@ -22,16 +22,15 @@ questions:
  - Quelle aile, utilisée en vol libre, est composée d'une structure métallique servant d'ossature à une voile?
 culture_g_score: 48
 culture_g_justification: "Sport aérien reconnaissable et associé à l'histoire de l'aviation, mais relativement peu fréquent dans les quiz généralistes."
+revue_claude: 2027-01-01
 ---
 ![Image de Deltaplane](https://upload.wikimedia.org/wikipedia/commons/5/5c/Lavezzari_hang_glider.jpg)
 
 ###### Questions
 
-Quel sport aérien, ayant connu une popularité croissante dans les années [[1970]], nécessite l'utilisation d'une aile en forme de V pour voler librement ?
+Quel engin de vol libre est issu de l'aile souple triangulaire conçue à la fin des années 1950 par l'ingénieur [[Francis Rogallo]] pour les capsules spatiales ?
 
-Quel sport a été présenté pour la première fois dans les [[Jeux mondiaux de 1981]], parmi les disciplines aériennes ? <!-- score: 4 -->
-
-Quel sport aérien a inspiré la création du film documentaire "[[Otto Lilienthal]] : L'homme qui volait", en l'honneur d'un des pionniers de l'aviation au [[XIXe siècle]] ?
+Quel engin permet à [[Bill Bennett]] de survoler la [[statue de la Liberté]] le 4 juillet 1969, après un départ tracté à ski ?
 
 ###### Description
 

@@ -27,16 +27,17 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Pionnière française de l’aviation et détentrice de records, utile pour l’histoire des femmes et de l’aéronautique."
+revue_claude: 2027-01-01
 ---
 ![Image de Maryse Bastié](https://upload.wikimedia.org/wikipedia/commons/5/57/Maryse_bastie.jpg)
 
 ###### Questions
 
-En [[1930]], quelle aviatrice française a établi un record en traversant l'Atlantique Sud en solo, devenant la [[première femme]] à accomplir cet exploit ?
+Quelle aviatrice traverse seule l'Atlantique Sud de Dakar à Natal le 30 décembre 1936, un mois après la disparition de [[Jean Mermoz]] ?
 
-Quel pionnier de l'aviation féminine française a battu le record du monde féminin de durée de vol en [[1931]] en restant en l'air pendant plus de 30 heures ?
+Quelle aviatrice reprend en septembre 1930 à [[Léna Bernstein]] le record féminin de durée de vol, avec 37 h 55 ?
 
-Qui a remporté la prestigieuse [[Coupe Hélène Boucher]] en [[1935]] pour ses réalisations exceptionnelles dans l'aviation, renforçant sa réputation dans le monde sportif ?
+Quelle aviatrice s'empare en 1931 du record féminin international de distance, avec 2 976 kilomètres ?
 
 ###### Description
 

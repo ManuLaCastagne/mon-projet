@@ -24,7 +24,7 @@ culture_g_justification: "Discipline olympique reconnaissable et liée à la dan
 questions_tv_archivees:
   - Quel engin, formé d'un corps,  d'un col et d'une tête et utilisé par 2, est le plus ancien de la gymnastique rythmique? (les massues)
   - Engin de gymnastique rythmique formé d'une étroite bande de tissu d'environ 6 m de long. (ruban)
-revue_claude: 2026-12-31
+revue_claude: 2027-01-01
 ---
 ![Image de Gymnastique rythmique](https://upload.wikimedia.org/wikipedia/commons/8/8f/Evgenia_Kanaeva_RUS_Olympiasiegerin.JPG)
 

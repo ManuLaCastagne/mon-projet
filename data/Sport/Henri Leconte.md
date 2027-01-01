@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Joueur français connu pour Roland-Garros 1988, Wimbledon et la Coupe Davis, mais dont la portée reste surtout centrée sur le tennis."
+revue_claude: 2027-01-01
 ---
 ![Image de Henri Leconte](https://upload.wikimedia.org/wikipedia/commons/7/7f/Henri_Leconte_%287490786630%29.jpg)
 
@@ -36,7 +37,7 @@ Quel joueur de tennis français a atteint la finale du tournoi de [[Roland-Garro
 
 Quel sportif a remporté la [[Coupe Davis]] avec la France en [[1991]], mettant fin à 59 années sans victoire pour l'équipe française dans cette compétition?
 
-Quel joueur a été finaliste lors du prestigieux tournoi de [[Wimbledon]] en double messieurs en [[1984]]?
+Quel joueur remporte avec [[Yannick Noah]] le double messieurs de Roland-Garros en 1984, son seul titre du Grand Chelem ?
 
 ###### Description
 

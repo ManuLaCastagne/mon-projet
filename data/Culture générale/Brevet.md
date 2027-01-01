@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quel titre de propriété dit d'invention, conférant à son titulaire une exclusivité temporaire, délivre-t-on au déposant une création?
+Quel titre de propriété industrielle, délivré en France par l'[[INPI]], donne à un inventeur un droit exclusif et temporaire d'exploitation ?

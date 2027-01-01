@@ -22,16 +22,13 @@ questions:
  - Equipement sportif désigné par un mot composé, je suis conseillé lors des mouvements la tête en bas. Ajustable...
 culture_g_score: 24
 culture_g_justification: "Accessoire banal mais rarement traité comme une référence autonome de culture sportive générale."
+revue_claude: 2027-01-01
 ---
 ![Image de Pince-nez](https://upload.wikimedia.org/wikipedia/commons/4/48/Ida_Husted_Harper_photograph_by_Aime_Dupont.jpg)
 
 ###### Questions
 
-Quel accessoire a été popularisé par les nageurs en natation synchronisée pour éviter l'infiltration d'eau dans le nez lors des compétitions, surtout après son apparition aux [[Jeux olympiques d'été de 1984]] ?
-
-Quel objet, souvent utilisé par les athlètes lors de la [[compétition de rugby des Jeux du Commonwealth de 1998]], permet d'améliorer la performance et la concentration en bloquant les distractions olfactives ?
-
-Quel accessoire inhabituel a été critique dans la victoire de l'équipe d'[[Allemagne de l'Est]] lors des championnats de plongée de haut vol en 1978 pour aider à garder l'équilibre pendant les sauts complexes ?
+Quel accessoire, porté par les nageuses de natation artistique, empêche l'eau d'entrer dans le nez pendant les figures la tête en bas ?
 
 ###### Description
 

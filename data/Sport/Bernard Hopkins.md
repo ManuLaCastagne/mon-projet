@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 52
 culture_g_justification: "Champion de boxe doté de records remarquables, mais moins fréquent et moins transversal que les grandes icônes mondiales du sport."
+revue_claude: 2027-01-01
 ---
 ![Image de Bernard Hopkins](https://upload.wikimedia.org/wikipedia/commons/5/5f/Bernard_Hopkins_2010.jpg)
 
@@ -36,7 +37,7 @@ Quel boxeur est devenu le champion du monde le plus âgé de l'histoire à l'âg
 
 Quel boxeur a défendu son titre de champion du monde des poids moyens un record de 20 fois consécutives entre 1995 et 2005 ?
 
-Quel boxeur a obtenu le surnom de "The Executioner" en raison de son style de combat agressif et impitoyable ?
+Quel boxeur de [[Philadelphie]] met fin en 2001 à l'invincibilité de [[Félix Trinidad]], jusque-là invaincu en 40 combats ?
 
 ###### Description
 

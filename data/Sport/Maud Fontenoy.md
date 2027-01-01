@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 51
 culture_g_justification: "Aventurière française associée à plusieurs traversées à la rame, mais ses exploits restent surtout cantonnés aux questions d’aventure."
+revue_claude: 2027-01-01
 ---
 ![Image de Maud Fontenoy](https://upload.wikimedia.org/wikipedia/commons/e/ee/Maud_Fontenoy_2008.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Aventurière française associée à plusieurs travers
 
 Quel marin et aventurière française a traversé l'[[océan Pacifique]] à la rame en 2005 ?
 
-Qui a été la [[première femme]] à avoir réalisé une traversée de l'[[océan Atlantique]] Nord à la rame d'est en ouest en 2003 ?
+Quelle navigatrice, partie de [[Saint-Pierre-et-Miquelon]] en juin 2003, devient la [[première femme]] à traverser l'Atlantique nord à la rame d'ouest en est ?
 
-Quel marin a navigué à contre-courant des vents dominants autour du monde en 2006, devenant la [[première femme]] à accomplir cet exploit en solitaire ?
+Quelle navigatrice revient à [[La Réunion]] en mars 2007 après 151 jours en solitaire à la voile, d'est en ouest contre les vents et courants dominants ?
 
 ###### Description
 

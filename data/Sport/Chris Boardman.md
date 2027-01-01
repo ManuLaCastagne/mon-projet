@@ -7,17 +7,17 @@ tags:
 debut: 1968
 fin: 
 indice_1 : 
-  - Tour de France
-indice_2 : 
-  - Record de l'heure
-indice_3 : 
-  - Médaille d'or olympique
-indice_4 : 
-  - Vélo de contre-la-montre
-indice_5 : 
   - Manchester
-indice_6 : 
+indice_2 : 
   - Maillot jaune
+indice_3 : 
+  - Vélo de contre-la-montre
+indice_4 : 
+  - Tour de France
+indice_5 : 
+  - Médaille d'or olympique
+indice_6 : 
+  - Record de l'heure
 questions:
  - En 1996, quel coureur cycliste britannique, champion olympique de poursuite en 92, bat le record du monde de l'heure?
 nationalite:
@@ -27,16 +27,15 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Cycliste britannique marquant des années 1990, surtout interrogé sur le record de l'heure, la piste et les Jeux de Barcelone."
+revue_claude: 2027-01-01
 ---
 ![Image de Chris Boardman](https://upload.wikimedia.org/wikipedia/commons/a/a5/2018_Tour_de_Yorkshire_-_Chris_Boardman.jpg)
 
 ###### Questions
 
-Quel cycliste britannique a remporté la première médaille d'or de l'épreuve de poursuite individuelle lors des [[Jeux olympiques]] de [[Barcelone 1992]] ?
+Quel cycliste britannique devient champion olympique de poursuite individuelle aux Jeux de [[Barcelone 1992]] ?
 
-Quel athlète a battu le record de l'heure en cyclisme en juillet [[1993]], atteignant une distance de 52,270 kilomètres ?
-
-Quel sportif a été surnommé "[[The Professor]]" en raison de sa minutieuse préparation technologique et scientifique dans le cyclisme au cours des années 1990 ?
+Quel cycliste britannique bat en 2000, de 10 mètres seulement, le record de l'heure d'[[Eddy Merckx]], vieux de 28 ans ?
 
 ###### Description
 

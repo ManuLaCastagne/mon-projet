@@ -1,6 +1,7 @@
 ---
 culture_g_score: 20
 culture_g_justification: "Terme de coiffure et de mode très spécifique, susceptible d'apparaître seulement dans une question lexicale rare."
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

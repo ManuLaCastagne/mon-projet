@@ -1,6 +1,7 @@
 ---
 culture_g_score: 59
 culture_g_justification: "Notion très générale offrant des angles linguistiques, juridiques, philosophiques et scientifiques, mais rarement ciblée comme réponse précise."
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

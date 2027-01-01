@@ -3,8 +3,9 @@ tags:
   - Histoire
   - France
 culture_g_score: 48
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
 
-En décembre, quelle profession juridique [[Jeanne Chauvin]] est-elle la 1re femme à exercer en France?
+Quelle profession [[Jeanne Chauvin]] est-elle, en 1901, la [[première femme]] à exercer en plaidant devant un tribunal français ?

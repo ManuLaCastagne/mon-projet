@@ -25,16 +25,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 47
 culture_g_justification: "Grande championne africaine du 800 mètres, intéressante pour l’athlétisme et le Mozambique, mais peu fréquente dans les quiz généralistes."
+revue_claude: 2027-01-01
 ---
 ![Image de Maria Mutola](https://upload.wikimedia.org/wikipedia/commons/b/bc/Maria_Mutola_Valence_2008_cropped.jpg)
 
 ###### Questions
 
-Dans quel pays est née l'athlète surnommée la "Lourde Dame du Mozambique", spécialiste du 800 mètres et médaillée d'or aux [[Jeux olympiques de Sydney en 2000]] ?
+Quelle athlète remporte le 800 mètres des Jeux de Sydney en 2000, quatre ans après avoir offert au Mozambique sa première médaille olympique ?
 
-Quelle coureuse a reçu le titre d'[[Ambassadeur de bonne volonté de l'[[UNICEF]]]] en 2003 grâce à ses performances sportives et à son engagement humanitaire ?
+Quelle spécialiste du 800 mètres remporte seule en 2003 le jackpot d'un million de dollars de la [[Golden League]] ?
 
-Qui est la première athlète féminine africaine à remporter six titres mondiaux en salle sur 800 mètres, de 1993 à 2006 ?
+Quelle athlète, sept fois championne du monde en salle du 800 mètres, devient en 2011 l'entraîneuse de [[Caster Semenya]] ?
 
 ###### Description
 

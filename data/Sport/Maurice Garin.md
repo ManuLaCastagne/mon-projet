@@ -22,7 +22,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Premier vainqueur du Tour de France en 1903, réponse classique des quiz sur l'histoire du cyclisme."
 creation: cm033
-revue_claude: 2026-12-06
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

@@ -7,17 +7,17 @@ tags:
 debut: 1939
 fin: 
 indice_1 : 
-  - Alain Giletti
-indice_2 : 
   - patinage artistique
-indice_3 : 
+indice_2 : 
   - champion du monde
-indice_4 : 
+indice_3 : 
   - médailles d'or
-indice_5 : 
+indice_4 : 
   - années 1950
-indice_6 : 
+indice_5 : 
   - sport d'hiver
+indice_6 : 
+  - Alain Giletti
 questions:
  - En 1960, à Vancouver, quel patineur est devenu le 1er Français à être sacré champion du monde de patinage artistique?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Ancien champion de patinage artistique très spécialisé et peu fréquent dans les quiz généralistes."
+revue_claude: 2027-01-01
 ---
 ![Image de Alain Giletti](https://upload.wikimedia.org/wikipedia/commons/2/26/Frank_Giletti_2024.jpg)
 
@@ -34,7 +35,7 @@ culture_g_justification: "Ancien champion de patinage artistique très spéciali
 
 Quel athlète français a remporté neuf titres de champion du monde en patinage artistique entre 1955 et 1961 ?
 
-Quel patineur a été le premier à réaliser un triple boucle piqué dans une compétition officielle de patinage artistique aux [[Championnats d'Europe]] de 1958 ?
+Quel patineur, élève de [[Jacqueline Vaudecrane]], a été dix fois champion de France entre 1951 et 1961, un record ?
 
 Quel membre du [[Cercle des Patineurs de Paris]] a été couronné champion du monde de patinage artistique pour la première fois en 1960 ?
 

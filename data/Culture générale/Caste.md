@@ -1,6 +1,7 @@
 ---
 culture_g_score: 80
 culture_g_justification: "Concept majeur de l'hindouisme et des sociétés indiennes, fréquent en religion, histoire, sociologie et géographie."
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

@@ -3,6 +3,7 @@ tags:
   - XXe
   - Années_1990
 date: 1993
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

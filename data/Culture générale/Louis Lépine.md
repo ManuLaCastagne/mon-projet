@@ -9,6 +9,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Administrateur associé à la police parisienne et au concours Lépine, avec plusieurs repères historiques français mais une notoriété modérée."
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

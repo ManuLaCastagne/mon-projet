@@ -26,7 +26,7 @@ indice_5:
 indice_6:
   - « Platoon », Oscar du meilleur film et du meilleur réalisateur
 creation: cm033
-revue_claude: 2026-12-31
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
@@ -41,4 +41,4 @@ Quel réalisateur s'inspire de son père, financier, pour « [[Wall Street]] » 
 
 Oliver Stone, né le 15 septembre 1946 à New York, dans le quartier de Manhattan, est un réalisateur, scénariste et producteur américain ; il a aussi la nationalité française. Après des études à Yale, il s'engage en 1967 comme volontaire dans l'infanterie et combat au Viêt Nam, où il est blessé deux fois ; il en revient décoré de la Purple Heart et de la Bronze Star. Étudiant en cinéma à l'université de New York, il a pour professeur [[Martin Scorsese]].
 
-Scénariste, il obtient l'Oscar du meilleur scénario adapté pour « [[Midnight Express]] » (1978) d'[[Alan Parker]], puis écrit « Conan le Barbare » (1982) de [[John Milius]] et « [[Scarface]] » (1983) pour [[Brian De Palma]]. Réalisateur, il signe en 1986 « Salvador » et « [[Platoon]] », qui remporte quatre Oscars dont ceux du meilleur film et du meilleur réalisateur, puis « Né un 4 juillet » (1989), son deuxième Oscar de la mise en scène, et « Entre ciel et terre », qui complètent sa trilogie sur le Viêt Nam. Il tourne aussi « [[Wall Street]] » (1987), inspiré par son père, avec [[Michael Douglas]] et [[Charlie Sheen]], « The Doors », « [[JFK]] » (1991), « Tueurs nés », « Nixon », « [[Alexandre le Grand|Alexandre]] », « W. : L'Improbable Président », sur [[George W. Bush]], et « Snowden » (2016). Son documentaire sur [[Fidel Castro]], « Comandante », est très controversé, et celui qu'il consacre à Vladimir Poutine est critiqué pour sa complaisance.
+Scénariste, il obtient l'Oscar du meilleur scénario adapté pour « [[Midnight Express]] » (1978) d'[[Alan Parker]], puis écrit « Conan le Barbare » (1982) de [[John Milius]] et « [[Scarface]] » (1983) pour [[Brian De Palma]]. Réalisateur, il signe en 1986 « Salvador » et « [[Platoon]] », qui remporte quatre Oscars dont ceux du meilleur film et du meilleur réalisateur, puis « Né un 4 juillet » (1989), son deuxième Oscar de la mise en scène, et « Entre ciel et terre », qui complètent sa trilogie sur le Viêt Nam. Il tourne aussi « [[Wall Street]] » (1987), inspiré par son père, avec [[Michael Douglas]] et [[Charlie Sheen]], « [[The Doors]] », « [[JFK]] » (1991), « Tueurs nés », « Nixon », « [[Alexandre le Grand|Alexandre]] », « W. : L'Improbable Président », sur [[George W. Bush]], et « Snowden » (2016). Son documentaire sur [[Fidel Castro]], « Comandante », est très controversé, et celui qu'il consacre à Vladimir Poutine est critiqué pour sa complaisance.

@@ -7,29 +7,30 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - RK Celje
+  - Zlatorog Arena
 indice_2 : 
-  - Handball
+  - Ligue des champions
 indice_3 : 
   - Slovénie
 indice_4 : 
-  - Zlatorog Arena
-indice_5 : 
-  - Ligue des champions
-indice_6 : 
   - Club européen
+indice_5 : 
+  - Handball
+indice_6 : 
+  - RK Celje
 culture_g_score: 24
 culture_g_justification: "Club slovène important nationalement et vainqueur européen en 2004, mais très rarement rencontré par un généraliste."
+revue_claude: 2027-01-01
 ---
 ![Image de RK Celje](https://upload.wikimedia.org/wikipedia/commons/8/80/RK_Celje1.png)
 
 ###### Questions
 
-Dans quel club slovène a évolué le célèbre handballeur [[Roman Pungartnik]] entre 1996 et 2002 ?
+Dans quel club slovène de handball [[Roman Pungartnik]] a-t-il joué de 1988 à 2002 ?
 
 Quel club a remporté la [[Ligue des Champions de l'EHF]] de handball masculin en 2004 ?
 
-Quel club présente un impressionnant palmarès avec 24 titres de champion de [[Slovénie]] remportés entre 1992 et 2023 ?
+Quel club, sponsorisé depuis 1989 par la brasserie [[Laško]], est le plus titré du handball slovène avec 26 championnats en 2023 ?
 
 ###### Description
 

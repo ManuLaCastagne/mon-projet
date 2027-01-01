@@ -4,8 +4,9 @@ tags:
   - Années_1950
   - France
 date: 1955
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
 
-En 1955, à quel compositeur français, spécialiste de musique contemporaine, doit-on "[[Le marteau sans maître]]"?
+À quel compositeur français doit-on « [[Le Marteau sans maître]] », créé en 1955 sur des poèmes de [[René Char]] ?

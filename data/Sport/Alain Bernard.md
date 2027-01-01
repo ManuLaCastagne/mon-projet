@@ -7,17 +7,17 @@ tags:
 debut: 1983
 fin: 
 indice_1 : 
-  - Champion olympique
+  - Team Lagardère
 indice_2 : 
   - Records du monde
 indice_3 : 
-  - Nageur français
+  - Champion olympique
 indice_4 : 
-  - Jeux Olympiques de Pékin 2008
+  - Nageur français
 indice_5 : 
-  - 100 mètres nage libre
+  - Jeux Olympiques de Pékin 2008
 indice_6 : 
-  - Team Lagardère
+  - 100 mètres nage libre
 questions:
  - Sportif français né en 1983 à Aubagne, j'ai dû renoncer aux Jeux d'Athènes en 2004 pour des raisons de santé. Nageur ayant obtenu mon 1er titre européen en 2007, en petit bassin, je suis révélé au grand public l'année suivante...
 nationalite:
@@ -27,16 +27,17 @@ metier:
 identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Nageur français associé aux Jeux de Pékin et aux records du sprint, mais à la portée surtout sportive."
+revue_claude: 2027-01-01
 ---
 ![Image de Alain Bernard](https://upload.wikimedia.org/wikipedia/commons/d/d7/Alain_Bernard_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel nageur français a remporté trois médailles lors des [[Jeux olympiques de Pékin]] en [[2008]] ?
+Quel nageur devient à [[Pékin]] en 2008 le premier Français à remporter la finale olympique du 100 mètres nage libre ?
 
-Quel sportif a détenu le record du monde du 100 mètres nage libre en grand bassin en [[2008]] ?
+Quel nageur bat en mars 2008 aux championnats d'Europe d'[[Eindhoven]] le record du monde du 100 mètres nage libre, en 47 s 50 ?
 
-Quel nageur a obtenu une médaille d'or à l'épreuve du relais 4x100 mètres nage libre aux [[Jeux olympiques de Londres]] en [[2012]] ?
+Quel nageur, aligné uniquement dans les séries, reçoit l'or du relais 4 × 100 mètres nage libre aux Jeux de Londres en 2012 ?
 
 ###### Description
 

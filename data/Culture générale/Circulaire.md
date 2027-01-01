@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quelle note administrative consiste en des instructions de service  écrites, destinées à communiquer une information aux agents?
+Quelle note administrative adresse par écrit des instructions de service aux agents d'une administration ?

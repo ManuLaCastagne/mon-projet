@@ -7,15 +7,15 @@ tags:
 debut: 1987
 fin: 
 indice_1 : 
-  - Brésil
+  - Praia do Norte
 indice_2 : 
-  - Surf de grosses vagues
+  - Billabong XXL
 indice_3 : 
   - Guinness World Records
 indice_4 : 
-  - Praia do Norte
+  - Brésil
 indice_5 : 
-  - Billabong XXL
+  - Surf de grosses vagues
 indice_6 : 
   - Nazaré
 nationalite:
@@ -23,16 +23,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Surfeuse connue pour ses records à Nazaré et un accident spectaculaire, mais sujet peu présent hors des quiz de sports extrêmes."
+revue_claude: 2027-01-01
 ---
 ![Image de Maya Gabeira](https://upload.wikimedia.org/wikipedia/commons/1/13/Maya_Gabeira_%2814065821984%29_%28cropped%29.jpg)
 
 ###### Questions
 
-Quelle surfeuse a battu le record du monde de la plus grande vague jamais surfée par une femme en 2020 à [[Nazaré]], [[Portugal]] ?
+Quelle surfeuse brésilienne a battu en 2020 à [[Nazaré]] le record de la plus grande vague surfée par une femme ?
 
-Quelle athlète a reçu en 2018 un [[ESPY Award]] pour sa performance remarquable dans le surf ?
+Quelle surfeuse brésilienne de grosses vagues a remporté cinq fois le Billabong XXL Award de la meilleure surfeuse entre 2007 et 2012 ?
 
-Qui a survécu à un grave accident en 2013 lors de la compétition de gros surf à [[Nazaré]] et a continué à établir des records dans le monde du surf ?
+Le 28 octobre 2013 à [[Nazaré]], quelle surfeuse brésilienne a été sauvée de la noyade par [[Carlos Burle]] ?
 
 ###### Description
 

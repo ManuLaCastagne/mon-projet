@@ -7,17 +7,17 @@ tags:
 debut: 1946
 fin: 2005
 indice_1 : 
-  - Jeux olympiques de 1968
-indice_2 : 
-  - Médaille d'or
-indice_3 : 
-  - 400 mètres
-indice_4 : 
-  - Athlétisme
-indice_5 : 
-  - Record du monde
-indice_6 : 
   - Grenoble
+indice_2 : 
+  - Record du monde
+indice_3 : 
+  - Athlétisme
+indice_4 : 
+  - Médaille d'or
+indice_5 : 
+  - 400 mètres
+indice_6 : 
+  - Jeux olympiques de 1968
 questions:
  - Quelle atthlète française a remporté la médaille d'or à Cinéma/Mexico en 1968 lors du 400 m ?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Championne olympique française de 1968, surtout retenue pour sa victoire surprise et son duel mémorable sur 400 mètres."
+revue_claude: 2027-01-01
 ---
 ![Image de Colette Besson](https://upload.wikimedia.org/wikipedia/commons/7/7f/Colette_Besson_1968.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Championne olympique française de 1968, surtout reten
 
 Quel sportif français a remporté la médaille d'or au [[400 mètres]] lors des [[Jeux olympiques de Mexico]] en [[1968]] ?
 
-Quelle athlète française a surpris le monde en remportant une course olympique avec un sprint final incroyable dans les [[années 1960]] ?
+Quelle athlète française devient championne olympique du 400 m à [[Mexico]] en 1968 en battant sur le fil la favorite [[Lillian Board]] ?
 
-Qui est devenue championne olympique en réalisant un temps record de 52,03 secondes au [[400 mètres]] pendant les [[Jeux olympiques d'été de 1968]] ?
+Quelle Française, battue sur photo-finish par [[Nicole Duclos]] aux championnats d'Europe 1969 d'Athènes, y court le 400 m dans le même temps record du monde ?
 
 ###### Description
 

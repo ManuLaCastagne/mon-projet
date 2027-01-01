@@ -22,6 +22,7 @@ questions:
  - Entre 2001 et 2007, quel navigateur français a remporté à 3 reprises la Transat Jacques-Vabre...
 culture_g_score: 40
 culture_g_justification: "Navigateur français reconnu dans la voile, mais dont les exploits restent relativement spécialisés dans les quiz."
+revue_claude: 2027-01-01
 ---
 ![Image de Frank Cammas](https://upload.wikimedia.org/wikipedia/commons/2/24/Contributions_to_the_anatomy_of_anthropoid_apes_%28IA_b28141386%29.pdf)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Navigateur français reconnu dans la voile, mais dont 
 
 Quel navigateur français a remporté la [[Route du Rhum]] en [[2010]] dans la catégorie [[Ultime]] ? <!-- score: 3 -->
 
-Qui est devenu le premier skipper à réussir le tour du monde en équipage sans escale lors de la [[Volvo Ocean Race]] en [[2012]] ?
+Quel skipper français a remporté la [[Volvo Ocean Race]] 2011-2012 à bord du monocoque Groupama 4 ?
 
-Quel marin a établi un nouveau record de la traversée de l'[[Atlantique Nord]] à la voile en [[2017]] ?
+Quel skipper a battu en mars 2010 le record du [[Trophée Jules-Verne]] en 48 jours, 7 heures et 44 minutes, à bord de Groupama 3 ?
 
 ###### Description
 

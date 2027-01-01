@@ -25,16 +25,17 @@ pays:
 identite: a_verifier
 culture_g_score: 20
 culture_g_justification: "Épreuve de marche historique mais très confidentielle, susceptible d’apparaître seulement dans des quiz sportifs spécialisés."
+revue_claude: 2027-01-01
 ---
 ![Image de Paris-Colmar](https://upload.wikimedia.org/wikipedia/commons/e/eb/Rue_Colmar_-_Paris_XIX_%28FR75%29_-_2021-07-25_-_2.jpg)
 
 ###### Questions
 
-Quelle compétition mythique de marche athlétique relie chaque année la capitale française à une ville d'Alsace depuis [[1926]] ?
+Quelle épreuve de marche athlétique, créée en 1926 par [[Émile Anthoine]] entre la capitale et Strasbourg, a pris en 1981 le nom de sa nouvelle ville d'arrivée ?
 
-Quel événement sportif, appelé autrefois la [[Marche de Strasbourgeoise]], a été réintroduit en [[1981]] après avoir été suspendu pendant quelques années ?
+Dans quelle épreuve de marche de fond le Polonais Adam Urbanowski compte-t-il dix victoires et le Français [[Roger Quemener]] sept ?
 
-Quel ultra-marathon de marche, considéré parmi les plus difficiles au monde, suit un itinéraire qui a été modifié à plusieurs reprises depuis ses débuts officiels, ceux-ci datant de [[1926]] ?
+Quelle épreuve de marche de fond a créé en 1988 une course féminine dont [[Édith Couhé]] a remporté les cinq premières éditions ?
 
 ###### Description
 

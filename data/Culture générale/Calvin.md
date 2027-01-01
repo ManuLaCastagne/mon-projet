@@ -6,8 +6,9 @@ tags:
   - Années_1920
   - Latin
 date: 1923
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
 
-Et puis quel prénom anglais dérivé du latin signifiant chauve a été porté par le président des Etats-Unis, vous l'avez passé très vite, de 1923 à 1929 nommé Coolidge?
+Quel prénom, issu du latin signifiant « chauve », portait Coolidge, [[Président des États-Unis|président des États-Unis]] de 1923 à 1929 ?

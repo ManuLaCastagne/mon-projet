@@ -28,7 +28,7 @@ indice_6:
 culture_g_score: 60
 culture_g_justification: "Acteur devenu une vedette mondiale grâce à Game of Thrones, The Mandalorian et The Last of Us, très présent dans la culture populaire récente mais sans recul historique."
 creation: cm033
-revue_claude: 2026-12-31
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

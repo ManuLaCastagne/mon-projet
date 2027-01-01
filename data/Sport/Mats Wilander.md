@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Champion suédois classique du tennis, utile pour Roland-Garros, 1988 et les surfaces, mais moins incontournable que les légendes absolues."
+revue_claude: 2027-01-01
 ---
 ![Image de Mats Wilander](https://upload.wikimedia.org/wikipedia/commons/7/7f/Mats_Wilander_%282023_US_Open%29_01_%28cropped%29.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Champion suédois classique du tennis, utile pour Rola
 
 Quel joueur de tennis suédois a remporté [[Roland-Garros]] en 1982 à l'âge de 17 ans ? <!-- score: 4 -->
 
-Quel tennisman a remporté trois titres du Grand Chelem en une seule année en 1988, une performance qu'il a réalisée avant même d'avoir 25 ans ? 
+Quel joueur remporte en 1988 l'[[Open d'Australie]], [[Roland-Garros]] et l'[[US Open]], terminant l'année numéro un mondial ?
 
-Qui a été classé numéro un mondial en [[ATP]] en 1988 tout en remportant le [[Masters de tennis]] en fin d'année ?
+Quel joueur suédois remporte la [[Coupe Davis]] avec son pays en 1984, 1985 et 1987 ?
 
 ###### Description
 

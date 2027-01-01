@@ -22,16 +22,17 @@ questions:
  - En cyclisme, lors d'une étape de montagne, quel mot italien désigne le petit groupe de coureurs...
 culture_g_score: 40
 culture_g_justification: "Terme classique du cyclisme de montagne, utile dans quelques questions de vocabulaire du Tour mais peu transversal hors de ce contexte."
+revue_claude: 2027-01-01
 ---
 ![Image de Gruppetto](https://upload.wikimedia.org/wikipedia/commons/8/89/Ornament_music.png)
 
 ###### Questions
 
-Comment appelle-t-on le groupe de cyclistes formé à l'arrière du peloton lors des étapes de montagne du [[Tour de France]] pour éviter de finir hors-délai, une pratique courante depuis les années [[1950]] ?
+Comment appelle-t-on le groupe de coureurs lâchés en montagne qui gravit les cols à un rythme modéré pour rejoindre l'arrivée avant les délais d'élimination ?
 
-Quel terme désigne le groupe de coureurs cyclistes, souvent des sprinteurs, qui s'organisent pour finir ensemble les étapes difficiles de montagne dans les courses professionnelles comme le [[Giro d'Italia]] ? <!-- score: 4 -->
+Quel mot italien signifiant « petit groupe », popularisé par [[Eros Poli]], a remplacé dans le jargon des coureurs le terme d'« autobus » ?
 
-Pendant l'édition [[2019]] de la [[Vuelta a España]], quel terme a été utilisé pour décrire le groupe de coureurs se regroupant pour terminer les étapes dans les délais imposés par les organisateurs de la course ?
+Lors de la 18e étape du [[Tour de France 2011]], 88 coureurs arrivés hors délais ont été repêchés : comment appelle-t-on le groupe attardé qu'ils formaient ?
 
 ###### Description
 

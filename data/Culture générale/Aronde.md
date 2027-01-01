@@ -5,6 +5,7 @@ tags:
   - France
 date: 1951
 culture_g_score: 31
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

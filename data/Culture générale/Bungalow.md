@@ -2,4 +2,4 @@
 
 ###### Questions
 
-Quelle construction légère servant de résidence de vacances dans un ensemble hôtelier, doit son nom à un mot hindi signifiant du Bengale?
+Quelle habitation de plain-pied, utilisée en France pour les vacances en camping, doit son nom à un mot gujarati passé par le hindi ?

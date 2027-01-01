@@ -1,3 +1,3 @@
 ###### Questions
 
-Quelle mot [[mnémotechnique]] contient les huit pays frontaliers de la France ?
+Quel mot mnémotechnique réunit, par leurs initiales, les huit pays frontaliers de la France métropolitaine ?

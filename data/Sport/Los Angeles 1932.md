@@ -22,16 +22,17 @@ indice_6 :
   - innovations technologiques et infrastructurelles
 culture_g_score: 60
 culture_g_justification: "Édition olympique marquée par la Grande Dépression et plusieurs innovations, mais moins incontournable que d’autres Jeux."
+revue_claude: 2027-01-01
 ---
 ![Image de Los Angeles 1932](https://upload.wikimedia.org/wikipedia/commons/6/6b/The_Mummy_1932_film_poster.jpg)
 
 ###### Questions
 
-Dans quelle ville et année ont eu lieu les premiers [[Jeux olympiques]] où des médailles ont été décernées dans les sports de [[canoë-kayak]] ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] d'été la remise des médailles sur un podium, avec lever des drapeaux et hymnes nationaux, est-elle introduite ?
 
-En quelle année et dans quelle ville les [[Jeux olympiques]] ont-ils pour la première fois, en période de crise économique mondiale, adopté une [[Flamme olympique]] qui reste allumée tout au long des jeux ? <!-- score: 3 -->
+Quels [[Jeux Olympiques|Jeux olympiques]] d'été, organisés en pleine [[Grande Dépression]], logent les athlètes masculins dans un village olympique de maisons préfabriquées ?
 
-Où et quand ont eu lieu les [[Jeux olympiques]] où les athlètes devaient payer leur propre transport pour participer en raison de la [[Grande Dépression]] ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] d'été le chronométrage au centième de seconde est-il officiellement utilisé ?
 
 ###### Description
 

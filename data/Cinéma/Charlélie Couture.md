@@ -30,7 +30,7 @@ indice_6:
 culture_g_score: 50
 culture_g_justification: "Chanteur d'un grand tube des années 1980 et voix des chansons françaises de Toy Story, aussi peintre ; notoriété réelle mais surtout francophone."
 creation: cm033
-revue_claude: 2026-12-31
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

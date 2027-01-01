@@ -7,21 +7,22 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Diego Maradona
+  - Rouge et Blanc
 indice_2 : 
-  - La Paternal
+  - 1984 Champion d'Argentine
 indice_3 : 
   - La Bombonera
 indice_4 : 
   - Club Atlético
 indice_5 : 
-  - Rouge et Blanc
+  - La Paternal
 indice_6 : 
-  - 1984 Champion d'Argentine
+  - Diego Maradona
 questions:
  - En 1976, avec quel club de la capitale Argentine fait-il ses débuts professionnels 10 jours avant son 16e anniversaire ?
 culture_g_score: 60
 culture_g_justification: "Club argentin connu pour avoir formé Maradona et Riquelme, ce qui lui donne plusieurs entrées dans les questions de football."
+revue_claude: 2027-01-01
 ---
 ![Image de Argentinos Juniors](https://upload.wikimedia.org/wikipedia/commons/b/bc/Fernando-Batista-Argentinos-Juniors.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Club argentin connu pour avoir formé Maradona et Riqu
 
 Quel club de football argentin a été le premier club professionnel de [[Diego Maradona]] en 1976 ?
 
-Dans quel club [[Lionel Messi]] a-t-il marqué son tout premier but lors d'un match avec le [[FC Barcelone]] en 2005 lors d'une rencontre amicale ?
+Quel club de [[Buenos Aires]] joue dans le stade Diego-Armando-Maradona, inauguré en 2003 dans le quartier de [[La Paternal]] ?
 
-[[Juan Román Riquelme]], célèbre joueur argentin, a commencé sa carrière professionnelle avec quel club de [[Buenos Aires]] en 1996 ?
+Quel club argentin remporte la [[Copa Libertadores]] en 1985, un an après son premier titre de champion d'Argentine ?
 
 ###### Description
 

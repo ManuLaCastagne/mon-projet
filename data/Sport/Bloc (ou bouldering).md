@@ -22,6 +22,7 @@ questions:
  - Avec la vitesse et la difficulté, quelle est la 3e épreuve d'escalade sportive à avoir été récemment inscrite au programme des JO?
 culture_g_score: 60
 culture_g_justification: "Discipline d'escalade désormais olympique et populaire, offrant des angles sur les règles, l'équipement et son évolution."
+revue_claude: 2027-01-01
 ---
 ![Image de Bloc (ou bouldering)](https://upload.wikimedia.org/wikipedia/commons/2/20/Boundary_Creek%2C_Canterbury%2C_New_Zealand.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Discipline d'escalade désormais olympique et populair
 
 Quel type d'escalade se pratique sans corde ni harnais sur des rochers de faible hauteur, souvent avec l'aide d'un crash pad pour amortir les chutes ?
 
-Quel est le sport qui a été inclus pour la première fois aux [[Jeux Olympiques]] de [[Tokyo 2020]], impliquant des épreuves de difficulté, de vitesse, et de type "bloc" ?
+Aux [[Jeux Olympiques|Jeux olympiques]] de [[Tokyo 2020]], quelle discipline de l'escalade forme le combiné avec la vitesse et la difficulté ?
 
-Quel terme désigne à la fois les petites structures d'escalade intérieure permettant de s'entraîner et le style d'escalade associé, qui a connu une popularité croissante depuis les années [[1990]] grâce à [[John Gill]] ?
+Quelle discipline de l'escalade l'Américain [[John Gill]], ancien gymnaste, transforme-t-il dans les années 1960 en y introduisant la magnésie ?
 
 ###### Description
 

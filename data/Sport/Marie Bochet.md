@@ -25,16 +25,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Championne française majeure du ski paralympique, mais sujet relativement spécialisé et peu transversal hors du handisport."
+revue_claude: 2027-01-01
 ---
 ![Image de Marie Bochet](https://upload.wikimedia.org/wikipedia/commons/3/38/IPC_Alpine_2013_SuperG_awards_3_%28cropped02%29.JPG)
 
 ###### Questions
 
-Quel est le nom de l'athlète française qui a remporté quatre médailles d'or aux Jeux Paralympiques d'hiver de [[2018]] à [[PyeongChang]] ?  
+Quelle skieuse handisport française décroche quatre titres aux Jeux de [[Sotchi]] en 2014, dont la descente et le super G ?
   
-Quelle skieuse française a été désignée porte-drapeau de la délégation française aux Jeux Paralympiques de [[2014]] à [[Sotchi]] ?  
+Quelle skieuse est porte-drapeau de la délégation française aux Jeux paralympiques de Pyeongchang en 2018 ?
   
-Qui est la championne de ski alpin handisport française ayant réalisé un exploit en remportant ses épreuves dans cinq disciplines différentes lors des Championnats du Monde de [[2013]] à [[La Molina]] ?
+Quelle skieuse handisport réalise le « grand chelem » aux championnats du monde 2013 en remportant les cinq épreuves individuelles ?
 
 ###### Description
 

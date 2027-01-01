@@ -1,8 +1,9 @@
 ---
 tags:
   - Italie
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
 
-Quelle chaussure, dont le nom est issu de l'italien, a été mis à la mode par les actrices [[Brigitte Bardot]] et Audrey Hepburn?
+Quelle chaussure plate [[Brigitte Bardot]] a-t-elle popularisée en 1956 dans « [[Et Dieu… créa la femme]] » ?

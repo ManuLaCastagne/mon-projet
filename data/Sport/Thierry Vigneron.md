@@ -27,16 +27,17 @@ metier:
 identite: a_verifier
 culture_g_score: 44
 culture_g_justification: "Perchiste français important dans l’histoire de son épreuve, mais principalement connu des amateurs d’athlétisme."
+revue_claude: 2027-01-01
 ---
 ![Image de Thierry Vigneron](https://upload.wikimedia.org/wikipedia/commons/9/9e/Thierry_Vigneron_Capitale_Perche_2012.png)
 
 ###### Questions
 
-Quel athlète français a battu le record mondial de saut à la perche avec une barre à 5,80 mètres en [[1980]] ? 
+Quel perchiste reprend le record du monde le 20 juin 1981 à Mâcon, avec 5,80 m, lors d'un match France-URSS ?
 
 En [[1984]], quel perchiste a brièvement détenu le record du monde avec un saut à 5,91 mètres avant que [[Sergueï Bubka]] ne le surpasse dans le même événement ?
 
-Qui a été médaillé de bronze aux [[Jeux olympiques de Los Angeles]] en [[1984]] dans l'épreuve de saut à la perche ?
+Quel perchiste français partage la médaille de bronze des Jeux de Los Angeles en 1984 avec l'Américain [[Earl Bell]] ?
 
 ###### Description
 

@@ -7,17 +7,17 @@ tags:
 debut: 1925
 fin: 1983
 indice_1 : 
-  - Tour de France
-indice_2 : 
   - Bretagne
+indice_2 : 
+  - Équipe de France
 indice_3 : 
-  - Cyclisme
-indice_4 : 
   - 1925-1983
+indice_4 : 
+  - Cyclisme
 indice_5 : 
   - Triple victoire
 indice_6 : 
-  - Équipe de France
+  - Tour de France
 questions:
  - De 1953 à 1955, quel cycliste français a remporté 3 fois de suite le Tour de France ?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Grand champion français du Tour de France, utile pour des questions de cyclisme et d’histoire du sport, sans être universellement connu."
+revue_claude: 2027-01-01
 ---
 ![Image de Louison Bobet](https://upload.wikimedia.org/wikipedia/commons/a/a0/Louison_Bobet_%281951%29.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Grand champion français du Tour de France, utile pour
 
 Quel coureur cycliste français a remporté le [[Tour de France]] trois années consécutives, de [[1953]] à [[1955]] ?
 
-Quel sportif est devenu le premier à être sacré champion du monde de cyclisme sur route et également triple vainqueur du [[Tour de France]] ?
+Quel coureur français remporte en 1954 le championnat du monde sur route, l'année de sa deuxième victoire dans le [[Tour de France]] ?
 
-Quel champion français a donné son nom à un prestigieux trophée décerné depuis [[1956]] pour honorer le meilleur cycliste français de l'année ?
+Quel ancien champion cycliste ouvre en 1964 à [[Quiberon]] le premier institut moderne de thalassothérapie en France ?
 
 ###### Description
 

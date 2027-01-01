@@ -27,16 +27,17 @@ metier:
 identite: a_verifier
 culture_g_score: 57
 culture_g_justification: "Nageur français champion du monde et d'Europe, utile dans les quiz sportifs francophones mais limité à la natation."
+revue_claude: 2027-01-01
 ---
 ![Image de Camille Lacourt](https://upload.wikimedia.org/wikipedia/commons/7/71/Camille_Lacourt.jpg)
 
 ###### Questions
 
-Quel nageur français a remporté cinq médailles d'or aux championnats d'Europe de natation entre [[2010]] et [[2016]] ?
+Quel dossiste devient champion d'Europe du 100 mètres dos à [[Budapest]] en 2010 en battant le record d'Europe ?
 
-Qui a été élu champion du monde du 100 mètres dos lors des championnats du monde de natation [[2011]] à [[Shanghai]] ?
+Quel nageur est sacré champion du monde du 100 mètres dos à [[Shanghai]] en 2011, ex aequo avec son compatriote [[Jérémy Stravius]] ?
 
-Quel athlète français s'est illustré en remportant une médaille d'or lors des championnats du monde de natation [[2017]] à [[Budapest]] malgré avoir annoncé sa future retraite cette même année ?
+Quel nageur met fin à sa carrière le 30 juillet 2017 sur un troisième titre mondial consécutif du 50 mètres dos ?
 
 ###### Description
 
