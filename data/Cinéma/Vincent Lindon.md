@@ -24,7 +24,7 @@ indice_6:
 culture_g_score: 60
 culture_g_justification: "Acteur français de premier plan, primé à Cannes, aux César et à Venise et président du jury cannois, très présent dans le cinéma d'auteur et populaire."
 creation: cm033
-revue_claude: 2026-12-31
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

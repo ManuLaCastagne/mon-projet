@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Internationale française importante du football féminin, associée à l’équipe de France, à Lyon et à la Coupe du monde 2015."
+revue_claude: 2027-01-01
 ---
 ![Image de Amandine Henry](https://upload.wikimedia.org/wikipedia/commons/f/f2/2019-05-17_Fu%C3%9Fball%2C_Frauen%2C_UEFA_Women%27s_Champions_League%2C_Olympique_Lyonnais_-_FC_Barcelona_StP_0709_LR10_by_Stepro_%28cropped%29.jpg)
 
@@ -32,9 +33,9 @@ culture_g_justification: "Internationale française importante du football fémi
 
 Quelle joueuse a remporté le Ballon d'argent en 2015 lors de la [[Coupe du Monde Féminine de la FIFA]] ?
 
-Qui a été nommée capitaine de l'équipe de [[France]] féminine de football en juillet 2017 par [[Corinne Diacre]] ?
+Quelle milieu de terrain devient capitaine des Bleues en 2017, peu après l'arrivée de [[Corinne Diacre]] à la tête de la sélection ?
 
-Quel joueur français a remporté la [[Ligue des Champions Féminine de l'UEFA]] en 2011 avec l'[[Olympique Lyonnais]] ?
+Quelle joueuse remporte avec l'[[Olympique lyonnais]] la finale de la Ligue des champions 2011 contre [[Potsdam]], au Craven Cottage de Londres ?
 
 ###### Description
 

@@ -7,31 +7,32 @@ tags:
 debut: 1975
 fin: 
 indice_1 : 
-  - Paris
+  - Clairefontaine
 indice_2 : 
   - Formation des athlètes
 indice_3 : 
-  - Institut national
-indice_4 : 
   - Sport de haut niveau
-indice_5 : 
-  - Clairefontaine
-indice_6 : 
+indice_4 : 
   - Préparation olympique
+indice_5 : 
+  - Paris
+indice_6 : 
+  - Institut national
 questions:
  - Quel établissement, installé au coeur du bois de Vincennes...
 culture_g_score: 60
 culture_g_justification: "Institution importante du sport français, l’INSEP apparaît dans les quiz sportifs mais reste peu transversal hors de cet univers."
+revue_claude: 2027-01-01
 ---
 ![Image de INSEP](https://upload.wikimedia.org/wikipedia/commons/b/b3/INSEP-nouveau-logo-2018.jpg)
 
 ###### Questions
 
-Quel est le centre qui a été inauguré en [[1975]] pour offrir un accompagnement de haut niveau aux sportifs français ?
+Quel établissement public est créé par la loi Mazeaud du 29 octobre 1975, par la fusion de l'ENSEP et de l'Institut national des sports ?
 
-Quelle institution est située dans le [[bois de Vincennes]] et s'est fait connaître pour la formation de nombreux champions olympiques français ?
+Quel établissement du sport de haut niveau occupe un site de 28 hectares dans le [[bois de Vincennes]], dans le 12e arrondissement de Paris ?
 
-Quel établissement a vu s'entraîner le triple champion olympique français [[Teddy Riner]] ?
+Dans quel établissement parisien se sont formés les judokas [[Teddy Riner]] et [[Clarisse Agbegnenou]] ?
 
 ###### Description
 

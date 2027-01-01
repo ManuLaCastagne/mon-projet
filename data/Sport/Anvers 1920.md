@@ -9,29 +9,30 @@ date:
   - 1920/08/14
 annee: 1920
 indice_1 : 
-  - Jeux olympiques
-indice_2 : 
-  - première apparition de la Belgique comme pays hôte
-indice_3 : 
   - introduction du serment olympique
-indice_4 : 
+indice_2 : 
   - retour des cinq anneaux olympiques
-indice_5 : 
-  - compétitions d’athlétisme
-indice_6 : 
+indice_3 : 
   - présence de plusieurs nations après la Première Guerre mondiale
+indice_4 : 
+  - compétitions d’athlétisme
+indice_5 : 
+  - Jeux olympiques
+indice_6 : 
+  - première apparition de la Belgique comme pays hôte
 culture_g_score: 63
 culture_g_justification: "Jeux d’Anvers importants dans l’histoire de l’olympisme, avec le drapeau, le serment et le contexte de l’après-guerre."
+revue_claude: 2027-01-01
 ---
 ![Image de Anvers 1920](https://upload.wikimedia.org/wikipedia/commons/8/82/Spain_national_football_team_in_the_1920_Summer_Olympics_in_Antwerp.jpg)
 
 ###### Questions
 
-Dans quelle ville se sont déroulés les premiers [[Jeux Olympiques]] après la [[Première Guerre mondiale]], en 1920 ?
+Quels [[Jeux Olympiques|Jeux olympiques]] d'été sont les premiers organisés après la [[Première Guerre mondiale]] ?
 
-Quelle édition des [[Jeux Olympiques d'été]] a vu pour la première fois le drapeau olympique flotter ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] d'été le drapeau aux cinq anneaux est-il hissé pour la première fois dans un stade olympique ?
 
-Dans quelle ville les athlètes féminines ont-elles participé pour la première fois en 1920 dans des épreuves comme le tir à l'arc ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] d'été le Belge [[Victor Boin]] prête-t-il le premier serment olympique des athlètes ?
 
 ###### Description
 

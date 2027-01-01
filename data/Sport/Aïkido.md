@@ -7,31 +7,32 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Morihei Ueshiba
-indice_2 : 
-  - Harmonisation
-indice_3 : 
   - Bokken
-indice_4 : 
-  - Dojo
-indice_5 : 
-  - Ki
-indice_6 : 
+indice_2 : 
   - Hakama
+indice_3 : 
+  - Dojo
+indice_4 : 
+  - Ki
+indice_5 : 
+  - Harmonisation
+indice_6 : 
+  - Morihei Ueshiba
 questions:
  - Quel est cet art martial japonais développé dans les années 30 et  basé sur des mouvements de défense ?
 culture_g_score: 60
 culture_g_justification: "Art martial japonais connu et associé à une philosophie distinctive, mais moins fréquent et moins compétitif que le judo ou le karaté."
+revue_claude: 2027-01-01
 ---
 ![Image de Aïkido](https://upload.wikimedia.org/wikipedia/commons/e/e3/Shihonage.jpg)
 
 ###### Questions
 
-Dans quel art martial d'origine japonaise, fondé par [[Morihei Ueshiba]] en 1942, se concentre-t-on sur l'utilisation de l'énergie de l'adversaire pour le maîtriser ? 
+Quel art martial créé par [[Morihei Ueshiba]] reçoit son nom définitif en 1942 de la Dai Nippon Butoku Kai ?
 
-Quel art martial, dont le fondateur s'est inspiré des philosophies du [[Shinto]] et du [[Zen]], encourage la non-violence et l'harmonie, rendant l'entraînement universellement accessible à tout âge ?
+Quel art martial japonais est, en 1948, le premier que l'occupant américain autorise à rouvrir ses dojos ?
 
-Dans quel sport, souvent confondu avec le [[judo]] et le karaté, enseigne-t-on des pratiques de défense précises et pacifiques sans emploi d'armes ?
+Dans quel art martial japonais pratique-t-on les kumijo, enchaînements au bâton jo, et les kumitachi, au sabre de bois ?
 
 ###### Description
 

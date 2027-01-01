@@ -7,17 +7,17 @@ tags:
 debut: 1984
 fin: 
 indice_1 : 
-  - Wimbledon 2013
-indice_2 : 
-  - France
-indice_3 : 
-  - Tennis
-indice_4 : 
-  - Retrait 2013
-indice_5 : 
   - Droitière
-indice_6 : 
+indice_2 : 
+  - Retrait 2013
+indice_3 : 
   - Simple dames
+indice_4 : 
+  - Tennis
+indice_5 : 
+  - France
+indice_6 : 
+  - Wimbledon 2013
 questions:
  - En 2013, quelle joueuse de tennis remporte le tournoi de Wimbledon?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 64
 culture_g_justification: "Joueuse française connue grâce à Wimbledon 2013 et à sa retraite précoce, mais son importance reste principalement tennistique."
+revue_claude: 2027-01-01
 ---
 ![Image de Marion Bartoli](https://upload.wikimedia.org/wikipedia/commons/1/18/Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Marion_Bartoli.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Joueuse française connue grâce à Wimbledon 2013 et 
 
 Quel est le nom de la joueuse de tennis française qui a remporté le tournoi de [[Wimbledon]] en [[2013]] sans perdre un seul set?
 
-Quelle sportive a remporté le titre en simple féminin du tournoi de [[Wimbledon]] après avoir été finaliste en [[2007]]?
+Quelle joueuse française, qui élimine [[Justine Henin]] en demi-finale, perd la finale de Wimbledon 2007 contre [[Venus Williams]] ?
 
-Quel est le nom de la joueuse de tennis qui a annoncé sa retraite en [[2013]] à l'âge de 28 ans, quelques semaines après sa victoire à [[Wimbledon]]?
+Quelle joueuse française annonce sa retraite à 28 ans, en août 2013, après une défaite contre [[Simona Halep]] à Cincinnati ?
 
 ###### Description
 

@@ -7,17 +7,17 @@ tags:
 debut: 1972
 fin: 
 indice_1 : 
-  - Champion du monde des poids lourds-légers
-indice_2 : 
-  - Boxeur français
-indice_3 : 
-  - Fulgence Ouedraogo
-indice_4 : 
-  - WBA
-indice_5 : 
   - Silverdome
-indice_6 : 
+indice_2 : 
   - Rumble in the Jungle
+indice_3 : 
+  - WBA
+indice_4 : 
+  - Fulgence Ouedraogo
+indice_5 : 
+  - Boxeur français
+indice_6 : 
+  - Champion du monde des poids lourds-légers
 questions:
  - En 2007, quel boxeur, né à Pointe-à-Pitre en 1972, réunifie une nouvelle fois les titres de champion du monde des lourds-légers WBA et WBC?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Champion du monde français des lourds-légers, Mormeck est une référence de boxe identifiable mais d’audience limitée."
+revue_claude: 2027-01-01
 ---
 ![Image de Jean-Marc Mormeck](https://upload.wikimedia.org/wikipedia/commons/8/87/Mormeckhead.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Champion du monde français des lourds-légers, Mormec
 
 Quel boxeur français a conquis le titre de champion du monde des lourds-légers WBA en [[2002]] après avoir battu [[Virgil Hill]] aux États-Unis ?
 
-Qui est devenu le premier Français à détenir trois ceintures de champion du monde des lourds-légers simultanément en [[2005]] après sa victoire contre [[Wayne Braithwaite]] ?
+Quel boxeur français réunifie les ceintures WBA et WBC des lourds-légers en 2005, en battant [[Wayne Braithwaite]] à Worcester ?
 
-Quel boxeur a participé à un combat pour le titre mondial des poids lourds face à [[Wladimir Klitschko]] en [[2012]] après une carrière notable dans la catégorie des lourds-légers ?
+Quel boxeur français, ancien champion des lourds-légers, affronte [[Wladimir Klitschko]] en mars 2012 pour les titres WBA, IBF et WBO des poids lourds ?
 
 ###### Description
 

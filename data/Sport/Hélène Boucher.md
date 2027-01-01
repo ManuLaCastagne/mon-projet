@@ -7,17 +7,17 @@ tags:
 debut: 1908
 fin: 1934
 indice_1 : 
-  - aviatrice
-indice_2 : 
-  - record de vitesse
-indice_3 : 
-  - pionnière de l'aviation française
-indice_4 : 
   - Breguet XIV
-indice_5 : 
+indice_2 : 
   - Croix de la Légion d'honneur
-indice_6 : 
+indice_3 : 
+  - record de vitesse
+indice_4 : 
   - années 1930
+indice_5 : 
+  - pionnière de l'aviation française
+indice_6 : 
+  - aviatrice
 questions:
  - En 1931, quelle aviatrice française accomplit seule un raid entre Paris et Ramadi, en Irak,  avant de conquérir 7 records mondiaux ?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Pionnière française de l'aviation, régulièrement citée pour ses records, son décès précoce et la place des femmes dans le sport aérien."
+revue_claude: 2027-01-01
 ---
 ![Image de Hélène Boucher](https://upload.wikimedia.org/wikipedia/commons/9/93/H%C3%A9l%C3%A8ne_Boucher_Aviatrice.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Pionnière française de l'aviation, régulièrement c
 
 Quelle aviatrice française établit un record de vitesse en 1934 en atteignant 445 km/h ?
 
-Qui est devenue la [[première femme]] à recevoir à titre posthume la Médaille de l'Aéronautique en 1936 pour ses réalisations dans l'aviation ?
+Quelle aviatrice, morte en 1934 à [[Guyancourt]] à 26 ans, reçoit la [[Légion d'honneur]] à titre posthume ?
 
-Quelle pionnière de l'aviation a réussi à battre huit records du monde entre 1933 et [[1934]] ?
+Quelle aviatrice bat son premier record du monde, d'altitude féminin pour avion léger, à 5 900 mètres sur un Mauboussin Corsaire ?
 
 ###### Description
 

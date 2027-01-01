@@ -9,29 +9,30 @@ date:
   - 1968/02/06
 annee: 1968
 indice_1:
-  - Jean-Claude Killy
-indice_2:
-  - Jeux Olympiques d'hiver
-indice_3:
-  - stade de glace
-indice_4:
-  - Nancy Greene
-indice_5:
-  - ski alpin
-indice_6:
   - patinage artistique
+indice_2:
+  - stade de glace
+indice_3:
+  - Nancy Greene
+indice_4:
+  - ski alpin
+indice_5:
+  - Jeux Olympiques d'hiver
+indice_6:
+  - Jean-Claude Killy
 culture_g_score: 60
 culture_g_justification: "Jeux d'hiver importants pour le sport français et Jean-Claude Killy, mais l'édition demeure un sujet événementiel relativement circonscrit."
+revue_claude: 2027-01-01
 ---
 ![Image de Grenoble 1968](https://upload.wikimedia.org/wikipedia/commons/c/cc/1968_Winter_olympics_team.png)
 
 ###### Questions
 
-Quelle ville française a accueilli les [[Jeux olympiques d'hiver]] pour la première fois en 1968 ?
+Lors de quels [[Jeux olympiques d'hiver]] [[Jean-Claude Killy]] remporte-t-il la descente, le slalom géant et le slalom ?
 
-En quelle année [[Jean-Claude Killy]] a-t-il remporté trois médailles d'or en ski alpin aux [[Jeux olympiques]] ?
+Quels [[Jeux olympiques d'hiver]] ont pour mascotte Schuss, un petit skieur rouge et bleu, première mascotte olympique ?
 
-Quel événement sportif a été marqué par l'utilisation de télévision en couleur pour la première fois en France en 1968 ?
+Quels [[Jeux Olympiques|Jeux olympiques]] sont les premiers de l'histoire retransmis en couleur à la télévision ?
 
 ###### Description
 

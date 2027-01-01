@@ -7,17 +7,17 @@ tags:
 debut: 1967
 fin: 
 indice_1 : 
-  - 110 mètres haies
-indice_2 : 
-  - Jeux Olympiques
-indice_3 : 
-  - Champion du Monde
-indice_4 : 
-  - Record du Monde
-indice_5 : 
-  - Athlétisme
-indice_6 : 
   - Britannique
+indice_2 : 
+  - Athlétisme
+indice_3 : 
+  - Jeux Olympiques
+indice_4 : 
+  - Champion du Monde
+indice_5 : 
+  - Record du Monde
+indice_6 : 
+  - 110 mètres haies
 questions:
  - Quel athlète britannique a été champion du monde du 110 m haies en 1993 et 1999?
 nationalite:
@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Grand spécialiste du 110 mètres haies, identifiable par ses titres mondiaux, sa médaille olympique et son ancien record du monde."
+revue_claude: 2027-01-01
 ---
 ![Image de Colin Jackson](https://upload.wikimedia.org/wikipedia/commons/f/fe/Athletissima_2012_-_Colin_Jackson_%28cropped%29.jpg)
 

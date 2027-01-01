@@ -7,31 +7,32 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - FIFA Futsal World Cup
+  - Surface lisse
 indice_2 : 
-  - Sala
-indice_3 : 
   - Gardien
-indice_4 : 
+indice_3 : 
   - Dribble
+indice_4 : 
+  - Sala
 indice_5 : 
   - Cinq joueurs
 indice_6 : 
-  - Surface lisse
+  - FIFA Futsal World Cup
 questions:
  - Par lequel les stars du football brésilien ont souvent commencé leur carrière, ma coupe du monde est dominée par le Brésil et l'Espagne. Dérivé...
 culture_g_score: 60
 culture_g_justification: "Sport international classique des quiz, identifiable par ses règles, son origine uruguayenne, ses compétitions et ses liens avec le football."
+revue_claude: 2027-01-01
 ---
 ![Image de Futsal](https://upload.wikimedia.org/wikipedia/commons/5/5e/Futsal_indoor.jpg)
 
 ###### Questions
 
-Quel sport en salle a été créé en [[1930]] à [[Montevideo]] ?
+Quel sport en salle l'Argentin Juan Carlos Ceriani, installé à [[Montevideo]], invente-t-il en 1930 ?
 
-Quel sport réunit des équipes de cinq joueurs sur un terrain plus petit que celui du [[football]] traditionnel ?
+Quel dérivé du football oppose deux équipes de cinq joueurs en deux périodes de 20 minutes ?
 
-Quelle discipline a été reconnue officiellement par la [[FIFA]] en [[1989]] ?
+Quel sport voit la FIFA organiser sa première Coupe du monde en 1989 ?
 
 ###### Description
 

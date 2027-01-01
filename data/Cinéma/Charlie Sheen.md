@@ -24,7 +24,7 @@ indice_6:
 culture_g_score: 55
 culture_g_justification: "Acteur populaire des années 1980-1990 (Platoon, Wall Street, Hot Shots!) puis vedette d'une sitcom très regardée, aux frasques très médiatisées."
 creation: cm033
-revue_claude: 2026-12-31
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

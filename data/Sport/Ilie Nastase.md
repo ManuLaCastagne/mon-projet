@@ -7,31 +7,32 @@ tags:
 debut: 1946
 fin: 
 indice_1 : 
-  - Tennis
+  - Coupe Davis
 indice_2 : 
-  - Roumanie
+  - Roland-Garros 1973
 indice_3 : 
   - US Open 1972
 indice_4 : 
   - Numéro 1 mondial
 indice_5 : 
-  - Roland-Garros 1973
+  - Roumanie
 indice_6 : 
-  - Coupe Davis
+  - Tennis
 questions:
  - Un an plus tard, également grand joueur de double avec Jimmy Connors et avec mon compatriote Ion Tiriac, je suis resté célèbre...
 culture_g_score: 60
 culture_g_justification: "Ancien numéro un mondial et figure originale du tennis, Nastase est un sujet régulier mais surtout sportif."
+revue_claude: 2027-01-01
 ---
 ![Image de Ilie Nastase](https://upload.wikimedia.org/wikipedia/commons/5/5f/Ilie_Nastase.jpg)
 
 ###### Questions
 
-Quel joueur de tennis a été le premier à être classé numéro un mondial au classement ATP en 1973 ?
+Quel joueur roumain devient en 1973 le premier numéro un mondial du classement ATP ?
 
-Qui est le joueur de tennis qui a remporté l'édition 1972 de l'[[US Open]] en double messieurs avec son partenaire [[Arthur Ashe]] ?
+Quel joueur remporte l'US Open 1972 en battant [[Arthur Ashe]] en finale, en cinq sets ?
 
-Quel célèbre joueur de tennis roumain a intégré en 1991 la [[International Tennis Hall of Fame]] pour sa contribution au sport ?
+Quel joueur de tennis roumain entre en 1991 à l'[[International Tennis Hall of Fame]] ?
 
 ###### Description
 

@@ -25,16 +25,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 60
 culture_g_justification: "Navigateur français de records et de transatlantiques, il fournit quelques questions classiques mais demeure peu transversal hors voile."
+revue_claude: 2027-01-01
 ---
 ![Image de Francis Joyon](https://upload.wikimedia.org/wikipedia/commons/3/3b/Francis-Joyon.jpg)
 
 ###### Questions
 
-Quel navigateur français a battu le record du tour du monde en solitaire en 2008 en seulement 57 jours, 13 heures, 34 minutes et 6 secondes ? <!-- score: 8 -->
+Quel navigateur français bat en 2008 le record du tour du monde à la voile en solitaire en 57 jours, 13 heures, 34 minutes et 6 secondes, sur le trimaran Idec ?
 
 Qui a remporté la [[Route du Rhum]] en 2018 dans la catégorie [[Ultime]], établissant un nouveau record en 7 jours, 14 heures, 21 minutes et 47 secondes ?
 
-Quel skippeur a réalisé le plus grand nombre de tours du monde en solitaire autour des [[Clipper Route]] entre 1993 et 2008, avec un total de sept voyages ?
+Quel skipper remporte en 2017 le [[Trophée Jules-Verne]] sur le trimaran IDEC Sport, en 40 jours, 23 heures et 30 minutes ?
 
 ###### Description
 

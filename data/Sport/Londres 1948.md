@@ -9,19 +9,20 @@ date:
   - 1948/07/29
 annee: 1948
 indice_1 : 
-  - Jeux Olympiques
-indice_2 : 
-  - après Seconde Guerre mondiale
-indice_3 : 
-  - premiers Jeux d'été depuis 1936
-indice_4 : 
-  - sobriété et économies
-indice_5 : 
-  - Wembley Stadium
-indice_6 : 
   - Emil Zátopek
+indice_2 : 
+  - sobriété et économies
+indice_3 : 
+  - après Seconde Guerre mondiale
+indice_4 : 
+  - premiers Jeux d'été depuis 1936
+indice_5 : 
+  - Jeux Olympiques
+indice_6 : 
+  - Wembley Stadium
 culture_g_score: 64
 culture_g_justification: "Premiers Jeux après la Seconde Guerre mondiale et Jeux de l’Austérité, fournissant plusieurs repères historiques utiles."
+revue_claude: 2027-01-01
 ---
 ![Image de Londres 1948](https://upload.wikimedia.org/wikipedia/commons/e/e4/Pascual_Perez_contra_Bandinelli_-_Final_Londres_1948.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Premiers Jeux après la Seconde Guerre mondiale et Jeu
 
 Quelle édition des [[Jeux Olympiques]] d'été a été la première à être organisée après l'interruption causée par la [[Seconde Guerre mondiale]] ?
 
-Dans quelle ville a eu lieu la première apparition du maillot de l'équipe nationale de [[Pakistan]] lors des [[Jeux Olympiques]] ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] d'été le Pakistan, indépendant depuis 1947, participe-t-il pour la première fois ?
 
-Lors de quelle édition des [[Jeux Olympiques]] d'été a été introduite pour la première fois l'épreuve du pentathlon moderne féminin ?
+Lors de quels [[Jeux Olympiques|Jeux olympiques]] d'été la Néerlandaise [[Fanny Blankers-Koen]] remporte-t-elle quatre médailles d'or en athlétisme ?
 
 ###### Description
 

@@ -27,12 +27,12 @@ indice_6:
 culture_g_score: 56
 culture_g_justification: "Compositeur des musiques de grandes comédies françaises et du slow Reality de La Boum, connu du public par ses thèmes plus que par son nom."
 creation: cm033
-revue_claude: 2026-12-31
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
 
-Quel compositeur signe la musique du « Grand Blond avec une chaussure noire », où une flûte de pan et un cymbalum remplacent le pastiche de James Bond prévu par le scénario de [[Francis Veber]] ?
+Quel compositeur signe la musique du « Grand Blond avec une chaussure noire », où une flûte de pan et un cymbalum remplacent le pastiche de [[James Bond]] prévu par le scénario de [[Francis Veber]] ?
 
 Quel compositeur écrit « Reality », le slow de « [[La Boum]] » de [[Claude Pinoteau]], chanté par [[Richard Sanderson]] ?
 

@@ -27,12 +27,12 @@ indice_6:
 culture_g_score: 66
 culture_g_justification: "Figure majeure de la Nouvelle Vague, auteur de Ma nuit chez Maud et du Rayon vert, incontournable pour les cinéphiles, moins populaire que Truffaut ou Godard."
 creation: cm033
-revue_claude: 2026-12-31
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
 
-Quel cinéaste de la [[Nouvelle Vague]] réalise « Ma nuit chez Maud » (1969), où le personnage joué par [[Jean-Louis Trintignant]], épris d'une catholique, est tenté par une femme franc-maçonne ?
+Quel cinéaste de la [[Nouvelle Vague]] réalise « Ma nuit chez Maud » (1969), où un ingénieur catholique joué par [[Jean-Louis Trintignant]] passe la nuit de Noël chez une pédiatre divorcée ?
 
 Quel réalisateur obtient le Lion d'or à Venise pour « Le Rayon vert », tourné presque en amateur et diffusé sur [[Canal+]] trois jours avant sa sortie en salles ?
 

@@ -25,7 +25,7 @@ indice_5:
 indice_6:
   - « La Boum », qui révèle Sophie Marceau à quatorze ans
 creation: cm033
-revue_claude: 2026-12-31
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
@@ -34,7 +34,7 @@ Quel réalisateur signe « [[La Boum]] » (1980), le film qui révèle [[Sophie 
 
 Quel réalisateur obtient le prix Louis-Delluc en 1974 pour « [[La Gifle]] », avec [[Lino Ventura]] et [[Isabelle Adjani]] ?
 
-Quel cinéaste, longtemps assistant d'[[Henri Verneuil]], réalise en 1973 son premier long métrage, « Le Silencieux », un drame d'espionnage avec Lino Ventura ?
+Quel cinéaste, longtemps assistant d'[[Henri Verneuil]], réalise en 1973 son premier long métrage, « Le Silencieux », un drame d'espionnage avec [[Lino Ventura]] ?
 
 ###### Description
 
