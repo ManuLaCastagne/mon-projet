@@ -33,7 +33,7 @@ questions:
  - Quel sport de glisse, reconnu par la Fédération internationale de ski nautique, doit son nom anglais au fait qu'il se pratique pieds nus?
 culture_g_score: 23
 culture_g_justification: "Discipline ou pratique sportive marginale, susceptible de donner seulement des questions spécialisées."
-revue_claude: 2026-12-28
+revue_claude: 2027-01-01
 ---
 <!-- image retirée (arbitrage A042, 2026-12-28) : https://upload.wikimedia.org/wikipedia/commons/8/83/Barefoot_hiking.jpg -->
 

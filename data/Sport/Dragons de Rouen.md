@@ -9,19 +9,20 @@ fin:
 indice_1 : 
   - Patinoire Guy-Boissière
 indice_2 : 
-  - Ligue Magnus
-indice_3 : 
-  - Rouen
-indice_4 : 
-  - Dragon
-indice_5 : 
-  - Hockey sur glace
-indice_6 : 
   - Jean-Philippe Paré
+indice_3 : 
+  - Ligue Magnus
+indice_4 : 
+  - Hockey sur glace
+indice_5 : 
+  - Rouen
+indice_6 : 
+  - Dragon
 questions:
  - En 2021, quel club normand de hockey sur glace a remporté son 16e titre de champion de France? Champions de hockey normands?
 culture_g_score: 40
 culture_g_justification: "Club dominant du hockey français, mais principalement mobilisé dans des questions spécialisées sur la Ligue Magnus."
+revue_claude: 2027-01-01
 ---
 ![Image de Dragons de Rouen](https://upload.wikimedia.org/wikipedia/commons/9/9d/Rouen-Morzine_2013_-_but_de_Thinel.JPG)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Club dominant du hockey français, mais principalement
 
 Quel club de hockey sur glace a remporté le plus de titres de champion de [[France]] depuis 1990 ?
 
-Quel est le nom de l'équipe qui a gagné le [[Trophée Jacque de la Cour Cup]] en 2012, en 2016 et en 2019 ?
+Quel club français de hockey sur glace a remporté la [[Coupe continentale]] européenne en 2012 et en 2016 ?
 
-Quel est le club qui a terminé premier de la [[Ligue Magnus]] lors de la saison 1991-1992 en battant [[Brûleurs de Loups de Grenoble]] en finale ?
+Quel club de hockey sur glace, contraint de jouer à domicile au [[Le Havre|Havre]] au début de la saison 1991-1992, a inauguré en janvier 1992 la patinoire de l'[[île Lacroix]] ?
 
 ###### Description
 

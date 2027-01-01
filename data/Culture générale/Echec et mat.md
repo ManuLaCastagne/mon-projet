@@ -3,6 +3,7 @@ tags:
   - Royauté
 culture_g_score: 80
 culture_g_justification: "Expression emblématique des échecs et de l'origine persane, régulièrement exploitée en langue, jeux et histoire culturelle."
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

@@ -25,16 +25,17 @@ nationalite:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Championne française de handball reconnue dans son sport, mais peu connue au-delà de quelques références spécialisées."
+revue_claude: 2027-01-01
 ---
 ![Image de Valérie Nicolas](https://upload.wikimedia.org/wikipedia/commons/3/3e/Val%C3%A9rie_Nicolas.jpg)
 
 ###### Questions
 
-Quelle joueuse de [[handball]] française a été élue meilleure gardienne de l'année 2001 après sa performance exceptionnelle à la victoire des Bleues au Championnat du monde ?
+Quelle gardienne a remporté en 2003 avec l'[[ES Besançon]] le championnat, la Coupe de France, la Coupe de la Ligue et la Coupe des vainqueurs de coupe ?
 
-Quelle célèbre gardienne de but a remporté le titre de meilleure joueuse lors des [[Championnats du monde]] de handball de 2003 ?
+Quelle gardienne de but a été élue meilleure joueuse du Championnat du monde de handball 2003, remporté par la France ?
 
-Qui a été désignée meilleure joueuse de [[Champions League]] en 2005-2006 pour sa performance avec le club danois [[Viborg HK]] ?
+Quelle gardienne française a remporté la Ligue des champions 2006 avec le club danois [[Viborg HK]] ?
 
 ###### Description
 

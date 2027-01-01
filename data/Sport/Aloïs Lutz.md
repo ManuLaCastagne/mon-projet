@@ -20,12 +20,13 @@ indice_6:
   - Toe Loop
 culture_g_score: 24
 culture_g_justification: "Patineur ayant donné son nom au lutz, mais sa personne reste très obscure pour le grand public."
+revue_claude: 2027-01-01
 ---
 ![Image de Aloïs Lutz](https://upload.wikimedia.org/wikipedia/commons/f/ff/Patrick_Chan_at_the_2010_World_Championships_%283%29.jpg)
 
 ###### Questions
 
-En patinage artistique, quel saut piqué pouvant être simple, double ou triple, porte le nom du patineur autrichien qui l'a créé en 1913 ?
+Quel patineur autrichien, mort de la tuberculose en 1918 à 19 ans, a inventé en 1913 le saut piqué qui porte son nom ?
 
 ###### Description
 

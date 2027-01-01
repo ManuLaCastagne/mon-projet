@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Nageur français médaillé en 1968 mais désormais peu connu et rarement cité dans les quiz généralistes."
+revue_claude: 2027-01-01
 ---
 ![Image de Alain Mosconi](https://upload.wikimedia.org/wikipedia/commons/b/ba/Alain_Mosconi_1966.jpg)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Nageur français médaillé en 1968 mais désormais pe
 
 Quel nageur français a remporté la médaille de bronze sur 400 mètres nage libre aux [[Jeux olympiques d'été de 1968]] à [[Mexico]] ?
 
-Qui a été le porte-drapeau de la délégation française lors de la cérémonie de clôture des [[Jeux olympiques]] de [[1968]] ?
+Quel nageur français a battu en 1967 trois records du monde, deux sur 400 m nage libre et un sur 800 m nage libre ?
 
-Quel sportif est devenu champion d'Europe sur 400 mètres nage libre en [[1966]] à [[Utrecht]] ?
+Quel nageur a été élu champion des champions français de [[L'Équipe]] en 1966, année de son bronze européen sur 400 m nage libre à [[Utrecht]] ?
 
 ###### Description
 

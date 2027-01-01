@@ -1,3 +1,3 @@
 ###### Questions
 
-Quel cycliste sur piste né à [[Roubaix]] en 1978 est 14 fois champion du monde sur la vitesse, le kilomètre et en vitesse par équipes et 1 fois médaillé olympique de cyclisme sur piste ?
+Quel pistard né à [[Roubaix]] en 1978, recordman avec 14 titres de champion du monde, a été sacré champion olympique de vitesse par équipes à Sydney en 2000 ?

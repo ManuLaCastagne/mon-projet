@@ -13,11 +13,11 @@ indice_2:
 indice_3:
   - Milieu offensif
 indice_4:
-  - Hagi
-indice_5:
   - Football
-indice_6:
+indice_5:
   - Sélection nationale
+indice_6:
+  - Hagi
 nationalite:
   - "Roumanie"
   - "Turquie"
@@ -26,12 +26,13 @@ metier:
 identite: a_verifier
 culture_g_score: 27
 culture_g_justification: "Footballeur contemporain encore secondaire dans la culture générale et peu fréquent hors des quiz de football."
+revue_claude: 2027-01-01
 ---
 ![Image de Ianis Hagi](https://upload.wikimedia.org/wikipedia/commons/d/db/Ianis_Hagi_-_Sweden_vs_Romania_23_March_2019_%28cropped%29.jpg)
 
 ###### Questions
 
-Quel international roumain, fils du [[Maradona des Carpates]] Gheorghe, évolue depuis 2020 aux [[Glasgow Rangers]]?
+Quel milieu offensif roumain, fils du « [[Maradona des Carpates]] », a été prêté par Genk aux [[Glasgow Rangers]] avant d'y signer en mai 2020 ?
 ###### Description
 
 [[Ianis Hagi]], né le 22 octobre 1998 à [[Constanța]], est un footballeur professionnel roumain évoluant au poste de milieu offensif. 

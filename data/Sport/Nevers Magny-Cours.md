@@ -7,21 +7,22 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Grand Prix de France
+  - Bol d’Or
 indice_2 : 
-  - Circuit de F1
+  - Championnat du monde de Superbike
 indice_3 : 
   - Nièvre
 indice_4 : 
-  - Bol d’Or
+  - Circuit de F1
 indice_5 : 
-  - Championnat du monde de Superbike
+  - Grand Prix de France
 indice_6 : 
   - Magny-Cours
 questions:
  - J'ai accueilli en 1991 mon 1er Grand Prix de France de Formule 1, je suis…
 culture_g_score: 40
 culture_g_justification: "Circuit français surtout connu des amateurs de Formule 1 et mobilisé dans un nombre limité de questions historiques."
+revue_claude: 2027-01-01
 ---
 ![Image de Nevers Magny-Cours](https://upload.wikimedia.org/wikipedia/commons/2/27/French_FFSA_F4_Magny_Cours_%2827440085699%29.jpg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Circuit français surtout connu des amateurs de Formul
 
 Quel circuit a accueilli le [[Grand Prix de France]] de [[Formule 1]] de 1991 à 2008 ? <!-- score: 3 -->
 
-Quel est le nom complet du circuit précédent de [[Dijon-Prenois]] utilisé pour le [[Grand Prix de France]] après son remplacement en 1991 ?
+Quel circuit est né d'une piste de karting créée en 1959 par le maire Jean Bernigaud, avant d'accueillir en 1961 un tracé nommé en hommage au pilote [[Jean Behra]] ?
 
-Quel circuit français a été le domicile de l'écurie française [[Ligier]] avant son rachat par [[Prost Grand Prix]] ?
+Sur quel circuit de la [[Nièvre]] la course d'endurance moto du [[Bol d'or]] s'est-elle disputée de 2000 à 2014 ?
 
 ###### Description
 

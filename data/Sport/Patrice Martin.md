@@ -22,16 +22,17 @@ questions:
  - En 1979, à seulement 15 ans, quel sportif français était déjà champion d'Europe et champion du monde de figures en ski nautique?
 culture_g_score: 20
 culture_g_justification: "Champion majeur du ski nautique, mais personnalité très spécialisée et rarement mobilisée dans les quiz généralistes."
+revue_claude: 2027-01-01
 ---
 ![Image de Patrice Martin](https://upload.wikimedia.org/wikipedia/commons/2/2f/Photo_Patrice_MARTIN_Portrait.jpg)
 
 ###### Questions
 
-Quel athlète surnommé le "Petit Prince du Ski Nautique" a remporté son premier championnat du monde à l'âge de 15 ans en [[1980]] ?
+Quel skieur nautique français a remporté cinq médailles d'or en figures aux [[Jeux mondiaux]] entre 1981 et 2001 ?
 
-Quel compétiteur français détient le record de 12 titres de champion du monde de ski nautique obtenus entre [[1980]] et [[1993]] ?
+Quel skieur nautique français compte 12 titres de champion du monde, 34 titres de champion d'Europe et 26 records du monde ?
 
-Quel sportif a été élu président de la Fédération Française de Ski Nautique et Wakeboard en [[2017]] après une carrière légendaire dans la discipline ?
+Quel ancien champion de ski nautique est devenu en mars 2009 président de la Fédération française de ski nautique et de wakeboard ?
 
 ###### Description
 

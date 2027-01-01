@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 31
 culture_g_justification: "Pionnière importante de la boxe féminine française, mais très peu présente dans les quiz généralistes."
+revue_claude: 2027-01-01
 ---
 ![Image de Myriam Lamare](https://upload.wikimedia.org/wikipedia/commons/7/7c/The_centurion%3B_a_romance_of_the_time_of_the_Messiah_.._%28IA_centurionromance00rout%29.pdf)
 
@@ -34,9 +35,9 @@ culture_g_justification: "Pionnière importante de la boxe féminine française,
 
 Quelle boxeuse française est devenue championne du monde WBA des super-légers en [[2004]] ?
 
-Qui a remporté le premier championnat du monde féminin de boxe française en [[2005]] ?
+Quelle boxeuse française a perdu son titre mondial WBA face à [[Anne-Sophie Mathis]] le 2 décembre 2006 à Paris ?
 
-Quelle sportive a été la [[première femme]] à remporter le titre de championne du monde de boxe anglaise dans deux fédérations différentes en [[2009]] ?
+Quelle championne du monde de boxe a été conseillère régionale socialiste de [[Provence-Alpes-Côte d'Azur]] de 2010 à 2015 ?
 
 ###### Description
 

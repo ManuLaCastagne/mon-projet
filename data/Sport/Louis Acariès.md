@@ -27,6 +27,7 @@ metier:
 identite: a_verifier
 culture_g_score: 28
 culture_g_justification: "Ancien boxeur français aux titres européens, mais sa présence dans les quiz généralistes reste très limitée."
+revue_claude: 2027-01-01
 ---
 ![Image de Louis Acariès](https://upload.wikimedia.org/wikipedia/commons/f/f6/Ancistrus_sp.%2C_Glyptoperichthys_gibbiceps%2C_and_Hypancistrus_sp.%3F_%28Teffe%2C_Brazil%2C_August-September_1865%3B_5_fish%29.jpg)
 
@@ -34,7 +35,7 @@ culture_g_justification: "Ancien boxeur français aux titres européens, mais sa
 
 En France, à quelle famille associe-t-on Louis, ancien champion d'Europe dans les années 80 et Michel, promoteur de combats ?
 
-Quel sportif surnommé "[[Le Gitan Blanc]]" a été champion de France des poids super-welters en [[1984]] avant de devenir un célèbre promoteur de boxe ?
+Quel ancien boxeur né à [[Alger]] en 1954, champion d'Europe des super-welters puis des moyens, a nommé [[Pape Diouf]] président de l'[[Olympique de Marseille]] en 2005 ?
 ###### Description
 
 [[Louis Acariès]], né à [[Saint-Maur-des-Fossés]] en 1954, est un ancien boxeur français célèbre pour ses exploits sur le ring, notamment dans la catégorie des poids super-welters. 

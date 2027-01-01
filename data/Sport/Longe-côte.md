@@ -7,27 +7,28 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - marche aquatique
+  - Côte d'Opale
 indice_2 : 
-  - combinaison néoprène
-indice_3 : 
   - pagaie
+indice_3 : 
+  - combinaison néoprène
 indice_4 : 
   - littoral
 indice_5 : 
   - eau de mer
 indice_6 : 
-  - Côte d'Opale
+  - marche aquatique
 questions:
  - Quel mot, formé sur le verbe longer, désigne la pratique sportive consistant à marcher en milieu aquatique en étant immergé au minimum au-dessus de la taille ?
 culture_g_score: 32
 culture_g_justification: "Sport de loisir français récent, identifiable mais rarement demandé dans les quiz généralistes et peu transversal."
+revue_claude: 2027-01-01
 ---
 ![Image de Longe-côte](https://upload.wikimedia.org/wikipedia/commons/b/b9/LL-Q150_%28fra%29-WikiLucas00-longe-c%C3%B4te.wav)
 
 ###### Questions
 
-Quel sport, inventé sur les plages de [[Dunkerque]] en [[2005]], consiste à marcher dans l'eau avec une pagaie pour se maintenir en équilibre ?
+Quel sport, mis au point en 2005 par [[Thomas Wallyn]], entraîneur d'aviron à [[Dunkerque]], consiste à marcher dans la mer avec de l'eau jusqu'au diaphragme, parfois avec une pagaie ?
 ###### Description
 
 Le [[Longe-côte]], aussi connu sous le nom de randonnée aquatique, est un sport nautique qui a été inventé en [[2005]] par [[Thomas Wallyn]] sur les plages de [[Leffrinckoucke]], près de [[Dunkerque]], en [[France]]. 

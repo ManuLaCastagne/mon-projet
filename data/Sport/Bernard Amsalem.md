@@ -25,6 +25,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 24
 culture_g_justification: "Dirigeant important dans l'athlétisme français mais peu connu du grand public et rarement demandé dans les quiz généralistes."
+revue_claude: 2027-01-01
 ---
 ![Image de Bernard Amsalem](https://upload.wikimedia.org/wikipedia/commons/e/e9/Amsalem_Bernard.JPG)
 
@@ -32,9 +33,9 @@ culture_g_justification: "Dirigeant important dans l'athlétisme français mais 
 
 Quel ancien athlète a été élu président de la [[Fédération française d'athlétisme]] en 2001?
 
-Qui a occupé le poste de président du [[Comité national olympique et sportif français]] de 2009 à 2013?
+Quel vice-président du [[Comité national olympique et sportif français]] a été chef de mission de l'équipe de France aux [[Jeux olympiques d'été de 2012]] ?
 
-Quel dirigeant sportif a joué un rôle clé dans l'organisation des [[Championnats du monde d'athlétisme 2003]] à [[Paris]]?
+Quel dirigeant de l'athlétisme français a été le premier maire de la ville nouvelle de [[Val-de-Reuil]], de 1981 à 2001 ?
 
 ###### Description
 

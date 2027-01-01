@@ -27,16 +27,17 @@ metier:
 identite: a_verifier
 culture_g_score: 40
 culture_g_justification: "Tennisman français identifiable, mais son palmarès offre peu de repères véritablement incontournables."
+revue_claude: 2027-01-01
 ---
 ![Image de Paul-Henri Mathieu](https://upload.wikimedia.org/wikipedia/commons/d/d1/Paul-Henri_Mathieu_%2814421402604%29.jpg)
 
 ###### Questions
 
-Quel joueur de tennis français a remporté son premier titre ATP en 2002 au [[Grand Prix de Tennis de Lyon]] ?
+Quel joueur de tennis français, sorti des qualifications, a remporté en 2002 son premier titre ATP à Moscou en battant [[Marat Safin]], alors no 4 mondial ?
 
-Quel joueur de tennis français a disputé un match d'anthologie lors de la finale de la [[Coupe Davis]] en 2002 contre [[Mikhail Youzhny]], s'inclinant finalement en cinq sets ?
+En finale de la [[Coupe Davis]] 2002, quel Français a perdu le match décisif face au Russe [[Mikhaïl Youjny]] ?
 
-Quel joueur de tennis français a atteint les huitièmes de finale de [[Roland-Garros]] pour la première fois en 2008, devenant l'un des espoirs du tennis tricolore ?
+Quel Français a atteint les huitièmes de finale de [[Roland-Garros]] en 2002, ne s'inclinant qu'en cinq sets face à [[Andre Agassi]] après avoir mené deux sets à zéro ?
 
 ###### Description
 

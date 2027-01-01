@@ -5,21 +5,21 @@ tags:
   - XXe
 debut: 1945
 indice_1:
-  - agence de l'ONU
-indice_2:
   - place de Fontenoy
-indice_3:
-  - patrimoine mondial
-indice_4:
-  - éducation, science et culture
-indice_5:
+indice_2:
   - 1945
-indice_6:
+indice_3:
   - Paris
+indice_4:
+  - agence de l'ONU
+indice_5:
+  - patrimoine mondial
+indice_6:
+  - éducation, science et culture
 culture_g_score: 88
 culture_g_justification: L'UNESCO et sa liste du patrimoine mondial sont citées dans un très grand nombre de questions de géographie et d'architecture.
 creation: cm023
-revue_claude: 2026-11-24
+revue_claude: 2027-01-01
 ---
 ![Image de UNESCO](https://upload.wikimedia.org/wikipedia/commons/0/05/UNESCO_building_Paris_01.jpg)
 

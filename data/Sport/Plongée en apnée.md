@@ -7,21 +7,22 @@ tags:
 debut: 
 fin: 
 indice_1 : 
-  - Apnée statique
+  - William Trubridge
 indice_2 : 
-  - Apnée dynamique
+  - Fosse Y-40
 indice_3 : 
   - Constant Weight
 indice_4 : 
   - Free Immersion
 indice_5 : 
-  - William Trubridge
+  - Apnée dynamique
 indice_6 : 
-  - Fosse Y-40
+  - Apnée statique
 questions:
  - Associée à Jacques Mayol ou Stéphane Mifsud, actuel recordman de statique  avec un temps de 11mn35.
 culture_g_score: 40
 culture_g_justification: "Discipline spectaculaire connue par quelques records et références cinématographiques, mais restant assez spécialisée."
+revue_claude: 2027-01-01
 ---
 ![Image de Plongée en apnée](https://upload.wikimedia.org/wikipedia/commons/4/4c/Penguin_diving_statistics.svg)
 
@@ -29,9 +30,9 @@ culture_g_justification: "Discipline spectaculaire connue par quelques records e
 
 Dans quel sport [[Herbert Nitsch]] a-t-il atteint la profondeur record de 253,2 mètres en 2012 ?
 
-Quel sport extrême pratique le personnage principal du film [[The Big Blue]], réalisé par [[Luc Besson]] en 1988 ?
+Quel sport pratique le héros du film [[Le Grand Bleu]], réalisé par [[Luc Besson]] en 1988 ?
 
-Dans quelle discipline [[Arnaud Jerald]] a-t-il battu le record du monde en descendant à 123 mètres en 2022 ?
+Dans quelle discipline [[Arnaud Jerald]] a-t-il battu le record du monde de poids constant en bi-palmes en descendant à 120 mètres, aux Bahamas en 2022 ?
 
 ###### Description
 

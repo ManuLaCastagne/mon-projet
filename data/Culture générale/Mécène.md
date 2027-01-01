@@ -4,6 +4,7 @@ nationalite:
 identite: a_verifier
 culture_g_score: 80
 culture_g_justification: "Notion historique et culturelle fréquente, utile pour comprendre le soutien privé aux arts et son origine antique."
+revue_claude: 2027-01-01
 ---
 
 ###### Questions

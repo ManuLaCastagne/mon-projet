@@ -5,6 +5,7 @@ tags:
 date: 1659
 culture_g_score: 64
 culture_g_justification: "Objet et symbole immédiatement reconnaissables, abordable en histoire des techniques, mesure du temps et informatique."
+revue_claude: 2027-01-01
 ---
 
 ###### Questions
