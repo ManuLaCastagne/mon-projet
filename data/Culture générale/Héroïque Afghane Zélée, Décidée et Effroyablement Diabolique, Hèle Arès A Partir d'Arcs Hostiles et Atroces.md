@@ -1,6 +1,9 @@
+---
+revue_claude: 2027-01-02
+---
 ###### Questions
 
-Quelle phrase [[mnémotechnique]] contient les douze divinités de l'Olympe [[mythologie grecque]] ?
+Quelle phrase mnémotechnique permet de retenir les noms grecs des douze dieux de l'Olympe ?
 
 ###### Description
 

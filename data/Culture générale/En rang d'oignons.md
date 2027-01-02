@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quelle locution,  évoquant des plantes à bulbe, s'emploie familièrement pour parler de personnes ou de choses rangées sur une seule ligne? Plantes à bulbe? Une seule ligne?
+Quelle locution familière, qui évoque une plante potagère, qualifie des personnes ou des choses alignées sur une seule rangée ?

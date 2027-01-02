@@ -2,6 +2,7 @@
 tags:
   - XVIIe
 date: 1664
+revue_claude: 2027-01-02
 ---
 
 ###### Questions

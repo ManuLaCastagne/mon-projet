@@ -17,16 +17,13 @@ questions:
  - Animal chez qui l'incubation est assurée par le mâle, après que les oeufs ont été déposés dans sa..
 culture_g_score: 68
 culture_g_justification: "Animal très identifiable, associé à la reproduction des mâles, au camouflage marin et à plusieurs curiosités biologiques."
+revue_claude: 2027-01-02
 ---
 ![Image de Hippocampe](https://upload.wikimedia.org/wikipedia/commons/7/79/Hippocampe_Fou.jpg)
 
 ###### Questions
 
 Quel animal possède une poche incubatrice sur le mâle, similaire à celle des kangourous ?
-
-Quel poisson a une apparence distincte qui lui permet de ressembler à des algues sous-marines, un talent qui a inspiré l’artiste [[Salvador Dalí]] ?
-
-Quel animal est étudié pour sa capacité à se déplacer dans différentes directions sans bouger la tête, une caractéristique qui a intrigué les biologistes depuis les années [[2000]] ?
 
 ###### Description
 

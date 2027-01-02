@@ -2,8 +2,9 @@
 tags:
   - XIIIe
 date: 1253
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-Quelle monnaie d'or, émise pour la 1re fois à [[Florence (ville)]] en 1253, figurait au revers une fleur de lys ?
+Quelle monnaie d'or, créée à [[Florence (ville)|Florence]] en 1252, doit son nom à la fleur de lys qui l'ornait ?

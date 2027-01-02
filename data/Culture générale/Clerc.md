@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quel mot, désignant un employé travaillant chez un notaire est parfois associé aux adjectifs principal ou premier?
+Quel mot désigne un employé d'une étude de notaire, dit « principal » ou « premier » selon son rang ?

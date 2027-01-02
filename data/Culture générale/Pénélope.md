@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quel prénom portait le personnage de [[Chantal Lauby]] dans « [[Les Nuls, l'émission]] », et le titre d'un opéra de Gabriel Fauré ?
+Quel prénom, celui de l'épouse d'Ulysse, est le titre d'un opéra de [[Gabriel Fauré]] créé en 1913 ?

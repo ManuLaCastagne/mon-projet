@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quel officier public et ministériel, chargé d'authentifier les actes et les contrats ?
+Quel officier public et ministériel est chargé d'authentifier les actes et les contrats ?

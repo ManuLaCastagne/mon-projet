@@ -5,8 +5,9 @@ tags:
   - XXe
   - Années_1970
 date: 2020
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-A l'exception de 2020, quelle manifestation d'art contemporain, désignée par un acronyme, se tient chaque année en octobre à Paris depuis 1974?
+Créée en 1974, quelle foire internationale d'art contemporain parisienne, désignée par un acronyme, s'arrête en 2022 au profit d'une manifestation confiée au propriétaire d'[[Art Basel]] ?

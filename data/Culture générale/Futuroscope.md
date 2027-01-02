@@ -6,6 +6,7 @@ date: 1987
 pays:
   - "France"
 identite: a_verifier
+revue_claude: 2027-01-02
 ---
 
 ###### Questions

@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quel terme désigne l'ensemble des arbres appartenant à une même espèce botanique, comme les feuillus ou les résineux ?
+En foresterie, quel terme désigne une espèce d'arbre, comme le chêne, le hêtre ou le pin ?

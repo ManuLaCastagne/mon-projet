@@ -21,15 +21,13 @@ questions:
  - Nocturne quand je suis terrestre, je gagne au printemps les mares et les étangs pour me reproduire. Ayant la capacité de régénérer...
 culture_g_score: 68
 culture_g_justification: "Le triton permet des questions croisées sur les amphibiens, la régénération et la lune de Neptune, ce qui le rend assez rentable."
-revue_claude: 2026-12-28
+revue_claude: 2027-01-02
 ---
 <!-- image retirée (arbitrage A068, 2026-12-28) : https://upload.wikimedia.org/wikipedia/commons/0/00/1Triton-en.svg -->
 
 ###### Questions
 
 Quel petit urodèle, souvent confondu avec une salamandre et doué de grandes capacités de régénération, porte le nom de la plus grande lune de [[Neptune]] ?
-
-Comment appelle-t-on un petit urodèle au corps allongé, dont le nom est également celui d'un satellite découvert peu après la planète [[Neptune]] ?
 
 Quel urodèle, dont le mâle arbore souvent une crête dorsale à la saison des amours, vit dans les mares d'Europe ?
 

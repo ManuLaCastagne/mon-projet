@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Aux Etats-Unis, par quelles initiales accolées à [[Culture_G/Washington]] désigne-t-on le territoire fédéral situé sur les rives du [[Potomac]] et qui englobe la capitale du pays?
+Aux États-Unis, par quelles initiales accolées au nom de [[Washington]] désigne-t-on le territoire fédéral de la capitale, au bord du [[Potomac]] ?

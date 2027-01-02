@@ -17,18 +17,14 @@ questions:
  - Crustacé présent dans les anfractuosités rocheuses françaises, je suis caractérisé par une longue carapace bombée avec un abdomen segmenté pouvant se replier.
 culture_g_score: 64
 culture_g_justification: "Crustacé connu en gastronomie et souvent distingué du homard, avec quelques angles zoologiques et culturels."
-revue_claude: 2026-12-28
+revue_claude: 2027-01-02
 ---
 ![Image de Langouste](https://upload.wikimedia.org/wikipedia/commons/9/99/Lobster_300.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/ac/Palinuridae_-_MBA.webm -->
 
 ###### Questions
 
-Quel crustacé a des antennes plus longues que son propre corps et peut vivre jusqu'à 50 ans dans son environnement naturel ? <!-- score: 10 -->
-
-Quel type de fruit de mer, mentionné dans la chanson "Rock [[Lobster]]" du groupe [[The B-52's]] en 1979, est souvent confondu avec le homard mais ne possède pas de pinces ? <!-- score: 4 -->
-
-Quel animal marin, dont le record de nage arrière en une seule année fut enregistré à 20 000 kilomètres en 2005, est capable de régénérer ses membres perdus ?
+Quel crustacé aux longues antennes épineuses se distingue du homard par ses pinces très atrophiées ?
 
 ###### Description
 

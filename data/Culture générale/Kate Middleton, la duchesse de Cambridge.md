@@ -1,8 +1,7 @@
 ---
 tags:
   - Royaume-Uni
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
-
-Quel membre de la famille royale britannique porte parfois un pendentif en forme de lune, gravé des lettres [[GLC]], qui sont les initiales des prénoms de ses enfants?

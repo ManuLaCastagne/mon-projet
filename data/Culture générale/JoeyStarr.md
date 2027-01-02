@@ -10,8 +10,9 @@ metier:
   - "rappeur"
   - "acteur"
 identite: a_verifier
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-Quel rappeur et acteur, de son vrai nom [[Didier Morville]], est le sujet du documentaire « [[Le Roi bâtard]] » en 2020 ?
+Quel rappeur et acteur français est né Didier Morville en 1967 ?

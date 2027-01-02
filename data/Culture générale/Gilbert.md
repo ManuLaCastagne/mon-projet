@@ -6,8 +6,9 @@ tags:
   - XXe
   - Années_1950
 date: 1150
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-Quel prénom masculin d'origine germanique, signifiant « brillant », est fêté le 7 juin ?
+Quel prénom masculin d'origine germanique est fêté le 7 juin ?

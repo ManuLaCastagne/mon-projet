@@ -17,6 +17,7 @@ questions:
  - Quel chimpanzé nain, vivant dans les forêts de l'ex-Zaïre, est le primate dont le comportement ressemble le plus à celui de l'homme?
 culture_g_score: 68
 culture_g_justification: "Grand singe important pour l’évolution et l’éthologie, mais moins fréquent et moins connu que le chimpanzé."
+revue_claude: 2027-01-02
 ---
 ![Image de Bonobo](https://upload.wikimedia.org/wikipedia/commons/2/27/Pan_paniscus_%28female%29.jpg)
 
@@ -24,9 +25,7 @@ culture_g_justification: "Grand singe important pour l’évolution et l’étho
 
 Quel animal est l'une des deux espèces du genre [[Pan]], partageant cette classification avec le chimpanzé ?
 
-Quel grand singe, étudié pour ses comportements sociaux complexes, utilise des vocalisations similaires à celles humaines pour la première fois observées en 2015 ?
-
-Quelle espèce de primate, vivant principalement dans les forêts humides de la République Démocratique du Congo, est reconnue pour son mode de vie pacifique et ses pratiques sexuelles diverses ?
+Quel grand singe, endémique de la [[République démocratique du Congo]], doit son nom à la ville de Bolobo, sur les rives du fleuve Congo ?
 
 ###### Description
 

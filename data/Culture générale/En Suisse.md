@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quel Etat fédéral abrite l'organisation appelée [[Union mondiale]] pour la nature qui publie une liste rouge des espèces menacées?
+Dans quel pays se trouve le siège de l'[[Union internationale pour la conservation de la nature]], qui publie la Liste rouge des espèces menacées ?

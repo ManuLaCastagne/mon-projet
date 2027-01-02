@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Selon la tradition cabalistique, quel petit génie laid et difforme vit à l'intérieur de la [[Terre]] dont il garde les trésors?
+Selon [[Paracelse]], au XVIe siècle, quel être élémentaire est l'esprit de la terre ?

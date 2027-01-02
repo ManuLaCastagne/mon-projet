@@ -17,16 +17,13 @@ questions:
  - Quel reptile à carapace osseuse...
 culture_g_score: 84
 culture_g_justification: "La tortue est une référence animale universelle, associée à la longévité, aux reptiles, aux espèces marines et à de nombreuses traditions culturelles."
+revue_claude: 2027-01-02
 ---
 ![Image de Tortue](https://upload.wikimedia.org/wikipedia/commons/4/44/Rivi%C3%A8re_Tortue.jpg)
 
 ###### Questions
 
-Quel animal a inspiré le nom du groupe musical [[The Turtles]] formé en 1965?
-
-Quel animal est capable de vivre plus de 100 ans, avec un célèbre spécimen nommé [[Tu'i Malila]] ayant vécu jusqu'en 1965?
-
-Quelle créature est capable de respirer à travers une cavité particulière appelée cloaque?
+Quel animal était Tuʻi Malila, offerte par le capitaine [[James Cook|Cook]] à la monarchie des [[Tonga]] et morte en 1965 ?
 
 ###### Description
 

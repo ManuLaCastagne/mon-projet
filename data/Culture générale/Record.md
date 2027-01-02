@@ -6,6 +6,7 @@ tags:
   - Années_1940
   - Portugal
 date: 1949
+revue_claude: 2027-01-02
 ---
 
 ###### Questions

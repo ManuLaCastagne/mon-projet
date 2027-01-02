@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quel prénom d'origine celte est porté par le cinéaste auteur de "[[Ce qui nous lie]]" et par un mathématicien et homme politique ?
+Quel prénom est commun au réalisateur de [[Ce qui nous lie]] et au mathématicien [[Cédric Villani|lauréat de la médaille Fields en 2010]] ?

@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quel terme évoquant  des terrains tertiaires de la [[Gironde]] désigne un matériau employé pour les assises de chaussée ?
+Quelle roche sédimentaire est un mélange de calcaire et d'argile en proportions à peu près équivalentes ?

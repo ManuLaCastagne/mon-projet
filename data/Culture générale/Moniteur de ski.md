@@ -1,8 +1,9 @@
 ---
 tags:
   - France
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-Quelle profession saisonnière s'exerce en France à 90 % au sein des écoles de l'[[ESF]] ?
+Quelle profession exercent les membres de l'[[École du ski français]], reconnaissables à leur tenue rouge ?

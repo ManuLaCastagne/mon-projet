@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Dès le [[XVe]] siècle, quel ensemble de bâtiments, ayant constitué un haut lieu de la [[Révolution]], a servi de prison, soulageant celle du Châtelet?
+Pendant la [[Révolution française]], dans quelle prison de l'[[île de la Cité]] [[Marie-Antoinette]] est-elle incarcérée avant d'être guillotinée ?

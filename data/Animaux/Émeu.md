@@ -15,14 +15,13 @@ indice_6:
   - Souverain des plaines
 culture_g_score: 61
 culture_g_justification: "L’émeu est connu notamment grâce à la guerre des émeus et à son statut d’oiseau australien incapable de voler."
+revue_claude: 2027-01-02
 ---
 ![Image de Émeu](https://upload.wikimedia.org/wikipedia/commons/5/57/Dromaius_novaehollandiae_%28head%29_Battersea_Park_Children%27s_Zoo.jpg)
 
 ###### Questions
 
-Quel animal a remporté la [[Grande Course aux Oiseaux]] de [[Paris]] contre un cheval en 1932?
-
-Quel animal a été reconnu avion non homologué par l'armée australienne pendant une guerre en 1932 ?
+Contre quel grand oiseau indigène l'armée australienne emploie-t-elle en 1932 deux mitrailleuses, dans une opération restée célèbre ?
 
 Quel animal est incapable de voler malgré ses ailes et constitue une menace pour les récoltes australiennes depuis les années 1930 ?
 

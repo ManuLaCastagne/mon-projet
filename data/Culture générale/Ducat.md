@@ -3,6 +3,7 @@ tags:
   - XIIIe
   - XVIIIe
 date: 1284
+revue_claude: 2027-01-02
 ---
 
 ###### Questions

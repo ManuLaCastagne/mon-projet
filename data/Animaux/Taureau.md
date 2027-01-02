@@ -17,12 +17,13 @@ questions:
  - Animal mâle non castré  auquel est associé la race française INRA 95 qui a été officiellement reconnue en 2020...
 culture_g_score: 84
 culture_g_justification: "Le taureau est une référence très rentable grâce à la tauromachie, l'astrologie, la finance, la mythologie et de nombreuses représentations culturelles."
+revue_claude: 2027-01-02
 ---
 ![Image de Taureau](https://upload.wikimedia.org/wikipedia/commons/b/b7/%27Taureau%27_by_Francis_ANDRE_%281982%29.jpg)
 
 ###### Questions
 
-Quel animal a inspiré la célèbre partie des [[Fêtes de San Fermín]] à [[Pampelune]], où des milliers de personnes courent devant lui chaque année au mois de juillet ?
+Quel animal poursuit les coureurs lors des encierros des [[Fêtes de San Fermín]], à [[Pampelune]], en juillet ?
 
 Quel signe astrologique, associé à la période du 21 avril au 20 mai, est souvent représenté par une créature robuste et est le deuxième signe du [[Zodiaque]] ?
 

@@ -1,8 +1,9 @@
 ---
 tags:
   - Latin
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-Quel mot tiré du latin signifiant grand, qui désignait à l'origine le titre donné aux membres de la haute noblesse, aujourd'hui employé pour parler d'une personnalité publique puissante ?
+Quel mot, tiré du latin « magnus » (grand), désignait les membres de la haute noblesse avant de qualifier un puissant homme d'affaires ?

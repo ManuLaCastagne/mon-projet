@@ -7,8 +7,9 @@ tags:
   - Tennis
   - Tennis
 date: 1970
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-Quel jeu décisif, adopté en 1970 par l'[[US Open]], abrège les sets de tennis ?
+Quel système, adopté en 1970 par l'[[US Open]], départage les joueurs à égalité de jeux pour abréger les sets de tennis ?

@@ -17,16 +17,13 @@ questions:
  - Qui se nourrit de différents végétaux fibreux.  Faisant généralement entre 1 m et 1,50 m au garrot, j'ai une excellente ouïe, favorisée par de longues oreilles...
 culture_g_score: 80
 culture_g_justification: "Animal domestique chargé d’usages historiques, symboliques et littéraires, l’âne fournit de nombreuses questions classiques."
+revue_claude: 2027-01-02
 ---
 ![Image de Âne](https://upload.wikimedia.org/wikipedia/commons/8/85/%C3%82ne_d%27Ethiopie.jpg)
 
 ###### Questions
 
-Quel animal a été élu maire du village de [[Lajitas]], au [[Texas]], en 1986 ? 
-
-Quel animal a inspiré la chanson "L'[[Ane]]" de [[Georges Brassens]] sortie en 1953 ? 
-
-Quel animal est mentionné dans le célèbre livre "Le [[Petit Prince]]" de [[Antoine de Saint-Exupéry]] publié en 1943 ?
+Quel animal est Modestine, la compagne de [[Robert Louis Stevenson]] lors de son voyage dans les [[Cévennes]] ?
 
 ###### Description
 

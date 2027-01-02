@@ -17,14 +17,14 @@ questions:
  - Quel petit oiseau de l'espèce Parus caeruleus, très familier de nos jardins, est reconnaissable à son poitrail jaune et à ses ailes bleues?
 culture_g_score: 64
 culture_g_justification: "Oiseau commun associé à l’apprentissage social, à l’écologie et aux observations comportementales classiques."
+revue_claude: 2027-01-02
 ---
-
 
 ![Image de Mésange](https://upload.wikimedia.org/wikipedia/commons/3/31/M%C3%A9sange_bleue_DSCF6722.jpg)
 
 ###### Questions
 
-Quel oiseau a été le premier à être observé ouvrant les bouchons de bouteilles de lait en [[Angleterre]] dans les années [[1920]] et a donné son nom à un Pokémon inspiré de ce pays ? <!-- score: 5 -->
+Quel passereau, bleu ou charbonnière, a appris dans les années 1920 au sud de Londres à ouvrir les capsules des bouteilles de lait ?
 ###### Description
 
 La mésange est un petit oiseau appartenant à la famille des [[Paridés]]. 
