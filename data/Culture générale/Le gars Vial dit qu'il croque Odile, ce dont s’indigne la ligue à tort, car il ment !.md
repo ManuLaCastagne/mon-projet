@@ -1,3 +1,6 @@
+---
+revue_claude: 2027-01-02
+---
 ###### Questions
 
-Quelle phrase [[mnémotechnique]] contient les quatres principaux reptiles crocodiliens ?
+Quelle phrase mnémotechnique permet de retenir les quatre principaux groupes de crocodiliens ?

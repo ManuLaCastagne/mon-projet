@@ -1,5 +1,5 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
-
-Quelle locution évoquant un combustible minéral désigne l'énergie fournie par les chutes d'eau ?

@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quelle expression de 3 mots avec "à" désigne le meuble destiné à ranger en demi-cercle les matières 1res d'un parfumeur ?
+Quel meuble en gradins, disposé en demi-cercle, accueille les flacons de matières premières du parfumeur ?

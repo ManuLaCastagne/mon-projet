@@ -1,8 +1,9 @@
 ---
 tags:
   - Latin
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-Quel est cette locution latine signifiant : "un esprit sain dans un corps sain", que l'on doit au poète [[Juvénal]] ?
+Quelle [[Locution latine|locution latine]], qui signifie « un esprit sain dans un corps sain », doit-on au poète [[Juvénal]] ?

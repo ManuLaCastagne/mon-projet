@@ -3,6 +3,7 @@ tags:
   - XIXe
   - XIXe
 date: 1860
+revue_claude: 2027-01-02
 ---
 
 ###### Questions

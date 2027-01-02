@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Dans un sketch interprété sur scène par [[Elie Semoun]], quel prénom porte la jeune fille qui passe son temps au téléphone?
+Quel prénom porte l'un des personnages des sketchs d'[[Élie Semoun]], aux côtés de Toufik et de Mikeline ?

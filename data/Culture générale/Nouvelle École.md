@@ -1,3 +1,6 @@
+---
+revue_claude: 2027-01-02
+---
 ###### Questions
 
-Quelle version française d'une émission Netflix est animée en 2026 par [[Theodora (chanteuse)]] ?
+Quelle émission de rap de Netflix accueille en 2026, pour sa cinquième saison, la chanteuse [[Theodora (chanteuse)|Theodora]] dans son jury ?

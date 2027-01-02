@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quel slogan, vantant les mérites de l'[[Orient-Express]], faisait allusion à son luxe et à son attrait auprès des têtes couronnées?
+Quel surnom de l'[[Orient-Express]] fait allusion à son luxe et à sa clientèle de têtes couronnées ?

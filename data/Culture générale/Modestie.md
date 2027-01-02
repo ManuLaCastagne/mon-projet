@@ -1,5 +1,5 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
-
-Quelle qualité l'écrivain [[Aurélien Scholl]] a-t-il appelée la « housse du talent » ?

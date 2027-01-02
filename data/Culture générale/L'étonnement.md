@@ -1,5 +1,5 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
-
-Quel état le [[marquis de Vauvenargues]] a-t-il défini comme « une surprise longue et accablante » ?

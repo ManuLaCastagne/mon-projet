@@ -7,8 +7,9 @@ date: 2020
 nationalite:
   - "Russie"
 identite: a_verifier
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-En 2020, quel top-modèle russe, surnommée [[SuperNova]], a écrit le mot "oui" sous la photo de son mariage, postée sur un réseau social?
+Quel mannequin russe, surnommée « SuperNova », est l'épouse d'[[Antoine Arnault]] ?
