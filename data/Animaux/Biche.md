@@ -17,16 +17,13 @@ questions:
  - Femelle d'un ruminant  dont une espèce, dite du père David, fut sauvée grâce aux individus ramenés dans des parcs zoologiques européens, je pèse environ 100 kg.  De couleur marron à brun clair, ne portant pas de bois, je continue souvent à brouter pendant que mon mâle brame...
 culture_g_score: 64
 culture_g_justification: "Femelle du cerf, associée notamment à Bambi et à la faune forestière, mais moins riche que le cerf comme sujet."
+revue_claude: 2027-01-02
 ---
 ![Image de Biche](https://upload.wikimedia.org/wikipedia/commons/f/f0/TnT_Biche.jpg)
 
 ###### Questions
 
-Quel animal a inspiré [[Walt Disney]] pour créer le personnage principal du film d'animation [[Bambi]] en 1942 ? 
-
-Quel est le surnom donné à une femelle cerf, particulièrement dans la forêt de [[Chambord]], où ces animaux sont fréquemment observés ? 
-
-Quel animal, présent dans le coeur du roman classique [[Le Petit Prince]] de [[Antoine de Saint-Exupéry]], pourrait être confondu avec une "fée des bois" par son apparence délicate et gracieuse ?
+Comment appelle-t-on la femelle du cerf ?
 
 ###### Description
 

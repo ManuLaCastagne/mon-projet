@@ -16,6 +16,7 @@ indice_6:
   - Symbole d'aventure et de mystère
 culture_g_score: 68
 culture_g_justification: Cétacé emblématique de l’Arctique, célèbre par sa défense assimilée à une corne de licorne et par son histoire médiévale.
+revue_claude: 2027-01-02
 ---
 
 

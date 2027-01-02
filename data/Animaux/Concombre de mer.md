@@ -17,16 +17,13 @@ questions:
  - Quel terme  synonyme d'holothurie désigne un invertébré des fonds marins au corps mou ?
 culture_g_score: 60
 culture_g_justification: "Animal marin connu pour l’éviscération, la régénération et son importance culinaire asiatique, avec un intérêt réel mais secondaire."
+revue_claude: 2027-01-02
 ---
 ![Image de Concombre de mer](https://upload.wikimedia.org/wikipedia/commons/d/d2/Spicy_braised_sea_cucumbers.jpg)
 
 ###### Questions
 
-Quel animal appartient à la classe des [[Holothuroidea]] et est souvent vénéré par les [[Chinois]] pour ses prétendus bienfaits sur la santé ?
-
-Quel animal marin, principalement trouvé dans l'[[océan Indien]], est capable d'expulser ses organes internes pour échapper à ses prédateurs, un processus appelé éviscération ?
-
-Quel animal, étudié par les chercheurs depuis les années [[1990]] pour ses incroyables capacités de régénération, est aussi connu sous le nom scientifique de [[Holothuroidea]] ?
+Quel animal marin peut, lorsqu'il est inquiété, expulser de longs filaments collants, les tubes de Cuvier, pour immobiliser son ennemi ?
 
 ###### Description
 

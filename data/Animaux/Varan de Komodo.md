@@ -15,12 +15,13 @@ indice_6:
   - Symbole national de l'Indonésie
 culture_g_score: 77
 culture_g_justification: "Le varan de Komodo est un animal emblématique, régulièrement interrogé pour sa taille, son habitat insulaire, sa prédation et sa conservation."
+revue_claude: 2027-01-02
 ---
 ![Image de Varan de Komodo](https://upload.wikimedia.org/wikipedia/commons/e/e8/Komodo_dragon_%28Varanus_komodoensis%29.jpg)
 
 ###### Questions
 
-Quel animal des [[îles de la Sonde]] protégé dès 1915 par un décret du sultan de Bima quelques années après avoir été identifié, est un reptile carnivore agressif, qui hume l'air grâce à une longue langue fourchue ? <!-- score: 5 -->
+Quelle espèce de varan d'Indonésie centrale, présente sur les îles de [[Rinca]] et de [[Florès]], est la plus grande espèce vivante de lézards ?
 ###### Description
 
 Le [[Varan de Komodo]], scientifiquement nommé *[[Varanus komodoensis]]*, est le plus grand lézard du monde, pouvant mesurer jusqu'à 3 mètres de long. Ce reptile imposant vit principalement sur l'île de [[Komodo]] et quelques îles voisines en [[Indonésie]]. 

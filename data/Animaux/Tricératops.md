@@ -17,14 +17,14 @@ questions:
  - Quel dinosaure herbivore du crétacé doit son nom au fait qu'il possède trois cornes ?
 culture_g_score: 81
 culture_g_justification: "Dinosaure mondialement emblématique, fréquemment associé à ses trois cornes, au Crétacé et au Tyrannosaure."
+revue_claude: 2027-01-02
 ---
-
 
 ![Image de Tricératops](https://upload.wikimedia.org/wikipedia/commons/2/26/TriceratopsFernForest.jpg)
 
 ###### Questions
 
-Quel dinosaure herbivore, découvert pour la première fois en [[1887]] par [[Othniel Charles Marsh]], était l'un des derniers dinosaures non aviaires avant l'extinction massive, et possède 3 cornes? <!-- score: 5 -->
+Quel dinosaure herbivore, à grande collerette osseuse, porte trois cornes sur la face ?
 ###### Description
 
 Le [[Tricératops]] est l'un des dinosaures herbivores les plus emblématiques de la fin du Crétacé, vivant il y a environ 68 à 66 millions d'années sur ce qui est aujourd'hui l'Amérique du Nord. 

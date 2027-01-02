@@ -17,16 +17,13 @@ questions:
  - Svelte, de couleur souvent fauve et blanche. Doté de cornes en forme de S chez les 2 sexes, je...
 culture_g_score: 64
 culture_g_justification: "La gazelle est une figure connue des paysages africains et des records de vitesse, avec une fréquence correcte mais non incontournable."
+revue_claude: 2027-01-02
 ---
 ![Image de Gazelle](https://upload.wikimedia.org/wikipedia/commons/d/d0/Eat228.jpg)
 
 ###### Questions
 
-Quel animal est capable de courir à une vitesse de 97 km/h, ce qui peut le rendre plus rapide que la [[Tesla]] Model S au démarrage ?
-
-Quel mammifère a donné son nom à une marque française de biscuits créée en [[1870]] par [[Léon Belin]] ?
-
-Quel animal est au centre d'un projet de conservation lancé par la [[Convention sur la conservation des espèces migratrices]] en [[2010]] pour protéger une espèce en lien avec son habitat naturel ?
+Quelle petite antilope élancée et très rapide, du genre Gazella, vit dans les steppes d'Afrique et d'Asie ?
 
 ###### Description
 

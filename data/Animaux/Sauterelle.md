@@ -17,16 +17,13 @@ questions:
  - Insecte dont l'espèce decticelle chagrinée est brunâtre et l'espèce conocéphale gracieux est souvent verte, je suis un prédateur nocturne lorsque je suis jeune. Chantant généralement le soir et la nuit en frottant mes ailes antérieures l'une contre l'autre, je suis reconnaissable à mes...
 culture_g_score: 64
 culture_g_justification: "Insecte familier associé aux bonds, aux chants et aux chaînes alimentaires, avec une fréquence correcte mais non incontournable."
+revue_claude: 2027-01-02
 ---
 ![Image de Sauterelle](https://upload.wikimedia.org/wikipedia/commons/b/b5/Grande_sauterelle_verte_-_Portrait.jpg)
 
 ###### Questions
 
-Quel animal peut produire un son en frottant ses ailes postérieures ou ses pattes, et a été étudié pour cette capacité par [[Charles Darwin]] dans les [[Années 1830]] ?
-
-Dans le film d'animation [[Le Criquet]], sorti en [[1986]], quel est l'animal-protagoniste qui cherche un nouvel endroit pour vivre ?
-
-Quel insecte, capable de faire des bonds de vingt fois la longueur de son corps, a été trouvé fossilisé dans des morceaux d'ambre datant du [[Crétacé]] ?
+Quel insecte orthoptère, surtout nocturne, communique par stridulation en période de reproduction ?
 
 ###### Description
 

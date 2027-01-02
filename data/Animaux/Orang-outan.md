@@ -17,12 +17,13 @@ questions:
   - Quel grand singe à la fourrure rousse dont le nom signifie homme des bois en malais, vit dans les forêts de Sumatra et de Bornéo ?
 culture_g_score: 80
 culture_g_justification: "Grand singe asiatique très important en zoologie et en conservation, avec des angles sur l’évolution, la déforestation, les outils et Bornéo-Sumatra."
+revue_claude: 2027-01-02
 ---
 ![Image de Orang-outan](https://upload.wikimedia.org/wikipedia/commons/7/78/Pongo_pygmaeus_%28orangutang%29.jpg)
 
 ###### Questions
 
-Quel animal [[Primates|primate]] a été observé en 2008 utilisant des outils tels que des feuilles pour produire un sifflement afin de repousser les prédateurs en [[Indonésie]] ?
+Quel grand singe roux est endémique des forêts tropicales de [[Sumatra]] et de [[Bornéo]] ?
 
 Quel grand singe à la fourrure rousse dont le nom signifie [[homme des bois]] en [[malais]], vit dans les forêts de [[Sumatra]] et de Bornéo ?
 

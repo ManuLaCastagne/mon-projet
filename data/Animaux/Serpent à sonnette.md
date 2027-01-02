@@ -18,16 +18,13 @@ questions:
  - Quel serpent de la famille des vipéridés dont l'espèce dite durisse figure parmi les plus dangereuses à cause de son venin, est aussi appelé "crotale" ?
 culture_g_score: 64
 culture_g_justification: "Reptile emblématique d’Amérique, facilement identifiable par sa sonnette et régulièrement utilisé dans les quiz animaliers."
+revue_claude: 2027-01-02
 ---
 ![Image de Serpent à sonnette](https://upload.wikimedia.org/wikipedia/commons/b/b5/Le_Royer%2C_serpent_%C3%A0_sonnette_%28M%C3%A9nagerie_r%C3%A9publicaine%2C_26%29.jpg)
 
 ###### Questions
 
-Quel animal est capable d'ajuster sa production de venin en fonction de la taille de sa proie, une adaptation étudiée par des chercheurs en 2014 ?
-
-Quel reptile utilise son hochement de queue bruyant pour avertir les prédateurs, un mécanisme d'alerte documenté dès le [[XIXe siècle]] ?
-
-Selon une étude publiée en 2020, quel animal peut prolonger son jeûne jusqu'à deux ans grâce à une gestion métabolique exceptionnelle ?
+Quel reptile venimeux porte au bout de la queue des cônes creux de corne, la cascabelle, qui produisent un bruit de crécelle ?
 
 ###### Description
 

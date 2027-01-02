@@ -17,6 +17,7 @@ questions:
  - Animal dont l'espèce oustaleti peut atteindre 60 cm de long, je suis essentiellement présent dans les zones boisées d'Afrique et de Madagascar. Reptile...
 culture_g_score: 80
 culture_g_justification: "Animal mondialement associé au camouflage, à la langue et aux yeux indépendants, ce qui le rend très rentable en quiz."
+revue_claude: 2027-01-02
 ---
 ![Image de Caméléon](https://upload.wikimedia.org/wikipedia/commons/e/e6/Cameleon_Tunisie.jpg)
 
@@ -25,8 +26,6 @@ culture_g_justification: "Animal mondialement associé au camouflage, à la lang
 Quel animal est capable de changer la couleur de sa peau pour se camoufler dans son environnement ou exprimer ses émotions ?
 
 Quel reptile a une langue qui peut s'étendre plus loin que la longueur de son propre corps pour attraper des proies ?
-
-Quelle créature a inspiré les mécanismes d'ajustement focal des lentilles dans certaines caméras en raison de ses yeux pouvant bouger indépendamment l'un de l'autre ?
 
 ###### Description
 

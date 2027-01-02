@@ -17,16 +17,15 @@ questions:
  - Quelle panthère, appelée irbis ou panthère des neiges, est dotée d'un pelage crème ou grisâtre en hiver qui lui permet de se confondre dans son habitat ?
 culture_g_score: 68
 culture_g_justification: "Félin emblématique de l’Himalaya, associé à la conservation, aux hautes altitudes et au surnom de fantôme des montagnes."
+revue_claude: 2027-01-02
 ---
 ![Image de Once (ou léopard des neiges)](https://upload.wikimedia.org/wikipedia/commons/f/f5/Snow_leopard_portrait-2010-07-09.jpg)
 
 ###### Questions
 
-Quel animal a la capacité unique de s'adapter à des altitudes extrêmes, souvent entre 3 000 et 4 500 mètres, dans les chaînes montagneuses de l'[[Himalaya]] et l'[[Asie centrale]] ?  
+Quel grand félin, qui chasse surtout le grand bharal et l'ibex de Sibérie, vit dans les hautes montagnes d'[[Asie centrale]] et de l'Altaï, jusqu'à 5 500 mètres d'altitude ?
 
 Quel félin menacé d'extinction est surnommé "le fantôme des montagnes" en raison de sa rareté et de l'habitat difficilement accessible qu'il occupe ?
-
-Quel félin, figurant sur la [[Liste rouge de l'UICN]] depuis [[1972]], est principalement chassé pour sa magnifique fourrure tachetée et pour des croyances de médecine traditionnelle ?
 
 ###### Description
 
