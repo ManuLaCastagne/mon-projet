@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quelle longue perche, munie d'une extrémité à rebords coupants, emploie-t-on pour la cueillette des arbres fruitiers?
+Quelle longue perche sert à faire tomber les fruits d'un arbre, comme les noix ?

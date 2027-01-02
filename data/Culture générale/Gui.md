@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Sous quel arbuste parasite du sapin reconnaissable à ses petites boules blanches, s'embrasse-t-on réveillon du Nouvel An?
+Sous quelle plante parasite aux baies blanches s'embrasse-t-on le soir du [[Nouvel An]] ?

@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-A quel fruit associe-t-on la variété appelée surprise des halles, cultivée en pleine terre dans le Périgord?
+À quel fruit appartient la variété hâtive Surprise des Halles, issue de la région de Dijon ?

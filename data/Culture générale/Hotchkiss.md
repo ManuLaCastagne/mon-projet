@@ -3,8 +3,9 @@ tags:
   - XXe
   - Années_1930
 date: 1936
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-En 1936, quelle marque, ayant pour emblème un ceinturon et 2 canons croisés, lance la Cabourg?
+Quelle firme française d'armement et d'automobiles avait pour emblème deux canons croisés surmontés d'une grenade, dans un ceinturon ?

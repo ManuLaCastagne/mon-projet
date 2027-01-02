@@ -1,7 +1,9 @@
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions 
 
-C'est un extrait du ballet "[[L'Age d'Or (Chostakovitch)]]", composé par [[Dmitri Chostakovitch]].  De quel sport était-il fan ?
+Quel sport pratique l'équipe soviétique héroïne du ballet « [[L'Âge d'or (ballet)|L'Âge d'or]] » de [[Dmitri Chostakovitch]] ?
 
-Dans quel sport collectif à joué la californienne [[Alex Morgan]] ? <!-- score: 6 -->
-
+Dans quel sport collectif l'Américaine [[Alex Morgan]] a-t-elle fait carrière ?

@@ -2,8 +2,9 @@
 tags:
   - Art
   - Danse
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-Quelle danse provençale, exécutée par une file de danseurs et de danseuses alternés qui se tiennent par la main, a donné son nom à ce morceau ?
+Quelle danse provençale, où danseurs et danseuses se tiennent par la main en file, donne son titre au final de la deuxième suite de « [[L'Arlésienne (Bizet)|L'Arlésienne]] » de [[Georges Bizet|Bizet]] ?

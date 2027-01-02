@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quel insecte a donné son nom à un poème de [[Robert Desnos]] s'achevant par "[[Ca]] n'existe pas, ça n'existe pas, et pourquoi pas ?"
+Quel insecte, « de dix-huit mètres », donne son titre à un poème de [[Robert Desnos]] ?
