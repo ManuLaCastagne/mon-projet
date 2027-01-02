@@ -1,3 +1,6 @@
+---
+revue_claude: 2027-01-02
+---
 ###### Questions
 
-Qu'a a inventé le [[cardinal de Richelieu]] alors qu'il ne supportait pas voir ses convives se curer les dents ?
+Selon la tradition, quel ustensile de table le [[cardinal de Richelieu]] fit-il arrondir, excédé de voir ses convives se curer les dents avec la pointe ?

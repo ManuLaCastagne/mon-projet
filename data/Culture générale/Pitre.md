@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quel mot, désignant une personne aimant faire rire par ses facéties, est emprunté à une variante dialectale, en franc-comtois, du mot piètre?
+Quel mot, synonyme de clown ou de paillasse, désigne une personne qui fait rire par ses facéties ?

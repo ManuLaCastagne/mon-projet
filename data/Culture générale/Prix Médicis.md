@@ -5,8 +5,9 @@ tags:
   - XXe
   - Années_1950
 date: 2012
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-En 2012, quel prix littéraire fondé en 1958 récompense un auteur peu connu, a été remporté par [[Emmanuelle Pireyre]] pour "[[Féérie générale]]" ?
+Quel prix littéraire, fondé en 1958, couronne en 2012 [[Emmanuelle Pireyre]] pour « Féerie générale » ?

@@ -17,16 +17,14 @@ questions:
  - Quel animal, considéré comme le plus gros des félins, peut peser jusqu'à 380 kg quand il est de Sibérie ?
 culture_g_score: 100
 culture_g_justification: "Le tigre est une figure zoologique et culturelle incontournable, exploitable en géographie, conservation, littérature, symbolique et histoire naturelle."
-revue_claude: 2026-12-28
+revue_claude: 2027-01-02
 ---
 ![Image de Tigre](https://upload.wikimedia.org/wikipedia/commons/9/9e/Panthera_tigris_altaica_13_-_Buffalo_Zoo.jpg)
 <!-- image remplacée (cm037, choix du PO) : https://upload.wikimedia.org/wikipedia/commons/a/a0/Argentina-01699_-_Buenos_Aires_Below...._%2849005476797%29.jpg -->
 
 ###### Questions
 
-Quel carnivore a, selon une étude menée en [[2019]], un territoire de chasse d'une superficie moyenne de 60 km²?
-
-Quel animal joue un rôle central dans le roman "Le Livre de la jungle", publié en [[1894]] par [[Rudyard Kipling]]?
+Quel félin est Shere Khan, l'ennemi de Mowgli dans « [[Le Livre de la jungle]] » de [[Rudyard Kipling]] ?
 
 ###### Description
 

@@ -4,8 +4,9 @@ tags:
   - Années_1970
   - États-Unis
 date: 1979
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-Quel prestigieux prix d'architecture est fondée par un homme d'affaires américain et son épouse, qui a été remis pour la première fois en 1979 ?
+Quel prix d'architecture, fondé par un homme d'affaires américain et son épouse, est remis pour la première fois en 1979 ?
