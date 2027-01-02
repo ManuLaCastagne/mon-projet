@@ -4,8 +4,9 @@ tags:
   - XXe
   - Années_1970
 date: 1970
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-En 1970, en [[Grande-Bretagne]],  quels ouvriers entament une grève illimitée ?
+Quels ouvriers portuaires de [[Liverpool]], licenciés en 1995 pour avoir refusé de franchir un piquet de grève, sont le sujet d'un documentaire de [[Ken Loach]] ?

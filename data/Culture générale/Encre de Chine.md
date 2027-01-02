@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quel mélange de noir de fumée, de gélatine et de camphre, dont le nom indique l'origine asiatique, est utilisé pour le dessin et le lavis?
+Quelle encre noire, faite de noir de fumée et dont le nom évoque une origine asiatique, sert au dessin et au lavis ?

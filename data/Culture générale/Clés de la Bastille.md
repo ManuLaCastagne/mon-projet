@@ -5,8 +5,9 @@ tags:
   - France
   - États-Unis
 date: 1790
+revue_claude: 2027-01-02
 ---
 
 ###### Questions
 
-En 1790, quel objet, provenant d'une forteresse parisienne détruite, [[marquis de La Fayette|La Fayette]] offrit-il à [[George Washington]] ?
+De quels objets de la forteresse parisienne prise en 1789 [[marquis de La Fayette|La Fayette]] envoya-t-il un exemplaire à [[George Washington]] ?

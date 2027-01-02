@@ -1,5 +1,7 @@
-
+---
+revue_claude: 2027-01-02
+---
 
 ###### Questions
 
-Quelle locution comportant le mot "midi" qui désigne la tentation d'ordre sexuel qui s'empare des êtres humains  vers le milieu de leur vie ?
+Quelle expression désigne la tentation amoureuse qui saisit certaines personnes vers le milieu de leur vie ?

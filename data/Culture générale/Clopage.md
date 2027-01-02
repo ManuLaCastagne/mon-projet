@@ -1,6 +1,9 @@
+---
+revue_claude: 2027-01-02
+---
 ###### Questions
 
-Quelle mot [[mnémotechnique]] permet de retenir les sept péchés capitaux ?
+Quel mot mnémotechnique permet de retenir les sept péchés capitaux ?
 
 ###### Description
 

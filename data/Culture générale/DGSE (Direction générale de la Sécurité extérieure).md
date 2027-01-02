@@ -4,6 +4,7 @@ tags:
   - Années_1980
   - France
 date: 1982
+revue_claude: 2027-01-02
 ---
 
 ###### Questions

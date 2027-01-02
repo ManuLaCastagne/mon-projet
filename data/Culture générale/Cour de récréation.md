@@ -21,17 +21,14 @@ indice_6 :
   - aire de jeux
 questions:
  - Traditionnellement aménagé avec quelques arbres tels que des platanes, je comprends un préau et même des toboggans ou d'autres jeux dans les maternelles.
+revue_claude: 2027-01-02
 ---
 
 ![Image de Cour de récréation](https://upload.wikimedia.org/wikipedia/commons/2/22/Alcatraz_recreation_yard%2C_NW_view.jpg)
 
 ###### Questions
 
-Quel endroit a souvent été conçu comme un espace central ouvert entouré de bâtiments scolaires dès le [[XIXe siècle]], favorisant le développement de la sociabilité et de l'autonomie des enfants ?
-
-Dans quel espace extérieur, dès 1881, les élèves en France ont-ils bénéficié du droit de jouer librement entre les cours ?
-
-Quel espace a été influencé par l'arrivée massive des élèves après la mise en place de l'école obligatoire avec les lois de [[Jules Ferry]] ?
+Comment appelle-t-on l'espace d'une école, souvent entouré de bâtiments, où les élèves jouent entre deux cours ?
 
 ###### Description
 
